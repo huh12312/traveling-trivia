@@ -1,0 +1,128 @@
+package io.github.huh12312.travelingtrivia.ui.multiplayer
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.Groups
+import androidx.compose.material.icons.rounded.WifiFind
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.core.model.GameConfig
+import io.github.huh12312.travelingtrivia.net.LanDiscovery
+import io.github.huh12312.travelingtrivia.net.NearbyGame
+import io.github.huh12312.travelingtrivia.ui.components.Avatar
+import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+
+/**
+ * Games being hosted on this Wi-Fi, one tap to join. Searching runs only while this is on screen and
+ * the app is in the foreground.
+ */
+@Composable
+fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modifier: Modifier = Modifier) {
+    LifecycleResumeEffect(discovery) {
+        discovery.startBrowsing()
+        onPauseOrDispose { discovery.stopBrowsing() }
+    }
+    val games by discovery.nearby.collectAsStateWithLifecycle()
+    val browsing by discovery.browsing.collectAsStateWithLifecycle()
+
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(
+                stringResource(R.string.nearby_title),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.weight(1f).semantics { heading() },
+            )
+            if (browsing) CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
+        }
+        if (games.isEmpty()) {
+            TriviaCard(Modifier.fillMaxWidth()) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                    Icon(Icons.Rounded.WifiFind, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(28.dp))
+                    Column {
+                        Text(
+                            stringResource(if (browsing) R.string.nearby_searching else R.string.nearby_unavailable),
+                            style = MaterialTheme.typography.bodyLarge,
+                        )
+                        Text(
+                            stringResource(R.string.nearby_hint),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+            }
+        } else {
+            games.forEach { game -> NearbyGameRow(game) { onJoin(game) } }
+        }
+    }
+}
+
+@Composable
+private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
+    val full = game.players >= GameConfig.MAX_PLAYERS
+    val status = when {
+        full -> stringResource(R.string.nearby_full)
+        game.inGame -> stringResource(R.string.nearby_in_game)
+        else -> stringResource(R.string.nearby_tap_to_join)
+    }
+    val spoken = stringResource(R.string.nearby_row_spoken, game.hostName, game.themes.ifBlank { "-" }, game.players, GameConfig.MAX_PLAYERS, status)
+    Surface(
+        onClick = onJoin,
+        enabled = !full,
+        shape = MaterialTheme.shapes.medium,
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        modifier = Modifier.fillMaxWidth().heightIn(min = 72.dp).semantics(mergeDescendants = true) {
+            contentDescription = spoken
+            role = Role.Button
+        },
+    ) {
+        Row(
+            Modifier.padding(horizontal = 16.dp, vertical = 12.dp).clearAndSetSemantics { },
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Avatar(game.hostName, game.hostName, size = 44.dp)
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.nearby_host_game, game.hostName), style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                if (game.themes.isNotBlank()) {
+                    Text(game.themes, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                }
+                Text(status, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                Icon(Icons.Rounded.Groups, contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("${game.players}/${GameConfig.MAX_PLAYERS}", style = MaterialTheme.typography.labelLarge)
+            }
+            if (!full) Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+        }
+    }
+}

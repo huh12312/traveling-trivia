@@ -1,0 +1,142 @@
+package io.github.huh12312.travelingtrivia.data
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.emptyPreferences
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import io.github.huh12312.travelingtrivia.core.model.GameConfig
+import io.github.huh12312.travelingtrivia.llm.LlmProvider
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+import kotlinx.serialization.json.Json
+import java.io.IOException
+import java.util.UUID
+import kotlin.random.Random
+
+private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
+
+data class AppSettings(
+    val playerName: String,
+    /** Stable id for this install, so a player who drops and rejoins a room keeps their score. */
+    val playerId: String,
+    /** The options used for the last game; the setup screen starts from these. */
+    val lastSetup: GameConfig,
+    val haptics: Boolean = true,
+    val sound: Boolean = false,
+    val provider: LlmProvider = LlmProvider.ANTHROPIC,
+    /** Model id per provider; a missing entry means the provider's default. */
+    val models: Map<LlmProvider, String> = emptyMap(),
+    /** The last address typed on the Join screen, to save retyping it. */
+    val lastJoinAddress: String = "",
+    /** The last external room server used for hosting. */
+    val lastServerAddress: String = "",
+) {
+    fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
+}
+
+class SettingsStore(context: Context, scope: CoroutineScope) {
+    private val store = context.applicationContext.settingsDataStore
+    private val json = Json { ignoreUnknownKeys = true }
+
+    private object Keys {
+        val name = stringPreferencesKey("player_name")
+        val id = stringPreferencesKey("player_id")
+        val setup = stringPreferencesKey("last_setup")
+        val haptics = booleanPreferencesKey("haptics")
+        val sound = booleanPreferencesKey("sound")
+        val provider = stringPreferencesKey("ai_provider")
+        val joinAddress = stringPreferencesKey("join_address")
+        val serverAddress = stringPreferencesKey("server_address")
+        fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
+    }
+
+    /** Null until the first read finishes (a few milliseconds after launch). */
+    val settings: StateFlow<AppSettings?> = store.data
+        .catch { if (it is IOException) emit(emptyPreferences()) else throw it }
+        .map(::read)
+        .stateIn(scope, SharingStarted.Eagerly, null)
+
+    init {
+        // Give a first-run install its identity and default name.
+        scope.launch {
+            store.edit { p ->
+                if (p[Keys.id].isNullOrBlank()) p[Keys.id] = UUID.randomUUID().toString()
+                if (p[Keys.name].isNullOrBlank()) p[Keys.name] = NameGenerator.random(Random.Default)
+            }
+        }
+    }
+
+    suspend fun current(): AppSettings = settings.first { it != null && it.playerId.isNotBlank() }!!
+
+    private fun read(p: Preferences): AppSettings = AppSettings(
+        playerName = p[Keys.name].orEmpty(),
+        playerId = p[Keys.id].orEmpty(),
+        lastSetup = p[Keys.setup]
+            ?.let { runCatching { json.decodeFromString(GameConfig.serializer(), it) }.getOrNull() }
+            ?: GameConfig(packIds = emptyList()),
+        haptics = p[Keys.haptics] ?: true,
+        sound = p[Keys.sound] ?: false,
+        provider = p[Keys.provider]?.let { runCatching { LlmProvider.valueOf(it) }.getOrNull() } ?: LlmProvider.ANTHROPIC,
+        models = LlmProvider.entries.mapNotNull { prov -> p[Keys.model(prov)]?.takeIf { it.isNotBlank() }?.let { prov to it } }.toMap(),
+        lastJoinAddress = p[Keys.joinAddress].orEmpty(),
+        lastServerAddress = p[Keys.serverAddress].orEmpty(),
+    )
+
+    suspend fun setPlayerName(name: String) {
+        val clean = NameGenerator.clean(name)
+        if (clean.isNotEmpty()) store.edit { it[Keys.name] = clean }
+    }
+
+    suspend fun setLastSetup(config: GameConfig) {
+        store.edit { it[Keys.setup] = json.encodeToString(GameConfig.serializer(), config) }
+    }
+
+    suspend fun setSecondsPerQuestion(seconds: Int) {
+        store.edit { p ->
+            val current = read(p).lastSetup
+            p[Keys.setup] = json.encodeToString(GameConfig.serializer(), current.copy(secondsPerQuestion = seconds))
+        }
+    }
+
+    suspend fun setHaptics(on: Boolean) = store.edit { it[Keys.haptics] = on }.let { }
+    suspend fun setSound(on: Boolean) = store.edit { it[Keys.sound] = on }.let { }
+    suspend fun setProvider(provider: LlmProvider) = store.edit { it[Keys.provider] = provider.name }.let { }
+    suspend fun setLastJoinAddress(address: String) = store.edit { it[Keys.joinAddress] = address.trim() }.let { }
+    suspend fun setLastServerAddress(address: String) = store.edit { it[Keys.serverAddress] = address.trim() }.let { }
+
+    suspend fun setModel(provider: LlmProvider, model: String) {
+        store.edit { p ->
+            if (model.isBlank()) p.remove(Keys.model(provider)) else p[Keys.model(provider)] = model.trim()
+        }
+    }
+}
+
+/** Friendly default nicknames: adjective + animal. */
+object NameGenerator {
+    const val MAX_LENGTH = 16
+
+    private val adjectives = listOf(
+        "Brave", "Clever", "Cosmic", "Daring", "Gentle", "Jolly", "Lucky", "Mighty", "Nimble", "Plucky",
+        "Quick", "Quiet", "Sunny", "Swift", "Witty", "Zesty", "Merry", "Bold", "Calm", "Keen",
+    )
+    private val animals = listOf(
+        "Otter", "Falcon", "Badger", "Lynx", "Heron", "Fox", "Panda", "Koala", "Owl", "Tiger",
+        "Wombat", "Gecko", "Marten", "Puffin", "Raven", "Seal", "Stoat", "Wren", "Yak", "Moose",
+    )
+
+    fun random(random: Random): String = "${adjectives.random(random)} ${animals.random(random)}"
+
+    /** Trims, collapses whitespace and caps the length so names fit on every scoreboard row. */
+    fun clean(name: String): String =
+        name.replace(Regex("\\s+"), " ").trim().take(MAX_LENGTH).trim()
+}

@@ -1,3 +1,406 @@
 <resources>
     <string name="app_name">Traveling Trivia</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="change">Change</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="discard">Discard</string>
+    <string name="done">Done</string>
+    <string name="loading">Loading…</string>
+    <string name="next">Next</string>
+    <string name="ok">OK</string>
+    <string name="remove">Remove</string>
+    <string name="save">Save</string>
+    <string name="try_again">Try again</string>
+
+    <plurals name="questions">
+        <item quantity="one">%d question</item>
+        <item quantity="other">%d questions</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+
+    <!-- Home -->
+    <string name="home_tagline">Quiz night that fits in a backpack</string>
+    <string name="home_play_solo">Play solo</string>
+    <string name="home_host">Host a game</string>
+    <string name="home_join">Join a game</string>
+    <string name="home_themes">Themes</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_playing_as">Playing as %1$s</string>
+    <string name="home_playing_as_edit">Playing as %1$s. Change name</string>
+    <string name="home_generation_running">Writing questions for “%1$s”…</string>
+    <plurals name="home_generation_ready">
+        <item quantity="one">%1$d new question is ready to review</item>
+        <item quantity="other">%1$d new questions are ready to review</item>
+    </plurals>
+    <string name="home_generation_failed">Creating questions hit a problem. Tap to see.</string>
+
+    <!-- Player name -->
+    <string name="name_dialog_title">Your name</string>
+    <string name="name_label">Name</string>
+    <string name="name_hint">This is what other players see.</string>
+    <string name="name_random">Suggest a random name</string>
+
+    <!-- Themes -->
+    <string name="themes_title">Themes</string>
+    <string name="themes_pick_title">Choose themes</string>
+    <string name="themes_loading">Loading themes…</string>
+    <string name="themes_pick_one">Pick at least one theme</string>
+    <plurals name="themes_selected">
+        <item quantity="one">%d theme</item>
+        <item quantity="other">%d themes</item>
+    </plurals>
+    <string name="theme_card_spoken">%1$s, %2$s</string>
+    <string name="theme_manage">More about %1$s</string>
+    <string name="theme_tag_yours">Made by you</string>
+    <string name="theme_tag_added">+%1$d added by you</string>
+    <string name="theme_create">Create theme</string>
+    <string name="theme_create_hint">Any topic, written by AI with your own key</string>
+    <string name="theme_origin_bundled">Comes with the app</string>
+    <string name="theme_origin_user">Made on this device</string>
+    <plurals name="theme_added_here">
+        <item quantity="one">Includes %d question you added.</item>
+        <item quantity="other">Includes %d questions you added.</item>
+    </plurals>
+    <string name="theme_add_questions">Add questions with AI</string>
+    <plurals name="theme_restore_flagged">
+        <item quantity="one">Bring back %d flagged question</item>
+        <item quantity="other">Bring back %d flagged questions</item>
+    </plurals>
+    <string name="theme_delete">Delete theme</string>
+    <string name="theme_remove_added">Remove added questions</string>
+    <string name="theme_delete_title">Delete “%1$s”?</string>
+    <string name="theme_remove_added_title">Remove questions added to “%1$s”?</string>
+    <plurals name="theme_delete_body">
+        <item quantity="one">The theme and its %d question will be removed from this device. This can\'t be undone.</item>
+        <item quantity="other">The theme and its %d questions will be removed from this device. This can\'t be undone.</item>
+    </plurals>
+    <plurals name="theme_remove_added_body">
+        <item quantity="one">The %d question you added will be removed. The original questions stay.</item>
+        <item quantity="other">The %d questions you added will be removed. The original questions stay.</item>
+    </plurals>
+
+    <!-- Game setup -->
+    <string name="setup_title">Game setup</string>
+    <string name="setup_title_edit">Change settings</string>
+    <string name="setup_summary">Your game</string>
+    <string name="setup_questions">Number of questions</string>
+    <string name="setup_no_themes">No themes chosen yet</string>
+    <string name="setup_difficulty_hint">Pick one level, or several for a mix.</string>
+    <string name="setup_answers_hint">Tap an answer, type it, or a bit of both.</string>
+    <string name="setup_timer_hint_solo">Time allowed for each question. Answering faster scores a speed bonus.</string>
+    <string name="setup_timer_hint_multi">Everyone gets the same time. Answering faster scores a speed bonus.</string>
+    <string name="setup_advance_hint">How the game moves on after each answer is shown.</string>
+    <string name="setup_start">Start game</string>
+    <string name="setup_open_lobby">Open lobby</string>
+    <string name="setup_note_none">No questions match these choices. Add a difficulty level or another theme.</string>
+    <plurals name="setup_note_short">
+        <item quantity="one">Only %d question matches these choices, so the game will have 1.</item>
+        <item quantity="other">Only %d questions match these choices, so the game will have that many.</item>
+    </plurals>
+    <string name="setup_note_typable">Some answers aren\'t fair to type, so a few questions will be multiple choice.</string>
+    <string name="summary_themes">Themes</string>
+    <string name="summary_questions">Questions</string>
+    <string name="summary_difficulty">Difficulty</string>
+    <string name="summary_answers">Answers</string>
+    <string name="summary_timer">Timer</string>
+    <string name="summary_advance">After each answer</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="difficulty_expert">Expert</string>
+    <string name="difficulty_all">All levels</string>
+    <string name="mode_multiple_choice">Multiple choice</string>
+    <string name="mode_fill_in">Type the answer</string>
+    <string name="mode_mixed">Mix of both</string>
+    <string name="timer_none">No timer</string>
+    <string name="advance_host">Host taps Next</string>
+    <plurals name="advance_auto">
+        <item quantity="one">Moves on after %d second</item>
+        <item quantity="other">Moves on after %d seconds</item>
+    </plurals>
+
+    <!-- Question -->
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="ticket_label">%1$s · %2$s</string>
+    <string name="timer_label">Time left</string>
+    <plurals name="timer_seconds_left">
+        <item quantity="one">%d second left</item>
+        <item quantity="other">%d seconds left</item>
+    </plurals>
+    <plurals name="points_spoken">
+        <item quantity="one">Your score: %d point</item>
+        <item quantity="other">Your score: %d points</item>
+    </plurals>
+    <string name="streak_in_a_row">%1$d in a row</string>
+    <string name="presence_answered">%1$d of %2$d answered</string>
+    <string name="tile_label">%1$s, %2$s</string>
+    <string name="tile_state_locked">Locked in</string>
+    <string name="tile_state_not_chosen">Not chosen</string>
+    <string name="tile_state_correct">Correct answer</string>
+    <string name="tile_state_wrong">Your answer, incorrect</string>
+    <string name="locked_in_waiting">Locked in. Waiting for the others…</string>
+    <string name="typed_label">Type your answer</string>
+    <string name="typed_locked_label">Locked in</string>
+    <string name="typed_submit">Submit answer</string>
+    <string name="typed_hint">Close spellings count. Press the keyboard\'s Done key to lock in.</string>
+    <string name="typed_reveal_correct">Correct answer: %1$s</string>
+    <string name="typed_reveal_yours">You typed: %1$s</string>
+    <string name="typed_reveal_yours_label">You typed</string>
+
+    <!-- Reveal -->
+    <string name="verdict_correct">Correct!</string>
+    <string name="verdict_wrong">Not quite</string>
+    <string name="verdict_no_answer">Out of time</string>
+    <string name="verdict_spoken_points">%1$s Plus %2$d points</string>
+    <string name="split_correct">Correct %1$d</string>
+    <string name="split_speed">Speed %1$d</string>
+    <string name="split_streak">Streak %1$d</string>
+    <string name="reveal_accepted_as">Accepted as “%1$s”</string>
+    <string name="reveal_answer_is">Answer: %1$s</string>
+    <string name="flag_question">Flag question</string>
+    <string name="flag_question_done">Flagged. Won\'t be asked here again</string>
+    <string name="next_question">Next question</string>
+    <string name="next_in_seconds">Next (%1$d)</string>
+    <string name="see_results">See results</string>
+    <string name="next_auto_in">Next question in %1$d…</string>
+    <string name="waiting_for_host_next">Waiting for %1$s…</string>
+    <string name="tab_answer">Answer</string>
+    <string name="tab_scores">Scores</string>
+
+    <!-- Scoreboard and results -->
+    <string name="scoreboard_title">Scoreboard</string>
+    <string name="standing_behind">%1$d behind %2$s</string>
+    <string name="standing_lead">In the lead by %1$d</string>
+    <string name="standing_level">Level with %1$s</string>
+    <string name="player_you">%1$s (you)</string>
+    <string name="player_host">%1$s (host)</string>
+    <string name="player_you_host">%1$s (you, host)</string>
+    <plurals name="score_row_spoken">
+        <item quantity="one">Place %1$d, %2$s, %3$d point</item>
+        <item quantity="other">Place %1$d, %2$s, %3$d points</item>
+    </plurals>
+    <string name="score_row_spoken_delta">plus %1$d this round</string>
+    <plurals name="podium_spoken">
+        <item quantity="one">Place %1$d: %2$s with %3$d point</item>
+        <item quantity="other">Place %1$d: %2$s with %3$d points</item>
+    </plurals>
+    <string name="results_winner">%1$s wins!</string>
+    <string name="results_you_win">You win!</string>
+    <string name="results_tie">It\'s a tie!</string>
+    <string name="results_final_scores">Final scores</string>
+    <string name="results_waiting_host">Waiting for %1$s to start another game.</string>
+    <string name="solo_result_perfect">A perfect game!</string>
+    <string name="solo_result_good">Nicely done!</string>
+    <string name="solo_result_ok">Game over</string>
+    <string name="solo_stat_correct">Correct</string>
+    <string name="solo_stat_correct_value">%1$d of %2$d</string>
+    <string name="solo_stat_points">Points</string>
+    <string name="play_again">Play again</string>
+    <string name="new_game">New game</string>
+    <string name="back_to_lobby">Back to lobby</string>
+    <string name="review_answers">Review answers</string>
+    <string name="review_empty_title">Nothing to review yet</string>
+    <string name="review_empty_body">Answers from the game you just played show up here.</string>
+    <string name="review_question_meta">Question %1$d · %2$s · %3$s</string>
+    <string name="review_you_said">You answered: %1$s</string>
+
+    <!-- Leaving -->
+    <string name="quit_game">Quit game</string>
+    <string name="leave_game">Leave game</string>
+    <string name="end_game">End game</string>
+    <string name="keep_playing">Keep playing</string>
+    <string name="leave_solo_title">Quit this game?</string>
+    <string name="leave_solo_body">Your score for this game won\'t be kept.</string>
+    <string name="leave_host_title">End the game for everyone?</string>
+    <string name="leave_host_body">You\'re the host, so leaving closes the room and sends everyone home.</string>
+    <string name="leave_joiner_title">Leave this game?</string>
+    <string name="leave_joiner_body">The others carry on without you. You can rejoin with the same room code while the game is running.</string>
+    <string name="notice_title">Can\'t start yet</string>
+
+    <!-- Connecting and closed -->
+    <string name="starting_game">Getting your questions ready…</string>
+    <string name="connecting_host">Opening your room…</string>
+    <string name="connecting_join">Joining the game…</string>
+    <string name="connecting_join_hint">This takes a few seconds. If it doesn\'t work, check that you\'re on the same network as the host.</string>
+    <string name="closed_title_join">You\'re out of the game</string>
+    <string name="closed_title_host">The room has closed</string>
+    <string name="closed_title_solo">The game has ended</string>
+    <string name="closed_default">The game has ended.</string>
+    <string name="closed_join_hint">Check the address and the four-letter room code, and that both devices are on the same Wi-Fi or the same Tailscale network.</string>
+
+    <!-- Lobby -->
+    <string name="lobby_title_host">Your lobby</string>
+    <string name="lobby_title_joiner">Lobby</string>
+    <string name="room_code">Room code</string>
+    <string name="room_code_spoken">Room code %1$s</string>
+    <string name="lobby_same_wifi">Friends on this Wi-Fi see the game in “Join a game”.</string>
+    <string name="lobby_no_network">No network found. Connect to Wi-Fi or Tailscale so friends can join.</string>
+    <string name="lobby_address_lan">Or they can type this address</string>
+    <string name="lobby_address_tailscale">From anywhere with Tailscale</string>
+    <string name="lobby_address_label">Game address</string>
+    <string name="lobby_copy_address">Copy %1$s</string>
+    <string name="lobby_share">Share how to join</string>
+    <string name="lobby_share_text">Join my Traveling Trivia game! Room code: %1$s. Address: %2$s</string>
+    <string name="lobby_players">Players (%1$d of %2$d)</string>
+    <string name="lobby_open_seat">Open seat</string>
+    <string name="lobby_host_tag">Host</string>
+    <string name="lobby_settings">Game settings</string>
+    <string name="lobby_last_settings">Last game\'s settings</string>
+    <string name="lobby_host_chooses">%1$s picks the themes and settings. You\'ll see them when the game starts.</string>
+    <string name="lobby_start">Start game</string>
+    <string name="lobby_start_alone">Nobody else is here yet. You can start alone to try it out.</string>
+    <string name="lobby_joined">You\'re in %1$s\'s game</string>
+    <string name="lobby_waiting_for_host">Waiting for %1$s to start…</string>
+
+    <!-- Join -->
+    <string name="join_title">Join a game</string>
+    <string name="nearby_title">Games on this Wi-Fi</string>
+    <string name="nearby_searching">Looking for games…</string>
+    <string name="nearby_unavailable">Can\'t search this network</string>
+    <string name="nearby_hint">A friend\'s game appears here once they open a lobby on the same Wi-Fi.</string>
+    <string name="nearby_host_game">%1$s\'s game</string>
+    <string name="nearby_tap_to_join">Tap to join</string>
+    <string name="nearby_in_game">Game in progress. Tap to join in</string>
+    <string name="nearby_full">Room is full</string>
+    <string name="nearby_row_spoken">%1$s\'s game. Themes: %2$s. %3$d of %4$d players. %5$s</string>
+    <string name="join_manual_title">Join by address</string>
+    <string name="join_manual_hint">Not on the same Wi-Fi, or the game isn\'t showing up? If you both use Tailscale, type the host\'s Tailscale address. On the same network, type the address shown in the host\'s lobby.</string>
+    <string name="join_address_label">Host address</string>
+    <string name="join_address_placeholder">192.168.1.20</string>
+    <string name="join_address_support">Shown under the room code on the host\'s screen</string>
+    <string name="join_address_error">That doesn\'t look like an address. Try something like 192.168.1.20</string>
+    <string name="join_code_spoken">Four-letter room code</string>
+    <string name="join_button">Join game</string>
+
+    <!-- Settings -->
+    <string name="settings_player">Player</string>
+    <string name="settings_play">Play</string>
+    <string name="settings_ai">AI question writer</string>
+    <string name="settings_about">About</string>
+    <string name="settings_save_name">Save name</string>
+    <string name="settings_timer">Question timer</string>
+    <string name="settings_timer_hint">The starting choice for new games. “No timer” applies to solo games only.</string>
+    <string name="settings_haptics">Vibration</string>
+    <string name="settings_haptics_hint">A short tick when you lock in and when the answer is shown.</string>
+    <string name="settings_sound">Sound</string>
+    <string name="settings_sound_hint">Short tones for right and wrong answers.</string>
+    <string name="settings_ai_intro">Create new themes with your own AI account. Your key stays on this device, encrypted, and is only ever sent to the provider you choose.</string>
+    <string name="settings_ai_provider">Provider</string>
+    <string name="settings_ai_key">%1$s API key</string>
+    <string name="settings_ai_key_saved">Key saved</string>
+    <string name="settings_ai_key_stored">Stored encrypted on this device.</string>
+    <string name="settings_ai_key_label">Paste your API key</string>
+    <string name="settings_ai_key_where">Get one at %1$s</string>
+    <string name="settings_ai_show_key">Show key</string>
+    <string name="settings_ai_hide_key">Hide key</string>
+    <string name="settings_ai_save_key">Save key</string>
+    <string name="settings_ai_replace">Replace</string>
+    <string name="settings_ai_test">Test key</string>
+    <string name="settings_ai_testing">Checking the key…</string>
+    <string name="settings_ai_test_ok">The key works.</string>
+    <string name="settings_ai_model">Model</string>
+    <string name="settings_ai_model_label">Model id</string>
+    <string name="settings_ai_model_default">Leave empty to use %1$s</string>
+    <string name="settings_ai_choose_model">Choose a model</string>
+    <string name="settings_ai_models_loading">Asking the provider…</string>
+    <string name="settings_ai_models_filter">Filter</string>
+    <string name="settings_ai_models_none">No models match.</string>
+    <string name="about_version">Traveling Trivia %1$s</string>
+    <string name="about_disclaimer">An unofficial, fan-made trivia game. It is not affiliated with, endorsed by or sponsored by the owners of any franchise its questions are about. All names belong to their respective owners.</string>
+    <string name="about_privacy">No accounts, no ads, no analytics. Games run on your own devices.</string>
+    <string name="about_fonts">Set in Fredoka and Atkinson Hyperlegible Next, both under the SIL Open Font License 1.1.</string>
+    <string name="about_licence_fredoka">Fredoka licence</string>
+    <string name="about_licence_atkinson">Atkinson licence</string>
+    <string name="about_licence_title">Font licence</string>
+    <string name="about_libraries">Built with Kotlin, Jetpack Compose, kotlinx.coroutines, kotlinx.serialization, Ktor and OkHttp (Apache License 2.0).</string>
+
+    <!-- Create a theme -->
+    <string name="create_title">Create a theme</string>
+    <string name="create_title_add">Add to %1$s</string>
+    <string name="create_intro">Name any topic and the AI will research it and write questions at four difficulty levels. You review everything before it\'s saved.</string>
+    <plurals name="create_intro_add">
+        <item quantity="one">%1$s has %2$d question. New ones are written to avoid repeating it.</item>
+        <item quantity="other">%1$s has %2$d questions. New ones are written to avoid repeating them.</item>
+    </plurals>
+    <string name="create_name_label">Theme</string>
+    <string name="create_name_placeholder">Studio Ghibli films</string>
+    <string name="create_notes_label">Notes for the writer (optional)</string>
+    <string name="create_notes_placeholder">Books only, no spoilers past season 2…</string>
+    <string name="create_per_difficulty">Questions per difficulty</string>
+    <string name="create_per_difficulty_hint">Easy, medium, hard and expert: %1$d questions in total.</string>
+    <string name="create_web_research">Research on the web first</string>
+    <string name="create_web_research_hint">More accurate on recent or niche topics. Slower, and costs a little more.</string>
+    <string name="create_provider">AI provider</string>
+    <string name="create_provider_line">%1$s · %2$s</string>
+    <string name="create_button">Create questions</string>
+    <string name="create_confirm_title">Use your API key?</string>
+    <string name="create_confirm_body">This sends a request to %1$s with your own API key to write about %2$d questions. Your provider will charge your account for it, usually from a few cents up to a few dollars depending on the model.</string>
+    <string name="create_confirm_go">Create</string>
+    <string name="create_need_key_title">Add an API key first</string>
+    <string name="create_need_key_body">There\'s no %1$s key saved yet. Add one in settings, then come back.</string>
+    <string name="create_open_ai_settings">Open AI settings</string>
+    <string name="create_running_title">Writing “%1$s”</string>
+    <string name="create_starting">Getting started…</string>
+    <string name="create_stage_research">Researching</string>
+    <string name="create_stage_write">Writing</string>
+    <string name="create_stage_check">Checking</string>
+    <string name="create_running_hint">This can take a few minutes. You can leave this screen and keep playing; it carries on while the app is open.</string>
+    <string name="create_cancel_title">Stop creating?</string>
+    <string name="create_cancel_body">What\'s been written so far will be thrown away. Your provider may still charge for the work already done.</string>
+    <string name="create_cancel_go">Stop</string>
+    <string name="create_keep_going">Keep going</string>
+    <string name="create_failed_title">That didn\'t work</string>
+    <string name="create_change_request">Change the request</string>
+    <string name="create_missing_title">Theme not found</string>
+    <string name="create_missing_body">This theme is no longer on this device.</string>
+    <string name="create_review_title">Review questions</string>
+    <plurals name="create_review_summary">
+        <item quantity="one">%d question is ready.</item>
+        <item quantity="other">%d questions are ready.</item>
+    </plurals>
+    <plurals name="create_review_dropped">
+        <item quantity="one">%d was dropped by the checker.</item>
+        <item quantity="other">%d were dropped by the checker.</item>
+    </plurals>
+    <string name="create_review_hint">Tap a question to see its answer. Delete any you don\'t like, then save.</string>
+    <string name="create_review_group">%1$s (%2$d)</string>
+    <string name="create_review_expand">Show details</string>
+    <string name="create_review_collapse">Hide details</string>
+    <string name="create_review_delete">Delete this question</string>
+    <string name="create_review_aliases">Also accepted: %1$s</string>
+    <string name="create_review_wrong">Wrong options: %1$s</string>
+    <string name="create_review_typable">Can be typed or multiple choice</string>
+    <string name="create_review_mc_only">Multiple choice only</string>
+    <plurals name="create_save">
+        <item quantity="one">Save %d question</item>
+        <item quantity="other">Save %d questions</item>
+    </plurals>
+    <plurals name="create_saved">
+        <item quantity="one">Saved %d question</item>
+        <item quantity="other">Saved %d questions</item>
+    </plurals>
+    <string name="create_discard_title">Discard these questions?</string>
+    <string name="create_discard_body">They won\'t be saved, and creating them again will use your API key again.</string>
+    <!-- Hosting through a room server -->
+    <string name="setup_server_title">Friends on a different network?</string>
+    <string name="setup_server_expand">Show options</string>
+    <string name="setup_server_collapse">Hide options</string>
+    <string name="setup_server_body">Normally the game runs on this device, and friends join over the same Wi-Fi (or over Tailscale if you all use it). If you run the Traveling Trivia room server, for example in Docker behind a Tailscale Funnel or another tunnel, you can host through it so anyone with its address can join.</string>
+    <string name="setup_server_switch">Host through a room server</string>
+    <string name="setup_server_address">Server address</string>
+    <string name="setup_server_placeholder">wss://trivia.example.ts.net</string>
+    <string name="setup_server_support">The address of your room server, as your friends will type it</string>
+    <string name="setup_server_error">That doesn\'t look like an address. Try something like wss://trivia.example.ts.net</string>
+    <string name="lobby_server_hint">Friends join from anywhere: “Join a game”, then this address and the room code.</string>
+    <string name="lobby_address_server">Room server</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="closed_title_join_failed">Couldn\'t join the game</string>
+    <string name="closed_title_host_failed">Couldn\'t open a room</string>
 </resources>

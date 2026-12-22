@@ -1,0 +1,115 @@
+package io.github.huh12312.travelingtrivia.ui.theme
+
+import kotlin.math.abs
+import kotlin.math.pow
+import kotlin.math.roundToInt
+
+/**
+ * Colour arithmetic for theme palettes, on plain 0xRRGGBB ints so it runs in JVM unit tests.
+ * Implements the "generated themes" rule in docs/DESIGN.md section 2.
+ */
+object PaletteMath {
+    const val HUE_STEP = 30
+    private const val HUE_SLOTS = 12
+    private const val MIN_CONTRAST = 4.5
+    private const val WHITE = 0xFFFFFF
+
+    data class Generated(val hue: Int, val primary: Int, val dark: Int, val accent: Int)
+
+    /** The slot a pack id hashes to, before avoiding its neighbours: a multiple of 30 in 0..330. */
+    fun baseHue(packId: String): Int = Math.floorMod(packId.hashCode(), HUE_SLOTS) * HUE_STEP
+
+    /** Shortest distance between two hues around the colour wheel, 0..180. */
+    fun hueDistance(a: Int, b: Int): Int {
+        val d = abs(Math.floorMod(a, 360) - Math.floorMod(b, 360))
+        return minOf(d, 360 - d)
+    }
+
+    /**
+     * Assigns a hue to every id in [packIds]. Each starts at [baseHue] and steps 30 degrees at a time past
+     * any hue already [taken] (or handed out earlier in this call) that is closer than 30 degrees.
+     * Ids are processed in sorted order so the result does not depend on the order themes were loaded in.
+     * With more themes than free slots, hues are reused rather than looping forever.
+     */
+    fun assignHues(packIds: Collection<String>, taken: Collection<Int>): Map<String, Int> {
+        val used = taken.map { Math.floorMod(it, 360) }.toMutableList()
+        val result = LinkedHashMap<String, Int>()
+        for (id in packIds.toSortedSet()) {
+            var hue = baseHue(id)
+            var steps = 0
+            while (steps < HUE_SLOTS && used.any { hueDistance(it, hue) < HUE_STEP }) {
+                hue = (hue + HUE_STEP) % 360
+                steps++
+            }
+            if (steps == HUE_SLOTS) hue = baseHue(id)
+            used += hue
+            result[id] = hue
+        }
+        return result
+    }
+
+    /** A palette for [hue] whose primary colour takes white text at 4.5:1 or better. */
+    fun paletteFor(hue: Int): Generated {
+        var lightness = 0.44
+        var primary = hslToRgb(hue.toDouble(), 0.58, lightness)
+        while (contrast(primary, WHITE) < MIN_CONTRAST && lightness > 0.10) {
+            lightness -= 0.02
+            primary = hslToRgb(hue.toDouble(), 0.58, lightness)
+        }
+        return Generated(
+            hue = hue,
+            primary = primary,
+            dark = hslToRgb(hue.toDouble(), 0.45, 0.16),
+            accent = hslToRgb((hue + 40.0) % 360.0, 0.80, 0.80),
+        )
+    }
+
+    fun hueOf(rgb: Int): Int {
+        val r = (rgb shr 16 and 0xFF) / 255.0
+        val g = (rgb shr 8 and 0xFF) / 255.0
+        val b = (rgb and 0xFF) / 255.0
+        val max = maxOf(r, g, b)
+        val min = minOf(r, g, b)
+        val delta = max - min
+        if (delta == 0.0) return 0
+        val h = when (max) {
+            r -> 60 * (((g - b) / delta) % 6)
+            g -> 60 * ((b - r) / delta + 2)
+            else -> 60 * ((r - g) / delta + 4)
+        }
+        return Math.floorMod(h.roundToInt(), 360)
+    }
+
+    fun hslToRgb(h: Double, s: Double, l: Double): Int {
+        val c = (1 - abs(2 * l - 1)) * s
+        val hp = (((h % 360) + 360) % 360) / 60.0
+        val x = c * (1 - abs(hp % 2 - 1))
+        val (r1, g1, b1) = when (hp.toInt()) {
+            0 -> Triple(c, x, 0.0)
+            1 -> Triple(x, c, 0.0)
+            2 -> Triple(0.0, c, x)
+            3 -> Triple(0.0, x, c)
+            4 -> Triple(x, 0.0, c)
+            else -> Triple(c, 0.0, x)
+        }
+        val m = l - c / 2
+        fun channel(v: Double) = ((v + m) * 255).roundToInt().coerceIn(0, 255)
+        return (channel(r1) shl 16) or (channel(g1) shl 8) or channel(b1)
+    }
+
+    /** WCAG relative luminance of an sRGB colour. */
+    fun luminance(rgb: Int): Double {
+        fun lin(c: Int): Double {
+            val v = c / 255.0
+            return if (v <= 0.03928) v / 12.92 else ((v + 0.055) / 1.055).pow(2.4)
+        }
+        return 0.2126 * lin(rgb shr 16 and 0xFF) + 0.7152 * lin(rgb shr 8 and 0xFF) + 0.0722 * lin(rgb and 0xFF)
+    }
+
+    /** WCAG contrast ratio, 1.0..21.0. */
+    fun contrast(a: Int, b: Int): Double {
+        val la = luminance(a)
+        val lb = luminance(b)
+        return (maxOf(la, lb) + 0.05) / (minOf(la, lb) + 0.05)
+    }
+}

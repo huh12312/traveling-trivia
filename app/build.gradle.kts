@@ -56,6 +56,8 @@ android {
 
     // Bundled question packs live in /content/packs and ship as assets/packs/*.json.
     sourceSets["main"].assets.srcDir(rootProject.file("content"))
+    // Font licence texts, shown in Settings > About.
+    sourceSets["main"].assets.srcDir(rootProject.file("licenses"))
 
     packaging {
         resources.excludes += setOf(
@@ -93,5 +95,7 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.extended)
     debugImplementation(libs.androidx.compose.ui.tooling)
 
-    testImplementation(libs.kotlin.test)
+    testImplementation(libs.kotlin.test.junit)
+    testImplementation(libs.junit4)
+    testImplementation(libs.kotlinx.coroutines.test)
 }

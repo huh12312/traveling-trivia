@@ -1,14 +1,55 @@
 package io.github.huh12312.travelingtrivia
 
 import android.os.Bundle
+import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
+import androidx.compose.material3.Surface
+import androidx.compose.material3.windowsizeclass.ExperimentalMaterial3WindowSizeClassApi
+import androidx.compose.material3.windowsizeclass.calculateWindowSizeClass
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.huh12312.travelingtrivia.game.GameUi
+import io.github.huh12312.travelingtrivia.ui.nav.AppNav
+import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
+import io.github.huh12312.travelingtrivia.ui.theme.ThemePalettes
+import io.github.huh12312.travelingtrivia.ui.theme.TravelingTriviaTheme
+import io.github.huh12312.travelingtrivia.ui.theme.WindowLayout
 
 class MainActivity : ComponentActivity() {
+    @OptIn(ExperimentalMaterial3WindowSizeClassApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        setContent { MaterialTheme { Text("Traveling Trivia") } }
+        val container = appContainer
+        setContent {
+            val layout = WindowLayout.of(calculateWindowSizeClass(this))
+            val packs by container.packs.packs.collectAsStateWithLifecycle()
+            val palettes = remember(packs) { ThemePalettes.of(packs.orEmpty().map { it.id to it.name }) }
+            val game by container.game.ui.collectAsStateWithLifecycle()
+
+            // Keep the screen awake for the whole game, including while hosting a lobby.
+            val inGame = game !is GameUi.Idle
+            DisposableEffect(inGame) {
+                if (inGame) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                onDispose { window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) }
+            }
+
+            TravelingTriviaTheme(layout = layout) {
+                CompositionLocalProvider(LocalThemePalettes provides palettes) {
+                    // The Surface sets the default content colour, so bare text and icons are legible in dark theme too.
+                    Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+                        AppNav(container)
+                    }
+                }
+            }
+        }
     }
 }

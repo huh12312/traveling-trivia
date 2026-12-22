@@ -1,0 +1,87 @@
+package io.github.huh12312.travelingtrivia.ui.game
+
+import android.os.SystemClock
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.State
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.withFrameMillis
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.ProgressBarRangeInfo
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.progressBarRangeInfo
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
+
+/**
+ * Milliseconds left until [deadline] (a `SystemClock.elapsedRealtime` reading), refreshed every frame.
+ * The deadline comes from when the snapshot arrived plus its `remainingMs`, so no two devices' wall clocks
+ * are ever compared.
+ */
+@Composable
+fun rememberRemainingMs(deadline: Long, running: Boolean): State<Long> =
+    produceState(initialValue = (deadline - SystemClock.elapsedRealtime()).coerceAtLeast(0), deadline, running) {
+        value = (deadline - SystemClock.elapsedRealtime()).coerceAtLeast(0)
+        while (running && value > 0) {
+            withFrameMillis { }
+            value = (deadline - SystemClock.elapsedRealtime()).coerceAtLeast(0)
+        }
+    }
+
+/**
+ * The question clock: a 6dp bar draining in primary that turns amber, with a numeral, for the last five
+ * seconds. No red and no flashing. In multiplayer it doubles as the speed-bonus meter.
+ */
+@Composable
+fun TimerBar(remainingMs: Long, durationMs: Long, modifier: Modifier = Modifier) {
+    val seconds = ((remainingMs + 999) / 1000).toInt()
+    val urgent = remainingMs <= 5_000
+    val fraction = if (durationMs > 0) (remainingMs.toFloat() / durationMs).coerceIn(0f, 1f) else 0f
+    val track = MaterialTheme.colorScheme.surfaceVariant
+    val fill = if (urgent) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary
+    val label = stringResource(R.string.timer_label)
+    val left = pluralStringResource(R.plurals.timer_seconds_left, seconds, seconds)
+
+    Row(
+        modifier.fillMaxWidth().clearAndSetSemantics {
+            contentDescription = label
+            stateDescription = left
+            progressBarRangeInfo = ProgressBarRangeInfo(fraction, 0f..1f)
+        },
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Canvas(Modifier.weight(1f).height(6.dp)) {
+            val radius = CornerRadius(size.height / 2, size.height / 2)
+            drawRoundRect(track, size = size, cornerRadius = radius)
+            if (fraction > 0f) {
+                drawRoundRect(fill, size = Size(size.width * fraction, size.height), cornerRadius = radius)
+            }
+        }
+        // The numeral keeps its slot from the start so the bar does not jump when it appears.
+        Text(
+            if (urgent) seconds.toString() else "",
+            style = TriviaType.timerNumeral,
+            color = MaterialTheme.colorScheme.onBackground,
+            textAlign = TextAlign.End,
+            modifier = Modifier.widthIn(min = 28.dp),
+        )
+    }
+}
