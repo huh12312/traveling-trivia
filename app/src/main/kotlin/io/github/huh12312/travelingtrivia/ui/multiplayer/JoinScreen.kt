@@ -50,10 +50,13 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.net.Net
+import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.data.NameGenerator
+import io.github.huh12312.travelingtrivia.ui.components.OneTimeHint
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.game.hintText
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.launch
@@ -123,6 +126,13 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
         )
     }
     val nearby: @Composable () -> Unit = {
+        settings?.let { s ->
+            OneTimeHint(
+                hintText(Hint.JOINING),
+                alreadySeen = Hint.JOINING.name in s.hintsSeen,
+                onSeen = { container.scope.launch { container.settings.markHintSeen(Hint.JOINING) } },
+            )
+        }
         NearbyGamesPanel(container.discovery, onJoin = { game -> join(game.address, game.roomCode) })
     }
     val manual: @Composable () -> Unit = {

@@ -21,7 +21,7 @@ class QuestionProgressTest {
     fun `flags and seen questions survive a restart`() {
         val file = File(tmp.root, "progress.json")
         store(file).apply {
-            setFlagged("alpha", "a-e-001", "What is one?", true)
+            flag("alpha", "a-e-001", FlagNote(FlagReason.UNCLEAR, "What is one?"))
             markSeen("alpha", "a-e-002")
         }
         val again = store(file)
@@ -41,20 +41,20 @@ class QuestionProgressTest {
     @Test
     fun `flagging by prompt works when the question id is unknown`() {
         val s = store()
-        s.setFlagged("friends-pack", null, "Who painted the Mona Lisa?", true)
+        s.flag("friends-pack", null, FlagNote(FlagReason.UNCLEAR, "Who painted the Mona Lisa?"))
         assertTrue(s.isFlagged("friends-pack", null, "who painted the mona lisa"))
         assertTrue(s.isFlagged("friends-pack", "x-e-009", "Who painted the Mona Lisa?"))
         assertFalse(s.isFlagged("other-pack", null, "Who painted the Mona Lisa?"))
 
-        s.setFlagged("friends-pack", null, "Who painted the Mona Lisa?", false)
+        s.unflag("friends-pack", null, "Who painted the Mona Lisa?")
         assertFalse(s.isFlagged("friends-pack", null, "Who painted the Mona Lisa?"))
     }
 
     @Test
     fun `unflagging clears a flag however it was recorded`() {
         val s = store()
-        s.setFlagged("alpha", null, "What is one?", true)
-        s.setFlagged("alpha", "a-e-001", "What is one?", false)
+        s.flag("alpha", null, FlagNote(FlagReason.UNCLEAR, "What is one?"))
+        s.unflag("alpha", "a-e-001", "What is one?")
         assertTrue(s.flagged.isEmpty())
     }
 
@@ -111,11 +111,47 @@ class QuestionProgressTest {
     @Test
     fun `forgetting a pack removes its flags and history only`() {
         val s = store()
-        s.setFlagged("alpha", "a-e-001", "One?", true)
+        s.flag("alpha", "a-e-001", FlagNote(FlagReason.UNCLEAR, "One?"))
         s.markSeen("alpha", "a-e-002")
         s.markSeen("alphabet", "ab-e-001")
         s.forgetPack("alpha")
         assertTrue(s.flagged.isEmpty())
         assertEquals(setOf("alphabet/ab-e-001"), s.seen)
+    }
+
+    @Test
+    fun `the reason, the typed answer and the numbers survive a restart`() {
+        val file = File(tmp.root, "progress.json")
+        val note = FlagNote(FlagReason.MINE_COUNTS, "One?", "Alpha", typed = "uno")
+        store(file).apply {
+            flag("alpha", "a-e-001", note)
+            markSeen("alpha", "a-e-001", correct = false)
+            markSeen("alpha", "a-e-001", correct = true)
+            markSeen("alpha", "a-e-002") // only watched
+        }
+        val again = store(file).state.value
+        assertEquals(mapOf("alpha/a-e-001" to note), again.notes)
+        assertEquals(mapOf("alpha/a-e-001" to QuestionStats(seen = 2, correct = 1)), again.stats)
+        assertEquals(setOf("alpha/a-e-001", "alpha/a-e-002"), again.seen)
+    }
+
+    @Test
+    fun `files from before reasons and numbers still load`() {
+        val file = File(tmp.root, "progress.json").apply { writeText("""{"flagged":["alpha/a-e-001"],"seen":["alpha/a-e-002"]}""") }
+        val s = store(file)
+        assertEquals(setOf("alpha/a-e-001"), s.flagged)
+        assertEquals(setOf("alpha/a-e-002"), s.seen)
+        assertTrue(s.state.value.notes.isEmpty())
+    }
+
+    @Test
+    fun `starting a new cycle keeps the numbers, taking a flag back drops its reason`() {
+        val s = store()
+        s.markSeen("alpha", "a-e-001", correct = true)
+        s.forgetSeen(setOf("alpha/a-e-001"))
+        assertEquals(QuestionStats(1, 1), s.state.value.stats["alpha/a-e-001"])
+        s.flag("alpha", "a-e-001", FlagNote(FlagReason.UNCLEAR, "One?"))
+        s.unflag("alpha", "a-e-001", "One?")
+        assertTrue(s.state.value.notes.isEmpty())
     }
 }

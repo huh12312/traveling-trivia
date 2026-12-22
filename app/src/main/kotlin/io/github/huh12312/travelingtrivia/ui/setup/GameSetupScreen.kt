@@ -66,17 +66,23 @@ import io.github.huh12312.travelingtrivia.core.model.AnswerMode
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.net.Net
+import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
+import io.github.huh12312.travelingtrivia.ui.components.OneTimeHint
+import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
+import io.github.huh12312.travelingtrivia.ui.game.hintText
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 enum class SetupPurpose { SOLO, HOST, EDIT }
@@ -112,6 +118,7 @@ fun GameSetupScreen(
 
     val chosen = draft.packIds.mapNotNull { id -> packs?.firstOrNull { it.id == id } }
     val levels = draft.difficulties.ifEmpty { Difficulty.entries.toSet() }
+    val settings by container.settings.settings.collectAsStateWithLifecycle()
     val pool = chosen.flatMap { p -> QuestionProgress.withoutFlagged(p.pack, progress.flagged).questions.filter { it.difficulty in levels } }
     val availability = Availability(pool.size, pool.count { it.fillIn })
     val actual = minOf(draft.questionCount, availability.matching)
@@ -130,7 +137,7 @@ fun GameSetupScreen(
                     chosen.forEach { pack ->
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             ThemeBadge(palettes[pack.id, pack.name], size = 32.dp)
-                            Text(pack.name, style = MaterialTheme.typography.bodyLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(pack.name, style = MaterialTheme.typography.bodyLarge, maxLines = nameLines(), overflow = TextOverflow.Ellipsis)
                         }
                     }
                     if (chosen.isEmpty()) Text(stringResource(R.string.setup_no_themes), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.error)
@@ -190,6 +197,14 @@ fun GameSetupScreen(
                     Choice(answerModeLabel(mode), draft.answerMode == mode) { change { it.copy(answerMode = mode) } }
                 }
             }
+            val seenHints = settings?.hintsSeen
+            if (seenHints != null && draft.answerMode != AnswerMode.MULTIPLE_CHOICE) {
+                OneTimeHint(
+                    hintText(Hint.TYPED_ANSWERS),
+                    alreadySeen = Hint.TYPED_ANSWERS.name in seenHints,
+                    onSeen = { container.scope.launch { container.settings.markHintSeen(Hint.TYPED_ANSWERS) } },
+                )
+            }
 
             OptionCard(
                 stringResource(R.string.summary_timer),
@@ -208,6 +223,14 @@ fun GameSetupScreen(
                             if (seconds == 0) stringResource(R.string.advance_host) else pluralStringResource(R.plurals.advance_auto, seconds, seconds),
                             draft.autoAdvanceSeconds == seconds,
                         ) { change { it.copy(autoAdvanceSeconds = seconds) } }
+                    }
+                }
+            }
+
+            if (multiplayer) {
+                TriviaCard(Modifier.fillMaxWidth()) {
+                    SwitchRow(stringResource(R.string.setup_tie_break), stringResource(R.string.setup_tie_break_hint, GameConfig.MAX_TIE_BREAKS), draft.tieBreak) { on ->
+                        change { it.copy(tieBreak = on) }
                     }
                 }
             }

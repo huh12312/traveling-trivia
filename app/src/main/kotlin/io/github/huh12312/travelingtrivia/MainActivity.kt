@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia
 
+import android.media.AudioManager
 import android.os.Bundle
 import android.view.WindowManager
 import androidx.activity.ComponentActivity
@@ -28,6 +29,8 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        // The volume keys always adjust what the game's sounds follow.
+        volumeControlStream = AudioManager.STREAM_MUSIC
         val container = appContainer
         setContent {
             val layout = WindowLayout.of(calculateWindowSizeClass(this))

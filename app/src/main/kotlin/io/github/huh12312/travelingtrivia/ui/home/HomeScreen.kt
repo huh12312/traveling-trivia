@@ -28,6 +28,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Casino
 import androidx.compose.material.icons.rounded.Category
 import androidx.compose.material.icons.rounded.Edit
@@ -46,6 +47,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -68,12 +70,18 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.data.NameGenerator
 import io.github.huh12312.travelingtrivia.game.GenerationUi
+import io.github.huh12312.travelingtrivia.game.QuickPlay
 import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.multiplayer.NearbyGamesPanel
+import io.github.huh12312.travelingtrivia.ui.setup.answerModeLabel
+import io.github.huh12312.travelingtrivia.ui.setup.difficultiesLabel
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import kotlinx.coroutines.launch
 import kotlin.random.Random
@@ -85,6 +93,7 @@ import kotlin.random.Random
 @Composable
 fun HomeScreen(
     container: AppContainer,
+    onQuickPlay: (GameConfig) -> Unit,
     onSolo: () -> Unit,
     onHost: () -> Unit,
     onJoin: () -> Unit,
@@ -96,10 +105,19 @@ fun HomeScreen(
     val layout = Trivia.layout
     val settings by container.settings.settings.collectAsStateWithLifecycle()
     val generation by container.generation.ui.collectAsStateWithLifecycle()
+    val packs by container.packs.packs.collectAsStateWithLifecycle()
+    val progress by container.progress.state.collectAsStateWithLifecycle()
+    val lastSetup = settings?.lastSetup
+    val quick = remember(lastSetup, packs, progress.flagged) { QuickPlay.from(lastSetup, packs, progress.flagged) }
     var editName by rememberSaveable { mutableStateOf(false) }
 
     val actions: @Composable () -> Unit = {
         Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            when {
+                quick != null -> QuickPlayButton(quick) { onQuickPlay(quick.config) }
+                // Hold its place while the themes load, so the buttons below do not jump.
+                packs == null && lastSetup?.packIds?.isNotEmpty() == true -> SkeletonBlock(Modifier.fillMaxWidth().height(76.dp))
+            }
             TriviaButton(stringResource(R.string.home_play_solo), onSolo, Modifier.fillMaxWidth(), icon = Icons.Rounded.Person, minHeight = 64.dp)
             TriviaButton(stringResource(R.string.home_host), onHost, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL, icon = Icons.Rounded.Groups, minHeight = 64.dp)
             TriviaButton(stringResource(R.string.home_join), onJoin, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL, icon = Icons.Rounded.Wifi, minHeight = 64.dp)
@@ -200,6 +218,37 @@ fun HomeScreen(
     }
 }
 
+/** One tap into a solo game with the settings used last time, and a line saying what those are. */
+@Composable
+private fun QuickPlayButton(quick: QuickPlay, onClick: () -> Unit) {
+    val themes = if (quick.themeNames.size <= 2) {
+        quick.themeNames.joinToString(", ")
+    } else {
+        stringResource(R.string.quick_play_themes, quick.themeNames.first(), quick.themeNames.size - 1)
+    }
+    val summary = listOf(
+        themes,
+        pluralStringResource(R.plurals.questions, quick.questions, quick.questions),
+        difficultiesLabel(quick.config.difficulties),
+        answerModeLabel(quick.config.answerMode),
+    ).joinToString(" · ")
+    Surface(
+        onClick = onClick,
+        shape = MaterialTheme.shapes.medium,
+        color = MaterialTheme.colorScheme.secondary,
+        contentColor = MaterialTheme.colorScheme.onSecondary,
+        modifier = Modifier.fillMaxWidth().heightIn(min = 76.dp).semantics(mergeDescendants = true) { role = Role.Button },
+    ) {
+        Row(Modifier.padding(horizontal = 20.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+            Icon(Icons.Rounded.Bolt, contentDescription = null, modifier = Modifier.size(28.dp))
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(R.string.home_quick_play), style = MaterialTheme.typography.titleMedium)
+                Text(summary, style = MaterialTheme.typography.bodyMedium, maxLines = 3, overflow = TextOverflow.Ellipsis)
+            }
+        }
+    }
+}
+
 @Composable
 private fun PlayerChip(name: String, onEdit: () -> Unit) {
     val label = stringResource(R.string.home_playing_as_edit, name)
@@ -214,7 +263,7 @@ private fun PlayerChip(name: String, onEdit: () -> Unit) {
         },
     ) {
         Row(Modifier.padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(stringResource(R.string.home_playing_as, name), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(stringResource(R.string.home_playing_as, name), style = MaterialTheme.typography.labelLarge, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
             Icon(Icons.Rounded.Edit, contentDescription = null, modifier = Modifier.size(16.dp))
         }
     }

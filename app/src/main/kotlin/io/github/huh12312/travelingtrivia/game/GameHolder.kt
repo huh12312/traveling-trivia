@@ -9,11 +9,14 @@ import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
 import io.github.huh12312.travelingtrivia.core.select.QuestionSelector
 import io.github.huh12312.travelingtrivia.core.session.GameSession
+import io.github.huh12312.travelingtrivia.core.session.GameSummary
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.RoundResult
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.github.huh12312.travelingtrivia.core.session.Sessions
+import io.github.huh12312.travelingtrivia.data.FlagNote
+import io.github.huh12312.travelingtrivia.data.FlagReason
 import io.github.huh12312.travelingtrivia.data.PackRepository
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
@@ -55,9 +58,11 @@ sealed interface GameUi {
     data class Closed(val message: String?, val mode: PlayMode, val wasConnected: Boolean) : GameUi
 }
 
-/** One finished question, kept on this device for "Review answers" and for flagging. */
+/** One finished question, kept on this device for "Review answers", for flagging and for the end-of-game awards. */
 data class ReviewEntry(
     val index: Int,
+    /** Null only if the room did not say. */
+    val questionId: String?,
     val prompt: String,
     val kind: QuestionKind,
     val options: List<String>,
@@ -67,7 +72,12 @@ data class ReviewEntry(
     val yourAnswer: String?,
     val correctAnswer: String,
     val explanation: String,
+    /** Null when this player took no part (sitting out a tie-break). */
     val result: RoundResult?,
+    /** From 1 for a tie-break question; 0 for a regular one. */
+    val tieBreakNumber: Int = 0,
+    /** Everyone's result, by player id. */
+    val results: Map<String, RoundResult> = emptyMap(),
 )
 
 /** Where friends can reach the game this device is hosting. */
@@ -116,9 +126,6 @@ class GameHolder(
     private var collector: Job? = null
     private var starter: Job? = null
     private var wasConnected = false
-
-    /** Questions of the game in progress when this device chose them (host or solo). */
-    private var questions: List<GameQuestion> = emptyList()
 
     val inGame: Boolean get() = _ui.value !is GameUi.Idle
 
@@ -190,6 +197,19 @@ class GameHolder(
     fun updateConfig(config: GameConfig) {
         _config.value = if (mode == PlayMode.SOLO) config else config.forMultiplayer()
         advertise()
+        publishPlan()
+    }
+
+    /** Host, in the lobby: let everyone see the settings being lined up. Does nothing when they already do. */
+    private fun publishPlan() {
+        val room = (_ui.value as? GameUi.Active)?.room ?: return
+        if (room.solo || !room.isHost || room.phase != RoomPhase.LOBBY) return
+        val config = _config.value ?: return
+        val chosen = config.packIds.mapNotNull(packs::find)
+        if (chosen.isEmpty()) return
+        val available = availableQuestions(chosen, config.difficulties, progress.flagged)
+        val plan = GameSummary(config, chosen.map { it.name }, minOf(available, config.questionCount))
+        if (room.planned != plan) session?.planGame(plan)
     }
 
     fun refreshAddresses() {
@@ -228,7 +248,6 @@ class GameHolder(
             s.state.first { it is SessionState.Active && it.room.phase == RoomPhase.LOBBY || it is SessionState.Closed }
         }
         if (session !== s) return
-        questions = picked
         _review.value = emptyList()
         settings.setLastSetup(config)
         s.startGame(config, picked)
@@ -242,7 +261,11 @@ class GameHolder(
         val pool = QuestionProgress.pool(chosen, config.difficulties.ifEmpty { Difficulty.entries.toSet() })
         val plan = QuestionProgress.planSeen(pool, progress.seen, config.questionCount)
         val seenIds = plan.seenKeys.map { it.substringAfter('/') }.toSet()
-        val picked = withContext(Dispatchers.Default) { QuestionSelector.select(chosen, config, seenIds) }
+        val picked = withContext(Dispatchers.Default) {
+            // The extras come after the game's own questions, which is how startGame tells them apart.
+            val reserve = if (mode != PlayMode.SOLO && config.tieBreak) GameConfig.MAX_TIE_BREAKS else 0
+            QuestionSelector.select(chosen, config, seenIds, reserve = reserve)
+        }
         // The pool ran dry: start a fresh cycle so the next game is not all repeats of this one.
         progress.forgetSeen(plan.forget)
         return picked
@@ -295,7 +318,6 @@ class GameHolder(
         session = null
         wasConnected = false
         if (old != null && _ui.value !is GameUi.Closed) old.leave()
-        questions = emptyList()
         _hostInfo.value = null
         discovery.stopAdvertising()
     }
@@ -312,6 +334,7 @@ class GameHolder(
                 _ui.value = GameUi.Active(room, clock(), mode)
                 record(room)
                 advertise()
+                publishPlan()
             }
             is SessionState.Closed -> {
                 discovery.stopAdvertising()
@@ -321,15 +344,23 @@ class GameHolder(
         }
     }
 
-    /** Remembers each revealed question for the review screen and marks it as seen. */
+    /** Remembers each revealed question for the review screen and the awards, and marks it as seen. */
     private fun record(room: RoomSnapshot) {
         val round = room.round ?: return
+        val questionId = round.questionId.ifBlank { null }
+        // A different question under a number already in the log means a new game has begun.
+        val known = _review.value.firstOrNull { it.index == round.index }
+        if (known != null && (room.phase == RoomPhase.QUESTION || known.questionId != questionId || known.prompt != round.prompt)) {
+            _review.value = emptyList()
+        } else if (known != null) {
+            return
+        }
         val reveal = round.reveal ?: return
         if (room.phase != RoomPhase.REVEAL) return
-        val current = _review.value
-        if (current.any { it.index == round.index }) return
-        val entry = ReviewEntry(
+        val mine = room.you?.lastRound
+        _review.value += ReviewEntry(
             index = round.index,
+            questionId = questionId,
             prompt = round.prompt,
             kind = round.kind,
             options = round.options,
@@ -339,28 +370,23 @@ class GameHolder(
             yourAnswer = round.yourAnswer,
             correctAnswer = reveal.correctAnswer,
             explanation = reveal.explanation,
-            result = room.you?.lastRound,
+            result = mine,
+            tieBreakNumber = round.tieBreakNumber,
+            results = room.players.mapNotNull { p -> p.lastRound?.let { p.id to it } }.toMap(),
         )
-        // A new game restarts at question one: drop the previous game's entries.
-        _review.value = (if (round.index == 0) emptyList() else current) + entry
-        questionId(round.packId, round.index, round.prompt)?.let { progress.markSeen(round.packId, it) }
+        if (questionId != null) progress.markSeen(round.packId, questionId, mine?.correct)
     }
 
-    /** The pack question behind a round: known directly when this device picked the questions, else matched by prompt. */
-    private fun questionId(packId: String, index: Int, prompt: String): String? {
-        questions.getOrNull(index)?.takeIf { it.packId == packId && it.question.prompt == prompt }?.let { return it.question.id }
-        return packs.find(packId)?.pack?.questions?.firstOrNull { it.prompt == prompt }?.id
-    }
+    fun isFlagged(entry: ReviewEntry, flagged: Set<String>): Boolean =
+        QuestionProgress.isFlagged(flagged, entry.packId, entry.questionId, entry.prompt)
 
-    fun isFlagged(entry: ReviewEntry, flagged: Set<String>): Boolean {
-        val id = questionId(entry.packId, entry.index, entry.prompt)
-        return (id != null && QuestionProgress.key(entry.packId, id) in flagged) ||
-            QuestionProgress.promptKey(entry.packId, entry.prompt) in flagged
-    }
+    fun flag(entry: ReviewEntry, reason: FlagReason) = progress.flag(
+        entry.packId,
+        entry.questionId,
+        FlagNote(reason, entry.prompt, entry.packName, typed = entry.yourAnswer.takeIf { reason == FlagReason.MINE_COUNTS }),
+    )
 
-    fun setFlagged(entry: ReviewEntry, flagged: Boolean) {
-        progress.setFlagged(entry.packId, questionId(entry.packId, entry.index, entry.prompt), entry.prompt, flagged)
-    }
+    fun unflag(entry: ReviewEntry) = progress.unflag(entry.packId, entry.questionId, entry.prompt)
 
     private fun advertise() {
         val info = _hostInfo.value ?: return

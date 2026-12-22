@@ -38,6 +38,7 @@ import io.github.huh12312.travelingtrivia.net.LanDiscovery
 import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 
 /**
  * Games being hosted on this Wi-Fi, one tap to join. Searching runs only while this is on screen and
@@ -112,7 +113,7 @@ private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
         ) {
             Avatar(game.hostName, game.hostName, size = 44.dp)
             Column(Modifier.weight(1f)) {
-                Text(stringResource(R.string.nearby_host_game, game.hostName), style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(stringResource(R.string.nearby_host_game, game.hostName), style = MaterialTheme.typography.titleMedium, maxLines = nameLines(), overflow = TextOverflow.Ellipsis)
                 if (game.themes.isNotBlank()) {
                     Text(game.themes, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 }

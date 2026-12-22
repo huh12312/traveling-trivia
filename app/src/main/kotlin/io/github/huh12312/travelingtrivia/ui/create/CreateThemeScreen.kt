@@ -21,7 +21,6 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -40,7 +39,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -56,7 +54,6 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -76,6 +73,7 @@ import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
+import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
@@ -109,6 +107,7 @@ fun CreateThemeScreen(
     var notes by rememberSaveable { mutableStateOf("") }
     var perDifficulty by rememberSaveable { mutableIntStateOf(10) }
     var webResearch by rememberSaveable { mutableStateOf(true) }
+    var verify by rememberSaveable { mutableStateOf(true) }
     var confirm by rememberSaveable { mutableStateOf(false) }
     var needKey by rememberSaveable { mutableStateOf(false) }
     var confirmCancel by rememberSaveable { mutableStateOf(false) }
@@ -126,6 +125,7 @@ fun CreateThemeScreen(
         perDifficulty = perDifficulty,
         existing = existing?.pack,
         webResearch = webResearch,
+        verify = verify,
     )
 
     TriviaScaffold(
@@ -183,6 +183,8 @@ fun CreateThemeScreen(
                         onPerDifficulty = { perDifficulty = it },
                         webResearch = webResearch,
                         onWebResearch = { webResearch = it },
+                        verify = verify,
+                        onVerify = { verify = it },
                         providerLine = settings?.let { s ->
                             stringResource(R.string.create_provider_line, s.provider.displayName, s.modelFor(s.provider).ifBlank { LlmDefaults.defaultModel(s.provider) })
                         }.orEmpty(),
@@ -208,6 +210,7 @@ fun CreateThemeScreen(
                         notes = state.request.notes
                         perDifficulty = state.request.perDifficulty
                         webResearch = state.request.webResearch
+                        verify = state.request.verify
                         container.generation.discard()
                     }, modifier = Modifier.fillMaxWidth(), kind = ButtonKind.TONAL)
                     TriviaButton(stringResource(R.string.create_open_ai_settings), onClick = onOpenAiSettings, modifier = Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED)
@@ -228,7 +231,7 @@ fun CreateThemeScreen(
                         R.string.create_confirm_body,
                         s?.provider?.displayName.orEmpty(),
                         perDifficulty * Difficulty.entries.size,
-                    ),
+                    ) + if (verify) " " + stringResource(R.string.create_confirm_verify) else "",
                 )
             },
             confirmButton = {
@@ -297,6 +300,8 @@ private fun RequestForm(
     onPerDifficulty: (Int) -> Unit,
     webResearch: Boolean,
     onWebResearch: (Boolean) -> Unit,
+    verify: Boolean,
+    onVerify: (Boolean) -> Unit,
     providerLine: String,
     onOpenAiSettings: () -> Unit,
 ) {
@@ -358,17 +363,8 @@ private fun RequestForm(
                 }
             }
             Spacer(Modifier.height(8.dp))
-            Row(
-                Modifier.fillMaxWidth().heightIn(min = 56.dp).toggleable(value = webResearch, role = Role.Switch, onValueChange = onWebResearch),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Column(Modifier.weight(1f)) {
-                    Text(stringResource(R.string.create_web_research), style = MaterialTheme.typography.titleMedium)
-                    Text(stringResource(R.string.create_web_research_hint), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
-                Switch(checked = webResearch, onCheckedChange = null)
-            }
+            SwitchRow(stringResource(R.string.create_web_research), stringResource(R.string.create_web_research_hint), webResearch, onWebResearch)
+            SwitchRow(stringResource(R.string.create_verify), stringResource(R.string.create_verify_hint), verify, onVerify)
         }
         TriviaCard(Modifier.fillMaxWidth()) {
             Row(verticalAlignment = Alignment.CenterVertically) {

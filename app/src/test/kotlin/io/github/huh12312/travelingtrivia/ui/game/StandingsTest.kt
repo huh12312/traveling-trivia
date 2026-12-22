@@ -36,4 +36,10 @@ class StandingsTest {
         val ranked = Standings.ranked(listOf(player("ann", 200, 0), player("bob", 200, 0), player("cy", 100, 0))) { it.score }
         assertEquals(listOf("ann" to 1, "bob" to 1, "cy" to 3), ranked.map { it.first.id to it.second })
     }
+
+    @Test
+    fun `nobody drops a place on the first question`() {
+        val rows = Standings.rows(room(player("ann", 0, 0), player("bob", 150, 150)))
+        assertEquals(listOf(0, 0), rows.map { it.rankChange })
+    }
 }

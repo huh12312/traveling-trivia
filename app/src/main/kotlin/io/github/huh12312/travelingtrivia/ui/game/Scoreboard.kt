@@ -45,6 +45,7 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.session.PlayerState
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.delay
@@ -79,12 +80,14 @@ object Standings {
 
     /** Rows in the new order, with each player's movement since before this round. */
     fun rows(room: RoomSnapshot): List<ScoreRow> {
+        // Before anyone has scored there are no places to lose, so nobody starts the game with a red arrow.
+        val fresh = room.players.all { before(it) == 0 }
         val oldRanks = ranked(room.players, ::before).associate { it.first.id to it.second }
         return ranked(room.players) { it.score }.map { (p, rank) ->
             ScoreRow(
                 player = p,
                 rank = rank,
-                rankChange = (oldRanks[p.id] ?: rank) - rank,
+                rankChange = if (fresh) 0 else (oldRanks[p.id] ?: rank) - rank,
                 delta = p.lastRound?.points ?: 0,
                 isYou = p.id == room.youId,
                 isHost = p.id == room.hostId,
@@ -180,12 +183,12 @@ fun ScoreboardRow(row: ScoreRow, stage: Int, tall: Boolean, modifier: Modifier =
         Avatar(p.name, p.id, size = if (tall) 40.dp else 34.dp, dimmed = !p.connected)
         Column(Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Text(name, style = TriviaType.scoreRow, color = onTint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+                Text(name, style = TriviaType.scoreRow, color = onTint, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
                 if (!p.connected) {
                     Icon(Icons.Rounded.WifiOff, contentDescription = null, tint = onTint, modifier = Modifier.size(16.dp))
                 }
             }
-            if (p.streak >= 3) {
+            if (p.streak >= STREAK_FROM) {
                 Text(stringResource(R.string.streak_in_a_row, p.streak), style = MaterialTheme.typography.bodySmall, color = onTint)
             }
         }

@@ -11,14 +11,20 @@ import io.github.huh12312.travelingtrivia.data.PackRepository
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.game.GameHolder
+import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.GenerationHolder
 import io.github.huh12312.travelingtrivia.llm.LlmClient
 import io.github.huh12312.travelingtrivia.llm.QuestionGenerators
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
+import io.github.huh12312.travelingtrivia.ui.game.SoundEffects
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import java.io.File
 import java.util.concurrent.Executors
@@ -52,6 +58,7 @@ class AppContainer(private val app: Application) {
     /** Lazy: touching the Android Keystore is not free, and most launches never need it. */
     val apiKeys: ApiKeyStore by lazy { ApiKeyStore.create(app) }
 
+    val sounds = SoundEffects(app)
     val discovery = LanDiscovery(app)
     val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime)
 
@@ -67,6 +74,17 @@ class AppContainer(private val app: Application) {
 
     init {
         scope.launch { packs.reload() }
+        scope.launch {
+            // collectLatest: starting another game right away cancels the release instead of racing it.
+            game.ui.map { it is GameUi.Idle }.distinctUntilChanged().collectLatest { idle ->
+                if (idle) {
+                    delay(SOUND_TAIL_MS)
+                    sounds.release()
+                } else {
+                    sounds.load()
+                }
+            }
+        }
     }
 
     /**
@@ -97,5 +115,6 @@ class AppContainer(private val app: Application) {
 
     private companion object {
         const val BUNDLED_DIR = "packs"
+        const val SOUND_TAIL_MS = 2_000L
     }
 }

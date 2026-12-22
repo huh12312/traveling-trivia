@@ -1,11 +1,13 @@
 package io.github.huh12312.travelingtrivia.ui.settings
 
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -22,13 +24,14 @@ import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
-import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.foundation.text.input.TextObfuscationMode
 import androidx.compose.foundation.text.input.clearText
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.automirrored.rounded.HelpOutline
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Cancel
 import androidx.compose.material.icons.rounded.Casino
@@ -48,7 +51,6 @@ import androidx.compose.material3.OutlinedSecureTextField
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -62,6 +64,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
@@ -83,6 +86,7 @@ import io.github.huh12312.travelingtrivia.llm.LlmDefaults
 import io.github.huh12312.travelingtrivia.llm.LlmProvider
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
+import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
@@ -97,6 +101,7 @@ enum class SettingsSection(val title: Int, val icon: ImageVector) {
     PLAYER(R.string.settings_player, Icons.Rounded.Person),
     PLAY(R.string.settings_play, Icons.Rounded.SportsEsports),
     AI(R.string.settings_ai, Icons.Rounded.AutoAwesome),
+    HELP(R.string.settings_help, Icons.AutoMirrored.Rounded.HelpOutline),
     ABOUT(R.string.settings_about, Icons.Rounded.Info),
 }
 
@@ -105,7 +110,14 @@ private val TimerChoices = listOf(0, 10, 15, 20, 30, 45, 60)
 /** A list on phones; list and detail side by side on expanded screens. */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
-fun SettingsScreen(container: AppContainer, initialSection: SettingsSection?, onBack: () -> Unit) {
+fun SettingsScreen(
+    container: AppContainer,
+    initialSection: SettingsSection?,
+    onBack: () -> Unit,
+    onHowToPlay: () -> Unit,
+    onFlagged: () -> Unit,
+) {
+    val progress by container.progress.state.collectAsStateWithLifecycle()
     val settings by container.settings.settings.collectAsStateWithLifecycle()
     val ai: AiSettingsViewModel = viewModel()
     val layout = Trivia.layout
@@ -122,6 +134,7 @@ fun SettingsScreen(container: AppContainer, initialSection: SettingsSection?, on
                 SettingsSection.PLAYER -> PlayerSection(container, current)
                 SettingsSection.PLAY -> PlaySection(container, current)
                 SettingsSection.AI -> AiSection(ai, current)
+                SettingsSection.HELP -> HelpSection(progress.flagged.size, onHowToPlay, onFlagged)
                 SettingsSection.ABOUT -> AboutSection()
             }
         }
@@ -242,9 +255,21 @@ private fun PlaySection(container: AppContainer, settings: AppSettings) {
 }
 
 @Composable
-private fun SwitchRow(title: String, hint: String, checked: Boolean, onChange: (Boolean) -> Unit) {
+private fun HelpSection(flaggedCount: Int, onHowToPlay: () -> Unit, onFlagged: () -> Unit) {
+    TriviaCard(Modifier.fillMaxWidth(), padding = PaddingValues(vertical = 8.dp)) {
+        LinkRow(stringResource(R.string.how_title), stringResource(R.string.settings_how_hint), onHowToPlay)
+        LinkRow(
+            stringResource(R.string.flagged_title),
+            if (flaggedCount == 0) stringResource(R.string.flagged_none) else pluralStringResource(R.plurals.questions, flaggedCount, flaggedCount),
+            onFlagged,
+        )
+    }
+}
+
+@Composable
+private fun LinkRow(title: String, hint: String, onClick: () -> Unit) {
     Row(
-        Modifier.fillMaxWidth().heightIn(min = 56.dp).toggleable(value = checked, role = Role.Switch, onValueChange = onChange).padding(vertical = 6.dp),
+        Modifier.fillMaxWidth().heightIn(min = 64.dp).clickable(role = Role.Button, onClick = onClick).padding(horizontal = 20.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
@@ -252,7 +277,7 @@ private fun SwitchRow(title: String, hint: String, checked: Boolean, onChange: (
             Text(title, style = MaterialTheme.typography.titleMedium)
             Text(hint, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        Switch(checked = checked, onCheckedChange = null)
+        Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
 
@@ -265,6 +290,7 @@ private fun AiSection(vm: AiSettingsViewModel, settings: AppSettings) {
     val draftKey = remember(provider) { TextFieldState() }
     var showKey by rememberSaveable(provider) { mutableStateOf(false) }
     var replacing by rememberSaveable(provider) { mutableStateOf(false) }
+    var confirmRemove by rememberSaveable(provider) { mutableStateOf(false) }
     var model by rememberSaveable(provider) { mutableStateOf(settings.modelFor(provider)) }
 
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -302,7 +328,7 @@ private fun AiSection(vm: AiSettingsViewModel, settings: AppSettings) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         TriviaButton(stringResource(R.string.settings_ai_test), onClick = { vm.testKey(provider) }, kind = ButtonKind.TONAL, minHeight = 48.dp, enabled = state.test != KeyTest.Testing)
                         TextButton(onClick = { replacing = true }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.settings_ai_replace)) }
-                        TextButton(onClick = { vm.removeKey(provider) }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.remove)) }
+                        TextButton(onClick = { confirmRemove = true }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.remove)) }
                     }
                     KeyTestResult(state.test)
                 }
@@ -372,6 +398,21 @@ private fun AiSection(vm: AiSettingsViewModel, settings: AppSettings) {
                 enabled = masked?.containsKey(provider) == true,
             )
         }
+    }
+
+    if (confirmRemove) {
+        AlertDialog(
+            onDismissRequest = { confirmRemove = false },
+            title = { Text(stringResource(R.string.settings_ai_remove_title, provider.displayName)) },
+            text = { Text(stringResource(R.string.settings_ai_remove_body)) },
+            confirmButton = {
+                TextButton(onClick = {
+                    confirmRemove = false
+                    vm.removeKey(provider)
+                }) { Text(stringResource(R.string.remove)) }
+            },
+            dismissButton = { TextButton(onClick = { confirmRemove = false }) { Text(stringResource(R.string.cancel)) } },
+        )
     }
 
     if (state.models != ModelList.Hidden) {

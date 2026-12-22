@@ -14,6 +14,8 @@ import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.ui.create.CreateThemeScreen
 import io.github.huh12312.travelingtrivia.ui.game.GameRoute
 import io.github.huh12312.travelingtrivia.ui.game.ReviewScreen
+import io.github.huh12312.travelingtrivia.ui.help.FlaggedScreen
+import io.github.huh12312.travelingtrivia.ui.help.HowToPlayScreen
 import io.github.huh12312.travelingtrivia.ui.home.HomeScreen
 import io.github.huh12312.travelingtrivia.ui.multiplayer.JoinScreen
 import io.github.huh12312.travelingtrivia.ui.settings.SettingsScreen
@@ -28,7 +30,9 @@ private object Routes {
     const val HOME = "home"
     const val GAME = "game"
     const val JOIN = "join"
-    const val REVIEW = "review"
+    const val REVIEW = "review?index={index}"
+    const val HOW_TO_PLAY = "how-to-play"
+    const val FLAGGED = "flagged"
     const val THEMES = "themes/{purpose}"
     const val SETUP = "setup/{purpose}"
     const val SETTINGS = "settings?section={section}"
@@ -38,6 +42,7 @@ private object Routes {
     fun themes(purpose: String) = "themes/$purpose"
     fun setup(purpose: String) = "setup/$purpose"
     fun settings(section: SettingsSection? = null) = if (section == null) "settings" else "settings?section=${section.name}"
+    fun review(index: Int?) = if (index == null) "review" else "review?index=$index"
     fun create(packId: String?) = if (packId == null) "create" else "create?packId=$packId"
 }
 
@@ -67,6 +72,10 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
         composable(Routes.HOME) {
             HomeScreen(
                 container = container,
+                onQuickPlay = { config ->
+                    container.game.startSolo(config)
+                    openGame()
+                },
                 onSolo = {
                     container.beginSetup(multiplayer = false)
                     navController.navigate(Routes.themes(SOLO))
@@ -157,7 +166,7 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
                     // Only leave if the game screen is still the one on top (a "new game" may have navigated already).
                     if (navController.currentDestination?.route == Routes.GAME) navController.popBackStack()
                 },
-                onReview = { navController.navigate(Routes.REVIEW) },
+                onReview = { index -> navController.navigate(Routes.review(index)) },
                 onEditSettings = {
                     container.game.config.value?.let { container.setupDraft.value = it }
                     navController.navigate(Routes.setup(EDIT))
@@ -169,8 +178,11 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
             )
         }
 
-        composable(Routes.REVIEW) {
-            ReviewScreen(container, onBack = { navController.popBackStack() })
+        composable(
+            Routes.REVIEW,
+            arguments = listOf(navArgument("index") { type = NavType.StringType; nullable = true; defaultValue = null }),
+        ) { entry ->
+            ReviewScreen(container, startAt = entry.arguments?.getString("index")?.toIntOrNull(), onBack = { navController.popBackStack() })
         }
 
         composable(
@@ -178,8 +190,18 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
             arguments = listOf(navArgument("section") { type = NavType.StringType; nullable = true; defaultValue = null }),
         ) { entry ->
             val section = entry.arguments?.getString("section")?.let { name -> SettingsSection.entries.firstOrNull { it.name == name } }
-            SettingsScreen(container, initialSection = section, onBack = { navController.popBackStack() })
+            SettingsScreen(
+                container,
+                initialSection = section,
+                onBack = { navController.popBackStack() },
+                onHowToPlay = { navController.navigate(Routes.HOW_TO_PLAY) },
+                onFlagged = { navController.navigate(Routes.FLAGGED) },
+            )
         }
+
+        composable(Routes.HOW_TO_PLAY) { HowToPlayScreen(onBack = { navController.popBackStack() }) }
+
+        composable(Routes.FLAGGED) { FlaggedScreen(container, onBack = { navController.popBackStack() }) }
 
         composable(
             Routes.CREATE,

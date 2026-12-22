@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ListAlt
@@ -37,12 +38,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -53,13 +56,17 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.session.PlayerState
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import io.github.huh12312.travelingtrivia.game.Awards
+import io.github.huh12312.travelingtrivia.game.ReviewEntry
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.delay
@@ -71,10 +78,13 @@ import kotlinx.coroutines.delay
 @Composable
 fun ResultsScreen(
     room: RoomSnapshot,
-    hasReview: Boolean,
+    /** This device's record of the game, for the awards and the question strip. */
+    log: List<ReviewEntry>,
+    /** The result is on screen: called once, with whether this player came out on top. */
+    onFinale: (won: Boolean) -> Unit,
     onPlayAgain: () -> Unit,
     onNewGame: () -> Unit,
-    onReview: () -> Unit,
+    onReview: (index: Int?) -> Unit,
     onLeave: () -> Unit,
 ) {
     val layout = Trivia.layout
@@ -96,6 +106,9 @@ fun ResultsScreen(
             delay(800)
             podiumStep = 3
         }
+        val you = room.you
+        val won = if (room.solo) (you?.correctCount ?: 0) * 2 >= total else ranked.any { it.first.id == you?.id && it.second == 1 && it.first.score > 0 }
+        onFinale(won)
     }
 
     val headline: @Composable () -> Unit = {
@@ -114,6 +127,12 @@ fun ResultsScreen(
                         Text(
                             title,
                             style = if (layout.short) MaterialTheme.typography.headlineMedium else TriviaType.winner,
+                            // A long name at a large font size shrinks to fit rather than losing its end.
+                            autoSize = TextAutoSize.StepBased(
+                                minFontSize = 14.sp,
+                                maxFontSize = if (layout.short) MaterialTheme.typography.headlineMedium.fontSize else TriviaType.winner.fontSize,
+                                stepSize = 1.sp,
+                            ),
                             textAlign = TextAlign.Center,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
@@ -123,6 +142,13 @@ fun ResultsScreen(
                 }
                 Podium(ranked, podiumStep, compact = layout.short)
             }
+        }
+    }
+    val extras: @Composable () -> Unit = {
+        if (room.solo) {
+            QuestionStrip(log, onOpen = { onReview(it) })
+        } else {
+            AwardsList(remember(room.players, log, total) { Awards.of(room.players, log, total) }, room.youId)
         }
     }
     val list: @Composable () -> Unit = {
@@ -153,8 +179,8 @@ fun ResultsScreen(
                     modifier = Modifier.fillMaxWidth(),
                 )
             }
-            if (hasReview) {
-                TriviaButton(stringResource(R.string.review_answers), onReview, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.AutoMirrored.Rounded.ListAlt)
+            if (log.isNotEmpty()) {
+                TriviaButton(stringResource(R.string.review_answers), { onReview(null) }, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.AutoMirrored.Rounded.ListAlt)
             }
             TriviaButton(
                 stringResource(if (room.solo) R.string.done else if (room.isHost) R.string.end_game else R.string.leave_game),
@@ -171,9 +197,10 @@ fun ResultsScreen(
             Row(Modifier.widthIn(max = 1100.dp).fillMaxSize().padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(32.dp)) {
                 Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(20.dp)) {
                     headline()
-                    if (room.solo) actions()
+                    if (room.solo) actions() else extras()
                 }
                 Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                    if (room.solo) extras()
                     list()
                     if (!room.solo) actions()
                 }
@@ -184,6 +211,7 @@ fun ResultsScreen(
                 verticalArrangement = Arrangement.spacedBy(24.dp),
             ) {
                 headline()
+                extras()
                 list()
                 actions()
             }
@@ -223,25 +251,32 @@ private fun Stat(label: String, value: String) {
 /** Second on the left, first in the middle, third on the right; absent places take no room, so two players stay centred. */
 @Composable
 private fun Podium(ranked: List<Pair<PlayerState, Int>>, step: Int, compact: Boolean) {
-    val first = ranked.getOrNull(0)?.first
-    val second = ranked.getOrNull(1)?.first
-    val third = ranked.getOrNull(2)?.first
+    val (first, second, third) = List(3) { ranked.getOrNull(it) }
     val scale = if (compact) 0.6f else 1f
     Row(
-        Modifier.fillMaxWidth().height((if (compact) 150 else 232).dp),
+        // The bars are fixed, the names and scores above them grow with the font.
+        Modifier.fillMaxWidth().height((if (compact) 150 else 232).dp + 76.dp * (LocalDensity.current.fontScale - 1f).coerceAtLeast(0f)),
         horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
         verticalAlignment = Alignment.Bottom,
     ) {
-        if (second != null) PodiumStep(second, place = 2, height = 84.dp * scale, visible = step >= 2, color = MaterialTheme.colorScheme.primaryContainer, onColor = MaterialTheme.colorScheme.onPrimaryContainer, modifier = Modifier.weight(1f))
-        PodiumStep(first, place = 1, height = 116.dp * scale, visible = step >= 3, color = MaterialTheme.colorScheme.secondary, onColor = MaterialTheme.colorScheme.onSecondary, modifier = Modifier.weight(1f))
-        if (third != null) PodiumStep(third, place = 3, height = 60.dp * scale, visible = step >= 1, color = MaterialTheme.colorScheme.surfaceVariant, onColor = MaterialTheme.colorScheme.onSurface, modifier = Modifier.weight(1f))
+        if (second != null) PodiumStep(second, scale, visible = step >= 2, modifier = Modifier.weight(1f))
+        PodiumStep(first, scale, visible = step >= 3, modifier = Modifier.weight(1f))
+        if (third != null) PodiumStep(third, scale, visible = step >= 1, modifier = Modifier.weight(1f))
     }
 }
 
+/** Height, colour and number all follow the shared rank, so players level on points stand level here too. */
 @Composable
-private fun PodiumStep(player: PlayerState?, place: Int, height: Dp, visible: Boolean, color: Color, onColor: Color, modifier: Modifier = Modifier) {
+private fun PodiumStep(entry: Pair<PlayerState, Int>?, scale: Float, visible: Boolean, modifier: Modifier = Modifier) {
+    val scheme = MaterialTheme.colorScheme
     Box(modifier.widthIn(max = 150.dp).fillMaxHeight(), contentAlignment = Alignment.BottomCenter) {
-        if (player == null) return@Box
+        val (player, place) = entry ?: return@Box
+        val height = when (place) { 1 -> 116.dp; 2 -> 84.dp; else -> 60.dp } * scale
+        val (color, onColor) = when (place) {
+            1 -> scheme.secondary to scheme.onSecondary
+            2 -> scheme.primaryContainer to scheme.onPrimaryContainer
+            else -> scheme.surfaceVariant to scheme.onSurface
+        }
         val spoken = pluralStringResource(R.plurals.podium_spoken, player.score, place, player.name, player.score)
         AnimatedVisibility(
             visible = visible,
@@ -252,7 +287,7 @@ private fun PodiumStep(player: PlayerState?, place: Int, height: Dp, visible: Bo
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Avatar(player.name, player.id, size = if (place == 1) 52.dp else 42.dp)
-                Text(player.name, style = TriviaType.scoreRow, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
+                Text(player.name, style = TriviaType.scoreRow, textAlign = TextAlign.Center, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
                 Text(player.score.toString(), style = TriviaType.scoreNumber, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(4.dp))
                 Box(

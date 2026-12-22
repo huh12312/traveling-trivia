@@ -68,6 +68,7 @@ import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.setup.ConfigSummary
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
@@ -153,14 +154,16 @@ fun LobbyScreen(
                     ConfigSummary(config, themeNames, multiplayer = true, actualQuestions = actualQuestions)
                 }
                 !room.isHost -> TriviaCard(Modifier.fillMaxWidth()) {
-                    val game = room.game
-                    if (game != null) {
-                        Text(stringResource(R.string.lobby_last_settings), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
-                        Spacer(Modifier.height(12.dp))
-                        ConfigSummary(game.config, game.packNames, multiplayer = true, actualQuestions = game.totalQuestions)
+                    val planned = room.planned
+                    Text(
+                        stringResource(if (planned != null) R.string.lobby_planned else R.string.lobby_settings),
+                        style = MaterialTheme.typography.titleMedium,
+                        modifier = Modifier.semantics { heading() },
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    if (planned != null) {
+                        ConfigSummary(planned.config, planned.packNames, multiplayer = false, actualQuestions = planned.totalQuestions)
                     } else {
-                        Text(stringResource(R.string.lobby_settings), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
-                        Spacer(Modifier.height(8.dp))
                         Text(
                             stringResource(R.string.lobby_host_chooses, hostName),
                             style = MaterialTheme.typography.bodyLarge,
@@ -358,7 +361,7 @@ private fun PlayerChip(p: PlayerState, room: RoomSnapshot) {
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Avatar(p.name, p.id, size = 32.dp, dimmed = !p.connected)
-            Text(p.name, style = TriviaType.scoreRow, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 180.dp))
+            Text(p.name, style = TriviaType.scoreRow, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 180.dp))
             if (p.id == room.hostId) Icon(Icons.Rounded.Star, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
         }
     }

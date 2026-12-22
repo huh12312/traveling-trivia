@@ -1,6 +1,10 @@
 package io.github.huh12312.travelingtrivia.ui.components
 
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -29,12 +33,15 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.CloudOff
+import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -46,19 +53,26 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -247,7 +261,7 @@ fun ThemeGlyph(palette: ThemePalette, size: Dp, modifier: Modifier = Modifier) {
     }
 }
 
-/** A player's avatar: their initial on a colour derived from their id, so it is the same on every device. */
+/** A player's avatar: their initial on their own colour, the same on every device ([PlayerLooks] while in a room). */
 @Composable
 fun Avatar(
     name: String,
@@ -257,23 +271,28 @@ fun Avatar(
     dimmed: Boolean = false,
     badge: (@Composable BoxScope.() -> Unit)? = null,
 ) {
-    val color = remember(seed) { Color(0xFF000000 or PaletteMath.paletteFor(PaletteMath.baseHue(seed)).primary.toLong()) }
+    val room = LocalPlayerLooks.current[seed]
+    val look = remember(seed, name, room) {
+        room ?: PlayerLook(PaletteMath.paletteFor(PaletteMath.baseHue(seed)).primary, PlayerLooks.letters(name, 1))
+    }
     Box(modifier.size(size).clearAndSetSemantics { }) {
         Box(
             Modifier
                 .fillMaxSize()
                 .graphicsLayer { alpha = if (dimmed) 0.45f else 1f }
                 .clip(CircleShape)
-                .background(color),
+                .background(Color(0xFF000000 or look.rgb.toLong())),
             contentAlignment = Alignment.Center,
         ) {
             Text(
-                name.trim().firstOrNull()?.uppercase() ?: "?",
+                look.letters,
                 color = Color.White,
                 fontFamily = Fredoka,
                 fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
                 // The circle is a fixed size, so the letter must not grow with the system font scale.
-                fontSize = with(LocalDensity.current) { (size * 0.46f).toSp() },
+                fontSize = with(LocalDensity.current) { (size * if (look.letters.length > 1) 0.4f else 0.46f).toSp() },
+                lineHeight = with(LocalDensity.current) { (size * 0.6f).toSp() },
+                softWrap = false,
             )
         }
         badge?.invoke(this)
@@ -344,5 +363,68 @@ fun BottomActionBar(modifier: Modifier = Modifier, content: @Composable ColumnSc
             horizontalAlignment = Alignment.CenterHorizontally,
             content = content,
         )
+    }
+}
+
+/** A slow breathing fade for placeholders; still when the player has animations turned off. */
+@Composable
+fun Modifier.skeletonPulse(): Modifier {
+    if (Trivia.reducedMotion) return this
+    val alpha = rememberInfiniteTransition(label = "skeleton")
+        .animateFloat(1f, 0.55f, infiniteRepeatable(tween(700), RepeatMode.Reverse), label = "alpha")
+    return graphicsLayer { this.alpha = alpha.value }
+}
+
+/** A plain placeholder block standing in for content that is on its way. Give it a size. */
+@Composable
+fun SkeletonBlock(modifier: Modifier = Modifier, shape: Shape = MaterialTheme.shapes.medium) {
+    Box(modifier.skeletonPulse().clip(shape).background(MaterialTheme.colorScheme.surfaceVariant).clearAndSetSemantics { })
+}
+
+/** A one-time tip. It never blocks anything; the cross puts it away early. */
+@Composable
+fun HintCard(text: String, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.small,
+        color = MaterialTheme.colorScheme.secondaryContainer,
+        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+    ) {
+        Row(Modifier.padding(start = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Icon(Icons.Rounded.Lightbulb, contentDescription = null, modifier = Modifier.size(20.dp))
+            Text(text, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f).padding(vertical = 10.dp))
+            IconButton(onClick = onDismiss) {
+                Icon(Icons.Rounded.Close, contentDescription = stringResource(R.string.hint_dismiss), modifier = Modifier.size(20.dp))
+            }
+        }
+    }
+}
+
+/** Shows [text] once per install: the first time it is on screen counts, whether or not it is dismissed. */
+@Composable
+fun OneTimeHint(text: String, alreadySeen: Boolean, onSeen: () -> Unit, modifier: Modifier = Modifier) {
+    var visible by rememberSaveable { mutableStateOf(!alreadySeen) }
+    if (!visible) return
+    LaunchedEffect(Unit) { onSeen() }
+    HintCard(text, onDismiss = { visible = false }, modifier = modifier)
+}
+
+/** Lines to allow a name: two once the system font is large enough that one line would lose most of it. */
+@Composable
+fun nameLines(): Int = if (LocalDensity.current.fontScale > 1.3f) 2 else 1
+
+/** A whole-row switch with a line saying what it does. */
+@Composable
+fun SwitchRow(title: String, hint: String, checked: Boolean, onChange: (Boolean) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().heightIn(min = 56.dp).toggleable(value = checked, role = Role.Switch, onValueChange = onChange).padding(vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.titleMedium)
+            Text(hint, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        Switch(checked = checked, onCheckedChange = null)
     }
 }

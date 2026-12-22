@@ -13,6 +13,23 @@ import kotlinx.serialization.json.Json
 import java.io.File
 import java.util.concurrent.Executor
 
+/** Why a player flagged a question. Stored by name, so do not rename. */
+enum class FlagReason { WRONG_ANSWER, SEVERAL_RIGHT, UNCLEAR, OUT_OF_DATE, MINE_COUNTS }
+
+/** What was recorded with a flag. */
+@Serializable
+data class FlagNote(
+    val reason: FlagReason,
+    val prompt: String,
+    val packName: String = "",
+    /** What the player typed, when they feel it should have counted. */
+    val typed: String? = null,
+)
+
+/** How often a question has come up on this device, and how often it was answered right. */
+@Serializable
+data class QuestionStats(val seen: Int = 0, val correct: Int = 0)
+
 /**
  * Per-device memory of questions: which ones the player flagged (never asked again here) and which
  * ones they have already seen (so new games prefer fresh ones).
@@ -26,9 +43,14 @@ class QuestionProgress(
     private val writer: Executor,
 ) {
     @Serializable
-    private data class Stored(val flagged: Set<String> = emptySet(), val seen: Set<String> = emptySet())
-
-    data class State(val flagged: Set<String> = emptySet(), val seen: Set<String> = emptySet())
+    data class State(
+        val flagged: Set<String> = emptySet(),
+        val seen: Set<String> = emptySet(),
+        /** Why each question was flagged, by the same key. Flags from before reasons were asked for have none. */
+        val notes: Map<String, FlagNote> = emptyMap(),
+        /** Kept for good, unlike [seen], which is wiped whenever a selection has been played through. */
+        val stats: Map<String, QuestionStats> = emptyMap(),
+    )
 
     private val json = Json { ignoreUnknownKeys = true }
     private val _state = MutableStateFlow(load())
@@ -39,8 +61,7 @@ class QuestionProgress(
 
     private fun load(): State = runCatching {
         if (!file.isFile) return State()
-        val stored = json.decodeFromString(Stored.serializer(), file.readText())
-        State(stored.flagged, stored.seen)
+        json.decodeFromString(State.serializer(), file.readText())
     }.getOrDefault(State())
 
     private fun change(transform: (State) -> State) {
@@ -50,7 +71,7 @@ class QuestionProgress(
             runCatching {
                 file.parentFile?.mkdirs()
                 val tmp = File(file.parentFile, file.name + ".tmp")
-                tmp.writeText(json.encodeToString(Stored.serializer(), Stored(snapshot.flagged, snapshot.seen)))
+                tmp.writeText(json.encodeToString(State.serializer(), snapshot))
                 if (!tmp.renameTo(file)) {
                     file.delete()
                     tmp.renameTo(file)
@@ -59,22 +80,27 @@ class QuestionProgress(
         }
     }
 
-    fun isFlagged(packId: String, questionId: String?, prompt: String): Boolean {
-        val set = flagged
-        return (questionId != null && key(packId, questionId) in set) || promptKey(packId, prompt) in set
+    fun isFlagged(packId: String, questionId: String?, prompt: String): Boolean = isFlagged(flagged, packId, questionId, prompt)
+
+    /** Flags a question, or changes the reason. [questionId] may be null when this device does not know it. */
+    fun flag(packId: String, questionId: String?, note: FlagNote) = change { s ->
+        val key = questionId?.let { key(packId, it) } ?: promptKey(packId, note.prompt)
+        s.copy(flagged = s.flagged + key, notes = s.notes + (key to note))
     }
 
-    /** Flags (or un-flags) a question. [questionId] may be null when this device does not have the pack. */
-    fun setFlagged(packId: String, questionId: String?, prompt: String, flagged: Boolean) = change { s ->
-        val keys = setOfNotNull(questionId?.let { key(packId, it) }, promptKey(packId, prompt))
-        if (flagged) {
-            s.copy(flagged = s.flagged + (questionId?.let { key(packId, it) } ?: promptKey(packId, prompt)))
-        } else {
-            s.copy(flagged = s.flagged - keys)
-        }
-    }
+    fun unflag(packId: String, questionId: String?, prompt: String) =
+        unflag(setOfNotNull(questionId?.let { key(packId, it) }, promptKey(packId, prompt)))
 
-    fun markSeen(packId: String, questionId: String) = change { it.copy(seen = it.seen + key(packId, questionId)) }
+    fun unflag(keys: Set<String>) = change { it.copy(flagged = it.flagged - keys, notes = it.notes - keys) }
+
+    /** @param correct whether it was answered right, or null when the player only watched (which is not counted) */
+    fun markSeen(packId: String, questionId: String, correct: Boolean? = null) = change { s ->
+        val key = key(packId, questionId)
+        val seen = s.copy(seen = s.seen + key)
+        if (correct == null) return@change seen
+        val old = s.stats[key] ?: QuestionStats()
+        seen.copy(stats = s.stats + (key to QuestionStats(old.seen + 1, old.correct + if (correct) 1 else 0)))
+    }
 
     fun forgetSeen(keys: Set<String>) {
         if (keys.isEmpty()) return
@@ -87,18 +113,24 @@ class QuestionProgress(
         s.copy(
             flagged = s.flagged.filterNot { it.startsWith(prefix) }.toSet(),
             seen = s.seen.filterNot { it.startsWith(prefix) }.toSet(),
+            notes = s.notes.filterKeys { !it.startsWith(prefix) },
+            stats = s.stats.filterKeys { !it.startsWith(prefix) },
         )
     }
 
     fun flaggedCount(packId: String): Int = flagged.count { it.startsWith("$packId/") }
 
     fun clearFlags(packId: String) = change { s ->
-        s.copy(flagged = s.flagged.filterNot { it.startsWith("$packId/") }.toSet())
+        val prefix = "$packId/"
+        s.copy(flagged = s.flagged.filterNot { it.startsWith(prefix) }.toSet(), notes = s.notes.filterKeys { !it.startsWith(prefix) })
     }
 
     companion object {
         fun key(packId: String, questionId: String): String = "$packId/$questionId"
         fun promptKey(packId: String, prompt: String): String = "$packId/~${PackValidator.normalize(prompt)}"
+
+        fun isFlagged(flagged: Set<String>, packId: String, questionId: String?, prompt: String): Boolean =
+            (questionId != null && key(packId, questionId) in flagged) || promptKey(packId, prompt) in flagged
 
         /** The pack without the questions flagged on this device. */
         fun withoutFlagged(pack: Pack, flagged: Set<String>): Pack {

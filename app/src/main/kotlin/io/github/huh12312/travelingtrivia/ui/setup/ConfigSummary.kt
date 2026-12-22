@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Balance
 import androidx.compose.material.icons.rounded.Category
 import androidx.compose.material.icons.rounded.FastForward
 import androidx.compose.material.icons.rounded.Numbers
@@ -77,6 +78,7 @@ fun ConfigSummary(
                     pluralStringResource(R.plurals.advance_auto, config.autoAdvanceSeconds, config.autoAdvanceSeconds)
                 },
             )
+            SummaryRow(Icons.Rounded.Balance, stringResource(R.string.summary_tie_break), stringResource(if (config.tieBreak) R.string.setting_on else R.string.setting_off))
         }
     }
 }

@@ -158,6 +158,7 @@
     <string name="verdict_correct">Correct!</string>
     <string name="verdict_wrong">Not quite</string>
     <string name="verdict_no_answer">Out of time</string>
+    <string name="verdict_watched">Watched</string>
     <string name="verdict_spoken_points">%1$s Plus %2$d points</string>
     <string name="split_correct">Correct %1$d</string>
     <string name="split_speed">Speed %1$d</string>
@@ -208,7 +209,8 @@
     <string name="review_answers">Review answers</string>
     <string name="review_empty_title">Nothing to review yet</string>
     <string name="review_empty_body">Answers from the game you just played show up here.</string>
-    <string name="review_question_meta">Question %1$d · %2$s · %3$s</string>
+    <string name="review_meta">%1$s · %2$s · %3$s</string>
+    <string name="question_number">Question %1$d</string>
     <string name="review_you_said">You answered: %1$s</string>
 
     <!-- Leaving -->
@@ -252,8 +254,8 @@
     <string name="lobby_open_seat">Open seat</string>
     <string name="lobby_host_tag">Host</string>
     <string name="lobby_settings">Game settings</string>
-    <string name="lobby_last_settings">Last game\'s settings</string>
-    <string name="lobby_host_chooses">%1$s picks the themes and settings. You\'ll see them when the game starts.</string>
+    <string name="lobby_planned">Coming up</string>
+    <string name="lobby_host_chooses">%1$s is picking the themes and settings. They\'ll show up here.</string>
     <string name="lobby_start">Start game</string>
     <string name="lobby_start_alone">Nobody else is here yet. You can start alone to try it out.</string>
     <string name="lobby_joined">You\'re in %1$s\'s game</string>
@@ -288,9 +290,9 @@
     <string name="settings_timer">Question timer</string>
     <string name="settings_timer_hint">The starting choice for new games. “No timer” applies to solo games only.</string>
     <string name="settings_haptics">Vibration</string>
-    <string name="settings_haptics_hint">A short tick when you lock in and when the answer is shown.</string>
+    <string name="settings_haptics_hint">Short taps when you lock in, in the last seconds, and when the answer is shown.</string>
     <string name="settings_sound">Sound</string>
-    <string name="settings_sound_hint">Short tones for right and wrong answers.</string>
+    <string name="settings_sound_hint">Sound effects during games. They follow your media volume.</string>
     <string name="settings_ai_intro">Create new themes with your own AI account. Your key stays on this device, encrypted, and is only ever sent to the provider you choose.</string>
     <string name="settings_ai_provider">Provider</string>
     <string name="settings_ai_key">%1$s API key</string>
@@ -403,4 +405,157 @@
     <string name="reconnecting">Reconnecting…</string>
     <string name="closed_title_join_failed">Couldn\'t join the game</string>
     <string name="closed_title_host_failed">Couldn\'t open a room</string>
+
+    <!-- Verdict phrases: each must make the outcome plain by itself. Warm, never mocking. -->
+    <string-array name="phrases_correct">
+        <item>Correct!</item>
+        <item>That\'s right!</item>
+        <item>You got it!</item>
+        <item>Spot on!</item>
+        <item>Right answer!</item>
+    </string-array>
+    <string-array name="phrases_close">
+        <item>Close enough, it counts!</item>
+        <item>We knew what you meant!</item>
+        <item>That counts!</item>
+    </string-array>
+    <string-array name="phrases_streak">
+        <item>Right again!</item>
+        <item>Correct, and on a roll!</item>
+        <item>Another one right!</item>
+        <item>Correct! Keep it going!</item>
+    </string-array>
+    <string-array name="phrases_wrong">
+        <item>Not quite</item>
+        <item>Not this time</item>
+        <item>Good try, not the one</item>
+        <item>That one got away</item>
+    </string-array>
+    <string-array name="phrases_time_up">
+        <item>Out of time</item>
+        <item>Time\'s up</item>
+        <item>The clock got there first</item>
+    </string-array>
+    <string-array name="phrases_watched">
+        <item>You sat this one out</item>
+        <item>Watching this one</item>
+    </string-array>
+
+    <!-- Play screen extras -->
+    <string name="question_progress_short">%1$d / %2$d</string>
+    <plurals name="progress_right_so_far">
+        <item quantity="one">%1$s. %2$d right so far</item>
+        <item quantity="other">%1$s. %2$d right so far</item>
+    </plurals>
+    <string name="names_and">%1$s and %2$s</string>
+    <string name="sound_toggle">Sound</string>
+    <string name="setting_on">On</string>
+    <string name="setting_off">Off</string>
+    <string name="answers_soon">Answers appear in a moment</string>
+    <string name="typed_soon_label">Read first. You can type in a moment</string>
+    <string name="tile_picked_by">Chosen by %1$s</string>
+    <string name="pickers_more">+%1$d</string>
+    <string name="who_typed_title">What everyone typed</string>
+    <string name="who_typed_nothing">No answer</string>
+    <string name="who_typed_spoken">%1$s: %2$s. %3$s</string>
+
+    <!-- Tie-break -->
+    <string name="tie_break_number">Tie-break %1$d</string>
+    <string name="tie_break_title">Tie-break!</string>
+    <string name="tie_break_you">You\'re playing off against %1$s. Miss one they get right and you\'re out.</string>
+    <string name="tie_break_watch">%1$s are playing off for first place. You\'re watching.</string>
+    <string name="tie_break_typing">%1$s are typing their answers…</string>
+    <string name="reveal_tie_break_next">It\'s level at the top! A tie-break is next.</string>
+    <string name="reveal_tie_break_again">Still level! Another tie-break is next.</string>
+    <string name="next_tie_break">Start the tie-break</string>
+    <string name="next_auto_in_tie_break">Tie-break in %1$d…</string>
+    <string name="next_auto_in_results">Results in %1$d…</string>
+    <string name="setup_tie_break">Tie-break if scores are level</string>
+    <string name="setup_tie_break_hint">Players level in first place get up to %1$d extra questions to decide it.</string>
+    <string name="summary_tie_break">Tie-break</string>
+
+    <!-- Results -->
+    <string name="awards_title">Awards</string>
+    <string name="award_most_correct">Most correct</string>
+    <string name="award_most_correct_value">%1$d right</string>
+    <string name="award_fastest">Fastest finger</string>
+    <string name="award_fastest_value">%1$.1f s on average</string>
+    <string name="award_streak">Longest streak</string>
+    <string name="award_spoken">%1$s: %2$s, %3$s</string>
+    <string name="strip_title">Question by question</string>
+    <string name="strip_spoken">Open question %1$d in review: %2$s</string>
+
+    <!-- Quick play -->
+    <string name="home_quick_play">Quick play</string>
+    <string name="quick_play_themes">%1$s + %2$d more</string>
+
+    <!-- Hints -->
+    <string name="hint_dismiss">Dismiss tip</string>
+    <string name="hint_speed">Quick answers score more: up to %1$d%% extra.</string>
+    <string name="hint_streak">Right answers in a row earn a streak bonus: %1$d%% more each time, up to %2$d%%.</string>
+    <string name="hint_typed">Typing answers? Small spelling slips and other common names for the answer still count.</string>
+    <string name="hint_joining">Ask your friend to tap “Host a game”. On the same Wi-Fi their game shows up here. Anywhere else, type the address and room code from their screen.</string>
+
+    <!-- Help -->
+    <string name="settings_help">Help and feedback</string>
+    <string name="settings_how_hint">Rules, points and playing with friends</string>
+    <string name="how_title">How to play</string>
+    <string name="how_basics_title">The basics</string>
+    <string name="how_basics_body">Read the question, then answer before the clock runs out. The clock only starts once the answers appear, so there is always a moment to read. Your first answer is final.</string>
+    <string name="how_points_title">Points</string>
+    <string name="how_points_body">Harder questions are worth more. Wrong answers cost nothing.</string>
+    <plurals name="points">
+        <item quantity="one">%1$d point</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+    <string name="how_speed_body">Speed bonus: up to %1$d%% extra, shrinking as the clock runs down. There is none without a timer.</string>
+    <string name="how_streak_body">Streak bonus: %1$d%% extra for each right answer in a row before this one, up to %2$d%%. A miss starts it over.</string>
+    <string name="how_typed_title">Typed answers</string>
+    <string name="how_typed_body">Capitals and punctuation don\'t matter, and small spelling slips and other common names still count. You get %1$d%% more time than for multiple choice.</string>
+    <string name="how_friends_title">Playing with friends</string>
+    <string name="how_friends_body">One person taps “Host a game” and up to %1$d can play, each on their own device. On the same Wi-Fi the game shows up under “Join a game”. On other networks, use Tailscale or a room server, then type the address and room code from the host\'s screen.</string>
+    <string name="how_tie_title">Tie-breaks</string>
+    <string name="how_tie_body">If players finish level in first place, only they get up to %1$d more questions. Miss one that another player gets right and you\'re out. If that doesn\'t settle it, first place is shared.</string>
+    <string name="how_flag_title">Something wrong with a question?</string>
+    <string name="how_flag_body">Tap “Flag question” when the answer is shown. It won\'t be asked on this device again, and you can send us a report from Settings.</string>
+
+    <!-- Flags -->
+    <string name="flag_dialog_title">What\'s wrong with it?</string>
+    <string name="flag_dialog_note">It won\'t be asked on this device again. Nothing is sent unless you share it from Settings.</string>
+    <string name="flag_reason_wrong">Wrong answer</string>
+    <string name="flag_reason_several">More than one right answer</string>
+    <string name="flag_reason_unclear">Unclear wording</string>
+    <string name="flag_reason_outdated">Out of date</string>
+    <string name="flag_reason_mine">My answer should have counted</string>
+    <string name="flag_reason_unknown">No reason given</string>
+    <string name="flagged_title">Flagged questions</string>
+    <string name="flagged_none">None yet</string>
+    <plurals name="flagged_intro">
+        <item quantity="one">%1$d question is kept out of games on this device.</item>
+        <item quantity="other">%1$d questions are kept out of games on this device.</item>
+    </plurals>
+    <string name="flagged_share">Share report</string>
+    <string name="flagged_issue">Open an issue</string>
+    <string name="flagged_privacy">Nothing is sent by itself. “Open an issue” fills in a public GitHub form for you to check and post.</string>
+    <string name="flagged_no_app">No app on this device can open that.</string>
+    <string name="flagged_stats">Times seen: %1$d. Times right: %2$d</string>
+    <string name="flagged_remove">Bring it back</string>
+    <string name="flagged_empty_title">Nothing flagged</string>
+    <string name="flagged_empty_body">If a question looks wrong, tap “Flag question” when its answer is shown. It will be listed here.</string>
+    <string name="report_title">Traveling Trivia question report</string>
+    <string name="report_id">Question</string>
+    <string name="report_reason">Reason</string>
+    <string name="report_typed">Typed</string>
+    <string name="report_all_stats">Every question asked on this device (times seen, times right):</string>
+    <plurals name="report_more">
+        <item quantity="one">…and %1$d more. “Share report” in the app has the full list.</item>
+        <item quantity="other">…and %1$d more. “Share report” in the app has the full list.</item>
+    </plurals>
+
+    <!-- Create a theme: second reader; removing a key -->
+    <string name="create_verify">Double-check questions</string>
+    <string name="create_verify_hint">A second pass answers every question again and drops the doubtful ones. Uses roughly a third more tokens.</string>
+    <string name="create_confirm_verify">That includes double-checking every question, which adds roughly a third to the tokens used.</string>
+    <string name="settings_ai_remove_title">Remove your %1$s key?</string>
+    <string name="settings_ai_remove_body">It will be deleted from this device. To create questions with this provider again you\'ll need to paste a key.</string>
 </resources>

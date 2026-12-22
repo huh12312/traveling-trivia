@@ -18,6 +18,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
@@ -28,6 +30,7 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 
 /**
@@ -46,13 +49,14 @@ fun rememberRemainingMs(deadline: Long, running: Boolean): State<Long> =
     }
 
 /**
- * The question clock: a 6dp bar draining in primary that turns amber, with a numeral, for the last five
- * seconds. No red and no flashing. In multiplayer it doubles as the speed-bonus meter.
+ * The question clock: a 6dp bar draining in primary. While [urgent] (the last five seconds, for a player who has
+ * not answered) it turns amber with a numeral that swells a little on each second. No red and no flashing. In
+ * multiplayer it doubles as the speed-bonus meter.
  */
 @Composable
-fun TimerBar(remainingMs: Long, durationMs: Long, modifier: Modifier = Modifier) {
+fun TimerBar(remainingMs: Long, durationMs: Long, urgent: Boolean, modifier: Modifier = Modifier) {
     val seconds = ((remainingMs + 999) / 1000).toInt()
-    val urgent = remainingMs <= 5_000
+    val pulse = if (urgent && !Trivia.reducedMotion) 0.2f * (remainingMs % 1000) / 1000f else 0f
     val fraction = if (durationMs > 0) (remainingMs.toFloat() / durationMs).coerceIn(0f, 1f) else 0f
     val track = MaterialTheme.colorScheme.surfaceVariant
     val fill = if (urgent) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary
@@ -81,7 +85,11 @@ fun TimerBar(remainingMs: Long, durationMs: Long, modifier: Modifier = Modifier)
             style = TriviaType.timerNumeral,
             color = MaterialTheme.colorScheme.onBackground,
             textAlign = TextAlign.End,
-            modifier = Modifier.widthIn(min = 28.dp),
+            modifier = Modifier.widthIn(min = 28.dp).graphicsLayer {
+                scaleX = 1f + pulse
+                scaleY = 1f + pulse
+                transformOrigin = TransformOrigin(1f, 0.5f)
+            },
         )
     }
 }

@@ -81,14 +81,27 @@ within 30°; derive the theme colour from that hue at a saturation/lightness tha
 
 Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns cap at 640dp.
 
-**Home** — Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
+**Home** — "Quick play" (amber, with a one-line summary of what it starts) once a solo game has been set
+up before; hidden until then. Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
 Settings. Tablet: actions left, nearby games right so joining is one tap.
 
 **Theme picker** — `GridCells.Adaptive(160.dp)` cards (two columns on phones, four or five on
-tablets). Multi-select with check badges; sticky "3 themes · Next" bar; "Create theme" as the last card.
+tablets), as pulsing outlines while themes load. Multi-select with check badges; sticky "3 themes · Next" bar; "Create theme" as the last card.
 
 **Game setup** — Phone: one scroll with a question-count slider (5–30), difficulty chips, answer mode,
-timer. Expanded: 70/30 supporting pane, controls left, live summary and Start right.
+timer. Multiplayer adds how the game moves on and "Tie-break if scores are level" (on by default).
+Expanded: 70/30 supporting pane, controls left, live summary and Start right.
+
+**Reading lead-in** — The prompt shows first and the clock has not started. The timer bar stands full and
+still; tiles are outlines with their letter badges but no text; the text field is disabled and says so.
+Answers open, with a soft sound, only when the game says the clock is running. Typed answers get half as
+long again, so the timer always uses the round's own length.
+
+**Progress** — One segment per question, up to 30 in one row (its own row on an upright phone, inside the
+top bar elsewhere), with "4 / 10" beside it and "Question 4 of 10" for TalkBack. The current segment is
+amber and taller. Solo colours the past ones: right is tall green, wrong is a thinner red line, missed is a
+hairline, so height says it too. Multiplayer only fills them. Tie-breaks add no segment; the label becomes
+"Tie-break 1". The top bar also has a one-tap sound toggle.
 
 **Question, multiple choice** — Phone: progress and timer bar on top, question in the top third, four
 stacked tiles (64dp minimum, 12dp gaps). Tablet and landscape: 2×2 grid, 88dp tiles. One tap locks
@@ -101,12 +114,39 @@ reveal says "Accepted as …".
 **Answer reveal** — Same layout restyled so it looks clearly different from the question: the correct
 tile turns success with a tick, a wrong pick gets an error outline and a cross, the rest go neutral.
 Bottom banner: verdict word, points (with the speed/streak split), canonical answer, explanation, and
-"Flag question" (hides that question from future games on this device).
+"Flag question". The
+button to move on is pinned; at large font sizes the text above it scrolls. Verdicts come from small pools
+of original phrases, chosen from the question id so everyone in a room sees the same one and it never
+reshuffles. Running out of time is its own outcome: a stopped-clock icon and a neutral card, never red.
+
+**Who picked what (multiplayer reveal only)** — Small avatars on the tile each player chose, your own first
+and ringed, five at most and then "+3". Typed rounds list what each player wrote with a tick, a cross or
+"No answer". In a room every player has a different avatar colour, and players who share an initial show
+two letters.
+
+**Answer, then scores (phones)** — The answer stays 3.5 to 7 seconds depending on how much there is to
+read, longer if the system's accessibility timeout asks for it, and shorter only when the game itself moves
+on sooner. Touching or scrolling holds it; a tap skips ahead; the tabs switch back and forth. Tablets show
+both at once.
+
+**Tie-break** — When first place is shared, the reveal says a tie-break is next. The round opens under an
+amber "Tie-break!" banner that names who is playing off. Everyone else sees the same question with inert,
+neutral tiles and "You're watching".
+
+**Flagging** — Asks why: wrong answer, more than one right answer, unclear wording, out of date, or (typed
+answers only) "My answer should have counted", which keeps what was typed. A flagged question is not asked
+on this device again. Settings lists them, with "Bring it back", "Share report" (share sheet, plain text with
+times seen and times right) and "Open an issue" (a prefilled public GitHub form, under 6,000 characters).
+Nothing is sent by itself.
 
 **Scoreboard (multiplayer, part of the reveal)** — all eight rows (rank, avatar, name, score, delta),
 own row tinted; 52dp rows, 64dp and 560dp wide on tablets. Host can skip ahead.
 
-**Final results** — Podium for the top three above the full list; side by side on tablets. Actions:
+**Final results** — Podium for the top three above the full list; side by side on tablets. Players level on
+points stand level on the podium. Awards: Most correct, Fastest finger (mean time over right answers) and
+Longest streak (two or more); ties share an award, and one with no real winner is left out. A device that
+joined late leaves out the two that need every round. Solo shows a strip of numbered right, wrong and
+out-of-time chips instead; tapping one opens the review at that question. Actions:
 Play again (same settings), New game, Review answers.
 
 **Lobby, host** — Room code at 57sp with the address beneath; players pop in as chips; tablets put a
@@ -114,23 +154,33 @@ Play again (same settings), New game, Review answers.
 
 **Lobby, joiner** — Nearby games list (host name, themes, 3/8); fallback form with an address field
 and four auto-advancing letter boxes for the code. Nickname pre-filled as adjective + animal. Then
-"Waiting for Sam to start".
+"Waiting for Sam to start". A "Coming up" card shows the host's current themes, question count, difficulty,
+answer type and timer, updating as the host changes them, with a friendly placeholder until there are any.
 
 **Create a theme** — Name and optional notes, then named stages (Researching, Writing, Checking) with
-live status; cancellable; survives leaving the screen. Then a review list before saving.
+live status; cancellable. "Double-check questions" (on by default) has a second pass re-answer every question;
+the cost confirmation includes it; survives leaving the screen. Then a review list before saving.
 
 **Settings** — List on phones; list-detail on expanded. Groups: Player; Play (timer, sound, haptics);
-AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model).
+AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model); Help and feedback (How to play,
+Flagged questions). Removing a key asks first.
+
+**Hints and How to play** — Four one-time, dismissible hints where they matter: speed bonus and streak
+bonus on the first reveal that earns one, typed answers in setup, joining on the join screen. "How to play"
+covers the same ground. Its numbers are read from the scoring rules, never written out by hand.
 
 ## 5. Motion and feedback
 
 - **Timer [J]:** a 6dp bar drains in primary, turning amber with a numeral for the last 5 s; no red,
-  no flashing. Solo offers "no timer".
+  no flashing. Those seconds also tick (light haptic and sound, once a second) and the numeral pulses, only
+  for a player who has not answered yet. Reduced motion stops the pulse, not the ticks. Solo offers "no timer".
 - **Reveal [J]:** 400 ms hold; the correct tile pops to 1.05 and back over 300 ms; a wrong pick shakes
   ±6dp for 240 ms; the banner slides up in 250 ms.
-- **Score:** counts up over 600 ms. Streak badge from three in a row.
+- **Score:** counts up over 600 ms, starting with the reveal so it never gives the answer away. Streak badge from three in a row.
 - **Haptics and sound:** `HapticFeedbackConstants.CONFIRM` / `REJECT` for right and wrong, a key-press
-  tick on lock-in; never long buzzes. Sound is off by default.
+  tick on lock-in, a double pulse for out of time; never long buzzes. Sound is on by default at the media
+  volume, with the toggle in the top bar and in Settings. Eleven short original effects; one per moment, so
+  a streak of three or more replaces the "correct" sound rather than adding to it.
 - **Reduced motion [J]:** when the system animator scale is 0, use 150 ms cross-fades only.
 
 ## 6. Multiplayer
@@ -146,7 +196,8 @@ AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model).
 ## 7. Accessibility and pitfalls
 
 - Text contrast 4.5:1, non-text 3:1; touch targets 48dp with 8dp gaps. Verdicts are always icon plus word.
-- At 200% font scale tiles grow and the question scrolls; nothing truncates.
+- At 200% font scale tiles grow and the question scrolls. Names take two lines; one that still does not fit is
+  ellipsized, and TalkBack reads it in full.
 - TalkBack reads "A, answer text" and announces verdicts.
 - Avoid (from user reviews of trivia apps): clocks that start before the question is readable; short
   timers on long questions; rejected correct spellings; wrong or repeated questions with no way to

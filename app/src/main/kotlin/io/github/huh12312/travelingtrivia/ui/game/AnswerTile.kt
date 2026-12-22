@@ -9,10 +9,12 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Cancel
 import androidx.compose.material.icons.rounded.CheckCircle
@@ -40,6 +42,7 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.ui.components.Avatar
 import io.github.huh12312.travelingtrivia.ui.components.pressScale
 import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
 import io.github.huh12312.travelingtrivia.ui.theme.TileShape
@@ -66,11 +69,17 @@ enum class TileState {
     NEUTRAL,
 }
 
+/** A player who chose a tile, shown on it once the answer is out. */
+data class TilePicker(val name: String, val id: String, val isYou: Boolean)
+
+private const val MAX_PICKERS = 5
+
 /**
  * One multiple-choice answer. Colour is never the only cue: the tile always shows its letter in its own
  * badge shape, and the reveal adds a tick or a cross and a spoken state.
  *
  * @param animate play the reveal pop (correct) or shake (wrong pick) once when the state arrives
+ * @param pickers who chose this answer; only ever pass it at the reveal
  */
 @Composable
 fun AnswerTile(
@@ -81,6 +90,7 @@ fun AnswerTile(
     modifier: Modifier = Modifier,
     minHeight: Dp = 64.dp,
     animate: Boolean = false,
+    pickers: List<TilePicker> = emptyList(),
 ) {
     val colors = Trivia.colors
     val scheme = MaterialTheme.colorScheme
@@ -151,6 +161,8 @@ fun AnswerTile(
         TileState.WRONG_PICK -> stringResource(R.string.tile_state_wrong)
         TileState.NEUTRAL -> null
     }
+    val pickedBy = if (pickers.isEmpty()) null else stringResource(R.string.tile_picked_by, playerNames(pickers.map { it.name }))
+    val spokenState = listOfNotNull(stateText, pickedBy).joinToString(". ")
     val label = stringResource(R.string.tile_label, style.letter, text)
     val shakePx = with(LocalDensity.current) { 6.dp.toPx() }
     val interaction = remember { MutableInteractionSource() }
@@ -170,7 +182,7 @@ fun AnswerTile(
             .semantics(mergeDescendants = true) {
                 contentDescription = label
                 role = Role.Button
-                if (stateText != null) stateDescription = stateText
+                if (spokenState.isNotEmpty()) stateDescription = spokenState
             },
         shape = TileShape,
         color = container,
@@ -184,7 +196,10 @@ fun AnswerTile(
             horizontalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             LetterBadge(style, onTile = content, tile = container, outlined = state == TileState.NEUTRAL || state == TileState.WRONG_PICK)
-            Text(text, style = TriviaType.answer, modifier = Modifier.weight(1f))
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(text, style = TriviaType.answer)
+                if (pickers.isNotEmpty()) Pickers(pickers, ring = content)
+            }
             when (state) {
                 TileState.CORRECT -> Icon(Icons.Rounded.CheckCircle, null, Modifier.size(28.dp))
                 TileState.WRONG_PICK -> Icon(Icons.Rounded.Cancel, null, Modifier.size(28.dp), tint = scheme.error)
@@ -192,6 +207,19 @@ fun AnswerTile(
                 else -> Unit
             }
         }
+    }
+}
+
+/** The avatars of everyone who chose a tile, your own ringed; more than five end in "+3". */
+@Composable
+private fun Pickers(pickers: List<TilePicker>, ring: Color) {
+    // Your own comes first, so it is never one of those folded away.
+    val overflow = Overflow.of(pickers.sortedByDescending { it.isYou }, MAX_PICKERS)
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        overflow.shown.forEach { p ->
+            Avatar(p.name, p.id, size = 26.dp, modifier = if (p.isYou) Modifier.border(2.dp, ring, CircleShape).padding(3.dp) else Modifier.border(1.dp, ring, CircleShape).padding(1.dp))
+        }
+        if (overflow.more > 0) Text(stringResource(R.string.pickers_more, overflow.more), style = MaterialTheme.typography.labelLarge)
     }
 }
 

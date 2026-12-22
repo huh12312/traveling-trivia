@@ -7,6 +7,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.llm.LlmProvider
@@ -32,7 +33,7 @@ data class AppSettings(
     /** The options used for the last game; the setup screen starts from these. */
     val lastSetup: GameConfig,
     val haptics: Boolean = true,
-    val sound: Boolean = false,
+    val sound: Boolean = true,
     val provider: LlmProvider = LlmProvider.ANTHROPIC,
     /** Model id per provider; a missing entry means the provider's default. */
     val models: Map<LlmProvider, String> = emptyMap(),
@@ -40,9 +41,14 @@ data class AppSettings(
     val lastJoinAddress: String = "",
     /** The last external room server used for hosting. */
     val lastServerAddress: String = "",
+    /** One-time hints that have already been shown, by [Hint] name. */
+    val hintsSeen: Set<String> = emptySet(),
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
 }
+
+/** Tips shown once each, at the moment they first matter. */
+enum class Hint { SPEED_BONUS, STREAK_BONUS, TYPED_ANSWERS, JOINING }
 
 class SettingsStore(context: Context, scope: CoroutineScope) {
     private val store = context.applicationContext.settingsDataStore
@@ -57,6 +63,7 @@ class SettingsStore(context: Context, scope: CoroutineScope) {
         val provider = stringPreferencesKey("ai_provider")
         val joinAddress = stringPreferencesKey("join_address")
         val serverAddress = stringPreferencesKey("server_address")
+        val hints = stringSetPreferencesKey("hints_seen")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
@@ -85,11 +92,12 @@ class SettingsStore(context: Context, scope: CoroutineScope) {
             ?.let { runCatching { json.decodeFromString(GameConfig.serializer(), it) }.getOrNull() }
             ?: GameConfig(packIds = emptyList()),
         haptics = p[Keys.haptics] ?: true,
-        sound = p[Keys.sound] ?: false,
+        sound = p[Keys.sound] ?: true,
         provider = p[Keys.provider]?.let { runCatching { LlmProvider.valueOf(it) }.getOrNull() } ?: LlmProvider.ANTHROPIC,
         models = LlmProvider.entries.mapNotNull { prov -> p[Keys.model(prov)]?.takeIf { it.isNotBlank() }?.let { prov to it } }.toMap(),
         lastJoinAddress = p[Keys.joinAddress].orEmpty(),
         lastServerAddress = p[Keys.serverAddress].orEmpty(),
+        hintsSeen = p[Keys.hints].orEmpty(),
     )
 
     suspend fun setPlayerName(name: String) {
@@ -110,6 +118,7 @@ class SettingsStore(context: Context, scope: CoroutineScope) {
 
     suspend fun setHaptics(on: Boolean) = store.edit { it[Keys.haptics] = on }.let { }
     suspend fun setSound(on: Boolean) = store.edit { it[Keys.sound] = on }.let { }
+    suspend fun markHintSeen(hint: Hint) = store.edit { it[Keys.hints] = it[Keys.hints].orEmpty() + hint.name }.let { }
     suspend fun setProvider(provider: LlmProvider) = store.edit { it[Keys.provider] = provider.name }.let { }
     suspend fun setLastJoinAddress(address: String) = store.edit { it[Keys.joinAddress] = address.trim() }.let { }
     suspend fun setLastServerAddress(address: String) = store.edit { it[Keys.serverAddress] = address.trim() }.let { }

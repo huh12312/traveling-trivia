@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -26,9 +27,11 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -39,19 +42,23 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.launch
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
-import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
-import io.github.huh12312.travelingtrivia.data.QuestionProgress
+import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.PlayMode
+import io.github.huh12312.travelingtrivia.game.availableQuestions
+import io.github.huh12312.travelingtrivia.ui.components.LocalPlayerLooks
+import io.github.huh12312.travelingtrivia.ui.components.PlayerLooks
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
-import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
+import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
+import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
 
 /**
  * The whole game, from "connecting" to the podium, as one destination. What it draws is decided only by
@@ -62,7 +69,8 @@ fun GameRoute(
     container: AppContainer,
     /** The game is over or was left: go back to where the player started. */
     onExit: () -> Unit,
-    onReview: () -> Unit,
+    /** Opens the review, at a question or from the top. */
+    onReview: (index: Int?) -> Unit,
     onEditSettings: () -> Unit,
     /** Solo "New game": straight back to choosing themes. */
     onNewSoloGame: () -> Unit,
@@ -76,9 +84,13 @@ fun GameRoute(
     val hostInfo by holder.hostInfo.collectAsStateWithLifecycle()
     val packs by container.packs.packs.collectAsStateWithLifecycle()
     val notice by holder.notice.collectAsStateWithLifecycle()
-    val feedback = rememberFeedback(haptics = settings?.haptics ?: true, sound = settings?.sound ?: false)
+    // Silent until the stored choice is known, so a muted device never beeps at launch.
+    val feedback = rememberFeedback(container.sounds, haptics = settings?.haptics ?: false, sound = settings?.sound ?: false)
 
     var confirmLeave by rememberSaveable { mutableStateOf(false) }
+
+    /** Index of the question being flagged, while the "why?" dialog is up. */
+    var flagging by rememberSaveable { mutableStateOf<Int?>(null) }
 
     when (val state = ui) {
         GameUi.Idle -> LaunchedEffect(Unit) { onExit() }
@@ -96,61 +108,89 @@ fun GameRoute(
         is GameUi.Active -> {
             val room = state.room
             BackHandler { confirmLeave = true }
-            when (room.phase) {
-                RoomPhase.LOBBY -> if (room.solo) {
-                    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
-                        LoadingBox(label = stringResource(R.string.starting_game))
+            val seats = room.players.map { it.id to it.name }
+            val looks = remember(seats) { PlayerLooks.assign(seats) }
+            CompositionLocalProvider(LocalPlayerLooks provides looks) {
+                when (room.phase) {
+                    RoomPhase.LOBBY -> if (room.solo) {
+                        ConnectingScreen(PlayMode.SOLO, onCancel = holder::leave)
+                    } else {
+                        val chosen = config?.packIds.orEmpty().mapNotNull { id -> packs?.firstOrNull { it.id == id } }
+                        val available = config?.let { availableQuestions(chosen, it.difficulties, progress.flagged) }
+                        JoinSound(room, feedback)
+                        LobbyScreen(
+                            room = room,
+                            hostInfo = hostInfo,
+                            config = config,
+                            themeNames = chosen.map { it.name },
+                            actualQuestions = available?.let { minOf(it, config?.questionCount ?: it) },
+                            onStart = {
+                                feedback.tap()
+                                holder.startGame()
+                            },
+                            onEditSettings = onEditSettings,
+                            onRefreshAddresses = holder::refreshAddresses,
+                            onClose = { confirmLeave = true },
+                        )
                     }
-                } else {
-                    val chosen = config?.packIds.orEmpty().mapNotNull { id -> packs?.firstOrNull { it.id == id } }
-                    val available = config?.let { c ->
-                        val levels = c.difficulties.ifEmpty { Difficulty.entries.toSet() }
-                        chosen.sumOf { QuestionProgress.withoutFlagged(it.pack, progress.flagged).questions.count { q -> q.difficulty in levels } }
+
+                    RoomPhase.QUESTION, RoomPhase.REVEAL -> {
+                        val entry = review.firstOrNull { it.index == room.round?.index }
+                        PlayScreen(
+                            active = state,
+                            review = review,
+                            flagged = entry != null && holder.isFlagged(entry, progress.flagged),
+                            onFlag = {
+                                if (entry != null) {
+                                    if (holder.isFlagged(entry, progress.flagged)) holder.unflag(entry) else flagging = entry.index
+                                }
+                            },
+                            paused = flagging != null || confirmLeave,
+                            hintsSeen = settings?.hintsSeen.orEmpty(),
+                            onHintSeen = { hint -> container.scope.launch { container.settings.markHintSeen(hint) } },
+                            soundOn = settings?.sound ?: false,
+                            onToggleSound = {
+                                val on = !(settings?.sound ?: false)
+                                container.scope.launch {
+                                    container.settings.setSound(on)
+                                    if (on) container.sounds.play(Sfx.TAP)
+                                }
+                            },
+                            feedback = feedback,
+                            onAnswer = holder::submitAnswer,
+                            onNext = holder::next,
+                            onClose = { confirmLeave = true },
+                        )
                     }
-                    LobbyScreen(
+
+                    RoomPhase.FINISHED -> ResultsScreen(
                         room = room,
-                        hostInfo = hostInfo,
-                        config = config,
-                        themeNames = chosen.map { it.name },
-                        actualQuestions = available?.let { minOf(it, config?.questionCount ?: it) },
-                        onStart = holder::startGame,
-                        onEditSettings = onEditSettings,
-                        onRefreshAddresses = holder::refreshAddresses,
-                        onClose = { confirmLeave = true },
+                        log = review,
+                        onFinale = feedback::gameOver,
+                        onPlayAgain = holder::playAgain,
+                        onNewGame = {
+                            if (room.solo) {
+                                holder.leave()
+                                onNewSoloGame()
+                            } else {
+                                holder.backToLobby()
+                            }
+                        },
+                        onReview = onReview,
+                        onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
                     )
                 }
-
-                RoomPhase.QUESTION, RoomPhase.REVEAL -> {
-                    val entry = review.firstOrNull { it.index == room.round?.index }
-                    PlayScreen(
-                        active = state,
-                        flagged = entry != null && holder.isFlagged(entry, progress.flagged),
-                        onToggleFlag = { if (entry != null) holder.setFlagged(entry, !holder.isFlagged(entry, progress.flagged)) },
-                        feedback = feedback,
-                        onAnswer = holder::submitAnswer,
-                        onNext = holder::next,
-                        onClose = { confirmLeave = true },
-                    )
-                }
-
-                RoomPhase.FINISHED -> ResultsScreen(
-                    room = room,
-                    hasReview = review.isNotEmpty(),
-                    onPlayAgain = holder::playAgain,
-                    onNewGame = {
-                        if (room.solo) {
-                            holder.leave()
-                            onNewSoloGame()
-                        } else {
-                            holder.backToLobby()
-                        }
-                    },
-                    onReview = onReview,
-                    onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
-                )
             }
 
             if (room.you?.connected == false) ReconnectingBanner()
+
+            // Held by index, so the dialog stays about the question it was opened for even if the game moves on.
+            review.firstOrNull { it.index == flagging }?.let { entry ->
+                FlagDialog(entry, onDismiss = { flagging = null }) { reason ->
+                    holder.flag(entry, reason)
+                    flagging = null
+                }
+            }
 
             if (confirmLeave) {
                 val (title, body, action) = when {
@@ -209,39 +249,67 @@ private fun ReconnectingBanner() {
     }
 }
 
+/** A chime when someone new walks into the lobby; nobody is announced on opening it. */
 @Composable
-private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit) {
-    Column(
-        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing).padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(20.dp, Alignment.CenterVertically),
-    ) {
-        CircularProgressIndicator(Modifier.size(48.dp))
-        Text(
-            stringResource(
-                when (mode) {
-                    PlayMode.SOLO -> R.string.starting_game
-                    PlayMode.HOST -> R.string.connecting_host
-                    PlayMode.JOIN -> R.string.connecting_join
-                },
-            ),
-            style = MaterialTheme.typography.headlineSmall,
-            textAlign = TextAlign.Center,
-        )
-        if (mode == PlayMode.JOIN) {
-            Text(
-                stringResource(R.string.connecting_join_hint),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.widthIn(max = 420.dp),
-            )
-        }
-        if (mode != PlayMode.SOLO) TriviaButton(stringResource(R.string.cancel), onCancel, kind = ButtonKind.OUTLINED)
+private fun JoinSound(room: RoomSnapshot, feedback: Feedback) {
+    val ids = room.players.map { it.id }.toSet()
+    var known by remember { mutableStateOf(ids) }
+    LaunchedEffect(ids) {
+        if ((ids - known).isNotEmpty()) feedback.playerJoined()
+        known = ids
     }
 }
 
-/** The session ended by itself. The engine's message is already written for players; we add what to try next. */
+/** What is on its way, in outline: a question for solo games, a lobby for the rest. */
+@Composable
+private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit) {
+    Box(
+        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing),
+        contentAlignment = Alignment.TopCenter,
+    ) {
+        Column(
+            Modifier.widthIn(max = 640.dp).fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                CircularProgressIndicator(Modifier.size(28.dp), strokeWidth = 3.dp)
+                Text(
+                    stringResource(
+                        when (mode) {
+                            PlayMode.SOLO -> R.string.starting_game
+                            PlayMode.HOST -> R.string.connecting_host
+                            PlayMode.JOIN -> R.string.connecting_join
+                        },
+                    ),
+                    style = MaterialTheme.typography.titleLarge,
+                    modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                )
+            }
+            if (mode == PlayMode.SOLO) {
+                SkeletonBlock(Modifier.fillMaxWidth(0.55f).height(36.dp), CircleShape)
+                SkeletonBlock(Modifier.fillMaxWidth().height(24.dp), CircleShape)
+                SkeletonBlock(Modifier.fillMaxWidth(0.7f).height(24.dp), CircleShape)
+                AnswerTileStyle.entries.forEach { SkeletonTile(it, Modifier.fillMaxWidth()) }
+            } else {
+                SkeletonBlock(Modifier.fillMaxWidth().height(150.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    repeat(3) { SkeletonBlock(Modifier.weight(1f).height(48.dp), CircleShape) }
+                }
+                SkeletonBlock(Modifier.fillMaxWidth().height(180.dp))
+                if (mode == PlayMode.JOIN) {
+                    Text(
+                        stringResource(R.string.connecting_join_hint),
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                TriviaButton(stringResource(R.string.cancel), onCancel, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED)
+            }
+        }
+    }
+}
+
+/** The session ended by itself. The engine's message is already written for players. */
 @Composable
 private fun ClosedScreen(state: GameUi.Closed, onDone: () -> Unit) {
     Box(
@@ -256,18 +324,13 @@ private fun ClosedScreen(state: GameUi.Closed, onDone: () -> Unit) {
                     PlayMode.SOLO -> R.string.closed_title_solo
                 },
             ),
-            body = state.message ?: stringResource(R.string.closed_default),
+            // The engine's messages already say what to check; only add advice when there is none.
+            body = state.message ?: stringResource(
+                if (state.mode == PlayMode.JOIN && !state.wasConnected) R.string.closed_join_hint else R.string.closed_default,
+            ),
             icon = Icons.Rounded.SentimentDissatisfied,
             modifier = Modifier.widthIn(max = 480.dp).verticalScroll(rememberScrollState()),
         ) {
-            if (state.mode == PlayMode.JOIN && !state.wasConnected) {
-                Text(
-                    stringResource(R.string.closed_join_hint),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center,
-                )
-            }
             TriviaButton(stringResource(R.string.ok), onDone, Modifier.fillMaxWidth().padding(top = 8.dp))
         }
     }

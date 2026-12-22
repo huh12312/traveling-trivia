@@ -1,0 +1,17 @@
+# The room-server image needs only the Gradle wrapper, :core and :server.
+.git
+.gradle
+.github
+.idea
+.kotlin
+**/build
+app
+llm
+content
+docs
+tools
+licenses
+local.properties
+keystore.properties
+*.jks
+*.keystore

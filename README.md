@@ -61,8 +61,8 @@ the address only with people you want to play with.
 
 ## Creating themes with AI
 
-In **Settings → AI provider**, choose Claude, OpenAI or OpenRouter and paste an API key. Then use
-**Create theme** on the theme picker, or **Add more questions** on an existing theme.
+In **Settings → AI question writer**, choose Claude, OpenAI or OpenRouter and paste an API key. Then use
+**Create theme** on the theme picker, or **Add questions with AI** on an existing theme.
 
 - The key is stored encrypted on your device and is only ever sent to the provider you chose.
 - Each generation makes several requests to your provider and is billed to your account by them.

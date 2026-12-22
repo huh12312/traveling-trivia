@@ -70,7 +70,7 @@ import io.github.huh12312.travelingtrivia.data.LoadedPack
 import io.github.huh12312.travelingtrivia.data.PackOrigin
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
-import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
+import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
 import io.github.huh12312.travelingtrivia.ui.components.ThemeGlyph
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
@@ -160,7 +160,17 @@ fun ThemePickerScreen(
         },
     ) { padding ->
         if (installed == null) {
-            LoadingBox(Modifier.padding(padding), stringResource(R.string.themes_loading))
+            val loading = stringResource(R.string.themes_loading)
+            LazyVerticalGrid(
+                columns = GridCells.Adaptive(if (LocalWindowLayout.current.expanded) 220.dp else 160.dp),
+                modifier = Modifier.fillMaxSize().padding(padding).clearAndSetSemantics { contentDescription = loading },
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+                userScrollEnabled = false,
+            ) {
+                items(6) { SkeletonBlock(Modifier.fillMaxWidth().height(176.dp)) }
+            }
             return@TriviaScaffold
         }
         LazyVerticalGrid(

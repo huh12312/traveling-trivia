@@ -1,69 +1,81 @@
 package io.github.huh12312.travelingtrivia.ui.game
 
-import android.media.AudioManager
-import android.media.ToneGenerator
 import android.os.Build
 import android.view.HapticFeedbackConstants
 import android.view.View
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.platform.LocalView
 
 /**
- * Short, optional feedback for lock-in and verdicts (docs/DESIGN.md section 5): a key-press tick, the
- * system's confirm / reject haptics, and plain tones when sound is on. Never a long buzz.
+ * Every sound and vibration in a game (docs/DESIGN.md section 5), each behind its own switch. One call makes at
+ * most one sound, so cues never pile up. Vibrations are the system's short taps, never a long buzz.
  */
 class Feedback internal constructor(
     private val view: View,
+    private val sounds: SoundEffects,
     private val haptics: () -> Boolean,
     private val sound: () -> Boolean,
 ) {
-    private var tones: ToneGenerator? = null
+    fun tap() = play(Sfx.TAP)
 
     fun lockIn() {
-        if (haptics()) view.performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP)
-        if (sound()) tone(ToneGenerator.TONE_PROP_BEEP, 60)
+        buzz(HapticFeedbackConstants.KEYBOARD_TAP)
+        play(Sfx.LOCK)
     }
 
-    fun correct() {
-        if (haptics()) {
-            view.performHapticFeedback(
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) HapticFeedbackConstants.CONFIRM else HapticFeedbackConstants.CONTEXT_CLICK,
-            )
-        }
-        if (sound()) tone(ToneGenerator.TONE_PROP_ACK, 180)
+    /** The answers are on screen and the clock has started. */
+    fun questionOpen() = play(Sfx.QUESTION)
+
+    /** One of the last seconds is passing and this player has not answered. */
+    fun tick() {
+        buzz(HapticFeedbackConstants.CLOCK_TICK)
+        play(Sfx.TICK)
     }
 
-    fun wrong() {
-        if (haptics()) {
-            view.performHapticFeedback(
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) HapticFeedbackConstants.REJECT else HapticFeedbackConstants.LONG_PRESS,
-            )
-        }
-        if (sound()) tone(ToneGenerator.TONE_PROP_NACK, 180)
+    fun reveal(cue: RevealCue) = when (cue) {
+        RevealCue.CORRECT -> correct(Sfx.CORRECT)
+        RevealCue.STREAK -> correct(Sfx.STREAK)
+        RevealCue.WRONG -> wrong()
+        RevealCue.TIME_UP -> timeUp()
+        RevealCue.NONE -> Unit
     }
 
-    private fun tone(type: Int, ms: Int) {
-        runCatching {
-            val generator = tones ?: ToneGenerator(AudioManager.STREAM_MUSIC, 55).also { tones = it }
-            generator.startTone(type, ms)
-        }
+    private fun correct(sfx: Sfx) {
+        buzz(if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) HapticFeedbackConstants.CONFIRM else HapticFeedbackConstants.CONTEXT_CLICK)
+        play(sfx)
     }
 
-    internal fun release() {
-        runCatching { tones?.release() }
-        tones = null
+    private fun wrong() {
+        buzz(if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) HapticFeedbackConstants.REJECT else HapticFeedbackConstants.LONG_PRESS)
+        play(Sfx.WRONG)
+    }
+
+    /** Two light taps, so running out of time does not feel like getting it wrong. */
+    fun timeUp() {
+        buzz(HapticFeedbackConstants.VIRTUAL_KEY)
+        view.postDelayed({ buzz(HapticFeedbackConstants.VIRTUAL_KEY) }, 160)
+        play(Sfx.TIME_UP)
+    }
+
+    fun playerJoined() = play(Sfx.JOIN)
+
+    fun gameOver(won: Boolean) = play(if (won) Sfx.WIN else Sfx.FINISH)
+
+    private fun buzz(constant: Int) {
+        if (haptics()) view.performHapticFeedback(constant)
+    }
+
+    private fun play(sfx: Sfx) {
+        if (sound()) sounds.play(sfx)
     }
 }
 
 @Composable
-fun rememberFeedback(haptics: Boolean, sound: Boolean): Feedback {
+fun rememberFeedback(sounds: SoundEffects, haptics: Boolean, sound: Boolean): Feedback {
     val view = LocalView.current
     val hapticsOn = rememberUpdatedState(haptics)
     val soundOn = rememberUpdatedState(sound)
-    val feedback = remember(view) { Feedback(view, { hapticsOn.value }, { soundOn.value }) }
-    DisposableEffect(feedback) { onDispose { feedback.release() } }
-    return feedback
+    return remember(view, sounds) { Feedback(view, sounds, { hapticsOn.value }, { soundOn.value }) }
 }

@@ -1,6 +1,19 @@
 package io.github.huh12312.travelingtrivia.ui.game
 
 import androidx.compose.animation.AnimatedVisibility
+import android.os.SystemClock
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.material.icons.automirrored.rounded.VolumeOff
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
+import androidx.compose.material3.IconToggleButton
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalAccessibilityManager
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.style.TextAlign
+import io.github.huh12312.travelingtrivia.data.Hint
+import io.github.huh12312.travelingtrivia.game.ReviewEntry
 import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -106,14 +119,24 @@ fun difficultyLabel(difficulty: Difficulty): String = stringResource(
  * looking. Everything here is drawn from the latest snapshot; the only local state is presentation
  * (the reveal hold, which reveal tab is showing, the text being typed).
  *
- * Nothing on the question side animates in: the engine's clock is already running when the snapshot
- * arrives, so the question and the inputs are usable on the first frame.
+ * A timed question opens with a lead-in (`leadInMs > 0`): the prompt is there to be read, the answers are
+ * placeholders and the timer stands full. Input opens on the snapshot that starts the clock, never on a local
+ * countdown, because the engine ignores anything sent before it.
  */
 @Composable
 fun PlayScreen(
     active: GameUi.Active,
+    /** The game's finished questions, for the progress bar. */
+    review: List<ReviewEntry>,
     flagged: Boolean,
-    onToggleFlag: () -> Unit,
+    /** Opens the "why?" dialog, or takes the flag back. */
+    onFlag: () -> Unit,
+    /** Something is open on top of the reveal, so it should not turn to the scores underneath. */
+    paused: Boolean,
+    hintsSeen: Set<String>,
+    onHintSeen: (Hint) -> Unit,
+    soundOn: Boolean,
+    onToggleSound: () -> Unit,
     feedback: Feedback,
     onAnswer: (String) -> Unit,
     onNext: () -> Unit,
@@ -125,17 +148,28 @@ fun PlayScreen(
     val reduced = Trivia.reducedMotion
     val multiplayer = !room.solo
     val reveal = round.reveal.takeIf { room.phase == RoomPhase.REVEAL }
+    val reading = reveal == null && round.leadInMs > 0
+    val taking = round.canAnswer(room.youId)
+    val result = room.you?.lastRound
+
+    // The clock has started: say so once per question, not again after a rotation.
+    var opened by rememberSaveable(round.index) { mutableStateOf(false) }
+    LaunchedEffect(round.index, reading) {
+        if (!reading && reveal == null && !opened) feedback.questionOpen()
+        if (!reading) opened = true
+    }
 
     // 400 ms hold before the answer shows, once per question.
     var revealShown by rememberSaveable(round.index) { mutableStateOf(false) }
     var animateReveal by remember(round.index) { mutableStateOf(false) }
+    var hint by rememberSaveable(round.index) { mutableStateOf<Hint?>(null) }
     LaunchedEffect(round.index, reveal != null) {
         if (reveal != null && !revealShown) {
             if (!reduced) delay(400)
+            hint = revealHint(result, hintsSeen)?.also(onHintSeen)
             animateReveal = true
             revealShown = true
-            val result = room.you?.lastRound
-            if (result?.correct == true) feedback.correct() else feedback.wrong()
+            feedback.reveal(revealCue(result, room.you?.streak ?: 0))
         }
     }
     val shown = reveal?.takeIf { revealShown }
@@ -144,7 +178,7 @@ fun PlayScreen(
     var pending by rememberSaveable(round.index) { mutableStateOf<String?>(null) }
     val chosen = round.yourAnswer ?: pending
     val answer: (String) -> Unit = { text ->
-        if (chosen == null && reveal == null) {
+        if (chosen == null && acceptsAnswer(round, room.youId)) {
             pending = text
             feedback.lockIn()
             onAnswer(text)
@@ -152,31 +186,51 @@ fun PlayScreen(
     }
 
     val timed = round.durationMs > 0
-    val remaining by rememberRemainingMs(active.receivedAt + round.remainingMs, running = timed && reveal == null)
+    val deadline = active.receivedAt + round.remainingMs
+    val ticking = timed && reveal == null && !reading
+    val clock by rememberRemainingMs(deadline, running = ticking)
+    val remaining = if (reading) round.durationMs else clock
+
+    // The last seconds only press a player who still has an answer to give.
+    val undecided = ticking && taking && chosen == null
+    var lastTick by remember(round.index) { mutableStateOf<Int?>(null) }
+    LaunchedEffect(round.index, undecided, deadline) {
+        while (undecided) {
+            val (second, wait) = Urgency.nextTick(deadline - SystemClock.elapsedRealtime(), lastTick) ?: break
+            delay(wait)
+            lastTick = second
+            feedback.tick()
+        }
+    }
 
     val advance: Advance? = shown?.let {
         val autoLeft by rememberRemainingMs(active.receivedAt + it.autoAdvanceMs, running = it.autoAdvanceMs > 0)
         val autoSeconds = if (it.autoAdvanceMs > 0) ((autoLeft + 999) / 1000).toInt() else null
-        val last = round.index + 1 >= (room.game?.totalQuestions ?: Int.MAX_VALUE)
+        val upcoming = upcomingAfter(round, room.game)
         if (room.isHost) {
-            Advance.Button(last = last, autoSeconds = autoSeconds)
+            Advance.Button(upcoming, autoSeconds)
         } else {
-            Advance.Waiting(room.players.firstOrNull { p -> p.id == room.hostId }?.name.orEmpty(), autoSeconds)
+            Advance.Waiting(upcoming, autoSeconds, room.players.firstOrNull { p -> p.id == room.hostId }?.name.orEmpty())
         }
     }
 
-    val banner: @Composable (Modifier) -> Unit = { modifier ->
+    val banner: @Composable (Modifier, Boolean) -> Unit = { modifier, capped ->
         if (shown != null && advance != null) {
             RevealBanner(
-                roundIndex = round.index,
-                kind = round.kind,
-                result = room.you?.lastRound,
-                correctAnswer = shown.correctAnswer,
-                explanation = shown.explanation,
+                round = round,
+                reveal = shown,
+                result = result,
+                streak = room.you?.streak ?: 0,
+                hint = hint,
+                onDismissHint = { hint = null },
                 flagged = flagged,
-                onToggleFlag = onToggleFlag,
+                onFlag = onFlag,
                 advance = advance,
-                onNext = onNext,
+                onNext = {
+                    feedback.tap()
+                    onNext()
+                },
+                capped = capped,
                 modifier = modifier,
             )
         }
@@ -184,8 +238,11 @@ fun PlayScreen(
     val question: @Composable () -> Unit = { QuestionBlock(round, wide = layout.wide && !layout.short) }
     val answers: @Composable () -> Unit = {
         AnswersBlock(
+            room = room,
             round = round,
             chosen = chosen,
+            reading = reading,
+            taking = taking,
             correctAnswer = shown?.correctAnswer,
             locked = reveal != null,
             animateReveal = animateReveal,
@@ -204,11 +261,17 @@ fun PlayScreen(
             .background(MaterialTheme.colorScheme.background)
             .windowInsetsPadding(WindowInsets.safeDrawing),
     ) {
-        GameTopBar(room, round, onClose)
-        Box(Modifier.padding(horizontal = 20.dp).height(28.dp), contentAlignment = Alignment.Center) {
-            if (timed && reveal == null) TimerBar(remaining, round.durationMs)
+        val outcomes = if (room.solo) review.filter { it.index < round.index || shown != null }.associate { it.index to verdictOf(it.result) } else null
+        val progress: @Composable (Modifier) -> Unit = { modifier -> QuestionProgressBar(round, room.game, outcomes, modifier) }
+        // A phone held upright is too narrow for thirty segments beside the score, so they get their own row there.
+        val inline = layout.wide || layout.short
+        GameTopBar(room, scoreSettled = reveal == null || shown != null, soundOn, onToggleSound, onClose, progress = if (inline) progress else null)
+        if (!inline) progress(Modifier.padding(horizontal = 20.dp))
+        Box(Modifier.padding(horizontal = 20.dp).heightIn(min = 28.dp), contentAlignment = Alignment.Center) {
+            if (timed && reveal == null) TimerBar(remaining, round.durationMs, urgent = undecided && remaining <= Urgency.SECONDS * 1000L)
         }
-        if (multiplayer && reveal == null) PresenceStrip(room, Modifier.padding(horizontal = 20.dp))
+        if (round.tieBreak && reveal == null) TieBreakBanner(room, round, Modifier.padding(horizontal = 20.dp).padding(bottom = 8.dp))
+        if (multiplayer && reveal == null) PresenceStrip(room, round, Modifier.padding(horizontal = 20.dp))
 
         when {
             // A phone on its side: question left, answers (then the reveal and scores) right.
@@ -227,7 +290,7 @@ fun PlayScreen(
                     ) { answers() }
                 } else {
                     LazyColumn(Modifier.weight(1f).fillMaxHeight()) {
-                        item(key = "banner") { banner(Modifier.padding(bottom = 12.dp)) }
+                        item(key = "banner") { banner(Modifier.padding(bottom = 12.dp), false) }
                         if (multiplayer) {
                             item(key = "header") { ScoreboardHeader(room) }
                             scoreboardRows(room, stage, tall = false)
@@ -242,8 +305,8 @@ fun PlayScreen(
                 horizontalArrangement = Arrangement.spacedBy(24.dp),
             ) {
                 Column(Modifier.weight(1f).fillMaxHeight()) {
-                    QuestionAndAnswers(round, question, answers, Modifier.weight(1f))
-                    banner(Modifier.padding(bottom = 16.dp))
+                    QuestionAndAnswers(pinned = false, question, answers, Modifier.weight(1f))
+                    CappedBanner(banner, Modifier.padding(bottom = 16.dp))
                 }
                 Column(Modifier.widthIn(max = 560.dp).weight(0.8f).fillMaxHeight()) {
                     ScoreboardHeader(room)
@@ -252,19 +315,51 @@ fun PlayScreen(
             }
 
             else -> Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
-                Column(Modifier.widthIn(max = 840.dp).fillMaxSize().padding(horizontal = 20.dp)) {
-                    // Phones show the answer first, then move to the scores by themselves; the player can flip back.
-                    var tab by rememberSaveable(round.index) { mutableIntStateOf(0) }
-                    var touched by rememberSaveable(round.index) { mutableStateOf(false) }
-                    if (multiplayer && shown != null) {
-                        LaunchedEffect(round.index) {
-                            if (tab == 0 && !touched) {
-                                delay(2_500)
-                                if (!touched) tab = 1
-                            }
+                // Phones show the answer first, then move to the scores by themselves; the player can flip back.
+                var tab by rememberSaveable(round.index) { mutableIntStateOf(0) }
+                var settled by rememberSaveable(round.index) { mutableStateOf(false) }
+                val waiting = multiplayer && shown != null && tab == 0 && !settled
+                var touching by remember(round.index) { mutableStateOf(false) }
+                val held by rememberUpdatedState(touching || paused)
+                if (waiting) {
+                    // Longer still for players whose accessibility settings ask for more time to read.
+                    val base = RevealPacing.holdMs(shown.explanation.length + if (hint != null) HINT_LENGTH else 0, shown.autoAdvanceMs)
+                    val holdMs = LocalAccessibilityManager.current?.calculateRecommendedTimeoutMillis(base, containsText = true) ?: base
+                    LaunchedEffect(round.index) {
+                        var left = holdMs
+                        while (left > 0) {
+                            delay(HOLD_STEP_MS)
+                            left = if (held) maxOf(left, RevealPacing.AFTER_TOUCH_MS) else left - HOLD_STEP_MS
                         }
+                        settled = true
+                        tab = 1
+                    }
+                }
+                Column(
+                    Modifier
+                        .widthIn(max = 840.dp)
+                        .fillMaxSize()
+                        .padding(horizontal = 20.dp)
+                        .then(
+                            if (!waiting) {
+                                Modifier
+                            } else {
+                                Modifier
+                                    .watchTouches(round.index) { touching = it }
+                                    // Taps on buttons and tabs are theirs; one anywhere else means "I have read it".
+                                    .pointerInput(round.index) {
+                                        detectTapGestures {
+                                            settled = true
+                                            tab = 1
+                                        }
+                                    }
+                            },
+                        ),
+                ) {
+                    if (multiplayer && shown != null) {
                         RevealTabs(tab) {
-                            touched = true
+                            feedback.tap()
+                            settled = true
                             tab = it
                         }
                     }
@@ -272,22 +367,44 @@ fun PlayScreen(
                         ScoreboardHeader(room, Modifier.padding(top = 8.dp))
                         LazyColumn(Modifier.weight(1f).fillMaxWidth()) { scoreboardRows(room, stage, tall = layout.wide) }
                     } else {
-                        QuestionAndAnswers(round, question, answers, Modifier.weight(1f))
+                        QuestionAndAnswers(pinned = round.kind == QuestionKind.FILL_IN && shown == null, question, answers, Modifier.weight(1f))
                     }
                     AnimatedVisibility(
                         visible = shown != null,
                         enter = if (reduced) fadeIn(tween(150)) else slideInVertically(tween(250)) { it } + fadeIn(tween(250)),
                     ) {
-                        // At large font sizes the banner may be taller than the space left: it scrolls rather than clips.
-                        BoxWithConstraints {
-                            Box(Modifier.heightIn(max = maxHeight * 0.62f).verticalScroll(rememberScrollState())) {
-                                banner(Modifier.padding(top = 8.dp, bottom = 12.dp))
-                            }
-                        }
+                        CappedBanner(banner, Modifier.padding(top = 8.dp, bottom = 12.dp))
                     }
                 }
             }
         }
+    }
+}
+
+private const val HOLD_STEP_MS = 100L
+
+/** Roughly what a one-time hint adds to the reading. */
+private const val HINT_LENGTH = 70
+
+/** Reports whether a finger is down anywhere in this element, without taking the touch from what is under it. */
+private fun Modifier.watchTouches(key: Any, onChange: (Boolean) -> Unit): Modifier = pointerInput(key) {
+    try {
+        awaitPointerEventScope {
+            while (true) {
+                val event = awaitPointerEvent(PointerEventPass.Initial)
+                onChange(event.changes.any { it.pressed })
+            }
+        }
+    } finally {
+        onChange(false)
+    }
+}
+
+/** The reveal banner. At large font sizes its text may not fit the space left, and scrolls. */
+@Composable
+private fun CappedBanner(banner: @Composable (Modifier, Boolean) -> Unit, modifier: Modifier) {
+    BoxWithConstraints {
+        Box(Modifier.heightIn(max = maxHeight * 0.62f)) { banner(modifier, true) }
     }
 }
 
@@ -308,17 +425,17 @@ private fun RevealTabs(selected: Int, onSelect: (Int) -> Unit) {
 
 /**
  * Question on top, answers at the bottom of whatever room there is. When the two do not fit (large
- * fonts, small screens) the whole column scrolls and nothing is truncated. A typed question instead pins
- * the field above the keyboard and lets only the question scroll.
+ * fonts, small screens) the whole column scrolls and nothing is truncated. While an answer is being typed the
+ * field is instead [pinned] above the keyboard and only the question scrolls.
  */
 @Composable
 private fun QuestionAndAnswers(
-    round: RoundState,
+    pinned: Boolean,
     question: @Composable () -> Unit,
     answers: @Composable () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    if (round.kind == QuestionKind.FILL_IN) {
+    if (pinned) {
         Column(modifier.fillMaxWidth()) {
             Box(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState())) { question() }
             Box(Modifier.fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) { answers() }
@@ -340,10 +457,20 @@ private fun QuestionAndAnswers(
 }
 
 @Composable
-private fun GameTopBar(room: RoomSnapshot, round: RoundState, onClose: () -> Unit) {
-    val total = room.game?.totalQuestions ?: (round.index + 1)
+private fun GameTopBar(
+    room: RoomSnapshot,
+    /** False in the beat before the answer shows, when the new score would give the result away. */
+    scoreSettled: Boolean,
+    soundOn: Boolean,
+    onToggleSound: () -> Unit,
+    onClose: () -> Unit,
+    /** The progress bar, when it fits between the buttons. */
+    progress: (@Composable (Modifier) -> Unit)?,
+) {
     val you = room.you
-    val score by animateIntAsState(you?.score ?: 0, tween(if (Trivia.reducedMotion) 0 else 600), label = "score")
+    val total = you?.let { if (scoreSettled) it.score else Standings.before(it) } ?: 0
+    val streak = you?.let { if (scoreSettled || it.lastRound?.correct != true) it.streak else it.streak - 1 } ?: 0
+    val score by animateIntAsState(total, tween(if (Trivia.reducedMotion) 0 else 600), label = "score")
     Row(
         Modifier.fillMaxWidth().padding(start = 4.dp, end = 16.dp).heightIn(min = 56.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -352,15 +479,9 @@ private fun GameTopBar(room: RoomSnapshot, round: RoundState, onClose: () -> Uni
         IconButton(onClick = onClose) {
             Icon(Icons.Rounded.Close, contentDescription = stringResource(if (room.solo) R.string.quit_game else R.string.leave_game))
         }
-        Text(
-            stringResource(R.string.question_progress, round.index + 1, total),
-            style = MaterialTheme.typography.titleMedium,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-            modifier = Modifier.weight(1f).semantics { heading() },
-        )
-        if (you != null && you.streak >= 3) {
-            val streakText = stringResource(R.string.streak_in_a_row, you.streak)
+        if (progress != null) progress(Modifier.weight(1f)) else Spacer(Modifier.weight(1f))
+        if (streak >= STREAK_FROM) {
+            val streakText = stringResource(R.string.streak_in_a_row, streak)
             Surface(shape = CircleShape, color = MaterialTheme.colorScheme.secondary, contentColor = MaterialTheme.colorScheme.onSecondary) {
                 Row(
                     Modifier.padding(horizontal = 10.dp, vertical = 6.dp).clearAndSetSemantics { contentDescription = streakText },
@@ -368,11 +489,24 @@ private fun GameTopBar(room: RoomSnapshot, round: RoundState, onClose: () -> Uni
                     horizontalArrangement = Arrangement.spacedBy(2.dp),
                 ) {
                     Icon(Icons.Rounded.Whatshot, contentDescription = null, modifier = Modifier.size(18.dp))
-                    Text(you.streak.toString(), style = TriviaType.scoreNumber)
+                    Text(streak.toString(), style = TriviaType.scoreNumber)
                 }
             }
         }
-        val scoreText = pluralStringResource(R.plurals.points_spoken, you?.score ?: 0, you?.score ?: 0)
+        val soundLabel = stringResource(R.string.sound_toggle)
+        val soundState = stringResource(if (soundOn) R.string.setting_on else R.string.setting_off)
+        IconToggleButton(
+            checked = soundOn,
+            onCheckedChange = { onToggleSound() },
+            modifier = Modifier.semantics { stateDescription = soundState },
+        ) {
+            Icon(
+                if (soundOn) Icons.AutoMirrored.Rounded.VolumeUp else Icons.AutoMirrored.Rounded.VolumeOff,
+                contentDescription = soundLabel,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        val scoreText = pluralStringResource(R.plurals.points_spoken, total, total)
         Surface(shape = CircleShape, color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer) {
             Text(
                 score.toString(),
@@ -385,16 +519,16 @@ private fun GameTopBar(room: RoomSnapshot, round: RoundState, onClose: () -> Uni
 
 /** Who has locked in, never what they picked. */
 @Composable
-private fun PresenceStrip(room: RoomSnapshot, modifier: Modifier = Modifier) {
-    val answered = room.players.count { it.answered }
-    val summary = stringResource(R.string.presence_answered, answered, room.players.size)
+private fun PresenceStrip(room: RoomSnapshot, round: RoundState, modifier: Modifier = Modifier) {
+    val playing = room.players.filter { round.canAnswer(it.id) }
+    val summary = stringResource(R.string.presence_answered, playing.count { it.answered }, playing.size)
     Row(
         modifier.fillMaxWidth().padding(bottom = 8.dp).clearAndSetSemantics { contentDescription = summary },
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         Row(Modifier.weight(1f, fill = false).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            room.players.forEach { p ->
+            playing.forEach { p ->
                 Avatar(p.name, p.id, size = 30.dp, dimmed = !p.connected || !p.answered, badge = if (p.answered) ({ TickBadge(14.dp) }) else null)
             }
         }
@@ -430,8 +564,13 @@ private fun QuestionBlock(round: RoundState, wide: Boolean) {
 
 @Composable
 private fun AnswersBlock(
+    room: RoomSnapshot,
     round: RoundState,
     chosen: String?,
+    /** The lead-in: the question is there to be read and answers are not open yet. */
+    reading: Boolean,
+    /** False for players watching a tie-break. */
+    taking: Boolean,
     correctAnswer: String?,
     locked: Boolean,
     animateReveal: Boolean,
@@ -441,8 +580,10 @@ private fun AnswersBlock(
 ) {
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
         if (round.kind == QuestionKind.MULTIPLE_CHOICE) {
+            val pickers = if (correctAnswer != null && !room.solo) room.players.groupBy { it.lastRound?.answer } else emptyMap()
+            val options = if (reading) AnswerTileStyle.entries.map { "" } else round.options
             val tile: @Composable (Int, Modifier) -> Unit = { index, modifier ->
-                val option = round.options[index]
+                val option = options[index]
                 val state = when {
                     correctAnswer != null -> when (option) {
                         correctAnswer -> TileState.CORRECT
@@ -450,10 +591,13 @@ private fun AnswersBlock(
                         else -> TileState.NEUTRAL
                     }
                     chosen != null -> if (option == chosen) TileState.CHOSEN else TileState.FADED
+                    !taking -> TileState.NEUTRAL
                     locked -> TileState.FADED
                     else -> TileState.OPEN
                 }
-                AnswerTile(
+                if (reading) {
+                    SkeletonTile(AnswerTileStyle.forIndex(index), modifier, minHeight = if (grid) 88.dp else 64.dp)
+                } else AnswerTile(
                     style = AnswerTileStyle.forIndex(index),
                     text = option,
                     state = state,
@@ -461,11 +605,14 @@ private fun AnswersBlock(
                     modifier = modifier,
                     minHeight = if (grid) 88.dp else 64.dp,
                     animate = animateReveal,
+                    pickers = pickers[option].orEmpty().map { TilePicker(it.name, it.id, isYou = it.id == room.youId) },
                 )
             }
+            val soon = stringResource(R.string.answers_soon)
+            val group = if (reading) Modifier.clearAndSetSemantics { contentDescription = soon } else Modifier
             if (grid) {
-                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    round.options.indices.chunked(2).forEach { pair ->
+                Column(group, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    options.indices.chunked(2).forEach { pair ->
                         Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             pair.forEach { tile(it, Modifier.weight(1f).fillMaxHeight()) }
                             if (pair.size == 1) Spacer(Modifier.weight(1f))
@@ -473,14 +620,23 @@ private fun AnswersBlock(
                     }
                 }
             } else {
-                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    round.options.indices.forEach { tile(it, Modifier.fillMaxWidth()) }
+                Column(group, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    options.indices.forEach { tile(it, Modifier.fillMaxWidth()) }
                 }
             }
         } else if (correctAnswer != null) {
-            TypedReveal(chosen, correctAnswer)
+            TypedReveal(if (room.solo) chosen else null, correctAnswer)
+            if (!room.solo) WhoTyped(room, Modifier.padding(top = 12.dp))
+        } else if (!taking) {
+            Text(
+                stringResource(R.string.tie_break_typing, playerNames(room.players.filter { round.canAnswer(it.id) }.map { it.name })),
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.padding(vertical = 16.dp),
+            )
         } else {
-            TypedAnswer(round.index, chosen, locked, onAnswer)
+            TypedAnswer(round.index, chosen, reading, locked, onAnswer)
         }
         if (waitingForOthers) {
             Text(
@@ -493,28 +649,35 @@ private fun AnswersBlock(
     }
 }
 
-/** One 56dp field, focused as soon as the question appears; the keyboard's action key submits. */
+/** One 56dp field, focused as soon as answers open; the keyboard's action key submits. Disabled while [reading]. */
 @Composable
-private fun TypedAnswer(roundIndex: Int, chosen: String?, locked: Boolean, onAnswer: (String) -> Unit) {
+private fun TypedAnswer(roundIndex: Int, chosen: String?, reading: Boolean, locked: Boolean, onAnswer: (String) -> Unit) {
     var text by rememberSaveable(roundIndex) { mutableStateOf("") }
     val focus = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
     val done = chosen != null || locked
-    LaunchedEffect(roundIndex, done) {
-        if (done) keyboard?.hide() else runCatching { focus.requestFocus() }
+    val open = !done && !reading
+    LaunchedEffect(roundIndex, open, done) {
+        if (done) keyboard?.hide() else if (open) runCatching { focus.requestFocus() }
     }
     val submit = {
         val answer = text.trim()
-        if (answer.isNotEmpty() && !done) onAnswer(answer)
+        if (answer.isNotEmpty() && open) onAnswer(answer)
     }
     Column(Modifier.widthIn(max = 480.dp).fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         OutlinedTextField(
             value = chosen ?: text,
-            onValueChange = { if (!done) text = it.take(80) },
-            enabled = !done,
+            onValueChange = { if (open) text = it.take(80) },
+            enabled = open,
             singleLine = true,
             textStyle = TriviaType.answer,
-            label = { Text(stringResource(if (chosen != null) R.string.typed_locked_label else R.string.typed_label)) },
+            label = { Text(stringResource(
+                            when {
+                                chosen != null -> R.string.typed_locked_label
+                                reading -> R.string.typed_soon_label
+                                else -> R.string.typed_label
+                            },
+                        )) },
             shape = TileShape,
             keyboardOptions = KeyboardOptions(
                 capitalization = KeyboardCapitalization.None,
@@ -527,7 +690,7 @@ private fun TypedAnswer(roundIndex: Int, chosen: String?, locked: Boolean, onAns
                 if (chosen != null) {
                     Icon(Icons.Rounded.Lock, contentDescription = null)
                 } else {
-                    FilledIconButton(onClick = submit, enabled = text.isNotBlank() && !done, modifier = Modifier.padding(end = 4.dp)) {
+                    FilledIconButton(onClick = submit, enabled = text.isNotBlank() && open, modifier = Modifier.padding(end = 4.dp)) {
                         Icon(Icons.AutoMirrored.Rounded.Send, contentDescription = stringResource(R.string.typed_submit))
                     }
                 }
