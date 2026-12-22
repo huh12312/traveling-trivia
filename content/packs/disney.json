@@ -1,0 +1,3691 @@
+{
+  "id": "disney",
+  "name": "Disney",
+  "description": "Princesses, villains, sidekicks and songs from Disney and Pixar's animated classics.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dis-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the name of Mickey Mouse's pet dog?",
+      "answer": "Pluto",
+      "aliases": [],
+      "distractors": [
+        "Goofy",
+        "Max",
+        "Dug"
+      ],
+      "fillIn": true,
+      "explanation": "Pluto is Mickey's loyal pet and, unlike Goofy, behaves like a real dog.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-e-002",
+      "difficulty": "easy",
+      "prompt": "In the animated film The Lion King, who is Simba's father?",
+      "answer": "Mufasa",
+      "aliases": [
+        "King Mufasa"
+      ],
+      "distractors": [
+        "Scar",
+        "Rafiki",
+        "Zazu"
+      ],
+      "fillIn": true,
+      "explanation": "Mufasa rules the Pride Lands until his brother Scar betrays him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-003",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Pumbaa in the animated film The Lion King?",
+      "answer": "Warthog",
+      "aliases": [
+        "Wart hog"
+      ],
+      "distractors": [
+        "Meerkat",
+        "Hyena",
+        "Hornbill"
+      ],
+      "fillIn": true,
+      "explanation": "Pumbaa the warthog shares his carefree jungle life with Timon the meerkat.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-004",
+      "difficulty": "easy",
+      "prompt": "Which \"no worries\" motto do Timon and Pumbaa teach young Simba?",
+      "answer": "Hakuna Matata",
+      "aliases": [],
+      "distractors": [
+        "Asante Sana",
+        "Higitus Figitus",
+        "Bibbidi-Bobbidi-Boo"
+      ],
+      "fillIn": true,
+      "explanation": "The motto is a Swahili phrase and the title of one of the film's best-known songs.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "dis-e-005",
+      "difficulty": "easy",
+      "prompt": "What does Ariel give Ursula in exchange for becoming human in the animated film The Little Mermaid?",
+      "answer": "Her voice",
+      "aliases": [
+        "Voice",
+        "Singing voice"
+      ],
+      "distractors": [
+        "Her name",
+        "Her memory",
+        "Her red hair"
+      ],
+      "fillIn": true,
+      "explanation": "Ursula traps Ariel's voice in a seashell she wears around her neck.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "dis-e-006",
+      "difficulty": "easy",
+      "prompt": "Which crab is ordered by King Triton to keep an eye on Ariel?",
+      "answer": "Sebastian",
+      "aliases": [],
+      "distractors": [
+        "Flounder",
+        "Scuttle",
+        "Tamatoa"
+      ],
+      "fillIn": true,
+      "explanation": "Sebastian is also Triton's court composer.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-007",
+      "difficulty": "easy",
+      "prompt": "What does Cinderella lose on the palace steps as she flees the ball?",
+      "answer": "A glass slipper",
+      "aliases": [
+        "Glass slipper",
+        "Slipper",
+        "Shoe",
+        "Her shoe",
+        "Glass shoe"
+      ],
+      "distractors": [
+        "A pearl necklace",
+        "A silver glove",
+        "A lace fan"
+      ],
+      "fillIn": true,
+      "explanation": "The slipper lets the Grand Duke's search lead back to Cinderella.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-e-008",
+      "difficulty": "easy",
+      "prompt": "Cinderella's Fairy Godmother turns what into a coach?",
+      "answer": "A pumpkin",
+      "aliases": [
+        "Pumpkin"
+      ],
+      "distractors": [
+        "A melon",
+        "A teapot",
+        "A wheelbarrow"
+      ],
+      "fillIn": true,
+      "explanation": "The mice become horses to pull the pumpkin coach to the ball.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-e-009",
+      "difficulty": "easy",
+      "prompt": "What poisoned fruit does the Evil Queen give Snow White?",
+      "answer": "An apple",
+      "aliases": [
+        "Apple",
+        "Red apple"
+      ],
+      "distractors": [
+        "A pear",
+        "A peach",
+        "A plum"
+      ],
+      "fillIn": true,
+      "explanation": "The disguised Queen claims it is a magic wishing apple.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-e-010",
+      "difficulty": "easy",
+      "prompt": "What do Aladdin and Jasmine ride while singing \"A Whole New World\"?",
+      "answer": "A magic carpet",
+      "aliases": [
+        "Magic carpet",
+        "Carpet",
+        "Flying carpet"
+      ],
+      "distractors": [
+        "A royal elephant",
+        "A golden chariot",
+        "A winged horse"
+      ],
+      "fillIn": true,
+      "explanation": "The carpet comes from the Cave of Wonders and has a personality of its own.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the name of Jafar's talking parrot in the animated film Aladdin?",
+      "answer": "Iago",
+      "aliases": [],
+      "distractors": [
+        "Abu",
+        "Rajah",
+        "Zazu"
+      ],
+      "fillIn": true,
+      "explanation": "Iago is Jafar's loudmouthed partner in crime.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-012",
+      "difficulty": "easy",
+      "prompt": "Which enchanted candelabra welcomes Belle to the Beast's castle?",
+      "answer": "Lumiere",
+      "aliases": [],
+      "distractors": [
+        "Cogsworth",
+        "Chip",
+        "LeFou"
+      ],
+      "fillIn": true,
+      "explanation": "Lumiere leads the dinner show in the song \"Be Our Guest\".",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-013",
+      "difficulty": "easy",
+      "prompt": "Which enchanted flower sits under a glass dome in the Beast's castle?",
+      "answer": "A rose",
+      "aliases": [
+        "Rose"
+      ],
+      "distractors": [
+        "A lily",
+        "A tulip",
+        "An orchid"
+      ],
+      "fillIn": true,
+      "explanation": "The Beast must learn to love and be loved before the last petal falls.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-e-014",
+      "difficulty": "easy",
+      "prompt": "Who is Elsa's younger sister in Frozen?",
+      "answer": "Anna",
+      "aliases": [
+        "Princess Anna"
+      ],
+      "distractors": [
+        "Merida",
+        "Rapunzel",
+        "Moana"
+      ],
+      "fillIn": true,
+      "explanation": "Anna sets out to find Elsa after an eternal winter falls on their kingdom.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-e-015",
+      "difficulty": "easy",
+      "prompt": "Which cheerful character in Frozen dreams of experiencing summer?",
+      "answer": "Olaf",
+      "aliases": [],
+      "distractors": [
+        "Sven",
+        "Hans",
+        "Kristoff"
+      ],
+      "fillIn": true,
+      "explanation": "Olaf the snowman sings about heat without realizing what it would do to him.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-016",
+      "difficulty": "easy",
+      "prompt": "Which space ranger becomes Andy's new favorite toy in Toy Story?",
+      "answer": "Buzz Lightyear",
+      "aliases": [
+        "Buzz"
+      ],
+      "distractors": [
+        "Stinky Pete",
+        "Slinky Dog",
+        "Emperor Zurg"
+      ],
+      "fillIn": true,
+      "explanation": "At first Buzz does not believe he is a toy.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-017",
+      "difficulty": "easy",
+      "prompt": "What kind of fish is Nemo in Finding Nemo?",
+      "answer": "Clownfish",
+      "aliases": [
+        "Clown fish",
+        "Anemonefish"
+      ],
+      "distractors": [
+        "Pufferfish",
+        "Blue tang",
+        "Angelfish"
+      ],
+      "fillIn": true,
+      "explanation": "Nemo and his father Marlin live in a sea anemone on the reef.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-018",
+      "difficulty": "easy",
+      "prompt": "Which forgetful blue fish helps Marlin search for his son?",
+      "answer": "Dory",
+      "aliases": [],
+      "distractors": [
+        "Coral",
+        "Pearl",
+        "Peach"
+      ],
+      "fillIn": true,
+      "explanation": "Dory has short-term memory loss but can read human writing.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-019",
+      "difficulty": "easy",
+      "prompt": "Which superhero in The Incredibles can stretch her body like rubber?",
+      "answer": "Elastigirl",
+      "aliases": [
+        "Helen Parr",
+        "Helen",
+        "Mrs. Incredible"
+      ],
+      "distractors": [
+        "Violet",
+        "Mirage",
+        "Edna Mode"
+      ],
+      "fillIn": true,
+      "explanation": "Elastigirl is Helen Parr, the mother of the superhero family.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-020",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Remy, the gifted cook in a Paris restaurant?",
+      "answer": "A rat",
+      "aliases": [
+        "Rat"
+      ],
+      "distractors": [
+        "A mouse",
+        "A squirrel",
+        "A hedgehog"
+      ],
+      "fillIn": true,
+      "explanation": "Remy hides under a chef's hat and guides Linguini by pulling his hair.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-021",
+      "difficulty": "easy",
+      "prompt": "What does Carl use to lift his house into the sky in Up?",
+      "answer": "Balloons",
+      "aliases": [
+        "Helium balloons"
+      ],
+      "distractors": [
+        "Propellers",
+        "Parachutes",
+        "Kites"
+      ],
+      "fillIn": true,
+      "explanation": "Carl once sold balloons for a living, and uses thousands of them to fly his home.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-022",
+      "difficulty": "easy",
+      "prompt": "Who is the red race car hero of Cars?",
+      "answer": "Lightning McQueen",
+      "aliases": [
+        "McQueen",
+        "Lightning"
+      ],
+      "distractors": [
+        "Doc Hudson",
+        "Chick Hicks",
+        "Tow Mater"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen is a rookie racer chasing the Piston Cup.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-023",
+      "difficulty": "easy",
+      "prompt": "What name does Sulley give the little girl who enters the monster world in Monsters, Inc.?",
+      "answer": "Boo",
+      "aliases": [],
+      "distractors": [
+        "Dot",
+        "Penny",
+        "Lilo"
+      ],
+      "fillIn": true,
+      "explanation": "Mike warns Sulley that naming her means he will get attached.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-024",
+      "difficulty": "easy",
+      "prompt": "Which emotion glows yellow and leads the team in Riley's mind in Inside Out?",
+      "answer": "Joy",
+      "aliases": [],
+      "distractors": [
+        "Sadness",
+        "Fear",
+        "Disgust"
+      ],
+      "fillIn": true,
+      "explanation": "Joy tries to keep Riley happy but learns that Sadness matters too.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-025",
+      "difficulty": "easy",
+      "prompt": "To which magical place does Peter Pan fly with the Darling children?",
+      "answer": "Never Land",
+      "aliases": [
+        "Neverland"
+      ],
+      "distractors": [
+        "Wonderland",
+        "Pleasure Island",
+        "Atlantica"
+      ],
+      "fillIn": true,
+      "explanation": "Peter follows the second star to the right to reach it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-e-026",
+      "difficulty": "easy",
+      "prompt": "Which animal follows Captain Hook around, hoping to eat the rest of him?",
+      "answer": "A crocodile",
+      "aliases": [
+        "Crocodile",
+        "Croc",
+        "Tick-Tock"
+      ],
+      "distractors": [
+        "A shark",
+        "An octopus",
+        "A whale"
+      ],
+      "fillIn": true,
+      "explanation": "A swallowed alarm clock ticks loudly enough to warn Hook it is near.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-e-027",
+      "difficulty": "easy",
+      "prompt": "Which jealous little fairy is Peter Pan's companion?",
+      "answer": "Tinker Bell",
+      "aliases": [
+        "Tink"
+      ],
+      "distractors": [
+        "Merryweather",
+        "Blue Fairy",
+        "Fauna"
+      ],
+      "fillIn": true,
+      "explanation": "Tinker Bell's pixie dust helps the children fly.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-028",
+      "difficulty": "easy",
+      "prompt": "Which hurrying character does Alice follow down a hole into Wonderland?",
+      "answer": "White Rabbit",
+      "aliases": [
+        "Rabbit"
+      ],
+      "distractors": [
+        "March Hare",
+        "Cheshire Cat",
+        "Mad Hatter"
+      ],
+      "fillIn": true,
+      "explanation": "He carries a large pocket watch and frets about being late.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-029",
+      "difficulty": "easy",
+      "prompt": "What makes Pinocchio's nose grow in the 1940 animated film?",
+      "answer": "Telling lies",
+      "aliases": [
+        "Lying",
+        "Lies",
+        "Telling a lie"
+      ],
+      "distractors": [
+        "Skipping school",
+        "Eating sweets",
+        "Making a wish"
+      ],
+      "fillIn": false,
+      "explanation": "The Blue Fairy tells him a lie keeps growing until it is as plain as the nose on his face.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-e-030",
+      "difficulty": "easy",
+      "prompt": "Who serves as Pinocchio's conscience in the 1940 animated film?",
+      "answer": "Jiminy Cricket",
+      "aliases": [
+        "Jiminy"
+      ],
+      "distractors": [
+        "Honest John",
+        "Geppetto",
+        "Figaro"
+      ],
+      "fillIn": true,
+      "explanation": "The Blue Fairy gives Jiminy the job.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-031",
+      "difficulty": "easy",
+      "prompt": "What is the name of Bambi's rabbit friend?",
+      "answer": "Thumper",
+      "aliases": [],
+      "distractors": [
+        "Flower",
+        "Faline",
+        "Ronno"
+      ],
+      "fillIn": true,
+      "explanation": "Thumper is named for his habit of thumping his foot on the ground.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-032",
+      "difficulty": "easy",
+      "prompt": "Who wants to make a coat from puppies in the animated film 101 Dalmatians?",
+      "answer": "Cruella de Vil",
+      "aliases": [
+        "Cruella",
+        "Cruella DeVille"
+      ],
+      "distractors": [
+        "Madam Mim",
+        "Lady Tremaine",
+        "Madame Medusa"
+      ],
+      "fillIn": true,
+      "explanation": "Cruella hires Jasper and Horace to steal the puppies.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-e-033",
+      "difficulty": "easy",
+      "prompt": "What food do Lady and Tramp share on their romantic dinner date?",
+      "answer": "Spaghetti",
+      "aliases": [
+        "Spaghetti and meatballs",
+        "Pasta"
+      ],
+      "distractors": [
+        "Pizza",
+        "Lasagna",
+        "Ravioli"
+      ],
+      "fillIn": true,
+      "explanation": "They end up nibbling the same strand and share a kiss.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "dis-e-034",
+      "difficulty": "easy",
+      "prompt": "Which easygoing bear befriends Mowgli in the animated film The Jungle Book?",
+      "answer": "Baloo",
+      "aliases": [],
+      "distractors": [
+        "Bagheera",
+        "Akela",
+        "Shere Khan"
+      ],
+      "fillIn": true,
+      "explanation": "Baloo sings \"The Bare Necessities\" to show Mowgli his relaxed way of life.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-035",
+      "difficulty": "easy",
+      "prompt": "What is Winnie the Pooh's favorite food?",
+      "answer": "Honey",
+      "aliases": [
+        "Hunny"
+      ],
+      "distractors": [
+        "Carrots",
+        "Thistles",
+        "Cookies"
+      ],
+      "fillIn": true,
+      "explanation": "Pooh keeps his supply in pots labeled \"hunny\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-036",
+      "difficulty": "easy",
+      "prompt": "Which of Winnie the Pooh's friends is a gloomy donkey?",
+      "answer": "Eeyore",
+      "aliases": [],
+      "distractors": [
+        "Tigger",
+        "Piglet",
+        "Gopher"
+      ],
+      "fillIn": true,
+      "explanation": "Eeyore's tail is attached with a tack and often goes missing.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-037",
+      "difficulty": "easy",
+      "prompt": "Which young Hawaiian girl adopts Stitch, believing he is a dog?",
+      "answer": "Lilo",
+      "aliases": [
+        "Lilo Pelekai"
+      ],
+      "distractors": [
+        "Nani",
+        "Moana",
+        "Mirabel"
+      ],
+      "fillIn": true,
+      "explanation": "Lilo finds him at an animal shelter.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-e-038",
+      "difficulty": "easy",
+      "prompt": "In Tangled, which part of Rapunzel does Mother Gothel use to stay young?",
+      "answer": "Her hair",
+      "aliases": [
+        "Hair",
+        "Magic hair",
+        "Golden hair"
+      ],
+      "distractors": [
+        "Her voice",
+        "Her blood",
+        "Her shadow"
+      ],
+      "fillIn": true,
+      "explanation": "Rapunzel's long golden hair glows with healing magic when she sings.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-e-039",
+      "difficulty": "easy",
+      "prompt": "Which small dragon helps Mulan in the 1998 animated film?",
+      "answer": "Mushu",
+      "aliases": [],
+      "distractors": [
+        "Cri-Kee",
+        "Khan",
+        "Sisu"
+      ],
+      "fillIn": true,
+      "explanation": "Mushu hopes to win back his place among the family guardians.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-040",
+      "difficulty": "easy",
+      "prompt": "Which shape-shifting demigod sails with Moana?",
+      "answer": "Maui",
+      "aliases": [],
+      "distractors": [
+        "Tamatoa",
+        "Chief Tui",
+        "Hei Hei"
+      ],
+      "fillIn": true,
+      "explanation": "Maui changes shape using his giant magical fish hook.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-041",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is police officer Judy Hopps in Zootopia?",
+      "answer": "A rabbit",
+      "aliases": [
+        "Rabbit",
+        "Bunny"
+      ],
+      "distractors": [
+        "A fox",
+        "An otter",
+        "A squirrel"
+      ],
+      "fillIn": true,
+      "explanation": "Judy is the first rabbit to join the city's police force.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-e-042",
+      "difficulty": "easy",
+      "prompt": "Which princess dreams of opening her own restaurant in New Orleans?",
+      "answer": "Tiana",
+      "aliases": [
+        "Princess Tiana"
+      ],
+      "distractors": [
+        "Belle",
+        "Merida",
+        "Pocahontas"
+      ],
+      "fillIn": true,
+      "explanation": "Tiana works hard as a waitress to save for the place she and her father dreamed of.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the name of the inflatable healthcare robot in Big Hero 6?",
+      "answer": "Baymax",
+      "aliases": [],
+      "distractors": [
+        "Wasabi",
+        "Tadashi",
+        "Fred"
+      ],
+      "fillIn": true,
+      "explanation": "Baymax was built by Hiro's older brother, Tadashi.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-e-044",
+      "difficulty": "easy",
+      "prompt": "In Encanto, which uncle does the family say they don't talk about?",
+      "answer": "Bruno",
+      "aliases": [
+        "Bruno Madrigal"
+      ],
+      "distractors": [
+        "Camilo",
+        "Félix",
+        "Agustín"
+      ],
+      "fillIn": true,
+      "explanation": "Bruno's gift is seeing the future, which got him blamed for bad news.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-045",
+      "difficulty": "easy",
+      "prompt": "What instrument does Miguel love to play in Coco?",
+      "answer": "Guitar",
+      "aliases": [
+        "The guitar",
+        "Acoustic guitar"
+      ],
+      "distractors": [
+        "Violin",
+        "Trumpet",
+        "Accordion"
+      ],
+      "fillIn": true,
+      "explanation": "Miguel practices in secret because his family has banned music.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-e-046",
+      "difficulty": "easy",
+      "prompt": "Who repairs the damage with a magic hammer in the arcade game where Wreck-It Ralph is the bad guy?",
+      "answer": "Fix-It Felix",
+      "aliases": [
+        "Felix",
+        "Fix-It Felix Jr."
+      ],
+      "distractors": [
+        "King Candy",
+        "Sergeant Calhoun",
+        "Surge Protector"
+      ],
+      "fillIn": true,
+      "explanation": "Felix fixes the apartment building that Ralph wrecks in every game.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-e-047",
+      "difficulty": "easy",
+      "prompt": "Who is Mickey Mouse's longtime sweetheart?",
+      "answer": "Minnie Mouse",
+      "aliases": [
+        "Minnie"
+      ],
+      "distractors": [
+        "Daisy Duck",
+        "Clarabelle Cow",
+        "Clara Cluck"
+      ],
+      "fillIn": true,
+      "explanation": "Minnie has appeared alongside Mickey since his earliest cartoons.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-e-048",
+      "difficulty": "easy",
+      "prompt": "Which fiery-haired villain rules the Underworld in Hercules?",
+      "answer": "Hades",
+      "aliases": [],
+      "distractors": [
+        "Hermes",
+        "Zeus",
+        "Apollo"
+      ],
+      "fillIn": true,
+      "explanation": "Hades plots to overthrow Zeus and take over Mount Olympus.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-e-049",
+      "difficulty": "easy",
+      "prompt": "What kind of animals raise Tarzan in the 1999 animated film?",
+      "answer": "Gorillas",
+      "aliases": [
+        "Apes",
+        "Gorilla"
+      ],
+      "distractors": [
+        "Leopards",
+        "Elephants",
+        "Baboons"
+      ],
+      "fillIn": true,
+      "explanation": "Kala adopts the orphaned baby after losing her own child.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "dis-e-050",
+      "difficulty": "easy",
+      "prompt": "On what does Princess Aurora prick her finger in Sleeping Beauty?",
+      "answer": "A spindle",
+      "aliases": [
+        "Spindle",
+        "Spinning wheel",
+        "Spinning wheel spindle"
+      ],
+      "distractors": [
+        "A rose thorn",
+        "A sewing pin",
+        "A hat pin"
+      ],
+      "fillIn": false,
+      "explanation": "Maleficent's curse says it will happen before sunset on Aurora's sixteenth birthday.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of the prince Ariel falls in love with in the animated film The Little Mermaid?",
+      "answer": "Eric",
+      "aliases": [
+        "Prince Eric"
+      ],
+      "distractors": [
+        "Phillip",
+        "Naveen",
+        "Florian"
+      ],
+      "fillIn": true,
+      "explanation": "Ariel rescues Eric when his ship is wrecked in a storm.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-m-002",
+      "difficulty": "medium",
+      "prompt": "What are the names of Ursula's two eels?",
+      "answer": "Flotsam and Jetsam",
+      "aliases": [
+        "Jetsam and Flotsam"
+      ],
+      "distractors": [
+        "Pain and Panic",
+        "Si and Am",
+        "Jasper and Horace"
+      ],
+      "fillIn": false,
+      "explanation": "The names are sailing terms for floating wreckage and for goods thrown overboard.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-m-003",
+      "difficulty": "medium",
+      "prompt": "What is the name of Princess Jasmine's pet tiger?",
+      "answer": "Rajah",
+      "aliases": [],
+      "distractors": [
+        "Abu",
+        "Shere Khan",
+        "Bagheera"
+      ],
+      "fillIn": true,
+      "explanation": "Rajah chases away suitors that Jasmine does not like.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-004",
+      "difficulty": "medium",
+      "prompt": "Aladdin and Jasmine live in which fictional city?",
+      "answer": "Agrabah",
+      "aliases": [],
+      "distractors": [
+        "Arendelle",
+        "Kumandra",
+        "Atlantica"
+      ],
+      "fillIn": true,
+      "explanation": "The Sultan's domed palace towers over Agrabah's busy marketplace.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-m-005",
+      "difficulty": "medium",
+      "prompt": "Which actor voiced the Genie in the 1992 animated film Aladdin?",
+      "answer": "Robin Williams",
+      "aliases": [],
+      "distractors": [
+        "Eddie Murphy",
+        "Billy Crystal",
+        "Danny DeVito"
+      ],
+      "fillIn": true,
+      "explanation": "Williams improvised many of the Genie's jokes and impressions.",
+      "tags": [
+        "voices"
+      ]
+    },
+    {
+      "id": "dis-m-006",
+      "difficulty": "medium",
+      "prompt": "Elsa is crowned queen of which kingdom in Frozen?",
+      "answer": "Arendelle",
+      "aliases": [],
+      "distractors": [
+        "Corona",
+        "Rosas",
+        "DunBroch"
+      ],
+      "fillIn": true,
+      "explanation": "Elsa's powers are revealed to Arendelle at her coronation party.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-m-007",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Pascal, Rapunzel's companion in Tangled?",
+      "answer": "A chameleon",
+      "aliases": [
+        "Chameleon"
+      ],
+      "distractors": [
+        "A gecko",
+        "A frog",
+        "An iguana"
+      ],
+      "fillIn": true,
+      "explanation": "Pascal changes color to hide, and also to show his feelings.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-008",
+      "difficulty": "medium",
+      "prompt": "What is Flynn Rider's real name in Tangled?",
+      "answer": "Eugene Fitzherbert",
+      "aliases": [
+        "Eugene"
+      ],
+      "distractors": [
+        "Edgar Fitzgerald",
+        "Edmund Fitzwilliam",
+        "Ernest Fitzpatrick"
+      ],
+      "fillIn": false,
+      "explanation": "He borrowed the name Flynn Rider from a storybook hero he loved as an orphan.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-m-009",
+      "difficulty": "medium",
+      "prompt": "What name does Mulan use while pretending to be a man in the 1998 animated film?",
+      "answer": "Ping",
+      "aliases": [
+        "Fa Ping"
+      ],
+      "distractors": [
+        "Ling",
+        "Yao",
+        "Shang"
+      ],
+      "fillIn": true,
+      "explanation": "She makes up the name on the spot when Captain Li Shang questions her.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "dis-m-010",
+      "difficulty": "medium",
+      "prompt": "Who leads the Hun army in the 1998 animated film Mulan?",
+      "answer": "Shan Yu",
+      "aliases": [],
+      "distractors": [
+        "Chi-Fu",
+        "Li Shang",
+        "Chien-Po"
+      ],
+      "fillIn": true,
+      "explanation": "Shan Yu invades China by crossing the Great Wall.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-m-011",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Meeko in Pocahontas?",
+      "answer": "A raccoon",
+      "aliases": [
+        "Raccoon"
+      ],
+      "distractors": [
+        "An otter",
+        "A badger",
+        "A beaver"
+      ],
+      "fillIn": true,
+      "explanation": "Meeko is always hungry and spends the film feuding with Percy the pug.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-012",
+      "difficulty": "medium",
+      "prompt": "Which stern judge raises Quasimodo in The Hunchback of Notre Dame?",
+      "answer": "Frollo",
+      "aliases": [
+        "Claude Frollo",
+        "Judge Claude Frollo",
+        "Judge Frollo"
+      ],
+      "distractors": [
+        "Phoebus",
+        "Clopin",
+        "Ratcliffe"
+      ],
+      "fillIn": true,
+      "explanation": "Frollo keeps Quasimodo hidden away in the cathedral's bell tower.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-m-013",
+      "difficulty": "medium",
+      "prompt": "What is the name of the winged horse in Hercules?",
+      "answer": "Pegasus",
+      "aliases": [],
+      "distractors": [
+        "Maximus",
+        "Samson",
+        "Philippe"
+      ],
+      "fillIn": true,
+      "explanation": "Zeus creates Pegasus from clouds as a gift for his baby son.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-014",
+      "difficulty": "medium",
+      "prompt": "Which satyr trains Hercules to become a hero?",
+      "answer": "Phil",
+      "aliases": [
+        "Philoctetes"
+      ],
+      "distractors": [
+        "Nessus",
+        "Hermes",
+        "Panic"
+      ],
+      "fillIn": true,
+      "explanation": "Phil's full name is Philoctetes, and he once trained Achilles.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-015",
+      "difficulty": "medium",
+      "prompt": "In which woods does Winnie the Pooh live?",
+      "answer": "Hundred Acre Wood",
+      "aliases": [
+        "100 Acre Wood",
+        "Hundred Acre Woods"
+      ],
+      "distractors": [
+        "Sherwood Forest",
+        "Enchanted Forest",
+        "Tulgey Wood"
+      ],
+      "fillIn": true,
+      "explanation": "Pooh shares the wood with Piglet, Rabbit, Owl, Kanga, Roo and others.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-m-016",
+      "difficulty": "medium",
+      "prompt": "Which orangutan wants Mowgli to teach him the secret of fire?",
+      "answer": "King Louie",
+      "aliases": [
+        "Louie"
+      ],
+      "distractors": [
+        "Colonel Hathi",
+        "Terk",
+        "Rafiki"
+      ],
+      "fillIn": true,
+      "explanation": "King Louie explains his wish in the song \"I Wan'na Be Like You\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-m-017",
+      "difficulty": "medium",
+      "prompt": "What is the name of Merlin's owl in The Sword in the Stone?",
+      "answer": "Archimedes",
+      "aliases": [],
+      "distractors": [
+        "Socrates",
+        "Aristotle",
+        "Pythagoras"
+      ],
+      "fillIn": true,
+      "explanation": "Archimedes is a grumpy but caring owl who can talk.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-018",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is the title hero of Disney's 1973 film Robin Hood?",
+      "answer": "A fox",
+      "aliases": [
+        "Fox",
+        "Red fox"
+      ],
+      "distractors": [
+        "A wolf",
+        "A badger",
+        "A raccoon"
+      ],
+      "fillIn": true,
+      "explanation": "Maid Marian is also a fox, while Little John is a bear.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-m-019",
+      "difficulty": "medium",
+      "prompt": "What is the name of the mother cat in The Aristocats?",
+      "answer": "Duchess",
+      "aliases": [],
+      "distractors": [
+        "Marie",
+        "Perdita",
+        "Dinah"
+      ],
+      "fillIn": true,
+      "explanation": "Duchess has three kittens: Marie, Berlioz and Toulouse.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the name of the father Dalmatian in the animated film 101 Dalmatians?",
+      "answer": "Pongo",
+      "aliases": [],
+      "distractors": [
+        "Patch",
+        "Copper",
+        "Lucky"
+      ],
+      "fillIn": true,
+      "explanation": "Pongo also narrates the opening of the story.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-m-021",
+      "difficulty": "medium",
+      "prompt": "What breed of dog is Lady in Lady and the Tramp?",
+      "answer": "Cocker spaniel",
+      "aliases": [
+        "American cocker spaniel",
+        "Spaniel"
+      ],
+      "distractors": [
+        "Beagle",
+        "Dachshund",
+        "Irish setter"
+      ],
+      "fillIn": true,
+      "explanation": "Lady is a Christmas gift from Jim Dear to Darling.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-m-022",
+      "difficulty": "medium",
+      "prompt": "What is the name of the dog who works as the Darling children's nursemaid in Peter Pan?",
+      "answer": "Nana",
+      "aliases": [],
+      "distractors": [
+        "Lady",
+        "Perdita",
+        "Bruno"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Darling sends Nana outside to be tied up, leaving the nursery unguarded.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-m-023",
+      "difficulty": "medium",
+      "prompt": "Who is Captain Hook's loyal but bumbling first mate?",
+      "answer": "Mr. Smee",
+      "aliases": [
+        "Smee"
+      ],
+      "distractors": [
+        "Mr. Snoops",
+        "Mr. Arrow",
+        "Mr. Starkey"
+      ],
+      "fillIn": true,
+      "explanation": "Smee wears a red cap and spends much of his time calming the captain.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-024",
+      "difficulty": "medium",
+      "prompt": "What is the name of the stepfamily's cat in the animated film Cinderella?",
+      "answer": "Lucifer",
+      "aliases": [],
+      "distractors": [
+        "Figaro",
+        "Bruno",
+        "Rufus"
+      ],
+      "fillIn": true,
+      "explanation": "Lucifer spends his days trying to catch Jaq and Gus.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-m-025",
+      "difficulty": "medium",
+      "prompt": "Which of the Seven Dwarfs has no beard?",
+      "answer": "Dopey",
+      "aliases": [],
+      "distractors": [
+        "Bashful",
+        "Happy",
+        "Sneezy"
+      ],
+      "fillIn": true,
+      "explanation": "Dopey also never speaks. Happy explains that he has never tried.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-m-026",
+      "difficulty": "medium",
+      "prompt": "What name do the three good fairies give Aurora while hiding her in the forest?",
+      "answer": "Briar Rose",
+      "aliases": [
+        "Rose"
+      ],
+      "distractors": [
+        "Lily Belle",
+        "Violet Dawn",
+        "Merry May"
+      ],
+      "fillIn": true,
+      "explanation": "Aurora grows up not knowing that she is a princess.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-m-027",
+      "difficulty": "medium",
+      "prompt": "Which household objects does Mickey bring to life to carry water in Fantasia?",
+      "answer": "Brooms",
+      "aliases": [
+        "Broom",
+        "Broomsticks",
+        "Broomstick"
+      ],
+      "distractors": [
+        "Mops",
+        "Ladders",
+        "Chairs"
+      ],
+      "fillIn": true,
+      "explanation": "The scene is set to \"The Sorcerer's Apprentice\" by Paul Dukas.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-m-028",
+      "difficulty": "medium",
+      "prompt": "In what year was the Mickey Mouse cartoon Steamboat Willie first released?",
+      "answer": "1928",
+      "aliases": [],
+      "distractors": [
+        "1923",
+        "1932",
+        "1937"
+      ],
+      "fillIn": false,
+      "explanation": "It premiered in New York on November 18, 1928.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-m-029",
+      "difficulty": "medium",
+      "prompt": "What was Walt Disney's first full-length animated feature film?",
+      "answer": "Snow White and the Seven Dwarfs",
+      "aliases": [
+        "Snow White"
+      ],
+      "distractors": [
+        "The Adventures of Ichabod and Mr. Toad",
+        "One Hundred and One Dalmatians",
+        "The Three Caballeros"
+      ],
+      "fillIn": false,
+      "explanation": "It premiered in December 1937 at the Carthay Circle Theatre in Los Angeles.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-m-030",
+      "difficulty": "medium",
+      "prompt": "In what year did the original Disneyland park open in California?",
+      "answer": "1955",
+      "aliases": [],
+      "distractors": [
+        "1950",
+        "1960",
+        "1965"
+      ],
+      "fillIn": false,
+      "explanation": "Walt Disney dedicated the park on July 17, 1955.",
+      "tags": [
+        "parks"
+      ]
+    },
+    {
+      "id": "dis-m-031",
+      "difficulty": "medium",
+      "prompt": "Which castle stands at the heart of the original Disneyland park in California?",
+      "answer": "Sleeping Beauty Castle",
+      "aliases": [
+        "Sleeping Beauty's Castle",
+        "Sleeping Beauty"
+      ],
+      "distractors": [
+        "Cinderella Castle",
+        "Snow White Castle",
+        "Rapunzel Castle"
+      ],
+      "fillIn": false,
+      "explanation": "Cinderella Castle is the centerpiece of the Magic Kingdom in Florida instead.",
+      "tags": [
+        "parks"
+      ]
+    },
+    {
+      "id": "dis-m-032",
+      "difficulty": "medium",
+      "prompt": "In what year was Pixar's first feature film, Toy Story, released?",
+      "answer": "1995",
+      "aliases": [],
+      "distractors": [
+        "1991",
+        "1998",
+        "2001"
+      ],
+      "fillIn": false,
+      "explanation": "Toy Story was the first feature film made entirely with computer animation.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-m-033",
+      "difficulty": "medium",
+      "prompt": "Which yodeling cowgirl joins the toys in Toy Story 2?",
+      "answer": "Jessie",
+      "aliases": [],
+      "distractors": [
+        "Bo Peep",
+        "Bonnie",
+        "Dolly"
+      ],
+      "fillIn": true,
+      "explanation": "Jessie belongs to the Woody's Roundup set along with Bullseye and Stinky Pete.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-034",
+      "difficulty": "medium",
+      "prompt": "Which strawberry-scented bear runs Sunnyside Daycare in Toy Story 3?",
+      "answer": "Lotso",
+      "aliases": [
+        "Lots-o'-Huggin' Bear",
+        "Lotso Huggin Bear",
+        "Lotso Bear"
+      ],
+      "distractors": [
+        "Chuckles",
+        "Trixie",
+        "Mr. Pricklepants"
+      ],
+      "fillIn": true,
+      "explanation": "His full name is Lots-o'-Huggin' Bear.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-035",
+      "difficulty": "medium",
+      "prompt": "What is the name of the inventive ant hero of A Bug's Life?",
+      "answer": "Flik",
+      "aliases": [],
+      "distractors": [
+        "Hopper",
+        "Heimlich",
+        "Slim"
+      ],
+      "fillIn": true,
+      "explanation": "Flik goes looking for warrior bugs and hires a circus troupe by mistake.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-036",
+      "difficulty": "medium",
+      "prompt": "Which sneaky rival of Sulley can blend into his surroundings in Monsters, Inc.?",
+      "answer": "Randall Boggs",
+      "aliases": [
+        "Randall"
+      ],
+      "distractors": [
+        "Henry J. Waternoose",
+        "Jeff Fungus",
+        "George Sanderson"
+      ],
+      "fillIn": false,
+      "explanation": "Randall secretly builds a machine to extract screams from children.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-037",
+      "difficulty": "medium",
+      "prompt": "To which city is Nemo taken after a diver catches him?",
+      "answer": "Sydney",
+      "aliases": [
+        "Sydney Australia"
+      ],
+      "distractors": [
+        "Melbourne",
+        "Brisbane",
+        "Perth"
+      ],
+      "fillIn": true,
+      "explanation": "Nemo ends up in a dentist's fish tank overlooking the harbor.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-038",
+      "difficulty": "medium",
+      "prompt": "Which designer creates superhero suits but refuses to add capes?",
+      "answer": "Edna Mode",
+      "aliases": [
+        "Edna"
+      ],
+      "distractors": [
+        "Evelyn Deavor",
+        "Mirage",
+        "Roz"
+      ],
+      "fillIn": true,
+      "explanation": "Edna lists several heroes whose capes led to disaster.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-039",
+      "difficulty": "medium",
+      "prompt": "In which small town does Lightning McQueen get stranded in Cars?",
+      "answer": "Radiator Springs",
+      "aliases": [],
+      "distractors": [
+        "Piston Valley",
+        "Gasket Gulch",
+        "Axle Junction"
+      ],
+      "fillIn": true,
+      "explanation": "The town on Route 66 faded away after the interstate bypassed it.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-040",
+      "difficulty": "medium",
+      "prompt": "What is the name of the sleek white robot WALL-E falls in love with?",
+      "answer": "EVE",
+      "aliases": [],
+      "distractors": [
+        "M-O",
+        "AUTO",
+        "GO-4"
+      ],
+      "fillIn": true,
+      "explanation": "EVE is sent to Earth to look for signs of plant life.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-041",
+      "difficulty": "medium",
+      "prompt": "Which South American landmark do Carl and Ellie dream of visiting in Up?",
+      "answer": "Paradise Falls",
+      "aliases": [],
+      "distractors": [
+        "Rainbow Falls",
+        "Victoria Falls",
+        "Crystal Falls"
+      ],
+      "fillIn": true,
+      "explanation": "Carl sets out to place their house beside the waterfall.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-042",
+      "difficulty": "medium",
+      "prompt": "Which Scottish princess is a skilled archer in Brave?",
+      "answer": "Merida",
+      "aliases": [
+        "Princess Merida"
+      ],
+      "distractors": [
+        "Elinor",
+        "Maudie",
+        "Eilonwy"
+      ],
+      "fillIn": true,
+      "explanation": "Merida competes for her own hand in an archery contest.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-043",
+      "difficulty": "medium",
+      "prompt": "Which singer does Miguel idolize at the start of Coco?",
+      "answer": "Ernesto de la Cruz",
+      "aliases": [
+        "Ernesto",
+        "De la Cruz"
+      ],
+      "distractors": [
+        "Héctor Rivera",
+        "Julio Rivera",
+        "Chicharrón"
+      ],
+      "fillIn": false,
+      "explanation": "Ernesto became famous for the song \"Remember Me\".",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-m-044",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Hei Hei, the stowaway on Moana's canoe?",
+      "answer": "A rooster",
+      "aliases": [
+        "Rooster",
+        "Chicken",
+        "Cockerel"
+      ],
+      "distractors": [
+        "A pig",
+        "A parrot",
+        "A seagull"
+      ],
+      "fillIn": true,
+      "explanation": "Hei Hei is not bright, but he does save the heart of Te Fiti from falling overboard.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-m-045",
+      "difficulty": "medium",
+      "prompt": "In Encanto, what magical gift does Luisa have?",
+      "answer": "Super strength",
+      "aliases": [
+        "Strength",
+        "Superhuman strength"
+      ],
+      "distractors": [
+        "Super hearing",
+        "Healing food",
+        "Shape-shifting"
+      ],
+      "fillIn": false,
+      "explanation": "Luisa reveals the strain of carrying everything in the song \"Surface Pressure\".",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-m-046",
+      "difficulty": "medium",
+      "prompt": "What candy-themed racing game is home to Vanellope in Wreck-It Ralph?",
+      "answer": "Sugar Rush",
+      "aliases": [],
+      "distractors": [
+        "Hero's Duty",
+        "Candy Dash",
+        "Turbo Time"
+      ],
+      "fillIn": true,
+      "explanation": "Vanellope is treated as an outcast because she glitches.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-m-047",
+      "difficulty": "medium",
+      "prompt": "What experiment number is Stitch in Lilo & Stitch?",
+      "answer": "626",
+      "aliases": [
+        "Experiment 626",
+        "Six two six"
+      ],
+      "distractors": [
+        "621",
+        "655",
+        "262"
+      ],
+      "fillIn": true,
+      "explanation": "Stitch was created by the alien scientist Jumba Jookiba.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-m-048",
+      "difficulty": "medium",
+      "prompt": "Emperor Kuzco is turned into which animal in The Emperor's New Groove?",
+      "answer": "A llama",
+      "aliases": [
+        "Llama"
+      ],
+      "distractors": [
+        "A donkey",
+        "A goat",
+        "An alpaca"
+      ],
+      "fillIn": true,
+      "explanation": "Yzma meant to poison him, but Kronk used the wrong potion.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-m-049",
+      "difficulty": "medium",
+      "prompt": "Which British pop star wrote the music for the songs in the 1994 film The Lion King?",
+      "answer": "Elton John",
+      "aliases": [
+        "Sir Elton John"
+      ],
+      "distractors": [
+        "Phil Collins",
+        "Sting",
+        "Peter Gabriel"
+      ],
+      "fillIn": true,
+      "explanation": "Elton John worked with lyricist Tim Rice.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "dis-m-050",
+      "difficulty": "medium",
+      "prompt": "What is the name of Goofy's son in A Goofy Movie?",
+      "answer": "Max",
+      "aliases": [
+        "Max Goof"
+      ],
+      "distractors": [
+        "PJ",
+        "Louie",
+        "Morty"
+      ],
+      "fillIn": true,
+      "explanation": "Goofy takes Max on a fishing trip in the 1995 film.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-001",
+      "difficulty": "hard",
+      "prompt": "How many older sisters does Ariel have in the 1989 film The Little Mermaid?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Five",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "All seven of King Triton's daughters have names beginning with A.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-002",
+      "difficulty": "hard",
+      "prompt": "What name does Ursula use when she disguises herself as a human in the 1989 film?",
+      "answer": "Vanessa",
+      "aliases": [],
+      "distractors": [
+        "Victoria",
+        "Marina",
+        "Vivian"
+      ],
+      "fillIn": true,
+      "explanation": "As Vanessa, Ursula uses Ariel's stolen voice to enchant Prince Eric.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-003",
+      "difficulty": "hard",
+      "prompt": "What does Scuttle the seagull call a fork in the 1989 film The Little Mermaid?",
+      "answer": "Dinglehopper",
+      "aliases": [
+        "A dinglehopper"
+      ],
+      "distractors": [
+        "Snarfblat",
+        "Thingamabob",
+        "Whozit"
+      ],
+      "fillIn": true,
+      "explanation": "Scuttle claims humans use it to comb their hair.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-h-004",
+      "difficulty": "hard",
+      "prompt": "What is the name of Belle's horse in the 1991 film Beauty and the Beast?",
+      "answer": "Philippe",
+      "aliases": [
+        "Phillipe"
+      ],
+      "distractors": [
+        "Major",
+        "Achilles",
+        "Buttercup"
+      ],
+      "fillIn": true,
+      "explanation": "Philippe returns home without Maurice, alerting Belle that something is wrong.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-h-005",
+      "difficulty": "hard",
+      "prompt": "What was the first animated film nominated for the Academy Award for Best Picture?",
+      "answer": "Beauty and the Beast",
+      "aliases": [],
+      "distractors": [
+        "The Lion King",
+        "Sleeping Beauty",
+        "Toy Story"
+      ],
+      "fillIn": true,
+      "explanation": "The 1991 film lost to The Silence of the Lambs.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-h-006",
+      "difficulty": "hard",
+      "prompt": "What are the names of Cinderella's two stepsisters in the 1950 film?",
+      "answer": "Anastasia and Drizella",
+      "aliases": [
+        "Drizella and Anastasia"
+      ],
+      "distractors": [
+        "Griselda and Prunella",
+        "Amelia and Gabrielle",
+        "Belinda and Esmerelda"
+      ],
+      "fillIn": false,
+      "explanation": "Their mother, Lady Tremaine, is Cinderella's cruel stepmother.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-007",
+      "difficulty": "hard",
+      "prompt": "What does the Evil Queen order the Huntsman to bring back in a box as proof?",
+      "answer": "Snow White's heart",
+      "aliases": [
+        "Heart",
+        "Her heart"
+      ],
+      "distractors": [
+        "Snow White's hair",
+        "Snow White's cape",
+        "Snow White's ring"
+      ],
+      "fillIn": false,
+      "explanation": "The Huntsman cannot go through with it and brings a pig's heart instead.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "dis-h-008",
+      "difficulty": "hard",
+      "prompt": "Which troublemaking boy turns into a donkey beside Pinocchio on Pleasure Island?",
+      "answer": "Lampwick",
+      "aliases": [],
+      "distractors": [
+        "Stromboli",
+        "Gideon",
+        "Skippy"
+      ],
+      "fillIn": true,
+      "explanation": "Lampwick's transformation warns Pinocchio of what is about to happen to him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the name of the mouse who becomes Dumbo's friend in the 1941 film?",
+      "answer": "Timothy",
+      "aliases": [
+        "Timothy Q. Mouse",
+        "Timothy Mouse"
+      ],
+      "distractors": [
+        "Bernard",
+        "Basil",
+        "Octavius"
+      ],
+      "fillIn": true,
+      "explanation": "Timothy uses a \"magic feather\" to persuade Dumbo that he can fly.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-h-010",
+      "difficulty": "hard",
+      "prompt": "What is the name of Alice's cat in the 1951 film Alice in Wonderland?",
+      "answer": "Dinah",
+      "aliases": [],
+      "distractors": [
+        "Duchess",
+        "Oliver",
+        "Mittens"
+      ],
+      "fillIn": true,
+      "explanation": "Alice is with Dinah by the river when she spots the White Rabbit.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-011",
+      "difficulty": "hard",
+      "prompt": "Which birds are used as croquet mallets in Disney's 1951 film Alice in Wonderland?",
+      "answer": "Flamingos",
+      "aliases": [
+        "Flamingo"
+      ],
+      "distractors": [
+        "Pelicans",
+        "Ostriches",
+        "Swans"
+      ],
+      "fillIn": true,
+      "explanation": "The balls are hedgehogs, and playing cards act as hoops.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-h-012",
+      "difficulty": "hard",
+      "prompt": "Behind which restaurant do Lady and Tramp have their famous dinner?",
+      "answer": "Tony's",
+      "aliases": [
+        "Tony's Restaurant",
+        "Tonys Town Square"
+      ],
+      "distractors": [
+        "Luigi's",
+        "Gino's",
+        "Mario's"
+      ],
+      "fillIn": true,
+      "explanation": "Tony and his cook Joe serenade the dogs with \"Bella Notte\".",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-013",
+      "difficulty": "hard",
+      "prompt": "How many puppies are in Pongo and Perdita's own litter in the 1961 film?",
+      "answer": "15",
+      "aliases": [],
+      "distractors": [
+        "9",
+        "12",
+        "20"
+      ],
+      "fillIn": true,
+      "explanation": "Cruella had bought the other 84 puppies from shops, making 99 in all before Pongo and Perdita join them.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-014",
+      "difficulty": "hard",
+      "prompt": "Which mouse is Bernard's partner in the Rescue Aid Society?",
+      "answer": "Miss Bianca",
+      "aliases": [
+        "Bianca"
+      ],
+      "distractors": [
+        "Miss Kitty",
+        "Miss Bunny",
+        "Miss Perla"
+      ],
+      "fillIn": true,
+      "explanation": "She chooses Bernard, the society's janitor, as her partner for the mission.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the name of the hound in The Fox and the Hound?",
+      "answer": "Copper",
+      "aliases": [],
+      "distractors": [
+        "Chief",
+        "Tod",
+        "Dodger"
+      ],
+      "fillIn": true,
+      "explanation": "Copper is raised to hunt alongside the older dog, Chief.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-016",
+      "difficulty": "hard",
+      "prompt": "Who is the villain of The Great Mouse Detective?",
+      "answer": "Professor Ratigan",
+      "aliases": [
+        "Ratigan"
+      ],
+      "distractors": [
+        "Professor Porter",
+        "Doctor Dawson",
+        "Doctor Facilier"
+      ],
+      "fillIn": true,
+      "explanation": "Ratigan hates being called a rat. He was voiced by Vincent Price.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-017",
+      "difficulty": "hard",
+      "prompt": "Which snake is Prince John's adviser in the 1973 film Robin Hood?",
+      "answer": "Sir Hiss",
+      "aliases": [
+        "Hiss"
+      ],
+      "distractors": [
+        "Trigger",
+        "Nutsy",
+        "Kaa"
+      ],
+      "fillIn": true,
+      "explanation": "Prince John repeatedly ignores or punishes Sir Hiss for his warnings.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-018",
+      "difficulty": "hard",
+      "prompt": "What is the name of the scheming butler in The Aristocats?",
+      "answer": "Edgar",
+      "aliases": [
+        "Edgar Balthazar"
+      ],
+      "distractors": [
+        "Horace",
+        "Grimsby",
+        "Alfred"
+      ],
+      "fillIn": true,
+      "explanation": "Edgar wants the cats out of the way so he can inherit Madame's fortune.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-019",
+      "difficulty": "hard",
+      "prompt": "Who leads the elephant patrol in the 1967 film The Jungle Book?",
+      "answer": "Colonel Hathi",
+      "aliases": [
+        "Hathi"
+      ],
+      "distractors": [
+        "Colonel Tantor",
+        "Captain Rama",
+        "Major Akela"
+      ],
+      "fillIn": false,
+      "explanation": "His wife Winifred and his small son also march in the patrol.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-020",
+      "difficulty": "hard",
+      "prompt": "What is the name of Simba's mother in the 1994 film The Lion King?",
+      "answer": "Sarabi",
+      "aliases": [],
+      "distractors": [
+        "Sarafina",
+        "Shenzi",
+        "Kala"
+      ],
+      "fillIn": true,
+      "explanation": "Sarabi leads the lionesses' hunting party during Scar's rule.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-021",
+      "difficulty": "hard",
+      "prompt": "Which hyena in the 1994 film The Lion King never speaks and only laughs?",
+      "answer": "Ed",
+      "aliases": [],
+      "distractors": [
+        "Banzai",
+        "Shenzi",
+        "Janja"
+      ],
+      "fillIn": true,
+      "explanation": "Ed is one of the three hyenas who serve Scar.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the name of Mulan's father in the 1998 animated film?",
+      "answer": "Fa Zhou",
+      "aliases": [
+        "Zhou"
+      ],
+      "distractors": [
+        "Fa Li",
+        "Li Shang",
+        "Chi-Fu"
+      ],
+      "fillIn": true,
+      "explanation": "Mulan takes his place in the army because of his old injury.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-023",
+      "difficulty": "hard",
+      "prompt": "How many Muses narrate the story in Disney's Hercules?",
+      "answer": "Five",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "Greek myth has nine Muses, but the film uses Calliope, Clio, Melpomene, Terpsichore and Thalia.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "dis-h-024",
+      "difficulty": "hard",
+      "prompt": "Which gorilla becomes Tarzan's adoptive mother in the 1999 film?",
+      "answer": "Kala",
+      "aliases": [],
+      "distractors": [
+        "Terk",
+        "Sabor",
+        "Tantor"
+      ],
+      "fillIn": true,
+      "explanation": "Glenn Close provided Kala's speaking voice.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-025",
+      "difficulty": "hard",
+      "prompt": "Who is the linguist hero of Atlantis: The Lost Empire?",
+      "answer": "Milo Thatch",
+      "aliases": [
+        "Milo",
+        "Milo James Thatch"
+      ],
+      "distractors": [
+        "Jim Hawkins",
+        "Lyle Rourke",
+        "Preston Whitmore"
+      ],
+      "fillIn": true,
+      "explanation": "Milo deciphers the Shepherd's Journal to help find the lost city.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the name of the shape-shifting pink blob in Treasure Planet?",
+      "answer": "Morph",
+      "aliases": [],
+      "distractors": [
+        "Doppler",
+        "Scroop",
+        "B.E.N."
+      ],
+      "fillIn": true,
+      "explanation": "Morph belongs to the cyborg John Silver.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-h-027",
+      "difficulty": "hard",
+      "prompt": "What is the name of the bear cub Kenai travels with in Brother Bear?",
+      "answer": "Koda",
+      "aliases": [],
+      "distractors": [
+        "Sitka",
+        "Denahi",
+        "Tuke"
+      ],
+      "fillIn": true,
+      "explanation": "Koda is searching for his mother and the salmon run.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-h-028",
+      "difficulty": "hard",
+      "prompt": "What animal does Yzma become at the climax of The Emperor's New Groove?",
+      "answer": "A cat",
+      "aliases": [
+        "Cat",
+        "Kitten",
+        "A kitten"
+      ],
+      "distractors": [
+        "A flea",
+        "A rat",
+        "An owl"
+      ],
+      "fillIn": true,
+      "explanation": "She drinks a potion during the scramble to turn Kuzco human again.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-h-029",
+      "difficulty": "hard",
+      "prompt": "What is the name of the streetwise cat in Bolt?",
+      "answer": "Mittens",
+      "aliases": [],
+      "distractors": [
+        "Rufus",
+        "Georgette",
+        "Penny"
+      ],
+      "fillIn": true,
+      "explanation": "Bolt believes Mittens works for the villain of his TV show.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-h-030",
+      "difficulty": "hard",
+      "prompt": "Which villain is also known as the Shadow Man in The Princess and the Frog?",
+      "answer": "Dr. Facilier",
+      "aliases": [
+        "Facilier",
+        "Doctor Facilier"
+      ],
+      "distractors": [
+        "Dr. Sweet",
+        "Lawrence",
+        "Big Daddy La Bouff"
+      ],
+      "fillIn": true,
+      "explanation": "Facilier owes a debt to his \"friends on the other side\".",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-031",
+      "difficulty": "hard",
+      "prompt": "What is the name of Rapunzel's kingdom in Tangled?",
+      "answer": "Corona",
+      "aliases": [],
+      "distractors": [
+        "Arendelle",
+        "Rosas",
+        "Andalasia"
+      ],
+      "fillIn": true,
+      "explanation": "The kingdom releases lanterns every year on the lost princess's birthday.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-032",
+      "difficulty": "hard",
+      "prompt": "Prince Hans in Frozen comes from which realm?",
+      "answer": "The Southern Isles",
+      "aliases": [
+        "Southern Isles",
+        "Southern Isle"
+      ],
+      "distractors": [
+        "The Northern Isles",
+        "The Western Reach",
+        "The Eastern Fjords"
+      ],
+      "fillIn": false,
+      "explanation": "Hans has twelve older brothers and no chance of ruling at home.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-033",
+      "difficulty": "hard",
+      "prompt": "What is the name of the mythical river of memory in Frozen II?",
+      "answer": "Ahtohallan",
+      "aliases": [],
+      "distractors": [
+        "Northuldra",
+        "Lalotai",
+        "Motunui"
+      ],
+      "fillIn": false,
+      "explanation": "Iduna sings about it in the lullaby \"All Is Found\".",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-034",
+      "difficulty": "hard",
+      "prompt": "On which island does Moana grow up?",
+      "answer": "Motunui",
+      "aliases": [],
+      "distractors": [
+        "Te Fiti",
+        "Lalotai",
+        "Atlantica"
+      ],
+      "fillIn": true,
+      "explanation": "Moana's father, Chief Tui, forbids sailing beyond the island's reef.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-035",
+      "difficulty": "hard",
+      "prompt": "What is the name of Judy Hopps's rural hometown in Zootopia?",
+      "answer": "Bunnyburrow",
+      "aliases": [
+        "Bunny Burrow"
+      ],
+      "distractors": [
+        "Tundratown",
+        "Little Rodentia",
+        "Carrot Creek"
+      ],
+      "fillIn": false,
+      "explanation": "Her parents run a carrot farm there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-036",
+      "difficulty": "hard",
+      "prompt": "King Magnifico rules which kingdom in Wish?",
+      "answer": "Rosas",
+      "aliases": [],
+      "distractors": [
+        "Corona",
+        "DunBroch",
+        "Kumandra"
+      ],
+      "fillIn": true,
+      "explanation": "The Mediterranean kingdom's people hand their wishes to the king.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dis-h-037",
+      "difficulty": "hard",
+      "prompt": "Who is King Candy revealed to be in Wreck-It Ralph?",
+      "answer": "Turbo",
+      "aliases": [],
+      "distractors": [
+        "Sour Bill",
+        "Gene",
+        "Clyde"
+      ],
+      "fillIn": true,
+      "explanation": "Turbo abandoned his own game years earlier and took over Sugar Rush.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-h-038",
+      "difficulty": "hard",
+      "prompt": "What is the name of Hiro's older brother in Big Hero 6?",
+      "answer": "Tadashi",
+      "aliases": [
+        "Tadashi Hamada"
+      ],
+      "distractors": [
+        "Wasabi",
+        "Callaghan",
+        "Krei"
+      ],
+      "fillIn": true,
+      "explanation": "Tadashi's death in a fire pushes Hiro to investigate.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the first name of Nemo's mother in Finding Nemo?",
+      "answer": "Coral",
+      "aliases": [],
+      "distractors": [
+        "Pearl",
+        "Peach",
+        "Deb"
+      ],
+      "fillIn": true,
+      "explanation": "Coral is lost to a barracuda attack at the start of the film.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the real name of Syndrome in The Incredibles?",
+      "answer": "Buddy Pine",
+      "aliases": [
+        "Buddy"
+      ],
+      "distractors": [
+        "Lucius Best",
+        "Bob Parr",
+        "Simon Paladino"
+      ],
+      "fillIn": true,
+      "explanation": "As a boy he tried to become Mr. Incredible's sidekick, IncrediBoy.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-041",
+      "difficulty": "hard",
+      "prompt": "Which feared critic reviews the restaurant at the end of Ratatouille?",
+      "answer": "Anton Ego",
+      "aliases": [
+        "Ego"
+      ],
+      "distractors": [
+        "Skinner",
+        "Auguste Gusteau",
+        "Horst"
+      ],
+      "fillIn": true,
+      "explanation": "Remy's dish takes him straight back to his childhood.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-042",
+      "difficulty": "hard",
+      "prompt": "Which movie musical does WALL-E watch over and over?",
+      "answer": "Hello, Dolly!",
+      "aliases": [
+        "Hello Dolly"
+      ],
+      "distractors": [
+        "Oklahoma!",
+        "Mary Poppins",
+        "My Fair Lady"
+      ],
+      "fillIn": true,
+      "explanation": "WALL-E learns about holding hands from the 1969 film.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-043",
+      "difficulty": "hard",
+      "prompt": "What is the name of the giant spaceship that carries humanity in WALL-E?",
+      "answer": "Axiom",
+      "aliases": [
+        "The Axiom"
+      ],
+      "distractors": [
+        "Legacy",
+        "Ulysses",
+        "Nautilus"
+      ],
+      "fillIn": true,
+      "explanation": "The Axiom's passengers have been in space for about 700 years.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-044",
+      "difficulty": "hard",
+      "prompt": "Riley's family moves to San Francisco from which US state in Inside Out?",
+      "answer": "Minnesota",
+      "aliases": [],
+      "distractors": [
+        "Michigan",
+        "Wisconsin",
+        "Montana"
+      ],
+      "fillIn": true,
+      "explanation": "Riley's love of ice hockey comes from her Minnesota childhood.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-045",
+      "difficulty": "hard",
+      "prompt": "What is the name of the street dog who follows Miguel in Coco?",
+      "answer": "Dante",
+      "aliases": [],
+      "distractors": [
+        "Pepita",
+        "Bruno",
+        "Diego"
+      ],
+      "fillIn": true,
+      "explanation": "Dante is a Xoloitzcuintli, the hairless national dog of Mexico.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-046",
+      "difficulty": "hard",
+      "prompt": "In which Italian seaside town is Luca set?",
+      "answer": "Portorosso",
+      "aliases": [
+        "Porto Rosso"
+      ],
+      "distractors": [
+        "Portofino",
+        "Porto Corsa",
+        "Positano"
+      ],
+      "fillIn": false,
+      "explanation": "Luca and Alberto enter the town's triathlon hoping to win a Vespa.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-h-047",
+      "difficulty": "hard",
+      "prompt": "Which lucky rabbit did Walt Disney lose the rights to before Mickey Mouse was created?",
+      "answer": "Oswald",
+      "aliases": [
+        "Oswald the Lucky Rabbit",
+        "Oswald the Rabbit"
+      ],
+      "distractors": [
+        "Thumper",
+        "Roger",
+        "Max Hare"
+      ],
+      "fillIn": true,
+      "explanation": "Disney regained the rights to Oswald from NBCUniversal in 2006.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-h-048",
+      "difficulty": "hard",
+      "prompt": "In what year did Walt Disney World open in Florida?",
+      "answer": "1971",
+      "aliases": [],
+      "distractors": [
+        "1966",
+        "1975",
+        "1982"
+      ],
+      "fillIn": false,
+      "explanation": "The Magic Kingdom opened on October 1, 1971.",
+      "tags": [
+        "parks"
+      ]
+    },
+    {
+      "id": "dis-h-049",
+      "difficulty": "hard",
+      "prompt": "How many \"happy haunts\" are said to live in the Haunted Mansion?",
+      "answer": "999",
+      "aliases": [],
+      "distractors": [
+        "666",
+        "777",
+        "1,313"
+      ],
+      "fillIn": true,
+      "explanation": "The Ghost Host says the mansion has 999 happy haunts, but there is room for 1,000.",
+      "tags": [
+        "parks"
+      ]
+    },
+    {
+      "id": "dis-h-050",
+      "difficulty": "hard",
+      "prompt": "Which city's Disneyland, opened in 1983, was the first Disney park outside the United States?",
+      "answer": "Tokyo",
+      "aliases": [
+        "Tokyo Japan"
+      ],
+      "distractors": [
+        "Paris",
+        "Hong Kong",
+        "Shanghai"
+      ],
+      "fillIn": true,
+      "explanation": "Tokyo Disneyland opened on April 15, 1983, in nearby Urayasu.",
+      "tags": [
+        "parks"
+      ]
+    },
+    {
+      "id": "dis-x-001",
+      "difficulty": "expert",
+      "prompt": "What is the name of Prince Phillip's horse in Sleeping Beauty (1959)?",
+      "answer": "Samson",
+      "aliases": [],
+      "distractors": [
+        "Major",
+        "Hercules",
+        "Achilles"
+      ],
+      "fillIn": true,
+      "explanation": "Phillip bribes Samson with extra oats and carrots to find the mysterious singer.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-x-002",
+      "difficulty": "expert",
+      "prompt": "Gus the mouse in Cinderella (1950) is short for what full name?",
+      "answer": "Octavius",
+      "aliases": [],
+      "distractors": [
+        "Augustus",
+        "Gustavus",
+        "Angus"
+      ],
+      "fillIn": true,
+      "explanation": "Cinderella names him Octavius, \"but for short we'll call you Gus\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-003",
+      "difficulty": "expert",
+      "prompt": "What is the surname of Cruella's henchmen Jasper and Horace in the 1961 film?",
+      "answer": "Badun",
+      "aliases": [
+        "Baddun"
+      ],
+      "distractors": [
+        "Snoops",
+        "Slade",
+        "Skinner"
+      ],
+      "fillIn": false,
+      "explanation": "Cruella hires the Badun brothers, a pair of bumbling burglars, to steal the puppies.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-x-004",
+      "difficulty": "expert",
+      "prompt": "What is the name of the huge diamond Madame Medusa seeks in The Rescuers?",
+      "answer": "The Devil's Eye",
+      "aliases": [
+        "Devil's Eye"
+      ],
+      "distractors": [
+        "The Tiger's Heart",
+        "The Pirate's Tear",
+        "The Bayou Star"
+      ],
+      "fillIn": false,
+      "explanation": "Medusa sends the orphan Penny down a cave to find it because she is small enough to fit.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-x-005",
+      "difficulty": "expert",
+      "prompt": "Which albatross flies Bernard and Bianca to Devil's Bayou in The Rescuers (1977)?",
+      "answer": "Orville",
+      "aliases": [],
+      "distractors": [
+        "Wilbur",
+        "Evinrude",
+        "Luke"
+      ],
+      "fillIn": true,
+      "explanation": "His brother Wilbur takes over in The Rescuers Down Under.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the giant golden eagle in The Rescuers Down Under?",
+      "answer": "Marahute",
+      "aliases": [],
+      "distractors": [
+        "Joanna",
+        "Faloo",
+        "Evinrude"
+      ],
+      "fillIn": false,
+      "explanation": "Cody frees Marahute from a trap, and she gives him one of her feathers.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the name of the magical pig in The Black Cauldron?",
+      "answer": "Hen Wen",
+      "aliases": [],
+      "distractors": [
+        "Fflewddur",
+        "Gurgi",
+        "Orwen"
+      ],
+      "fillIn": true,
+      "explanation": "Hen Wen can show visions, so the Horned King wants her to locate the cauldron.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "dis-x-008",
+      "difficulty": "expert",
+      "prompt": "Which kindly widow adopts Tod in The Fox and the Hound?",
+      "answer": "Widow Tweed",
+      "aliases": [
+        "Tweed"
+      ],
+      "distractors": [
+        "Widow Slade",
+        "Widow Tremaine",
+        "Widow Bonfamille"
+      ],
+      "fillIn": true,
+      "explanation": "She names him Tod because he reminds her of a toddler.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-009",
+      "difficulty": "expert",
+      "prompt": "What is the name of the loan shark in Oliver & Company?",
+      "answer": "Sykes",
+      "aliases": [
+        "Bill Sykes"
+      ],
+      "distractors": [
+        "Fagin",
+        "Ratigan",
+        "McLeach"
+      ],
+      "fillIn": true,
+      "explanation": "Sykes keeps two Dobermans called Roscoe and DeSoto.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-x-010",
+      "difficulty": "expert",
+      "prompt": "Which foster father takes in young Arthur in The Sword in the Stone?",
+      "answer": "Sir Ector",
+      "aliases": [
+        "Ector"
+      ],
+      "distractors": [
+        "Sir Kay",
+        "Sir Pellinore",
+        "Sir Bart"
+      ],
+      "fillIn": true,
+      "explanation": "Sir Ector is Kay's father and punishes young Arthur, nicknamed Wart, with demerits and kitchen chores.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-011",
+      "difficulty": "expert",
+      "prompt": "Which country singer voiced the rooster Alan-a-Dale in the 1973 film Robin Hood?",
+      "answer": "Roger Miller",
+      "aliases": [],
+      "distractors": [
+        "Johnny Cash",
+        "Glen Campbell",
+        "Willie Nelson"
+      ],
+      "fillIn": true,
+      "explanation": "Miller also wrote and performed songs for it, including \"Oo-De-Lally\".",
+      "tags": [
+        "voices"
+      ]
+    },
+    {
+      "id": "dis-x-012",
+      "difficulty": "expert",
+      "prompt": "What name is written above Winnie the Pooh's front door?",
+      "answer": "Sanders",
+      "aliases": [
+        "Mr. Sanders",
+        "Mr. Sanderz", "Sanderz"
+      ],
+      "distractors": [
+        "Trespassers",
+        "Robin",
+        "Milne"
+      ],
+      "fillIn": true,
+      "explanation": "In A. A. Milne's first chapter, Pooh lives \"under the name of Sanders\" because the name hangs over his door.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-013",
+      "difficulty": "expert",
+      "prompt": "What is Donald Duck's middle name, as shown in the cartoon Donald Gets Drafted?",
+      "answer": "Fauntleroy",
+      "aliases": [],
+      "distractors": [
+        "Ferdinand",
+        "Fitzgerald",
+        "Farnsworth"
+      ],
+      "fillIn": false,
+      "explanation": "The 1942 short shows the full name on his draft notice.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-x-014",
+      "difficulty": "expert",
+      "prompt": "In which 1934 cartoon did Donald Duck make his debut?",
+      "answer": "The Wise Little Hen",
+      "aliases": [
+        "Wise Little Hen"
+      ],
+      "distractors": [
+        "The Band Concert",
+        "Orphan's Benefit",
+        "The Ugly Duckling"
+      ],
+      "fillIn": false,
+      "explanation": "Donald fakes a stomachache to avoid helping the hen with her corn.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-x-015",
+      "difficulty": "expert",
+      "prompt": "What was Goofy's original name when he first appeared in 1932?",
+      "answer": "Dippy Dawg",
+      "aliases": [
+        "Dippy Dog"
+      ],
+      "distractors": [
+        "Dizzy Dawg",
+        "Dopey Dawg",
+        "Droopy Dawg"
+      ],
+      "fillIn": false,
+      "explanation": "He appeared as an audience member in Mickey's Revue.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-x-016",
+      "difficulty": "expert",
+      "prompt": "What was the first cartoon in Disney's Silly Symphony series, released in 1929?",
+      "answer": "The Skeleton Dance",
+      "aliases": [
+        "Skeleton Dance"
+      ],
+      "distractors": [
+        "The Old Mill",
+        "Three Little Pigs",
+        "Flowers and Trees"
+      ],
+      "fillIn": false,
+      "explanation": "Ub Iwerks animated much of this graveyard short.",
+      "tags": [
+        "classic shorts"
+      ]
+    },
+    {
+      "id": "dis-x-017",
+      "difficulty": "expert",
+      "prompt": "Which 1932 Disney short won the first Academy Award for animated short films?",
+      "answer": "Flowers and Trees",
+      "aliases": [],
+      "distractors": [
+        "Three Little Pigs",
+        "The Old Mill",
+        "The Tortoise and the Hare"
+      ],
+      "fillIn": false,
+      "explanation": "It was also the first cartoon made in full three-strip Technicolor.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-018",
+      "difficulty": "expert",
+      "prompt": "Which folk tune is played on farm animals in Steamboat Willie?",
+      "answer": "Turkey in the Straw",
+      "aliases": [],
+      "distractors": [
+        "Oh! Susanna",
+        "Yankee Doodle",
+        "Camptown Races"
+      ],
+      "fillIn": false,
+      "explanation": "A goat eats the sheet music and is cranked like a phonograph.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "dis-x-019",
+      "difficulty": "expert",
+      "prompt": "Which 1937 Silly Symphony introduced Disney's multiplane camera?",
+      "answer": "The Old Mill",
+      "aliases": [
+        "Old Mill"
+      ],
+      "distractors": [
+        "The Country Cousin",
+        "Water Babies",
+        "The Goddess of Spring"
+      ],
+      "fillIn": false,
+      "explanation": "The camera gave depth to scenes and was then used on Snow White.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-020",
+      "difficulty": "expert",
+      "prompt": "Which child star presented Walt Disney's special Oscar for Snow White in 1939?",
+      "answer": "Shirley Temple",
+      "aliases": [],
+      "distractors": [
+        "Judy Garland",
+        "Mickey Rooney",
+        "Deanna Durbin"
+      ],
+      "fillIn": true,
+      "explanation": "The award was one full-size statuette and seven miniature ones.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-021",
+      "difficulty": "expert",
+      "prompt": "Who provided the voice of Snow White in the 1937 film?",
+      "answer": "Adriana Caselotti",
+      "aliases": [
+        "Caselotti"
+      ],
+      "distractors": [
+        "Ilene Woods",
+        "Mary Costa",
+        "Kathryn Beaumont"
+      ],
+      "fillIn": false,
+      "explanation": "Caselotti was a teenager when she was cast in the role.",
+      "tags": [
+        "voices"
+      ]
+    },
+    {
+      "id": "dis-x-022",
+      "difficulty": "expert",
+      "prompt": "Which conductor shakes hands with Mickey Mouse in Fantasia (1940)?",
+      "answer": "Leopold Stokowski",
+      "aliases": [
+        "Stokowski"
+      ],
+      "distractors": [
+        "Arturo Toscanini",
+        "Leonard Bernstein",
+        "Eugene Ormandy"
+      ],
+      "fillIn": false,
+      "explanation": "Stokowski led the Philadelphia Orchestra for most of the film's soundtrack.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-023",
+      "difficulty": "expert",
+      "prompt": "What is the name of the winged demon in Fantasia's \"Night on Bald Mountain\"?",
+      "answer": "Chernabog",
+      "aliases": [],
+      "distractors": [
+        "Mor'du",
+        "Yen Sid",
+        "Monstro"
+      ],
+      "fillIn": false,
+      "explanation": "Church bells drive him away as the music moves into \"Ave Maria\".",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-x-024",
+      "difficulty": "expert",
+      "prompt": "What is the first name of the pistol-packing rooster in The Three Caballeros?",
+      "answer": "Panchito",
+      "aliases": [
+        "Panchito Pistoles"
+      ],
+      "distractors": [
+        "José",
+        "Pablo",
+        "Pedro"
+      ],
+      "fillIn": true,
+      "explanation": "Panchito represents Mexico, joining Donald and the Brazilian parrot José Carioca.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-025",
+      "difficulty": "expert",
+      "prompt": "Who is Ichabod Crane's rival for Katrina in Disney's 1949 Sleepy Hollow story?",
+      "answer": "Brom Bones",
+      "aliases": [
+        "Brom"
+      ],
+      "distractors": [
+        "Baltus Van Tassel",
+        "Mr. Winkie",
+        "Angus MacBadger"
+      ],
+      "fillIn": true,
+      "explanation": "Brom frightens Ichabod with the song about the Headless Horseman.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-026",
+      "difficulty": "expert",
+      "prompt": "In which US city was Walt Disney born in 1901?",
+      "answer": "Chicago",
+      "aliases": [
+        "Chicago Illinois"
+      ],
+      "distractors": [
+        "Kansas City",
+        "Marceline",
+        "Los Angeles"
+      ],
+      "fillIn": true,
+      "explanation": "His family moved to a farm in Marceline, Missouri, when he was four.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-027",
+      "difficulty": "expert",
+      "prompt": "What was the first name of Walt Disney's wife, who worked in the studio's ink and paint department?",
+      "answer": "Lillian",
+      "aliases": [],
+      "distractors": [
+        "Edna",
+        "Diane",
+        "Flora"
+      ],
+      "fillIn": true,
+      "explanation": "Lillian is credited with persuading Walt not to call his mouse Mortimer.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-028",
+      "difficulty": "expert",
+      "prompt": "Which attraction, opened in 1963, was Disneyland's first to feature Audio-Animatronics?",
+      "answer": "Enchanted Tiki Room",
+      "aliases": [
+        "Walt Disney's Enchanted Tiki Room",
+        "The Tiki Room"
+      ],
+      "distractors": [
+        "Haunted Mansion",
+        "Carousel of Progress",
+        "Country Bear Jamboree"
+      ],
+      "fillIn": false,
+      "explanation": "Its birds, flowers and tiki carvings sing to the audience.",
+      "tags": [
+        "parks"
+      ]
+    },
+    {
+      "id": "dis-x-029",
+      "difficulty": "expert",
+      "prompt": "What is the name of the lizard that serves McLeach in The Rescuers Down Under?",
+      "answer": "Joanna",
+      "aliases": [],
+      "distractors": [
+        "Frank",
+        "Krebbs",
+        "Nero"
+      ],
+      "fillIn": true,
+      "explanation": "Joanna is a goanna with a weakness for eggs.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the name of Mulan's dog in the 1998 animated film?",
+      "answer": "Little Brother",
+      "aliases": [],
+      "distractors": [
+        "Khan",
+        "Little Dragon",
+        "Lucky"
+      ],
+      "fillIn": true,
+      "explanation": "Mulan ties a sack of grain to him so he feeds the chickens while he runs.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "dis-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the name of Pocahontas's intended husband, a serious warrior?",
+      "answer": "Kocoum",
+      "aliases": [],
+      "distractors": [
+        "Namontack",
+        "Powhatan",
+        "Kekata"
+      ],
+      "fillIn": false,
+      "explanation": "Kocoum is shot by Thomas while fighting John Smith.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-032",
+      "difficulty": "expert",
+      "prompt": "What is the name of the lemur-raised iguanodon hero of Dinosaur (2000)?",
+      "answer": "Aladar",
+      "aliases": [],
+      "distractors": [
+        "Bruton",
+        "Kron",
+        "Zini"
+      ],
+      "fillIn": true,
+      "explanation": "Aladar's egg is carried to the lemurs' island by a pterosaur.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dis-x-033",
+      "difficulty": "expert",
+      "prompt": "What is the name of the submarine in Atlantis: The Lost Empire?",
+      "answer": "Ulysses",
+      "aliases": [
+        "The Ulysses"
+      ],
+      "distractors": [
+        "Nautilus",
+        "Leviathan",
+        "Odyssey"
+      ],
+      "fillIn": true,
+      "explanation": "The Leviathan destroys it early in the expedition.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the name of the ship that sets out to find Treasure Planet?",
+      "answer": "RLS Legacy",
+      "aliases": [
+        "Legacy",
+        "The Legacy"
+      ],
+      "distractors": [
+        "RLS Voyager",
+        "RLS Endeavour",
+        "RLS Hispaniola"
+      ],
+      "fillIn": false,
+      "explanation": "The initials honor Treasure Island author Robert Louis Stevenson.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "dis-x-035",
+      "difficulty": "expert",
+      "prompt": "To which fish does Lilo bring peanut butter sandwiches?",
+      "answer": "Pudge",
+      "aliases": [],
+      "distractors": [
+        "Scrump",
+        "Mertle",
+        "Gus"
+      ],
+      "fillIn": true,
+      "explanation": "Lilo believes that Pudge controls the weather.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the name of Pacha's wife in The Emperor's New Groove?",
+      "answer": "Chicha",
+      "aliases": [],
+      "distractors": [
+        "Chaca",
+        "Tipo",
+        "Yupi"
+      ],
+      "fillIn": true,
+      "explanation": "Chicha and the children trap Yzma and Kronk in a closet to buy Pacha time.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-037",
+      "difficulty": "expert",
+      "prompt": "Which yodeling cattle rustler is the villain of Home on the Range?",
+      "answer": "Alameda Slim",
+      "aliases": [
+        "Slim"
+      ],
+      "distractors": [
+        "Buck Cluck",
+        "Stinky Pete",
+        "Lucky Jack"
+      ],
+      "fillIn": false,
+      "explanation": "His yodeling puts cattle in a trance. Randy Quaid voiced him.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the name of the evil bowler hat in Meet the Robinsons?",
+      "answer": "Doris",
+      "aliases": [
+        "DOR-15"
+      ],
+      "distractors": [
+        "Carl",
+        "Mildred",
+        "Lucille"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the hat's model number, DOR-15.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dis-x-039",
+      "difficulty": "expert",
+      "prompt": "What name does Ray the firefly give the star he loves in The Princess and the Frog?",
+      "answer": "Evangeline",
+      "aliases": [],
+      "distractors": [
+        "Eudora",
+        "Celestine",
+        "Josephine"
+      ],
+      "fillIn": true,
+      "explanation": "He believes the evening star is another firefly.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-040",
+      "difficulty": "expert",
+      "prompt": "What is the name of Elsa and Anna's grandfather in Frozen II?",
+      "answer": "King Runeard",
+      "aliases": [
+        "Runeard"
+      ],
+      "distractors": [
+        "King Agnarr",
+        "King Fergus",
+        "King Stefan"
+      ],
+      "fillIn": false,
+      "explanation": "Runeard had a dam built that secretly harmed the Northuldra and their forest.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-041",
+      "difficulty": "expert",
+      "prompt": "What is Vanellope's surname in Wreck-It Ralph?",
+      "answer": "von Schweetz",
+      "aliases": [
+        "Schweetz",
+        "von Schweets"
+      ],
+      "distractors": [
+        "von Sugarplum",
+        "von Karamel",
+        "von Licorice"
+      ],
+      "fillIn": false,
+      "explanation": "Her true role in Sugar Rush is as its princess.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-042",
+      "difficulty": "expert",
+      "prompt": "What is the name of Hiro and Aunt Cass's cat in Big Hero 6?",
+      "answer": "Mochi",
+      "aliases": [],
+      "distractors": [
+        "Miso",
+        "Sushi",
+        "Tofu"
+      ],
+      "fillIn": true,
+      "explanation": "Baymax cuddles the cat and calls him a \"hairy baby\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "dis-x-043",
+      "difficulty": "expert",
+      "prompt": "What is the name of Merida's horse in Brave?",
+      "answer": "Angus",
+      "aliases": [],
+      "distractors": [
+        "Fergus",
+        "Hamish",
+        "Lachlan"
+      ],
+      "fillIn": true,
+      "explanation": "Angus is a big, sturdy draft horse and Merida's closest companion.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-x-044",
+      "difficulty": "expert",
+      "prompt": "What is the name of Sid's dog in Toy Story?",
+      "answer": "Scud",
+      "aliases": [],
+      "distractors": [
+        "Buster",
+        "Rex",
+        "Brutus"
+      ],
+      "fillIn": true,
+      "explanation": "Scud chases Woody and Buzz in the moving van sequence.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-x-045",
+      "difficulty": "expert",
+      "prompt": "At which restaurant does Mike take Celia for her birthday in Monsters, Inc.?",
+      "answer": "Harryhausen's",
+      "aliases": [
+        "Harryhausens",
+        "Harry Hausen's"
+      ],
+      "distractors": [
+        "Corman's",
+        "O'Brien's",
+        "Karloff's"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after stop-motion effects master Ray Harryhausen.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-x-046",
+      "difficulty": "expert",
+      "prompt": "What is the name of Syndrome's secret island in The Incredibles?",
+      "answer": "Nomanisan",
+      "aliases": [
+        "Nomanisan Island"
+      ],
+      "distractors": [
+        "Isla Nublar",
+        "Metroville",
+        "Isla del Mar"
+      ],
+      "fillIn": false,
+      "explanation": "The name is a play on the phrase \"no man is an island\".",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-x-047",
+      "difficulty": "expert",
+      "prompt": "What is the name of Barley's beloved van in Onward?",
+      "answer": "Guinevere",
+      "aliases": [],
+      "distractors": [
+        "Gwendolyn",
+        "Morgana",
+        "Rosalind"
+      ],
+      "fillIn": true,
+      "explanation": "Barley sacrifices the van to block the pursuing police.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-x-048",
+      "difficulty": "expert",
+      "prompt": "Which code, taken from a CalArts classroom number, is hidden in many Pixar films?",
+      "answer": "A113",
+      "aliases": [
+        "A-113"
+      ],
+      "distractors": [
+        "B117",
+        "A131",
+        "C101"
+      ],
+      "fillIn": true,
+      "explanation": "John Lasseter, Brad Bird and other animators studied in that room.",
+      "tags": [
+        "pixar"
+      ]
+    },
+    {
+      "id": "dis-x-049",
+      "difficulty": "expert",
+      "prompt": "Which 1988 short earned Pixar its first Academy Award?",
+      "answer": "Tin Toy",
+      "aliases": [],
+      "distractors": [
+        "Luxo Jr.",
+        "Geri's Game",
+        "Knick Knack"
+      ],
+      "fillIn": true,
+      "explanation": "A baby terrorizing a wind-up toy helped inspire Toy Story.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "dis-x-050",
+      "difficulty": "expert",
+      "prompt": "What is the surname of Ember's family in Elemental?",
+      "answer": "Lumen",
+      "aliases": [],
+      "distractors": [
+        "Ripple",
+        "Blaze",
+        "Flint"
+      ],
+      "fillIn": true,
+      "explanation": "When her parents arrive in Element City, an official who cannot spell their Firish names simply dubs them Bernie and Cinder.",
+      "tags": [
+        "pixar"
+      ]
+    }
+  ]
+}
