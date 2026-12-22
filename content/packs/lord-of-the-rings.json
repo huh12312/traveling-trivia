@@ -1,0 +1,3958 @@
+{
+  "id": "lord-of-the-rings",
+  "name": "Lord of the Rings",
+  "description": "Hobbits, wizards and the One Ring: the books and films of Tolkien's Middle-earth.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lotr-e-001",
+      "difficulty": "easy",
+      "prompt": "Which author wrote The Hobbit and The Lord of the Rings?",
+      "answer": "J.R.R. Tolkien",
+      "aliases": [
+        "Tolkien",
+        "JRR Tolkien",
+        "John Ronald Reuel Tolkien"
+      ],
+      "distractors": [
+        "C.S. Lewis",
+        "T.H. White",
+        "George MacDonald"
+      ],
+      "fillIn": true,
+      "explanation": "Tolkien published The Hobbit in 1937 and The Lord of the Rings in 1954-55.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-e-002",
+      "difficulty": "easy",
+      "prompt": "Which hobbit inherits the One Ring from Bilbo Baggins?",
+      "answer": "Frodo Baggins",
+      "aliases": [
+        "Frodo"
+      ],
+      "distractors": [
+        "Samwise Gamgee",
+        "Peregrin Took",
+        "Meriadoc Brandybuck"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo leaves the Ring, along with his home, to his young heir Frodo.",
+      "tags": [
+        "characters",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-e-003",
+      "difficulty": "easy",
+      "prompt": "What dazzling entertainment does Gandalf bring to Bilbo's birthday party?",
+      "answer": "Fireworks",
+      "aliases": [
+        "Firework",
+        "A firework display",
+        "Firework display",
+        "Rockets"
+      ],
+      "distractors": [
+        "Jugglers",
+        "Puppets",
+        "Kites"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf's rockets and a great red-golden dragon firework are the talk of the party.",
+      "tags": [
+        "characters",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-e-004",
+      "difficulty": "easy",
+      "prompt": "How many companions make up the Fellowship of the Ring?",
+      "answer": "Nine",
+      "aliases": [],
+      "distractors": [
+        "Seven",
+        "Eight",
+        "Twelve"
+      ],
+      "fillIn": true,
+      "explanation": "Four hobbits, two Men, an Elf, a Dwarf and a wizard set out together.",
+      "tags": [
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-e-005",
+      "difficulty": "easy",
+      "prompt": "Which dark, ash-covered land must Frodo enter to destroy the Ring?",
+      "answer": "Mordor",
+      "aliases": [
+        "Land of Shadow",
+        "The Black Land"
+      ],
+      "distractors": [
+        "Isengard",
+        "Harad",
+        "Angmar"
+      ],
+      "fillIn": true,
+      "explanation": "Mordor is walled in by mountains and watched from the Dark Tower.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-e-006",
+      "difficulty": "easy",
+      "prompt": "By what name is the creature Sméagol better known?",
+      "answer": "Gollum",
+      "aliases": [],
+      "distractors": [
+        "Shelob",
+        "Wormtongue",
+        "Smaug"
+      ],
+      "fillIn": true,
+      "explanation": "He is named for the horrible swallowing noise he makes in his throat.",
+      "tags": [
+        "characters",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-e-007",
+      "difficulty": "easy",
+      "prompt": "Which hobbit is Frodo's gardener and most faithful companion?",
+      "answer": "Samwise Gamgee",
+      "aliases": [
+        "Sam",
+        "Sam Gamgee",
+        "Samwise"
+      ],
+      "distractors": [
+        "Meriadoc Brandybuck",
+        "Peregrin Took",
+        "Fredegar Bolger"
+      ],
+      "fillIn": true,
+      "explanation": "Sam refuses to leave Frodo's side all the way to the end of the quest.",
+      "tags": [
+        "characters",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-e-008",
+      "difficulty": "easy",
+      "prompt": "Which member of the Fellowship is an Elf of Mirkwood?",
+      "answer": "Legolas",
+      "aliases": [
+        "Legolas Greenleaf"
+      ],
+      "distractors": [
+        "Gimli",
+        "Boromir",
+        "Aragorn"
+      ],
+      "fillIn": true,
+      "explanation": "Legolas, a keen-eyed archer, is chosen to represent the Elves.",
+      "tags": [
+        "fellowship",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-009",
+      "difficulty": "easy",
+      "prompt": "In which peaceful land of farms and hobbit-holes does the story begin?",
+      "answer": "The Shire",
+      "aliases": [],
+      "distractors": [
+        "Rohan",
+        "Gondor",
+        "Lothlórien"
+      ],
+      "fillIn": true,
+      "explanation": "The Shire is the quiet homeland of the hobbits in the north-west of Middle-earth.",
+      "tags": [
+        "places",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-e-010",
+      "difficulty": "easy",
+      "prompt": "What is the name of Bilbo's hobbit-hole in Hobbiton?",
+      "answer": "Bag End",
+      "aliases": [],
+      "distractors": [
+        "Brandy Hall",
+        "Crickhollow",
+        "Great Smials"
+      ],
+      "fillIn": true,
+      "explanation": "Bag End is dug into the Hill at Hobbiton and has a round green door.",
+      "tags": [
+        "places",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-e-011",
+      "difficulty": "easy",
+      "prompt": "Which Dark Lord forged the One Ring to rule all the others?",
+      "answer": "Sauron",
+      "aliases": [
+        "Lord Sauron",
+        "Sauron the Great"
+      ],
+      "distractors": [
+        "Saruman",
+        "Morgoth",
+        "The Witch-king"
+      ],
+      "fillIn": true,
+      "explanation": "Sauron poured much of his own power into the Ring, so its destruction would undo him.",
+      "tags": [
+        "villains",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-e-012",
+      "difficulty": "easy",
+      "prompt": "In the fires of which mountain was the One Ring made?",
+      "answer": "Mount Doom",
+      "aliases": [
+        "Orodruin",
+        "Mt Doom",
+        "Amon Amarth"
+      ],
+      "distractors": [
+        "The Lonely Mountain",
+        "Caradhras",
+        "Weathertop"
+      ],
+      "fillIn": true,
+      "explanation": "The Ring can only be unmade in the same fire where it was forged.",
+      "tags": [
+        "places",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-e-013",
+      "difficulty": "easy",
+      "prompt": "By what nickname is Aragorn known to the folk of Bree?",
+      "answer": "Strider",
+      "aliases": [],
+      "distractors": [
+        "Stormcrow",
+        "Greyhame",
+        "Ironfoot"
+      ],
+      "fillIn": true,
+      "explanation": "The Bree-folk know him only as a weather-beaten Ranger with long legs.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-014",
+      "difficulty": "easy",
+      "prompt": "Which heir of Isildur is crowned King of Gondor at the end of the story?",
+      "answer": "Aragorn",
+      "aliases": [
+        "Strider",
+        "Elessar",
+        "King Elessar",
+        "Aragorn Elessar",
+        "Aragorn II",
+        "Aragorn son of Arathorn"
+      ],
+      "distractors": [
+        "Boromir",
+        "Faramir",
+        "Éomer"
+      ],
+      "fillIn": true,
+      "explanation": "Aragorn takes the throne as King Elessar after Sauron's fall.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-e-015",
+      "difficulty": "easy",
+      "prompt": "What is the name of Gandalf's famously swift horse?",
+      "answer": "Shadowfax",
+      "aliases": [],
+      "distractors": [
+        "Snowmane",
+        "Hasufel",
+        "Brego"
+      ],
+      "fillIn": true,
+      "explanation": "Shadowfax is chief of the Mearas, the noblest horses of Rohan.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-e-016",
+      "difficulty": "easy",
+      "prompt": "What kind of creature is Smaug?",
+      "answer": "Dragon",
+      "aliases": [
+        "Fire-drake",
+        "Wyrm"
+      ],
+      "distractors": [
+        "Troll",
+        "Balrog",
+        "Warg"
+      ],
+      "fillIn": true,
+      "explanation": "Smaug is the fire-breathing dragon who seized the Dwarves' kingdom and treasure.",
+      "tags": [
+        "creatures",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-e-017",
+      "difficulty": "easy",
+      "prompt": "Which hobbit is the reluctant hero of The Hobbit?",
+      "answer": "Bilbo Baggins",
+      "aliases": [
+        "Bilbo"
+      ],
+      "distractors": [
+        "Frodo Baggins",
+        "Drogo Baggins",
+        "Bungo Baggins"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo is swept out of his comfortable home and into an adventure by Gandalf.",
+      "tags": [
+        "characters",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-e-018",
+      "difficulty": "easy",
+      "prompt": "What happens to a hobbit who slips the One Ring onto a finger?",
+      "answer": "They become invisible",
+      "aliases": [],
+      "distractors": [
+        "They grow to giant size",
+        "They can read minds",
+        "They fall into a deep sleep"
+      ],
+      "fillIn": false,
+      "explanation": "The Ring hides its wearer from ordinary sight, though not from the Ringwraiths.",
+      "tags": [
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-e-019",
+      "difficulty": "easy",
+      "prompt": "What are Treebeard and his tree-like kin called?",
+      "answer": "Ents",
+      "aliases": [
+        "Ent",
+        "Onodrim",
+        "Tree-herders",
+        "Shepherds of the trees"
+      ],
+      "distractors": [
+        "Trolls",
+        "Wargs",
+        "Wights"
+      ],
+      "fillIn": true,
+      "explanation": "The Ents are ancient shepherds of the trees who dwell in Fangorn Forest.",
+      "tags": [
+        "creatures",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-e-020",
+      "difficulty": "easy",
+      "prompt": "Who strikes the blow that destroys the Witch-king on the Pelennor Fields?",
+      "answer": "Éowyn",
+      "aliases": [
+        "Dernhelm",
+        "Lady Eowyn",
+        "Eowyn of Rohan"
+      ],
+      "distractors": [
+        "Théoden",
+        "Éomer",
+        "Aragorn"
+      ],
+      "fillIn": true,
+      "explanation": "Éowyn, helped by Merry's stab from behind, fulfils the prophecy that no man would slay him.",
+      "tags": [
+        "battles",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-021",
+      "difficulty": "easy",
+      "prompt": "In which hidden Elven valley is the Fellowship of the Ring formed?",
+      "answer": "Rivendell",
+      "aliases": [
+        "Imladris",
+        "The Last Homely House"
+      ],
+      "distractors": [
+        "Lothlórien",
+        "Mirkwood",
+        "The Grey Havens"
+      ],
+      "fillIn": true,
+      "explanation": "The Company of nine is chosen after a great council in Rivendell.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-e-022",
+      "difficulty": "easy",
+      "prompt": "Which Elven lady rules Lothlórien and gives gifts to the Fellowship?",
+      "answer": "Galadriel",
+      "aliases": [
+        "Lady Galadriel",
+        "The Lady of Lorien",
+        "The Lady of the Golden Wood"
+      ],
+      "distractors": [
+        "Arwen",
+        "Éowyn",
+        "Goldberry"
+      ],
+      "fillIn": true,
+      "explanation": "Galadriel gives each of the Company a parting gift before they take to the river.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-023",
+      "difficulty": "easy",
+      "prompt": "What kind of fiery demon does Gandalf battle on the bridge in Moria?",
+      "answer": "Balrog",
+      "aliases": [
+        "A Balrog",
+        "Durin's Bane",
+        "Balrog of Morgoth"
+      ],
+      "distractors": [
+        "Nazgûl",
+        "Cave-troll",
+        "Barrow-wight"
+      ],
+      "fillIn": true,
+      "explanation": "The Balrog, a spirit of flame and shadow, drags Gandalf down into the abyss.",
+      "tags": [
+        "creatures",
+        "villains"
+      ]
+    },
+    {
+      "id": "lotr-e-024",
+      "difficulty": "easy",
+      "prompt": "Which kingdom of grassy plains is famous for its horse-riding warriors?",
+      "answer": "Rohan",
+      "aliases": [
+        "The Riddermark",
+        "The Mark",
+        "Riddermark"
+      ],
+      "distractors": [
+        "Gondor",
+        "Harad",
+        "Dale"
+      ],
+      "fillIn": true,
+      "explanation": "The Rohirrim, the Riders of Rohan, are the finest horsemen in Middle-earth.",
+      "tags": [
+        "places",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-e-025",
+      "difficulty": "easy",
+      "prompt": "Who is King of Rohan when Gandalf comes to Edoras to rouse him from despair?",
+      "answer": "Théoden",
+      "aliases": [
+        "King Theoden",
+        "Theoden King",
+        "Theoden son of Thengel"
+      ],
+      "distractors": [
+        "Denethor",
+        "Éomer",
+        "Thengel"
+      ],
+      "fillIn": true,
+      "explanation": "Freed from a false counsellor's whispers, Théoden rides to war at the head of his people.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-026",
+      "difficulty": "easy",
+      "prompt": "Which white-robed wizard betrays Gandalf and breeds an army at Isengard?",
+      "answer": "Saruman",
+      "aliases": [
+        "Saruman the White",
+        "Sharkey",
+        "Curunir",
+        "Saruman of Many Colours"
+      ],
+      "distractors": [
+        "Radagast",
+        "Sauron",
+        "Gríma"
+      ],
+      "fillIn": true,
+      "explanation": "Saruman, head of the wizards' order, comes to desire the Ring for himself.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-027",
+      "difficulty": "easy",
+      "prompt": "What is the name of the Elvish blade that Bilbo passes on to Frodo?",
+      "answer": "Sting",
+      "aliases": [],
+      "distractors": [
+        "Glamdring",
+        "Orcrist",
+        "Andúril"
+      ],
+      "fillIn": true,
+      "explanation": "Sting is only a dagger by Elvish standards, but it makes a good sword for a hobbit.",
+      "tags": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-e-028",
+      "difficulty": "easy",
+      "prompt": "From what rare metal is the shining mail shirt that Bilbo gives Frodo made?",
+      "answer": "Mithril",
+      "aliases": [
+        "True-silver",
+        "Truesilver",
+        "Moria-silver"
+      ],
+      "distractors": [
+        "Silver",
+        "Steel",
+        "Platinum"
+      ],
+      "fillIn": true,
+      "explanation": "Mithril is a light metal, yet harder than tempered steel.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "lotr-e-029",
+      "difficulty": "easy",
+      "prompt": "Which member of the Fellowship tries to take the Ring from Frodo by force?",
+      "answer": "Boromir",
+      "aliases": [
+        "Boromir of Gondor",
+        "Boromir son of Denethor"
+      ],
+      "distractors": [
+        "Aragorn",
+        "Gimli",
+        "Legolas"
+      ],
+      "fillIn": true,
+      "explanation": "Boromir repents at once and dies defending Merry and Pippin from Orcs.",
+      "tags": [
+        "fellowship",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-030",
+      "difficulty": "easy",
+      "prompt": "What are the Dark Lord's nine Black Riders, once mortal Men, called?",
+      "answer": "Nazgûl",
+      "aliases": [
+        "Ringwraiths",
+        "Ring-wraiths",
+        "Ringwraith",
+        "The Nine"
+      ],
+      "distractors": [
+        "Uruk-hai",
+        "Barrow-wights",
+        "Easterlings"
+      ],
+      "fillIn": true,
+      "explanation": "The Nazgûl, or Ringwraiths, were enslaved by the nine rings given to Men.",
+      "tags": [
+        "villains",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-e-031",
+      "difficulty": "easy",
+      "prompt": "What is the Elvish waybread given to the Fellowship in Lothlórien called?",
+      "answer": "Lembas",
+      "aliases": [
+        "Lembas bread"
+      ],
+      "distractors": [
+        "Cram",
+        "Honey-cake",
+        "Seed-cake"
+      ],
+      "fillIn": true,
+      "explanation": "Thin cakes of lembas keep Frodo and Sam going on the long road to Mordor.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "lotr-e-032",
+      "difficulty": "easy",
+      "prompt": "Which Elf-maiden gives up her immortality to marry Aragorn?",
+      "answer": "Arwen",
+      "aliases": [
+        "Arwen Undomiel",
+        "Arwen Evenstar",
+        "Undomiel",
+        "Evenstar"
+      ],
+      "distractors": [
+        "Lúthien",
+        "Galadriel",
+        "Celebrían"
+      ],
+      "fillIn": true,
+      "explanation": "Arwen chooses a mortal life and becomes Queen of Gondor.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-033",
+      "difficulty": "easy",
+      "prompt": "Which Elf-lord, the father of Arwen, presides over the Council that decides the Ring's fate?",
+      "answer": "Elrond",
+      "aliases": [
+        "Elrond Half-elven",
+        "Elrond Halfelven",
+        "Lord Elrond",
+        "Elrond Peredhel"
+      ],
+      "distractors": [
+        "Celeborn",
+        "Thranduil",
+        "Círdan"
+      ],
+      "fillIn": true,
+      "explanation": "At the Council of Elrond it is decided that the Ring must be destroyed.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-034",
+      "difficulty": "easy",
+      "prompt": "Which hobbit swears himself into the service of the Steward of Gondor?",
+      "answer": "Pippin",
+      "aliases": [
+        "Peregrin Took",
+        "Peregrin",
+        "Pippin Took"
+      ],
+      "distractors": [
+        "Merry",
+        "Sam",
+        "Frodo"
+      ],
+      "fillIn": true,
+      "explanation": "Pippin offers his sword in payment for Boromir's sacrifice and becomes a Guard of the Citadel.",
+      "tags": [
+        "characters",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-e-035",
+      "difficulty": "easy",
+      "prompt": "Who is the father of Boromir and Faramir?",
+      "answer": "Denethor",
+      "aliases": [
+        "Denethor II",
+        "Lord Denethor",
+        "Denethor son of Ecthelion"
+      ],
+      "distractors": [
+        "Théoden",
+        "Elendil",
+        "Imrahil"
+      ],
+      "fillIn": true,
+      "explanation": "Denethor rules Gondor as Steward and openly favours his elder son, Boromir.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-036",
+      "difficulty": "easy",
+      "prompt": "What is the name of Gondor's seven-tiered White City?",
+      "answer": "Minas Tirith",
+      "aliases": [
+        "Minas Anor",
+        "Mundburg"
+      ],
+      "distractors": [
+        "Minas Morgul",
+        "Osgiliath",
+        "Edoras"
+      ],
+      "fillIn": true,
+      "explanation": "Minas Tirith is built in seven levels against the side of a mountain.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-e-037",
+      "difficulty": "easy",
+      "prompt": "At which mountain fortress do the Rohirrim hold out against Saruman's army?",
+      "answer": "Helm's Deep",
+      "aliases": [
+        "The Hornburg",
+        "Hornburg",
+        "Helms Deep"
+      ],
+      "distractors": [
+        "Dunharrow",
+        "Edoras",
+        "Isengard"
+      ],
+      "fillIn": true,
+      "explanation": "The defenders hold the Hornburg through the night until help arrives at dawn.",
+      "tags": [
+        "battles",
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-e-038",
+      "difficulty": "easy",
+      "prompt": "What is the name of the giant spider into whose lair Gollum leads Frodo?",
+      "answer": "Shelob",
+      "aliases": [],
+      "distractors": [
+        "Ungoliant",
+        "Gorbag",
+        "Shagrat"
+      ],
+      "fillIn": true,
+      "explanation": "Gollum hopes Shelob will kill the hobbits so that he can recover the Ring.",
+      "tags": [
+        "creatures",
+        "villains"
+      ]
+    },
+    {
+      "id": "lotr-e-039",
+      "difficulty": "easy",
+      "prompt": "Who cut the One Ring from Sauron's hand with a broken sword?",
+      "answer": "Isildur",
+      "aliases": [],
+      "distractors": [
+        "Elendil",
+        "Anárion",
+        "Gil-galad"
+      ],
+      "fillIn": true,
+      "explanation": "Isildur took the Ring for himself instead of destroying it.",
+      "tags": [
+        "history",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-e-040",
+      "difficulty": "easy",
+      "prompt": "Which Dwarf leads the company that hires Bilbo in The Hobbit?",
+      "answer": "Thorin Oakenshield",
+      "aliases": [
+        "Thorin",
+        "Thorin II"
+      ],
+      "distractors": [
+        "Dáin Ironfoot",
+        "Balin",
+        "Durin the Deathless"
+      ],
+      "fillIn": true,
+      "explanation": "Thorin means to win back his grandfather's kingdom and its treasure.",
+      "tags": [
+        "hobbit",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-041",
+      "difficulty": "easy",
+      "prompt": "How many Dwarves set out with Bilbo on the quest in The Hobbit?",
+      "answer": "Thirteen",
+      "aliases": [],
+      "distractors": [
+        "Nine",
+        "Twelve",
+        "Fourteen"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf adds Bilbo to the party so that it will not number an unlucky thirteen.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-e-042",
+      "difficulty": "easy",
+      "prompt": "What kind of contest does Bilbo win against Gollum deep under the Misty Mountains?",
+      "answer": "A riddle game",
+      "aliases": [],
+      "distractors": [
+        "A game of dice",
+        "A wrestling match",
+        "A game of hide-and-seek"
+      ],
+      "fillIn": false,
+      "explanation": "They trade riddles, with Bilbo's life and a way out of the caves at stake.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the name of the inn where the four hobbits stay in the village of Bree?",
+      "answer": "The Prancing Pony",
+      "aliases": [
+        "The Pony"
+      ],
+      "distractors": [
+        "The Green Dragon",
+        "The Golden Perch",
+        "The Ivy Bush"
+      ],
+      "fillIn": true,
+      "explanation": "The Prancing Pony stands where the East Road meets the Greenway.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-e-044",
+      "difficulty": "easy",
+      "prompt": "Which great birds carry Frodo and Sam to safety after the Ring is destroyed?",
+      "answer": "Eagles",
+      "aliases": [
+        "The Eagles",
+        "Great Eagles",
+        "Giant eagles",
+        "Eagle"
+      ],
+      "distractors": [
+        "Ravens",
+        "Swans",
+        "Falcons"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf rides with the Great Eagles to pluck the hobbits from the burning mountainside.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-e-045",
+      "difficulty": "easy",
+      "prompt": "What is the mission of the Fellowship of the Ring?",
+      "answer": "To destroy the One Ring for ever",
+      "aliases": [],
+      "distractors": [
+        "To hide the One Ring from Sauron",
+        "To carry the One Ring to Gondor",
+        "To return the One Ring to the Elves"
+      ],
+      "fillIn": false,
+      "explanation": "The Ring cannot be used safely or hidden for long, so it must be unmade.",
+      "tags": [
+        "fellowship",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-e-046",
+      "difficulty": "easy",
+      "prompt": "After returning from his fall in Moria, Gandalf the Grey becomes Gandalf the what?",
+      "answer": "White",
+      "aliases": [
+        "Gandalf the White",
+        "The White"
+      ],
+      "distractors": [
+        "Brown",
+        "Blue",
+        "Silver"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf is sent back, robed in white, to finish his task.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-e-047",
+      "difficulty": "easy",
+      "prompt": "Which birthday is Bilbo celebrating at the party where he vanishes?",
+      "answer": "111th",
+      "aliases": [
+        "111",
+        "Eleventy-first",
+        "One hundred and eleventh",
+        "One hundred eleventh",
+        "Eleventy-one",
+        "One hundred and eleven"
+      ],
+      "distractors": [
+        "99th",
+        "100th",
+        "121st"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo calls it his eleventy-first birthday.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-e-048",
+      "difficulty": "easy",
+      "prompt": "What colour does Frodo's Elvish blade glow when Orcs are close by?",
+      "answer": "Blue",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Green",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "Like other blades made by the Elves of old, Sting shines with a cold blue light near Orcs.",
+      "tags": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-e-049",
+      "difficulty": "easy",
+      "prompt": "How is the One Ring finally destroyed?",
+      "answer": "Gollum falls into the fire with it",
+      "aliases": [],
+      "distractors": [
+        "Frodo throws it into the fire",
+        "Sam hurls it into the lava",
+        "Gandalf shatters it with his staff"
+      ],
+      "fillIn": false,
+      "explanation": "Gollum seizes the Ring from Frodo at the last moment, then topples into the Cracks of Doom.",
+      "tags": [
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-e-050",
+      "difficulty": "easy",
+      "prompt": "What becomes of Frodo at the very end of the story?",
+      "answer": "He sails into the West with the Elves",
+      "aliases": [],
+      "distractors": [
+        "He becomes Mayor of the Shire",
+        "He retires to a house in Buckland",
+        "He returns to live in Rivendell"
+      ],
+      "fillIn": false,
+      "explanation": "Wounded beyond healing in Middle-earth, Frodo takes ship from the Grey Havens.",
+      "tags": [
+        "characters",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of the black tower that stands at the centre of Isengard?",
+      "answer": "Orthanc",
+      "aliases": [],
+      "distractors": [
+        "Minas Morgul",
+        "Durthang",
+        "Dol Guldur"
+      ],
+      "fillIn": true,
+      "explanation": "Orthanc was built by the Men of Gondor long before Saruman was given its keys.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the Elvish name of the Dark Tower, Sauron's chief fortress?",
+      "answer": "Barad-dûr",
+      "aliases": [],
+      "distractors": [
+        "Orthanc",
+        "Carn Dûm",
+        "Angband"
+      ],
+      "fillIn": true,
+      "explanation": "Barad-dûr was raised with the power of the Ring and falls when the Ring is destroyed.",
+      "tags": [
+        "places",
+        "villains"
+      ]
+    },
+    {
+      "id": "lotr-m-003",
+      "difficulty": "medium",
+      "prompt": "Which Elvish word, meaning 'friend', opens the Doors of Durin?",
+      "answer": "Mellon",
+      "aliases": [],
+      "distractors": [
+        "Edro",
+        "Annon",
+        "Lasto"
+      ],
+      "fillIn": true,
+      "explanation": "The inscription 'Speak, friend, and enter' is a riddle: the password is simply the word for friend.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-m-004",
+      "difficulty": "medium",
+      "prompt": "What new name is given to Elendil's sword Narsil when it is reforged for Aragorn?",
+      "answer": "Andúril",
+      "aliases": [
+        "Flame of the West",
+        "Anduril, Flame of the West"
+      ],
+      "distractors": [
+        "Gúthwinë",
+        "Ringil",
+        "Orcrist"
+      ],
+      "fillIn": true,
+      "explanation": "Andúril means 'Flame of the West'.",
+      "tags": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-m-005",
+      "difficulty": "medium",
+      "prompt": "What is the name of Gandalf's sword, taken from a troll-hoard in The Hobbit?",
+      "answer": "Glamdring",
+      "aliases": [
+        "Foe-hammer",
+        "Foehammer",
+        "Beater"
+      ],
+      "distractors": [
+        "Sting",
+        "Herugrim",
+        "Gurthang"
+      ],
+      "fillIn": true,
+      "explanation": "Glamdring, the Foe-hammer, was known to the goblins as Beater.",
+      "tags": [
+        "weapons",
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-m-006",
+      "difficulty": "medium",
+      "prompt": "Who is King Théoden's treacherous counsellor, secretly in Saruman's service?",
+      "answer": "Gríma Wormtongue",
+      "aliases": [
+        "Grima",
+        "Wormtongue",
+        "Grima son of Galmod"
+      ],
+      "distractors": [
+        "Háma the Doorward",
+        "Gamling the Old",
+        "Erkenbrand of Westfold"
+      ],
+      "fillIn": true,
+      "explanation": "Gríma's whispered counsels keep the king weak until Gandalf exposes him.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-m-007",
+      "difficulty": "medium",
+      "prompt": "By what nickname is Sam's father, Hamfast Gamgee, known around Hobbiton?",
+      "answer": "The Gaffer",
+      "aliases": [
+        "Gaffer Gamgee",
+        "Old Gaffer",
+        "The Old Gaffer"
+      ],
+      "distractors": [
+        "Old Noakes",
+        "Daddy Twofoot",
+        "Old Rory"
+      ],
+      "fillIn": true,
+      "explanation": "The Gaffer tended the garden at Bag End for many years before Sam took over.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-m-008",
+      "difficulty": "medium",
+      "prompt": "Whom does Sam marry after returning to the Shire?",
+      "answer": "Rosie Cotton",
+      "aliases": [
+        "Rose Cotton",
+        "Rosie",
+        "Rose",
+        "Rose Gamgee",
+        "Rosie Gamgee"
+      ],
+      "distractors": [
+        "Estella Bolger",
+        "Diamond of Long Cleeve",
+        "Lobelia Bracegirdle"
+      ],
+      "fillIn": true,
+      "explanation": "Sam and Rosie marry the spring after the quest and move into Bag End.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-m-009",
+      "difficulty": "medium",
+      "prompt": "What is a formal gathering of the Ents called?",
+      "answer": "Entmoot",
+      "aliases": [
+        "An Entmoot",
+        "Ent-moot",
+        "Moot"
+      ],
+      "distractors": [
+        "Entwash",
+        "Entwade",
+        "Entwood"
+      ],
+      "fillIn": true,
+      "explanation": "The Entmoot that Merry and Pippin witness lasts three days before the Ents decide to march.",
+      "tags": [
+        "peoples",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-m-010",
+      "difficulty": "medium",
+      "prompt": "Who is Legolas's father, the Elvenking of northern Mirkwood?",
+      "answer": "Thranduil",
+      "aliases": [
+        "King Thranduil"
+      ],
+      "distractors": [
+        "Celeborn",
+        "Círdan",
+        "Oropher"
+      ],
+      "fillIn": true,
+      "explanation": "Thranduil is the Elvenking who imprisons Thorin's company in The Hobbit.",
+      "tags": [
+        "characters",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-m-011",
+      "difficulty": "medium",
+      "prompt": "By what Dwarvish name is the ancient realm of Moria known?",
+      "answer": "Khazad-dûm",
+      "aliases": [],
+      "distractors": [
+        "Azanulbizar",
+        "Kheled-zâram",
+        "Gabilgathol"
+      ],
+      "fillIn": true,
+      "explanation": "Khazad-dûm, the Dwarrowdelf, was the greatest of all the mansions of the Dwarves.",
+      "tags": [
+        "places",
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Dwarf, once a companion of Thorin, is found entombed as Lord of Moria?",
+      "answer": "Balin",
+      "aliases": [
+        "Balin son of Fundin"
+      ],
+      "distractors": [
+        "Óin",
+        "Ori",
+        "Dwalin"
+      ],
+      "fillIn": true,
+      "explanation": "Balin led a colony back to Moria, but it was wiped out within five years.",
+      "tags": [
+        "characters",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-m-013",
+      "difficulty": "medium",
+      "prompt": "Which mountain's snowstorm forces the Fellowship to turn back and try Moria instead?",
+      "answer": "Caradhras",
+      "aliases": [
+        "Redhorn",
+        "The Redhorn",
+        "Barazinbar",
+        "Caradhras the Cruel"
+      ],
+      "distractors": [
+        "Fanuidhol",
+        "Methedras",
+        "Mount Gundabad"
+      ],
+      "fillIn": true,
+      "explanation": "Caradhras the Cruel defeats the Company with snow and falling stones.",
+      "tags": [
+        "places",
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-m-014",
+      "difficulty": "medium",
+      "prompt": "What are the two colossal statues of kings that the Fellowship passes on the Great River called?",
+      "answer": "The Argonath",
+      "aliases": [
+        "Pillars of the Kings",
+        "Gates of Argonath",
+        "Gate of Kings",
+        "Gates of the Kings"
+      ],
+      "distractors": [
+        "The Púkel-men",
+        "The Two Watchers",
+        "The Stone Trolls"
+      ],
+      "fillIn": true,
+      "explanation": "The Argonath, carved in the likeness of Isildur and Anárion, mark Gondor's old northern border.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-m-015",
+      "difficulty": "medium",
+      "prompt": "What parting gift does Galadriel give Gimli in Lothlórien?",
+      "answer": "Three strands of her hair",
+      "aliases": [],
+      "distractors": [
+        "A crystal phial of light",
+        "A belt of golden leaves",
+        "A bow of the Galadhrim"
+      ],
+      "fillIn": false,
+      "explanation": "Gimli asks for a single strand of her golden hair, and she gives him three.",
+      "tags": [
+        "items",
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-m-016",
+      "difficulty": "medium",
+      "prompt": "Which of the Elven Rings of Power is worn by Galadriel?",
+      "answer": "Nenya",
+      "aliases": [
+        "Ring of Adamant",
+        "Ring of Water",
+        "The White Ring"
+      ],
+      "distractors": [
+        "Narya",
+        "Vilya",
+        "The Ring of Barahir"
+      ],
+      "fillIn": true,
+      "explanation": "Nenya, the Ring of Adamant, preserves the beauty of Lothlórien against the passing of time.",
+      "tags": [
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-m-017",
+      "difficulty": "medium",
+      "prompt": "On which ruined hilltop east of Bree is Frodo stabbed by the Witch-king?",
+      "answer": "Weathertop",
+      "aliases": [
+        "Amon Sul"
+      ],
+      "distractors": [
+        "The Barrow-downs",
+        "The Trollshaws",
+        "Bree-hill"
+      ],
+      "fillIn": true,
+      "explanation": "Weathertop, or Amon Sûl, once bore a great watchtower of the North-kingdom.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-m-018",
+      "difficulty": "medium",
+      "prompt": "With what kind of cursed weapon does the Witch-king wound Frodo?",
+      "answer": "A Morgul-blade",
+      "aliases": [
+        "Morgul knife",
+        "Morgul-knife",
+        "Morgul dagger"
+      ],
+      "distractors": [
+        "A Barrow-blade",
+        "A poisoned dart",
+        "An Orc-scimitar"
+      ],
+      "fillIn": true,
+      "explanation": "A splinter of the blade stays in the wound and works its way towards Frodo's heart.",
+      "tags": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-m-019",
+      "difficulty": "medium",
+      "prompt": "Which healing herb, also called kingsfoil, does Aragorn use on Frodo's wound?",
+      "answer": "Athelas",
+      "aliases": [
+        "Asea aranion"
+      ],
+      "distractors": [
+        "Elanor",
+        "Lebethron",
+        "Seregon"
+      ],
+      "fillIn": true,
+      "explanation": "Athelas has special power in the hands of the rightful king.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "lotr-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the name of the pony that Sam befriends after it is bought in Bree?",
+      "answer": "Bill",
+      "aliases": [
+        "Bill the Pony"
+      ],
+      "distractors": [
+        "Bumpkin",
+        "Fatty Lumpkin",
+        "Sharp-ears"
+      ],
+      "fillIn": true,
+      "explanation": "The half-starved pony is named after its former owner, Bill Ferny.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-m-021",
+      "difficulty": "medium",
+      "prompt": "In The Hobbit, who slays Smaug as he attacks Lake-town?",
+      "answer": "Bard the Bowman",
+      "aliases": [
+        "Bard",
+        "Bard the Dragon-slayer",
+        "Bard of Esgaroth",
+        "King Bard"
+      ],
+      "distractors": [
+        "Thorin Oakenshield",
+        "Dáin Ironfoot",
+        "Girion of Dale"
+      ],
+      "fillIn": true,
+      "explanation": "Bard brings Smaug down with his last arrow.",
+      "tags": [
+        "hobbit",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-m-022",
+      "difficulty": "medium",
+      "prompt": "Which skin-changer, able to take the shape of a great bear, shelters Bilbo and the Dwarves?",
+      "answer": "Beorn",
+      "aliases": [],
+      "distractors": [
+        "Bolg",
+        "Bofur",
+        "Radagast"
+      ],
+      "fillIn": true,
+      "explanation": "Beorn keeps bees and lives on honey and cream in his hall near the Great River.",
+      "tags": [
+        "hobbit",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-m-023",
+      "difficulty": "medium",
+      "prompt": "What great white gem, the Heart of the Mountain, does Bilbo keep hidden from Thorin?",
+      "answer": "The Arkenstone",
+      "aliases": [
+        "Arkenstone of Thrain"
+      ],
+      "distractors": [
+        "The Silmaril",
+        "The Elfstone",
+        "The Star of Elendil"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo hands the Arkenstone to Thorin's rivals in the hope of preventing a war.",
+      "tags": [
+        "hobbit",
+        "items"
+      ]
+    },
+    {
+      "id": "lotr-m-024",
+      "difficulty": "medium",
+      "prompt": "What is the great battle fought near the end of The Hobbit called?",
+      "answer": "Battle of Five Armies",
+      "aliases": [
+        "Battle of the Five Armies",
+        "The Five Armies",
+        "Five Armies"
+      ],
+      "distractors": [
+        "Battle of Greenfields",
+        "Battle of Dale",
+        "Battle of Azanulbizar"
+      ],
+      "fillIn": true,
+      "explanation": "Goblins and wolves fight against Men, Elves and Dwarves.",
+      "tags": [
+        "hobbit",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-m-025",
+      "difficulty": "medium",
+      "prompt": "By what Elvish name, meaning 'Grey Pilgrim', is Gandalf known in Gondor?",
+      "answer": "Mithrandir",
+      "aliases": [],
+      "distractors": [
+        "Láthspell",
+        "Incánus",
+        "Tharkûn"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf says he has many names in many countries; Mithrandir is his name among the Elves.",
+      "tags": [
+        "characters",
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the Elvish name for a seeing-stone such as the one Pippin looks into?",
+      "answer": "Palantír",
+      "aliases": [
+        "Palantiri",
+        "Palantirs",
+        "A palantir"
+      ],
+      "distractors": [
+        "Silmaril",
+        "Elessar",
+        "Nauglamír"
+      ],
+      "fillIn": true,
+      "explanation": "Palantír means 'that which looks far away'.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "lotr-m-027",
+      "difficulty": "medium",
+      "prompt": "Whom does Sméagol murder to take the Ring for himself?",
+      "answer": "Déagol",
+      "aliases": [],
+      "distractors": [
+        "Drogo",
+        "Lotho",
+        "Gorbadoc"
+      ],
+      "fillIn": true,
+      "explanation": "Déagol finds the Ring on the river-bed while fishing on Sméagol's birthday.",
+      "tags": [
+        "characters",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-m-028",
+      "difficulty": "medium",
+      "prompt": "Of which northern realm was the Lord of the Nazgûl once the Witch-king?",
+      "answer": "Angmar",
+      "aliases": [],
+      "distractors": [
+        "Arnor",
+        "Rhudaur",
+        "Rhûn"
+      ],
+      "fillIn": true,
+      "explanation": "From Angmar the Witch-king made war on the North-kingdom until it was destroyed.",
+      "tags": [
+        "villains",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-m-029",
+      "difficulty": "medium",
+      "prompt": "In what language is the inscription on the One Ring written?",
+      "answer": "The Black Speech",
+      "aliases": [
+        "Black Speech of Mordor"
+      ],
+      "distractors": [
+        "The Common Speech",
+        "High-elven",
+        "Grey-elven"
+      ],
+      "fillIn": true,
+      "explanation": "The letters are Elvish, but the language is the Black Speech of Mordor.",
+      "tags": [
+        "languages",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-m-030",
+      "difficulty": "medium",
+      "prompt": "Which grasping relatives of Bilbo long to get their hands on his home?",
+      "answer": "The Sackville-Bagginses",
+      "aliases": [],
+      "distractors": [
+        "The Bracegirdles",
+        "The Proudfoots",
+        "The Brandybucks"
+      ],
+      "fillIn": false,
+      "explanation": "Otho and Lobelia Sackville-Baggins had hoped to inherit Bag End for decades.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-m-031",
+      "difficulty": "medium",
+      "prompt": "At what age does a hobbit officially come of age?",
+      "answer": "33",
+      "aliases": [
+        "Thirty-three",
+        "Thirty three"
+      ],
+      "distractors": [
+        "21",
+        "25",
+        "50"
+      ],
+      "fillIn": true,
+      "explanation": "Hobbits call the irresponsible twenties between childhood and thirty-three the 'tweens'.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-m-032",
+      "difficulty": "medium",
+      "prompt": "Which hobbit of the Marish is known for his mushrooms and his three fierce dogs?",
+      "answer": "Farmer Maggot",
+      "aliases": [
+        "Maggot"
+      ],
+      "distractors": [
+        "Farmer Cotton",
+        "Old Noakes",
+        "Ted Sandyman"
+      ],
+      "fillIn": true,
+      "explanation": "Young Frodo was once caught stealing mushrooms from Maggot's fields.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-m-033",
+      "difficulty": "medium",
+      "prompt": "Who is the forgetful landlord of the inn at Bree?",
+      "answer": "Barliman Butterbur",
+      "aliases": [
+        "Butterbur",
+        "Barliman",
+        "Mr Butterbur"
+      ],
+      "distractors": [
+        "Bill Ferny",
+        "Harry Goatleaf",
+        "Mat Heathertoes"
+      ],
+      "fillIn": true,
+      "explanation": "Butterbur forgot to send on an important letter from Gandalf, so Frodo set out from the Shire without it.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-m-034",
+      "difficulty": "medium",
+      "prompt": "What do hobbits call the enormous tusked war-beasts of the Haradrim?",
+      "answer": "Oliphaunts",
+      "aliases": [
+        "Oliphaunt",
+        "Mumakil",
+        "Mumak",
+        "Oliphants",
+        "Oliphant"
+      ],
+      "distractors": [
+        "Wargs",
+        "Cave-trolls",
+        "Fell beasts"
+      ],
+      "fillIn": true,
+      "explanation": "Sam recites a Shire rhyme about the Oliphaunt and is thrilled to see a real one.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-m-035",
+      "difficulty": "medium",
+      "prompt": "Which heirloom of the Stewards does Boromir sound in his last fight?",
+      "answer": "The Horn of Gondor",
+      "aliases": [],
+      "distractors": [
+        "The Horn of Helm",
+        "The Horn of the Mark",
+        "The Valaróma"
+      ],
+      "fillIn": false,
+      "explanation": "The great horn is cloven in two in Boromir's last stand.",
+      "tags": [
+        "items",
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-m-036",
+      "difficulty": "medium",
+      "prompt": "Who was Aragorn's father?",
+      "answer": "Arathorn",
+      "aliases": [
+        "Arathorn II",
+        "Arathorn son of Arador"
+      ],
+      "distractors": [
+        "Arador",
+        "Argonui",
+        "Arassuil"
+      ],
+      "fillIn": true,
+      "explanation": "Arathorn, Chieftain of the Dúnedain, was killed when Aragorn was only two years old.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-m-037",
+      "difficulty": "medium",
+      "prompt": "By which high pass above Minas Morgul does Gollum lead Frodo and Sam over the Mountains of Shadow?",
+      "answer": "Cirith Ungol",
+      "aliases": [],
+      "distractors": [
+        "Cirith Gorgor",
+        "The Redhorn Gate",
+        "The Isenmouthe"
+      ],
+      "fillIn": true,
+      "explanation": "Cirith Ungol is reached by long stairs cut into the mountainside.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-m-038",
+      "difficulty": "medium",
+      "prompt": "What emblem is worn on the black livery of the Guards of the Citadel in Gondor?",
+      "answer": "A white tree",
+      "aliases": [],
+      "distractors": [
+        "A white horse",
+        "A white hand",
+        "A red eye"
+      ],
+      "fillIn": false,
+      "explanation": "The White Tree stands for the royal tree that grows in the Court of the Fountain.",
+      "tags": [
+        "peoples",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-m-039",
+      "difficulty": "medium",
+      "prompt": "In the book, which merry master of the Old Forest rescues the hobbits from Old Man Willow?",
+      "answer": "Tom Bombadil",
+      "aliases": [
+        "Bombadil",
+        "Tom",
+        "Iarwain Ben-adar",
+        "Iarwain"
+      ],
+      "distractors": [
+        "Gildor Inglorion",
+        "Radagast the Brown",
+        "Fredegar Bolger"
+      ],
+      "fillIn": true,
+      "explanation": "Tom Bombadil sings the willow into releasing Merry and Pippin.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-m-040",
+      "difficulty": "medium",
+      "prompt": "In what role does Gandalf recommend Bilbo to Thorin's company?",
+      "answer": "Burglar",
+      "aliases": [
+        "A burglar",
+        "Thief",
+        "Expert treasure-hunter",
+        "Treasure-hunter"
+      ],
+      "distractors": [
+        "Cook",
+        "Guide",
+        "Scribe"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf scratches a sign on Bilbo's door advertising a burglar who wants a good job.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-m-041",
+      "difficulty": "medium",
+      "prompt": "Inside what does Bilbo hide the Dwarves to float them out of the Elvenking's halls?",
+      "answer": "Barrels",
+      "aliases": [
+        "Barrel",
+        "Wine barrels",
+        "Empty barrels",
+        "Casks",
+        "Empty wine barrels"
+      ],
+      "distractors": [
+        "Fishing nets",
+        "Grain sacks",
+        "Hollow logs"
+      ],
+      "fillIn": true,
+      "explanation": "The empty barrels are dropped into the river to drift down to Lake-town.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-m-042",
+      "difficulty": "medium",
+      "prompt": "Under what false name does Frodo travel to Bree?",
+      "answer": "Underhill",
+      "aliases": [
+        "Mr Underhill",
+        "Frodo Underhill",
+        "Mister Underhill"
+      ],
+      "distractors": [
+        "Sandheaver",
+        "Longholes",
+        "Tunnelly"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf advises Frodo to leave the name Baggins behind and go as Mr. Underhill.",
+      "tags": [
+        "hobbits",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-m-043",
+      "difficulty": "medium",
+      "prompt": "In which Age of Middle-earth does the War of the Ring take place?",
+      "answer": "The Third Age",
+      "aliases": [
+        "Third",
+        "3rd Age",
+        "3rd"
+      ],
+      "distractors": [
+        "The First Age",
+        "The Second Age",
+        "The Fourth Age"
+      ],
+      "fillIn": true,
+      "explanation": "The Third Age ends when the Ring-bearers sail from the Grey Havens.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-m-044",
+      "difficulty": "medium",
+      "prompt": "What title does Bilbo give his memoir of the journey to the Lonely Mountain?",
+      "answer": "There and Back Again",
+      "aliases": [
+        "There and Back Again, a Hobbit's Holiday",
+        "There and Back Again, a Hobbit's Tale"
+      ],
+      "distractors": [
+        "The Road Goes Ever On",
+        "A Long-expected Party",
+        "Over Hill and Under Hill"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo's memoir forms the opening of the Red Book that Frodo and Sam later continue.",
+      "tags": [
+        "hobbit",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-m-045",
+      "difficulty": "medium",
+      "prompt": "What shape are the brooches that fasten the Fellowship's cloaks from Lothlórien?",
+      "answer": "A leaf",
+      "aliases": [
+        "Leaf",
+        "Leaves",
+        "Green leaf",
+        "Mallorn leaf",
+        "Beech leaf"
+      ],
+      "distractors": [
+        "A star",
+        "A swan",
+        "A tree"
+      ],
+      "fillIn": true,
+      "explanation": "Pippin drops his leaf-brooch as a sign for anyone following the Orcs' trail.",
+      "tags": [
+        "items",
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-m-046",
+      "difficulty": "medium",
+      "prompt": "How does Gandalf reveal the hidden writing on Frodo's ring?",
+      "answer": "By heating it in the fire",
+      "aliases": [],
+      "distractors": [
+        "By holding it up to moonlight",
+        "By dipping it in water",
+        "By speaking a spell in Elvish"
+      ],
+      "fillIn": false,
+      "explanation": "The fiery letters appear only when the Ring is hot, though it stays cool to the touch.",
+      "tags": [
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-m-047",
+      "difficulty": "medium",
+      "prompt": "How does the One Ring betray Isildur when Orcs ambush him?",
+      "answer": "It slips off as he swims a river",
+      "aliases": [],
+      "distractors": [
+        "It burns his hand in the battle",
+        "It summons the Nazgûl to him",
+        "It grows too heavy to carry"
+      ],
+      "fillIn": false,
+      "explanation": "Without the Ring Isildur becomes visible again and is shot by Orc archers.",
+      "tags": [
+        "rings",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-m-048",
+      "difficulty": "medium",
+      "prompt": "In the book of The Hobbit, how does Gandalf defeat the three trolls?",
+      "answer": "He keeps them arguing until sunrise",
+      "aliases": [],
+      "distractors": [
+        "He blinds them with a flash of fire",
+        "He lures them into a deep river",
+        "He casts them into an enchanted sleep"
+      ],
+      "fillIn": false,
+      "explanation": "Gandalf mimics the trolls' voices to keep them quarrelling until daylight turns them to stone.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-m-049",
+      "difficulty": "medium",
+      "prompt": "Which three companions chase the Orcs across Rohan as the 'Three Hunters'?",
+      "answer": "Aragorn, Legolas and Gimli",
+      "aliases": [],
+      "distractors": [
+        "Aragorn, Boromir and Legolas",
+        "Gandalf, Aragorn and Gimli",
+        "Legolas, Gimli and Éomer"
+      ],
+      "fillIn": false,
+      "explanation": "They run for days across the plains in the hope of rescuing Merry and Pippin.",
+      "tags": [
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-m-050",
+      "difficulty": "medium",
+      "prompt": "How do the Ents drown the pits and forges of Isengard?",
+      "answer": "They dam and release the river Isen",
+      "aliases": [],
+      "distractors": [
+        "They call down a week of heavy rain",
+        "They melt the snows of Methedras",
+        "They divert the Entwash from Fangorn"
+      ],
+      "fillIn": false,
+      "explanation": "The Ents break Saruman's walls and then loose the dammed-up river into the ring of Isengard.",
+      "tags": [
+        "battles",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-h-001",
+      "difficulty": "hard",
+      "prompt": "Under what name, meaning 'Hope', was the young Aragorn raised in Rivendell?",
+      "answer": "Estel",
+      "aliases": [],
+      "distractors": [
+        "Elessar",
+        "Telcontar",
+        "Envinyatar"
+      ],
+      "fillIn": true,
+      "explanation": "Elrond hid the boy's true name and lineage from him until he was twenty.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-002",
+      "difficulty": "hard",
+      "prompt": "In the book, what is Gimli's final score in his Orc-slaying contest with Legolas, beating him by one?",
+      "answer": "42",
+      "aliases": [
+        "Forty-two",
+        "Forty two"
+      ],
+      "distractors": [
+        "39",
+        "41",
+        "43"
+      ],
+      "fillIn": true,
+      "explanation": "At Helm's Deep Gimli reaches forty-two to Legolas's forty-one, though his axe is notched for it.",
+      "tags": [
+        "battles",
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-h-003",
+      "difficulty": "hard",
+      "prompt": "In the book, which Elf-lord of Rivendell sets Frodo on his own horse to flee to the Ford?",
+      "answer": "Glorfindel",
+      "aliases": [],
+      "distractors": [
+        "Erestor",
+        "Lindir",
+        "Gildor"
+      ],
+      "fillIn": true,
+      "explanation": "Glorfindel's white horse Asfaloth outruns the Black Riders to the Ford of Bruinen.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-h-004",
+      "difficulty": "hard",
+      "prompt": "Which variety of pipe-weed do Merry and Pippin find in Saruman's storerooms?",
+      "answer": "Longbottom Leaf",
+      "aliases": [
+        "Longbottom"
+      ],
+      "distractors": [
+        "Old Toby",
+        "Southern Star",
+        "Southlinch"
+      ],
+      "fillIn": true,
+      "explanation": "Finding Shire pipe-weed at Isengard is an early hint of Saruman's dealings with the hobbits' land.",
+      "tags": [
+        "shire",
+        "items"
+      ]
+    },
+    {
+      "id": "lotr-h-005",
+      "difficulty": "hard",
+      "prompt": "On what date do Bilbo and Frodo share a birthday?",
+      "answer": "September 22",
+      "aliases": [
+        "22 September",
+        "September 22nd",
+        "22nd September",
+        "22nd of September",
+        "Sept 22"
+      ],
+      "distractors": [
+        "September 29",
+        "April 6",
+        "December 25"
+      ],
+      "fillIn": false,
+      "explanation": "Bilbo's farewell party is held on 22 September, the day Frodo comes of age.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-h-006",
+      "difficulty": "hard",
+      "prompt": "Which hereditary office, nominally captain of the Shire's forces, belongs to the head of the Took family?",
+      "answer": "Thain",
+      "aliases": [
+        "The Thain",
+        "Thain of the Shire"
+      ],
+      "distractors": [
+        "Mayor",
+        "Master",
+        "Warden"
+      ],
+      "fillIn": true,
+      "explanation": "The Thain was master of the Shire-moot and captain of the Hobbitry-in-arms.",
+      "tags": [
+        "shire",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-h-007",
+      "difficulty": "hard",
+      "prompt": "In which marshy fields beside the Anduin was Isildur slain and the One Ring lost?",
+      "answer": "The Gladden Fields",
+      "aliases": [
+        "Gladden Fields",
+        "Gladden",
+        "Loeg Ningloron"
+      ],
+      "distractors": [
+        "The Field of Celebrant",
+        "The Dead Marshes",
+        "The Nindalf"
+      ],
+      "fillIn": true,
+      "explanation": "The Ring lay on the river-bed near the Gladden Fields for some two and a half thousand years.",
+      "tags": [
+        "places",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-008",
+      "difficulty": "hard",
+      "prompt": "Which famously tall Took, able to ride a horse, won the Battle of Greenfields?",
+      "answer": "Bullroarer Took",
+      "aliases": [
+        "Bandobras Took",
+        "Bandobras",
+        "Bullroarer",
+        "Bandobras Bullroarer Took"
+      ],
+      "distractors": [
+        "Isengrim Took",
+        "Gerontius Took",
+        "Hildifons Took"
+      ],
+      "fillIn": true,
+      "explanation": "Bandobras 'Bullroarer' Took stood four foot five and drove an Orc-band out of the Northfarthing.",
+      "tags": [
+        "hobbits",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-009",
+      "difficulty": "hard",
+      "prompt": "In the book, at which battle do the hobbits finally defeat the ruffians occupying the Shire?",
+      "answer": "Battle of Bywater",
+      "aliases": [
+        "Bywater"
+      ],
+      "distractors": [
+        "Battle of Greenfields",
+        "Battle of Fornost",
+        "Battle of Dale"
+      ],
+      "fillIn": true,
+      "explanation": "Merry and Pippin lead the hobbits to victory in the last battle of the War of the Ring.",
+      "tags": [
+        "battles",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-h-010",
+      "difficulty": "hard",
+      "prompt": "In the Shire, what is a 'mathom'?",
+      "answer": "A thing kept but of no real use",
+      "aliases": [],
+      "distractors": [
+        "A hole dug into a hillside",
+        "A hobbit in his twenties",
+        "A local Shire policeman"
+      ],
+      "fillIn": false,
+      "explanation": "Hobbits hoard mathoms and pass them round as presents; the museum at Michel Delving is the Mathom-house.",
+      "tags": [
+        "shire",
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-h-011",
+      "difficulty": "hard",
+      "prompt": "In the book, by what nickname do the ruffians in the Shire call their boss, Saruman?",
+      "answer": "Sharkey",
+      "aliases": [],
+      "distractors": [
+        "Snaga",
+        "Ufthak",
+        "Muzgash"
+      ],
+      "fillIn": true,
+      "explanation": "The name probably comes from an Orkish word meaning 'old man'.",
+      "tags": [
+        "villains",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-h-012",
+      "difficulty": "hard",
+      "prompt": "To which of the three ancient breeds of hobbits were Sméagol's river-folk most closely akin?",
+      "answer": "Stoors",
+      "aliases": [
+        "Stoor",
+        "The Stoors"
+      ],
+      "distractors": [
+        "Harfoots",
+        "Fallohides",
+        "Bucklanders"
+      ],
+      "fillIn": true,
+      "explanation": "The Stoors were the hobbits fondest of water, boats and swimming.",
+      "tags": [
+        "hobbits",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-h-013",
+      "difficulty": "hard",
+      "prompt": "By what other name is Lake-town, built on the Long Lake, known?",
+      "answer": "Esgaroth",
+      "aliases": [],
+      "distractors": [
+        "Dorwinion",
+        "Framsburg",
+        "Tharbad"
+      ],
+      "fillIn": true,
+      "explanation": "Esgaroth stands on wooden piles out in the lake and is ruled by an elected Master.",
+      "tags": [
+        "hobbit",
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-h-014",
+      "difficulty": "hard",
+      "prompt": "What is the name of Faramir's hidden refuge behind a waterfall in Ithilien?",
+      "answer": "Henneth Annûn",
+      "aliases": [
+        "Window of the Sunset",
+        "Window on the West",
+        "The Window on the West"
+      ],
+      "distractors": [
+        "Cair Andros",
+        "Emyn Arnen",
+        "Dol Amroth"
+      ],
+      "fillIn": true,
+      "explanation": "Henneth Annûn means 'Window of the Sunset'.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the name of the tree-city at the heart of Lothlórien?",
+      "answer": "Caras Galadhon",
+      "aliases": [
+        "City of the Trees",
+        "Caras Galadon"
+      ],
+      "distractors": [
+        "Cerin Amroth",
+        "Amon Lanc",
+        "Edhellond"
+      ],
+      "fillIn": true,
+      "explanation": "The Galadhrim live there on platforms high in the great mallorn trees.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-h-016",
+      "difficulty": "hard",
+      "prompt": "Over which great waterfall on the Anduin does Boromir's funeral boat pass?",
+      "answer": "Rauros",
+      "aliases": [
+        "Falls of Rauros",
+        "Rauros Falls",
+        "The Falls of Rauros"
+      ],
+      "distractors": [
+        "Sarn Gebir",
+        "The Stair Falls",
+        "Nimrodel"
+      ],
+      "fillIn": true,
+      "explanation": "Aragorn, Legolas and Gimli give Boromir to the river above the Falls of Rauros.",
+      "tags": [
+        "places",
+        "fellowship"
+      ]
+    },
+    {
+      "id": "lotr-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the proper name of the Common Speech used across the West of Middle-earth?",
+      "answer": "Westron",
+      "aliases": [],
+      "distractors": [
+        "Adûnaic",
+        "Sindarin",
+        "Rohirric"
+      ],
+      "fillIn": true,
+      "explanation": "Westron grew out of the speech of the Númenóreans and is represented by English in the books.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-h-018",
+      "difficulty": "hard",
+      "prompt": "What are the half-wild walking trees that swallow up Saruman's fleeing Orcs called?",
+      "answer": "Huorns",
+      "aliases": [
+        "Huorn"
+      ],
+      "distractors": [
+        "Entwives",
+        "Entings",
+        "Woses"
+      ],
+      "fillIn": true,
+      "explanation": "After Helm's Deep the Orcs flee into a strange new wood of Huorns and are never seen again.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-h-019",
+      "difficulty": "hard",
+      "prompt": "Who gave Narya, the Ring of Fire, to Gandalf when he first arrived at the Grey Havens?",
+      "answer": "Círdan",
+      "aliases": [
+        "Cirdan the Shipwright"
+      ],
+      "distractors": [
+        "Elrond",
+        "Galadriel",
+        "Gil-galad"
+      ],
+      "fillIn": true,
+      "explanation": "Círdan the Shipwright saw that Gandalf would need it to rekindle hearts in a world grown cold.",
+      "tags": [
+        "rings",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Elven-smith forged the Three Rings of the Elves?",
+      "answer": "Celebrimbor",
+      "aliases": [],
+      "distractors": [
+        "Fëanor",
+        "Eöl",
+        "Telchar"
+      ],
+      "fillIn": true,
+      "explanation": "Celebrimbor made the Three alone, so Sauron's hand never touched them.",
+      "tags": [
+        "rings",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-021",
+      "difficulty": "hard",
+      "prompt": "How many seeing-stones did Elendil's people bring to Middle-earth?",
+      "answer": "Seven",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "An old rhyme of lore recalls 'seven stars and seven stones and one white tree'.",
+      "tags": [
+        "items",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-022",
+      "difficulty": "hard",
+      "prompt": "What battered record of the lost Dwarf-colony does Gandalf read aloud in Moria?",
+      "answer": "The Book of Mazarbul",
+      "aliases": [
+        "Mazarbul",
+        "Book of Records"
+      ],
+      "distractors": [
+        "The Red Book of Westmarch",
+        "The Yearbook of Tuckborough",
+        "The Tale of Years"
+      ],
+      "fillIn": true,
+      "explanation": "Mazarbul means 'records'; the book breaks off with the words 'they are coming'.",
+      "tags": [
+        "items",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-h-023",
+      "difficulty": "hard",
+      "prompt": "What small white flower grows thickly on the burial mounds of Rohan's kings?",
+      "answer": "Simbelmynë",
+      "aliases": [
+        "Evermind"
+      ],
+      "distractors": [
+        "Elanor",
+        "Niphredil",
+        "Mallos"
+      ],
+      "fillIn": true,
+      "explanation": "Simbelmynë, or Evermind, blossoms in every season of the year.",
+      "tags": [
+        "lore",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-h-024",
+      "difficulty": "hard",
+      "prompt": "In The Hobbit, which sword does the Elvenking lay on Thorin's tomb?",
+      "answer": "Orcrist",
+      "aliases": [
+        "Goblin-cleaver",
+        "Biter"
+      ],
+      "distractors": [
+        "Glamdring",
+        "Sting",
+        "Gurthang"
+      ],
+      "fillIn": true,
+      "explanation": "It is said that Orcrist gleamed in the dark whenever enemies approached the Mountain.",
+      "tags": [
+        "hobbit",
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-h-025",
+      "difficulty": "hard",
+      "prompt": "What name is given to the great wolf-headed ram that breaks the Gate of Minas Tirith?",
+      "answer": "Grond",
+      "aliases": [
+        "Hammer of the Underworld"
+      ],
+      "distractors": [
+        "Gurthang",
+        "Angrist",
+        "Draugluin"
+      ],
+      "fillIn": true,
+      "explanation": "Grond is named in memory of the mace of the first Dark Lord, the Hammer of the Underworld.",
+      "tags": [
+        "weapons",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the name of King Théoden's sword?",
+      "answer": "Herugrim",
+      "aliases": [],
+      "distractors": [
+        "Gúthwinë",
+        "Ringil",
+        "Anglachel"
+      ],
+      "fillIn": true,
+      "explanation": "Wormtongue had locked Herugrim away in his own chest.",
+      "tags": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Uruk of Isengard commands the Orcs who carry Merry and Pippin across Rohan?",
+      "answer": "Uglúk",
+      "aliases": [],
+      "distractors": [
+        "Grishnákh",
+        "Lugdush",
+        "Mauhúr"
+      ],
+      "fillIn": true,
+      "explanation": "Uglúk insists the captives be taken to Saruman alive and unspoiled.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "lotr-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the name of the horse that falls upon King Théoden at the Pelennor Fields?",
+      "answer": "Snowmane",
+      "aliases": [],
+      "distractors": [
+        "Firefoot",
+        "Windfola",
+        "Hasufel"
+      ],
+      "fillIn": true,
+      "explanation": "Snowmane, struck by a black dart, rears and crushes his master beneath him.",
+      "tags": [
+        "creatures",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-h-029",
+      "difficulty": "hard",
+      "prompt": "Which Great Eagle, called the Windlord, is Gandalf's friend and frequent rescuer?",
+      "answer": "Gwaihir",
+      "aliases": [
+        "Gwaihir the Windlord"
+      ],
+      "distractors": [
+        "Landroval",
+        "Meneldor",
+        "Thorondor"
+      ],
+      "fillIn": true,
+      "explanation": "Gwaihir bears Gandalf away from Orthanc and later from the peak where he fought the Balrog.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-h-030",
+      "difficulty": "hard",
+      "prompt": "Who becomes King under the Mountain after Thorin's death?",
+      "answer": "Dáin Ironfoot",
+      "aliases": [
+        "Dain",
+        "Dain II",
+        "Dain II Ironfoot",
+        "King Dain"
+      ],
+      "distractors": [
+        "Thorin Stonehelm",
+        "Balin son of Fundin",
+        "Glóin son of Gróin"
+      ],
+      "fillIn": true,
+      "explanation": "Thorin's cousin Dáin of the Iron Hills deals out the treasure fairly and rules Erebor well.",
+      "tags": [
+        "hobbit",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-031",
+      "difficulty": "hard",
+      "prompt": "What does Bilbo blurt out by pure luck as the answer to Gollum's 'This thing all things devours'?",
+      "answer": "Time",
+      "aliases": [],
+      "distractors": [
+        "Dark",
+        "Wind",
+        "Fish"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo means to beg for more time to think, and his sudden squeal of 'Time!' happens to be the answer.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-h-032",
+      "difficulty": "hard",
+      "prompt": "In The Hobbit, what kind of bird tells Bard about the bare patch in Smaug's armour?",
+      "answer": "A thrush",
+      "aliases": [
+        "Thrush",
+        "An old thrush"
+      ],
+      "distractors": [
+        "A raven",
+        "An eagle",
+        "A crow"
+      ],
+      "fillIn": true,
+      "explanation": "The thrush overhears Bilbo describe the weak spot, and Bard can understand its speech.",
+      "tags": [
+        "hobbit",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-h-033",
+      "difficulty": "hard",
+      "prompt": "Who was Bilbo's mother, one of the Old Took's remarkable daughters?",
+      "answer": "Belladonna Took",
+      "aliases": [
+        "Belladonna",
+        "Belladonna Baggins"
+      ],
+      "distractors": [
+        "Mirabella Took",
+        "Donnamira Took",
+        "Primula Brandybuck"
+      ],
+      "fillIn": true,
+      "explanation": "Bungo Baggins built Bag End for Belladonna, partly with her money.",
+      "tags": [
+        "hobbit",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-h-034",
+      "difficulty": "hard",
+      "prompt": "On what special day can the keyhole of the Lonely Mountain's secret door be found?",
+      "answer": "Durin's Day",
+      "aliases": [
+        "Durins Day"
+      ],
+      "distractors": [
+        "Midsummer's Eve",
+        "Mid-year's Day",
+        "Yuletide"
+      ],
+      "fillIn": true,
+      "explanation": "On Durin's Day the last moon of autumn and the sun are in the sky together.",
+      "tags": [
+        "hobbit",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-h-035",
+      "difficulty": "hard",
+      "prompt": "What share of the treasure is Bilbo promised in his contract with the Dwarves?",
+      "answer": "One fourteenth",
+      "aliases": [],
+      "distractors": [
+        "One tenth",
+        "One twelfth",
+        "One thirteenth"
+      ],
+      "fillIn": false,
+      "explanation": "Thorin's letter offers up to one fourteenth of the total profits, if any.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-h-036",
+      "difficulty": "hard",
+      "prompt": "How many wizards of the Istari order came to Middle-earth?",
+      "answer": "Five",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "Saruman, Gandalf and Radagast are named in the story; the other two went into the East.",
+      "tags": [
+        "lore",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-037",
+      "difficulty": "hard",
+      "prompt": "Who was the first King of Rohan, granted the land by Gondor's Steward Cirion?",
+      "answer": "Eorl the Young",
+      "aliases": [
+        "Eorl"
+      ],
+      "distractors": [
+        "Helm Hammerhand",
+        "Folcwine",
+        "Thengel"
+      ],
+      "fillIn": true,
+      "explanation": "Eorl rode from the North to save Gondor at the Field of Celebrant.",
+      "tags": [
+        "history",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-h-038",
+      "difficulty": "hard",
+      "prompt": "Which Prince of Dol Amroth leads his knights to the defence of Minas Tirith?",
+      "answer": "Imrahil",
+      "aliases": [
+        "Prince Imrahil"
+      ],
+      "distractors": [
+        "Forlong",
+        "Hirluin",
+        "Angbor"
+      ],
+      "fillIn": true,
+      "explanation": "Imrahil commands the city for a time while Denethor is dead and Faramir lies wounded.",
+      "tags": [
+        "characters",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-h-039",
+      "difficulty": "hard",
+      "prompt": "In the book, which Guard of the Citadel leaves his post to save Faramir's life?",
+      "answer": "Beregond",
+      "aliases": [],
+      "distractors": [
+        "Bergil",
+        "Ingold",
+        "Hirgon"
+      ],
+      "fillIn": true,
+      "explanation": "Beregond, Pippin's first friend in Minas Tirith, defends the wounded Faramir until Gandalf arrives.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-h-040",
+      "difficulty": "hard",
+      "prompt": "What are the names of Elrond's twin sons?",
+      "answer": "Elladan and Elrohir",
+      "aliases": [
+        "Elrohir and Elladan"
+      ],
+      "distractors": [
+        "Amrod and Amras",
+        "Eluréd and Elurín",
+        "Rúmil and Orophin"
+      ],
+      "fillIn": false,
+      "explanation": "The brothers ride with the Rangers and follow Aragorn through the Paths of the Dead.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-h-041",
+      "difficulty": "hard",
+      "prompt": "In the book, what name does Éowyn use when she rides to war disguised as a man?",
+      "answer": "Dernhelm",
+      "aliases": [],
+      "distractors": [
+        "Elfhelm",
+        "Grimbold",
+        "Déorwine"
+      ],
+      "fillIn": true,
+      "explanation": "As Dernhelm she carries Merry to battle hidden under her cloak.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-h-042",
+      "difficulty": "hard",
+      "prompt": "Shelob is called the last child of which ancient creature of darkness?",
+      "answer": "Ungoliant",
+      "aliases": [],
+      "distractors": [
+        "Thuringwethil",
+        "Carcharoth",
+        "Glaurung"
+      ],
+      "fillIn": true,
+      "explanation": "Ungoliant was the great spider of the Elder Days who devoured light itself.",
+      "tags": [
+        "creatures",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Elven-king fought beside Elendil in the Last Alliance and fell in the final combat with Sauron?",
+      "answer": "Gil-galad",
+      "aliases": [
+        "Ereinion Gil-galad",
+        "Ereinion"
+      ],
+      "distractors": [
+        "Thingol",
+        "Fingon",
+        "Orodreth"
+      ],
+      "fillIn": true,
+      "explanation": "Sam recites part of a song that begins 'Gil-galad was an Elven-king'.",
+      "tags": [
+        "history",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-h-044",
+      "difficulty": "hard",
+      "prompt": "In the book, about how many Riders does Théoden set out to lead to the relief of Minas Tirith?",
+      "answer": "6,000",
+      "aliases": [
+        "6000",
+        "Six thousand"
+      ],
+      "distractors": [
+        "2,000",
+        "10,000",
+        "12,000"
+      ],
+      "fillIn": true,
+      "explanation": "A song of Rohan tells of six thousand spears riding to Sunlending.",
+      "tags": [
+        "battles",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-h-045",
+      "difficulty": "hard",
+      "prompt": "What does the name 'Minas Tirith' mean?",
+      "answer": "Tower of Guard",
+      "aliases": [],
+      "distractors": [
+        "Tower of the Sun",
+        "Tower of the Moon",
+        "Tower of Sorcery"
+      ],
+      "fillIn": false,
+      "explanation": "The city took the name after its sister-city fell to the Nazgûl and a long watch began.",
+      "tags": [
+        "languages",
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-h-046",
+      "difficulty": "hard",
+      "prompt": "How did Frodo's parents, Drogo and Primula, die?",
+      "answer": "They drowned in a boating accident",
+      "aliases": [],
+      "distractors": [
+        "They were lost in the Old Forest",
+        "They died of a winter sickness",
+        "They were killed by a falling tree"
+      ],
+      "fillIn": false,
+      "explanation": "They went boating on the Brandywine, and the orphaned Frodo was raised at Brandy Hall.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-h-047",
+      "difficulty": "hard",
+      "prompt": "In the book, what bad news about Gollum does Legolas bring from his father's realm?",
+      "answer": "He has escaped from the Wood-elves",
+      "aliases": [],
+      "distractors": [
+        "He has been captured by the Nazgûl",
+        "He has been seen entering Moria",
+        "He has stolen a boat in Lórien"
+      ],
+      "fillIn": false,
+      "explanation": "Gollum's kindly guards let him climb a tree, and Orcs attacked while he slipped away.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-h-048",
+      "difficulty": "hard",
+      "prompt": "In the book, where do the four hobbits get the ancient blades of Westernesse they carry?",
+      "answer": "From a barrow on the Barrow-downs",
+      "aliases": [],
+      "distractors": [
+        "From the troll-hoard near Rivendell",
+        "From the armoury of Brandy Hall",
+        "From the ruins on Weathertop"
+      ],
+      "fillIn": false,
+      "explanation": "Tom Bombadil chooses the blades from the barrow-wight's hoard after rescuing the hobbits.",
+      "tags": [
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-h-049",
+      "difficulty": "hard",
+      "prompt": "What broken oath doomed the Dead Men of Dunharrow to linger as ghosts?",
+      "answer": "An oath to fight Sauron for Isildur",
+      "aliases": [],
+      "distractors": [
+        "An oath to guard Gondor's beacons",
+        "An oath to follow Eorl to battle",
+        "An oath to keep the Ring secret"
+      ],
+      "fillIn": false,
+      "explanation": "They swore allegiance to Isildur but hid in the mountains when the war came.",
+      "tags": [
+        "history",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-h-050",
+      "difficulty": "hard",
+      "prompt": "What does the Elvish word 'Dúnadan', often used of Aragorn, mean?",
+      "answer": "Man of the West",
+      "aliases": [],
+      "distractors": [
+        "Friend of the Elves",
+        "King of the North",
+        "Wanderer of the Wild"
+      ],
+      "fillIn": false,
+      "explanation": "Bilbo explains it to Frodo in Rivendell: Dúnadan means Man of the West, a Númenórean.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-x-001",
+      "difficulty": "expert",
+      "prompt": "By what name was Gandalf known in his youth in the Undying Lands of the West?",
+      "answer": "Olórin",
+      "aliases": [],
+      "distractors": [
+        "Curumo",
+        "Aiwendil",
+        "Alatar"
+      ],
+      "fillIn": true,
+      "explanation": "Faramir recalls Gandalf saying, 'Olórin I was in my youth in the West that is forgotten.'",
+      "tags": [
+        "characters",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-002",
+      "difficulty": "expert",
+      "prompt": "What is the Elvish name of Shelob's Lair?",
+      "answer": "Torech Ungol",
+      "aliases": [],
+      "distractors": [
+        "Imlad Morgul",
+        "Carach Angren",
+        "Sammath Naur"
+      ],
+      "fillIn": true,
+      "explanation": "The tunnel through the mountains above Minas Morgul is named Torech Ungol in the book.",
+      "tags": [
+        "places",
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-x-003",
+      "difficulty": "expert",
+      "prompt": "Who is named as the lieutenant of Morgul commanding Mordor's host after the Witch-king falls?",
+      "answer": "Gothmog",
+      "aliases": [],
+      "distractors": [
+        "Gorbag",
+        "Shagrat",
+        "Lagduf"
+      ],
+      "fillIn": true,
+      "explanation": "Gothmog throws the reserves from Osgiliath into the battle of the Pelennor Fields.",
+      "tags": [
+        "villains",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-x-004",
+      "difficulty": "expert",
+      "prompt": "On what date, later made New Year's Day in Gondor, is the One Ring destroyed?",
+      "answer": "March 25",
+      "aliases": [
+        "25 March",
+        "March 25th",
+        "25th March",
+        "25th of March"
+      ],
+      "distractors": [
+        "March 15",
+        "April 6",
+        "May 1"
+      ],
+      "fillIn": false,
+      "explanation": "The Ring goes into the fire on 25 March 3019, and the new reckoning begins the year from that day.",
+      "tags": [
+        "history",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-x-005",
+      "difficulty": "expert",
+      "prompt": "How many times was Sam Gamgee elected Mayor of the Shire?",
+      "answer": "Seven",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "Sam served seven seven-year terms, from S.R. 1427 to 1476.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-x-006",
+      "difficulty": "expert",
+      "prompt": "Whose bold hand in Elvish letters does Gimli recognise in the record found in Moria?",
+      "answer": "Ori",
+      "aliases": [],
+      "distractors": [
+        "Óin",
+        "Dori",
+        "Nori"
+      ],
+      "fillIn": true,
+      "explanation": "Gimli says Ori could write well and speedily and often used the Elvish characters.",
+      "tags": [
+        "characters",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-007",
+      "difficulty": "expert",
+      "prompt": "Which childless King of Gondor rode to Minas Morgul to answer the Witch-king's challenge and never returned?",
+      "answer": "Eärnur",
+      "aliases": [],
+      "distractors": [
+        "Eärnil",
+        "Ondoher",
+        "Meneldil"
+      ],
+      "fillIn": true,
+      "explanation": "Eärnur left no heir, and the Stewards ruled Gondor in the king's name from then on.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-008",
+      "difficulty": "expert",
+      "prompt": "What was the name of Gil-galad's spear?",
+      "answer": "Aeglos",
+      "aliases": [
+        "Aiglos"
+      ],
+      "distractors": [
+        "Ringil",
+        "Angrist",
+        "Belthronding"
+      ],
+      "fillIn": true,
+      "explanation": "Aeglos means 'snow-point' or icicle; none could stand against it.",
+      "tags": [
+        "weapons",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-009",
+      "difficulty": "expert",
+      "prompt": "In The Hobbit, who is the aged chief of the ravens of the Lonely Mountain?",
+      "answer": "Roäc",
+      "aliases": [
+        "Roac son of Carc"
+      ],
+      "distractors": [
+        "Carc",
+        "Landroval",
+        "Meneldor"
+      ],
+      "fillIn": true,
+      "explanation": "Roäc son of Carc, 153 years old, brings Thorin news of Smaug's death.",
+      "tags": [
+        "hobbit",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-x-010",
+      "difficulty": "expert",
+      "prompt": "What is the Elvish name of the Glittering Caves behind Helm's Deep?",
+      "answer": "Aglarond",
+      "aliases": [],
+      "distractors": [
+        "Menegroth",
+        "Nargothrond",
+        "Nogrod"
+      ],
+      "fillIn": true,
+      "explanation": "After the war Gimli brings Dwarves south and becomes Lord of the Glittering Caves.",
+      "tags": [
+        "places",
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-x-011",
+      "difficulty": "expert",
+      "prompt": "In Unfinished Tales, which Nazgûl, second to the Witch-king, is the only one given a name?",
+      "answer": "Khamûl",
+      "aliases": [
+        "Khamul the Easterling",
+        "The Shadow of the East",
+        "The Black Easterling"
+      ],
+      "distractors": [
+        "Herumor",
+        "Fuinur",
+        "Ulfang"
+      ],
+      "fillIn": true,
+      "explanation": "Khamûl, the Shadow of the East, commanded Dol Guldur and hunted Frodo in the Shire.",
+      "tags": [
+        "villains",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-012",
+      "difficulty": "expert",
+      "prompt": "Under what fair name, meaning 'Lord of Gifts', did Sauron deceive the Elven-smiths?",
+      "answer": "Annatar",
+      "aliases": [],
+      "distractors": [
+        "Mairon",
+        "Gorthaur",
+        "Zigûr"
+      ],
+      "fillIn": true,
+      "explanation": "In a fair disguise Sauron taught the smiths of Eregion the craft of ring-making.",
+      "tags": [
+        "villains",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-013",
+      "difficulty": "expert",
+      "prompt": "According to the appendices, how old was King Elessar (Aragorn) when he died?",
+      "answer": "210",
+      "aliases": [
+        "Two hundred and ten",
+        "Two hundred ten"
+      ],
+      "distractors": [
+        "160",
+        "190",
+        "250"
+      ],
+      "fillIn": true,
+      "explanation": "Born in 2931 of the Third Age, Aragorn laid down his life on his 210th birthday.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-014",
+      "difficulty": "expert",
+      "prompt": "Which twin brother of Elrond chose mortality and became the first King of Númenor?",
+      "answer": "Elros",
+      "aliases": [
+        "Elros Tar-Minyatur",
+        "Tar-Minyatur"
+      ],
+      "distractors": [
+        "Elurín",
+        "Elendur",
+        "Elemmírë"
+      ],
+      "fillIn": true,
+      "explanation": "Aragorn is a distant descendant of Elros, which makes Elrond his many-times great-uncle.",
+      "tags": [
+        "history",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Orc-chieftain of Moria slew Thrór, sparking the War of the Dwarves and Orcs?",
+      "answer": "Azog",
+      "aliases": [],
+      "distractors": [
+        "Bolg",
+        "Golfimbul",
+        "Boldog"
+      ],
+      "fillIn": true,
+      "explanation": "Azog's insult to the dead king drove the Dwarves to muster for years and seek revenge.",
+      "tags": [
+        "villains",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-016",
+      "difficulty": "expert",
+      "prompt": "Which hobbit's record age of 130 does Bilbo surpass shortly before sailing West?",
+      "answer": "Gerontius Took",
+      "aliases": [
+        "The Old Took",
+        "Old Took",
+        "Gerontius"
+      ],
+      "distractors": [
+        "Isumbras Took",
+        "Ferumbras Took",
+        "Fortinbras Took"
+      ],
+      "fillIn": true,
+      "explanation": "Bilbo reaches 131 and so passes Gerontius, the Old Took.",
+      "tags": [
+        "hobbits",
+        "shire"
+      ]
+    },
+    {
+      "id": "lotr-x-017",
+      "difficulty": "expert",
+      "prompt": "Which two Fallohide brothers led the hobbits across the Brandywine to found the Shire?",
+      "answer": "Marcho and Blanco",
+      "aliases": [
+        "Blanco and Marcho"
+      ],
+      "distractors": [
+        "Bucca and Gorhendad",
+        "Isengrim and Isumbras",
+        "Tobold and Holman"
+      ],
+      "fillIn": false,
+      "explanation": "They set out from Bree, and the crossing marks Year 1 of the Shire Reckoning.",
+      "tags": [
+        "shire",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-018",
+      "difficulty": "expert",
+      "prompt": "Which hobbit is credited with first growing pipe-weed in the Shire, around S.R. 1070?",
+      "answer": "Tobold Hornblower",
+      "aliases": [
+        "Old Toby",
+        "Tobold",
+        "Toby Hornblower"
+      ],
+      "distractors": [
+        "Holman Greenhand",
+        "Bucca of the Marish",
+        "Adelard Took"
+      ],
+      "fillIn": true,
+      "explanation": "Old Toby grew the first true pipe-weed in his gardens at Longbottom in the Southfarthing.",
+      "tags": [
+        "shire",
+        "hobbits"
+      ]
+    },
+    {
+      "id": "lotr-x-019",
+      "difficulty": "expert",
+      "prompt": "In the book, beside which river does Old Man Willow trap Merry and Pippin?",
+      "answer": "The Withywindle",
+      "aliases": [],
+      "distractors": [
+        "The Shirebourn",
+        "The Stockbrook",
+        "The Brandywine"
+      ],
+      "fillIn": true,
+      "explanation": "The Withywindle winds through the heart of the Old Forest, the centre of its queerness.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-x-020",
+      "difficulty": "expert",
+      "prompt": "On which mountain peak does Gandalf's long battle with Durin's Bane finally end?",
+      "answer": "Celebdil",
+      "aliases": [
+        "Zirakzigil",
+        "Zirak-zigil",
+        "Silvertine",
+        "The Silvertine"
+      ],
+      "distractors": [
+        "Caradhras",
+        "Fanuidhol",
+        "Methedras"
+      ],
+      "fillIn": true,
+      "explanation": "They climb the Endless Stair to Durin's Tower on Celebdil, the Silvertine, called Zirakzigil by Dwarves.",
+      "tags": [
+        "places",
+        "battles"
+      ]
+    },
+    {
+      "id": "lotr-x-021",
+      "difficulty": "expert",
+      "prompt": "Which esquire of Isildur escaped the Orc ambush, carrying the shards of Narsil north?",
+      "answer": "Ohtar",
+      "aliases": [],
+      "distractors": [
+        "Estelmo",
+        "Elendur",
+        "Valandil"
+      ],
+      "fillIn": true,
+      "explanation": "Ohtar brought the shards to Rivendell, where Isildur's youngest son was being fostered.",
+      "tags": [
+        "history",
+        "weapons"
+      ]
+    },
+    {
+      "id": "lotr-x-022",
+      "difficulty": "expert",
+      "prompt": "Who was Théoden's sister, the mother of Éomer and Éowyn?",
+      "answer": "Théodwyn",
+      "aliases": [],
+      "distractors": [
+        "Elfhild",
+        "Lothíriel",
+        "Hild"
+      ],
+      "fillIn": true,
+      "explanation": "Théodwyn died soon after her husband Éomund, and Théoden raised her children as his own.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-023",
+      "difficulty": "expert",
+      "prompt": "To which of the seven houses of the Dwarves do Durin's heirs, such as Thorin and Gimli, belong?",
+      "answer": "Longbeards",
+      "aliases": [
+        "The Longbeards",
+        "Longbeard",
+        "Durin's Folk",
+        "Sigin-tarag"
+      ],
+      "distractors": [
+        "Firebeards",
+        "Broadbeams",
+        "Ironfists"
+      ],
+      "fillIn": true,
+      "explanation": "The Hobbit calls Durin the father of the eldest race of Dwarves, the Longbeards.",
+      "tags": [
+        "peoples",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-024",
+      "difficulty": "expert",
+      "prompt": "Which kindred of the High Elves, exiled from Valinor, counted Galadriel and Gil-galad among them?",
+      "answer": "Noldor",
+      "aliases": [
+        "The Noldor",
+        "Noldo",
+        "Deep Elves",
+        "Deep-elves"
+      ],
+      "distractors": [
+        "Vanyar",
+        "Sindar",
+        "Nandor"
+      ],
+      "fillIn": true,
+      "explanation": "The Noldor returned to Middle-earth in pursuit of the stolen Silmarils.",
+      "tags": [
+        "peoples",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-025",
+      "difficulty": "expert",
+      "prompt": "To which order of lesser divine spirits do Gandalf, Sauron and the Balrogs all belong?",
+      "answer": "Maiar",
+      "aliases": [
+        "Maia",
+        "The Maiar"
+      ],
+      "distractors": [
+        "Valar",
+        "Eldar",
+        "Istari"
+      ],
+      "fillIn": true,
+      "explanation": "The Maiar are spirits of the same kind as the Valar but of lesser degree.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-026",
+      "difficulty": "expert",
+      "prompt": "In the Ring-verse, what does 'Ash nazg durbatulûk' mean?",
+      "answer": "One Ring to rule them all",
+      "aliases": [],
+      "distractors": [
+        "One Ring to find them",
+        "One Ring to bring them all",
+        "And in the darkness bind them"
+      ],
+      "fillIn": false,
+      "explanation": "Gandalf speaks the words aloud at the Council of Elrond, and the Elves stop their ears.",
+      "tags": [
+        "languages",
+        "rings"
+      ]
+    },
+    {
+      "id": "lotr-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the Elvish name for the angular runes used by the Dwarves?",
+      "answer": "Cirth",
+      "aliases": [
+        "Certhas",
+        "Angerthas",
+        "Certar",
+        "Angerthas Moria",
+        "Certhas Daeron"
+      ],
+      "distractors": [
+        "Tengwar",
+        "Sarati",
+        "Tehtar"
+      ],
+      "fillIn": true,
+      "explanation": "The Cirth were devised by Elves for carving in wood and stone and later adopted by the Dwarves.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Noldorin craftsman does Gandalf guess may have made the seeing-stones long ago?",
+      "answer": "Fëanor",
+      "aliases": [],
+      "distractors": [
+        "Mahtan",
+        "Eöl",
+        "Curufin"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf tells Pippin the stones came from Eldamar and that Fëanor himself, maybe, wrought them.",
+      "tags": [
+        "items",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-029",
+      "difficulty": "expert",
+      "prompt": "What was the name of the wild horse tamed by Rohan's first king, sire of the Mearas?",
+      "answer": "Felaróf",
+      "aliases": [],
+      "distractors": [
+        "Nahar",
+        "Rochallor",
+        "Lightfoot"
+      ],
+      "fillIn": true,
+      "explanation": "Felaróf understood the speech of Men and would bear no rider but Eorl.",
+      "tags": [
+        "creatures",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-030",
+      "difficulty": "expert",
+      "prompt": "Who was the last King of Arthedain, lost with his ship in the Icebay of Forochel?",
+      "answer": "Arvedui",
+      "aliases": [
+        "Arvedui Last-king"
+      ],
+      "distractors": [
+        "Araphant",
+        "Aranarth",
+        "Arveleg"
+      ],
+      "fillIn": true,
+      "explanation": "Arvedui's name means 'Last-king'; his son became the first Chieftain of the Dúnedain.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-031",
+      "difficulty": "expert",
+      "prompt": "Which usurper seized the throne of Gondor during the civil war called the Kin-strife?",
+      "answer": "Castamir",
+      "aliases": [
+        "Castamir the Usurper"
+      ],
+      "distractors": [
+        "Eldacar",
+        "Valacar",
+        "Pelendur"
+      ],
+      "fillIn": true,
+      "explanation": "Castamir ruled for ten years before the rightful king returned and slew him.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-032",
+      "difficulty": "expert",
+      "prompt": "On the slopes of which mountain does Aragorn find a sapling of the White Tree?",
+      "answer": "Mindolluin",
+      "aliases": [
+        "Mount Mindolluin"
+      ],
+      "distractors": [
+        "Amon Dîn",
+        "Halifirien",
+        "Eilenach"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf leads Aragorn to an ancient hallow high above the city, where the sapling grows at the snow's edge.",
+      "tags": [
+        "places",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-033",
+      "difficulty": "expert",
+      "prompt": "What became of the master seeing-stone of Gondor, the Stone of Osgiliath?",
+      "answer": "Lost in the Anduin in the Kin-strife",
+      "aliases": [],
+      "distractors": [
+        "Captured by Sauron at Minas Ithil",
+        "Drowned with Arvedui in the North",
+        "Carried over the Sea by Elrond"
+      ],
+      "fillIn": false,
+      "explanation": "The Tower of the Dome of Osgiliath was destroyed in the civil war and the master-stone was lost in the river.",
+      "tags": [
+        "items",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-034",
+      "difficulty": "expert",
+      "prompt": "Beneath which 'Haunted Mountain' above Dunharrow do the Paths of the Dead run?",
+      "answer": "Dwimorberg",
+      "aliases": [
+        "The Dwimorberg"
+      ],
+      "distractors": [
+        "Starkhorn",
+        "Irensaga",
+        "Thrihyrne"
+      ],
+      "fillIn": true,
+      "explanation": "The Dark Door opens at the root of the Dwimorberg, at the end of the Dimholt.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "lotr-x-035",
+      "difficulty": "expert",
+      "prompt": "Which prince of Rohan vowed to walk the Paths of the Dead and was never seen alive again?",
+      "answer": "Baldor",
+      "aliases": [
+        "Baldor son of Brego",
+        "Baldor the Hapless"
+      ],
+      "distractors": [
+        "Aldor",
+        "Fréa",
+        "Déor"
+      ],
+      "fillIn": true,
+      "explanation": "Aragorn's company finds Baldor's bones before a shut stone door, centuries later.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-036",
+      "difficulty": "expert",
+      "prompt": "From the hoard of which dragon came the silver horn that Éowyn gives to Merry?",
+      "answer": "Scatha",
+      "aliases": [
+        "Scatha the Worm"
+      ],
+      "distractors": [
+        "Smaug",
+        "Glaurung",
+        "Ancalagon"
+      ],
+      "fillIn": true,
+      "explanation": "Scatha the Worm was slain by Fram, an ancestor of the kings of Rohan.",
+      "tags": [
+        "items",
+        "creatures"
+      ]
+    },
+    {
+      "id": "lotr-x-037",
+      "difficulty": "expert",
+      "prompt": "What was the name of Radagast's home near the borders of Mirkwood?",
+      "answer": "Rhosgobel",
+      "aliases": [],
+      "distractors": [
+        "Amon Lanc",
+        "Emyn Duir",
+        "Rhovanion"
+      ],
+      "fillIn": true,
+      "explanation": "Gandalf mentions at the Council of Elrond that Radagast once dwelt at Rhosgobel.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-x-038",
+      "difficulty": "expert",
+      "prompt": "In the book, which Elf of the Grey Havens speaks at the Council that decides the Ring's fate?",
+      "answer": "Galdor",
+      "aliases": [
+        "Galdor of the Havens"
+      ],
+      "distractors": [
+        "Erestor",
+        "Haldir",
+        "Gelmir"
+      ],
+      "fillIn": true,
+      "explanation": "Galdor, sent by Círdan the Shipwright, asks what proof there is that Frodo's ring is the One.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-x-039",
+      "difficulty": "expert",
+      "prompt": "By what name is Merry remembered in the records of Rohan?",
+      "answer": "Holdwine",
+      "aliases": [
+        "Holdwine of the Mark"
+      ],
+      "distractors": [
+        "Holbytla",
+        "Léofa",
+        "Elfwine"
+      ],
+      "fillIn": true,
+      "explanation": "Éomer honours Merry as Holdwine of the Mark when the hobbits take their leave.",
+      "tags": [
+        "hobbits",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-x-040",
+      "difficulty": "expert",
+      "prompt": "In The Hobbit, what instrument does Thorin play at Bilbo's unexpected party?",
+      "answer": "A harp",
+      "aliases": [
+        "Harp",
+        "Golden harp",
+        "A golden harp"
+      ],
+      "distractors": [
+        "A fiddle",
+        "A flute",
+        "A viol"
+      ],
+      "fillIn": true,
+      "explanation": "Thorin's beautiful golden harp is brought in wrapped in a green cloth.",
+      "tags": [
+        "hobbit"
+      ]
+    },
+    {
+      "id": "lotr-x-041",
+      "difficulty": "expert",
+      "prompt": "What does the Dwarvish battle-cry 'Baruk Khazâd!' mean?",
+      "answer": "Axes of the Dwarves!",
+      "aliases": [],
+      "distractors": [
+        "Sons of Durin!",
+        "Death to the Orcs!",
+        "The Dwarves are upon you!"
+      ],
+      "fillIn": false,
+      "explanation": "The full cry is 'Baruk Khazâd! Khazâd ai-mênu!' - 'Axes of the Dwarves! The Dwarves are upon you!'",
+      "tags": [
+        "languages",
+        "peoples"
+      ]
+    },
+    {
+      "id": "lotr-x-042",
+      "difficulty": "expert",
+      "prompt": "What is the Quenya name of the Vala whom the Elves of Middle-earth call Elbereth?",
+      "answer": "Varda",
+      "aliases": [
+        "Varda Elentari",
+        "Elentari",
+        "Tintalle"
+      ],
+      "distractors": [
+        "Yavanna",
+        "Nienna",
+        "Vána"
+      ],
+      "fillIn": true,
+      "explanation": "Varda, Queen of the Stars, is named in Galadriel's lament as the Fellowship leaves Lórien.",
+      "tags": [
+        "lore",
+        "languages"
+      ]
+    },
+    {
+      "id": "lotr-x-043",
+      "difficulty": "expert",
+      "prompt": "Under what alias did Aragorn serve Ecthelion II of Gondor as a young captain?",
+      "answer": "Thorongil",
+      "aliases": [],
+      "distractors": [
+        "Telcontar",
+        "Envinyatar",
+        "Wingfoot"
+      ],
+      "fillIn": true,
+      "explanation": "Thorongil, 'Eagle of the Star', burned the Corsairs' ships at Umbar and then vanished into the East.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-044",
+      "difficulty": "expert",
+      "prompt": "Which king of Gondolin first bore the sword that Gandalf later carries?",
+      "answer": "Turgon",
+      "aliases": [],
+      "distractors": [
+        "Fingolfin",
+        "Finrod",
+        "Ecthelion"
+      ],
+      "fillIn": true,
+      "explanation": "Elrond says Glamdring was once worn by the king of Gondolin; The Silmarillion names him Turgon.",
+      "tags": [
+        "weapons",
+        "lore"
+      ]
+    },
+    {
+      "id": "lotr-x-045",
+      "difficulty": "expert",
+      "prompt": "Who was the first Ruling Steward of Gondor?",
+      "answer": "Mardil",
+      "aliases": [
+        "Mardil Voronwe",
+        "Mardil the Steadfast",
+        "Mardil the Good Steward"
+      ],
+      "distractors": [
+        "Pelendur",
+        "Cirion",
+        "Vorondil"
+      ],
+      "fillIn": true,
+      "explanation": "Mardil Voronwë governed in the name of the lost king, and his heirs ruled for nearly a thousand years.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-046",
+      "difficulty": "expert",
+      "prompt": "In the book, which Ranger brings the Grey Company and Arwen's banner to Aragorn in Rohan?",
+      "answer": "Halbarad",
+      "aliases": [
+        "Halbarad Dunadan"
+      ],
+      "distractors": [
+        "Mablung",
+        "Damrod",
+        "Anborn"
+      ],
+      "fillIn": true,
+      "explanation": "Halbarad carries the furled standard until he falls on the Pelennor Fields.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-x-047",
+      "difficulty": "expert",
+      "prompt": "Which 'hasty' young Ent keeps Merry and Pippin company while the other Ents deliberate?",
+      "answer": "Quickbeam",
+      "aliases": [
+        "Bregalad"
+      ],
+      "distractors": [
+        "Skinbark",
+        "Leaflock",
+        "Beechbone"
+      ],
+      "fillIn": true,
+      "explanation": "Bregalad earned the name Quickbeam by answering an elder Ent before the question was finished.",
+      "tags": [
+        "creatures",
+        "characters"
+      ]
+    },
+    {
+      "id": "lotr-x-048",
+      "difficulty": "expert",
+      "prompt": "Who was Aragorn's mother?",
+      "answer": "Gilraen",
+      "aliases": [
+        "Gilraen the Fair"
+      ],
+      "distractors": [
+        "Ivorwen",
+        "Finduilas",
+        "Morwen"
+      ],
+      "fillIn": true,
+      "explanation": "Gilraen took her infant son to Rivendell for safety after his father was killed.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-049",
+      "difficulty": "expert",
+      "prompt": "Who was Arwen's mother, the daughter of Galadriel and Celeborn?",
+      "answer": "Celebrían",
+      "aliases": [],
+      "distractors": [
+        "Elwing",
+        "Idril",
+        "Nimloth"
+      ],
+      "fillIn": true,
+      "explanation": "Celebrían was waylaid by Orcs in the mountains and afterwards sailed into the West.",
+      "tags": [
+        "characters",
+        "history"
+      ]
+    },
+    {
+      "id": "lotr-x-050",
+      "difficulty": "expert",
+      "prompt": "What does 'Orodruin', the Elvish name of Mordor's volcano, mean?",
+      "answer": "Mountain of Fire",
+      "aliases": [],
+      "distractors": [
+        "Mountain of Doom",
+        "Mountain of Shadow",
+        "Mountain of Terror"
+      ],
+      "fillIn": false,
+      "explanation": "Orodruin is the Mountain of (Blazing) Fire; 'Mount Doom' translates its other name, Amon Amarth.",
+      "tags": [
+        "languages",
+        "places"
+      ]
+    }
+  ]
+}

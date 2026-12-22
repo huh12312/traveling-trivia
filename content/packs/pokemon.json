@@ -1,0 +1,3529 @@
+{
+  "id": "pokemon",
+  "name": "Pokémon",
+  "description": "Pokémon, types, Trainers, regions and anime moments from Kanto to Paldea.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pkmn-e-001",
+      "difficulty": "easy",
+      "prompt": "In the anime, which Pokémon becomes Ash's very first partner at the start of his journey?",
+      "answer": "Pikachu",
+      "aliases": [],
+      "distractors": [
+        "Charmander",
+        "Squirtle",
+        "Bulbasaur"
+      ],
+      "fillIn": true,
+      "explanation": "Ash oversleeps, misses the three usual starter Pokémon and is given a stubborn Pikachu instead.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-e-002",
+      "difficulty": "easy",
+      "prompt": "Which Pokémon does Pikachu evolve into?",
+      "answer": "Raichu",
+      "aliases": [],
+      "distractors": [
+        "Pichu",
+        "Jolteon",
+        "Electabuzz"
+      ],
+      "fillIn": true,
+      "explanation": "Raichu is Pikachu's evolved form, though Ash's Pikachu famously refuses to evolve.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-003",
+      "difficulty": "easy",
+      "prompt": "In the anime, what is the name of Ash's hometown?",
+      "answer": "Pallet Town",
+      "aliases": [
+        "Pallet"
+      ],
+      "distractors": [
+        "Viridian City",
+        "Pewter City",
+        "Cerulean City"
+      ],
+      "fillIn": true,
+      "explanation": "Ash sets out from Pallet Town, which is also where the player starts in Pokémon Red and Blue.",
+      "tags": [
+        "anime",
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-e-004",
+      "difficulty": "easy",
+      "prompt": "Which Fire-type Pokémon is one of the three starters in Pokémon Red and Blue?",
+      "answer": "Charmander",
+      "aliases": [],
+      "distractors": [
+        "Vulpix",
+        "Growlithe",
+        "Cyndaquil"
+      ],
+      "fillIn": true,
+      "explanation": "Charmander is offered alongside Bulbasaur and Squirtle.",
+      "tags": [
+        "starters"
+      ]
+    },
+    {
+      "id": "pkmn-e-005",
+      "difficulty": "easy",
+      "prompt": "Which Pokémon does Squirtle evolve directly into?",
+      "answer": "Wartortle",
+      "aliases": [],
+      "distractors": [
+        "Blastoise",
+        "Croconaw",
+        "Marshtomp"
+      ],
+      "fillIn": true,
+      "explanation": "Squirtle becomes Wartortle, which later evolves into Blastoise.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-006",
+      "difficulty": "easy",
+      "prompt": "Which Pokémon is number 001 in the National Pokédex?",
+      "answer": "Bulbasaur",
+      "aliases": [],
+      "distractors": [
+        "Pikachu",
+        "Mew",
+        "Charmander"
+      ],
+      "fillIn": true,
+      "explanation": "Bulbasaur, the Seed Pokémon, has headed the Pokédex since the very first games.",
+      "tags": [
+        "pokedex"
+      ]
+    },
+    {
+      "id": "pkmn-e-007",
+      "difficulty": "easy",
+      "prompt": "In Pokémon Red and Blue, which Pokémon does Meowth evolve into?",
+      "answer": "Persian",
+      "aliases": [],
+      "distractors": [
+        "Raticate",
+        "Golduck",
+        "Primeape"
+      ],
+      "fillIn": true,
+      "explanation": "Meowth evolves into the Classy Cat Pokémon Persian at level 28.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-008",
+      "difficulty": "easy",
+      "prompt": "What is the fully evolved form of Bulbasaur?",
+      "answer": "Venusaur",
+      "aliases": [],
+      "distractors": [
+        "Ivysaur",
+        "Meganium",
+        "Vileplume"
+      ],
+      "fillIn": true,
+      "explanation": "Bulbasaur evolves into Ivysaur and then into Venusaur.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-009",
+      "difficulty": "easy",
+      "prompt": "In the anime, which Pokémon travels with Jessie and James and can speak human language?",
+      "answer": "Meowth",
+      "aliases": [],
+      "distractors": [
+        "Persian",
+        "Mankey",
+        "Zubat"
+      ],
+      "fillIn": true,
+      "explanation": "Team Rocket's Meowth taught himself to talk and walk upright to impress a female Meowth.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-e-010",
+      "difficulty": "easy",
+      "prompt": "In Pokémon Red and Blue, who is the Gym Leader of Pewter City?",
+      "answer": "Brock",
+      "aliases": [],
+      "distractors": [
+        "Misty",
+        "Lt. Surge",
+        "Blaine"
+      ],
+      "fillIn": true,
+      "explanation": "Brock is Pewter City's Rock-type Gym Leader and awards the Boulder Badge.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-e-011",
+      "difficulty": "easy",
+      "prompt": "Which type of Pokémon does the Cerulean City Gym Leader Misty specialize in?",
+      "answer": "Water",
+      "aliases": [],
+      "distractors": [
+        "Ice",
+        "Grass",
+        "Electric"
+      ],
+      "fillIn": true,
+      "explanation": "Misty uses Water-types such as Staryu and Starmie.",
+      "tags": [
+        "gym-leaders",
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-e-012",
+      "difficulty": "easy",
+      "prompt": "Which Pokémon does Magikarp evolve into?",
+      "answer": "Gyarados",
+      "aliases": [],
+      "distractors": [
+        "Seaking",
+        "Dragonair",
+        "Lapras"
+      ],
+      "fillIn": true,
+      "explanation": "The feeble Magikarp becomes the fearsome Gyarados at level 20.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-013",
+      "difficulty": "easy",
+      "prompt": "In Pokémon Red and Blue, which sleeping Pokémon blocks the road until it is woken with the Poké Flute?",
+      "answer": "Snorlax",
+      "aliases": [],
+      "distractors": [
+        "Slowpoke",
+        "Drowzee",
+        "Hypno"
+      ],
+      "fillIn": true,
+      "explanation": "Two Snorlax block Routes 12 and 16 until the Poké Flute wakes them.",
+      "tags": [
+        "pokemon",
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-014",
+      "difficulty": "easy",
+      "prompt": "Using a Water Stone on Eevee produces which Pokémon?",
+      "answer": "Vaporeon",
+      "aliases": [],
+      "distractors": [
+        "Jolteon",
+        "Flareon",
+        "Glaceon"
+      ],
+      "fillIn": true,
+      "explanation": "The Water Stone turns Eevee into the Water-type Vaporeon.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-015",
+      "difficulty": "easy",
+      "prompt": "Which evolutionary stone is used to evolve Pikachu?",
+      "answer": "Thunder Stone",
+      "aliases": [
+        "Thunderstone"
+      ],
+      "distractors": [
+        "Fire Stone",
+        "Moon Stone",
+        "Leaf Stone"
+      ],
+      "fillIn": true,
+      "explanation": "A Thunder Stone evolves Pikachu, and also turns Eevee into Jolteon.",
+      "tags": [
+        "items",
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-016",
+      "difficulty": "easy",
+      "prompt": "Which criminal organization is led by Giovanni?",
+      "answer": "Team Rocket",
+      "aliases": [
+        "Rocket"
+      ],
+      "distractors": [
+        "Team Aqua",
+        "Team Magma",
+        "Team Galactic"
+      ],
+      "fillIn": true,
+      "explanation": "Giovanni is the boss of Team Rocket, the villains of the Kanto games.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pkmn-e-017",
+      "difficulty": "easy",
+      "prompt": "Moves of which type have no effect on Ground-type Pokémon?",
+      "answer": "Electric",
+      "aliases": [],
+      "distractors": [
+        "Fire",
+        "Poison",
+        "Rock"
+      ],
+      "fillIn": true,
+      "explanation": "Ground-types are immune to Electric moves, which is why Pikachu struggles against Geodude.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-e-018",
+      "difficulty": "easy",
+      "prompt": "Normal-type moves have no effect on Pokémon of which type?",
+      "answer": "Ghost",
+      "aliases": [],
+      "distractors": [
+        "Rock",
+        "Steel",
+        "Psychic"
+      ],
+      "fillIn": true,
+      "explanation": "Ghost-types are immune to Normal moves, and Normal-types are immune to Ghost moves in return.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-e-019",
+      "difficulty": "easy",
+      "prompt": "Which of Kanto's three Legendary birds is an Ice-type?",
+      "answer": "Articuno",
+      "aliases": [],
+      "distractors": [
+        "Zapdos",
+        "Moltres",
+        "Lugia"
+      ],
+      "fillIn": true,
+      "explanation": "Articuno is Ice/Flying, Zapdos is Electric/Flying and Moltres is Fire/Flying.",
+      "tags": [
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-e-020",
+      "difficulty": "easy",
+      "prompt": "Which Legendary Pokémon, number 150 in the Pokédex, was created by scientists through genetic experiments?",
+      "answer": "Mewtwo",
+      "aliases": [],
+      "distractors": [
+        "Mew",
+        "Alakazam",
+        "Deoxys"
+      ],
+      "fillIn": true,
+      "explanation": "Mewtwo was engineered from the genes of the Mythical Pokémon Mew.",
+      "tags": [
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-e-021",
+      "difficulty": "easy",
+      "prompt": "Which pink, balloon-like Pokémon sings a lullaby that puts listeners to sleep?",
+      "answer": "Jigglypuff",
+      "aliases": [],
+      "distractors": [
+        "Clefairy",
+        "Lickitung",
+        "Slowpoke"
+      ],
+      "fillIn": true,
+      "explanation": "Jigglypuff's song sends anyone who hears it to sleep, a running gag in the anime.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-e-022",
+      "difficulty": "easy",
+      "prompt": "In the anime, which boastful rival from Ash's hometown sets off in a car with his own cheerleaders?",
+      "answer": "Gary",
+      "aliases": [
+        "Gary Oak"
+      ],
+      "distractors": [
+        "Paul",
+        "Ritchie",
+        "Tracey"
+      ],
+      "fillIn": true,
+      "explanation": "Gary Oak, grandson of the local professor, starts his journey on the same day as Ash.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-e-023",
+      "difficulty": "easy",
+      "prompt": "How many Gym Badges must a Trainer collect to challenge the Pokémon League in Kanto?",
+      "answer": "8",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "10",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "Eight badges, from the Boulder Badge to the Earth Badge, open the way to the Indigo Plateau.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-024",
+      "difficulty": "easy",
+      "prompt": "Which professor gives the player their first Pokémon in Pokémon Red and Blue?",
+      "answer": "Professor Oak",
+      "aliases": [
+        "Oak",
+        "Prof. Oak",
+        "Samuel Oak",
+        "Professor Samuel Oak"
+      ],
+      "distractors": [
+        "Professor Elm",
+        "Professor Birch",
+        "Professor Rowan"
+      ],
+      "fillIn": true,
+      "explanation": "Professor Oak offers the player a choice of three starter Pokémon in his lab.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-e-025",
+      "difficulty": "easy",
+      "prompt": "Which Pokémon does Charmeleon evolve into?",
+      "answer": "Charizard",
+      "aliases": [],
+      "distractors": [
+        "Dragonite",
+        "Typhlosion",
+        "Magmar"
+      ],
+      "fillIn": true,
+      "explanation": "Charmeleon evolves into Charizard at level 36.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-026",
+      "difficulty": "easy",
+      "prompt": "In the anime, which of Misty's Pokémon is constantly suffering from headaches?",
+      "answer": "Psyduck",
+      "aliases": [],
+      "distractors": [
+        "Staryu",
+        "Starmie",
+        "Horsea"
+      ],
+      "fillIn": true,
+      "explanation": "Misty's Psyduck is hopeless until its headache gets bad enough to unleash its psychic powers.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-e-027",
+      "difficulty": "easy",
+      "prompt": "What is the Grass-type starter Pokémon of the Johto region?",
+      "answer": "Chikorita",
+      "aliases": [],
+      "distractors": [
+        "Treecko",
+        "Turtwig",
+        "Bulbasaur"
+      ],
+      "fillIn": true,
+      "explanation": "Johto's starters are Chikorita, Cyndaquil and Totodile.",
+      "tags": [
+        "starters"
+      ]
+    },
+    {
+      "id": "pkmn-e-028",
+      "difficulty": "easy",
+      "prompt": "What is the Water-type starter Pokémon of the Hoenn region?",
+      "answer": "Mudkip",
+      "aliases": [],
+      "distractors": [
+        "Totodile",
+        "Piplup",
+        "Squirtle"
+      ],
+      "fillIn": true,
+      "explanation": "Hoenn's starters are Treecko, Torchic and Mudkip.",
+      "tags": [
+        "starters"
+      ]
+    },
+    {
+      "id": "pkmn-e-029",
+      "difficulty": "easy",
+      "prompt": "Piplup is the Water-type starter Pokémon of which region?",
+      "answer": "Sinnoh",
+      "aliases": [],
+      "distractors": [
+        "Hoenn",
+        "Johto",
+        "Kanto"
+      ],
+      "fillIn": true,
+      "explanation": "Piplup debuts in Pokémon Diamond and Pearl, which are set in Sinnoh.",
+      "tags": [
+        "starters",
+        "regions"
+      ]
+    },
+    {
+      "id": "pkmn-e-030",
+      "difficulty": "easy",
+      "prompt": "In the games, which building heals a Trainer's Pokémon for free?",
+      "answer": "Pokémon Center",
+      "aliases": [
+        "Pokemon Centre",
+        "Poke Center",
+        "Pokecenter"
+      ],
+      "distractors": [
+        "Poké Mart",
+        "Pokémon Gym",
+        "Pokémon Lab"
+      ],
+      "fillIn": true,
+      "explanation": "Pokémon Centers restore a whole party at no cost.",
+      "tags": [
+        "places",
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-031",
+      "difficulty": "easy",
+      "prompt": "Which blob-like Pokémon knows only one move, Transform, which lets it copy its opponent?",
+      "answer": "Ditto",
+      "aliases": [],
+      "distractors": [
+        "Grimer",
+        "Muk",
+        "Wobbuffet"
+      ],
+      "fillIn": true,
+      "explanation": "Ditto rearranges its cells to become a copy of whatever it faces.",
+      "tags": [
+        "pokemon",
+        "moves"
+      ]
+    },
+    {
+      "id": "pkmn-e-032",
+      "difficulty": "easy",
+      "prompt": "In the anime, what is Ash's last name?",
+      "answer": "Ketchum",
+      "aliases": [],
+      "distractors": [
+        "Oak",
+        "Stone",
+        "Maple"
+      ],
+      "fillIn": true,
+      "explanation": "Ash Ketchum's English surname is a play on the slogan 'Gotta catch 'em all'.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-e-033",
+      "difficulty": "easy",
+      "prompt": "How many Pokémon can a Trainer carry in their party at one time?",
+      "answer": "6",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "5",
+        "8"
+      ],
+      "fillIn": true,
+      "explanation": "A party holds up to six Pokémon; extras are sent to the PC storage system.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-034",
+      "difficulty": "easy",
+      "prompt": "Which Pokémon does Metapod evolve into?",
+      "answer": "Butterfree",
+      "aliases": [],
+      "distractors": [
+        "Beedrill",
+        "Venomoth",
+        "Dustox"
+      ],
+      "fillIn": true,
+      "explanation": "Caterpie becomes Metapod at level 7, and Metapod becomes Butterfree at level 10.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-035",
+      "difficulty": "easy",
+      "prompt": "Which Rock- and Ground-type Pokémon looks like a giant snake made of boulders?",
+      "answer": "Onix",
+      "aliases": [],
+      "distractors": [
+        "Geodude",
+        "Graveler",
+        "Rhyhorn"
+      ],
+      "fillIn": true,
+      "explanation": "Onix, the Rock Snake Pokémon, is nearly nine meters long.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-e-036",
+      "difficulty": "easy",
+      "prompt": "In Pokémon Red and Blue, which HM move lets the player travel across water?",
+      "answer": "Surf",
+      "aliases": [],
+      "distractors": [
+        "Fly",
+        "Cut",
+        "Strength"
+      ],
+      "fillIn": true,
+      "explanation": "HM03 Surf comes from a man in the Secret House, deep inside the Safari Zone.",
+      "tags": [
+        "moves",
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-037",
+      "difficulty": "easy",
+      "prompt": "What is the final evolution of the Ghost-type Pokémon Gastly?",
+      "answer": "Gengar",
+      "aliases": [],
+      "distractors": [
+        "Haunter",
+        "Dusclops",
+        "Banette"
+      ],
+      "fillIn": true,
+      "explanation": "Gastly evolves into Haunter, which becomes Gengar when traded.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-038",
+      "difficulty": "easy",
+      "prompt": "Which type of Poké Ball catches any wild Pokémon without fail?",
+      "answer": "Master Ball",
+      "aliases": [],
+      "distractors": [
+        "Ultra Ball",
+        "Great Ball",
+        "Premier Ball"
+      ],
+      "fillIn": true,
+      "explanation": "The Master Ball never fails, and most games give the player only one.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-e-039",
+      "difficulty": "easy",
+      "prompt": "Which region is the setting of Pokémon Red and Blue?",
+      "answer": "Kanto",
+      "aliases": [],
+      "distractors": [
+        "Johto",
+        "Hoenn",
+        "Sinnoh"
+      ],
+      "fillIn": true,
+      "explanation": "Kanto is home to the original 151 Pokémon.",
+      "tags": [
+        "regions"
+      ]
+    },
+    {
+      "id": "pkmn-e-040",
+      "difficulty": "easy",
+      "prompt": "What is the highest level a Pokémon can reach in the core games?",
+      "answer": "100",
+      "aliases": [],
+      "distractors": [
+        "50",
+        "99",
+        "255"
+      ],
+      "fillIn": true,
+      "explanation": "Level 100 has been the cap in every core-series game.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-041",
+      "difficulty": "easy",
+      "prompt": "Which baby Pokémon, introduced in Pokémon Gold and Silver, evolves into Pikachu?",
+      "answer": "Pichu",
+      "aliases": [],
+      "distractors": [
+        "Cleffa",
+        "Igglybuff",
+        "Togepi"
+      ],
+      "fillIn": true,
+      "explanation": "Pichu evolves into Pikachu when it levels up with high friendship.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-042",
+      "difficulty": "easy",
+      "prompt": "Which puppy Pokémon evolves into Arcanine when given a Fire Stone?",
+      "answer": "Growlithe",
+      "aliases": [],
+      "distractors": [
+        "Vulpix",
+        "Ponyta",
+        "Houndour"
+      ],
+      "fillIn": true,
+      "explanation": "Growlithe is a loyal Fire-type often used as a police dog in the anime.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-043",
+      "difficulty": "easy",
+      "prompt": "Marowak is the evolved form of which skull-wearing Pokémon?",
+      "answer": "Cubone",
+      "aliases": [],
+      "distractors": [
+        "Kangaskhan",
+        "Rhyhorn",
+        "Sandshrew"
+      ],
+      "fillIn": true,
+      "explanation": "Cubone, the Lonely Pokémon, wears its mother's skull and evolves at level 28.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-e-044",
+      "difficulty": "easy",
+      "prompt": "In the anime, which pink, egg-carrying Pokémon usually works as Nurse Joy's assistant in Kanto?",
+      "answer": "Chansey",
+      "aliases": [],
+      "distractors": [
+        "Clefable",
+        "Slowbro",
+        "Lickitung"
+      ],
+      "fillIn": true,
+      "explanation": "Chansey help Nurse Joy care for sick and injured Pokémon.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-e-045",
+      "difficulty": "easy",
+      "prompt": "In the anime, what name is shared by the identical-looking police officers found in almost every town?",
+      "answer": "Officer Jenny",
+      "aliases": [
+        "Jenny"
+      ],
+      "distractors": [
+        "Nurse Joy",
+        "Professor Ivy",
+        "Cassidy"
+      ],
+      "fillIn": true,
+      "explanation": "Every Officer Jenny is a relative of the others, just as every Nurse Joy is.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-e-046",
+      "difficulty": "easy",
+      "prompt": "In Pokémon Red and Blue, which group of Trainers at the Indigo Plateau must be beaten in a row to reach the Champion?",
+      "answer": "Elite Four",
+      "aliases": [
+        "Elite 4"
+      ],
+      "distractors": [
+        "Frontier Brains",
+        "Kimono Girls",
+        "Rocket Executives"
+      ],
+      "fillIn": true,
+      "explanation": "The Elite Four are fought back to back, with no visit to a Pokémon Center in between.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-e-047",
+      "difficulty": "easy",
+      "prompt": "The three starter Pokémon offered in Pokémon Red and Blue are of which three types?",
+      "answer": "Grass, Fire and Water",
+      "aliases": [],
+      "distractors": [
+        "Grass, Fire and Electric",
+        "Fire, Water and Rock",
+        "Grass, Water and Flying"
+      ],
+      "fillIn": false,
+      "explanation": "Most core-series games since have kept the Grass, Fire and Water starter trio.",
+      "tags": [
+        "starters",
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-e-048",
+      "difficulty": "easy",
+      "prompt": "What does the item Repel do when used?",
+      "answer": "Keeps weak wild Pokémon away",
+      "aliases": [],
+      "distractors": [
+        "Cures a poisoned Pokémon",
+        "Guarantees escape from battle",
+        "Attracts rare wild Pokémon"
+      ],
+      "fillIn": false,
+      "explanation": "Repel stops wild Pokémon weaker than your lead Pokémon from appearing for a number of steps.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-e-049",
+      "difficulty": "easy",
+      "prompt": "What does a Rare Candy do when given to a Pokémon?",
+      "answer": "Raises its level by one",
+      "aliases": [],
+      "distractors": [
+        "Fully restores its HP",
+        "Teaches it a random move",
+        "Revives it from fainting"
+      ],
+      "fillIn": false,
+      "explanation": "A Rare Candy instantly raises a Pokémon's level by one.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-e-050",
+      "difficulty": "easy",
+      "prompt": "Which pair of games first brought Pokémon to players outside Japan?",
+      "answer": "Red and Blue",
+      "aliases": [],
+      "distractors": [
+        "Gold and Silver",
+        "Ruby and Sapphire",
+        "Diamond and Pearl"
+      ],
+      "fillIn": false,
+      "explanation": "Pokémon Red and Blue launched in North America in 1998.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-m-001",
+      "difficulty": "medium",
+      "prompt": "What is Pikachu's number in the National Pokédex?",
+      "answer": "25",
+      "aliases": [],
+      "distractors": [
+        "15",
+        "35",
+        "52"
+      ],
+      "fillIn": true,
+      "explanation": "Pikachu is number 025, one place before its evolution Raichu.",
+      "tags": [
+        "pokedex"
+      ]
+    },
+    {
+      "id": "pkmn-m-002",
+      "difficulty": "medium",
+      "prompt": "Which Mythical Pokémon is number 151 in the National Pokédex?",
+      "answer": "Mew",
+      "aliases": [],
+      "distractors": [
+        "Mewtwo",
+        "Celebi",
+        "Jirachi"
+      ],
+      "fillIn": true,
+      "explanation": "Mew was secretly added to Red and Blue and handed out through special events.",
+      "tags": [
+        "pokedex",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-m-003",
+      "difficulty": "medium",
+      "prompt": "What are the two types of Charizard in its regular form?",
+      "answer": "Fire and Flying",
+      "aliases": [],
+      "distractors": [
+        "Fire and Dragon",
+        "Dragon and Flying",
+        "Fire and Fighting"
+      ],
+      "fillIn": false,
+      "explanation": "Despite its looks, Charizard only becomes a Dragon-type as Mega Charizard X.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-m-004",
+      "difficulty": "medium",
+      "prompt": "In the Kanto games, which city's Gym is led by the Electric-type specialist Lt. Surge?",
+      "answer": "Vermilion City",
+      "aliases": [
+        "Vermilion",
+        "Vermillion City",
+        "Vermillion"
+      ],
+      "distractors": [
+        "Celadon City",
+        "Saffron City",
+        "Fuchsia City"
+      ],
+      "fillIn": true,
+      "explanation": "Lt. Surge, the Lightning American, awards the Thunder Badge in Vermilion City.",
+      "tags": [
+        "gym-leaders",
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-m-005",
+      "difficulty": "medium",
+      "prompt": "Who is the Gym Leader of Viridian City in Pokémon Red and Blue?",
+      "answer": "Giovanni",
+      "aliases": [],
+      "distractors": [
+        "Blaine",
+        "Koga",
+        "Sabrina"
+      ],
+      "fillIn": true,
+      "explanation": "The long-absent eighth Gym Leader turns out to be Giovanni, who uses Ground-types.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-m-006",
+      "difficulty": "medium",
+      "prompt": "Who is the Pokémon League Champion of the Sinnoh region in Pokémon Diamond and Pearl?",
+      "answer": "Cynthia",
+      "aliases": [],
+      "distractors": [
+        "Wallace",
+        "Alder",
+        "Diantha"
+      ],
+      "fillIn": true,
+      "explanation": "Cynthia studies Sinnoh's myths and is regarded as one of the series' toughest Champions.",
+      "tags": [
+        "champions"
+      ]
+    },
+    {
+      "id": "pkmn-m-007",
+      "difficulty": "medium",
+      "prompt": "Who is the Pokémon League Champion in Pokémon Ruby and Sapphire?",
+      "answer": "Steven",
+      "aliases": [
+        "Steven Stone"
+      ],
+      "distractors": [
+        "Wallace",
+        "Drake",
+        "Norman"
+      ],
+      "fillIn": true,
+      "explanation": "Steven Stone, a Steel-type user, is Champion in Ruby and Sapphire; Wallace takes the title in Emerald.",
+      "tags": [
+        "champions"
+      ]
+    },
+    {
+      "id": "pkmn-m-008",
+      "difficulty": "medium",
+      "prompt": "Which Dragon-type Trainer is the final member of the Elite Four in Pokémon Red and Blue?",
+      "answer": "Lance",
+      "aliases": [],
+      "distractors": [
+        "Lorelei",
+        "Bruno",
+        "Agatha"
+      ],
+      "fillIn": true,
+      "explanation": "Lance follows Lorelei, Bruno and Agatha, and is Champion by the time of Gold and Silver.",
+      "tags": [
+        "elite-four"
+      ]
+    },
+    {
+      "id": "pkmn-m-009",
+      "difficulty": "medium",
+      "prompt": "Which Eevee evolution introduced in Generation II is a Dark-type?",
+      "answer": "Umbreon",
+      "aliases": [],
+      "distractors": [
+        "Espeon",
+        "Glaceon",
+        "Leafeon"
+      ],
+      "fillIn": true,
+      "explanation": "In Gold and Silver, Eevee becomes Umbreon by leveling up at night with high friendship.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the first stage of the evolutionary line that ends with Dragonite?",
+      "answer": "Dratini",
+      "aliases": [],
+      "distractors": [
+        "Dragonair",
+        "Horsea",
+        "Bagon"
+      ],
+      "fillIn": true,
+      "explanation": "Dratini evolves into Dragonair at level 30, which then becomes Dragonite.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-011",
+      "difficulty": "medium",
+      "prompt": "Which evolutionary stone evolves Clefairy into Clefable?",
+      "answer": "Moon Stone",
+      "aliases": [
+        "Moonstone"
+      ],
+      "distractors": [
+        "Sun Stone",
+        "Dawn Stone",
+        "Shiny Stone"
+      ],
+      "fillIn": true,
+      "explanation": "The Moon Stone also evolves Jigglypuff, Nidorina and Nidorino.",
+      "tags": [
+        "items",
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Legendary Pokémon appears on the box art of Pokémon Silver?",
+      "answer": "Lugia",
+      "aliases": [],
+      "distractors": [
+        "Ho-Oh",
+        "Suicune",
+        "Celebi"
+      ],
+      "fillIn": true,
+      "explanation": "Lugia fronts Silver and its remake SoulSilver.",
+      "tags": [
+        "legendaries",
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-m-013",
+      "difficulty": "medium",
+      "prompt": "Which Kanto bird Pokémon is always seen carrying a leek stalk?",
+      "answer": "Farfetch'd",
+      "aliases": [],
+      "distractors": [
+        "Doduo",
+        "Spearow",
+        "Pidgey"
+      ],
+      "fillIn": true,
+      "explanation": "Farfetch'd uses its leek as a sword and, in emergencies, as food.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-m-014",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Gold and Silver, where does the player encounter a red Gyarados?",
+      "answer": "Lake of Rage",
+      "aliases": [],
+      "distractors": [
+        "Whirl Islands",
+        "Dragon's Den",
+        "Slowpoke Well"
+      ],
+      "fillIn": true,
+      "explanation": "Team Rocket's radio signal forced the Magikarp at the Lake of Rage to evolve.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-m-015",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Red and Blue, which town is home to the Pokémon Tower, a graveyard for Pokémon?",
+      "answer": "Lavender Town",
+      "aliases": [
+        "Lavender"
+      ],
+      "distractors": [
+        "Pewter City",
+        "Cinnabar Island",
+        "Vermilion City"
+      ],
+      "fillIn": true,
+      "explanation": "Lavender Town's Pokémon Tower is haunted by Gastly, Haunter and the ghost of a Marowak.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-m-016",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Red and Blue, which item is needed to identify the ghosts in the Pokémon Tower?",
+      "answer": "Silph Scope",
+      "aliases": [],
+      "distractors": [
+        "Poké Flute",
+        "Itemfinder",
+        "Devon Scope"
+      ],
+      "fillIn": true,
+      "explanation": "The Silph Scope is won from Giovanni in the Rocket Hideout.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-m-017",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Sapphire, which villainous team wants to expand the sea by awakening Kyogre?",
+      "answer": "Team Aqua",
+      "aliases": [
+        "Aqua"
+      ],
+      "distractors": [
+        "Team Magma",
+        "Team Galactic",
+        "Team Plasma"
+      ],
+      "fillIn": true,
+      "explanation": "Team Aqua, led by Archie, opposes Team Magma, which wants to expand the land.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pkmn-m-018",
+      "difficulty": "medium",
+      "prompt": "Who is the leader of Team Galactic in Pokémon Diamond and Pearl?",
+      "answer": "Cyrus",
+      "aliases": [],
+      "distractors": [
+        "Archie",
+        "Maxie",
+        "Ghetsis"
+      ],
+      "fillIn": true,
+      "explanation": "Cyrus wants to remake the universe as a world without spirit.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pkmn-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Sinnoh starter Pokémon eventually evolves into Infernape?",
+      "answer": "Chimchar",
+      "aliases": [],
+      "distractors": [
+        "Turtwig",
+        "Piplup",
+        "Torchic"
+      ],
+      "fillIn": true,
+      "explanation": "Chimchar evolves into Monferno at level 14 and Infernape at level 36.",
+      "tags": [
+        "starters",
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-020",
+      "difficulty": "medium",
+      "prompt": "In the anime, which of Jessie's Pokémon keeps popping out of its Poké Ball uninvited?",
+      "answer": "Wobbuffet",
+      "aliases": [],
+      "distractors": [
+        "Arbok",
+        "Dustox",
+        "Seviper"
+      ],
+      "fillIn": true,
+      "explanation": "Jessie got Wobbuffet by accident in a trade mix-up, and it has interrupted the motto ever since.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-m-021",
+      "difficulty": "medium",
+      "prompt": "In the anime, which of Ash's Kanto Pokémon once led a gang of sunglasses-wearing troublemakers?",
+      "answer": "Squirtle",
+      "aliases": [],
+      "distractors": [
+        "Bulbasaur",
+        "Charmander",
+        "Krabby"
+      ],
+      "fillIn": true,
+      "explanation": "Ash's Squirtle was the leader of the Squirtle Squad before joining him.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-m-022",
+      "difficulty": "medium",
+      "prompt": "In the anime, which Pokémon Coordinator from Petalburg City travels with Ash through the Hoenn region?",
+      "answer": "May",
+      "aliases": [],
+      "distractors": [
+        "Dawn",
+        "Serena",
+        "Iris"
+      ],
+      "fillIn": true,
+      "explanation": "May, daughter of Gym Leader Norman, starts out with a Torchic.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-m-023",
+      "difficulty": "medium",
+      "prompt": "In the very first episode of the anime, which Legendary Pokémon does Ash see flying toward a rainbow?",
+      "answer": "Ho-Oh",
+      "aliases": [
+        "Hooh"
+      ],
+      "distractors": [
+        "Lugia",
+        "Articuno",
+        "Moltres"
+      ],
+      "fillIn": true,
+      "explanation": "Ho-Oh appeared on screen years before its game debut in Gold and Silver.",
+      "tags": [
+        "anime",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-m-024",
+      "difficulty": "medium",
+      "prompt": "As of Generation VI, Dragon-type moves have no effect on Pokémon of which type?",
+      "answer": "Fairy",
+      "aliases": [],
+      "distractors": [
+        "Steel",
+        "Ice",
+        "Ghost"
+      ],
+      "fillIn": true,
+      "explanation": "The Fairy type was added in Pokémon X and Y, partly to keep Dragon-types in check.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-m-025",
+      "difficulty": "medium",
+      "prompt": "Which two types were introduced in Pokémon Gold and Silver?",
+      "answer": "Dark and Steel",
+      "aliases": [],
+      "distractors": [
+        "Dark and Fairy",
+        "Steel and Ghost",
+        "Dragon and Dark"
+      ],
+      "fillIn": false,
+      "explanation": "Dark and Steel were added in Generation II, in part to balance the dominant Psychic type.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-m-026",
+      "difficulty": "medium",
+      "prompt": "Which is the only type whose moves are super effective against Normal-type Pokémon?",
+      "answer": "Fighting",
+      "aliases": [],
+      "distractors": [
+        "Ghost",
+        "Rock",
+        "Psychic"
+      ],
+      "fillIn": true,
+      "explanation": "Fighting is the Normal type's sole weakness.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-m-027",
+      "difficulty": "medium",
+      "prompt": "Psychic-type moves have no effect on Pokémon of which type?",
+      "answer": "Dark",
+      "aliases": [],
+      "distractors": [
+        "Steel",
+        "Ghost",
+        "Bug"
+      ],
+      "fillIn": true,
+      "explanation": "Dark-types have been immune to Psychic moves ever since the type debuted.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Ability, introduced in Pokémon Ruby and Sapphire, lets Koffing and Misdreavus avoid Ground-type moves?",
+      "answer": "Levitate",
+      "aliases": [],
+      "distractors": [
+        "Volt Absorb",
+        "Flash Fire",
+        "Water Absorb"
+      ],
+      "fillIn": true,
+      "explanation": "Levitate grants a full immunity to Ground-type moves.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-m-029",
+      "difficulty": "medium",
+      "prompt": "Which move, famously the first one Magikarp knows, has no effect at all?",
+      "answer": "Splash",
+      "aliases": [],
+      "distractors": [
+        "Tackle",
+        "Flail",
+        "Bubble"
+      ],
+      "fillIn": true,
+      "explanation": "Splash does nothing whatsoever: 'But nothing happened!'",
+      "tags": [
+        "moves"
+      ]
+    },
+    {
+      "id": "pkmn-m-030",
+      "difficulty": "medium",
+      "prompt": "Which held item, introduced in Pokémon Gold and Silver, restores a little of the holder's HP every turn?",
+      "answer": "Leftovers",
+      "aliases": [],
+      "distractors": [
+        "Shell Bell",
+        "Focus Band",
+        "Quick Claw"
+      ],
+      "fillIn": true,
+      "explanation": "Leftovers heals one sixteenth of the holder's maximum HP at the end of each turn.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-m-031",
+      "difficulty": "medium",
+      "prompt": "Which of Johto's three Legendary beasts is a Water-type?",
+      "answer": "Suicune",
+      "aliases": [],
+      "distractors": [
+        "Raikou",
+        "Entei",
+        "Celebi"
+      ],
+      "fillIn": true,
+      "explanation": "Suicune is Water, Raikou is Electric and Entei is Fire.",
+      "tags": [
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-m-032",
+      "difficulty": "medium",
+      "prompt": "According to Sinnoh mythology, which Pokémon shaped the universe with its thousand arms?",
+      "answer": "Arceus",
+      "aliases": [],
+      "distractors": [
+        "Dialga",
+        "Palkia",
+        "Giratina"
+      ],
+      "fillIn": true,
+      "explanation": "Arceus, the Alpha Pokémon, is said to have hatched from an egg in a void of nothing.",
+      "tags": [
+        "legendaries",
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-m-033",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Emerald, which Legendary Pokémon descends to stop the battle between Groudon and Kyogre?",
+      "answer": "Rayquaza",
+      "aliases": [],
+      "distractors": [
+        "Latias",
+        "Deoxys",
+        "Regice"
+      ],
+      "fillIn": true,
+      "explanation": "Rayquaza is woken at the Sky Pillar and its arrival ends the clash at once.",
+      "tags": [
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-m-034",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Red and Blue, which Pokémon is revived from the Old Amber?",
+      "answer": "Aerodactyl",
+      "aliases": [],
+      "distractors": [
+        "Omanyte",
+        "Kabuto",
+        "Kabutops"
+      ],
+      "fillIn": true,
+      "explanation": "The Old Amber from the Pewter Museum is restored at the lab on Cinnabar Island.",
+      "tags": [
+        "pokemon",
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-m-035",
+      "difficulty": "medium",
+      "prompt": "Who created the Pokémon franchise?",
+      "answer": "Satoshi Tajiri",
+      "aliases": [],
+      "distractors": [
+        "Shigeru Miyamoto",
+        "Junichi Masuda",
+        "Ken Sugimori"
+      ],
+      "fillIn": false,
+      "explanation": "Satoshi Tajiri drew on his childhood hobby of collecting insects when he founded the series.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "pkmn-m-036",
+      "difficulty": "medium",
+      "prompt": "In what year were the first Pokémon games released in Japan?",
+      "answer": "1996",
+      "aliases": [],
+      "distractors": [
+        "1995",
+        "1998",
+        "1999"
+      ],
+      "fillIn": true,
+      "explanation": "The first Pocket Monsters games went on sale in Japan in February 1996.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "pkmn-m-037",
+      "difficulty": "medium",
+      "prompt": "Which region is the main setting of Pokémon Black and White?",
+      "answer": "Unova",
+      "aliases": [],
+      "distractors": [
+        "Kalos",
+        "Sinnoh",
+        "Alola"
+      ],
+      "fillIn": true,
+      "explanation": "Unova was the first main region not based on a part of Japan.",
+      "tags": [
+        "regions"
+      ]
+    },
+    {
+      "id": "pkmn-m-038",
+      "difficulty": "medium",
+      "prompt": "What is the player's hometown in Pokémon Gold and Silver?",
+      "answer": "New Bark Town",
+      "aliases": [
+        "New Bark"
+      ],
+      "distractors": [
+        "Cherrygrove City",
+        "Violet City",
+        "Littleroot Town"
+      ],
+      "fillIn": true,
+      "explanation": "New Bark Town is where Professor Elm has his lab.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Johto city is home to both the Radio Tower and the Magnet Train station?",
+      "answer": "Goldenrod City",
+      "aliases": [
+        "Goldenrod"
+      ],
+      "distractors": [
+        "Ecruteak City",
+        "Olivine City",
+        "Azalea Town"
+      ],
+      "fillIn": true,
+      "explanation": "Goldenrod is Johto's largest city and also has a department store and a Game Corner.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-m-040",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Gold and Silver, which Pokémon does Scyther evolve into when traded holding a Metal Coat?",
+      "answer": "Scizor",
+      "aliases": [],
+      "distractors": [
+        "Steelix",
+        "Heracross",
+        "Forretress"
+      ],
+      "fillIn": true,
+      "explanation": "The Metal Coat turns Scyther into the Bug/Steel-type Scizor.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-041",
+      "difficulty": "medium",
+      "prompt": "At what level does Charmander evolve into Charmeleon?",
+      "answer": "16",
+      "aliases": [],
+      "distractors": [
+        "14",
+        "18",
+        "20"
+      ],
+      "fillIn": true,
+      "explanation": "All three Kanto starters first evolve at level 16.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-042",
+      "difficulty": "medium",
+      "prompt": "Which Pokémon found in Johto's Ruins of Alph comes in forms shaped like letters of the alphabet?",
+      "answer": "Unown",
+      "aliases": [],
+      "distractors": [
+        "Natu",
+        "Xatu",
+        "Smeargle"
+      ],
+      "fillIn": true,
+      "explanation": "Unown, the Symbol Pokémon, has a form for every letter.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-m-043",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Gold and Silver, which Trainer waits at the summit of Mt. Silver as the final challenge?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Lance",
+        "Giovanni"
+      ],
+      "fillIn": true,
+      "explanation": "Red, the silent hero of the first games, has the highest-level team in Gold and Silver.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-m-044",
+      "difficulty": "medium",
+      "prompt": "Introduced in Generation IV, which Pokémon does a male Kirlia evolve into when given a Dawn Stone?",
+      "answer": "Gallade",
+      "aliases": [],
+      "distractors": [
+        "Gardevoir",
+        "Lucario",
+        "Medicham"
+      ],
+      "fillIn": true,
+      "explanation": "Gallade is a Psychic/Fighting-type alternative to Gardevoir.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-045",
+      "difficulty": "medium",
+      "prompt": "The Legendary Pokémon Dialga is said to have control over what?",
+      "answer": "Time",
+      "aliases": [],
+      "distractors": [
+        "Space",
+        "Antimatter",
+        "Dreams"
+      ],
+      "fillIn": true,
+      "explanation": "Dialga rules time, while its counterpart Palkia rules space.",
+      "tags": [
+        "legendaries",
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-m-046",
+      "difficulty": "medium",
+      "prompt": "What are the two types of Gyarados in its regular form?",
+      "answer": "Water and Flying",
+      "aliases": [],
+      "distractors": [
+        "Water and Dragon",
+        "Water and Dark",
+        "Dragon and Flying"
+      ],
+      "fillIn": false,
+      "explanation": "Gyarados is Water/Flying; only Mega Gyarados swaps Flying for Dark.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-m-047",
+      "difficulty": "medium",
+      "prompt": "What does the Ability Intimidate do when the Pokémon enters battle?",
+      "answer": "Lowers the foe's Attack",
+      "aliases": [],
+      "distractors": [
+        "Lowers the foe's Defense",
+        "Lowers the foe's Speed",
+        "Raises its own Attack"
+      ],
+      "fillIn": false,
+      "explanation": "Intimidate cuts opposing Pokémon's Attack by one stage on entry.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-m-048",
+      "difficulty": "medium",
+      "prompt": "What does holding an Everstone do to a Pokémon?",
+      "answer": "Prevents it from evolving",
+      "aliases": [],
+      "distractors": [
+        "Boosts its Rock-type moves",
+        "Doubles its prize money",
+        "Lets it survive a hit at 1 HP"
+      ],
+      "fillIn": false,
+      "explanation": "A Pokémon holding an Everstone will not evolve.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-m-049",
+      "difficulty": "medium",
+      "prompt": "In Pokémon Red and Blue, how does Machoke evolve into Machamp?",
+      "answer": "By being traded",
+      "aliases": [],
+      "distractors": [
+        "By reaching level 46",
+        "By using a Moon Stone",
+        "By learning Submission"
+      ],
+      "fillIn": false,
+      "explanation": "Machoke, Kadabra, Graveler and Haunter all evolve when traded.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-m-050",
+      "difficulty": "medium",
+      "prompt": "What does the move Thunder Wave do to its target?",
+      "answer": "Paralyzes it",
+      "aliases": [],
+      "distractors": [
+        "Puts it to sleep",
+        "Confuses it",
+        "Burns it"
+      ],
+      "fillIn": false,
+      "explanation": "Thunder Wave deals no damage but inflicts paralysis.",
+      "tags": [
+        "moves"
+      ]
+    },
+    {
+      "id": "pkmn-h-001",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Gold and Silver, Slowpoke evolves into Slowking when traded while holding which item?",
+      "answer": "King's Rock",
+      "aliases": [],
+      "distractors": [
+        "Metal Coat",
+        "Dragon Scale",
+        "Up-Grade"
+      ],
+      "fillIn": true,
+      "explanation": "Without the King's Rock, Slowpoke instead evolves into Slowbro at level 37.",
+      "tags": [
+        "evolution",
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-h-002",
+      "difficulty": "hard",
+      "prompt": "What is Eevee's number in the National Pokédex?",
+      "answer": "133",
+      "aliases": [],
+      "distractors": [
+        "129",
+        "131",
+        "137"
+      ],
+      "fillIn": true,
+      "explanation": "Eevee is number 133, followed by Vaporeon, Jolteon and Flareon.",
+      "tags": [
+        "pokedex"
+      ]
+    },
+    {
+      "id": "pkmn-h-003",
+      "difficulty": "hard",
+      "prompt": "Which Mythical Pokémon is number 000 in the Unova regional Pokédex?",
+      "answer": "Victini",
+      "aliases": [],
+      "distractors": [
+        "Genesect",
+        "Keldeo",
+        "Meloetta"
+      ],
+      "fillIn": true,
+      "explanation": "Victini, the Victory Pokémon, sits ahead of Snivy at number 000 in the Unova Pokédex.",
+      "tags": [
+        "pokedex",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-h-004",
+      "difficulty": "hard",
+      "prompt": "At what level does Dragonair evolve into Dragonite?",
+      "answer": "55",
+      "aliases": [],
+      "distractors": [
+        "45",
+        "50",
+        "60"
+      ],
+      "fillIn": true,
+      "explanation": "Level 55 was the highest evolution level in the first generation.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-005",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Ruby and Sapphire, Feebas evolves into Milotic when which Contest condition is raised high enough?",
+      "answer": "Beauty",
+      "aliases": [],
+      "distractors": [
+        "Cool",
+        "Cute",
+        "Tough"
+      ],
+      "fillIn": true,
+      "explanation": "Feebas evolves on leveling up once its Beauty has been raised to 170 or more with Pokéblocks.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-006",
+      "difficulty": "hard",
+      "prompt": "Which Ability, exclusive to Shedinja, lets only super-effective moves deal damage to it?",
+      "answer": "Wonder Guard",
+      "aliases": [],
+      "distractors": [
+        "Magic Guard",
+        "Shield Dust",
+        "Battle Armor"
+      ],
+      "fillIn": true,
+      "explanation": "Wonder Guard shields Shedinja, which has just 1 HP, from every attack that is not super effective.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Ghost/Dark Pokémon introduced in Generation IV is bound to an Odd Keystone?",
+      "answer": "Spiritomb",
+      "aliases": [],
+      "distractors": [
+        "Sableye",
+        "Dusknoir",
+        "Drifblim"
+      ],
+      "fillIn": true,
+      "explanation": "Spiritomb is made of 108 spirits sealed in an Odd Keystone.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-h-008",
+      "difficulty": "hard",
+      "prompt": "Which Ability forces Slaking to loaf around every other turn?",
+      "answer": "Truant",
+      "aliases": [],
+      "distractors": [
+        "Slow Start",
+        "Defeatist",
+        "Klutz"
+      ],
+      "fillIn": true,
+      "explanation": "Truant keeps Slaking's huge stats in check by letting it act only on alternate turns.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-h-009",
+      "difficulty": "hard",
+      "prompt": "What is Blaziken's Hidden Ability?",
+      "answer": "Speed Boost",
+      "aliases": [],
+      "distractors": [
+        "Blaze",
+        "Iron Fist",
+        "Reckless"
+      ],
+      "fillIn": true,
+      "explanation": "Speed Boost raises Blaziken's Speed at the end of every turn; Blaze is its standard Ability.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-h-010",
+      "difficulty": "hard",
+      "prompt": "What is the Flying-type signature move of Lugia?",
+      "answer": "Aeroblast",
+      "aliases": [],
+      "distractors": [
+        "Sacred Fire",
+        "Sky Attack",
+        "Hurricane"
+      ],
+      "fillIn": true,
+      "explanation": "Aeroblast has a high critical-hit rate and was exclusive to Lugia when it was introduced.",
+      "tags": [
+        "moves",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-h-011",
+      "difficulty": "hard",
+      "prompt": "What is the base power of the move Earthquake?",
+      "answer": "100",
+      "aliases": [],
+      "distractors": [
+        "90",
+        "110",
+        "120"
+      ],
+      "fillIn": true,
+      "explanation": "Earthquake has had 100 power and 100% accuracy in every generation.",
+      "tags": [
+        "moves"
+      ]
+    },
+    {
+      "id": "pkmn-h-012",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Red and Blue, a bug made Psychic-types immune to which type that was meant to be super effective against them?",
+      "answer": "Ghost",
+      "aliases": [],
+      "distractors": [
+        "Bug",
+        "Poison",
+        "Fighting"
+      ],
+      "fillIn": true,
+      "explanation": "Ghost moves had no effect on Psychic-types in Generation I; this was fixed in Gold and Silver.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-h-013",
+      "difficulty": "hard",
+      "prompt": "As of Generation VI, Steel-type Pokémon lost their resistance to which two types?",
+      "answer": "Ghost and Dark",
+      "aliases": [],
+      "distractors": [
+        "Dragon and Fairy",
+        "Psychic and Dark",
+        "Ghost and Psychic"
+      ],
+      "fillIn": false,
+      "explanation": "Pokémon X and Y made Ghost and Dark moves deal neutral damage to Steel-types.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-h-014",
+      "difficulty": "hard",
+      "prompt": "In Generations I through V, Dragon-type Pokémon had only two weaknesses: Dragon and which other type?",
+      "answer": "Ice",
+      "aliases": [],
+      "distractors": [
+        "Rock",
+        "Steel",
+        "Fighting"
+      ],
+      "fillIn": true,
+      "explanation": "Ice moves were the standard answer to Dragon-types, many of which take quadruple damage from them.",
+      "tags": [
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-h-015",
+      "difficulty": "hard",
+      "prompt": "What base stat total is shared by Dragonite, Tyranitar, Salamence and Garchomp?",
+      "answer": "600",
+      "aliases": [],
+      "distractors": [
+        "580",
+        "620",
+        "680"
+      ],
+      "fillIn": true,
+      "explanation": "These so-called pseudo-legendary Pokémon all total exactly 600.",
+      "tags": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pkmn-h-016",
+      "difficulty": "hard",
+      "prompt": "Which Normal-type Pokémon has a base HP stat of 255, the highest of any catchable Pokémon?",
+      "answer": "Blissey",
+      "aliases": [],
+      "distractors": [
+        "Chansey",
+        "Wobbuffet",
+        "Snorlax"
+      ],
+      "fillIn": true,
+      "explanation": "Blissey's 255 base HP edges out the 250 of its pre-evolution Chansey.",
+      "tags": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pkmn-h-017",
+      "difficulty": "hard",
+      "prompt": "Who is the first Gym Leader in Pokémon Gold and Silver, a Flying-type specialist in Violet City?",
+      "answer": "Falkner",
+      "aliases": [],
+      "distractors": [
+        "Bugsy",
+        "Morty",
+        "Chuck"
+      ],
+      "fillIn": true,
+      "explanation": "Falkner awards the Zephyr Badge.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Sinnoh Gym Leader uses Ghost-type Pokémon at the Hearthome City Gym?",
+      "answer": "Fantina",
+      "aliases": [],
+      "distractors": [
+        "Candice",
+        "Gardenia",
+        "Maylene"
+      ],
+      "fillIn": true,
+      "explanation": "Fantina is also a star of Hearthome's Pokémon Contests and awards the Relic Badge.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-h-019",
+      "difficulty": "hard",
+      "prompt": "Who is the Champion of the Unova region in Pokémon Black and White?",
+      "answer": "Alder",
+      "aliases": [],
+      "distractors": [
+        "Iris",
+        "Drayden",
+        "Grimsley"
+      ],
+      "fillIn": true,
+      "explanation": "Alder is Champion in Black and White; Iris has taken his place by the sequels.",
+      "tags": [
+        "champions"
+      ]
+    },
+    {
+      "id": "pkmn-h-020",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Black and White, which Team Plasma leader raised N as a puppet king to further his own plans?",
+      "answer": "Ghetsis",
+      "aliases": [],
+      "distractors": [
+        "Colress",
+        "Zinzolin",
+        "Rood"
+      ],
+      "fillIn": true,
+      "explanation": "Ghetsis used N's ideals as cover for his plan to be the only person left with Pokémon.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pkmn-h-021",
+      "difficulty": "hard",
+      "prompt": "Who is the boss of Team Flare in Pokémon X and Y?",
+      "answer": "Lysandre",
+      "aliases": [],
+      "distractors": [
+        "Guzma",
+        "Maxie",
+        "Colress"
+      ],
+      "fillIn": true,
+      "explanation": "Lysandre plans to use the ultimate weapon to wipe the world clean.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pkmn-h-022",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Sun and Moon, who is the president of the Aether Foundation?",
+      "answer": "Lusamine",
+      "aliases": [],
+      "distractors": [
+        "Wicke",
+        "Faba",
+        "Lillie"
+      ],
+      "fillIn": true,
+      "explanation": "Lusamine, mother of Lillie and Gladion, is obsessed with the Ultra Beasts.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Hoenn city lies inside a sea crater and can only be reached by using Dive or Fly?",
+      "answer": "Sootopolis City",
+      "aliases": [
+        "Sootopolis"
+      ],
+      "distractors": [
+        "Mossdeep City",
+        "Pacifidlog Town",
+        "Lilycove City"
+      ],
+      "fillIn": true,
+      "explanation": "Sootopolis is entered through an underwater cave off Route 126.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-h-024",
+      "difficulty": "hard",
+      "prompt": "On which Sinnoh mountain is the Spear Pillar found?",
+      "answer": "Mt. Coronet",
+      "aliases": [
+        "Mount Coronet",
+        "Coronet"
+      ],
+      "distractors": [
+        "Stark Mountain",
+        "Mt. Silver",
+        "Mt. Pyre"
+      ],
+      "fillIn": true,
+      "explanation": "Mt. Coronet runs down the middle of Sinnoh, with the Spear Pillar at its peak.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-h-025",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Platinum, what is the name of the strange dimension where Giratina lives?",
+      "answer": "Distortion World",
+      "aliases": [],
+      "distractors": [
+        "Ultra Space",
+        "Dream World",
+        "Hall of Origin"
+      ],
+      "fillIn": true,
+      "explanation": "The Distortion World has shifting gravity and floating platforms.",
+      "tags": [
+        "places",
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-h-026",
+      "difficulty": "hard",
+      "prompt": "How many island kahunas are there in Alola in Pokémon Sun and Moon?",
+      "answer": "4",
+      "aliases": [],
+      "distractors": [
+        "3",
+        "5",
+        "7"
+      ],
+      "fillIn": true,
+      "explanation": "Hala, Olivia, Nanu and Hapu each lead one of Alola's four islands.",
+      "tags": [
+        "regions",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-h-027",
+      "difficulty": "hard",
+      "prompt": "Which type of Poké Ball is most effective when thrown on the very first turn of a battle?",
+      "answer": "Quick Ball",
+      "aliases": [],
+      "distractors": [
+        "Timer Ball",
+        "Fast Ball",
+        "Dusk Ball"
+      ],
+      "fillIn": true,
+      "explanation": "The Quick Ball's catch bonus applies only on turn one; the Timer Ball is its opposite.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-h-028",
+      "difficulty": "hard",
+      "prompt": "Which of Sinnoh's three lake guardians is known as the Being of Emotion?",
+      "answer": "Mesprit",
+      "aliases": [],
+      "distractors": [
+        "Uxie",
+        "Azelf",
+        "Cresselia"
+      ],
+      "fillIn": true,
+      "explanation": "Mesprit embodies emotion, Uxie knowledge and Azelf willpower.",
+      "tags": [
+        "legendaries",
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-h-029",
+      "difficulty": "hard",
+      "prompt": "Which Mythical Pokémon is said to awaken for only seven days every thousand years?",
+      "answer": "Jirachi",
+      "aliases": [],
+      "distractors": [
+        "Celebi",
+        "Manaphy",
+        "Shaymin"
+      ],
+      "fillIn": true,
+      "explanation": "Jirachi, the Wish Pokémon, is said to grant wishes written on the tags on its head.",
+      "tags": [
+        "legendaries",
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-h-030",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Red and Blue, which Gym Leader's Gym stays locked until the player finds the Secret Key?",
+      "answer": "Blaine",
+      "aliases": [],
+      "distractors": [
+        "Koga",
+        "Sabrina",
+        "Erika"
+      ],
+      "fillIn": true,
+      "explanation": "The Secret Key to Blaine's Cinnabar Gym is hidden in the Pokémon Mansion.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-h-031",
+      "difficulty": "hard",
+      "prompt": "In the anime, which Pokémon Watcher travels with Ash and Misty through the Orange Islands?",
+      "answer": "Tracey",
+      "aliases": [
+        "Tracey Sketchit"
+      ],
+      "distractors": [
+        "Todd",
+        "Cilan",
+        "Clemont"
+      ],
+      "fillIn": true,
+      "explanation": "Tracey Sketchit joins the group while Brock stays behind with Professor Ivy.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-h-032",
+      "difficulty": "hard",
+      "prompt": "In the anime, what is the name of the Johto League tournament in which Ash competes?",
+      "answer": "Silver Conference",
+      "aliases": [
+        "Johto League Silver Conference"
+      ],
+      "distractors": [
+        "Indigo Plateau Conference",
+        "Ever Grande Conference",
+        "Lily of the Valley Conference"
+      ],
+      "fillIn": true,
+      "explanation": "Ash reaches the top eight of the Silver Conference before losing to Harrison.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-h-033",
+      "difficulty": "hard",
+      "prompt": "In the anime, which Trainer knocks Ash out of the Indigo League?",
+      "answer": "Ritchie",
+      "aliases": [],
+      "distractors": [
+        "Gary",
+        "Harrison",
+        "Tyson"
+      ],
+      "fillIn": true,
+      "explanation": "Ash loses to Ritchie in the fifth round when Charizard refuses to battle.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-h-034",
+      "difficulty": "hard",
+      "prompt": "In the anime, which rival Trainer originally owned Ash's Infernape before releasing it for being too weak?",
+      "answer": "Paul",
+      "aliases": [],
+      "distractors": [
+        "Barry",
+        "Trip",
+        "Gladion"
+      ],
+      "fillIn": true,
+      "explanation": "Paul abandoned it as a Chimchar, and Ash raised it into the Infernape that beat him at the Sinnoh League.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-h-035",
+      "difficulty": "hard",
+      "prompt": "In the anime, which of Ash's Kalos Pokémon takes on a unique form through the Bond Phenomenon?",
+      "answer": "Greninja",
+      "aliases": [],
+      "distractors": [
+        "Talonflame",
+        "Hawlucha",
+        "Goodra"
+      ],
+      "fillIn": true,
+      "explanation": "Ash-Greninja appears when the pair's bond is strong enough to synchronize them.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-h-036",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Journeys: The Series, which undefeated Champion does Ash beat in the Masters Eight final?",
+      "answer": "Leon",
+      "aliases": [],
+      "distractors": [
+        "Cynthia",
+        "Lance",
+        "Diantha"
+      ],
+      "fillIn": true,
+      "explanation": "Ash and Pikachu outlast Leon's Charizard to win the World Coronation Series.",
+      "tags": [
+        "anime",
+        "champions"
+      ]
+    },
+    {
+      "id": "pkmn-h-037",
+      "difficulty": "hard",
+      "prompt": "Which pair of games introduced both Abilities and Natures?",
+      "answer": "Ruby and Sapphire",
+      "aliases": [],
+      "distractors": [
+        "Gold and Silver",
+        "Diamond and Pearl",
+        "Black and White"
+      ],
+      "fillIn": false,
+      "explanation": "Generation III also added double battles and Pokémon Contests.",
+      "tags": [
+        "games",
+        "history"
+      ]
+    },
+    {
+      "id": "pkmn-h-038",
+      "difficulty": "hard",
+      "prompt": "In which numbered generation did moves become physical or special individually rather than by type?",
+      "answer": "4",
+      "aliases": [
+        "Generation 4",
+        "Generation IV",
+        "Gen 4",
+        "Gen IV",
+        "Fourth",
+        "4th",
+        "Fourth Generation"
+      ],
+      "distractors": [
+        "2",
+        "3",
+        "5"
+      ],
+      "fillIn": true,
+      "explanation": "Diamond and Pearl's split finally let Pokémon like Gyarados use physical Water moves.",
+      "tags": [
+        "games",
+        "history"
+      ]
+    },
+    {
+      "id": "pkmn-h-039",
+      "difficulty": "hard",
+      "prompt": "How many different Natures can a Pokémon have?",
+      "answer": "25",
+      "aliases": [],
+      "distractors": [
+        "18",
+        "20",
+        "24"
+      ],
+      "fillIn": true,
+      "explanation": "Of the 25 Natures, five such as Hardy and Docile change no stats at all.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-h-040",
+      "difficulty": "hard",
+      "prompt": "Mantyke evolves into Mantine when it levels up with which Pokémon in the party?",
+      "answer": "Remoraid",
+      "aliases": [],
+      "distractors": [
+        "Octillery",
+        "Wailmer",
+        "Horsea"
+      ],
+      "fillIn": true,
+      "explanation": "Mantine is usually drawn with a Remoraid clinging beneath its fin.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Pokémon does Tyrogue evolve into at level 20 if its Attack and Defense are equal?",
+      "answer": "Hitmontop",
+      "aliases": [],
+      "distractors": [
+        "Hitmonlee",
+        "Hitmonchan",
+        "Makuhita"
+      ],
+      "fillIn": true,
+      "explanation": "Higher Attack gives Hitmonlee and higher Defense gives Hitmonchan.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-042",
+      "difficulty": "hard",
+      "prompt": "In Pokémon X and Y, Inkay evolves into Malamar at level 30 only if the console is held in what way?",
+      "answer": "Upside down",
+      "aliases": [],
+      "distractors": [
+        "Tilted sideways",
+        "Shaken rapidly",
+        "Perfectly still"
+      ],
+      "fillIn": false,
+      "explanation": "Turning the system upside down mirrors Malamar's own topsy-turvy body.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Dragon/Ground-type Pokémon is famously the ace of Cynthia's team?",
+      "answer": "Garchomp",
+      "aliases": [],
+      "distractors": [
+        "Dragonite",
+        "Salamence",
+        "Haxorus"
+      ],
+      "fillIn": true,
+      "explanation": "Cynthia's Garchomp has ended many a Pokémon League challenge.",
+      "tags": [
+        "pokemon",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-h-044",
+      "difficulty": "hard",
+      "prompt": "Besides causing damage every turn, what does a burn do to the afflicted Pokémon?",
+      "answer": "Halves its physical attack power",
+      "aliases": [],
+      "distractors": [
+        "Halves its Speed",
+        "Lowers its accuracy",
+        "Halves its Special Defense"
+      ],
+      "fillIn": false,
+      "explanation": "A burned Pokémon's physical moves deal half damage, which makes burns a counter to physical attackers.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-h-045",
+      "difficulty": "hard",
+      "prompt": "How does Golbat evolve into Crobat?",
+      "answer": "Leveling up with high friendship",
+      "aliases": [],
+      "distractors": [
+        "Trading while holding a Razor Fang",
+        "Using a Dusk Stone",
+        "Leveling up in a cave at night"
+      ],
+      "fillIn": false,
+      "explanation": "Crobat was one of the first friendship evolutions, introduced in Gold and Silver.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-046",
+      "difficulty": "hard",
+      "prompt": "Which two Pokémon can Poliwhirl evolve into?",
+      "answer": "Poliwrath and Politoed",
+      "aliases": [],
+      "distractors": [
+        "Poliwrath and Quagsire",
+        "Politoed and Seismitoad",
+        "Poliwrath and Toxicroak"
+      ],
+      "fillIn": false,
+      "explanation": "A Water Stone gives Poliwrath; Politoed, added in Generation II, needs a trade with a held item.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-h-047",
+      "difficulty": "hard",
+      "prompt": "In Pokémon Red and Blue, which two fossils does the player choose between at Mt. Moon?",
+      "answer": "Dome Fossil and Helix Fossil",
+      "aliases": [],
+      "distractors": [
+        "Old Amber and Helix Fossil",
+        "Dome Fossil and Root Fossil",
+        "Claw Fossil and Helix Fossil"
+      ],
+      "fillIn": false,
+      "explanation": "The Dome Fossil becomes Kabuto and the Helix Fossil becomes Omanyte.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-h-048",
+      "difficulty": "hard",
+      "prompt": "What are the two types of the Legendary Pokémon Giratina?",
+      "answer": "Ghost and Dragon",
+      "aliases": [],
+      "distractors": [
+        "Ghost and Dark",
+        "Dragon and Dark",
+        "Ghost and Psychic"
+      ],
+      "fillIn": false,
+      "explanation": "Giratina keeps its Ghost/Dragon typing in both its Altered and Origin Formes.",
+      "tags": [
+        "types",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-h-049",
+      "difficulty": "hard",
+      "prompt": "Which pair of games were the very first Pokémon releases in Japan?",
+      "answer": "Red and Green",
+      "aliases": [],
+      "distractors": [
+        "Red and Blue",
+        "Blue and Yellow",
+        "Gold and Silver"
+      ],
+      "fillIn": false,
+      "explanation": "Japan's Red and Green were reworked into the international Red and Blue.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "pkmn-h-050",
+      "difficulty": "hard",
+      "prompt": "Which Legendary Pokémon is the box mascot of Pokémon Black?",
+      "answer": "Reshiram",
+      "aliases": [],
+      "distractors": [
+        "Zekrom",
+        "Kyurem",
+        "Landorus"
+      ],
+      "fillIn": true,
+      "explanation": "Counter-intuitively, the white Reshiram fronts Black and the black Zekrom fronts White.",
+      "tags": [
+        "legendaries",
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-x-001",
+      "difficulty": "expert",
+      "prompt": "At what level does Larvesta evolve into Volcarona?",
+      "answer": "59",
+      "aliases": [],
+      "distractors": [
+        "49",
+        "55",
+        "64"
+      ],
+      "fillIn": true,
+      "explanation": "Level 59 is one of the highest level-up evolution requirements in the series.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-x-002",
+      "difficulty": "expert",
+      "prompt": "What is the base Defense stat of Shuckle?",
+      "answer": "230",
+      "aliases": [],
+      "distractors": [
+        "180",
+        "200",
+        "250"
+      ],
+      "fillIn": true,
+      "explanation": "Shuckle has 230 base Defense and Special Defense, but only 20 HP, 10 Attack and 5 Speed.",
+      "tags": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pkmn-x-003",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Emerald, who replaces Wallace as the Sootopolis City Gym Leader?",
+      "answer": "Juan",
+      "aliases": [],
+      "distractors": [
+        "Winona",
+        "Wattson",
+        "Drake"
+      ],
+      "fillIn": true,
+      "explanation": "Juan, Wallace's mentor, takes over the Gym when Wallace becomes Champion.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-x-004",
+      "difficulty": "expert",
+      "prompt": "In the anime, which Trainer abandoned the Charmander that Ash went on to rescue?",
+      "answer": "Damian",
+      "aliases": [],
+      "distractors": [
+        "A.J.",
+        "Mandi",
+        "Otoshi"
+      ],
+      "fillIn": true,
+      "explanation": "Damian left Charmander waiting on a rock in the rain, promising to come back.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-x-005",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Red and Blue, on which route north of Cerulean City is Nugget Bridge found?",
+      "answer": "Route 24",
+      "aliases": [
+        "24"
+      ],
+      "distractors": [
+        "Route 4",
+        "Route 9",
+        "Route 25"
+      ],
+      "fillIn": true,
+      "explanation": "Five Trainers and a Team Rocket recruiter wait on Route 24's Nugget Bridge.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-x-006",
+      "difficulty": "expert",
+      "prompt": "In Pokémon HeartGold and SoulSilver, which Team Rocket Executive is fought at the top of the Johto Radio Tower?",
+      "answer": "Archer",
+      "aliases": [],
+      "distractors": [
+        "Proton",
+        "Petrel",
+        "Ariana"
+      ],
+      "fillIn": true,
+      "explanation": "Archer, the interim boss, disbands Team Rocket after his defeat.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pkmn-x-007",
+      "difficulty": "expert",
+      "prompt": "In Generations II through V, what were the base odds of a wild Pokémon being Shiny?",
+      "answer": "1 in 8,192",
+      "aliases": [],
+      "distractors": [
+        "1 in 4,096",
+        "1 in 1,024",
+        "1 in 65,536"
+      ],
+      "fillIn": false,
+      "explanation": "The odds were doubled to 1 in 4,096 from Pokémon X and Y onward.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-x-008",
+      "difficulty": "expert",
+      "prompt": "In the Pokémon Trading Card Game's original Base Set, how much HP does Charizard have?",
+      "answer": "120",
+      "aliases": [],
+      "distractors": [
+        "100",
+        "150",
+        "200"
+      ],
+      "fillIn": true,
+      "explanation": "Base Set Charizard has 120 HP and a 100-damage Fire Spin attack.",
+      "tags": [
+        "trading-card-game"
+      ]
+    },
+    {
+      "id": "pkmn-x-009",
+      "difficulty": "expert",
+      "prompt": "In Pokémon: The First Movie, on which island does Mewtwo build its fortress?",
+      "answer": "New Island",
+      "aliases": [],
+      "distractors": [
+        "Shamouti Island",
+        "Cinnabar Island",
+        "Faraway Island"
+      ],
+      "fillIn": true,
+      "explanation": "Mewtwo lures top Trainers to New Island with an invitation delivered by a Dragonite.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "pkmn-x-010",
+      "difficulty": "expert",
+      "prompt": "In the film Pokémon the Movie 2000, which collector captures the Legendary birds to draw out Lugia?",
+      "answer": "Lawrence III",
+      "aliases": [
+        "Lawrence"
+      ],
+      "distractors": [
+        "The Iron-Masked Marauder",
+        "Butler",
+        "Zero"
+      ],
+      "fillIn": true,
+      "explanation": "Lawrence III's meddling with Moltres, Zapdos and Articuno throws the world's climate into chaos.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "pkmn-x-011",
+      "difficulty": "expert",
+      "prompt": "Which region is the setting of the spin-off game Pokémon Colosseum?",
+      "answer": "Orre",
+      "aliases": [],
+      "distractors": [
+        "Fiore",
+        "Almia",
+        "Oblivia"
+      ],
+      "fillIn": true,
+      "explanation": "Orre is a desert region with almost no wild Pokémon, where Shadow Pokémon must be snagged.",
+      "tags": [
+        "spin-offs",
+        "regions"
+      ]
+    },
+    {
+      "id": "pkmn-x-012",
+      "difficulty": "expert",
+      "prompt": "Which Pokémon comes immediately before Pikachu in the National Pokédex?",
+      "answer": "Arbok",
+      "aliases": [],
+      "distractors": [
+        "Ekans",
+        "Fearow",
+        "Sandshrew"
+      ],
+      "fillIn": true,
+      "explanation": "Arbok sits one place ahead of Pikachu, right after its own pre-evolution Ekans.",
+      "tags": [
+        "pokedex"
+      ]
+    },
+    {
+      "id": "pkmn-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the base Special Attack stat of Mewtwo in its normal form?",
+      "answer": "154",
+      "aliases": [],
+      "distractors": [
+        "134",
+        "150",
+        "164"
+      ],
+      "fillIn": true,
+      "explanation": "Mewtwo's stats are 106 HP, 110 Attack, 90 Defense, 154 Sp. Atk, 90 Sp. Def and 130 Speed.",
+      "tags": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pkmn-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the base stat total of Slaking?",
+      "answer": "670",
+      "aliases": [],
+      "distractors": [
+        "600",
+        "680",
+        "720"
+      ],
+      "fillIn": true,
+      "explanation": "Slaking's 670 total equals that of Groudon and Kyogre.",
+      "tags": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pkmn-x-015",
+      "difficulty": "expert",
+      "prompt": "As of Generation IX, which Pokémon has the highest base Speed stat, at 200?",
+      "answer": "Regieleki",
+      "aliases": [],
+      "distractors": [
+        "Ninjask",
+        "Pheromosa",
+        "Dragapult"
+      ],
+      "fillIn": true,
+      "explanation": "Regieleki overtook Speed Forme Deoxys, which has 180.",
+      "tags": [
+        "stats"
+      ]
+    },
+    {
+      "id": "pkmn-x-016",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Red and Blue, a Pokémon's chance of landing a critical hit was based on which stat?",
+      "answer": "Speed",
+      "aliases": [],
+      "distractors": [
+        "Attack",
+        "Special",
+        "Defense"
+      ],
+      "fillIn": true,
+      "explanation": "Fast Pokémon like Persian scored critical hits far more often in Generation I.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-x-017",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Red and Blue, what type was the move Bite?",
+      "answer": "Normal",
+      "aliases": [],
+      "distractors": [
+        "Ghost",
+        "Fighting",
+        "Poison"
+      ],
+      "fillIn": true,
+      "explanation": "Bite became a Dark-type move when that type was added in Generation II.",
+      "tags": [
+        "moves",
+        "types"
+      ]
+    },
+    {
+      "id": "pkmn-x-018",
+      "difficulty": "expert",
+      "prompt": "Which Ability of Regigigas halves its Attack and Speed for its first five turns in battle?",
+      "answer": "Slow Start",
+      "aliases": [],
+      "distractors": [
+        "Truant",
+        "Defeatist",
+        "Stall"
+      ],
+      "fillIn": true,
+      "explanation": "Slow Start is the price Regigigas pays for its enormous stats.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-x-019",
+      "difficulty": "expert",
+      "prompt": "Which Ability of Mega Rayquaza weakens moves that would be super effective against Flying-types?",
+      "answer": "Delta Stream",
+      "aliases": [],
+      "distractors": [
+        "Air Lock",
+        "Desolate Land",
+        "Primordial Sea"
+      ],
+      "fillIn": true,
+      "explanation": "Delta Stream whips up strong winds that shield Flying-types from their weaknesses.",
+      "tags": [
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-x-020",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Sword and Shield, how many critical hits must Galarian Farfetch'd land in one battle to evolve into Sirfetch'd?",
+      "answer": "3",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "4",
+        "5"
+      ],
+      "fillIn": true,
+      "explanation": "Holding a Leek and using high critical-hit moves makes the three hits much easier.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-x-021",
+      "difficulty": "expert",
+      "prompt": "Dusclops evolves into Dusknoir when traded while holding which item?",
+      "answer": "Reaper Cloth",
+      "aliases": [],
+      "distractors": [
+        "Dubious Disc",
+        "Protector",
+        "Electirizer"
+      ],
+      "fillIn": true,
+      "explanation": "The Reaper Cloth was introduced in Diamond and Pearl along with Dusknoir.",
+      "tags": [
+        "evolution",
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-x-022",
+      "difficulty": "expert",
+      "prompt": "In Pokémon X and Y, Pancham evolves into Pangoro from level 32 only if a Pokémon of which type is in the party?",
+      "answer": "Dark",
+      "aliases": [],
+      "distractors": [
+        "Fighting",
+        "Poison",
+        "Ghost"
+      ],
+      "fillIn": true,
+      "explanation": "Pangoro is Fighting/Dark, as if picking up bad habits from its Dark-type teammate.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-x-023",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Sword and Shield, at least how much HP must Galarian Yamask lose without fainting before it can evolve into Runerigus?",
+      "answer": "49",
+      "aliases": [],
+      "distractors": [
+        "25",
+        "77",
+        "100"
+      ],
+      "fillIn": true,
+      "explanation": "Once it has lost 49 or more HP without fainting, take it under the stone arch in the Dusty Bowl to evolve it.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-x-024",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Gold and Silver, which badge is awarded by Jasmine of Olivine City?",
+      "answer": "Mineral Badge",
+      "aliases": [
+        "Mineral"
+      ],
+      "distractors": [
+        "Storm Badge",
+        "Glacier Badge",
+        "Plain Badge"
+      ],
+      "fillIn": true,
+      "explanation": "Jasmine's Steel-type team is led by a level 35 Steelix.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Kanto Gym Leader awards the Marsh Badge?",
+      "answer": "Sabrina",
+      "aliases": [],
+      "distractors": [
+        "Koga",
+        "Erika",
+        "Blaine"
+      ],
+      "fillIn": true,
+      "explanation": "Sabrina of Saffron City gives the Marsh Badge; Koga gives the Soul Badge.",
+      "tags": [
+        "gym-leaders"
+      ]
+    },
+    {
+      "id": "pkmn-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Elite Four member from Pokémon Red and Blue still holds an Elite Four seat in Gold and Silver?",
+      "answer": "Bruno",
+      "aliases": [],
+      "distractors": [
+        "Lorelei",
+        "Agatha",
+        "Will"
+      ],
+      "fillIn": true,
+      "explanation": "Bruno stays on beside newcomers Will, Koga and Karen.",
+      "tags": [
+        "elite-four"
+      ]
+    },
+    {
+      "id": "pkmn-x-027",
+      "difficulty": "expert",
+      "prompt": "Which member of the Unova Elite Four is a novelist who uses Ghost-type Pokémon?",
+      "answer": "Shauntal",
+      "aliases": [],
+      "distractors": [
+        "Caitlin",
+        "Grimsley",
+        "Marshal"
+      ],
+      "fillIn": true,
+      "explanation": "Shauntal writes stories inspired by the Trainers and Pokémon she has met.",
+      "tags": [
+        "elite-four"
+      ]
+    },
+    {
+      "id": "pkmn-x-028",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Sword and Shield, who is the leader of Team Yell?",
+      "answer": "Piers",
+      "aliases": [],
+      "distractors": [
+        "Marnie",
+        "Bede",
+        "Hop"
+      ],
+      "fillIn": true,
+      "explanation": "Piers, Spikemuth's Dark-type Gym Leader, heads the grunts who cheer for his sister Marnie.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-x-029",
+      "difficulty": "expert",
+      "prompt": "In which Sinnoh location does Regigigas sleep?",
+      "answer": "Snowpoint Temple",
+      "aliases": [],
+      "distractors": [
+        "Stark Mountain",
+        "Turnback Cave",
+        "Solaceon Ruins"
+      ],
+      "fillIn": true,
+      "explanation": "Regigigas wakes only when Regirock, Regice and Registeel are all in the party.",
+      "tags": [
+        "places",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-x-030",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Gold and Silver, which ship sails between Olivine City and Vermilion City?",
+      "answer": "S.S. Aqua",
+      "aliases": [
+        "SS Aqua",
+        "Aqua"
+      ],
+      "distractors": [
+        "S.S. Anne",
+        "S.S. Tidal",
+        "S.S. Cactus"
+      ],
+      "fillIn": true,
+      "explanation": "The S.S. Aqua, also called the Fast Ship, becomes available after the Elite Four.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pkmn-x-031",
+      "difficulty": "expert",
+      "prompt": "In Pokémon X and Y, which Pokémon was the beloved partner of the 3,000-year-old king AZ?",
+      "answer": "Floette",
+      "aliases": [],
+      "distractors": [
+        "Florges",
+        "Flabébé",
+        "Aromatisse"
+      ],
+      "fillIn": true,
+      "explanation": "AZ built a machine to revive his Floette, then turned it into the ultimate weapon; Floette left him and was gone for 3,000 years.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-x-032",
+      "difficulty": "expert",
+      "prompt": "Which Ultra Beast carries the code name UB-01 Symbiont?",
+      "answer": "Nihilego",
+      "aliases": [],
+      "distractors": [
+        "Buzzwole",
+        "Pheromosa",
+        "Xurkitree"
+      ],
+      "fillIn": true,
+      "explanation": "Nihilego, a Rock/Poison-type parasite, is the first Ultra Beast seen in Sun and Moon.",
+      "tags": [
+        "pokemon",
+        "lore"
+      ]
+    },
+    {
+      "id": "pkmn-x-033",
+      "difficulty": "expert",
+      "prompt": "In the anime, what is the name of James's childhood pet Growlithe?",
+      "answer": "Growlie",
+      "aliases": [],
+      "distractors": [
+        "Sparky",
+        "Zippo",
+        "Happy"
+      ],
+      "fillIn": true,
+      "explanation": "Growlie still guards the estate of James's wealthy family.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-x-034",
+      "difficulty": "expert",
+      "prompt": "In the anime, what is the name of the fiancée James ran away from home to escape?",
+      "answer": "Jessebelle",
+      "aliases": [
+        "Jessiebelle"
+      ],
+      "distractors": [
+        "Cassidy",
+        "Giselle",
+        "Duplica"
+      ],
+      "fillIn": true,
+      "explanation": "Jessebelle looks almost exactly like Jessie and tries to 'train' James with a whip.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-x-035",
+      "difficulty": "expert",
+      "prompt": "In the anime, Ash briefly traded his Butterfree aboard the St. Anne for which Pokémon?",
+      "answer": "Raticate",
+      "aliases": [],
+      "distractors": [
+        "Rattata",
+        "Fearow",
+        "Beedrill"
+      ],
+      "fillIn": true,
+      "explanation": "Ash soon regretted the swap and traded back for his Butterfree later in the same episode.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-x-036",
+      "difficulty": "expert",
+      "prompt": "In the anime, which Orange Crew leader does Ash defeat to win the Orange League?",
+      "answer": "Drake",
+      "aliases": [],
+      "distractors": [
+        "Cissy",
+        "Danny",
+        "Rudy"
+      ],
+      "fillIn": true,
+      "explanation": "Ash beats Drake and his Dragonite in a full six-on-six battle on Pummelo Island.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-x-037",
+      "difficulty": "expert",
+      "prompt": "In the anime, which Mythical Pokémon did Tobias use to win all eight of his Sinnoh Gym battles?",
+      "answer": "Darkrai",
+      "aliases": [],
+      "distractors": [
+        "Latios",
+        "Cresselia",
+        "Heatran"
+      ],
+      "fillIn": true,
+      "explanation": "Ash's Sceptile was the first to beat Tobias's Darkrai, only for a Latios to follow.",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "id": "pkmn-x-038",
+      "difficulty": "expert",
+      "prompt": "In the anime, which of Brock's younger brothers eventually takes over the family Gym?",
+      "answer": "Forrest",
+      "aliases": [],
+      "distractors": [
+        "Salvadore",
+        "Tommy",
+        "Billy"
+      ],
+      "fillIn": true,
+      "explanation": "Forrest, the oldest of Brock's younger siblings, becomes the Pewter Gym Leader.",
+      "tags": [
+        "anime",
+        "characters"
+      ]
+    },
+    {
+      "id": "pkmn-x-039",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Red and Blue, which Pokémon must be traded on Route 2 to receive a Mr. Mime nicknamed Marcel?",
+      "answer": "Abra",
+      "aliases": [],
+      "distractors": [
+        "Drowzee",
+        "Slowpoke",
+        "Jigglypuff"
+      ],
+      "fillIn": true,
+      "explanation": "This trade is the only way to obtain Mr. Mime in Red and Blue.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-x-040",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Gold and Silver, which key item is needed to encounter Lugia?",
+      "answer": "Silver Wing",
+      "aliases": [],
+      "distractors": [
+        "Rainbow Wing",
+        "Clear Bell",
+        "Tidal Bell"
+      ],
+      "fillIn": true,
+      "explanation": "The Silver Wing lets Lugia appear deep in the Whirl Islands.",
+      "tags": [
+        "items",
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-x-041",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Gold and Silver, which color of Apricorn is made into a Moon Ball?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Pink",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "Kurt turns Yellow Apricorns into Moon Balls, meant for Pokémon that evolve with a Moon Stone.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "pkmn-x-042",
+      "difficulty": "expert",
+      "prompt": "Which fully evolved Electric-type from Unova has no weaknesses because its Ability negates Ground-type moves?",
+      "answer": "Eelektross",
+      "aliases": [],
+      "distractors": [
+        "Galvantula",
+        "Zebstrika",
+        "Emolga"
+      ],
+      "fillIn": true,
+      "explanation": "Eelektross is a pure Electric-type with Levitate, which removes its only weakness.",
+      "tags": [
+        "pokemon",
+        "abilities"
+      ]
+    },
+    {
+      "id": "pkmn-x-043",
+      "difficulty": "expert",
+      "prompt": "How many different forms of Unown exist from Generation III onward?",
+      "answer": "28",
+      "aliases": [],
+      "distractors": [
+        "26",
+        "27",
+        "30"
+      ],
+      "fillIn": true,
+      "explanation": "The 26 letter forms were joined by '!' and '?' in Generation III.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-x-044",
+      "difficulty": "expert",
+      "prompt": "How many new Pokémon were introduced in Generation V, the most of any generation?",
+      "answer": "156",
+      "aliases": [],
+      "distractors": [
+        "135",
+        "151",
+        "165"
+      ],
+      "fillIn": true,
+      "explanation": "Black and White added 156 Pokémon, from Victini to Genesect, beating Generation I's 151.",
+      "tags": [
+        "pokedex"
+      ]
+    },
+    {
+      "id": "pkmn-x-045",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Red and Blue, at what level is Mewtwo encountered?",
+      "answer": "70",
+      "aliases": [],
+      "distractors": [
+        "50",
+        "60",
+        "80"
+      ],
+      "fillIn": true,
+      "explanation": "The level 70 Mewtwo is the highest-level wild Pokémon in Red and Blue.",
+      "tags": [
+        "legendaries",
+        "games"
+      ]
+    },
+    {
+      "id": "pkmn-x-046",
+      "difficulty": "expert",
+      "prompt": "Despite standing only 10 cm tall, which Pokémon weighs a colossal 999.9 kg?",
+      "answer": "Cosmoem",
+      "aliases": [],
+      "distractors": [
+        "Cosmog",
+        "Minior",
+        "Stakataka"
+      ],
+      "fillIn": true,
+      "explanation": "Cosmoem, the Protostar Pokémon, shares the heaviest weight with the far larger Celesteela.",
+      "tags": [
+        "pokemon"
+      ]
+    },
+    {
+      "id": "pkmn-x-047",
+      "difficulty": "expert",
+      "prompt": "In Pokémon Red and Blue, what is the only Dragon-type move in the game?",
+      "answer": "Dragon Rage",
+      "aliases": [],
+      "distractors": [
+        "Dragon Breath",
+        "Twister",
+        "Outrage"
+      ],
+      "fillIn": true,
+      "explanation": "Dragon Rage always deals exactly 40 damage, so it could never be super effective.",
+      "tags": [
+        "moves"
+      ]
+    },
+    {
+      "id": "pkmn-x-048",
+      "difficulty": "expert",
+      "prompt": "In Pokémon X and Y, what must Eevee have to evolve into Sylveon?",
+      "answer": "A Fairy-type move and high affection",
+      "aliases": [],
+      "distractors": [
+        "A Shiny Stone and high friendship",
+        "A held Pixie Plate when traded",
+        "A level-up beside a Fairy Rock"
+      ],
+      "fillIn": false,
+      "explanation": "Eevee needs to know a Fairy-type move and have two hearts of affection in Pokémon-Amie.",
+      "tags": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "pkmn-x-049",
+      "difficulty": "expert",
+      "prompt": "Which three Legendary Pokémon trained Keldeo as the original Swords of Justice?",
+      "answer": "Cobalion, Terrakion and Virizion",
+      "aliases": [],
+      "distractors": [
+        "Tornadus, Thundurus and Landorus",
+        "Uxie, Mesprit and Azelf",
+        "Raikou, Entei and Suicune"
+      ],
+      "fillIn": false,
+      "explanation": "The trio is inspired by The Three Musketeers, with Keldeo as their d'Artagnan.",
+      "tags": [
+        "legendaries"
+      ]
+    },
+    {
+      "id": "pkmn-x-050",
+      "difficulty": "expert",
+      "prompt": "In the anime, Ash traded his Aipom to Dawn in exchange for which Pokémon?",
+      "answer": "Buizel",
+      "aliases": [],
+      "distractors": [
+        "Pachirisu",
+        "Buneary",
+        "Piplup"
+      ],
+      "fillIn": true,
+      "explanation": "Aipom loved Contests and Buizel loved battling, so Ash and Dawn swapped them.",
+      "tags": [
+        "anime"
+      ]
+    }
+  ]
+}

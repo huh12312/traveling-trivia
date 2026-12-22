@@ -1,0 +1,4305 @@
+{
+  "id": "sailor-moon",
+  "name": "Sailor Moon",
+  "description": "Guardians, villains and Moon Kingdom lore from the classic anime and manga.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sm-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the name of the talking black cat who tells Usagi (Serena) that she is Sailor Moon?",
+      "answer": "Luna",
+      "aliases": [],
+      "distractors": [
+        "Artemis",
+        "Diana",
+        "Phobos"
+      ],
+      "fillIn": true,
+      "explanation": "Luna tracks Usagi down in the very first episode and becomes her adviser.",
+      "tags": [
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-e-002",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian attacks with fire?",
+      "answer": "Sailor Mars",
+      "aliases": [
+        "Mars"
+      ],
+      "distractors": [
+        "Sailor Mercury",
+        "Sailor Jupiter",
+        "Sailor Venus"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Mars's attacks include Fire Soul and Burning Mandala.",
+      "tags": [
+        "powers"
+      ]
+    },
+    {
+      "id": "sm-e-003",
+      "difficulty": "easy",
+      "prompt": "Tuxedo Mask is called Darien in the 1990s English dub. What is his given name in the original Japanese version?",
+      "answer": "Mamoru",
+      "aliases": [
+        "Mamoru Chiba",
+        "Chiba Mamoru"
+      ],
+      "distractors": [
+        "Motoki",
+        "Shingo",
+        "Seiya"
+      ],
+      "fillIn": true,
+      "explanation": "Mamoru Chiba is the student who secretly fights as Tuxedo Mask.",
+      "tags": [
+        "characters",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-e-004",
+      "difficulty": "easy",
+      "prompt": "What is Sailor Mercury's civilian name?",
+      "answer": "Ami Mizuno",
+      "aliases": [
+        "Ami",
+        "Amy",
+        "Amy Mizuno",
+        "Amy Anderson",
+        "Mizuno Ami"
+      ],
+      "distractors": [
+        "Rei Hino",
+        "Makoto Kino",
+        "Minako Aino"
+      ],
+      "fillIn": true,
+      "explanation": "Ami Mizuno (Amy in the English dub) is the team's quiet top student.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-e-005",
+      "difficulty": "easy",
+      "prompt": "What kind of flower does Tuxedo Mask throw to interrupt Sailor Moon's enemies?",
+      "answer": "Rose",
+      "aliases": [
+        "Roses",
+        "Red rose",
+        "Red roses",
+        "A red rose",
+        "A rose"
+      ],
+      "distractors": [
+        "Lily",
+        "Tulip",
+        "Carnation"
+      ],
+      "fillIn": true,
+      "explanation": "His red roses usually arrive just in time to stop a monster's attack.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-e-006",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian uses a pocket computer and a visor to analyse enemies?",
+      "answer": "Sailor Mercury",
+      "aliases": [
+        "Mercury"
+      ],
+      "distractors": [
+        "Sailor Mars",
+        "Sailor Venus",
+        "Sailor Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Mercury relies on analysis and tactics more than raw power.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-007",
+      "difficulty": "easy",
+      "prompt": "Who created the Sailor Moon manga?",
+      "answer": "Naoko Takeuchi",
+      "aliases": [
+        "Takeuchi Naoko",
+        "Takeuchi"
+      ],
+      "distractors": [
+        "Rumiko Takahashi",
+        "Akira Toriyama",
+        "Osamu Tezuka"
+      ],
+      "fillIn": true,
+      "explanation": "Naoko Takeuchi wrote and drew the original manga that the anime adapts.",
+      "tags": [
+        "creator"
+      ]
+    },
+    {
+      "id": "sm-e-008",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian is the tallest of the original five and is known for her strength and her cooking?",
+      "answer": "Sailor Jupiter",
+      "aliases": [
+        "Jupiter"
+      ],
+      "distractors": [
+        "Sailor Mars",
+        "Sailor Venus",
+        "Sailor Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "She towers over her friends, yet she is also the best cook among them.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-009",
+      "difficulty": "easy",
+      "prompt": "In her famous catchphrase, what does Sailor Moon promise to do to evildoers 'in the name of the Moon'?",
+      "answer": "Punish them",
+      "aliases": [
+        "Punish you",
+        "Punish",
+        "Punish evil",
+        "Punish evildoers",
+        "Punishment"
+      ],
+      "distractors": [
+        "Forgive them",
+        "Banish them",
+        "Unmask them"
+      ],
+      "fillIn": true,
+      "explanation": "She strikes a pose and declares 'In the name of the Moon, I'll punish you!'.",
+      "tags": [
+        "quotes"
+      ]
+    },
+    {
+      "id": "sm-e-010",
+      "difficulty": "easy",
+      "prompt": "What is Sailor Mars's civilian name?",
+      "answer": "Rei Hino",
+      "aliases": [
+        "Rei",
+        "Raye",
+        "Raye Hino",
+        "Hino Rei"
+      ],
+      "distractors": [
+        "Ami Mizuno",
+        "Makoto Kino",
+        "Naru Osaka"
+      ],
+      "fillIn": true,
+      "explanation": "Rei Hino is called Raye in the 1990s English dub.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-e-011",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian is known as the Guardian of Love and Beauty?",
+      "answer": "Sailor Venus",
+      "aliases": [
+        "Venus"
+      ],
+      "distractors": [
+        "Sailor Mercury",
+        "Sailor Mars",
+        "Sailor Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "Fittingly, her planet is named after the Roman goddess of love and beauty.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-012",
+      "difficulty": "easy",
+      "prompt": "In the 1990s English dub, Darien teases Serena about her hair buns by comparing them to which food?",
+      "answer": "Meatballs",
+      "aliases": [
+        "Meatball",
+        "Meatball Head"
+      ],
+      "distractors": [
+        "Doughnuts",
+        "Cupcakes",
+        "Pancakes"
+      ],
+      "fillIn": true,
+      "explanation": "He calls her 'Meatball Head'; the Japanese original uses 'odango', a kind of dumpling.",
+      "tags": [
+        "dub"
+      ]
+    },
+    {
+      "id": "sm-e-013",
+      "difficulty": "easy",
+      "prompt": "Sailor Moon is the reincarnation of which princess of the Moon Kingdom?",
+      "answer": "Princess Serenity",
+      "aliases": [
+        "Serenity",
+        "Princess Serena",
+        "Moon Princess Serenity"
+      ],
+      "distractors": [
+        "Princess Kakyuu",
+        "Princess Snow Kaguya",
+        "Princess Diamond"
+      ],
+      "fillIn": true,
+      "explanation": "Princess Serenity died when the Moon Kingdom fell and was reborn on Earth.",
+      "tags": [
+        "moon-kingdom"
+      ]
+    },
+    {
+      "id": "sm-e-014",
+      "difficulty": "easy",
+      "prompt": "What is Sailor Jupiter's civilian name?",
+      "answer": "Makoto Kino",
+      "aliases": [
+        "Makoto",
+        "Mako",
+        "Lita",
+        "Lita Kino",
+        "Kino Makoto"
+      ],
+      "distractors": [
+        "Rei Hino",
+        "Minako Aino",
+        "Haruka Tenou"
+      ],
+      "fillIn": true,
+      "explanation": "Makoto Kino, renamed Lita in the English dub, joins the team as a transfer student.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-e-015",
+      "difficulty": "easy",
+      "prompt": "What is the name of the powerful holy stone of the Moon Kingdom that Sailor Moon guards?",
+      "answer": "Silver Crystal",
+      "aliases": [
+        "Legendary Silver Crystal",
+        "Imperium Silver Crystal",
+        "Illusionary Silver Crystal",
+        "Phantom Silver Crystal",
+        "Mystical Silver Crystal",
+        "Ginzuishou",
+        "Maboroshi no Ginzuishou",
+        "Imperium Crystal"
+      ],
+      "distractors": [
+        "Golden Crystal",
+        "Black Crystal",
+        "Garnet Orb"
+      ],
+      "fillIn": true,
+      "explanation": "The Legendary Silver Crystal (Imperium Silver Crystal in the dub) is the source of the Moon Kingdom's power.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-e-016",
+      "difficulty": "easy",
+      "prompt": "Which red-haired queen commands the first season's villains from her throne?",
+      "answer": "Queen Beryl",
+      "aliases": [
+        "Beryl"
+      ],
+      "distractors": [
+        "Queen Nehelenia",
+        "Queen Serenity",
+        "Queen Badiane"
+      ],
+      "fillIn": true,
+      "explanation": "Queen Beryl sends her four generals to gather energy and hunt for the Silver Crystal.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-e-017",
+      "difficulty": "easy",
+      "prompt": "Sailor Mars's civilian self lives and works at what kind of place?",
+      "answer": "A Shinto shrine",
+      "aliases": [
+        "Shrine",
+        "Shinto shrine",
+        "A shrine",
+        "Temple",
+        "A temple",
+        "Hikawa Shrine",
+        "Hikawa Jinja",
+        "Cherry Hill Temple"
+      ],
+      "distractors": [
+        "A flower shop",
+        "A video arcade",
+        "A jewellery shop"
+      ],
+      "fillIn": true,
+      "explanation": "She serves as a shrine maiden at Hikawa Shrine, called Cherry Hill Temple in the dub.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-e-018",
+      "difficulty": "easy",
+      "prompt": "Tuxedo Mask is the reincarnation of the prince of which planet?",
+      "answer": "Earth",
+      "aliases": [
+        "The Earth",
+        "Planet Earth"
+      ],
+      "distractors": [
+        "Venus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "In his past life he was the crown prince of Earth who loved the Moon Princess.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-e-019",
+      "difficulty": "easy",
+      "prompt": "What shape is the mark on the foreheads of the Moon Kingdom's talking cats?",
+      "answer": "Crescent moon",
+      "aliases": [
+        "Crescent",
+        "Moon",
+        "A crescent moon",
+        "A crescent"
+      ],
+      "distractors": [
+        "Five-pointed star",
+        "Heart",
+        "Lightning bolt"
+      ],
+      "fillIn": true,
+      "explanation": "The crescent moon is the emblem of the Moon Kingdom's royal family.",
+      "tags": [
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-e-020",
+      "difficulty": "easy",
+      "prompt": "What is Sailor Venus's civilian name?",
+      "answer": "Minako Aino",
+      "aliases": [
+        "Minako",
+        "Mina",
+        "Mina Aino",
+        "Aino Minako"
+      ],
+      "distractors": [
+        "Ami Mizuno",
+        "Makoto Kino",
+        "Michiru Kaiou"
+      ],
+      "fillIn": true,
+      "explanation": "Minako Aino is known as Mina in the 1990s English dub.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-e-021",
+      "difficulty": "easy",
+      "prompt": "Who is Usagi's (Serena's) best friend at school, whose mother runs a jewellery shop?",
+      "answer": "Naru Osaka",
+      "aliases": [
+        "Naru",
+        "Molly",
+        "Molly Baker",
+        "Osaka Naru"
+      ],
+      "distractors": [
+        "Unazuki Furuhata",
+        "Haruna Sakurada",
+        "Hotaru Tomoe"
+      ],
+      "fillIn": true,
+      "explanation": "Naru Osaka, called Molly in the dub, is caught up in several early monster attacks.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-e-022",
+      "difficulty": "easy",
+      "prompt": "In the first season, which part of her outfit does Sailor Moon throw as a glowing disc?",
+      "answer": "Tiara",
+      "aliases": [
+        "Her tiara",
+        "Moon Tiara",
+        "A tiara"
+      ],
+      "distractors": [
+        "Brooch",
+        "Earrings",
+        "Choker"
+      ],
+      "fillIn": true,
+      "explanation": "The attack is Moon Tiara Action in Japanese and Moon Tiara Magic in the dub.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-e-023",
+      "difficulty": "easy",
+      "prompt": "In the first episode, what item is Usagi given so that she can transform into Sailor Moon?",
+      "answer": "A brooch",
+      "aliases": [
+        "Brooch",
+        "Transformation brooch",
+        "Magic brooch",
+        "Locket",
+        "A locket"
+      ],
+      "distractors": [
+        "A ring",
+        "A wand",
+        "A mirror"
+      ],
+      "fillIn": true,
+      "explanation": "She wears the transformation brooch on the bow of her school uniform.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-e-024",
+      "difficulty": "easy",
+      "prompt": "Before joining the team, Sailor Venus was already famous as which solo crime-fighting heroine?",
+      "answer": "Sailor V",
+      "aliases": [
+        "Codename Sailor V",
+        "Code Name Sailor V"
+      ],
+      "distractors": [
+        "Sailor Cosmos",
+        "Sailor Galaxia",
+        "Sailor Star Maker"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor V was so popular that she even had her own arcade game.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-025",
+      "difficulty": "easy",
+      "prompt": "In which city do Usagi and her friends live?",
+      "answer": "Tokyo",
+      "aliases": [],
+      "distractors": [
+        "Osaka",
+        "Kyoto",
+        "Yokohama"
+      ],
+      "fillIn": true,
+      "explanation": "The story is set in Tokyo, with landmarks such as Tokyo Tower appearing often.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-e-026",
+      "difficulty": "easy",
+      "prompt": "Counting Sailor Moon herself, how many Sailor Guardians are on the team by the end of the first season?",
+      "answer": "Five",
+      "aliases": [
+        "5"
+      ],
+      "distractors": [
+        "Four",
+        "Seven",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Moon is joined by Mercury, Mars, Jupiter and Venus.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-027",
+      "difficulty": "easy",
+      "prompt": "Sailor Moon introduces herself as the pretty guardian who fights for love and what?",
+      "answer": "Justice",
+      "aliases": [],
+      "distractors": [
+        "Beauty",
+        "Courage",
+        "Friendship"
+      ],
+      "fillIn": true,
+      "explanation": "Her full introduction promises to fight for love and justice.",
+      "tags": [
+        "quotes"
+      ]
+    },
+    {
+      "id": "sm-e-028",
+      "difficulty": "easy",
+      "prompt": "In the 1990s English dub, the Sailor Guardians are known as the Sailor what?",
+      "answer": "Scouts",
+      "aliases": [
+        "Sailor Scouts",
+        "Scout"
+      ],
+      "distractors": [
+        "Rangers",
+        "Knights",
+        "Angels"
+      ],
+      "fillIn": true,
+      "explanation": "The dub's 'Sailor Scouts' replaced the Japanese term 'Sailor Senshi'.",
+      "tags": [
+        "dub"
+      ]
+    },
+    {
+      "id": "sm-e-029",
+      "difficulty": "easy",
+      "prompt": "In the first season, what do the Dark Kingdom's monsters drain from ordinary people?",
+      "answer": "Energy",
+      "aliases": [
+        "Human energy",
+        "Life energy",
+        "Their energy",
+        "Life force"
+      ],
+      "distractors": [
+        "Dreams",
+        "Memories",
+        "Voices"
+      ],
+      "fillIn": true,
+      "explanation": "The stolen energy is meant to awaken the Dark Kingdom's sleeping ruler.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-e-030",
+      "difficulty": "easy",
+      "prompt": "What does Sailor Venus wear in her long blonde hair?",
+      "answer": "A red bow",
+      "aliases": [
+        "Bow",
+        "A bow",
+        "Red bow",
+        "Hair bow",
+        "Ribbon",
+        "Red ribbon",
+        "A red ribbon"
+      ],
+      "distractors": [
+        "A white headband",
+        "A pink flower",
+        "A gold hairpin"
+      ],
+      "fillIn": false,
+      "explanation": "The big red bow is part of her look both in and out of uniform.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-031",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian plays the violin and commands the power of the sea?",
+      "answer": "Sailor Neptune",
+      "aliases": [
+        "Neptune"
+      ],
+      "distractors": [
+        "Sailor Uranus",
+        "Sailor Pluto",
+        "Sailor Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Neptune is an elegant concert violinist in her civilian life.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-032",
+      "difficulty": "easy",
+      "prompt": "Which short-haired Sailor Guardian is a champion racing driver in civilian life?",
+      "answer": "Sailor Uranus",
+      "aliases": [
+        "Uranus"
+      ],
+      "distractors": [
+        "Sailor Neptune",
+        "Sailor Jupiter",
+        "Sailor Pluto"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Uranus loves speed, whether on the track or running like the wind.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-033",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian carries a long glaive and has the power to destroy a whole world?",
+      "answer": "Sailor Saturn",
+      "aliases": [
+        "Saturn"
+      ],
+      "distractors": [
+        "Sailor Pluto",
+        "Sailor Uranus",
+        "Sailor Neptune"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Saturn is the guardian of destruction and rebirth.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-034",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian stands guard alone at the Door of Space and Time?",
+      "answer": "Sailor Pluto",
+      "aliases": [
+        "Pluto"
+      ],
+      "distractors": [
+        "Sailor Saturn",
+        "Sailor Uranus",
+        "Sailor Neptune"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Pluto watches over the passage between eras and must never leave her post.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-035",
+      "difficulty": "easy",
+      "prompt": "Where does Usagi love to spend her time after school playing video games?",
+      "answer": "The arcade",
+      "aliases": [
+        "Arcade",
+        "An arcade",
+        "Video arcade",
+        "Game center",
+        "Game centre",
+        "Crown Game Center",
+        "Game Center Crown",
+        "Crown Arcade",
+        "Crown"
+      ],
+      "distractors": [
+        "The library",
+        "The cinema",
+        "The bowling alley"
+      ],
+      "fillIn": true,
+      "explanation": "She is a regular at the Game Center Crown arcade.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-e-036",
+      "difficulty": "easy",
+      "prompt": "What does Tuxedo Mask wear on his head?",
+      "answer": "A top hat",
+      "aliases": [
+        "Top hat",
+        "Tophat",
+        "Hat",
+        "A hat",
+        "Silk hat"
+      ],
+      "distractors": [
+        "A crown",
+        "A helmet",
+        "A turban"
+      ],
+      "fillIn": true,
+      "explanation": "A top hat, white mask and cape complete his formal outfit.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-e-037",
+      "difficulty": "easy",
+      "prompt": "In the 1990s English dub, what is the evil realm that the first season's villains come from called?",
+      "answer": "The Negaverse",
+      "aliases": [
+        "Negaverse"
+      ],
+      "distractors": [
+        "The Shadow Realm",
+        "The Netherworld",
+        "The Dark Moon"
+      ],
+      "fillIn": true,
+      "explanation": "The dub's Negaverse is known as the Dark Kingdom in the Japanese original.",
+      "tags": [
+        "dub",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-e-038",
+      "difficulty": "easy",
+      "prompt": "How does Sailor Jupiter wear her long brown hair?",
+      "answer": "In a ponytail",
+      "aliases": [
+        "Ponytail",
+        "A ponytail",
+        "Pony tail",
+        "High ponytail",
+        "In a high ponytail"
+      ],
+      "distractors": [
+        "In two buns",
+        "In a long braid",
+        "Loose with a bow"
+      ],
+      "fillIn": true,
+      "explanation": "Her high ponytail is tied with a green bobble.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-039",
+      "difficulty": "easy",
+      "prompt": "Apart from Sailor Moon herself, what are the main Sailor Guardians named after?",
+      "answer": "Planets",
+      "aliases": [
+        "Planet",
+        "The planets",
+        "Planets of the solar system",
+        "Solar system planets"
+      ],
+      "distractors": [
+        "Gemstones",
+        "Flowers",
+        "Constellations"
+      ],
+      "fillIn": true,
+      "explanation": "Each guardian draws her power from her own planet of the solar system.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-040",
+      "difficulty": "easy",
+      "prompt": "In the 1990s anime, which Sailor Guardian constantly bickers with Usagi yet is one of her closest friends?",
+      "answer": "Sailor Mars",
+      "aliases": [
+        "Mars"
+      ],
+      "distractors": [
+        "Sailor Mercury",
+        "Sailor Jupiter",
+        "Sailor Venus"
+      ],
+      "fillIn": true,
+      "explanation": "Their squabbles, often ending with tongues stuck out, are a running joke of the anime.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-041",
+      "difficulty": "easy",
+      "prompt": "Sailor Chibi Moon is known by what name in the original English dub of the anime?",
+      "answer": "Sailor Mini Moon",
+      "aliases": [
+        "Mini Moon"
+      ],
+      "distractors": [
+        "Sailor Little Moon",
+        "Sailor Junior Moon",
+        "Sailor Tiny Moon"
+      ],
+      "fillIn": true,
+      "explanation": "The dub translated 'chibi', meaning small, as 'Mini'.",
+      "tags": [
+        "dub",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-042",
+      "difficulty": "easy",
+      "prompt": "Which single letter follows 'Sailor Moon' in the title of the anime's second season?",
+      "answer": "R",
+      "aliases": [],
+      "distractors": [
+        "S",
+        "V",
+        "Z"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Moon R is the second season of the 1990s anime.",
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "sm-e-043",
+      "difficulty": "easy",
+      "prompt": "Which word completes Usagi's first-season transformation phrase: 'Moon ___ Power'?",
+      "answer": "Prism",
+      "aliases": [],
+      "distractors": [
+        "Star",
+        "Planet",
+        "Rainbow"
+      ],
+      "fillIn": true,
+      "explanation": "In Japanese the full call is 'Moon Prism Power, Make Up!'.",
+      "tags": [
+        "transformations"
+      ]
+    },
+    {
+      "id": "sm-e-044",
+      "difficulty": "easy",
+      "prompt": "What colour is the skirt of Sailor Venus's uniform?",
+      "answer": "Orange",
+      "aliases": [],
+      "distractors": [
+        "Yellow",
+        "Green",
+        "Red"
+      ],
+      "fillIn": true,
+      "explanation": "Each guardian has her own colour scheme, and Sailor Venus's is orange.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-e-045",
+      "difficulty": "easy",
+      "prompt": "What is Usagi's family name?",
+      "answer": "Tsukino",
+      "aliases": [],
+      "distractors": [
+        "Mizuno",
+        "Aino",
+        "Chiba"
+      ],
+      "fillIn": true,
+      "explanation": "Read in Japanese name order, Tsukino Usagi sounds like 'rabbit of the moon'.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-e-046",
+      "difficulty": "easy",
+      "prompt": "What colour is Chibiusa's (Rini's) hair?",
+      "answer": "Pink",
+      "aliases": [],
+      "distractors": [
+        "Blonde",
+        "Purple",
+        "Silver"
+      ],
+      "fillIn": true,
+      "explanation": "Her pink hair is styled in cone-shaped buns that echo Usagi's hairstyle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-e-047",
+      "difficulty": "easy",
+      "prompt": "What is Chibiusa's (Rini's) true relationship to Usagi (Serena)?",
+      "answer": "Her future daughter",
+      "aliases": [
+        "Daughter",
+        "Her daughter",
+        "Future daughter",
+        "Child",
+        "Her child"
+      ],
+      "distractors": [
+        "Her younger sister",
+        "Her cousin",
+        "Her niece"
+      ],
+      "fillIn": true,
+      "explanation": "She pretends to be a cousin, but she is really Usagi and Mamoru's daughter from the future.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-e-048",
+      "difficulty": "easy",
+      "prompt": "Which Sailor Guardian is the first to join Sailor Moon?",
+      "answer": "Sailor Mercury",
+      "aliases": [
+        "Mercury"
+      ],
+      "distractors": [
+        "Sailor Mars",
+        "Sailor Jupiter",
+        "Sailor Venus"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Mercury awakens first, followed by Mars, Jupiter and finally Venus.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "sm-e-049",
+      "difficulty": "easy",
+      "prompt": "What is the name of the white cat who is Sailor Venus's adviser and partner?",
+      "answer": "Artemis",
+      "aliases": [],
+      "distractors": [
+        "Luna",
+        "Diana",
+        "Deimos"
+      ],
+      "fillIn": true,
+      "explanation": "Artemis worked with Sailor Venus long before the other guardians awakened.",
+      "tags": [
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-e-050",
+      "difficulty": "easy",
+      "prompt": "What kind of power does Sailor Jupiter mainly attack with?",
+      "answer": "Lightning",
+      "aliases": [
+        "Thunder",
+        "Electricity",
+        "Thunder and lightning",
+        "Lightning and thunder"
+      ],
+      "distractors": [
+        "Fire",
+        "Water",
+        "Ice"
+      ],
+      "fillIn": true,
+      "explanation": "Her first attack, Supreme Thunder, calls lightning down through her tiara.",
+      "tags": [
+        "powers"
+      ]
+    },
+    {
+      "id": "sm-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of Usagi's younger brother?",
+      "answer": "Shingo",
+      "aliases": [
+        "Shingo Tsukino",
+        "Sammy",
+        "Sammy Tsukino"
+      ],
+      "distractors": [
+        "Kenji",
+        "Motoki",
+        "Yuichiro"
+      ],
+      "fillIn": true,
+      "explanation": "Shingo, called Sammy in the dub, loves to tease his big sister.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the name of the future city ruled by Sailor Moon's future self?",
+      "answer": "Crystal Tokyo",
+      "aliases": [],
+      "distractors": [
+        "Silver Millennium",
+        "Neo Tokyo",
+        "Elysion"
+      ],
+      "fillIn": true,
+      "explanation": "Crystal Tokyo is the peaceful capital of the future Earth.",
+      "tags": [
+        "future",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-m-003",
+      "difficulty": "medium",
+      "prompt": "From which century does Chibiusa (Rini) travel back in time?",
+      "answer": "30th century",
+      "aliases": [
+        "30th",
+        "30",
+        "Thirtieth",
+        "Thirtieth century",
+        "The 30th century"
+      ],
+      "distractors": [
+        "22nd century",
+        "25th century",
+        "40th century"
+      ],
+      "fillIn": true,
+      "explanation": "She comes from the 30th century looking for help to save her mother.",
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "sm-m-004",
+      "difficulty": "medium",
+      "prompt": "What was Tuxedo Mask's name in his past life as a prince?",
+      "answer": "Prince Endymion",
+      "aliases": [
+        "Endymion",
+        "Prince Darien"
+      ],
+      "distractors": [
+        "Prince Demande",
+        "Prince Saphir",
+        "Prince Helios"
+      ],
+      "fillIn": true,
+      "explanation": "Prince Endymion of Earth fell in love with the princess of the Moon.",
+      "tags": [
+        "moon-kingdom",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-m-005",
+      "difficulty": "medium",
+      "prompt": "What royal name does Usagi take as the future queen of Earth?",
+      "answer": "Neo-Queen Serenity",
+      "aliases": [
+        "Neo Queen Serenity",
+        "NeoQueen Serenity"
+      ],
+      "distractors": [
+        "Queen Serenity",
+        "Princess Lady Serenity",
+        "Queen Nehelenia"
+      ],
+      "fillIn": true,
+      "explanation": "As Neo-Queen Serenity she rules the future Earth beside her king.",
+      "tags": [
+        "future",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-m-006",
+      "difficulty": "medium",
+      "prompt": "What is Sailor Uranus's civilian name?",
+      "answer": "Haruka Tenou",
+      "aliases": [
+        "Haruka",
+        "Haruka Tenoh",
+        "Haruka Tenno",
+        "Haruka Teno",
+        "Haruka Ten'ou",
+        "Tenou Haruka",
+        "Amara",
+        "Amara Tenou",
+        "Amara Tenoh"
+      ],
+      "distractors": [
+        "Michiru Kaiou",
+        "Setsuna Meiou",
+        "Hotaru Tomoe"
+      ],
+      "fillIn": true,
+      "explanation": "Haruka Tenou is renamed Amara in the English dub.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-m-007",
+      "difficulty": "medium",
+      "prompt": "In Sailor Moon S, who is the frail, lonely girl who becomes Chibiusa's best friend?",
+      "answer": "Hotaru Tomoe",
+      "aliases": [
+        "Hotaru",
+        "Tomoe Hotaru"
+      ],
+      "distractors": [
+        "Momoko Momohara",
+        "Naru Osaka",
+        "Unazuki Furuhata"
+      ],
+      "fillIn": true,
+      "explanation": "Hotaru's friendship with Chibiusa is at the heart of the season's final battle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the name of the idol group formed by the three Sailor Starlights?",
+      "answer": "Three Lights",
+      "aliases": [
+        "The Three Lights",
+        "3 Lights",
+        "Threelights"
+      ],
+      "distractors": [
+        "Shooting Stars",
+        "Kou Brothers",
+        "Galaxy Boys"
+      ],
+      "fillIn": true,
+      "explanation": "The Three Lights sing in the hope that their lost princess will hear them.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-009",
+      "difficulty": "medium",
+      "prompt": "Which golden-armoured guardian is the chief villain of the anime's final season, conquering world after world?",
+      "answer": "Sailor Galaxia",
+      "aliases": [
+        "Galaxia"
+      ],
+      "distractors": [
+        "Sailor Lead Crow",
+        "Sailor Tin Nyanko",
+        "Sailor Star Healer"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Galaxia leads Shadow Galactica in the final story arc.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-010",
+      "difficulty": "medium",
+      "prompt": "The Amazon Trio and the Amazoness Quartet belong to which villain group?",
+      "answer": "Dead Moon Circus",
+      "aliases": [
+        "Dead Moon",
+        "The Dead Moon Circus"
+      ],
+      "distractors": [
+        "Black Moon Clan",
+        "Death Busters",
+        "Shadow Galactica"
+      ],
+      "fillIn": true,
+      "explanation": "The Dead Moon Circus pitches its tent in Tokyo during the SuperS season.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-011",
+      "difficulty": "medium",
+      "prompt": "Which villainous queen is trapped inside a mirror in SuperS?",
+      "answer": "Queen Nehelenia",
+      "aliases": [
+        "Nehelenia",
+        "Nehellenia",
+        "Queen Nehellenia",
+        "Neherenia",
+        "Queen Neherenia"
+      ],
+      "distractors": [
+        "Queen Beryl",
+        "Queen Metalia",
+        "Queen Badiane"
+      ],
+      "fillIn": true,
+      "explanation": "Nehelenia, queen of the Dead Moon, schemes to escape her mirror prison.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-012",
+      "difficulty": "medium",
+      "prompt": "Which of the Dark Kingdom's four generals is the first to battle Sailor Moon?",
+      "answer": "Jadeite",
+      "aliases": [
+        "Jedite"
+      ],
+      "distractors": [
+        "Nephrite",
+        "Zoisite",
+        "Kunzite"
+      ],
+      "fillIn": true,
+      "explanation": "Jadeite runs the energy-stealing schemes of the earliest episodes.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-013",
+      "difficulty": "medium",
+      "prompt": "Sailor Mercury's civilian self studies hard so she can follow her mother into which profession?",
+      "answer": "Doctor",
+      "aliases": [
+        "A doctor",
+        "Physician",
+        "Medical doctor",
+        "Medicine"
+      ],
+      "distractors": [
+        "Lawyer",
+        "Teacher",
+        "Pilot"
+      ],
+      "fillIn": true,
+      "explanation": "Ami's mother is a busy doctor, and Ami dreams of becoming one too.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-014",
+      "difficulty": "medium",
+      "prompt": "What career does Sailor Venus dream of in her civilian life?",
+      "answer": "Pop idol",
+      "aliases": [
+        "Idol",
+        "An idol",
+        "Idol singer",
+        "Singer",
+        "Pop star",
+        "Pop singer"
+      ],
+      "distractors": [
+        "Pastry chef",
+        "Nurse",
+        "Racing driver"
+      ],
+      "fillIn": false,
+      "explanation": "Minako enters audition after audition in her quest to become an idol.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-015",
+      "difficulty": "medium",
+      "prompt": "What kind of birds are Phobos and Deimos, the pets of Sailor Mars's civilian self?",
+      "answer": "Crows",
+      "aliases": [
+        "Crow",
+        "Ravens",
+        "Raven"
+      ],
+      "distractors": [
+        "Owls",
+        "Doves",
+        "Hawks"
+      ],
+      "fillIn": true,
+      "explanation": "The two crows are named after the moons of Mars.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the name of the grey kitten from the future, daughter of the guardians' two cat advisers?",
+      "answer": "Diana",
+      "aliases": [],
+      "distractors": [
+        "Deimos",
+        "Naruru",
+        "Momoko"
+      ],
+      "fillIn": true,
+      "explanation": "Diana, the daughter of Luna and Artemis, is a polite little kitten devoted to Chibiusa.",
+      "tags": [
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-m-017",
+      "difficulty": "medium",
+      "prompt": "What is the name of Chibiusa's toy ball shaped like a cat's head?",
+      "answer": "Luna-P",
+      "aliases": [
+        "Luna P",
+        "LunaP",
+        "Luna Ball",
+        "Luna-P Ball",
+        "Luna Sphere"
+      ],
+      "distractors": [
+        "Garnet Orb",
+        "Star Locket",
+        "Moon Stick"
+      ],
+      "fillIn": true,
+      "explanation": "Luna-P can change into whatever gadget Chibiusa needs.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-m-018",
+      "difficulty": "medium",
+      "prompt": "Usagi's given name is the Japanese word for which animal?",
+      "answer": "Rabbit",
+      "aliases": [
+        "A rabbit",
+        "Bunny",
+        "Bunny rabbit",
+        "Hare"
+      ],
+      "distractors": [
+        "Cat",
+        "Swan",
+        "Butterfly"
+      ],
+      "fillIn": true,
+      "explanation": "Rabbits appear throughout the series, echoing the Japanese legend of a rabbit on the Moon.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "sm-m-019",
+      "difficulty": "medium",
+      "prompt": "How old is Usagi when she first becomes Sailor Moon?",
+      "answer": "14",
+      "aliases": [
+        "Fourteen"
+      ],
+      "distractors": [
+        "12",
+        "16",
+        "17"
+      ],
+      "fillIn": true,
+      "explanation": "She is a 14-year-old in her second year of middle school.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-020",
+      "difficulty": "medium",
+      "prompt": "According to school rumour, what is Ami's (Amy's) IQ?",
+      "answer": "300",
+      "aliases": [
+        "Three hundred",
+        "IQ 300",
+        "300 IQ"
+      ],
+      "distractors": [
+        "150",
+        "180",
+        "200"
+      ],
+      "fillIn": true,
+      "explanation": "Her classmates whisper that the top student has an IQ of 300.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-021",
+      "difficulty": "medium",
+      "prompt": "Which friendly college student, an early crush of Usagi's, has a part-time job at her favourite hangout?",
+      "answer": "Motoki Furuhata",
+      "aliases": [
+        "Motoki",
+        "Furuhata Motoki",
+        "Andrew",
+        "Andrew Furuhata"
+      ],
+      "distractors": [
+        "Gurio Umino",
+        "Yuichiro Kumada",
+        "Ryo Urawa"
+      ],
+      "fillIn": true,
+      "explanation": "Motoki, called Andrew in the dub, works at the Game Center Crown.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-022",
+      "difficulty": "medium",
+      "prompt": "Which real-life neighbourhood is the home of Usagi and her friends?",
+      "answer": "Azabu-Juuban",
+      "aliases": [
+        "Azabu Juuban",
+        "Azabu-Juban",
+        "Azabu Juban",
+        "Azabujuban",
+        "Juuban",
+        "Juban",
+        "Jūban",
+        "Azabu-Jūban",
+        "Azabu"
+      ],
+      "distractors": [
+        "Shibuya",
+        "Harajuku",
+        "Akihabara"
+      ],
+      "fillIn": true,
+      "explanation": "Azabu-Juuban is a real district of Tokyo, and many of its landmarks appear in the series.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-m-023",
+      "difficulty": "medium",
+      "prompt": "In the 1990s anime, which sacred item turns Sailor Moon into Super Sailor Moon in the S season?",
+      "answer": "Holy Grail",
+      "aliases": [
+        "Grail",
+        "The Holy Grail",
+        "Sacred Grail",
+        "Holy Chalice",
+        "Purity Chalice",
+        "Sacred Cup"
+      ],
+      "distractors": [
+        "Golden Crystal",
+        "Garnet Orb",
+        "Crystal Carillon"
+      ],
+      "fillIn": true,
+      "explanation": "The Holy Grail, called the Purity Chalice in the dub, appears when the talismans unite.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-m-024",
+      "difficulty": "medium",
+      "prompt": "In Sailor Moon S, what do the enemy's Daimon monsters pull out of their victims?",
+      "answer": "Pure heart crystals",
+      "aliases": [
+        "Pure hearts",
+        "Pure heart",
+        "Pure heart crystal",
+        "Heart crystals",
+        "Heart crystal",
+        "Hearts"
+      ],
+      "distractors": [
+        "Dream mirrors",
+        "Star seeds",
+        "Rainbow crystals"
+      ],
+      "fillIn": false,
+      "explanation": "The villains examine each pure heart crystal in the hope that it hides a talisman.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-025",
+      "difficulty": "medium",
+      "prompt": "In the original Japanese version, what are the Dark Kingdom's monsters called?",
+      "answer": "Youma",
+      "aliases": [
+        "Yoma",
+        "Yōma",
+        "Youmas"
+      ],
+      "distractors": [
+        "Daimons",
+        "Droids",
+        "Lemures"
+      ],
+      "fillIn": true,
+      "explanation": "Each later enemy group has its own kind of monster, but the Dark Kingdom's are youma.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-026",
+      "difficulty": "medium",
+      "prompt": "Which Moon Stick power does Sailor Moon use in the first season to turn possessed people back to normal?",
+      "answer": "Moon Healing Escalation",
+      "aliases": [
+        "Moon Healing Activation",
+        "Healing Escalation"
+      ],
+      "distractors": [
+        "Moon Princess Halation",
+        "Moon Spiral Heart Attack",
+        "Moon Gorgeous Meditation"
+      ],
+      "fillIn": false,
+      "explanation": "Moon Healing Escalation purifies victims instead of destroying them.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-m-027",
+      "difficulty": "medium",
+      "prompt": "What collective name is given to Sailor Uranus, Neptune, Pluto and Saturn?",
+      "answer": "Outer Guardians",
+      "aliases": [
+        "Outer Senshi",
+        "Outers",
+        "The Outers",
+        "Outer Sailor Guardians",
+        "Outer Scouts",
+        "Outer Sailor Scouts",
+        "Outer Soldiers",
+        "Outer Sailor Senshi",
+        "Outer Sailor Soldiers",
+        "Outer Planet Guardians",
+        "Outer Solar System Guardians"
+      ],
+      "distractors": [
+        "Sailor Starlights",
+        "Sailor Quartet",
+        "Sailor Animamates"
+      ],
+      "fillIn": false,
+      "explanation": "They guard the solar system from threats that come from outside it.",
+      "tags": [
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-m-028",
+      "difficulty": "medium",
+      "prompt": "Which was the last of the five original guardians to join the team in the first season?",
+      "answer": "Sailor Venus",
+      "aliases": [
+        "Venus"
+      ],
+      "distractors": [
+        "Sailor Jupiter",
+        "Sailor Mars",
+        "Sailor Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Venus arrives with Artemis after the other four have already united.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "sm-m-029",
+      "difficulty": "medium",
+      "prompt": "In SuperS, what is the name of the winged horse who appears in Chibiusa's dreams?",
+      "answer": "Pegasus",
+      "aliases": [
+        "Helios"
+      ],
+      "distractors": [
+        "Artemis",
+        "Phobos",
+        "Deimos"
+      ],
+      "fillIn": true,
+      "explanation": "Pegasus hides inside Chibiusa's beautiful dream to escape the season's villains.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-030",
+      "difficulty": "medium",
+      "prompt": "Which mysterious toddler turns up at Usagi's home in Sailor Stars, echoing the ends of people's sentences?",
+      "answer": "ChibiChibi",
+      "aliases": [
+        "Chibi Chibi",
+        "Chibi-Chibi"
+      ],
+      "distractors": [
+        "Chibiusa",
+        "Diana",
+        "Kousagi"
+      ],
+      "fillIn": true,
+      "explanation": "ChibiChibi's heart-shaped hair buns make her look like a tiny Usagi.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-031",
+      "difficulty": "medium",
+      "prompt": "What does Sailor Mars's civilian self throw at enemies to paralyse them, even when not transformed?",
+      "answer": "Ofuda charms",
+      "aliases": [
+        "Ofuda",
+        "Paper charms",
+        "Paper talismans",
+        "Paper seals",
+        "Paper wards",
+        "Talismans",
+        "Charms",
+        "Scrolls",
+        "Anti-evil scrolls",
+        "Sutras"
+      ],
+      "distractors": [
+        "Prayer beads",
+        "Throwing stars",
+        "Flaming arrows"
+      ],
+      "fillIn": false,
+      "explanation": "As a shrine maiden she can banish evil with paper charms called ofuda.",
+      "tags": [
+        "powers"
+      ]
+    },
+    {
+      "id": "sm-m-032",
+      "difficulty": "medium",
+      "prompt": "In the 1990s anime, which scruffy young man becomes an apprentice at Rei's home and falls for her?",
+      "answer": "Yuichiro Kumada",
+      "aliases": [
+        "Yuichiro",
+        "Yuuichirou",
+        "Yuuichirou Kumada",
+        "Yuichirou",
+        "Yuichirou Kumada",
+        "Kumada Yuichiro",
+        "Chad"
+      ],
+      "distractors": [
+        "Motoki Furuhata",
+        "Gurio Umino",
+        "Ryo Urawa"
+      ],
+      "fillIn": false,
+      "explanation": "Yuichiro, known as Chad in the dub, exists only in the anime.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-033",
+      "difficulty": "medium",
+      "prompt": "Which classmate with thick swirly glasses knows all the school gossip and later dates Usagi's best friend?",
+      "answer": "Gurio Umino",
+      "aliases": [
+        "Umino",
+        "Umino Gurio",
+        "Gurio",
+        "Melvin"
+      ],
+      "distractors": [
+        "Motoki Furuhata",
+        "Ryo Urawa",
+        "Yuichiro Kumada"
+      ],
+      "fillIn": true,
+      "explanation": "Umino, called Melvin in the dub, starts out with a crush on Usagi.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-034",
+      "difficulty": "medium",
+      "prompt": "How did Tuxedo Mask's civilian self lose both his parents and his memories as a small child?",
+      "answer": "A car accident",
+      "aliases": [
+        "Car accident",
+        "Car crash",
+        "A car crash",
+        "Traffic accident",
+        "Automobile accident",
+        "Road accident"
+      ],
+      "distractors": [
+        "A house fire",
+        "A shipwreck",
+        "An earthquake"
+      ],
+      "fillIn": true,
+      "explanation": "He woke up in hospital after the crash with no memory of who he was.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-035",
+      "difficulty": "medium",
+      "prompt": "The ancient Moon Kingdom is also known by what two-word name?",
+      "answer": "Silver Millennium",
+      "aliases": [
+        "The Silver Millennium",
+        "Silver Millenium"
+      ],
+      "distractors": [
+        "Crystal Millennium",
+        "Golden Kingdom",
+        "Lunar Dynasty"
+      ],
+      "fillIn": true,
+      "explanation": "Silver Millennium flourished on the Moon long before the present-day story.",
+      "tags": [
+        "moon-kingdom"
+      ]
+    },
+    {
+      "id": "sm-m-036",
+      "difficulty": "medium",
+      "prompt": "Who sacrifices her life to send the fallen Moon Kingdom's people to be reborn on Earth?",
+      "answer": "Queen Serenity",
+      "aliases": [
+        "Queen Selenity"
+      ],
+      "distractors": [
+        "Queen Beryl",
+        "Queen Nehelenia",
+        "Sailor Pluto"
+      ],
+      "fillIn": true,
+      "explanation": "Queen Serenity used the last of her strength so her daughter could live again in peace.",
+      "tags": [
+        "moon-kingdom"
+      ]
+    },
+    {
+      "id": "sm-m-037",
+      "difficulty": "medium",
+      "prompt": "The Dark Kingdom's four generals are all named after what?",
+      "answer": "Minerals",
+      "aliases": [
+        "Mineral",
+        "Gemstones",
+        "Gemstone",
+        "Gems",
+        "Stones",
+        "Precious stones",
+        "Semi-precious stones",
+        "Crystals",
+        "Jewels",
+        "Rocks"
+      ],
+      "distractors": [
+        "Greek gods",
+        "Musical terms",
+        "Rivers"
+      ],
+      "fillIn": false,
+      "explanation": "Jadeite, Nephrite, Zoisite and Kunzite are all minerals.",
+      "tags": [
+        "villains",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-m-038",
+      "difficulty": "medium",
+      "prompt": "In the 1990s anime, which Dark Kingdom general falls in love with Usagi's best friend from school?",
+      "answer": "Nephrite",
+      "aliases": [
+        "Nephlite",
+        "Neflite"
+      ],
+      "distractors": [
+        "Jadeite",
+        "Zoisite",
+        "Kunzite"
+      ],
+      "fillIn": true,
+      "explanation": "Nephrite starts out using Naru for her energy but ends up dying to protect her.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-039",
+      "difficulty": "medium",
+      "prompt": "In the 1990s anime, how many Rainbow Crystals do the heroes and the Dark Kingdom race to collect?",
+      "answer": "Seven",
+      "aliases": [
+        "7"
+      ],
+      "distractors": [
+        "Three",
+        "Five",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "The seven Rainbow Crystals combine to form the Silver Crystal.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-m-040",
+      "difficulty": "medium",
+      "prompt": "What is the name of the formless dark being that the Dark Kingdom gathers energy to revive?",
+      "answer": "Queen Metalia",
+      "aliases": [
+        "Metalia",
+        "Metaria",
+        "Queen Metaria",
+        "Metallia",
+        "Queen Metallia",
+        "Negaforce",
+        "The Negaforce"
+      ],
+      "distractors": [
+        "Pharaoh 90",
+        "Death Phantom",
+        "Chaos"
+      ],
+      "fillIn": false,
+      "explanation": "Queen Metalia, the Negaforce of the English dub, is the true power behind Queen Beryl.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-041",
+      "difficulty": "medium",
+      "prompt": "What does Chibiusa use to travel through time?",
+      "answer": "Space-Time Key",
+      "aliases": [
+        "Space Time Key",
+        "Time Key",
+        "Key of Time",
+        "Key of Space-Time",
+        "Key of Space and Time",
+        "Time-Space Key",
+        "Crystal Key",
+        "Key"
+      ],
+      "distractors": [
+        "Garnet Orb",
+        "Luna-P",
+        "Star Locket"
+      ],
+      "fillIn": false,
+      "explanation": "The key lets her pass through the Door of Space and Time.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-m-042",
+      "difficulty": "medium",
+      "prompt": "What is Chibiusa called after Wiseman turns her into an evil adult?",
+      "answer": "Black Lady",
+      "aliases": [
+        "Wicked Lady",
+        "Dark Lady"
+      ],
+      "distractors": [
+        "Mistress 9",
+        "Esmeraude",
+        "Nehelenia"
+      ],
+      "fillIn": true,
+      "explanation": "Black Lady, the dub's Wicked Lady, is freed by her parents' love.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-043",
+      "difficulty": "medium",
+      "prompt": "Which is Sailor Uranus's signature attack?",
+      "answer": "World Shaking",
+      "aliases": [
+        "Uranus World Shaking"
+      ],
+      "distractors": [
+        "Deep Submerge",
+        "Dead Scream",
+        "Silence Wall"
+      ],
+      "fillIn": true,
+      "explanation": "World Shaking sends a ball of energy tearing across the ground.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-m-044",
+      "difficulty": "medium",
+      "prompt": "In the Japanese version, what is the name of Sailor Mercury's fog-making first attack?",
+      "answer": "Shabon Spray",
+      "aliases": [
+        "Sabao Spray",
+        "Sabão Spray",
+        "Bubble Spray",
+        "Soap Spray",
+        "Mercury Bubbles Blast"
+      ],
+      "distractors": [
+        "Crescent Beam",
+        "Fire Soul",
+        "Supreme Thunder"
+      ],
+      "fillIn": false,
+      "explanation": "Shabon Spray, the dub's Mercury Bubbles Blast, blinds the enemy with cold mist.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-m-045",
+      "difficulty": "medium",
+      "prompt": "Which idol singer, secretly a Sailor Starlight, falls in love with Usagi?",
+      "answer": "Seiya Kou",
+      "aliases": [
+        "Seiya",
+        "Kou Seiya",
+        "Seiya Ko",
+        "Seiya Kō",
+        "Sailor Star Fighter",
+        "Star Fighter"
+      ],
+      "distractors": [
+        "Taiki Kou",
+        "Yaten Kou",
+        "Haruka Tenou"
+      ],
+      "fillIn": true,
+      "explanation": "Seiya, who fights as Sailor Star Fighter, grows close to Usagi while Mamoru is away.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-m-046",
+      "difficulty": "medium",
+      "prompt": "In Sailor Stars, what do the enemy steal from victims while hunting for 'true' shining ones?",
+      "answer": "Star Seeds",
+      "aliases": [
+        "Star seed",
+        "Starseeds",
+        "Starseed"
+      ],
+      "distractors": [
+        "Dream mirrors",
+        "Pure heart crystals",
+        "Rainbow crystals"
+      ],
+      "fillIn": true,
+      "explanation": "An ordinary Star Seed soon fades, turning its owner into a monster.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-m-047",
+      "difficulty": "medium",
+      "prompt": "What is Sailor Moon's winged final form in the 1990s anime called?",
+      "answer": "Eternal Sailor Moon",
+      "aliases": [
+        "Eternal",
+        "Eternal Moon"
+      ],
+      "distractors": [
+        "Super Sailor Moon",
+        "Crystal Sailor Moon",
+        "Neo Sailor Moon"
+      ],
+      "fillIn": true,
+      "explanation": "Eternal Sailor Moon first appears early in Sailor Stars, with a pair of white wings.",
+      "tags": [
+        "transformations"
+      ]
+    },
+    {
+      "id": "sm-m-048",
+      "difficulty": "medium",
+      "prompt": "Which item lets Usagi magically take on a grown-up disguise for undercover work?",
+      "answer": "Disguise Pen",
+      "aliases": [
+        "The Disguise Pen",
+        "Luna Pen",
+        "Hensou Pen"
+      ],
+      "distractors": [
+        "Moon Stick",
+        "Star Locket",
+        "Crystal Star"
+      ],
+      "fillIn": false,
+      "explanation": "Luna gives her the Disguise Pen, called the Luna Pen in the English dub.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-m-049",
+      "difficulty": "medium",
+      "prompt": "At the end of Sailor Moon S, Sailor Saturn survives her sacrifice but is reborn as what?",
+      "answer": "A baby",
+      "aliases": [
+        "Baby",
+        "Infant",
+        "An infant",
+        "Newborn",
+        "A newborn",
+        "A baby girl"
+      ],
+      "distractors": [
+        "A kitten",
+        "A grown woman",
+        "A spirit"
+      ],
+      "fillIn": true,
+      "explanation": "Her rebirth gives her a second chance at a happy childhood.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "sm-m-050",
+      "difficulty": "medium",
+      "prompt": "At which board game is Ami (Amy) an expert player?",
+      "answer": "Chess",
+      "aliases": [],
+      "distractors": [
+        "Shogi",
+        "Go",
+        "Checkers"
+      ],
+      "fillIn": true,
+      "explanation": "Her chess skills prove vital in a duel against a Black Moon enemy.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-001",
+      "difficulty": "hard",
+      "prompt": "In the manga, which guardian first appears pretending to be the Moon Princess as a decoy?",
+      "answer": "Sailor Venus",
+      "aliases": [
+        "Venus"
+      ],
+      "distractors": [
+        "Sailor Mars",
+        "Sailor Jupiter",
+        "Sailor Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "She poses as the princess to draw the enemy away from the real one.",
+      "tags": [
+        "manga",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the name of the dark tenth planet that the villains of Sailor Moon R's main arc come from?",
+      "answer": "Nemesis",
+      "aliases": [
+        "Planet Nemesis"
+      ],
+      "distractors": [
+        "Kinmoku",
+        "Mau",
+        "Coronis"
+      ],
+      "fillIn": true,
+      "explanation": "The Black Moon Clan was exiled to Nemesis, a planet that gives off negative energy.",
+      "tags": [
+        "places",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-003",
+      "difficulty": "hard",
+      "prompt": "What is Wiseman's true identity, revealed late in the Black Moon arc?",
+      "answer": "Death Phantom",
+      "aliases": [
+        "The Death Phantom",
+        "Doom Phantom",
+        "The Doom Phantom"
+      ],
+      "distractors": [
+        "Pharaoh 90",
+        "Chaos",
+        "Germatoid"
+      ],
+      "fillIn": true,
+      "explanation": "Wiseman is a guise of the Death Phantom, called the Doom Phantom in the original English dub.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-004",
+      "difficulty": "hard",
+      "prompt": "Which Black Moon member commands the four Ayakashi Sisters?",
+      "answer": "Rubeus",
+      "aliases": [
+        "Crimson Rubeus",
+        "Rubeus the Crimson"
+      ],
+      "distractors": [
+        "Esmeraude",
+        "Saphir",
+        "Wiseman"
+      ],
+      "fillIn": true,
+      "explanation": "Crimson Rubeus leads the sisters in the Black Moon's first attacks on the past.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-005",
+      "difficulty": "hard",
+      "prompt": "Who is the younger brother of Prince Demande (Diamond)?",
+      "answer": "Saphir",
+      "aliases": [
+        "Sapphire",
+        "Blue Saphir",
+        "Safir",
+        "Prince Sapphire"
+      ],
+      "distractors": [
+        "Rubeus",
+        "Zoisite",
+        "Fiore"
+      ],
+      "fillIn": true,
+      "explanation": "Saphir, spelled Sapphire in the dub, begins to doubt Wiseman before his brother does.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-006",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, which Black Moon member is turned into a dragon by Wiseman's dark power?",
+      "answer": "Esmeraude",
+      "aliases": [
+        "Emerald",
+        "Esmeralda",
+        "Green Esmeraude"
+      ],
+      "distractors": [
+        "Rubeus",
+        "Saphir",
+        "Petz"
+      ],
+      "fillIn": false,
+      "explanation": "Esmeraude, the dub's Emerald, accepts Wiseman's power and becomes a mindless dragon.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-007",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, which of the Ayakashi Sisters is the first to be healed by Sailor Moon?",
+      "answer": "Koan",
+      "aliases": [
+        "Kooan",
+        "Cooan",
+        "Kouan",
+        "Catzi",
+        "Catzy"
+      ],
+      "distractors": [
+        "Berthier",
+        "Calaveras",
+        "Petz"
+      ],
+      "fillIn": false,
+      "explanation": "Koan, called Catzi in the dub, is purified after her duel with Sailor Mars.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-008",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, in what form does Tuxedo Mask's future self appear to the guardians?",
+      "answer": "A hologram",
+      "aliases": [
+        "Hologram",
+        "Holographic projection",
+        "Holographic image",
+        "A projection",
+        "Projection"
+      ],
+      "distractors": [
+        "A statue",
+        "A masked knight",
+        "A talking mirror"
+      ],
+      "fillIn": true,
+      "explanation": "King Endymion explains that he can appear to them only as a holographic image.",
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "sm-h-009",
+      "difficulty": "hard",
+      "prompt": "What affectionate nickname does Chibiusa use for Sailor Pluto?",
+      "answer": "Puu",
+      "aliases": [
+        "Pu",
+        "Puu-chan"
+      ],
+      "distractors": [
+        "Tsuna",
+        "Setsu",
+        "Mei-chan"
+      ],
+      "fillIn": true,
+      "explanation": "Lonely Sailor Pluto treasures being called Puu by her only regular visitor.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-010",
+      "difficulty": "hard",
+      "prompt": "By what formal nickname is Chibiusa known in her own time?",
+      "answer": "Small Lady",
+      "aliases": [
+        "Small Lady Serenity",
+        "Usagi Small Lady Serenity"
+      ],
+      "distractors": [
+        "Little Princess",
+        "Lady Luna",
+        "Moon Child"
+      ],
+      "fillIn": true,
+      "explanation": "Her full name is Usagi Small Lady Serenity.",
+      "tags": [
+        "future",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-h-011",
+      "difficulty": "hard",
+      "prompt": "Which weapon does Sailor Moon use to perform Moon Princess Halation in Sailor Moon R?",
+      "answer": "Cutie Moon Rod",
+      "aliases": [
+        "Cutey Moon Rod",
+        "Moon Scepter",
+        "Moon Sceptre"
+      ],
+      "distractors": [
+        "Moon Stick",
+        "Spiral Heart Moon Rod",
+        "Kaleidomoon Scope"
+      ],
+      "fillIn": false,
+      "explanation": "The Cutie Moon Rod is called the Moon Scepter in the English dub.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-h-012",
+      "difficulty": "hard",
+      "prompt": "Which compact does Usagi use to transform for most of Sailor Moon S?",
+      "answer": "Cosmic Heart Compact",
+      "aliases": [
+        "Cosmic Heart"
+      ],
+      "distractors": [
+        "Crisis Moon Compact",
+        "Crystal Star Compact",
+        "Prism Heart Compact"
+      ],
+      "fillIn": false,
+      "explanation": "With the Cosmic Heart Compact she calls out 'Moon Cosmic Power, Make Up!'.",
+      "tags": [
+        "items",
+        "transformations"
+      ]
+    },
+    {
+      "id": "sm-h-013",
+      "difficulty": "hard",
+      "prompt": "In SuperS, which attack does Super Sailor Moon perform with the Kaleidomoon Scope?",
+      "answer": "Moon Gorgeous Meditation",
+      "aliases": [],
+      "distractors": [
+        "Moon Spiral Heart Attack",
+        "Rainbow Moon Heart Ache",
+        "Moon Princess Halation"
+      ],
+      "fillIn": false,
+      "explanation": "Moon Gorgeous Meditation is her finishing move throughout the SuperS season.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-h-014",
+      "difficulty": "hard",
+      "prompt": "In the SuperS anime, what item does Chibiusa use to call her dream-world ally into battle?",
+      "answer": "Crystal Carillon",
+      "aliases": [
+        "Crystal Twinkle Bell",
+        "Twinkle Bell",
+        "Carillon"
+      ],
+      "distractors": [
+        "Stallion Reve",
+        "Luna-P",
+        "Kaleidomoon Scope"
+      ],
+      "fillIn": false,
+      "explanation": "She rings the bell-like Crystal Carillon and calls 'Twinkle Yell' to summon Pegasus.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-h-015",
+      "difficulty": "hard",
+      "prompt": "Which young priest appears in the form of a winged horse in SuperS?",
+      "answer": "Helios",
+      "aliases": [
+        "Priest Helios"
+      ],
+      "distractors": [
+        "Kunzite",
+        "Fiore",
+        "Perle"
+      ],
+      "fillIn": true,
+      "explanation": "With his body held captive, Helios's spirit escapes in the form of Pegasus.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-016",
+      "difficulty": "hard",
+      "prompt": "What is the name of the sacred land deep within the Earth that protects people's dreams in SuperS?",
+      "answer": "Elysion",
+      "aliases": [
+        "Elysium",
+        "Elysian"
+      ],
+      "distractors": [
+        "Nemesis",
+        "Kinmoku",
+        "Mare Serenitatis"
+      ],
+      "fillIn": true,
+      "explanation": "Elysion's priest guards the Golden Crystal there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-h-017",
+      "difficulty": "hard",
+      "prompt": "What do the Amazon Trio pull out of their victims and peer into?",
+      "answer": "Dream Mirrors",
+      "aliases": [
+        "Dream mirror",
+        "Mirrors of dreams",
+        "Mirror of dreams",
+        "Mirrors"
+      ],
+      "distractors": [
+        "Pure heart crystals",
+        "Star seeds",
+        "Rainbow crystals"
+      ],
+      "fillIn": true,
+      "explanation": "They look inside each Dream Mirror hoping to find Pegasus hiding there.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-018",
+      "difficulty": "hard",
+      "prompt": "Which staff-carrying crone gives the Amazon Trio their orders in SuperS?",
+      "answer": "Zirconia",
+      "aliases": [
+        "Ziconia"
+      ],
+      "distractors": [
+        "Kaolinite",
+        "Badiane",
+        "Metalia"
+      ],
+      "fillIn": true,
+      "explanation": "Zirconia runs the Dead Moon Circus on behalf of her queen.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-019",
+      "difficulty": "hard",
+      "prompt": "The four members of the Amazoness Quartet are named after what?",
+      "answer": "Asteroids",
+      "aliases": [
+        "Asteroid",
+        "The asteroids",
+        "Minor planets"
+      ],
+      "distractors": [
+        "Comets",
+        "Constellations",
+        "Gemstones"
+      ],
+      "fillIn": true,
+      "explanation": "CereCere, PallaPalla, JunJun and VesVes come from Ceres, Pallas, Juno and Vesta.",
+      "tags": [
+        "villains",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-h-020",
+      "difficulty": "hard",
+      "prompt": "Which of the Sailor Animamates is the first to attack in Sailor Stars?",
+      "answer": "Sailor Iron Mouse",
+      "aliases": [
+        "Iron Mouse"
+      ],
+      "distractors": [
+        "Sailor Lead Crow",
+        "Sailor Aluminum Siren",
+        "Sailor Tin Nyanko"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Iron Mouse is followed by Aluminum Siren, Lead Crow and Tin Nyanko.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-021",
+      "difficulty": "hard",
+      "prompt": "In Sailor Stars, which pieces of golden jewellery keep Shadow Galactica's soldiers alive?",
+      "answer": "Bracelets",
+      "aliases": [
+        "Bracelet",
+        "Golden bracelets",
+        "Gold bracelets",
+        "Bangles",
+        "Golden bangles"
+      ],
+      "distractors": [
+        "Earrings",
+        "Tiaras",
+        "Rings"
+      ],
+      "fillIn": true,
+      "explanation": "Galaxia's bracelets sustain servants who have given up their own Star Seeds.",
+      "tags": [
+        "villains",
+        "items"
+      ]
+    },
+    {
+      "id": "sm-h-022",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, the mysterious toddler of Sailor Stars is the 'Light of Hope' sent away by which guardian?",
+      "answer": "Sailor Galaxia",
+      "aliases": [
+        "Galaxia"
+      ],
+      "distractors": [
+        "Princess Kakyuu",
+        "Queen Serenity",
+        "Sailor Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "Galaxia cast off her own Star Seed, the Light of Hope, before Chaos consumed her.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "sm-h-023",
+      "difficulty": "hard",
+      "prompt": "In the manga, the mysterious toddler of the Stars arc is the disguised form of which guardian from the far future?",
+      "answer": "Sailor Cosmos",
+      "aliases": [
+        "Cosmos"
+      ],
+      "distractors": [
+        "Sailor Galaxia",
+        "Sailor Kakyuu",
+        "Sailor Chaos"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Cosmos fled back in time from a hopeless battle in the distant future.",
+      "tags": [
+        "manga"
+      ]
+    },
+    {
+      "id": "sm-h-024",
+      "difficulty": "hard",
+      "prompt": "Which princess are the Sailor Starlights searching for on Earth?",
+      "answer": "Princess Kakyuu",
+      "aliases": [
+        "Kakyuu",
+        "Kakyu",
+        "Princess Kakyu",
+        "Fireball Princess",
+        "Princess Fireball",
+        "Sailor Kakyuu"
+      ],
+      "distractors": [
+        "Princess Serenity",
+        "Princess Snow Kaguya",
+        "Princess Lady Serenity"
+      ],
+      "fillIn": false,
+      "explanation": "Princess Kakyuu fled to Earth after Galaxia attacked her home world.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-025",
+      "difficulty": "hard",
+      "prompt": "What is the Sailor Starlights' home planet?",
+      "answer": "Kinmoku",
+      "aliases": [
+        "Kinmokusei",
+        "Kinmoku-sei",
+        "Planet Kinmoku",
+        "Kinmoku Star"
+      ],
+      "distractors": [
+        "Nemesis",
+        "Mau",
+        "Coronis"
+      ],
+      "fillIn": true,
+      "explanation": "Kinmoku is named after the fragrant osmanthus, or sweet olive, flower.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-h-026",
+      "difficulty": "hard",
+      "prompt": "In the first episode, what does Usagi peel off the forehead of the cat she rescues?",
+      "answer": "A bandage",
+      "aliases": [
+        "Bandage",
+        "Bandages",
+        "Band-aid",
+        "Band-aids",
+        "A band-aid",
+        "Plaster",
+        "A plaster",
+        "Plasters",
+        "Sticking plaster",
+        "Adhesive bandage"
+      ],
+      "distractors": [
+        "A sticker",
+        "A leaf",
+        "A price tag"
+      ],
+      "fillIn": true,
+      "explanation": "The bandage was hiding the crescent moon mark on Luna's forehead.",
+      "tags": [
+        "story",
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-h-027",
+      "difficulty": "hard",
+      "prompt": "At the start of Sailor Stars, which country does Usagi's boyfriend leave Japan to study in?",
+      "answer": "United States",
+      "aliases": [
+        "USA",
+        "US",
+        "America",
+        "The United States",
+        "United States of America",
+        "The USA"
+      ],
+      "distractors": [
+        "England",
+        "Germany",
+        "France"
+      ],
+      "fillIn": true,
+      "explanation": "He never arrives in America, because Galaxia strikes him down and takes his Star Seed.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "sm-h-028",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, in which country did Sailor Venus fight crime before returning to Japan to join the team?",
+      "answer": "England",
+      "aliases": [
+        "UK",
+        "United Kingdom",
+        "Britain",
+        "Great Britain",
+        "London"
+      ],
+      "distractors": [
+        "France",
+        "Germany",
+        "Italy"
+      ],
+      "fillIn": true,
+      "explanation": "A flashback episode shows her working with the police in London.",
+      "tags": [
+        "anime",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-h-029",
+      "difficulty": "hard",
+      "prompt": "What is the name of the academy attended by Sailor Uranus and Sailor Neptune's civilian selves in Sailor Moon S?",
+      "answer": "Mugen Academy",
+      "aliases": [
+        "Mugen Gakuen",
+        "Mugen School",
+        "Mugen",
+        "Infinity Academy",
+        "Infinity School"
+      ],
+      "distractors": [
+        "Crystal Seminar",
+        "T.A. Girls' Academy",
+        "Juuban High School"
+      ],
+      "fillIn": true,
+      "explanation": "Mugen ('Infinity') Academy is secretly the base of the Death Busters.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-h-030",
+      "difficulty": "hard",
+      "prompt": "Which being from another star system is the true master of the Death Busters?",
+      "answer": "Pharaoh 90",
+      "aliases": [
+        "Master Pharaoh 90",
+        "Pharaoh Ninety",
+        "Pharaoh90"
+      ],
+      "distractors": [
+        "Germatoid",
+        "Death Phantom",
+        "Metalia"
+      ],
+      "fillIn": true,
+      "explanation": "The Death Busters work to open the way for Pharaoh 90 to descend on Earth.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-031",
+      "difficulty": "hard",
+      "prompt": "In Sailor Moon S, which evil being is known as the Messiah of Silence?",
+      "answer": "Mistress 9",
+      "aliases": [
+        "Mistress Nine",
+        "Mistress9"
+      ],
+      "distractors": [
+        "Kaolinite",
+        "Eudial",
+        "Nehelenia"
+      ],
+      "fillIn": true,
+      "explanation": "Mistress 9 lies dormant inside Hotaru until she awakens late in the season.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-032",
+      "difficulty": "hard",
+      "prompt": "Who is Professor Tomoe's red-haired assistant, the first Death Busters commander to fight the guardians?",
+      "answer": "Kaolinite",
+      "aliases": [
+        "Kaorinite",
+        "Kaori Night",
+        "Kaori"
+      ],
+      "distractors": [
+        "Eudial",
+        "Mimete",
+        "Cyprine"
+      ],
+      "fillIn": false,
+      "explanation": "Kaolinite, the original dub's Kaorinite, sends out the first Daimons of the season.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-033",
+      "difficulty": "hard",
+      "prompt": "Which member of the Witches 5 is the first to take charge of the Death Busters' attacks?",
+      "answer": "Eudial",
+      "aliases": [
+        "Eugeal",
+        "Yuujiaru"
+      ],
+      "distractors": [
+        "Mimete",
+        "Tellu",
+        "Viluy"
+      ],
+      "fillIn": false,
+      "explanation": "In the anime, Eudial races to the scene of each attack in her station wagon.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-034",
+      "difficulty": "hard",
+      "prompt": "Which talisman is wielded by Sailor Neptune?",
+      "answer": "Deep Aqua Mirror",
+      "aliases": [
+        "Aqua Mirror",
+        "The Deep Aqua Mirror",
+        "Mirror"
+      ],
+      "distractors": [
+        "Space Sword",
+        "Garnet Orb",
+        "Silence Glaive"
+      ],
+      "fillIn": false,
+      "explanation": "The Deep Aqua Mirror reveals the truth and powers her Submarine Reflection attack.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "sm-h-035",
+      "difficulty": "hard",
+      "prompt": "Which Sailor Guardian's talisman is the Space Sword?",
+      "answer": "Sailor Uranus",
+      "aliases": [
+        "Uranus"
+      ],
+      "distractors": [
+        "Sailor Neptune",
+        "Sailor Pluto",
+        "Sailor Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Uranus uses it for her Space Sword Blaster attack.",
+      "tags": [
+        "items",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-h-036",
+      "difficulty": "hard",
+      "prompt": "Which attack does Sailor Pluto whisper rather than shout?",
+      "answer": "Dead Scream",
+      "aliases": [],
+      "distractors": [
+        "Deep Submerge",
+        "World Shaking",
+        "Death Reborn Revolution"
+      ],
+      "fillIn": true,
+      "explanation": "Despite its name, Dead Scream is spoken in a quiet murmur in the Japanese version.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-h-037",
+      "difficulty": "hard",
+      "prompt": "Besides music, in which art is Michiru Kaiou an acclaimed talent?",
+      "answer": "Painting",
+      "aliases": [
+        "Painter",
+        "Paintings",
+        "Art",
+        "Fine art"
+      ],
+      "distractors": [
+        "Ballet",
+        "Sculpture",
+        "Poetry"
+      ],
+      "fillIn": true,
+      "explanation": "Michiru exhibits her paintings as well as performing as a violinist.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-038",
+      "difficulty": "hard",
+      "prompt": "In the original English dub of Sailor Moon S, how are Amara (Haruka) and Michelle (Michiru) said to be related?",
+      "answer": "Cousins",
+      "aliases": [
+        "Cousin",
+        "They are cousins"
+      ],
+      "distractors": [
+        "Sisters",
+        "Stepsisters",
+        "Aunt and niece"
+      ],
+      "fillIn": true,
+      "explanation": "The dub called the couple cousins, a change that became notorious among fans.",
+      "tags": [
+        "dub"
+      ]
+    },
+    {
+      "id": "sm-h-039",
+      "difficulty": "hard",
+      "prompt": "In the 1990s English dub, what is the Dark Kingdom general Kunzite renamed?",
+      "answer": "Malachite",
+      "aliases": [],
+      "distractors": [
+        "Obsidian",
+        "Hematite",
+        "Onyx"
+      ],
+      "fillIn": true,
+      "explanation": "The dub also changed Zoisite to Zoycite and Jadeite to Jedite.",
+      "tags": [
+        "dub",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-h-040",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, how does the Dark Kingdom's queen punish the general Jadeite for his repeated failures?",
+      "answer": "Sealed in eternal sleep in crystal",
+      "aliases": [],
+      "distractors": [
+        "Banished to the far side of the Moon",
+        "Transformed into a mindless youma",
+        "Stripped of his memories and rank"
+      ],
+      "fillIn": false,
+      "explanation": "Beryl sentences him to Eternal Sleep, freezing him inside a block of crystal.",
+      "tags": [
+        "villains",
+        "anime"
+      ]
+    },
+    {
+      "id": "sm-h-041",
+      "difficulty": "hard",
+      "prompt": "In the first-season finale of the 1990s anime, which monster team kills the Inner Guardians one by one?",
+      "answer": "DD Girls",
+      "aliases": [
+        "The DD Girls",
+        "D.D. Girls",
+        "DD Girl",
+        "Doom and Gloom Girls",
+        "The Doom and Gloom Girls"
+      ],
+      "distractors": [
+        "Witches 5",
+        "Ayakashi Sisters",
+        "Amazoness Quartet"
+      ],
+      "fillIn": true,
+      "explanation": "The five DD Girls, the dub's Doom and Gloom Girls, ambush the team at the North Pole.",
+      "tags": [
+        "villains",
+        "anime"
+      ]
+    },
+    {
+      "id": "sm-h-042",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, what do the aliens Ail and An gather human energy to feed?",
+      "answer": "The Makai Tree",
+      "aliases": [
+        "Makai Tree",
+        "Makaiju",
+        "Makaijuu",
+        "Doom Tree",
+        "The Doom Tree",
+        "Hell Tree"
+      ],
+      "distractors": [
+        "The Kisenian Blossom",
+        "The Malefic Black Crystal",
+        "The Galaxy Cauldron"
+      ],
+      "fillIn": false,
+      "explanation": "The Makai Tree, called the Doom Tree in the dub, keeps the two aliens alive.",
+      "tags": [
+        "villains",
+        "anime"
+      ]
+    },
+    {
+      "id": "sm-h-043",
+      "difficulty": "hard",
+      "prompt": "In the Sailor Moon R movie, which alien returns to Earth to bring flowers to his childhood friend?",
+      "answer": "Fiore",
+      "aliases": [],
+      "distractors": [
+        "Ail",
+        "Saphir",
+        "Perle"
+      ],
+      "fillIn": true,
+      "explanation": "As a lonely child, Fiore was given a rose by the young Mamoru and vowed to repay him.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "sm-h-044",
+      "difficulty": "hard",
+      "prompt": "In the 1990s anime, which boy with visions of the future carries a Rainbow Crystal and has a crush on Ami?",
+      "answer": "Ryo Urawa",
+      "aliases": [
+        "Urawa",
+        "Ryo",
+        "Ryou Urawa",
+        "Urawa Ryo",
+        "Greg"
+      ],
+      "distractors": [
+        "Gurio Umino",
+        "Yuichiro Kumada",
+        "Kakeru Ozora"
+      ],
+      "fillIn": false,
+      "explanation": "Ryo Urawa, known as Greg in the dub, even outscores Ami on a school exam.",
+      "tags": [
+        "characters",
+        "anime"
+      ]
+    },
+    {
+      "id": "sm-h-045",
+      "difficulty": "hard",
+      "prompt": "Who is Usagi's homeroom teacher at the start of the series?",
+      "answer": "Haruna Sakurada",
+      "aliases": [
+        "Haruna",
+        "Miss Haruna",
+        "Ms. Haruna",
+        "Ms Haruna",
+        "Haruna-sensei",
+        "Sakurada Haruna",
+        "Patricia Haruna"
+      ],
+      "distractors": [
+        "Reika Nishimura",
+        "Unazuki Furuhata",
+        "Natsumi Ginga"
+      ],
+      "fillIn": true,
+      "explanation": "Miss Haruna regularly sends Usagi out into the corridor for being late.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-046",
+      "difficulty": "hard",
+      "prompt": "What is Usagi's birthday?",
+      "answer": "June 30",
+      "aliases": [
+        "30 June",
+        "June 30th",
+        "30th June",
+        "30th of June",
+        "June thirtieth",
+        "6/30"
+      ],
+      "distractors": [
+        "March 6",
+        "September 10",
+        "December 5"
+      ],
+      "fillIn": true,
+      "explanation": "Usagi shares her June 30 birthday with Chibiusa.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-047",
+      "difficulty": "hard",
+      "prompt": "How did the parents of Sailor Jupiter's civilian self die?",
+      "answer": "A plane crash",
+      "aliases": [
+        "Plane crash",
+        "Airplane crash",
+        "An airplane crash",
+        "Aeroplane crash",
+        "Air crash",
+        "Plane accident",
+        "Airplane accident"
+      ],
+      "distractors": [
+        "A car accident",
+        "A house fire",
+        "A shipwreck"
+      ],
+      "fillIn": true,
+      "explanation": "Orphaned by the crash, Makoto lives alone and has feared aeroplanes ever since.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-048",
+      "difficulty": "hard",
+      "prompt": "In the manga, what is the profession of Rei's father?",
+      "answer": "Politician",
+      "aliases": [
+        "A politician",
+        "Politics",
+        "Statesman",
+        "Diet member",
+        "Member of parliament"
+      ],
+      "distractors": [
+        "Shinto priest",
+        "Surgeon",
+        "Film director"
+      ],
+      "fillIn": true,
+      "explanation": "Rei resents her politician father for putting his career before his family.",
+      "tags": [
+        "manga",
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-h-049",
+      "difficulty": "hard",
+      "prompt": "In the manga, which forbidden act does Sailor Pluto commit to save her friends, at the cost of her life?",
+      "answer": "Stopping time",
+      "aliases": [
+        "Stops time",
+        "Stop time",
+        "She stops time",
+        "Freezing time",
+        "Time stop"
+      ],
+      "distractors": [
+        "Reading the future",
+        "Reviving the dead",
+        "Erasing memories"
+      ],
+      "fillIn": false,
+      "explanation": "Stopping time is the gravest taboo placed on the guardian of the Door of Space and Time.",
+      "tags": [
+        "manga",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-h-050",
+      "difficulty": "hard",
+      "prompt": "Where on Earth is the entrance to the Dark Kingdom's base located?",
+      "answer": "The North Pole",
+      "aliases": [
+        "North Pole",
+        "Arctic",
+        "The Arctic",
+        "Arctic Circle",
+        "D-Point",
+        "D Point",
+        "Point D"
+      ],
+      "distractors": [
+        "Mount Fuji",
+        "The Sahara Desert",
+        "Tokyo Bay"
+      ],
+      "fillIn": true,
+      "explanation": "The guardians travel to D-Point in the Arctic for the final battle of the first arc.",
+      "tags": [
+        "places",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-001",
+      "difficulty": "expert",
+      "prompt": "In the manga, what is the name of the home planet of the Moon Kingdom's talking cats?",
+      "answer": "Mau",
+      "aliases": [
+        "Planet Mau"
+      ],
+      "distractors": [
+        "Coronis",
+        "Kinmoku",
+        "Mermaid"
+      ],
+      "fillIn": true,
+      "explanation": "The Stars arc reveals that Luna and Artemis came from the planet Mau.",
+      "tags": [
+        "manga",
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-x-002",
+      "difficulty": "expert",
+      "prompt": "In the manga, on which lunar 'sea' did the Moon Kingdom's castle stand?",
+      "answer": "Mare Serenitatis",
+      "aliases": [
+        "Sea of Serenity",
+        "Serenitatis"
+      ],
+      "distractors": [
+        "Mare Tranquillitatis",
+        "Mare Imbrium",
+        "Mare Crisium"
+      ],
+      "fillIn": false,
+      "explanation": "Moon Castle stood in Mare Serenitatis, the Sea of Serenity.",
+      "tags": [
+        "manga",
+        "moon-kingdom"
+      ]
+    },
+    {
+      "id": "sm-x-003",
+      "difficulty": "expert",
+      "prompt": "In the manga, at what age does Usagi take the throne as queen of the future Earth?",
+      "answer": "22",
+      "aliases": [
+        "Twenty-two",
+        "Twenty two"
+      ],
+      "distractors": [
+        "18",
+        "20",
+        "30"
+      ],
+      "fillIn": true,
+      "explanation": "The manga states that she became Neo-Queen Serenity at the age of 22.",
+      "tags": [
+        "manga",
+        "future"
+      ]
+    },
+    {
+      "id": "sm-x-004",
+      "difficulty": "expert",
+      "prompt": "In the manga, what is the name of the place at the galaxy's centre where every star and guardian's crystal is born?",
+      "answer": "Galaxy Cauldron",
+      "aliases": [
+        "The Galaxy Cauldron",
+        "Galactic Cauldron",
+        "Cauldron"
+      ],
+      "distractors": [
+        "Stellar Forge",
+        "Galaxy Cradle",
+        "Sea of Stars"
+      ],
+      "fillIn": true,
+      "explanation": "Every star and Star Seed is born in, and finally returns to, the Galaxy Cauldron.",
+      "tags": [
+        "manga",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-005",
+      "difficulty": "expert",
+      "prompt": "In the manga, at which location in the heart of the galaxy does Shadow Galactica have its palace?",
+      "answer": "Sagittarius Zero Star",
+      "aliases": [
+        "Zero Star Sagittarius",
+        "Sagittarius Zero",
+        "Zero Star"
+      ],
+      "distractors": [
+        "Orion Alpha Star",
+        "Andromeda First Star",
+        "Scorpius Omega Star"
+      ],
+      "fillIn": false,
+      "explanation": "Galactica Palace stands at Sagittarius Zero Star, the centre of the Milky Way.",
+      "tags": [
+        "manga",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-006",
+      "difficulty": "expert",
+      "prompt": "In the manga, which Shadow Galactica guardian watches over the River of Oblivion?",
+      "answer": "Sailor Lethe",
+      "aliases": [
+        "Lethe"
+      ],
+      "distractors": [
+        "Sailor Mnemosyne",
+        "Sailor Phi",
+        "Sailor Chi"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Lethe guards the River of Oblivion and her partner Mnemosyne the River of Memory.",
+      "tags": [
+        "manga",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-007",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, which alien entity possesses Professor Tomoe?",
+      "answer": "Germatoid",
+      "aliases": [
+        "Jermatoid"
+      ],
+      "distractors": [
+        "Pharaoh 90",
+        "Death Phantom",
+        "Mistress 9"
+      ],
+      "fillIn": false,
+      "explanation": "Germatoid took over the professor's body after a laboratory accident.",
+      "tags": [
+        "anime",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-008",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, which member of the Witches 5 attacks with a swarm of nanomachines?",
+      "answer": "Viluy",
+      "aliases": [
+        "Villuy",
+        "Byruit",
+        "Biruit"
+      ],
+      "distractors": [
+        "Tellu",
+        "Mimete",
+        "Cyprine"
+      ],
+      "fillIn": false,
+      "explanation": "Viluy's Mosaic Buster unleashes nanomachines, which finally turn on her.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-009",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, which Witches 5 member sabotages a rival's car to take over her job?",
+      "answer": "Mimete",
+      "aliases": [
+        "Mimet",
+        "Mimette"
+      ],
+      "distractors": [
+        "Tellu",
+        "Viluy",
+        "Cyprine"
+      ],
+      "fillIn": true,
+      "explanation": "Mimete tampers with the brakes of Eudial's car, sending her off a cliff.",
+      "tags": [
+        "anime",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-010",
+      "difficulty": "expert",
+      "prompt": "In the manga, what is the name of Sailor Venus's castle orbiting her home planet?",
+      "answer": "Magellan Castle",
+      "aliases": [
+        "Magellan"
+      ],
+      "distractors": [
+        "Mariner Castle",
+        "Io Castle",
+        "Titan Castle"
+      ],
+      "fillIn": true,
+      "explanation": "Each guardian princess has her own castle; Sailor Mercury's, for instance, is Mariner Castle.",
+      "tags": [
+        "manga",
+        "moon-kingdom"
+      ]
+    },
+    {
+      "id": "sm-x-011",
+      "difficulty": "expert",
+      "prompt": "From which star system do the Death Busters' alien masters come?",
+      "answer": "Tau star system",
+      "aliases": [
+        "Tau",
+        "Tau system",
+        "Tau Ceti",
+        "Tau Ceti star system",
+        "Tau Nebula"
+      ],
+      "distractors": [
+        "Vega star system",
+        "Sirius star system",
+        "Altair star system"
+      ],
+      "fillIn": true,
+      "explanation": "Pharaoh 90 and his followers came to Earth from the Tau star system.",
+      "tags": [
+        "villains",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-012",
+      "difficulty": "expert",
+      "prompt": "What human alias does the Dark Kingdom general Nephrite use as a wealthy businessman?",
+      "answer": "Masato Sanjouin",
+      "aliases": [
+        "Masato Sanjoin",
+        "Masato Sanjōin",
+        "Sanjouin Masato",
+        "Sanjouin",
+        "Maxfield Stanton"
+      ],
+      "distractors": [
+        "Seijuro Ginga",
+        "Kakeru Ozora",
+        "Yuichiro Kumada"
+      ],
+      "fillIn": false,
+      "explanation": "Masato Sanjouin became Maxfield Stanton in the English dub.",
+      "tags": [
+        "villains",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-x-013",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, what is the name of the tubby cat, a Rainbow Crystal carrier, who falls for Sailor Moon's cat adviser?",
+      "answer": "Rhett Butler",
+      "aliases": [
+        "Rhett",
+        "Red Butler",
+        "Hercules"
+      ],
+      "distractors": [
+        "Ashley Wilkes",
+        "Jay Gatsby",
+        "Mr. Darcy"
+      ],
+      "fillIn": true,
+      "explanation": "Rhett Butler, renamed Hercules in the dub, bravely defends Luna from alley cats.",
+      "tags": [
+        "anime",
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-x-014",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, what name does the alien Ail use while posing as a transfer student at Usagi's school?",
+      "answer": "Seijuro Ginga",
+      "aliases": [
+        "Seijuurou Ginga",
+        "Seijurou Ginga",
+        "Seijūrō Ginga",
+        "Ginga Seijuro",
+        "Seijuro",
+        "Alan Granger"
+      ],
+      "distractors": [
+        "Masato Sanjouin",
+        "Kakeru Ozora",
+        "Ryo Urawa"
+      ],
+      "fillIn": false,
+      "explanation": "Ail and An enrol as the siblings Seijuro and Natsumi Ginga.",
+      "tags": [
+        "anime",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-x-015",
+      "difficulty": "expert",
+      "prompt": "What is the name of the jewellery shop run by the mother of Usagi's best friend?",
+      "answer": "OSA-P",
+      "aliases": [
+        "Osa P",
+        "OSAP",
+        "Jewelry OSA-P",
+        "OSA-P Jewelry"
+      ],
+      "distractors": [
+        "Otafukuya",
+        "Clock Look",
+        "Bob-Floy"
+      ],
+      "fillIn": true,
+      "explanation": "The very first monster attack of the series takes place at OSA-P.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-016",
+      "difficulty": "expert",
+      "prompt": "What is the name of the very first monster Sailor Moon defeats, disguised as a jewellery shop owner?",
+      "answer": "Morga",
+      "aliases": [],
+      "distractors": [
+        "Balm",
+        "Thetis",
+        "Kyurene"
+      ],
+      "fillIn": true,
+      "explanation": "Morga drains energy from customers through cut-price jewellery.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the name of the cafe where Unazuki Furuhata works as a waitress?",
+      "answer": "Fruits Parlor Crown",
+      "aliases": [
+        "Fruit Parlor Crown",
+        "Fruits Parlour Crown",
+        "Fruit Parlour Crown",
+        "Crown Fruit Parlor",
+        "Crown Fruits Parlor",
+        "Parlor Crown",
+        "Crown Parlor"
+      ],
+      "distractors": [
+        "Cafe Elysion",
+        "Juuban Sweets Parlor",
+        "Parlor Hikawa"
+      ],
+      "fillIn": false,
+      "explanation": "Fruits Parlor Crown shares its name with the arcade where her brother works.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-018",
+      "difficulty": "expert",
+      "prompt": "What is the name of the private girls' school that Rei attends, apart from her friends?",
+      "answer": "T*A Girls' Academy",
+      "aliases": [
+        "TA Girls' Academy",
+        "T.A. Girls' Academy",
+        "T*A Academy",
+        "TA Academy",
+        "T.A. Academy",
+        "T*A Private Girls' School",
+        "TA Private Girls' School",
+        "T.A. Private Girls' School",
+        "TA"
+      ],
+      "distractors": [
+        "Mugen Academy",
+        "Sacred Heart Girls' School",
+        "Juuban Girls' Academy"
+      ],
+      "fillIn": false,
+      "explanation": "Rei's different uniform marks her out as a student of the private T*A Girls' Academy.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-019",
+      "difficulty": "expert",
+      "prompt": "What is the name of the elite cram school where Ami is targeted by the Dark Kingdom early in the story?",
+      "answer": "Crystal Seminar",
+      "aliases": [
+        "Crystal Seminar cram school",
+        "Crystal Cram School"
+      ],
+      "distractors": [
+        "Infinity Prep",
+        "Galaxy Seminar",
+        "Silver Academy"
+      ],
+      "fillIn": true,
+      "explanation": "The Crystal Seminar's computer lessons were secretly draining its students.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-020",
+      "difficulty": "expert",
+      "prompt": "In the manga, Sailor Pluto is said to be the daughter of which god of time?",
+      "answer": "Chronos",
+      "aliases": [
+        "Kronos",
+        "Cronus",
+        "Cronos",
+        "Khronos"
+      ],
+      "distractors": [
+        "Hades",
+        "Janus",
+        "Aion"
+      ],
+      "fillIn": true,
+      "explanation": "She calls on her father Chronos when using her powers over time.",
+      "tags": [
+        "manga",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-x-021",
+      "difficulty": "expert",
+      "prompt": "In the manga, how many taboos is Sailor Pluto forbidden to break?",
+      "answer": "Three",
+      "aliases": [
+        "3"
+      ],
+      "distractors": [
+        "Two",
+        "Five",
+        "Seven"
+      ],
+      "fillIn": true,
+      "explanation": "She must not leave her post at the Door, let anyone travel through time, or stop time.",
+      "tags": [
+        "manga",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-x-022",
+      "difficulty": "expert",
+      "prompt": "In the Sailor Moon S movie, which young astronomer does Sailor Moon's cat adviser fall in love with?",
+      "answer": "Kakeru Ozora",
+      "aliases": [
+        "Kakeru",
+        "Ozora Kakeru",
+        "Kakeru Oozora",
+        "Kakeru Ohzora",
+        "Kakeru Ōzora"
+      ],
+      "distractors": [
+        "Ryo Urawa",
+        "Seijuro Ginga",
+        "Souichi Tomoe"
+      ],
+      "fillIn": false,
+      "explanation": "Luna is granted one night in human form to say goodbye to Kakeru.",
+      "tags": [
+        "movies",
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-x-023",
+      "difficulty": "expert",
+      "prompt": "Who is the villain of the SuperS movie, who kidnaps children to power her Black Dream Hole?",
+      "answer": "Queen Badiane",
+      "aliases": [
+        "Badiane",
+        "Badiyanu",
+        "Queen Badiyanu",
+        "Vadiane",
+        "Queen Vadiane"
+      ],
+      "distractors": [
+        "Queen Nehelenia",
+        "Princess Snow Kaguya",
+        "Queen Metalia"
+      ],
+      "fillIn": false,
+      "explanation": "Queen Badiane's fairies use enchanted flutes to lure children away to her castle.",
+      "tags": [
+        "movies",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-024",
+      "difficulty": "expert",
+      "prompt": "In the Sailor Moon R movie, what is the name of the parasitic alien flower that threatens Earth?",
+      "answer": "Kisenian Blossom",
+      "aliases": [
+        "Kisenian",
+        "Kisenian Flower",
+        "Xenian Flower",
+        "Xenian Blossom",
+        "Xenian"
+      ],
+      "distractors": [
+        "Tellun Flower",
+        "Makai Blossom",
+        "Black Moon Rose"
+      ],
+      "fillIn": false,
+      "explanation": "The Kisenian Blossom, the dub's Xenian Flower, controls Fiore's mind.",
+      "tags": [
+        "movies",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-025",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, inside what kind of object does the Starlights' princess hide while on Earth?",
+      "answer": "An incense burner",
+      "aliases": [
+        "Incense burner",
+        "Censer",
+        "A censer",
+        "Incense pot",
+        "Incense holder",
+        "Thurible"
+      ],
+      "distractors": [
+        "A music box",
+        "A hand mirror",
+        "A teapot"
+      ],
+      "fillIn": true,
+      "explanation": "ChibiChibi carries the incense burner around long before anyone learns who is inside.",
+      "tags": [
+        "anime",
+        "items"
+      ]
+    },
+    {
+      "id": "sm-x-026",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, which song by the Starlights' idol group is known in English as 'Search for Your Love'?",
+      "answer": "Nagareboshi He",
+      "aliases": [
+        "Nagareboshi e",
+        "To the Shooting Star"
+      ],
+      "distractors": [
+        "Todokanu Omoi",
+        "Moonlight Densetsu",
+        "Sailor Star Song"
+      ],
+      "fillIn": false,
+      "explanation": "The Three Lights sing 'Nagareboshi He' as a message to their missing princess.",
+      "tags": [
+        "anime",
+        "music"
+      ]
+    },
+    {
+      "id": "sm-x-027",
+      "difficulty": "expert",
+      "prompt": "Star Gentle Uterus is the attack of which Sailor Starlight?",
+      "answer": "Sailor Star Maker",
+      "aliases": [
+        "Star Maker",
+        "Maker"
+      ],
+      "distractors": [
+        "Sailor Star Fighter",
+        "Sailor Star Healer",
+        "Sailor Kakyuu"
+      ],
+      "fillIn": true,
+      "explanation": "Fighter uses Star Serious Laser and Healer uses Star Sensitive Inferno.",
+      "tags": [
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-x-028",
+      "difficulty": "expert",
+      "prompt": "What are the coloured orbs that give the Amazoness Quartet their powers called?",
+      "answer": "Amazon Stones",
+      "aliases": [
+        "Amazon Stone",
+        "Amazon Orbs",
+        "Amazon Balls"
+      ],
+      "distractors": [
+        "Rainbow Crystals",
+        "Garnet Orbs",
+        "Dream Spheres"
+      ],
+      "fillIn": true,
+      "explanation": "Each girl's Amazon Stone matches her colour and keeps her from growing up.",
+      "tags": [
+        "villains",
+        "items"
+      ]
+    },
+    {
+      "id": "sm-x-029",
+      "difficulty": "expert",
+      "prompt": "In the SuperS anime, what is the name of the chalice-like item Chibiusa uses to talk with her dream visitor?",
+      "answer": "Stallion Reve",
+      "aliases": [
+        "Stallion Rêve",
+        "Stallion Rave"
+      ],
+      "distractors": [
+        "Crystal Carillon",
+        "Kaleidomoon Scope",
+        "Luna-P"
+      ],
+      "fillIn": false,
+      "explanation": "Chibiusa keeps the Stallion Reve in her bedroom and confides in Pegasus through it.",
+      "tags": [
+        "anime",
+        "items"
+      ]
+    },
+    {
+      "id": "sm-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the given name of Professor Tomoe, the scientist behind the Death Busters?",
+      "answer": "Souichi",
+      "aliases": [
+        "Soichi",
+        "Sōichi",
+        "Souichi Tomoe",
+        "Soichi Tomoe"
+      ],
+      "distractors": [
+        "Kenji",
+        "Kakeru",
+        "Masato"
+      ],
+      "fillIn": true,
+      "explanation": "Professor Souichi Tomoe is Hotaru's father and the head of Mugen Academy.",
+      "tags": [
+        "characters",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the birthday of Tuxedo Mask's civilian self?",
+      "answer": "August 3",
+      "aliases": [
+        "3 August",
+        "August 3rd",
+        "3rd August",
+        "3rd of August",
+        "August third",
+        "Aug 3",
+        "8/3"
+      ],
+      "distractors": [
+        "June 30",
+        "October 22",
+        "January 27"
+      ],
+      "fillIn": true,
+      "explanation": "His birthday, August 3, makes him a Leo.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-x-032",
+      "difficulty": "expert",
+      "prompt": "Which word completes the name of Tuxedo Mask's manga attack: 'Tuxedo La ___ Bomber'?",
+      "answer": "Smoking",
+      "aliases": [],
+      "distractors": [
+        "Rose",
+        "Cape",
+        "Lune"
+      ],
+      "fillIn": true,
+      "explanation": "'Smoking' is a French word for a tuxedo, so the name is a pun.",
+      "tags": [
+        "manga",
+        "attacks"
+      ]
+    },
+    {
+      "id": "sm-x-033",
+      "difficulty": "expert",
+      "prompt": "In the manga, in what form do the spirits of the Four Heavenly Kings stay by their old master's side?",
+      "answer": "Four gemstones",
+      "aliases": [
+        "Gemstones",
+        "Stones",
+        "Four stones",
+        "Gems",
+        "Jewels",
+        "Crystals",
+        "Minerals",
+        "Their namesake stones"
+      ],
+      "distractors": [
+        "Four white roses",
+        "Four playing cards",
+        "Four short swords"
+      ],
+      "fillIn": false,
+      "explanation": "Mamoru keeps the four stones, and the generals' spirits appear from them to advise him.",
+      "tags": [
+        "manga",
+        "characters"
+      ]
+    },
+    {
+      "id": "sm-x-034",
+      "difficulty": "expert",
+      "prompt": "In the manga, roughly how old is Chibiusa when she first arrives, despite looking like a small child?",
+      "answer": "About 900 years old",
+      "aliases": [],
+      "distractors": [
+        "About 30 years old",
+        "About 90 years old",
+        "About 300 years old"
+      ],
+      "fillIn": false,
+      "explanation": "She is over 900 years old, having stopped growing while still a little girl.",
+      "tags": [
+        "manga",
+        "future"
+      ]
+    },
+    {
+      "id": "sm-x-035",
+      "difficulty": "expert",
+      "prompt": "In Codename: Sailor V, what is the name of the enemy organisation the heroine battles?",
+      "answer": "Dark Agency",
+      "aliases": [
+        "The Dark Agency"
+      ],
+      "distractors": [
+        "Black Moon Clan",
+        "Shadow Galactica",
+        "Death Busters"
+      ],
+      "fillIn": true,
+      "explanation": "The Dark Agency uses talent agencies and idols to drain energy from fans.",
+      "tags": [
+        "spin-offs",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-036",
+      "difficulty": "expert",
+      "prompt": "In Codename: Sailor V, which masked idol hero turns out to be the enemy leader Danburite?",
+      "answer": "Kaitou Ace",
+      "aliases": [
+        "Kaito Ace",
+        "Kaitō Ace",
+        "Phantom Ace",
+        "Phantom Thief Ace",
+        "Ace",
+        "Ace Saijo",
+        "Ace Kaitou",
+        "Ace Saijyo",
+        "Saijyo Ace"
+      ],
+      "distractors": [
+        "Moonlight Knight",
+        "Tuxedo Mask",
+        "Seiya Kou"
+      ],
+      "fillIn": false,
+      "explanation": "As he dies, Ace foretells that Minako will never find true love.",
+      "tags": [
+        "spin-offs",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-037",
+      "difficulty": "expert",
+      "prompt": "In the live-action series (PGSM), how are the guardians' cat advisers portrayed instead of as real cats?",
+      "answer": "As stuffed toys",
+      "aliases": [
+        "Stuffed toys",
+        "Plush toys",
+        "Plushies",
+        "Stuffed animals",
+        "Soft toys",
+        "Toys",
+        "Stuffed toy cats"
+      ],
+      "distractors": [
+        "As human children",
+        "As holograms",
+        "As talking birds"
+      ],
+      "fillIn": false,
+      "explanation": "The live-action cats are plush toys, and Luna later gains a human guardian form.",
+      "tags": [
+        "spin-offs",
+        "cats"
+      ]
+    },
+    {
+      "id": "sm-x-038",
+      "difficulty": "expert",
+      "prompt": "In the live-action series (PGSM), which guardian is brainwashed by Kunzite into fighting her friends?",
+      "answer": "Sailor Mercury",
+      "aliases": [
+        "Mercury",
+        "Dark Mercury",
+        "Ami",
+        "Ami Mizuno"
+      ],
+      "distractors": [
+        "Sailor Mars",
+        "Sailor Jupiter",
+        "Sailor Venus"
+      ],
+      "fillIn": true,
+      "explanation": "As Dark Mercury she turns on her former friends until Usagi finally reaches her.",
+      "tags": [
+        "spin-offs",
+        "guardians"
+      ]
+    },
+    {
+      "id": "sm-x-039",
+      "difficulty": "expert",
+      "prompt": "In the live-action series (PGSM), in what kind of business is the guardians' secret base hidden?",
+      "answer": "A karaoke parlour",
+      "aliases": [
+        "Karaoke",
+        "Karaoke parlour",
+        "Karaoke parlor",
+        "Karaoke bar",
+        "A karaoke bar",
+        "Karaoke box",
+        "Karaoke club",
+        "Crown Karaoke",
+        "Karaoke Crown"
+      ],
+      "distractors": [
+        "A video arcade",
+        "A flower shop",
+        "A bookshop"
+      ],
+      "fillIn": true,
+      "explanation": "In this version Crown is a karaoke parlour rather than an arcade.",
+      "tags": [
+        "spin-offs",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-040",
+      "difficulty": "expert",
+      "prompt": "In Sailor Moon Crystal, which of the Four Heavenly Kings is shown as Sailor Mars's past-life love?",
+      "answer": "Jadeite",
+      "aliases": [
+        "Jedite"
+      ],
+      "distractors": [
+        "Nephrite",
+        "Zoisite",
+        "Kunzite"
+      ],
+      "fillIn": true,
+      "explanation": "Crystal pairs each Inner Guardian with a general: Jadeite with Mars, Kunzite with Venus.",
+      "tags": [
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "sm-x-041",
+      "difficulty": "expert",
+      "prompt": "Which two-part 2021 film, continuing Sailor Moon Crystal, adapts the manga's Dream arc?",
+      "answer": "Sailor Moon Eternal",
+      "aliases": [
+        "Eternal",
+        "Pretty Guardian Sailor Moon Eternal",
+        "Sailor Moon Eternal The Movie"
+      ],
+      "distractors": [
+        "Sailor Moon Cosmos",
+        "Sailor Moon Infinity",
+        "Sailor Moon Dream"
+      ],
+      "fillIn": true,
+      "explanation": "Sailor Moon Eternal covers the Dead Moon Circus story in two films.",
+      "tags": [
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "sm-x-042",
+      "difficulty": "expert",
+      "prompt": "By what short nickname are the Sailor Moon stage musicals commonly known?",
+      "answer": "Sera Myu",
+      "aliases": [
+        "SeraMyu",
+        "Sera-Myu",
+        "Seramyu",
+        "Sailor Myu"
+      ],
+      "distractors": [
+        "Tsuki Myu",
+        "Moon Myu",
+        "Sera Sta"
+      ],
+      "fillIn": true,
+      "explanation": "Sera Myu is short for 'Sailor Moon Musical' as pronounced in Japanese.",
+      "tags": [
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "sm-x-043",
+      "difficulty": "expert",
+      "prompt": "In the manga, which planet is the home of Sailor Lead Crow, and of Phobos and Deimos?",
+      "answer": "Coronis",
+      "aliases": [
+        "Planet Coronis"
+      ],
+      "distractors": [
+        "Mau",
+        "Kinmoku",
+        "Mermaid"
+      ],
+      "fillIn": true,
+      "explanation": "Phobos and Deimos are revealed to be guardian spirits from the planet Coronis.",
+      "tags": [
+        "manga",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-044",
+      "difficulty": "expert",
+      "prompt": "What is the name of the flying, eyeball-like familiar that spies for the crone who commands the Amazon Trio?",
+      "answer": "Zircon",
+      "aliases": [],
+      "distractors": [
+        "Quartz",
+        "Topaz",
+        "Opal"
+      ],
+      "fillIn": true,
+      "explanation": "Zircon perches on top of Zirconia's staff when it is not flying about.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the name of the flamethrower-like weapon wielded by the first of the Witches 5?",
+      "answer": "Fire Buster",
+      "aliases": [
+        "Firebuster",
+        "Fire Buster II"
+      ],
+      "distractors": [
+        "Mosaic Buster",
+        "Charm Buster",
+        "Mandragora Buster"
+      ],
+      "fillIn": true,
+      "explanation": "Eudial's Fire Buster is strong enough to overpower Moon Spiral Heart Attack.",
+      "tags": [
+        "villains",
+        "items"
+      ]
+    },
+    {
+      "id": "sm-x-046",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, in which building are the talismans of Sailor Uranus and Sailor Neptune revealed?",
+      "answer": "Marine Cathedral",
+      "aliases": [
+        "The Marine Cathedral"
+      ],
+      "distractors": [
+        "Tokyo Tower",
+        "Mugen Academy",
+        "Starlight Tower"
+      ],
+      "fillIn": true,
+      "explanation": "Eudial lures the pair into a trap at the Marine Cathedral.",
+      "tags": [
+        "anime",
+        "places"
+      ]
+    },
+    {
+      "id": "sm-x-047",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, which TV station do the Sailor Animamates use as their cover on Earth?",
+      "answer": "Ginga TV",
+      "aliases": [
+        "Galaxy TV",
+        "Ginga Television",
+        "Galaxy Television",
+        "TV Ginga"
+      ],
+      "distractors": [
+        "Juuban TV",
+        "Moonlight TV",
+        "Starlight TV"
+      ],
+      "fillIn": true,
+      "explanation": "Working at Ginga TV lets them get close to celebrities with promising Star Seeds.",
+      "tags": [
+        "anime",
+        "villains"
+      ]
+    },
+    {
+      "id": "sm-x-048",
+      "difficulty": "expert",
+      "prompt": "In the 1990s anime, what civilian name does Sailor Iron Mouse use on Earth?",
+      "answer": "Chuuko Nezu",
+      "aliases": [
+        "Chuko Nezu",
+        "Chūko Nezu",
+        "Nezu Chuuko",
+        "Chuuko"
+      ],
+      "distractors": [
+        "Akane Karasuma",
+        "Reiko Aya",
+        "Nyanko Suzu"
+      ],
+      "fillIn": false,
+      "explanation": "Her alias puns on 'chuu', a mouse's squeak, and 'nezumi', the word for mouse.",
+      "tags": [
+        "anime",
+        "names"
+      ]
+    },
+    {
+      "id": "sm-x-049",
+      "difficulty": "expert",
+      "prompt": "In the first episode, how many points out of 100 does Usagi score on the test she tries to hide?",
+      "answer": "30",
+      "aliases": [
+        "Thirty",
+        "30 points",
+        "30%"
+      ],
+      "distractors": [
+        "10",
+        "45",
+        "55"
+      ],
+      "fillIn": true,
+      "explanation": "She throws the crumpled paper away, and it lands on Mamoru's head.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "sm-x-050",
+      "difficulty": "expert",
+      "prompt": "What kind of mail makes Ami (Amy) break out in hives?",
+      "answer": "Love letters",
+      "aliases": [
+        "Love letter",
+        "Love notes",
+        "Love mail",
+        "Romantic letters"
+      ],
+      "distractors": [
+        "Exam results",
+        "Party invitations",
+        "Chain letters"
+      ],
+      "fillIn": true,
+      "explanation": "The usually unflappable Ami comes out in a rash whenever she receives a love letter.",
+      "tags": [
+        "characters"
+      ]
+    }
+  ]
+}

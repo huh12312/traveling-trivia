@@ -1,0 +1,3783 @@
+{
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "description": "Witches, wizards, spells and secrets from Privet Drive to the Battle of Hogwarts.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hp-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the name of Harry's snowy owl?",
+      "answer": "Hedwig",
+      "aliases": [],
+      "distractors": [
+        "Errol",
+        "Pigwidgeon",
+        "Hermes"
+      ],
+      "fillIn": true,
+      "explanation": "Hagrid buys Hedwig for Harry as an eleventh birthday present.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-002",
+      "difficulty": "easy",
+      "prompt": "Into which Hogwarts house is Harry Potter sorted?",
+      "answer": "Gryffindor",
+      "aliases": [],
+      "distractors": [
+        "Slytherin",
+        "Ravenclaw",
+        "Hufflepuff"
+      ],
+      "fillIn": true,
+      "explanation": "The Sorting Hat considers Slytherin but places Harry in Gryffindor.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-e-003",
+      "difficulty": "easy",
+      "prompt": "What shape is the famous scar on Harry's forehead?",
+      "answer": "Lightning bolt",
+      "aliases": [
+        "Lightning",
+        "Bolt of lightning",
+        "Lightning strike"
+      ],
+      "distractors": [
+        "Crescent moon",
+        "Pointed star",
+        "Coiled snake"
+      ],
+      "fillIn": true,
+      "explanation": "The scar was left by the curse that failed to kill him as a baby.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-004",
+      "difficulty": "easy",
+      "prompt": "Which position does Harry play for his house Quidditch team?",
+      "answer": "Seeker",
+      "aliases": [],
+      "distractors": [
+        "Keeper",
+        "Chaser",
+        "Beater"
+      ],
+      "fillIn": true,
+      "explanation": "Harry becomes the youngest Hogwarts house player in about a century.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-e-005",
+      "difficulty": "easy",
+      "prompt": "Who is headmaster of Hogwarts when Harry begins his first year?",
+      "answer": "Albus Dumbledore",
+      "aliases": [
+        "Dumbledore",
+        "Professor Dumbledore"
+      ],
+      "distractors": [
+        "Cornelius Fudge",
+        "Horace Slughorn",
+        "Filius Flitwick"
+      ],
+      "fillIn": true,
+      "explanation": "Dumbledore is headmaster for almost all of Harry's first six years at the school.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-006",
+      "difficulty": "easy",
+      "prompt": "From which platform at King's Cross station does the Hogwarts Express depart?",
+      "answer": "Nine and three-quarters",
+      "aliases": [
+        "9 3/4",
+        "9¾",
+        "9 and 3/4",
+        "Nine and three quarters",
+        "Platform 9 3/4",
+        "Platform nine and three-quarters"
+      ],
+      "distractors": [
+        "Seven and a half",
+        "Ten and a quarter",
+        "Eight and two-thirds"
+      ],
+      "fillIn": false,
+      "explanation": "Students reach it by walking straight through the barrier between platforms nine and ten.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the name of the Weasley family's home?",
+      "answer": "The Burrow",
+      "aliases": [],
+      "distractors": [
+        "Shell Cottage",
+        "Malfoy Manor",
+        "The Shrieking Shack"
+      ],
+      "fillIn": true,
+      "explanation": "The Burrow is a tall, crooked house held up by magic.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-008",
+      "difficulty": "easy",
+      "prompt": "Which creatures is Ron Weasley most afraid of?",
+      "answer": "Spiders",
+      "aliases": [
+        "Spider",
+        "Giant spiders"
+      ],
+      "distractors": [
+        "Snakes",
+        "Bats",
+        "Rats"
+      ],
+      "fillIn": true,
+      "explanation": "His fear began when Fred turned his teddy bear into a spider.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-009",
+      "difficulty": "easy",
+      "prompt": "What kind of magical creature is Dobby?",
+      "answer": "House-elf",
+      "aliases": [
+        "Elf",
+        "House elf"
+      ],
+      "distractors": [
+        "Goblin",
+        "Gnome",
+        "Pixie"
+      ],
+      "fillIn": true,
+      "explanation": "Dobby serves the Malfoy family until Harry tricks them into freeing him.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-010",
+      "difficulty": "easy",
+      "prompt": "Which half-giant is the gamekeeper at Hogwarts?",
+      "answer": "Rubeus Hagrid",
+      "aliases": [
+        "Hagrid"
+      ],
+      "distractors": [
+        "Argus Filch",
+        "Alastor Moody",
+        "Remus Lupin"
+      ],
+      "fillIn": true,
+      "explanation": "Hagrid is Keeper of Keys and Grounds and later teaches Care of Magical Creatures.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-011",
+      "difficulty": "easy",
+      "prompt": "What word do witches and wizards use for non-magical people?",
+      "answer": "Muggles",
+      "aliases": [
+        "Muggle"
+      ],
+      "distractors": [
+        "Squibs",
+        "Half-bloods",
+        "Animagi"
+      ],
+      "fillIn": true,
+      "explanation": "The Dursleys are the first Muggles the story introduces.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-e-012",
+      "difficulty": "easy",
+      "prompt": "Catching which tiny winged ball ends a Quidditch match?",
+      "answer": "Golden Snitch",
+      "aliases": [
+        "Snitch"
+      ],
+      "distractors": [
+        "Bludger",
+        "Quaffle",
+        "Remembrall"
+      ],
+      "fillIn": true,
+      "explanation": "The Snitch is walnut-sized, very fast and extremely hard to see.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the name of the three-headed dog guarding the trapdoor in Harry's first year?",
+      "answer": "Fluffy",
+      "aliases": [],
+      "distractors": [
+        "Fang",
+        "Norbert",
+        "Aragog"
+      ],
+      "fillIn": true,
+      "explanation": "Fluffy belongs to Hagrid and falls asleep when he hears music.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-014",
+      "difficulty": "easy",
+      "prompt": "Which professor teaches Potions during Harry's first year at Hogwarts?",
+      "answer": "Severus Snape",
+      "aliases": [
+        "Snape",
+        "Professor Snape"
+      ],
+      "distractors": [
+        "Quirinus Quirrell",
+        "Filius Flitwick",
+        "Pomona Sprout"
+      ],
+      "fillIn": true,
+      "explanation": "Snape is also head of Slytherin house.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-015",
+      "difficulty": "easy",
+      "prompt": "What does the spell Lumos do?",
+      "answer": "Lights up the wand tip",
+      "aliases": [],
+      "distractors": [
+        "Unlocks a locked door",
+        "Summons a distant object",
+        "Repairs a broken item"
+      ],
+      "fillIn": false,
+      "explanation": "Its counter-spell, Nox, puts the light out again.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-e-016",
+      "difficulty": "easy",
+      "prompt": "Which incantation makes objects levitate, as Hermione shows with a feather?",
+      "answer": "Wingardium Leviosa",
+      "aliases": [],
+      "distractors": [
+        "Petrificus Totalus",
+        "Locomotor Mortis",
+        "Rictusempra"
+      ],
+      "fillIn": true,
+      "explanation": "Ron later uses it to knock out a mountain troll with its own club.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-e-017",
+      "difficulty": "easy",
+      "prompt": "Which wizarding bank is run by goblins?",
+      "answer": "Gringotts",
+      "aliases": [
+        "Gringotts Bank",
+        "Gringotts Wizarding Bank"
+      ],
+      "distractors": [
+        "Ollivanders",
+        "Honeydukes",
+        "Flourish and Blotts"
+      ],
+      "fillIn": true,
+      "explanation": "Its vaults lie deep underground and are reached by rattling carts.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-018",
+      "difficulty": "easy",
+      "prompt": "On which hidden London street do Hogwarts students shop for wands, robes and books?",
+      "answer": "Diagon Alley",
+      "aliases": [],
+      "distractors": [
+        "Knockturn Alley",
+        "Charing Cross Road",
+        "Grimmauld Place"
+      ],
+      "fillIn": true,
+      "explanation": "The entrance is a brick wall that opens when tapped with a wand.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-019",
+      "difficulty": "easy",
+      "prompt": "On which street do the Dursleys live?",
+      "answer": "Privet Drive",
+      "aliases": [
+        "4 Privet Drive",
+        "Number Four, Privet Drive",
+        "Number 4 Privet Drive"
+      ],
+      "distractors": [
+        "Magnolia Crescent",
+        "Wisteria Walk",
+        "Spinner's End"
+      ],
+      "fillIn": true,
+      "explanation": "Harry grows up at number four, Privet Drive, in Little Whinging, Surrey.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-020",
+      "difficulty": "easy",
+      "prompt": "Which Dark wizard murdered Harry's parents?",
+      "answer": "Lord Voldemort",
+      "aliases": [
+        "Voldemort",
+        "Tom Riddle",
+        "Tom Marvolo Riddle",
+        "You-Know-Who",
+        "He-Who-Must-Not-Be-Named"
+      ],
+      "distractors": [
+        "Sirius Black",
+        "Lucius Malfoy",
+        "Gellert Grindelwald"
+      ],
+      "fillIn": true,
+      "explanation": "Voldemort killed Lily and James Potter when Harry was a baby.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-e-021",
+      "difficulty": "easy",
+      "prompt": "What happens to Aunt Marge after she insults Harry's parents at dinner?",
+      "answer": "She inflates like a balloon",
+      "aliases": [],
+      "distractors": [
+        "She turns into a toad",
+        "She shrinks to mouse size",
+        "She loses her voice"
+      ],
+      "fillIn": false,
+      "explanation": "Harry's accidental magic blows her up and she floats off until the Ministry deflates her.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-e-022",
+      "difficulty": "easy",
+      "prompt": "Why did the Killing Curse fail to kill Harry when he was a baby?",
+      "answer": "His mother died to protect him",
+      "aliases": [],
+      "distractors": [
+        "His father cast a shield charm",
+        "Dumbledore deflected the curse",
+        "He was wearing a magic amulet"
+      ],
+      "fillIn": false,
+      "explanation": "Lily's sacrifice gave Harry a lasting magical protection.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-e-023",
+      "difficulty": "easy",
+      "prompt": "What type of creature is Buckbeak?",
+      "answer": "Hippogriff",
+      "aliases": [],
+      "distractors": [
+        "Thestral",
+        "Griffin",
+        "Dragon"
+      ],
+      "fillIn": true,
+      "explanation": "A Hippogriff has the head, wings and front legs of an eagle and the body of a horse.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-024",
+      "difficulty": "easy",
+      "prompt": "What are the hooded guards of the wizard prison, who drain happiness from people, called?",
+      "answer": "Dementors",
+      "aliases": [
+        "Dementor"
+      ],
+      "distractors": [
+        "Inferi",
+        "Boggarts",
+        "Death Eaters"
+      ],
+      "fillIn": true,
+      "explanation": "Chocolate helps people recover after an encounter with a Dementor.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-025",
+      "difficulty": "easy",
+      "prompt": "What is the name of the fortress prison where convicted witches and wizards are sent?",
+      "answer": "Azkaban",
+      "aliases": [],
+      "distractors": [
+        "Nurmengard",
+        "Durmstrang",
+        "Beauxbatons"
+      ],
+      "fillIn": true,
+      "explanation": "Sirius Black is the first prisoner known to escape from Azkaban.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-026",
+      "difficulty": "easy",
+      "prompt": "What is the incantation for the Patronus Charm?",
+      "answer": "Expecto Patronum",
+      "aliases": [],
+      "distractors": [
+        "Finite Incantatem",
+        "Priori Incantatem",
+        "Protego Totalum"
+      ],
+      "fillIn": true,
+      "explanation": "Lupin teaches Harry the charm so he can drive away Dementors.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-e-027",
+      "difficulty": "easy",
+      "prompt": "What animal form does Harry's Patronus take?",
+      "answer": "Stag",
+      "aliases": [],
+      "distractors": [
+        "Wolf",
+        "Eagle",
+        "Horse"
+      ],
+      "fillIn": true,
+      "explanation": "It matches the Animagus form of his father, James.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-e-028",
+      "difficulty": "easy",
+      "prompt": "Who is Harry's godfather?",
+      "answer": "Sirius Black",
+      "aliases": [
+        "Sirius",
+        "Padfoot"
+      ],
+      "distractors": [
+        "Remus Lupin",
+        "Arthur Weasley",
+        "Kingsley Shacklebolt"
+      ],
+      "fillIn": true,
+      "explanation": "Sirius was James Potter's best friend and was wrongly imprisoned for twelve years.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-029",
+      "difficulty": "easy",
+      "prompt": "Which magical object shows the location of everyone inside Hogwarts?",
+      "answer": "Marauder's Map",
+      "aliases": [
+        "Marauders Map",
+        "Marauders' Map"
+      ],
+      "distractors": [
+        "Mirror of Erised",
+        "Sneakoscope",
+        "Pensieve"
+      ],
+      "fillIn": true,
+      "explanation": "Fred and George give the map to Harry in his third year.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-e-030",
+      "difficulty": "easy",
+      "prompt": "What device does Hermione use to attend several classes at the same time in her third year?",
+      "answer": "Time-Turner",
+      "aliases": [
+        "Time Turner",
+        "Timeturner"
+      ],
+      "distractors": [
+        "Remembrall",
+        "Portkey",
+        "Foe-Glass"
+      ],
+      "fillIn": true,
+      "explanation": "Professor McGonagall arranges for Hermione to be lent the Time-Turner.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-e-031",
+      "difficulty": "easy",
+      "prompt": "In which competition is Harry unexpectedly chosen as a fourth champion?",
+      "answer": "Triwizard Tournament",
+      "aliases": [
+        "Triwizard",
+        "Tri-Wizard Tournament",
+        "Triwizard Cup"
+      ],
+      "distractors": [
+        "Quidditch World Cup",
+        "Hogwarts House Cup",
+        "Inter-House Quidditch Cup"
+      ],
+      "fillIn": true,
+      "explanation": "The Goblet of Fire names Harry alongside Cedric, Fleur and Krum.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-e-032",
+      "difficulty": "easy",
+      "prompt": "Which Hufflepuff student is killed in the graveyard on the night Voldemort returns?",
+      "answer": "Cedric Diggory",
+      "aliases": [
+        "Cedric"
+      ],
+      "distractors": [
+        "Ernie Macmillan",
+        "Justin Finch-Fletchley",
+        "Zacharias Smith"
+      ],
+      "fillIn": true,
+      "explanation": "Cedric and Harry take hold of the cup together and are carried to the graveyard.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-033",
+      "difficulty": "easy",
+      "prompt": "Who is the youngest of the Weasley children and the only girl?",
+      "answer": "Ginny Weasley",
+      "aliases": [
+        "Ginny",
+        "Ginevra Weasley",
+        "Ginevra"
+      ],
+      "distractors": [
+        "Luna Lovegood",
+        "Lavender Brown",
+        "Katie Bell"
+      ],
+      "fillIn": true,
+      "explanation": "Ginny has six older brothers.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-034",
+      "difficulty": "easy",
+      "prompt": "What are the first names of the Weasley twins?",
+      "answer": "Fred and George",
+      "aliases": [
+        "George and Fred",
+        "Fred & George"
+      ],
+      "distractors": [
+        "Bill and Charlie",
+        "Percy and Ron",
+        "Dean and Seamus"
+      ],
+      "fillIn": false,
+      "explanation": "Fred and George are famous for their pranks and joke inventions.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-035",
+      "difficulty": "easy",
+      "prompt": "Where in the Dursleys' house does Harry sleep before his Hogwarts letters start arriving?",
+      "answer": "Cupboard under the stairs",
+      "aliases": [],
+      "distractors": [
+        "Shed in the back garden",
+        "Attic above the garage",
+        "Cellar beside the boiler"
+      ],
+      "fillIn": false,
+      "explanation": "His very first Hogwarts letter is addressed to the cupboard under the stairs.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-036",
+      "difficulty": "easy",
+      "prompt": "How do Harry and Ron travel to Hogwarts at the start of their second year?",
+      "answer": "In a flying car",
+      "aliases": [
+        "Flying car",
+        "Car",
+        "By car",
+        "By flying car",
+        "Ford Anglia",
+        "Flying Ford Anglia"
+      ],
+      "distractors": [
+        "On a flying motorbike",
+        "On the Knight Bus",
+        "By Floo powder"
+      ],
+      "fillIn": true,
+      "explanation": "They miss the train and end up crashing Mr Weasley's enchanted car into the Whomping Willow.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-e-037",
+      "difficulty": "easy",
+      "prompt": "Which heirloom from his father lets Harry move around unseen?",
+      "answer": "Invisibility Cloak",
+      "aliases": [
+        "Cloak of Invisibility",
+        "Invisibility Cape",
+        "Cloak"
+      ],
+      "distractors": [
+        "Vanishing Cabinet",
+        "Hand of Glory",
+        "Deluminator"
+      ],
+      "fillIn": true,
+      "explanation": "Dumbledore passes the cloak on to Harry as an anonymous Christmas present.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-e-038",
+      "difficulty": "easy",
+      "prompt": "Which talking object decides the house each new Hogwarts student joins?",
+      "answer": "Sorting Hat",
+      "aliases": [
+        "Hat"
+      ],
+      "distractors": [
+        "Goblet of Fire",
+        "Fat Lady's Portrait",
+        "Sword of Gryffindor"
+      ],
+      "fillIn": true,
+      "explanation": "The hat once belonged to Godric Gryffindor.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-e-039",
+      "difficulty": "easy",
+      "prompt": "Which strict professor teaches Transfiguration and can turn into a tabby cat?",
+      "answer": "Minerva McGonagall",
+      "aliases": [
+        "McGonagall",
+        "Professor McGonagall",
+        "Minerva"
+      ],
+      "distractors": [
+        "Pomona Sprout",
+        "Sybill Trelawney",
+        "Rolanda Hooch"
+      ],
+      "fillIn": true,
+      "explanation": "McGonagall is also deputy headmistress.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-040",
+      "difficulty": "easy",
+      "prompt": "What is the language of snakes, which Harry is able to speak, called?",
+      "answer": "Parseltongue",
+      "aliases": [],
+      "distractors": [
+        "Mermish",
+        "Gobbledegook",
+        "Troll"
+      ],
+      "fillIn": true,
+      "explanation": "Speaking Parseltongue is a rare gift associated with Salazar Slytherin.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-e-041",
+      "difficulty": "easy",
+      "prompt": "What kind of monster lives in the Chamber of Secrets?",
+      "answer": "Basilisk",
+      "aliases": [],
+      "distractors": [
+        "Acromantula",
+        "Chimaera",
+        "Manticore"
+      ],
+      "fillIn": true,
+      "explanation": "Harry kills the giant serpent with the sword of Gryffindor.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-042",
+      "difficulty": "easy",
+      "prompt": "What is the name of Dumbledore's pet phoenix?",
+      "answer": "Fawkes",
+      "aliases": [],
+      "distractors": [
+        "Buckbeak",
+        "Firenze",
+        "Crookshanks"
+      ],
+      "fillIn": true,
+      "explanation": "Fawkes is reborn from his own ashes, and his tears have healing powers.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-043",
+      "difficulty": "easy",
+      "prompt": "Which Defence Against the Dark Arts teacher is secretly a werewolf?",
+      "answer": "Remus Lupin",
+      "aliases": [
+        "Lupin",
+        "Professor Lupin",
+        "Remus",
+        "Moony"
+      ],
+      "distractors": [
+        "Gilderoy Lockhart",
+        "Quirinus Quirrell",
+        "Alastor Moody"
+      ],
+      "fillIn": true,
+      "explanation": "Lupin teaches Harry's class in their third year and resigns once his secret is out.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-044",
+      "difficulty": "easy",
+      "prompt": "What are Lord Voldemort's loyal followers called?",
+      "answer": "Death Eaters",
+      "aliases": [
+        "Death Eater"
+      ],
+      "distractors": [
+        "Aurors",
+        "Unspeakables",
+        "Marauders"
+      ],
+      "fillIn": true,
+      "explanation": "Each Death Eater carries the Dark Mark on the left forearm.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-e-045",
+      "difficulty": "easy",
+      "prompt": "Which village near Hogwarts can students visit from their third year onwards?",
+      "answer": "Hogsmeade",
+      "aliases": [],
+      "distractors": [
+        "Godric's Hollow",
+        "Little Hangleton",
+        "Little Whinging"
+      ],
+      "fillIn": true,
+      "explanation": "Hogsmeade is the only all-wizarding village in Britain.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-e-046",
+      "difficulty": "easy",
+      "prompt": "Which sweet, foaming drink is a favourite at the Three Broomsticks?",
+      "answer": "Butterbeer",
+      "aliases": [
+        "Butter beer"
+      ],
+      "distractors": [
+        "Firewhisky",
+        "Pumpkin juice",
+        "Gillywater"
+      ],
+      "fillIn": true,
+      "explanation": "Butterbeer is served hot in tankards or cold in bottles.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "hp-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the name of Voldemort's giant pet snake?",
+      "answer": "Nagini",
+      "aliases": [],
+      "distractors": [
+        "Aragog",
+        "Kreacher",
+        "Grawp"
+      ],
+      "fillIn": true,
+      "explanation": "Nagini is rarely far from Voldemort's side.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-e-048",
+      "difficulty": "easy",
+      "prompt": "Which Ministry official, fond of pink and kittens, takes charge at Hogwarts in Harry's fifth year?",
+      "answer": "Dolores Umbridge",
+      "aliases": [
+        "Umbridge",
+        "Professor Umbridge",
+        "Dolores Jane Umbridge"
+      ],
+      "distractors": [
+        "Rita Skeeter",
+        "Narcissa Malfoy",
+        "Bellatrix Lestrange"
+      ],
+      "fillIn": true,
+      "explanation": "Umbridge arrives as Defence Against the Dark Arts teacher and ends up as headmistress.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-e-049",
+      "difficulty": "easy",
+      "prompt": "What does the spell Expelliarmus do to an opponent?",
+      "answer": "Disarms them",
+      "aliases": [],
+      "distractors": [
+        "Stuns them",
+        "Freezes them",
+        "Blinds them"
+      ],
+      "fillIn": false,
+      "explanation": "The Disarming Charm becomes Harry's signature spell.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-e-050",
+      "difficulty": "easy",
+      "prompt": "Which forgetful classmate of Harry's owns a toad named Trevor?",
+      "answer": "Neville Longbottom",
+      "aliases": [
+        "Neville"
+      ],
+      "distractors": [
+        "Seamus Finnigan",
+        "Dean Thomas",
+        "Colin Creevey"
+      ],
+      "fillIn": true,
+      "explanation": "Neville's great-uncle Algie bought him Trevor for getting into Hogwarts.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-001",
+      "difficulty": "medium",
+      "prompt": "What magical core does Harry's wand contain?",
+      "answer": "Phoenix feather",
+      "aliases": [
+        "Phoenix tail feather",
+        "Feather of a phoenix",
+        "Phoenix"
+      ],
+      "distractors": [
+        "Dragon heartstring",
+        "Unicorn hair",
+        "Thestral hair"
+      ],
+      "fillIn": true,
+      "explanation": "The feather came from Fawkes, who gave only one other, which is in Voldemort's wand.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-002",
+      "difficulty": "medium",
+      "prompt": "What wood is Harry's wand made from?",
+      "answer": "Holly",
+      "aliases": [],
+      "distractors": [
+        "Yew",
+        "Willow",
+        "Vine"
+      ],
+      "fillIn": true,
+      "explanation": "The holly wand chooses Harry at Ollivanders; Voldemort's wand is made of yew.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-003",
+      "difficulty": "medium",
+      "prompt": "Which Unforgivable Curse inflicts unbearable pain on its victim?",
+      "answer": "Cruciatus Curse",
+      "aliases": [
+        "Cruciatus",
+        "Crucio"
+      ],
+      "distractors": [
+        "Imperius Curse",
+        "Killing Curse",
+        "Conjunctivitis Curse"
+      ],
+      "fillIn": true,
+      "explanation": "Its incantation is Crucio, and using it on another person earns a life sentence.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-m-004",
+      "difficulty": "medium",
+      "prompt": "Which golden potion is also known as 'liquid luck'?",
+      "answer": "Felix Felicis",
+      "aliases": [
+        "Felix"
+      ],
+      "distractors": [
+        "Amortentia",
+        "Polyjuice Potion",
+        "Pepperup Potion"
+      ],
+      "fillIn": true,
+      "explanation": "Harry wins a small bottle of it in his first Potions lesson with Slughorn.",
+      "tags": [
+        "potions"
+      ]
+    },
+    {
+      "id": "hp-m-005",
+      "difficulty": "medium",
+      "prompt": "What is the name of caretaker Argus Filch's cat?",
+      "answer": "Mrs Norris",
+      "aliases": [
+        "Norris",
+        "Missus Norris"
+      ],
+      "distractors": [
+        "Mr Tibbles",
+        "Mr Paws",
+        "Crookshanks"
+      ],
+      "fillIn": true,
+      "explanation": "Mrs Norris patrols the corridors and fetches Filch when she spots rule-breakers.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-m-006",
+      "difficulty": "medium",
+      "prompt": "Which ghost haunts Gryffindor Tower?",
+      "answer": "Nearly Headless Nick",
+      "aliases": [
+        "Sir Nicholas de Mimsy-Porpington",
+        "Sir Nicholas",
+        "Nick"
+      ],
+      "distractors": [
+        "The Bloody Baron",
+        "The Fat Friar",
+        "The Grey Lady"
+      ],
+      "fillIn": true,
+      "explanation": "A botched beheading left his head attached by only a thin strip of skin.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-007",
+      "difficulty": "medium",
+      "prompt": "Which ghost teaches History of Magic at Hogwarts?",
+      "answer": "Professor Binns",
+      "aliases": [
+        "Binns",
+        "Cuthbert Binns"
+      ],
+      "distractors": [
+        "Professor Vector",
+        "Professor Sinistra",
+        "Professor Kettleburn"
+      ],
+      "fillIn": true,
+      "explanation": "Binns dozed off by the staff-room fire one day and got up to teach without his body.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-008",
+      "difficulty": "medium",
+      "prompt": "Who captains Harry's house Quidditch team when he first joins it?",
+      "answer": "Oliver Wood",
+      "aliases": [
+        "Wood"
+      ],
+      "distractors": [
+        "Marcus Flint",
+        "Roger Davies",
+        "Lee Jordan"
+      ],
+      "fillIn": true,
+      "explanation": "Wood plays Keeper and is obsessed with winning the Quidditch Cup.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-m-009",
+      "difficulty": "medium",
+      "prompt": "How many points is catching the Snitch worth in Quidditch?",
+      "answer": "150",
+      "aliases": [
+        "One hundred and fifty",
+        "One hundred fifty",
+        "150 points"
+      ],
+      "distractors": [
+        "50",
+        "100",
+        "200"
+      ],
+      "fillIn": true,
+      "explanation": "A goal scored with the Quaffle is worth only ten points.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-m-010",
+      "difficulty": "medium",
+      "prompt": "What animal form does Hermione's Patronus take?",
+      "answer": "Otter",
+      "aliases": [],
+      "distractors": [
+        "Cat",
+        "Swan",
+        "Hare"
+      ],
+      "fillIn": true,
+      "explanation": "Her silver otter helps drive back the Dementors at the Ministry in the final book.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-m-011",
+      "difficulty": "medium",
+      "prompt": "What does the Mirror of Erised show the person looking into it?",
+      "answer": "Their deepest desire",
+      "aliases": [],
+      "distractors": [
+        "Their greatest fear",
+        "Their future self",
+        "Their worst memory"
+      ],
+      "fillIn": false,
+      "explanation": "'Erised' is 'desire' spelled backwards.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-012",
+      "difficulty": "medium",
+      "prompt": "Which incantation forces a Boggart into a shape you find funny?",
+      "answer": "Riddikulus",
+      "aliases": [
+        "Ridiculous"
+      ],
+      "distractors": [
+        "Rictusempra",
+        "Reducto",
+        "Relashio"
+      ],
+      "fillIn": true,
+      "explanation": "Laughter is what really finishes a Boggart off.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-m-013",
+      "difficulty": "medium",
+      "prompt": "Who is able to see Thestrals?",
+      "answer": "People who have seen death",
+      "aliases": [],
+      "distractors": [
+        "Only pure-blood wizards",
+        "Wizards who are of age",
+        "People who speak to snakes"
+      ],
+      "fillIn": false,
+      "explanation": "Harry first sees them pulling the school carriages after witnessing Cedric's death.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-m-014",
+      "difficulty": "medium",
+      "prompt": "What is Tom Riddle's middle name?",
+      "answer": "Marvolo",
+      "aliases": [],
+      "distractors": [
+        "Morfin",
+        "Salazar",
+        "Cadmus"
+      ],
+      "fillIn": true,
+      "explanation": "He was named Tom after his father and Marvolo after his grandfather.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-015",
+      "difficulty": "medium",
+      "prompt": "Which subject does Hermione storm out of and give up for good in her third year?",
+      "answer": "Divination",
+      "aliases": [],
+      "distractors": [
+        "Arithmancy",
+        "Ancient Runes",
+        "Astronomy"
+      ],
+      "fillIn": true,
+      "explanation": "She walks out after Professor Trelawney tells her she has no gift for the subject.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the name of the joke shop opened by the Weasley twins?",
+      "answer": "Weasleys' Wizard Wheezes",
+      "aliases": [
+        "Weasley's Wizard Wheezes",
+        "Weasley Wizard Wheezes",
+        "Weasleys Wizard Wheezes"
+      ],
+      "distractors": [
+        "Zonko's Joke Shop",
+        "Gambol and Japes",
+        "Dervish and Banges"
+      ],
+      "fillIn": false,
+      "explanation": "The twins open the shop at number ninety-three with Harry's tournament winnings.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-m-017",
+      "difficulty": "medium",
+      "prompt": "Which shabby London pub is the gateway between the Muggle world and the wizarding shopping street?",
+      "answer": "The Leaky Cauldron",
+      "aliases": [],
+      "distractors": [
+        "The Three Broomsticks",
+        "The Hog's Head",
+        "The Hanged Man"
+      ],
+      "fillIn": true,
+      "explanation": "Muggles walk straight past the pub without noticing it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the first name of Albus Dumbledore's brother?",
+      "answer": "Aberforth",
+      "aliases": [
+        "Aberforth Dumbledore"
+      ],
+      "distractors": [
+        "Percival",
+        "Elphias",
+        "Gellert"
+      ],
+      "fillIn": true,
+      "explanation": "Aberforth is the barman of the Hog's Head in Hogsmeade.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-019",
+      "difficulty": "medium",
+      "prompt": "Which plant has a cry that is fatal to anyone who hears it once it is fully grown?",
+      "answer": "Mandrake",
+      "aliases": [
+        "Mandragora",
+        "Mandrakes"
+      ],
+      "distractors": [
+        "Devil's Snare",
+        "Venomous Tentacula",
+        "Bubotuber"
+      ],
+      "fillIn": true,
+      "explanation": "Stewed Mandrake is used to revive people who have been Petrified.",
+      "tags": [
+        "plants"
+      ]
+    },
+    {
+      "id": "hp-m-020",
+      "difficulty": "medium",
+      "prompt": "What does Harry swallow so that he can breathe underwater in the Hogwarts lake?",
+      "answer": "Gillyweed",
+      "aliases": [],
+      "distractors": [
+        "Knotgrass",
+        "Fluxweed",
+        "Mallowsweet"
+      ],
+      "fillIn": true,
+      "explanation": "Gillyweed gives him gills and webbed hands and feet for about an hour.",
+      "tags": [
+        "plants"
+      ]
+    },
+    {
+      "id": "hp-m-021",
+      "difficulty": "medium",
+      "prompt": "Which breed of dragon must Harry get past in the first task of the tournament?",
+      "answer": "Hungarian Horntail",
+      "aliases": [
+        "Horntail"
+      ],
+      "distractors": [
+        "Swedish Short-Snout",
+        "Chinese Fireball",
+        "Common Welsh Green"
+      ],
+      "fillIn": true,
+      "explanation": "Harry summons his Firebolt and outflies the dragon to grab the golden egg.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-m-022",
+      "difficulty": "medium",
+      "prompt": "Which house-elf serves the Black family at Grimmauld Place?",
+      "answer": "Kreacher",
+      "aliases": [],
+      "distractors": [
+        "Winky",
+        "Hokey",
+        "Dobby"
+      ],
+      "fillIn": true,
+      "explanation": "Kreacher later leads the Hogwarts house-elves into battle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-023",
+      "difficulty": "medium",
+      "prompt": "What happens to anyone who looks a Basilisk directly in the eye?",
+      "answer": "They die instantly",
+      "aliases": [],
+      "distractors": [
+        "They are Petrified",
+        "They go blind",
+        "They lose their memory"
+      ],
+      "fillIn": false,
+      "explanation": "The Hogwarts victims were only Petrified because each saw the gaze indirectly.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-m-024",
+      "difficulty": "medium",
+      "prompt": "What name does Harry's secret Defence Against the Dark Arts group give itself?",
+      "answer": "Dumbledore's Army",
+      "aliases": [
+        "The D.A.",
+        "DA",
+        "Dumbledores Army"
+      ],
+      "distractors": [
+        "The Inquisitorial Squad",
+        "The Order of the Phoenix",
+        "The Slug Club"
+      ],
+      "fillIn": true,
+      "explanation": "Hermione organises the group and Ginny comes up with the name.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-m-025",
+      "difficulty": "medium",
+      "prompt": "Which hidden room on the seventh floor appears only when someone is in real need of it?",
+      "answer": "Room of Requirement",
+      "aliases": [
+        "Come and Go Room",
+        "Come-and-Go Room",
+        "Room of Requirements"
+      ],
+      "distractors": [
+        "Chamber of Secrets",
+        "Trophy Room",
+        "Prefects' Bathroom"
+      ],
+      "fillIn": true,
+      "explanation": "Dobby tells Harry about the room, which the house-elves call the Come and Go Room.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-m-026",
+      "difficulty": "medium",
+      "prompt": "What animal does Sirius Black turn into as an Animagus?",
+      "answer": "Dog",
+      "aliases": [
+        "Black dog",
+        "Big black dog",
+        "Large black dog"
+      ],
+      "distractors": [
+        "Rat",
+        "Stag",
+        "Wolf"
+      ],
+      "fillIn": true,
+      "explanation": "His dog form earned him the nickname Padfoot.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-027",
+      "difficulty": "medium",
+      "prompt": "Who was the Potters' Secret Keeper and betrayed them to Voldemort?",
+      "answer": "Peter Pettigrew",
+      "aliases": [
+        "Pettigrew",
+        "Wormtail",
+        "Peter"
+      ],
+      "distractors": [
+        "Sirius Black",
+        "Remus Lupin",
+        "Severus Snape"
+      ],
+      "fillIn": true,
+      "explanation": "Pettigrew then faked his own death and hid for twelve years as the rat Scabbers.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-m-028",
+      "difficulty": "medium",
+      "prompt": "On top of which Hogwarts tower does Dumbledore die?",
+      "answer": "Astronomy Tower",
+      "aliases": [
+        "Astronomy"
+      ],
+      "distractors": [
+        "Gryffindor Tower",
+        "Ravenclaw Tower",
+        "North Tower"
+      ],
+      "fillIn": true,
+      "explanation": "It is the tallest tower in the castle.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-m-029",
+      "difficulty": "medium",
+      "prompt": "Which Horcrux does Harry destroy in his second year without knowing what it is?",
+      "answer": "Tom Riddle's diary",
+      "aliases": [
+        "Riddle's diary",
+        "Diary",
+        "Tom Riddle's old diary",
+        "Riddles diary",
+        "Tom Riddles diary"
+      ],
+      "distractors": [
+        "Marvolo Gaunt's ring",
+        "Slytherin's locket",
+        "Hufflepuff's cup"
+      ],
+      "fillIn": true,
+      "explanation": "He stabs the diary with a Basilisk fang.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-030",
+      "difficulty": "medium",
+      "prompt": "What is hidden inside the Snitch that Dumbledore leaves to Harry in his will?",
+      "answer": "The Resurrection Stone",
+      "aliases": [
+        "Stone of Resurrection"
+      ],
+      "distractors": [
+        "The Philosopher's Stone",
+        "A phoenix feather",
+        "A vial of memories"
+      ],
+      "fillIn": true,
+      "explanation": "The Snitch opens for Harry as he walks into the forest to face Voldemort.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-031",
+      "difficulty": "medium",
+      "prompt": "Which Daily Prophet reporter writes sensational stories with her Quick-Quotes Quill?",
+      "answer": "Rita Skeeter",
+      "aliases": [
+        "Skeeter",
+        "Rita"
+      ],
+      "distractors": [
+        "Bathilda Bagshot",
+        "Celestina Warbeck",
+        "Griselda Marchbanks"
+      ],
+      "fillIn": true,
+      "explanation": "Her articles cause trouble for Harry, Hermione and Hagrid during the tournament.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-032",
+      "difficulty": "medium",
+      "prompt": "Which magazine is edited by Luna Lovegood's father?",
+      "answer": "The Quibbler",
+      "aliases": [],
+      "distractors": [
+        "Daily Prophet",
+        "Witch Weekly",
+        "Transfiguration Today"
+      ],
+      "fillIn": true,
+      "explanation": "The Quibbler prints Harry's interview about the night Voldemort returned.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-m-033",
+      "difficulty": "medium",
+      "prompt": "Who is Minister for Magic during Harry's first five years at Hogwarts?",
+      "answer": "Cornelius Fudge",
+      "aliases": [
+        "Fudge"
+      ],
+      "distractors": [
+        "Rufus Scrimgeour",
+        "Kingsley Shacklebolt",
+        "Pius Thicknesse"
+      ],
+      "fillIn": true,
+      "explanation": "Fudge is forced out after spending a year denying that Voldemort was back.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-034",
+      "difficulty": "medium",
+      "prompt": "What is the name of the wizarding hospital in London?",
+      "answer": "St Mungo's",
+      "aliases": [
+        "St Mungo's Hospital",
+        "Saint Mungo's",
+        "St Mungos",
+        "St Mungos Hospital",
+        "Mungo's"
+      ],
+      "distractors": [
+        "St Brutus's",
+        "St Oswald's",
+        "St Barnabas's"
+      ],
+      "fillIn": true,
+      "explanation": "Its full name is St Mungo's Hospital for Magical Maladies and Injuries.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-m-035",
+      "difficulty": "medium",
+      "prompt": "Which charm, learned in first year, unlocks doors?",
+      "answer": "Alohomora",
+      "aliases": [],
+      "distractors": [
+        "Colloportus",
+        "Aparecium",
+        "Dissendium"
+      ],
+      "fillIn": true,
+      "explanation": "Hermione uses it to get through the locked door on the forbidden third-floor corridor.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-m-036",
+      "difficulty": "medium",
+      "prompt": "How should you greet a Hippogriff before trying to approach it?",
+      "answer": "Bow and wait for it to bow back",
+      "aliases": [],
+      "distractors": [
+        "Offer it a dead ferret first",
+        "Stroke its beak three times",
+        "Kneel and look at the ground"
+      ],
+      "fillIn": false,
+      "explanation": "Hippogriffs are proud, and insulting one, as Draco does, is a quick way to get hurt.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the name of Hagrid's giant half-brother?",
+      "answer": "Grawp",
+      "aliases": [
+        "Grawpy"
+      ],
+      "distractors": [
+        "Golgomath",
+        "Karkus",
+        "Fridwulfa"
+      ],
+      "fillIn": true,
+      "explanation": "Hagrid brings Grawp back from the mountains and hides him in the Forbidden Forest.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-038",
+      "difficulty": "medium",
+      "prompt": "Which two national teams play in the Quidditch World Cup final that Harry attends?",
+      "answer": "Ireland and Bulgaria",
+      "aliases": [
+        "Bulgaria and Ireland"
+      ],
+      "distractors": [
+        "England and Bulgaria",
+        "Ireland and Romania",
+        "Wales and Transylvania"
+      ],
+      "fillIn": false,
+      "explanation": "The final takes place in the summer before Harry's fourth year.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-m-039",
+      "difficulty": "medium",
+      "prompt": "What does the potion Veritaserum force the drinker to do?",
+      "answer": "Tell the truth",
+      "aliases": [],
+      "distractors": [
+        "Fall in love",
+        "Forget everything",
+        "Obey commands"
+      ],
+      "fillIn": false,
+      "explanation": "Three drops are enough to make someone spill their deepest secrets.",
+      "tags": [
+        "potions"
+      ]
+    },
+    {
+      "id": "hp-m-040",
+      "difficulty": "medium",
+      "prompt": "Who is Draco Malfoy's mother?",
+      "answer": "Narcissa Malfoy",
+      "aliases": [
+        "Narcissa",
+        "Narcissa Black"
+      ],
+      "distractors": [
+        "Bellatrix Lestrange",
+        "Andromeda Tonks",
+        "Walburga Black"
+      ],
+      "fillIn": true,
+      "explanation": "Narcissa is the sister of Bellatrix Lestrange and Andromeda Tonks.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-041",
+      "difficulty": "medium",
+      "prompt": "Which young Auror is a Metamorphmagus, able to change her appearance at will?",
+      "answer": "Nymphadora Tonks",
+      "aliases": [
+        "Tonks",
+        "Nymphadora",
+        "Dora"
+      ],
+      "distractors": [
+        "Hestia Jones",
+        "Emmeline Vance",
+        "Amelia Bones"
+      ],
+      "fillIn": true,
+      "explanation": "She dislikes her first name and insists on being called Tonks.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-042",
+      "difficulty": "medium",
+      "prompt": "Which book of wizarding fairy tales does Dumbledore leave to Hermione in his will?",
+      "answer": "The Tales of Beedle the Bard",
+      "aliases": [
+        "Tales of Beedle the Bard",
+        "Beedle the Bard"
+      ],
+      "distractors": [
+        "Hogwarts: A History",
+        "A History of Magic",
+        "Quidditch Through the Ages"
+      ],
+      "fillIn": false,
+      "explanation": "It contains 'The Tale of the Three Brothers', the key to the Deathly Hallows.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-043",
+      "difficulty": "medium",
+      "prompt": "In which village were Lily and James Potter living when they died?",
+      "answer": "Godric's Hollow",
+      "aliases": [
+        "Godrics Hollow"
+      ],
+      "distractors": [
+        "Little Hangleton",
+        "Ottery St Catchpole",
+        "Mould-on-the-Wold"
+      ],
+      "fillIn": true,
+      "explanation": "The Dumbledore family also lived in Godric's Hollow.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-m-044",
+      "difficulty": "medium",
+      "prompt": "Who is Harry's partner at the Yule Ball?",
+      "answer": "Parvati Patil",
+      "aliases": [
+        "Parvati"
+      ],
+      "distractors": [
+        "Padma Patil",
+        "Cho Chang",
+        "Ginny Weasley"
+      ],
+      "fillIn": true,
+      "explanation": "Her twin sister Padma goes with Ron.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Death Eater, disguised as a teacher, puts Harry's name into the Goblet of Fire?",
+      "answer": "Barty Crouch Jr",
+      "aliases": [
+        "Barty Crouch Junior",
+        "Bartemius Crouch Jr",
+        "Bartemius Crouch Junior",
+        "Crouch Jr",
+        "Barty Crouch"
+      ],
+      "distractors": [
+        "Igor Karkaroff",
+        "Ludo Bagman",
+        "Lucius Malfoy"
+      ],
+      "fillIn": true,
+      "explanation": "He spends the school year disguised as Mad-Eye Moody using Polyjuice Potion.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-m-046",
+      "difficulty": "medium",
+      "prompt": "Which burrowing creature is irresistibly drawn to anything shiny?",
+      "answer": "Niffler",
+      "aliases": [
+        "Nifflers"
+      ],
+      "distractors": [
+        "Bowtruckle",
+        "Kneazle",
+        "Puffskein"
+      ],
+      "fillIn": true,
+      "explanation": "Hagrid's class uses Nifflers to dig up buried leprechaun gold.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-m-047",
+      "difficulty": "medium",
+      "prompt": "Which item of clothing does Harry use to trick Lucius Malfoy into freeing Dobby?",
+      "answer": "Sock",
+      "aliases": [
+        "Socks",
+        "His sock"
+      ],
+      "distractors": [
+        "Glove",
+        "Scarf",
+        "Hat"
+      ],
+      "fillIn": true,
+      "explanation": "A house-elf is set free when its master hands it clothes.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-m-048",
+      "difficulty": "medium",
+      "prompt": "What ordinary-looking object is the Portkey that takes Harry to the Quidditch World Cup?",
+      "answer": "An old boot",
+      "aliases": [
+        "Boot",
+        "Old boot",
+        "Manky old boot"
+      ],
+      "distractors": [
+        "A rusty kettle",
+        "An empty bottle",
+        "A torn newspaper"
+      ],
+      "fillIn": true,
+      "explanation": "Portkeys are disguised as rubbish so that Muggles leave them alone.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-m-049",
+      "difficulty": "medium",
+      "prompt": "What line does Umbridge make Harry write over and over in detention?",
+      "answer": "I must not tell lies",
+      "aliases": [],
+      "distractors": [
+        "I must respect my teachers",
+        "I will not break the rules",
+        "I must not seek attention"
+      ],
+      "fillIn": false,
+      "explanation": "Her enchanted quill cuts the words into the back of his hand.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-m-050",
+      "difficulty": "medium",
+      "prompt": "What is a Squib?",
+      "answer": "A non-magical child of wizards",
+      "aliases": [],
+      "distractors": [
+        "A wizard with one Muggle parent",
+        "A Muggle who knows about magic",
+        "A wizard expelled from school"
+      ],
+      "fillIn": false,
+      "explanation": "Argus Filch is a Squib, which is why he resents the students so much.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-001",
+      "difficulty": "hard",
+      "prompt": "What was the Grey Lady's name when she was alive?",
+      "answer": "Helena Ravenclaw",
+      "aliases": [
+        "Helena"
+      ],
+      "distractors": [
+        "Rowena Ravenclaw",
+        "Ariana Dumbledore",
+        "Helga Hufflepuff"
+      ],
+      "fillIn": true,
+      "explanation": "She was the daughter of Rowena Ravenclaw and stole her mother's diadem.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the first name of Neville Longbottom's grandmother?",
+      "answer": "Augusta",
+      "aliases": [
+        "Augusta Longbottom"
+      ],
+      "distractors": [
+        "Alice",
+        "Enid",
+        "Muriel"
+      ],
+      "fillIn": true,
+      "explanation": "Augusta raised Neville and is known for her hat topped with a stuffed vulture.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-003",
+      "difficulty": "hard",
+      "prompt": "Which elderly Muggle gardener at the Riddle House is killed by Voldemort?",
+      "answer": "Frank Bryce",
+      "aliases": [
+        "Bryce",
+        "Frank"
+      ],
+      "distractors": [
+        "Mr Roberts",
+        "Jim McGuffin",
+        "Colonel Fubster"
+      ],
+      "fillIn": true,
+      "explanation": "The villagers had long suspected Frank of murdering the Riddle family.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-004",
+      "difficulty": "hard",
+      "prompt": "Who was headmaster of Hogwarts immediately before Albus Dumbledore?",
+      "answer": "Armando Dippet",
+      "aliases": [
+        "Dippet",
+        "Professor Dippet"
+      ],
+      "distractors": [
+        "Phineas Nigellus Black",
+        "Dilys Derwent",
+        "Dexter Fortescue"
+      ],
+      "fillIn": true,
+      "explanation": "Dippet was headmaster when Tom Riddle was a student.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-005",
+      "difficulty": "hard",
+      "prompt": "Which Muggle Studies teacher is murdered by Voldemort at Malfoy Manor?",
+      "answer": "Charity Burbage",
+      "aliases": [
+        "Burbage",
+        "Professor Burbage",
+        "Charity"
+      ],
+      "distractors": [
+        "Aurora Sinistra",
+        "Septima Vector",
+        "Wilhelmina Grubbly-Plank"
+      ],
+      "fillIn": true,
+      "explanation": "She had written in the Daily Prophet in defence of Muggle-borns.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-006",
+      "difficulty": "hard",
+      "prompt": "What is the name of Fleur Delacour's younger sister?",
+      "answer": "Gabrielle",
+      "aliases": [
+        "Gabrielle Delacour"
+      ],
+      "distractors": [
+        "Apolline",
+        "Victoire",
+        "Dominique"
+      ],
+      "fillIn": true,
+      "explanation": "Harry pulls Gabrielle out of the lake during the second task.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-007",
+      "difficulty": "hard",
+      "prompt": "Which younger brother of Sirius Black turned against Voldemort and stole his locket Horcrux?",
+      "answer": "Regulus Black",
+      "aliases": [
+        "Regulus",
+        "Regulus Arcturus Black",
+        "R.A.B.",
+        "RAB"
+      ],
+      "distractors": [
+        "Orion Black",
+        "Cygnus Black",
+        "Phineas Black"
+      ],
+      "fillIn": true,
+      "explanation": "He signed the note he left for Voldemort with the initials R.A.B.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-008",
+      "difficulty": "hard",
+      "prompt": "Who was Lord Voldemort's mother?",
+      "answer": "Merope Gaunt",
+      "aliases": [
+        "Merope",
+        "Merope Riddle"
+      ],
+      "distractors": [
+        "Eileen Prince",
+        "Walburga Black",
+        "Druella Rosier"
+      ],
+      "fillIn": true,
+      "explanation": "Merope died shortly after giving birth to Tom in a London orphanage.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-009",
+      "difficulty": "hard",
+      "prompt": "Which Squib neighbour keeps an eye on Harry in Little Whinging for Dumbledore?",
+      "answer": "Arabella Figg",
+      "aliases": [
+        "Mrs Figg",
+        "Figg",
+        "Arabella"
+      ],
+      "distractors": [
+        "Doris Crockford",
+        "Mafalda Hopkirk",
+        "Marjorie Dursley"
+      ],
+      "fillIn": true,
+      "explanation": "Mrs Figg gives evidence at Harry's hearing about the Dementor attack.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-010",
+      "difficulty": "hard",
+      "prompt": "What is Ginny Weasley's full first name?",
+      "answer": "Ginevra",
+      "aliases": [],
+      "distractors": [
+        "Virginia",
+        "Guinevere",
+        "Georgina"
+      ],
+      "fillIn": true,
+      "explanation": "Great-aunt Muriel calls her Ginevra at Bill and Fleur's wedding.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-h-011",
+      "difficulty": "hard",
+      "prompt": "In the books, which Ravenclaw student tells Umbridge about Harry's secret defence group?",
+      "answer": "Marietta Edgecombe",
+      "aliases": [
+        "Marietta"
+      ],
+      "distractors": [
+        "Cho Chang",
+        "Padma Patil",
+        "Michael Corner"
+      ],
+      "fillIn": true,
+      "explanation": "Hermione's jinx spells 'SNEAK' across Marietta's face in spots.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-h-012",
+      "difficulty": "hard",
+      "prompt": "Who steals Slytherin's locket from Grimmauld Place after Sirius dies?",
+      "answer": "Mundungus Fletcher",
+      "aliases": [
+        "Mundungus",
+        "Dung",
+        "Fletcher"
+      ],
+      "distractors": [
+        "Willy Widdershins",
+        "Sturgis Podmore",
+        "Elphias Doge"
+      ],
+      "fillIn": true,
+      "explanation": "Mundungus then loses the locket to Umbridge as a bribe.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-h-013",
+      "difficulty": "hard",
+      "prompt": "In which village does the Riddle House stand?",
+      "answer": "Little Hangleton",
+      "aliases": [],
+      "distractors": [
+        "Great Hangleton",
+        "Little Whinging",
+        "Upper Flagley"
+      ],
+      "fillIn": true,
+      "explanation": "The Gaunt family's shack and the graveyard where Voldemort returns are there too.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-h-014",
+      "difficulty": "hard",
+      "prompt": "What does the Fidelius Charm do?",
+      "answer": "Hides a secret inside one person",
+      "aliases": [],
+      "distractors": [
+        "Binds two people to a promise",
+        "Makes the caster invisible",
+        "Forces the target to be loyal"
+      ],
+      "fillIn": false,
+      "explanation": "Only the chosen Secret Keeper can reveal the hidden information.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-h-015",
+      "difficulty": "hard",
+      "prompt": "In which country did Voldemort hide for years after his first downfall?",
+      "answer": "Albania",
+      "aliases": [],
+      "distractors": [
+        "Romania",
+        "Bulgaria",
+        "Transylvania"
+      ],
+      "fillIn": true,
+      "explanation": "Quirrell met him there; Ravenclaw's diadem had also lain hidden in an Albanian forest.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-016",
+      "difficulty": "hard",
+      "prompt": "In the books, what does Dumbledore tell Harry he sees in the Mirror of Erised?",
+      "answer": "Himself holding woollen socks",
+      "aliases": [],
+      "distractors": [
+        "Himself as Minister for Magic",
+        "Voldemort defeated for good",
+        "A mountain of sherbet lemons"
+      ],
+      "fillIn": false,
+      "explanation": "Harry suspects that Dumbledore was not being entirely truthful.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the name of the school Dudley Dursley attends from the age of eleven?",
+      "answer": "Smeltings",
+      "aliases": [
+        "Smeltings Academy"
+      ],
+      "distractors": [
+        "Stonewall High",
+        "St Brutus's",
+        "Grunnings"
+      ],
+      "fillIn": true,
+      "explanation": "Its uniform includes a maroon tailcoat, orange knickerbockers and a knobbly stick.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-h-018",
+      "difficulty": "hard",
+      "prompt": "By what other name are the plants monkshood and wolfsbane known?",
+      "answer": "Aconite",
+      "aliases": [],
+      "distractors": [
+        "Asphodel",
+        "Hellebore",
+        "Belladonna"
+      ],
+      "fillIn": true,
+      "explanation": "Snape asks Harry this in his very first Potions lesson.",
+      "tags": [
+        "potions"
+      ]
+    },
+    {
+      "id": "hp-h-019",
+      "difficulty": "hard",
+      "prompt": "A bezoar is a stone taken from the stomach of which animal?",
+      "answer": "Goat",
+      "aliases": [
+        "Goats"
+      ],
+      "distractors": [
+        "Sheep",
+        "Toad",
+        "Boar"
+      ],
+      "fillIn": true,
+      "explanation": "A bezoar will save you from most poisons.",
+      "tags": [
+        "potions"
+      ]
+    },
+    {
+      "id": "hp-h-020",
+      "difficulty": "hard",
+      "prompt": "Which incantation conjures the Dark Mark in the sky?",
+      "answer": "Morsmordre",
+      "aliases": [],
+      "distractors": [
+        "Mobilicorpus",
+        "Meteolojinx",
+        "Mobiliarbus"
+      ],
+      "fillIn": true,
+      "explanation": "It is cast with Harry's stolen wand at the Quidditch World Cup.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-h-021",
+      "difficulty": "hard",
+      "prompt": "Which of the Half-Blood Prince's spells glues the target's tongue to the roof of the mouth?",
+      "answer": "Langlock",
+      "aliases": [],
+      "distractors": [
+        "Levicorpus",
+        "Muffliato",
+        "Sectumsempra"
+      ],
+      "fillIn": true,
+      "explanation": "Harry tries Langlock out on Filch and on Peeves.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-h-022",
+      "difficulty": "hard",
+      "prompt": "What does the spell Prior Incantato reveal?",
+      "answer": "The last spell a wand performed",
+      "aliases": [],
+      "distractors": [
+        "The true owner of a wand",
+        "Where the caster is hiding",
+        "Writing in invisible ink"
+      ],
+      "fillIn": false,
+      "explanation": "Amos Diggory uses it to show that Harry's wand conjured the Dark Mark.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-h-023",
+      "difficulty": "hard",
+      "prompt": "What does Hermione drip onto Ron's wound after he is splinched escaping the Ministry?",
+      "answer": "Dittany",
+      "aliases": [
+        "Essence of Dittany"
+      ],
+      "distractors": [
+        "Murtlap",
+        "Asphodel",
+        "Valerian"
+      ],
+      "fillIn": true,
+      "explanation": "Essence of Dittany makes new skin grow over a wound within seconds.",
+      "tags": [
+        "potions"
+      ]
+    },
+    {
+      "id": "hp-h-024",
+      "difficulty": "hard",
+      "prompt": "In the books, which riddle-asking creature blocks Harry's path in the third-task maze?",
+      "answer": "Sphinx",
+      "aliases": [],
+      "distractors": [
+        "Manticore",
+        "Chimaera",
+        "Griffin"
+      ],
+      "fillIn": true,
+      "explanation": "The answer to her riddle is 'spider'.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-h-025",
+      "difficulty": "hard",
+      "prompt": "Which horned water demons grab at Harry in the lake during the second task?",
+      "answer": "Grindylows",
+      "aliases": [
+        "Grindylow"
+      ],
+      "distractors": [
+        "Kappas",
+        "Kelpies",
+        "Hinkypunks"
+      ],
+      "fillIn": true,
+      "explanation": "Lupin's class had studied Grindylows the year before.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-h-026",
+      "difficulty": "hard",
+      "prompt": "Which creatures does Hagrid breed by crossing manticores with fire crabs?",
+      "answer": "Blast-Ended Skrewts",
+      "aliases": [
+        "Skrewts",
+        "Skrewt",
+        "Blast-Ended Skrewt",
+        "Blast Ended Skrewts"
+      ],
+      "distractors": [
+        "Flesh-Eating Slugs",
+        "Cornish Pixies",
+        "Fire Salamanders"
+      ],
+      "fillIn": true,
+      "explanation": "Rita Skeeter reports on the illegal cross-breed in the Daily Prophet.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-h-027",
+      "difficulty": "hard",
+      "prompt": "What breed is the dragon that Hagrid hatches from an egg in his hut?",
+      "answer": "Norwegian Ridgeback",
+      "aliases": [
+        "Ridgeback"
+      ],
+      "distractors": [
+        "Common Welsh Green",
+        "Hebridean Black",
+        "Romanian Longhorn"
+      ],
+      "fillIn": true,
+      "explanation": "Hagrid names the baby dragon Norbert.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-h-028",
+      "difficulty": "hard",
+      "prompt": "What shape does Professor Lupin's Boggart take?",
+      "answer": "The full moon",
+      "aliases": [
+        "Full moon",
+        "Moon",
+        "Silvery orb"
+      ],
+      "distractors": [
+        "A Dementor",
+        "A banshee",
+        "A giant spider"
+      ],
+      "fillIn": true,
+      "explanation": "One of his students mistakes the silvery orb for a crystal ball.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-h-029",
+      "difficulty": "hard",
+      "prompt": "How many inches long is Harry's first wand?",
+      "answer": "11",
+      "aliases": [
+        "11 inches",
+        "Eleven inches"
+      ],
+      "distractors": [
+        "9",
+        "12",
+        "14"
+      ],
+      "fillIn": true,
+      "explanation": "Ollivander describes it as eleven inches, nice and supple.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-h-030",
+      "difficulty": "hard",
+      "prompt": "From which numbered Gringotts vault does Hagrid collect a small grubby package in the first book?",
+      "answer": "713",
+      "aliases": [
+        "Vault 713",
+        "Seven hundred and thirteen",
+        "Seven hundred thirteen"
+      ],
+      "distractors": [
+        "687",
+        "711",
+        "520"
+      ],
+      "fillIn": true,
+      "explanation": "The vault is broken into later the same day, but it had already been emptied.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-h-031",
+      "difficulty": "hard",
+      "prompt": "What wood is Draco Malfoy's wand made from?",
+      "answer": "Hawthorn",
+      "aliases": [],
+      "distractors": [
+        "Blackthorn",
+        "Walnut",
+        "Ebony"
+      ],
+      "fillIn": true,
+      "explanation": "Ollivander identifies it as hawthorn and unicorn hair, ten inches precisely.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-h-032",
+      "difficulty": "hard",
+      "prompt": "What words appear on the Snitch from Dumbledore's will when Harry presses it to his lips?",
+      "answer": "I open at the close",
+      "aliases": [],
+      "distractors": [
+        "Mischief managed",
+        "Use it well",
+        "For the greater good"
+      ],
+      "fillIn": false,
+      "explanation": "Snitches have flesh memories, and Harry caught his first one in his mouth.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-h-033",
+      "difficulty": "hard",
+      "prompt": "Who was the true master of the Elder Wand immediately before Harry?",
+      "answer": "Draco Malfoy",
+      "aliases": [
+        "Draco",
+        "Malfoy"
+      ],
+      "distractors": [
+        "Severus Snape",
+        "Albus Dumbledore",
+        "Lord Voldemort"
+      ],
+      "fillIn": true,
+      "explanation": "Draco disarmed Dumbledore on the tower, and Harry later took Draco's own wand by force.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-034",
+      "difficulty": "hard",
+      "prompt": "Which Quidditch team does Ron Weasley support?",
+      "answer": "Chudley Cannons",
+      "aliases": [
+        "Cannons"
+      ],
+      "distractors": [
+        "Holyhead Harpies",
+        "Wigtown Wanderers",
+        "Puddlemere United"
+      ],
+      "fillIn": true,
+      "explanation": "Ron's bedroom at The Burrow is covered in the team's bright orange.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-h-035",
+      "difficulty": "hard",
+      "prompt": "In the books, who captains Harry's house Quidditch team in his fifth year?",
+      "answer": "Angelina Johnson",
+      "aliases": [
+        "Angelina"
+      ],
+      "distractors": [
+        "Katie Bell",
+        "Alicia Spinnet",
+        "Ginny Weasley"
+      ],
+      "fillIn": true,
+      "explanation": "Angelina takes over after Oliver Wood leaves school.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the name of the dangerous diving move Viktor Krum uses to trick the Irish Seeker?",
+      "answer": "Wronski Feint",
+      "aliases": [
+        "Wronski Defensive Feint",
+        "Wronski"
+      ],
+      "distractors": [
+        "Porskoff Ploy",
+        "Sloth Grip Roll",
+        "Starfish and Stick"
+      ],
+      "fillIn": true,
+      "explanation": "The Seeker pretends to dive for the Snitch so that the rival crashes into the ground.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-h-037",
+      "difficulty": "hard",
+      "prompt": "According to the Hogwarts motto, which sleeping creature should you never tickle?",
+      "answer": "Dragon",
+      "aliases": [
+        "Dragons",
+        "Sleeping dragon"
+      ],
+      "distractors": [
+        "Troll",
+        "Hippogriff",
+        "Manticore"
+      ],
+      "fillIn": true,
+      "explanation": "The Latin motto is 'Draco dormiens nunquam titillandus'.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-h-038",
+      "difficulty": "hard",
+      "prompt": "How do students get into the Ravenclaw common room?",
+      "answer": "By answering a riddle",
+      "aliases": [],
+      "distractors": [
+        "By giving a password",
+        "By tapping a barrel",
+        "By tickling a portrait"
+      ],
+      "fillIn": false,
+      "explanation": "A bronze eagle-shaped door knocker asks the question.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-h-039",
+      "difficulty": "hard",
+      "prompt": "Which fruit in a painting must be tickled to open the door to the Hogwarts kitchens?",
+      "answer": "Pear",
+      "aliases": [],
+      "distractors": [
+        "Apple",
+        "Peach",
+        "Plum"
+      ],
+      "fillIn": true,
+      "explanation": "The pear giggles and turns into a large green door handle.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the lowest grade a student can receive in an O.W.L. exam?",
+      "answer": "Troll",
+      "aliases": [
+        "T"
+      ],
+      "distractors": [
+        "Dreadful",
+        "Poor",
+        "Acceptable"
+      ],
+      "fillIn": true,
+      "explanation": "The three failing grades are Poor, Dreadful and Troll.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-h-041",
+      "difficulty": "hard",
+      "prompt": "Why is the sword of Gryffindor able to destroy Horcruxes?",
+      "answer": "It absorbed Basilisk venom",
+      "aliases": [],
+      "distractors": [
+        "It was forged in dragon fire",
+        "It was blessed by a phoenix",
+        "It carries a goblin's curse"
+      ],
+      "fillIn": false,
+      "explanation": "Goblin-made silver takes in only that which makes it stronger.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-h-042",
+      "difficulty": "hard",
+      "prompt": "Which knight in a painting takes over guarding Gryffindor Tower after the Fat Lady is attacked?",
+      "answer": "Sir Cadogan",
+      "aliases": [
+        "Cadogan"
+      ],
+      "distractors": [
+        "Sir Patrick",
+        "Sir Nicholas",
+        "Sir Luckless"
+      ],
+      "fillIn": true,
+      "explanation": "Sir Cadogan keeps changing the password and challenging people to duels.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-h-043",
+      "difficulty": "hard",
+      "prompt": "How many silver Sickles make one gold Galleon?",
+      "answer": "17",
+      "aliases": [],
+      "distractors": [
+        "12",
+        "20",
+        "29"
+      ],
+      "fillIn": true,
+      "explanation": "There are twenty-nine Knuts in a Sickle.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-044",
+      "difficulty": "hard",
+      "prompt": "Who wrote the school textbook A History of Magic?",
+      "answer": "Bathilda Bagshot",
+      "aliases": [
+        "Bagshot",
+        "Bathilda"
+      ],
+      "distractors": [
+        "Adalbert Waffling",
+        "Miranda Goshawk",
+        "Newt Scamander"
+      ],
+      "fillIn": true,
+      "explanation": "She lived in Godric's Hollow and was Gellert Grindelwald's great-aunt.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-045",
+      "difficulty": "hard",
+      "prompt": "Which of the three Peverell brothers received the Cloak of Invisibility?",
+      "answer": "Ignotus",
+      "aliases": [
+        "Ignotus Peverell"
+      ],
+      "distractors": [
+        "Antioch",
+        "Cadmus",
+        "Phineas"
+      ],
+      "fillIn": true,
+      "explanation": "Harry is descended from Ignotus, the youngest brother.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-046",
+      "difficulty": "hard",
+      "prompt": "In which year was Harry Potter born?",
+      "answer": "1980",
+      "aliases": [],
+      "distractors": [
+        "1979",
+        "1981",
+        "1990"
+      ],
+      "fillIn": true,
+      "explanation": "His parents' gravestone shows they died in 1981, when Harry was one year old.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-047",
+      "difficulty": "hard",
+      "prompt": "In which Knockturn Alley shop did Tom Riddle work after leaving Hogwarts?",
+      "answer": "Borgin and Burkes",
+      "aliases": [
+        "Borgin & Burkes",
+        "Borgin and Burke's",
+        "Borgin and Burke"
+      ],
+      "distractors": [
+        "Flourish and Blotts",
+        "Dervish and Banges",
+        "Slug and Jiggers"
+      ],
+      "fillIn": true,
+      "explanation": "The job let him track down valuable magical heirlooms.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-h-048",
+      "difficulty": "hard",
+      "prompt": "How many Galleons in prize money go to the winning champion of the tournament in Harry's fourth year?",
+      "answer": "1,000",
+      "aliases": [
+        "1000",
+        "One thousand",
+        "A thousand",
+        "Thousand",
+        "1000 Galleons",
+        "One thousand Galleons"
+      ],
+      "distractors": [
+        "100",
+        "500",
+        "5,000"
+      ],
+      "fillIn": true,
+      "explanation": "Harry gives his winnings to Fred and George to start their joke shop.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-h-049",
+      "difficulty": "hard",
+      "prompt": "In which Ministry office does Arthur Weasley work when Harry first meets him?",
+      "answer": "Misuse of Muggle Artefacts Office",
+      "aliases": [],
+      "distractors": [
+        "Improper Use of Magic Office",
+        "Muggle-Worthy Excuse Committee",
+        "Accidental Magic Reversal Squad"
+      ],
+      "fillIn": false,
+      "explanation": "He is later promoted to run a new office dealing with fake protective spells and objects.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-h-050",
+      "difficulty": "hard",
+      "prompt": "In the books, how does Rita Skeeter secretly eavesdrop on people at Hogwarts?",
+      "answer": "She transforms into a beetle",
+      "aliases": [],
+      "distractors": [
+        "She wears an Invisibility Cloak",
+        "She listens with Extendable Ears",
+        "She bribes the house-elves"
+      ],
+      "fillIn": false,
+      "explanation": "Hermione catches the unregistered Animagus and traps her in a jar.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-001",
+      "difficulty": "expert",
+      "prompt": "In what year did Nearly Headless Nick die?",
+      "answer": "1492",
+      "aliases": [],
+      "distractors": [
+        "1392",
+        "1512",
+        "1612"
+      ],
+      "fillIn": true,
+      "explanation": "He celebrates his five-hundredth deathday on Halloween in Harry's second year.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-002",
+      "difficulty": "expert",
+      "prompt": "In the first book, which birthday is Nicolas Flamel said to have celebrated the previous year?",
+      "answer": "665th",
+      "aliases": [
+        "665",
+        "Six hundred and sixty-fifth",
+        "Six hundred sixty-fifth",
+        "665th birthday"
+      ],
+      "distractors": [
+        "465th",
+        "590th",
+        "712th"
+      ],
+      "fillIn": true,
+      "explanation": "The same library book gives his wife Perenelle's age as 658.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-003",
+      "difficulty": "expert",
+      "prompt": "According to the first book, how many staircases are there at Hogwarts?",
+      "answer": "142",
+      "aliases": [
+        "One hundred and forty-two",
+        "One hundred forty-two"
+      ],
+      "distractors": [
+        "112",
+        "156",
+        "184"
+      ],
+      "fillIn": true,
+      "explanation": "Some lead somewhere different on a Friday, and some have a vanishing step.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-x-004",
+      "difficulty": "expert",
+      "prompt": "Which closed hospital ward is home to long-term patients such as Gilderoy Lockhart?",
+      "answer": "Janus Thickey Ward",
+      "aliases": [
+        "Janus Thickey",
+      "Ward 49"
+      ],
+      "distractors": [
+        "Dai Llewellyn Ward",
+        "Mungo Bonham Ward",
+        "Dilys Derwent Ward"
+      ],
+      "fillIn": true,
+      "explanation": "The ward is for permanent spell damage; Neville's parents are patients there too.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-x-005",
+      "difficulty": "expert",
+      "prompt": "Who wrote the first-year textbook Magical Drafts and Potions?",
+      "answer": "Arsenius Jigger",
+      "aliases": [
+        "Jigger"
+      ],
+      "distractors": [
+        "Phyllida Spore",
+        "Emeric Switch",
+        "Quentin Trimble"
+      ],
+      "fillIn": true,
+      "explanation": "The book is on Harry's very first Hogwarts supply list.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of Aragog's wife?",
+      "answer": "Mosag",
+      "aliases": [],
+      "distractors": [
+        "Tenebrus",
+        "Magorian",
+        "Norberta"
+      ],
+      "fillIn": true,
+      "explanation": "Hagrid found Mosag for Aragog, and their family grew into a huge colony.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-x-007",
+      "difficulty": "expert",
+      "prompt": "What title does Dumbledore hold in the International Confederation of Wizards?",
+      "answer": "Supreme Mugwump",
+      "aliases": [
+        "Mugwump"
+      ],
+      "distractors": [
+        "Chief Warlock",
+        "Grand Sorcerer",
+        "High Enchanter"
+      ],
+      "fillIn": true,
+      "explanation": "He is also Chief Warlock of the Wizengamot.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-008",
+      "difficulty": "expert",
+      "prompt": "For which Quidditch team did Ludo Bagman play as a Beater?",
+      "answer": "Wimbourne Wasps",
+      "aliases": [
+        "Wasps"
+      ],
+      "distractors": [
+        "Ballycastle Bats",
+        "Falmouth Falcons",
+        "Kenmare Kestrels"
+      ],
+      "fillIn": true,
+      "explanation": "Bagman still wears his old yellow-and-black striped Wasps robes at the World Cup.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-x-009",
+      "difficulty": "expert",
+      "prompt": "On which numbered level of the Ministry of Magic is the Department of Mysteries?",
+      "answer": "9",
+      "aliases": [
+        "Level 9",
+        "Level nine",
+        "Ninth"
+      ],
+      "distractors": [
+        "7",
+        "8",
+        "10"
+      ],
+      "fillIn": true,
+      "explanation": "The old courtrooms lie one floor further down and can only be reached by stairs.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "hp-x-010",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Fat Lady's friend, who often visits her portrait?",
+      "answer": "Violet",
+      "aliases": [
+        "Vi"
+      ],
+      "distractors": [
+        "Dilys",
+        "Elfrida",
+        "Mirabella"
+      ],
+      "fillIn": true,
+      "explanation": "Violet rushes to tell the Fat Lady that Harry has been named a school champion.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Divination textbook is set for Harry's third-year class?",
+      "answer": "Unfogging the Future",
+      "aliases": [],
+      "distractors": [
+        "The Dream Oracle",
+        "Predicting the Unpredictable",
+        "Broken Balls"
+      ],
+      "fillIn": false,
+      "explanation": "It was written by Cassandra Vablatsky.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-012",
+      "difficulty": "expert",
+      "prompt": "Which Ministry employee does Harry impersonate with Polyjuice Potion to infiltrate the Ministry?",
+      "answer": "Albert Runcorn",
+      "aliases": [
+        "Runcorn"
+      ],
+      "distractors": [
+        "Reg Cattermole",
+        "Corban Yaxley",
+        "Arnold Peasegood"
+      ],
+      "fillIn": true,
+      "explanation": "Ron goes in as Reg Cattermole and Hermione as Mafalda Hopkirk.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-013",
+      "difficulty": "expert",
+      "prompt": "What false name does Harry give the Snatchers who capture him in the forest?",
+      "answer": "Vernon Dudley",
+      "aliases": [],
+      "distractors": [
+        "Barny Weasley",
+        "Stan Shunpike",
+        "Neville Longbottom"
+      ],
+      "fillIn": true,
+      "explanation": "Ron first claims to be Stan Shunpike, then Barny Weasley.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-014",
+      "difficulty": "expert",
+      "prompt": "According to his Chocolate Frog card, in what year did Dumbledore defeat Grindelwald?",
+      "answer": "1945",
+      "aliases": [],
+      "distractors": [
+        "1926",
+        "1938",
+        "1953"
+      ],
+      "fillIn": true,
+      "explanation": "The same card mentions his work on alchemy with Nicolas Flamel.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-015",
+      "difficulty": "expert",
+      "prompt": "How many uses of dragon's blood is Dumbledore credited with discovering?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "9",
+        "13"
+      ],
+      "fillIn": true,
+      "explanation": "The discovery is listed on his Chocolate Frog card.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-016",
+      "difficulty": "expert",
+      "prompt": "Dumbledore says he has a scar above his left knee that is a perfect map of what?",
+      "answer": "The London Underground",
+      "aliases": [
+        "London Underground",
+        "The Tube",
+        "London Tube",
+        "The Underground"
+      ],
+      "distractors": [
+        "The Hogwarts grounds",
+        "The Forbidden Forest",
+        "The streets of Hogsmeade"
+      ],
+      "fillIn": false,
+      "explanation": "He mentions it in the opening chapter, when asked whether he could remove Harry's scar.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-017",
+      "difficulty": "expert",
+      "prompt": "Which uncle of Sirius Black left him a large amount of gold and was blasted off the family tree?",
+      "answer": "Alphard",
+      "aliases": [
+        "Alphard Black",
+        "Uncle Alphard"
+      ],
+      "distractors": [
+        "Cygnus",
+        "Orion",
+        "Arcturus"
+      ],
+      "fillIn": true,
+      "explanation": "The inheritance helped Sirius get a place of his own at seventeen.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-018",
+      "difficulty": "expert",
+      "prompt": "Which goblin king does Griphook claim was the true first owner of Gryffindor's sword?",
+      "answer": "Ragnuk the First",
+      "aliases": [
+        "Ragnuk",
+        "Ragnuk I",
+        "Ragnuk the 1st"
+      ],
+      "distractors": [
+        "Urg the Unclean",
+        "Bodrod the Bearded",
+        "Elfric the Eager"
+      ],
+      "fillIn": true,
+      "explanation": "Wizards maintain that Gryffindor commissioned the sword and paid for it fairly.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-019",
+      "difficulty": "expert",
+      "prompt": "In the books, which code name does Lee Jordan use as host of Potterwatch?",
+      "answer": "River",
+      "aliases": [],
+      "distractors": [
+        "Royal",
+        "Romulus",
+        "Rapier"
+      ],
+      "fillIn": true,
+      "explanation": "Kingsley is Royal, Lupin is Romulus and Fred is Rapier.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-020",
+      "difficulty": "expert",
+      "prompt": "In the books, which singer does The Quibbler claim is really Sirius Black?",
+      "answer": "Stubby Boardman",
+      "aliases": [
+        "Stubby",
+        "Boardman"
+      ],
+      "distractors": [
+        "Myron Wagtail",
+        "Kirley Duke",
+        "Donaghan Tremlett"
+      ],
+      "fillIn": true,
+      "explanation": "Boardman was lead singer of the group The Hobgoblins.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-021",
+      "difficulty": "expert",
+      "prompt": "With how many points does the winning house finish in the House Cup at the end of Harry's first year?",
+      "answer": "482",
+      "aliases": [],
+      "distractors": [
+        "472",
+        "426",
+        "352"
+      ],
+      "fillIn": true,
+      "explanation": "Dumbledore's last-minute awards lift Gryffindor from 312 points to 482, ten ahead of Slytherin.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Ministry official's memory shows Harry the Gaunt family in their shack?",
+      "answer": "Bob Ogden",
+      "aliases": [
+        "Ogden"
+      ],
+      "distractors": [
+        "Amos Diggory",
+        "Cuthbert Mockridge",
+        "Dirk Cresswell"
+      ],
+      "fillIn": true,
+      "explanation": "Ogden, of the Department of Magical Law Enforcement, visited the Gaunts after Morfin attacked a Muggle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-023",
+      "difficulty": "expert",
+      "prompt": "Who is the matron of the orphanage where Tom Riddle grows up?",
+      "answer": "Mrs Cole",
+      "aliases": [
+        "Cole"
+      ],
+      "distractors": [
+        "Mrs Mason",
+        "Mrs Polkiss",
+        "Mrs Skower"
+      ],
+      "fillIn": true,
+      "explanation": "Dumbledore visits her to offer the young Tom a place at Hogwarts.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-024",
+      "difficulty": "expert",
+      "prompt": "Which former student of Slughorn's is captain of the Holyhead Harpies?",
+      "answer": "Gwenog Jones",
+      "aliases": [
+        "Gwenog"
+      ],
+      "distractors": [
+        "Glynnis Griffiths",
+        "Valmai Morgan",
+        "Catriona McCormack"
+      ],
+      "fillIn": true,
+      "explanation": "Slughorn boasts that she gives him free tickets whenever he wants them.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-x-025",
+      "difficulty": "expert",
+      "prompt": "What is Dumbledore's Deluminator called when it first appears in the opening chapter?",
+      "answer": "Put-Outer",
+      "aliases": [
+        "Put Outer",
+        "Putouter",
+        "Silver Put-Outer"
+      ],
+      "distractors": [
+        "Light-Snatcher",
+        "Lamp-Dimmer",
+        "Dark-Bringer"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it to put out the street lamps of Privet Drive.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-x-026",
+      "difficulty": "expert",
+      "prompt": "What wood was James Potter's wand made from?",
+      "answer": "Mahogany",
+      "aliases": [],
+      "distractors": [
+        "Willow",
+        "Rosewood",
+        "Chestnut"
+      ],
+      "fillIn": true,
+      "explanation": "Ollivander recalls it as eleven inches, pliable and excellent for Transfiguration.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-x-027",
+      "difficulty": "expert",
+      "prompt": "How many Galleons do the Weasleys win in the Daily Prophet Grand Prize Galleon Draw?",
+      "answer": "700",
+      "aliases": [
+        "Seven hundred",
+        "700 Galleons"
+      ],
+      "distractors": [
+        "300",
+        "500",
+        "1,000"
+      ],
+      "fillIn": true,
+      "explanation": "They spend most of it on a family trip to Egypt to visit Bill.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-028",
+      "difficulty": "expert",
+      "prompt": "Which incantation does Lupin use to shoot a wad of chewing gum up Peeves's nose?",
+      "answer": "Waddiwasi",
+      "aliases": [],
+      "distractors": [
+        "Tarantallegra",
+        "Impervius",
+        "Ferula"
+      ],
+      "fillIn": true,
+      "explanation": "Peeves had been stuffing the gum into a keyhole.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-x-029",
+      "difficulty": "expert",
+      "prompt": "In the books, which spell from Draco makes Hermione's front teeth grow uncontrollably?",
+      "answer": "Densaugeo",
+      "aliases": [],
+      "distractors": [
+        "Furnunculus",
+        "Engorgio",
+        "Anapneo"
+      ],
+      "fillIn": true,
+      "explanation": "Madam Pomfrey shrinks them back, and Hermione lets her go a little further than before.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-x-030",
+      "difficulty": "expert",
+      "prompt": "According to his own classroom quiz, what is Gilderoy Lockhart's favourite colour?",
+      "answer": "Lilac",
+      "aliases": [],
+      "distractors": [
+        "Turquoise",
+        "Magenta",
+        "Gold"
+      ],
+      "fillIn": true,
+      "explanation": "Only Hermione scores full marks on the quiz.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the password to the prefects' bathroom that Cedric gives Harry?",
+      "answer": "Pine fresh",
+      "aliases": [
+        "Pinefresh"
+      ],
+      "distractors": [
+        "Fairy lights",
+        "Banana fritters",
+        "Balderdash"
+      ],
+      "fillIn": true,
+      "explanation": "The bathroom is on the fifth floor, near the statue of Boris the Bewildered.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-x-032",
+      "difficulty": "expert",
+      "prompt": "What are the 'three D's' of Apparition taught in lessons at Hogwarts?",
+      "answer": "Destination, Determination, Deliberation",
+      "aliases": [],
+      "distractors": [
+        "Direction, Discipline, Disappearance",
+        "Desire, Decision, Departure",
+        "Distance, Daring, Decisiveness"
+      ],
+      "fillIn": false,
+      "explanation": "Ministry instructor Wilkie Twycross repeats them constantly.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-x-033",
+      "difficulty": "expert",
+      "prompt": "According to Molly Weasley, who was the Hogwarts gamekeeper before Hagrid?",
+      "answer": "Ogg",
+      "aliases": [],
+      "distractors": [
+        "Pringle",
+        "Prang",
+        "Podmore"
+      ],
+      "fillIn": true,
+      "explanation": "She also remembers the caretaker of her day, Apollyon Pringle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-034",
+      "difficulty": "expert",
+      "prompt": "Which Unspeakable is killed by a potted Devil's Snare sent to his hospital bed?",
+      "answer": "Broderick Bode",
+      "aliases": [
+        "Bode",
+        "Broderick"
+      ],
+      "distractors": [
+        "Augustus Rookwood",
+        "Eric Munch",
+        "Bertie Higgs"
+      ],
+      "fillIn": true,
+      "explanation": "Bode had been put under the Imperius Curse to try to steal the prophecy.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-035",
+      "difficulty": "expert",
+      "prompt": "In the books, what exact result do the Weasley twins bet on at the Quidditch World Cup final?",
+      "answer": "Ireland wins but Krum gets the Snitch",
+      "aliases": [],
+      "distractors": [
+        "Ireland wins and Lynch gets the Snitch",
+        "Bulgaria wins by exactly ten points",
+        "Krum is sent off and Ireland wins"
+      ],
+      "fillIn": false,
+      "explanation": "Ludo Bagman pays them in leprechaun gold, which soon vanishes.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-x-036",
+      "difficulty": "expert",
+      "prompt": "With which incantation does Hermione set a flock of conjured canaries on Ron?",
+      "answer": "Oppugno",
+      "aliases": [],
+      "distractors": [
+        "Avis",
+        "Impedimenta",
+        "Confringo"
+      ],
+      "fillIn": true,
+      "explanation": "She had conjured the birds just after seeing Ron kissing Lavender.",
+      "tags": [
+        "spells"
+      ]
+    },
+    {
+      "id": "hp-x-037",
+      "difficulty": "expert",
+      "prompt": "In the books, what form does Hermione's Boggart take during her third-year exam?",
+      "answer": "McGonagall saying she failed everything",
+      "aliases": [],
+      "distractors": [
+        "A Dementor gliding towards her",
+        "Her parents forgetting her name",
+        "A library engulfed in flames"
+      ],
+      "fillIn": false,
+      "explanation": "Hermione bursts out of the trunk screaming at the end of Lupin's obstacle course.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-038",
+      "difficulty": "expert",
+      "prompt": "What unusual core does Fleur Delacour's wand contain?",
+      "answer": "Veela hair",
+      "aliases": [
+        "Hair of a Veela",
+        "Veela",
+        "Her grandmother's hair"
+      ],
+      "distractors": [
+        "Kelpie hair",
+        "Troll whisker",
+        "Kneazle whisker"
+      ],
+      "fillIn": true,
+      "explanation": "The hair came from her own grandmother.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "hp-x-039",
+      "difficulty": "expert",
+      "prompt": "In the books, which broom do Ron's parents buy him as a reward for becoming a prefect?",
+      "answer": "Cleansweep Eleven",
+      "aliases": [
+        "Cleansweep 11"
+      ],
+      "distractors": [
+        "Cleansweep Seven",
+        "Comet Two Ninety",
+        "Nimbus Two Thousand"
+      ],
+      "fillIn": true,
+      "explanation": "He goes on to use it at the Keeper trials.",
+      "tags": [
+        "quidditch"
+      ]
+    },
+    {
+      "id": "hp-x-040",
+      "difficulty": "expert",
+      "prompt": "Xenophilius Lovegood claims the horn on his wall is from a Crumple-Horned Snorkack. What creature is it really from?",
+      "answer": "Erumpent",
+      "aliases": [
+        "Erumpent horn"
+      ],
+      "distractors": [
+        "Graphorn",
+        "Bicorn",
+        "Re'em"
+      ],
+      "fillIn": true,
+      "explanation": "Hermione recognises it as a dangerous explosive, and it later blows the house apart.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-x-041",
+      "difficulty": "expert",
+      "prompt": "What was Molly Weasley's maiden name?",
+      "answer": "Prewett",
+      "aliases": [],
+      "distractors": [
+        "Bones",
+        "McKinnon",
+        "Meadowes"
+      ],
+      "fillIn": true,
+      "explanation": "Her brothers Gideon and Fabian Prewett died fighting in the first war.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "hp-x-042",
+      "difficulty": "expert",
+      "prompt": "In the books, the boa constrictor Harry frees at the zoo says it is off to which country?",
+      "answer": "Brazil",
+      "aliases": [],
+      "distractors": [
+        "Burma",
+        "India",
+        "Peru"
+      ],
+      "fillIn": true,
+      "explanation": "The sign on its tank says it was bred in the zoo, so it has never seen Brazil.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-043",
+      "difficulty": "expert",
+      "prompt": "From which wealthy old witch does Tom Riddle steal Hufflepuff's cup?",
+      "answer": "Hepzibah Smith",
+      "aliases": [
+        "Hepzibah"
+      ],
+      "distractors": [
+        "Araminta Meliflua",
+        "Elladora Black",
+        "Cassandra Vablatsky"
+      ],
+      "fillIn": true,
+      "explanation": "Her house-elf Hokey was blamed for her death.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-044",
+      "difficulty": "expert",
+      "prompt": "What is the first common-room password Harry learns on arriving at Hogwarts?",
+      "answer": "Caput Draconis",
+      "aliases": [],
+      "distractors": [
+        "Pig Snout",
+        "Fortuna Major",
+        "Wattlebird"
+      ],
+      "fillIn": true,
+      "explanation": "Percy gives it to the Fat Lady on Harry's first night at Hogwarts.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the Black family motto, embroidered on their family tree tapestry?",
+      "answer": "Toujours Pur",
+      "aliases": [
+        "Always Pure"
+      ],
+      "distractors": [
+        "Toujours Fidèle",
+        "Sang et Honneur",
+        "Jamais Vaincu"
+      ],
+      "fillIn": true,
+      "explanation": "The French phrase means 'always pure'.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "hp-x-046",
+      "difficulty": "expert",
+      "prompt": "What name is Buckbeak given to hide his identity when he returns to Hagrid's care?",
+      "answer": "Witherwings",
+      "aliases": [],
+      "distractors": [
+        "Stormfeather",
+        "Greytalon",
+        "Swiftbeak"
+      ],
+      "fillIn": true,
+      "explanation": "Harry inherits him from Sirius and lets him live with Hagrid under the new name.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "hp-x-047",
+      "difficulty": "expert",
+      "prompt": "In the books, how many birthday presents does Dudley count before complaining that it is fewer than last year?",
+      "answer": "36",
+      "aliases": [
+        "Thirty-six"
+      ],
+      "distractors": [
+        "26",
+        "32",
+        "40"
+      ],
+      "fillIn": true,
+      "explanation": "His parents promise to buy him two more while they are out.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-048",
+      "difficulty": "expert",
+      "prompt": "Which two Order members escort the Dursleys into hiding?",
+      "answer": "Dedalus Diggle and Hestia Jones",
+      "aliases": [],
+      "distractors": [
+        "Kingsley Shacklebolt and Tonks",
+        "Arthur Weasley and Bill Weasley",
+        "Elphias Doge and Emmeline Vance"
+      ],
+      "fillIn": false,
+      "explanation": "The Dursleys had hoped for Kingsley, who was busy guarding the Muggle Prime Minister.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "hp-x-049",
+      "difficulty": "expert",
+      "prompt": "In the books, how many O.W.L.s does Harry pass?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "8",
+        "9"
+      ],
+      "fillIn": true,
+      "explanation": "He fails only Divination and History of Magic.",
+      "tags": [
+        "hogwarts"
+      ]
+    },
+    {
+      "id": "hp-x-050",
+      "difficulty": "expert",
+      "prompt": "Which Quidditch team does Cho Chang say she has supported since she was six?",
+      "answer": "Tutshill Tornados",
+      "aliases": [
+        "Tornados",
+        "Tutshill Tornadoes",
+        "Tornadoes"
+      ],
+      "distractors": [
+        "Holyhead Harpies",
+        "Appleby Arrows",
+        "Montrose Magpies"
+      ],
+      "fillIn": true,
+      "explanation": "Ron accuses her of only supporting them since they started winning the league.",
+      "tags": [
+        "quidditch"
+      ]
+    }
+  ]
+}

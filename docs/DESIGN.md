@@ -1,0 +1,153 @@
+# Traveling Trivia — visual and interaction design
+
+This is the design reference for the app's UI. It is an original design: the patterns are drawn from
+research into how well-regarded quiz and party games handle answer tiles, timers, reveals, lobbies and
+scoreboards (Kahoot!, Jackbox, Quizizz/Wayground, Sporcle, Duolingo, Trivia Crack reviews, and
+Android's adaptive-layout, haptics and accessibility guidance), not from any one app's look.
+Items marked **[J]** are design judgement rather than something with a source behind it.
+
+No franchise artwork, logos or trade dress anywhere: each theme gets an original palette and a generic icon.
+
+## 1. Direction
+
+A quiz night that fits in a backpack: warm paper-and-ink neutrals, one indigo accent, each theme's
+colour tinting its game like a ticket.
+
+1. **One task per screen.** A phone screen asks the player to pick, or to type, never both.
+2. **Read first, then race.** Never make the player fight an animation while the clock runs.
+3. **Never colour alone.** Every state also has a letter, icon or word.
+4. **Pace over spectacle.** Interstitials are short and skippable by the host.
+
+## 2. Colour
+
+| Role | Light | Dark |
+|---|---|---|
+| background | #FBF8F3 | #14131A |
+| surface | #FFFFFF | #1E1D26 |
+| surfaceVariant | #EFE9E0 | #2B2A36 |
+| primary / on | #3F3CBB / #FFFFFF | #B9B6FF / #1A1766 |
+| secondary / on | #F2A900 / #1F1400 | #FFC54D / #2B1D00 |
+| success / on | #1B7F4B / #FFFFFF | #5FD696 / #00391C |
+| error / on | #B3261E / #FFFFFF | #FFB4AB / #690005 |
+| onBackground | #1C1B22 | #E7E4EE |
+| onSurfaceVariant | #55525F | #C5C2D0 |
+| outline | #6F6B7A | #938F9E |
+
+Amber (secondary) is a fill, never text on a light background.
+
+**Answer tiles** (same in light and dark):
+
+| Tile | Colour | Text | Badge shape |
+|---|---|---|---|
+| A | Cobalt #1447C8 | white | circle |
+| B | Sun #F7CB2D | #1B1B1F | hexagon |
+| C | Garnet #A3172E | white | square |
+| D | Aqua #6FD6E8 | #1B1B1F | four-point star |
+
+- Each tile shows its letter inside its badge shape, so colour is never the only cue.
+- Two dark and two light tiles stay distinct under simulated colour-vision deficiencies.
+- Give tiles a 2dp `outline` border (light tiles are low-contrast on the light background, dark tiles on dark).
+- No tile is green, so none reads as "correct" before the reveal.
+
+**Launch themes [J]:**
+
+| Theme | Palette (primary, dark, accent) | Icon |
+|---|---|---|
+| Harry Potter | ink #1E2A4A, gold #D9A441, parchment #EBDDB8 | wand with sparkles (`AutoFixHigh`) |
+| Sailor Moon | rose #C73A7C, midnight #1B1F5E, cream #FFE9A8 | crescent (`Bedtime`) and star |
+| Lord of the Rings | moss #4F6B3A, slate #2E3436, bronze #D9953F | mountain range (`Landscape`) |
+| Pokémon | meadow #2A7D3C, spark #F6C945, pond #1F7A99 | paw print (`Pets`) |
+| Disney | twilight #5B3FA8, night #1D1B4C, starlight #F4D58D | wishing-star sparkles (`AutoAwesome`) |
+
+Each first colour takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
+red-and-white ball, ring script).
+
+**Generated themes [J]:** hue = hash(pack id) mod 12 × 30°, stepping 30° past any installed theme
+within 30°; derive the theme colour from that hue at a saturation/lightness that takes white text at
+4.5:1 or better; the icon is the theme's initial letter.
+
+## 3. Type and shape
+
+- **Fonts:** Fredoka SemiBold for display text and numerals; Atkinson Hyperlegible Next for questions
+  and body. Both are bundled in `res/font` (downloadable fonts need Play services). Keep each font's
+  licence file in the repo.
+- **Sizes [J]:** question 22/28sp, 28/36sp from 600dp width, 18sp beyond 140 characters; answers 18sp
+  SemiBold; timer numeral 20sp; score rows 16sp; points delta 28sp; winner 45sp. Use tabular
+  (fixed-width) digits wherever a number counts up or down.
+- **Shape [J]:** tiles 20dp, cards 24dp, sheets 28dp, chips 12dp, pill buttons. Tonal surfaces, no
+  shadows; pressed state scales to 0.97.
+
+## 4. Screens
+
+Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns cap at 640dp.
+
+**Home** — Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
+Settings. Tablet: actions left, nearby games right so joining is one tap.
+
+**Theme picker** — `GridCells.Adaptive(160.dp)` cards (two columns on phones, four or five on
+tablets). Multi-select with check badges; sticky "3 themes · Next" bar; "Create theme" as the last card.
+
+**Game setup** — Phone: one scroll with a question-count slider (5–30), difficulty chips, answer mode,
+timer. Expanded: 70/30 supporting pane, controls left, live summary and Start right.
+
+**Question, multiple choice** — Phone: progress and timer bar on top, question in the top third, four
+stacked tiles (64dp minimum, 12dp gaps). Tablet and landscape: 2×2 grid, 88dp tiles. One tap locks
+in; unchosen tiles fade to 40%.
+
+**Question, typed** — Question pinned on top; one 56dp auto-focused field (480dp wide on tablets),
+`imePadding`, keyboard action submits, autocorrect off. Near-miss spellings are accepted and the
+reveal says "Accepted as …".
+
+**Answer reveal** — Same layout restyled so it looks clearly different from the question: the correct
+tile turns success with a tick, a wrong pick gets an error outline and a cross, the rest go neutral.
+Bottom banner: verdict word, points (with the speed/streak split), canonical answer, explanation, and
+"Flag question" (hides that question from future games on this device).
+
+**Scoreboard (multiplayer, part of the reveal)** — all eight rows (rank, avatar, name, score, delta),
+own row tinted; 52dp rows, 64dp and 560dp wide on tablets. Host can skip ahead.
+
+**Final results** — Podium for the top three above the full list; side by side on tablets. Actions:
+Play again (same settings), New game, Review answers.
+
+**Lobby, host** — Room code at 57sp with the address beneath; players pop in as chips; tablets put a
+4×2 player grid on the right. The game-settings summary stays visible.
+
+**Lobby, joiner** — Nearby games list (host name, themes, 3/8); fallback form with an address field
+and four auto-advancing letter boxes for the code. Nickname pre-filled as adjective + animal. Then
+"Waiting for Sam to start".
+
+**Create a theme** — Name and optional notes, then named stages (Researching, Writing, Checking) with
+live status; cancellable; survives leaving the screen. Then a review list before saving.
+
+**Settings** — List on phones; list-detail on expanded. Groups: Player; Play (timer, sound, haptics);
+AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model).
+
+## 5. Motion and feedback
+
+- **Timer [J]:** a 6dp bar drains in primary, turning amber with a numeral for the last 5 s; no red,
+  no flashing. Solo offers "no timer".
+- **Reveal [J]:** 400 ms hold; the correct tile pops to 1.05 and back over 300 ms; a wrong pick shakes
+  ±6dp for 240 ms; the banner slides up in 250 ms.
+- **Score:** counts up over 600 ms. Streak badge from three in a row.
+- **Haptics and sound:** `HapticFeedbackConstants.CONFIRM` / `REJECT` for right and wrong, a key-press
+  tick on lock-in; never long buzzes. Sound is off by default.
+- **Reduced motion [J]:** when the system animator scale is 0, use 150 ms cross-fades only.
+
+## 6. Multiplayer
+
+- **Presence:** an avatar strip with a tick as each player locks in, never showing which answer. The
+  round ends early once everyone has answered.
+- **Speed bonus:** show the split ("Correct 200 + Speed 64 + Streak 20"); the timer bar doubles as the
+  bonus meter.
+- **Scoreboard [J]:** show all eight players. Staging: old order, deltas count up over 600 ms, rows
+  move to their new places over 500 ms, rank arrows; your own device adds "40 behind Sam".
+- **Podium [J]:** third at 0 ms, second at 800 ms, first at 1,600 ms.
+
+## 7. Accessibility and pitfalls
+
+- Text contrast 4.5:1, non-text 3:1; touch targets 48dp with 8dp gaps. Verdicts are always icon plus word.
+- At 200% font scale tiles grow and the question scrolls; nothing truncates.
+- TalkBack reads "A, answer text" and announces verdicts.
+- Avoid (from user reviews of trivia apps): clocks that start before the question is readable; short
+  timers on long questions; rejected correct spellings; wrong or repeated questions with no way to
+  report them; light text on yellow; slow interstitials; top-N-only leaderboards; hidden lobby settings.
