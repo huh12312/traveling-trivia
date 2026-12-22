@@ -1,0 +1,55 @@
+# Question pack format
+
+Each theme is one JSON file in `content/packs/<pack-id>.json`. Bundled packs ship inside the
+app; packs generated on a device use exactly the same format.
+
+```json
+{
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "description": "One short sentence shown under the theme name.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hp-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the name of Harry Potter's owl?",
+      "answer": "Hedwig",
+      "aliases": [],
+      "distractors": ["Errol", "Pigwidgeon", "Crookshanks"],
+      "fillIn": true,
+      "explanation": "Hagrid buys Hedwig for Harry's eleventh birthday.",
+      "tags": ["creatures"]
+    }
+  ]
+}
+```
+
+## Fields
+
+| Field | Rules |
+|---|---|
+| `id` (pack) | lowercase kebab-case, matches the file name |
+| `id` (question) | `<prefix>-<e\|m\|h\|x>-<NNN>`, unique in the pack. `e/m/h/x` = easy/medium/hard/expert |
+| `difficulty` | `easy`, `medium`, `hard` or `expert` |
+| `prompt` | One question, at most 160 characters, ends with `?` (or is a clear "Name the..." instruction) |
+| `answer` | The canonical correct answer, at most 40 characters. Shown as the correct multiple-choice option |
+| `aliases` | Other strings accepted in fill-in mode (alternate names, spellings, with/without titles). May be empty |
+| `distractors` | Exactly 3 wrong answers for multiple choice |
+| `fillIn` | `true` if a player can reasonably type the answer; `false` forces multiple choice |
+| `explanation` | One sentence, at most 180 characters, shown after the answer is revealed |
+| `tags` | 1-2 lowercase subtopic labels (e.g. `characters`, `places`, `items`) |
+
+## Fill-in matching (what the app already forgives)
+
+The app ignores case, punctuation, accents, leading "the/a/an", and extra spaces, and tolerates
+small typos. It also treats digits and number words up to twenty as equal (`7` = `seven`).
+So aliases are only needed for genuinely different strings, for example `Voldemort` vs
+`Lord Voldemort` vs `Tom Riddle`.
+
+## Difficulty calibration
+
+- **easy**: someone who has seen/read/played it once would know.
+- **medium**: a regular fan would know.
+- **hard**: a dedicated fan who has revisited the material would know.
+- **expert**: deep cuts; only serious lore fans would know. Still fair and verifiable, never trick questions.
