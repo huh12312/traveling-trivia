@@ -35,8 +35,10 @@ import kotlinx.serialization.json.jsonPrimitive
 import java.io.IOException
 import java.net.InetAddress
 import java.net.ServerSocket
+import java.security.MessageDigest
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.atomic.AtomicInteger
 import kotlin.random.Random
 
 /**
@@ -60,6 +62,7 @@ class RoomServer(
 ) {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
     private val rooms = ConcurrentHashMap<String, RoomEngine>()
+    private val connections = AtomicInteger(0)
     private val stopped = AtomicBoolean(false)
     private var server: EmbeddedServer<*, *>? = null
 
@@ -151,7 +154,14 @@ class RoomServer(
         }
         routing {
             get("/health") { call.respondText("ok") }
-            webSocket(Net.WS_PATH) { serve(this) }
+            webSocket(Net.WS_PATH) {
+                try {
+                    // Beyond the cap, hang up at once: a phone should not hold sockets open for a flood.
+                    if (connections.incrementAndGet() <= maxConnections(maxRooms)) serve(this)
+                } finally {
+                    connections.decrementAndGet()
+                }
+            }
         }
     }
 
@@ -274,8 +284,9 @@ class RoomServer(
             }
         }
 
-        return when (val result = room.join(playerId, name, sink)) {
-            is RoomEngine.JoinResult.Joined -> room to playerId
+        val seat = if (playerId.isBlank() || playerId.length > MAX_PLAYER_ID) "" else publicId(room.roomCode, playerId)
+        return when (val result = room.join(seat, name, sink)) {
+            is RoomEngine.JoinResult.Joined -> room to seat
             is RoomEngine.JoinResult.Rejected -> {
                 if (room.playerCount == 0) room.close(null) // a room nobody managed to enter
                 sink.closed(result.message)
@@ -284,7 +295,15 @@ class RoomServer(
         }
     }
 
-    private fun openRoom(): RoomEngine? {
+    /**
+     * What the engine, and so every snapshot, knows a player by. The id a device sends is what lets it back
+     * into its seat (the host's included), so it must never be shown to the other players; a one-way hash can be.
+     */
+    private fun publicId(roomCode: String, playerId: String): String =
+        MessageDigest.getInstance("SHA-256").digest("$roomCode:$playerId".toByteArray()).copyOf(12).toHexString()
+
+    /** One at a time, so that two requests at once cannot both take the last room. */
+    private fun openRoom(): RoomEngine? = synchronized(rooms) {
         repeat(CODE_ATTEMPTS) {
             if (rooms.size >= maxRooms) return null
             val code = newRoomCode()
@@ -302,7 +321,7 @@ class RoomServer(
                 return room
             }
         }
-        return null
+        null
     }
 
     companion object {
@@ -314,6 +333,7 @@ class RoomServer(
         const val ROOM_CODE_ALPHABET = "BCDFGHJKMNPQRSTVWXYZ"
         const val ROOM_CODE_LENGTH = 4
 
+        private const val MAX_PLAYER_ID = 64
         private const val CODE_ATTEMPTS = 50
         private const val HELLO_TIMEOUT_MS = 10_000L
         private const val PING_PERIOD_MS = 5_000L
@@ -323,6 +343,9 @@ class RoomServer(
         private const val FLUSH_MS = 250L
         private const val STOP_GRACE_MS = 100L
         private const val STOP_TIMEOUT_MS = 500L
+
+        /** Full rooms, twice over for reconnects that overlap the old connection, plus some for mistyped codes. */
+        internal fun maxConnections(maxRooms: Int): Int = maxRooms * 16 + 32
 
         fun newRoomCode(random: Random = Random.Default): String =
             String(CharArray(ROOM_CODE_LENGTH) { ROOM_CODE_ALPHABET[random.nextInt(ROOM_CODE_ALPHABET.length)] })

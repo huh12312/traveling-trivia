@@ -389,6 +389,83 @@ class RoomEngineTest {
     }
 
     @Test
+    fun `names survive emoji and invisible characters`() = runTest {
+        val engine = room()
+        val host = engine.seat("h", "abcdefghijklmno\uD83D\uDE00") // the 16th char is half an emoji
+        assertEquals("abcdefghijklmno", host.last.player("h").name)
+        engine.seat("b", "\u200B\u202E\u2066")
+        assertEquals("Player", host.last.player("b").name)
+        engine.seat("c", "Bob\uD83D\uDE00")
+        assertEquals("Bob\uD83D\uDE00", host.last.player("c").name)
+    }
+
+    @Test
+    fun `auto advance is a multiplayer setting and never moves a solo player on`() = runTest {
+        val engine = room(solo = true, code = "")
+        val me = engine.seat("me")
+        engine.startGame("me", timed.copy(autoAdvanceSeconds = 5), three)
+        engine.submitAnswer("me", "Hedwig")
+        assertEquals(0, me.last.round?.reveal?.autoAdvanceMs)
+        pass(60_000)
+        assertEquals(RoomPhase.REVEAL, me.last.phase)
+        assertEquals(0, me.last.round?.index)
+    }
+
+    @Test
+    fun `an answer that beats the deadline by a millisecond counts and one after it does not`() = runTest {
+        val engine = room()
+        val host = engine.seat("h")
+        val ann = engine.seat("a")
+        engine.startGame("h", timed, three)
+        pass(19_999)
+        engine.submitAnswer("h", "Hedwig")
+        pass(1)
+        engine.submitAnswer("a", "Hedwig")
+        assertEquals(RoomPhase.REVEAL, host.last.phase)
+        assertEquals(100, host.last.player("h").score)
+        assertEquals(0, host.last.player("a").score)
+        assertNull(ann.last.round?.yourAnswer)
+        // Two taps on Next (or a tap just as the timer fires) advance only once.
+        engine.next("h")
+        engine.next("h")
+        assertEquals(1, host.last.round?.index)
+    }
+
+    @Test
+    fun `rejoining restores the right view in every phase`() = runTest {
+        val engine = room()
+        val host = engine.seat("h")
+        val ann = engine.seat("a")
+        fun rejoin(old: Seat): Seat {
+            engine.disconnect("a", old)
+            return engine.seat("a")
+        }
+        engine.startGame("h", timed, listOf(q1))
+        engine.submitAnswer("a", "Hedwig")
+        pass(4_000)
+        var back = rejoin(ann)
+        assertEquals("Hedwig", back.last.round?.yourAnswer)
+        assertEquals(16_000, back.last.round?.remainingMs)
+        assertNull(back.last.round?.reveal)
+        engine.submitAnswer("a", "Errol")
+        engine.submitAnswer("h", "Errol")
+        val score = host.last.player("a").score
+        assertTrue(score > 100)
+        back = rejoin(back)
+        assertEquals("Hedwig", back.last.round?.reveal?.correctAnswer)
+        assertEquals(1, back.last.player("a").streak)
+        engine.next("h")
+        back = rejoin(back)
+        assertEquals(RoomPhase.FINISHED, back.last.phase)
+        assertEquals(score, back.last.player("a").score)
+        assertTrue(back.last.player("a").lastRound!!.correct)
+        engine.submitAnswer("a", "Hedwig")
+        engine.next("h")
+        assertEquals(RoomPhase.FINISHED, back.last.phase)
+        assertEquals(score, back.last.player("a").score)
+    }
+
+    @Test
     fun `only the host can start, advance or return to the lobby`() = runTest {
         val engine = room()
         val host = engine.seat("h")

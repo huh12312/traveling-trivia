@@ -166,6 +166,36 @@ class AnswerMatcherTest {
     }
 
     @Test
+    fun `a different name that is spelled almost the same is not a typo`() = check(
+        Case("Frodo Baggins", "Drogo Baggins", false),
+        Case("Aragorn II", "Arathorn II", false),
+        Case("Arathorn II", "Arathorn I", false),
+        Case("Plane crash", "Car crash", false),
+        Case("Old Toby", "Old Took", false),
+        Case("Fili", "Kili", false),
+        Case("Copper", "Hopper", false),
+        Case("Lilo", "Milo", false),
+        Case("Caterpie", "Katerpie", true),
+        Case("Celebi", "Selebi", true),
+        Case("Gimli", "Igmli", true),
+        Case("The Leaky Cauldron", "Te Leaky Cauldron", true),
+        Case("The Goblet of Fire", "goblet fo fire", true),
+    )
+
+    @Test
+    fun `spacing and number words do not matter together`() = check(
+        Case("Thirty-six", "thirtysix", true),
+        Case("The Burrow", "theburrow", true),
+        Case("Mistress Nine", "mistressnine", true),
+        Case("Mistress Nine", "mistress9", true),
+        Case("Borgin & Burkes", "Borgin Burkes", true),
+        Case("Khazad-dûm", "Khazad dum", true),
+        Case("Khazad-dûm", "khazaddum", true),
+        Case("Farfetch'd", "Farfetchd", true),
+        Case("Mr. Mime", "Mr Mime", true),
+    )
+
+    @Test
     fun `normalize produces the documented canonical form`() {
         assertEquals("burrow", AnswerMatcher.normalize("  The   Búrrow! "))
         assertEquals("fred and george", AnswerMatcher.normalize("Fred & George"))

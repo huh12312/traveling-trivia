@@ -38,11 +38,17 @@ object Sessions {
         port: Int = Net.DEFAULT_PORT,
     ): HostedGame {
         val server = RoomServer(requestedPort = port, maxRooms = 1)
-        val actualPort = withContext(Dispatchers.IO) { server.start() }
         val stopped = AtomicBoolean(false)
         val stopServer = {
             // stop() waits for goodbyes to flush, so it gets its own thread rather than the caller's.
             if (stopped.compareAndSet(false, true)) thread(name = "trivia-server-stop", isDaemon = true) { server.stop() }
+        }
+        val actualPort = try {
+            withContext(Dispatchers.IO) { server.start() }
+        } catch (e: Throwable) {
+            // Cancelled while start() was running: it may well have succeeded, with nobody left to stop it.
+            stopServer()
+            throw e
         }
         val loopback = Endpoint("ws://127.0.0.1:$actualPort${Net.WS_PATH}", "127.0.0.1", actualPort, secure = false)
         val remote = RemoteGameSession(scope, loopback, roomCode = null, playerName = playerName, playerId = playerId)

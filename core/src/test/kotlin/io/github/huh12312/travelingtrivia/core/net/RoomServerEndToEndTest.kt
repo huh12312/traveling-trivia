@@ -6,6 +6,7 @@ import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.multipleChoice
 import io.github.huh12312.travelingtrivia.core.question
 import io.github.huh12312.travelingtrivia.core.session.GameSession
+import io.github.huh12312.travelingtrivia.core.session.HostedGame
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.SessionState
@@ -15,8 +16,10 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
 import java.io.IOException
@@ -30,6 +33,7 @@ import java.net.http.WebSocket
 import java.util.concurrent.CompletableFuture
 import java.util.concurrent.CompletionStage
 import java.util.concurrent.CopyOnWriteArrayList
+import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 import kotlin.concurrent.thread
 import kotlin.test.AfterTest
@@ -104,8 +108,8 @@ class RoomServerEndToEndTest {
         val all = listOf(host, ann, bob)
         for (s in all) awaitRoom(s, "three players") { it.players.size == 3 }
         with(awaitPhase(bob, RoomPhase.LOBBY)) {
-            assertEquals("bob-id", youId)
-            assertEquals("host-id", hostId)
+            assertEquals("Hermione 2", you?.name)
+            assertEquals("Hermione", players.single { it.id == hostId }.name)
             assertFalse(isHost)
             assertEquals(listOf("Hermione", "Ann", "Hermione 2"), players.map { it.name })
         }
@@ -123,7 +127,7 @@ class RoomServerEndToEndTest {
 
         // Q1: all three answer; Bob is wrong.
         host.submitAnswer("Hedwig")
-        awaitRoom(ann, "host answered") { r -> r.players.first { it.id == "host-id" }.answered }
+        awaitRoom(ann, "host answered") { r -> r.players.first { it.name == "Hermione" }.answered }
         assertEquals(RoomPhase.QUESTION, (ann.state.value as SessionState.Active).room.phase)
         ann.submitAnswer("Hedwig")
         ann.submitAnswer("Errol") // first answer wins
@@ -156,7 +160,7 @@ class RoomServerEndToEndTest {
         host.next()
 
         val finals = all.map { awaitPhase(it, RoomPhase.FINISHED) }
-        assertEquals(listOf("host-id", "ann-id", "bob-id"), finals.map { it.youId })
+        assertEquals(listOf("Hermione", "Ann", "Hermione 2"), finals.map { it.you?.name })
         for (room in finals) {
             assertNull(room.round)
             assertEquals(finals[0].players, room.players, "every device shows the same scoreboard")
@@ -177,7 +181,7 @@ class RoomServerEndToEndTest {
         // A guest leaving mid-game stays on the board as disconnected; the host leaving ends it for everyone.
         ann.leave()
         assertEquals(SessionState.Closed(null), ann.state.value)
-        awaitRoom(bob, "Ann shown as gone") { r -> !r.players.first { it.id == "ann-id" }.connected }
+        awaitRoom(bob, "Ann shown as gone") { r -> !r.players.first { it.name == "Ann" }.connected }
         host.leave()
         assertEquals(SessionState.Closed(RoomEngine.HOST_LEFT), awaitClosed(bob))
         awaitNoRooms(servers.single())
@@ -304,7 +308,7 @@ class RoomServerEndToEndTest {
 
         relay.accepting = false
         relay.dropConnections()
-        awaitRoom(host, "host sees Ann gone") { r -> !r.players.first { it.id == "ann-id" }.connected }
+        awaitRoom(host, "host sees Ann gone") { r -> !r.players.first { it.name == "Ann" }.connected }
         awaitRoom(ann, "Ann sees herself offline") { it.you?.connected == false }
         // The game goes on without her.
         host.next()
@@ -362,7 +366,7 @@ class RoomServerEndToEndTest {
 
         relay.accepting = false
         relay.dropConnections()
-        awaitRoom(ann, "host shown offline") { r -> !r.players.first { it.id == "host-id" }.connected }
+        awaitRoom(ann, "host shown offline") { r -> !r.players.first { it.name == "Host" }.connected }
         assertEquals(SessionState.Closed(RoomEngine.HOST_GONE), awaitClosed(ann))
         assertEquals(SessionState.Closed(RemoteGameSession.LOST_CONNECTION), awaitClosed(host))
         awaitNoRooms(servers.single())
@@ -436,6 +440,167 @@ class RoomServerEndToEndTest {
         assertFailsWith<IOException> { server.start() }
     }
 
+    @Test
+    fun `knowing the ids shown in a snapshot does not let a guest take another seat`() {
+        val port = server().port
+        val host = create(port, "Host", "host-secret")
+        val code = awaitPhase(host, RoomPhase.LOBBY).roomCode
+        val mallory = Sessions.join(scope, "127.0.0.1:$port", code, "Mallory", "mallory-secret")
+        val seen = awaitRoom(mallory, "both in lobby") { it.players.size == 2 }
+
+        val spy = RawClient(port)
+        spy.send(Protocol.encode(ClientMessage.JoinRoom(Protocol.VERSION, code, seen.hostId, "Fake host")))
+        val fake = assertIs<ServerMessage.Snapshot>(Protocol.decodeServer(spy.awaitFrame { true })).room
+        assertFalse(fake.isHost, "a guest became the host by replaying the host's public id")
+        assertIs<SessionState.Active>(host.state.value)
+        assertTrue(spy.frames.none { "host-secret" in it || "mallory-secret" in it }, "a private id was sent to another player")
+
+        // The real host, who knows the private id, can still come back to the host's seat.
+        val again = Sessions.join(scope, "127.0.0.1:$port", code, "Host", "host-secret")
+        assertTrue(awaitPhase(again, RoomPhase.LOBBY).isHost)
+    }
+
+    @Test
+    fun `guests always hear that the host left, however the shutdown is timed`() {
+        repeat(15) { round ->
+            val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = 0) }
+            val friends = (1..3).map { Sessions.join(scope, "127.0.0.1:${hosted.port}", hosted.roomCode, "F$it", "f$it") }
+            for (f in friends) awaitRoom(f, "everyone in lobby") { it.players.size == 4 }
+            hosted.close()
+            for (f in friends) assertEquals(SessionState.Closed(RoomEngine.HOST_LEFT), awaitClosed(f, 3_000), "round $round")
+        }
+    }
+
+    @Test
+    fun `giving up on hosting while the server is starting leaves nothing listening`() {
+        val base = ServerSocket(0).use { it.localPort }.coerceAtMost(65_500)
+        for (wait in listOf(0L, 1L, 2L, 4L, 8L, 12L, 20L, 30L, 50L)) {
+            runBlocking {
+                var finished: HostedGame? = null
+                val hosting = scope.launch { finished = Sessions.host(scope, "Host", "host-id", port = base) }
+                delay(wait)
+                hosting.cancelAndJoin()
+                finished?.close() // it got there first, so stopping it is up to us
+            }
+        }
+        for (port in base until base + RoomServer.PORT_ATTEMPTS) awaitPortFree(port)
+    }
+
+    @Test
+    fun `a second game can be hosted on the same port straight after the first`() {
+        val base = ServerSocket(0).use { it.localPort }.coerceAtMost(65_500)
+        repeat(4) {
+            val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = base) }
+            assertEquals(base, hosted.port, "game $it")
+            val friend = Sessions.join(scope, "127.0.0.1:${hosted.port}", hosted.roomCode, "Friend", "friend-id")
+            awaitRoom(friend, "friend in lobby") { r -> r.players.size == 2 }
+            hosted.close()
+            awaitPortFree(hosted.port)
+        }
+    }
+
+    @Test
+    fun `hosting many games does not pile up threads`() {
+        fun play() {
+            val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = 0) }
+            val friend = Sessions.join(scope, "127.0.0.1:${hosted.port}", hosted.roomCode, "Friend", "friend-id")
+            awaitRoom(friend, "friend in lobby") { it.players.size == 2 }
+            hosted.close()
+            awaitClosed(friend)
+            awaitPortFree(hosted.port)
+        }
+        play()
+        Thread.sleep(1_000)
+        val before = Thread.getAllStackTraces().keys.map { it.name }
+        repeat(8) { play() }
+        Thread.sleep(2_000)
+        val after = Thread.getAllStackTraces().keys.map { it.name }
+        assertTrue(after.size <= before.size + 12, "threads went from ${before.size} to ${after.size}:\n" + after.sorted().joinToString("\n"))
+    }
+
+    @Test
+    fun `while offline the countdown on screen keeps going down`() {
+        val port = server().port
+        val relay = Relay(port).also { closeables += it }
+        val host = create(port, "Host", "host-id")
+        val code = awaitPhase(host, RoomPhase.LOBBY).roomCode
+        val ann = Sessions.join(scope, "127.0.0.1:${relay.port}", code, "Ann", "ann-id")
+        awaitPhase(ann, RoomPhase.LOBBY)
+        awaitRoom(host, "Ann joined") { it.players.size == 2 }
+        host.startGame(config, listOf(q1))
+        awaitPhase(ann, RoomPhase.QUESTION, 0)
+        Thread.sleep(1_500)
+
+        relay.accepting = false
+        relay.dropConnections()
+        val offline = awaitRoom(ann, "Ann offline") { it.you?.connected == false }
+        // The UI restarts its countdown from remainingMs whenever a snapshot arrives.
+        assertTrue(offline.round!!.remainingMs <= 28_600, "countdown jumped back to ${offline.round?.remainingMs}")
+    }
+
+    @Test
+    fun `junk from a player is ignored and an oversized frame only costs them their connection`() {
+        val port = server().port
+        val host = create(port, "Host", "host-id")
+        val code = awaitPhase(host, RoomPhase.LOBBY).roomCode
+        val pest = RawClient(port)
+        pest.send(Protocol.encode(ClientMessage.JoinRoom(Protocol.VERSION, code, "pest-id", "Pest")))
+        awaitRoom(host, "pest joined") { it.players.size == 2 }
+        host.startGame(config, listOf(q1, q3))
+        awaitPhase(host, RoomPhase.QUESTION, 0)
+        for (junk in listOf(
+            "", "null", "[]", "42", "{", """{"type":"nope"}""", """{"type":"answer"}""", """{"type":"answer","answer":{"a":1}}""",
+            """{"type":"answer","answer":"Hedwig","questionIndex":"x"}""", """{"type":"answer","answer":"Hedwig","questionIndex":99999999999}""",
+            """{"type":"start","config":7,"questions":null}""", "[".repeat(100_000), """{"type":"answer","answer":""" + "[".repeat(100_000),
+            Protocol.encode(ClientMessage.Next), Protocol.encode(ClientMessage.BackToLobby),
+            Protocol.encode(ClientMessage.StartGame(config, listOf(q3))), Protocol.encode(ClientMessage.CreateRoom(1, "x", "x")),
+        )) pest.send(junk)
+        pest.send(Protocol.encode(ClientMessage.SubmitAnswer("Errol", 0)))
+        val room = awaitRoom(host, "the pest's real answer still counts") { r -> r.players.last().answered }
+        assertEquals(RoomPhase.QUESTION, room.phase)
+        assertEquals(q1.question.prompt, room.round?.prompt)
+
+        quietly { pest.send("x".repeat(600 * 1024)) }
+        awaitRoom(host, "pest cut off") { r -> !r.players.last().connected }
+        host.submitAnswer("Hedwig")
+        awaitPhase(host, RoomPhase.REVEAL, 0)
+    }
+
+    @Test
+    fun `a flood of idle connections is capped and players can still join afterwards`() {
+        val port = server(maxRooms = 1).port
+        val host = create(port, "Host", "host-id")
+        val code = awaitPhase(host, RoomPhase.LOBBY).roomCode
+        val flood = (1..RoomServer.maxConnections(1) + 20).map { RawClient(port) }
+        val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(5)
+        while (flood.count { it.closed } < 20 && System.nanoTime() < deadline) Thread.sleep(20)
+        assertTrue(flood.count { it.closed } >= 20, "only ${flood.count { it.closed }} of ${flood.size} were turned away")
+        assertIs<SessionState.Active>(host.state.value)
+        flood.forEach { it.abort() }
+        Thread.sleep(500)
+        awaitRoom(Sessions.join(scope, "127.0.0.1:$port", code, "Friend", "friend-id"), "friend joined") { it.players.size == 2 }
+    }
+
+    @Test
+    fun `simultaneous create requests cannot exceed the room limit`() {
+        repeat(10) {
+            val server = server(maxRooms = 1)
+            val clients = (1..12).map { RawClient(server.port) }
+            val go = CountDownLatch(1)
+            val senders = clients.mapIndexed { i, c ->
+                thread {
+                    go.await()
+                    c.send(Protocol.encode(ClientMessage.CreateRoom(Protocol.VERSION, "p$i", "P$i")))
+                }
+            }
+            go.countDown()
+            senders.forEach { it.join() }
+            clients.forEach { c -> c.awaitFrame { true } }
+            assertEquals(1, server.roomCodes.size)
+            server.stop()
+        }
+    }
+
     // ---- helpers ----
 
     private companion object {
@@ -500,6 +665,21 @@ class RoomServerEndToEndTest {
                 Thread.sleep(20)
             }
             throw AssertionError("no matching frame; got:\n" + frames.joinToString("\n"))
+        }
+
+        @Volatile
+        var closed = false
+            private set
+
+        fun abort() = socket.abort()
+
+        override fun onClose(webSocket: WebSocket, statusCode: Int, reason: String): CompletionStage<*>? {
+            closed = true
+            return null
+        }
+
+        override fun onError(webSocket: WebSocket, error: Throwable) {
+            closed = true
         }
 
         override fun onText(webSocket: WebSocket, data: CharSequence, last: Boolean): CompletionStage<*> {

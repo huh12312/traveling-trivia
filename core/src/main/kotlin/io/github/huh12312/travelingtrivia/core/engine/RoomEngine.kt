@@ -155,7 +155,8 @@ class RoomEngine(
         }
         val settled = config.copy(
             secondsPerQuestion = seconds,
-            autoAdvanceSeconds = config.autoAdvanceSeconds.coerceIn(0, MAX_AUTO_ADVANCE_SECONDS),
+            // A multiplayer-only setting: a solo player always moves on when ready.
+            autoAdvanceSeconds = if (solo) 0 else config.autoAdvanceSeconds.coerceIn(0, MAX_AUTO_ADVANCE_SECONDS),
         )
         this.config = settled
         this.questions = questions.take(GameConfig.MAX_QUESTIONS).map(::playable)
@@ -346,18 +347,22 @@ class RoomEngine(
     }
 
     private fun uniqueName(requested: String): String {
-        val clean = requested.filter { !it.isISOControl() }.trim().replace(Regex("\\s+"), " ")
-            .take(MAX_NAME_LENGTH).trim().ifEmpty { "Player" }
+        val visible = requested.take(MAX_RAW_NAME).filter { !it.isISOControl() && it !in invisible }
+        val clean = shorten(visible.trim().replace(Regex("\\s+"), " "), MAX_NAME_LENGTH).ifEmpty { "Player" }
         val taken = players.values.map { it.name.lowercase() }.toSet()
         if (clean.lowercase() !in taken) return clean
         var n = 2
         while (true) {
             val suffix = " $n"
-            val candidate = clean.take(MAX_NAME_LENGTH - suffix.length).trim() + suffix
+            val candidate = shorten(clean, MAX_NAME_LENGTH - suffix.length) + suffix
             if (candidate.lowercase() !in taken) return candidate
             n++
         }
     }
+
+    /** Cuts without leaving half an emoji behind. */
+    private fun shorten(text: String, length: Int): String =
+        text.take(length).let { if (it.isNotEmpty() && it.last().isHighSurrogate()) it.dropLast(1) else it }.trim()
 
     private fun broadcast() {
         if (closed) return
@@ -429,6 +434,10 @@ class RoomEngine(
         const val MAX_NAME_LENGTH = 16
         const val HOST_LEFT = "The host ended the game"
         const val HOST_GONE = "The host lost connection, so the game has ended"
+
+        /** Zero-width and text-direction characters: a name made of these looks blank or garbles the scoreboard. */
+        private val invisible = ('\u200B'..'\u200C') + ('\u200E'..'\u200F') + ('\u202A'..'\u202E') + ('\u2060'..'\u2069') + '\uFEFF'
+        private const val MAX_RAW_NAME = 200
         private const val MAX_ID_LENGTH = 64
         private const val MAX_ANSWER_LENGTH = 120
         private const val MAX_SECONDS_PER_QUESTION = 300

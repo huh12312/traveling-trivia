@@ -21,6 +21,11 @@ import kotlin.math.abs
  * Guards against rewarding a wrong answer: a blank never matches, an input equal to one of the
  * question's distractors never matches, a typo may not change a number ("Route 2" is not "Route 1"),
  * and a typo that lands at least as close to a distractor as to the answer is not accepted.
+ *
+ * Many wrong answers are real names that happen to be spelled almost like the right one, so edits are
+ * also limited word by word: "Drogo Baggins" is not a typo of "Frodo Baggins" (two edits in a
+ * five-letter word), "Arathorn I" is not "Arathorn II", and in a short answer the first letter must be
+ * right or at least sound alike ("Kili" is not "Fili", but "Katerpie" is "Caterpie").
  */
 object AnswerMatcher {
     private const val MAX_INPUT = 120
@@ -38,6 +43,12 @@ object AnswerMatcher {
         'ø' to "o", 'ł' to "l", 'ß' to "ss", 'æ' to "ae", 'œ' to "oe", 'đ' to "d", 'ð' to "d", 'þ' to "th", 'ı' to "i",
     )
 
+    /** Short tokens that name something rather than spell it; one letter makes a different answer. */
+    private val romanNumerals = setOf("i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x")
+
+    /** First letters a player spelling by ear could mix up. */
+    private val soundAlikes = listOf("cksq", "gj", "eiy")
+
     private val marks = Regex("\\p{M}+")
     private val apostrophes = Regex("['’‘`´]")
     private val separators = Regex("[^\\p{L}\\p{N}]+")
@@ -51,8 +62,8 @@ object AnswerMatcher {
         if (typed in wrong) return false
 
         val targets = (listOf(question.answer) + question.aliases).map(::normalize).filter { it.isNotEmpty() }.distinct()
-        val typedCompact = typed.replace(" ", "")
-        if (targets.any { it == typed || it.replace(" ", "") == typedCompact }) return true
+        val typedForms = spacelessForms(input.take(MAX_INPUT))
+        if ((listOf(question.answer) + question.aliases).any { target -> spacelessForms(target).any { it in typedForms } }) return true
 
         val typedDigits = digitsIn(typed)
         var best = Int.MAX_VALUE
@@ -61,14 +72,58 @@ object AnswerMatcher {
             if (allowed == 0 || abs(target.length - typed.length) > allowed) continue
             if (digitsIn(target) != typedDigits) continue
             val distance = editDistance(typed, target)
-            if (distance <= allowed && distance < best) best = distance
+            if (distance <= allowed && distance < best && plausibleTypo(typed, target)) best = distance
         }
-        if (best == Int.MAX_VALUE) return false
+        if (best == Int.MAX_VALUE) {
+            // The typo may be in the article itself ("Te Leaky Cauldron"), which then was not recognised as one.
+            val whole = withArticle(input.take(MAX_INPUT))
+            val articleTypo = (listOf(question.answer) + question.aliases).any { answer ->
+                val target = withArticle(answer)
+                startsWithArticle(whole) != startsWithArticle(target) && target.length > 7 &&
+                    digitsIn(target) == typedDigits && editDistance(whole, target) == 1
+            }
+            if (!articleTypo) return false
+            best = 1
+        }
         return wrong.none { editDistance(typed, it) <= best }
     }
 
     /** The canonical form both the input and the accepted answers are reduced to before comparing. */
     fun normalize(text: String): String {
+        val tokens = words(text).map { numberWords[it] ?: it }
+        return dropArticle(tokens).joinToString(" ")
+    }
+
+    private fun withArticle(text: String) = words(text).joinToString(" ") { numberWords[it] ?: it }
+
+    private fun startsWithArticle(words: String) = words.substringBefore(' ') in articles
+
+    private fun dropArticle(tokens: List<String>) = if (tokens.size > 1 && tokens.first() in articles) tokens.drop(1) else tokens
+
+    /**
+     * Ways of writing [text] that count as the same however it is spaced: with number words as digits,
+     * as spelled ("Thirty-six" = "thirtysix"), without "and", and with a leading article run into the next word.
+     */
+    private fun spacelessForms(text: String): Set<String> {
+        val all = words(text)
+        val spelled = dropArticle(all)
+        return listOf(spelled, spelled.filter { it != "and" }).flatMapTo(HashSet()) { form ->
+            listOf(joinWithDigits(form), form.joinToString(""))
+        }.apply { add(all.joinToString("")) }.filterTo(HashSet()) { it.isNotEmpty() }
+    }
+
+    /** Number words become digits, but a gap stays between two numbers: "twenty two" is not 202. */
+    private fun joinWithDigits(words: List<String>) = buildString {
+        words.forEachIndexed { i, word ->
+            val digits = numberWords[word]
+            val touchesNumber = isNotEmpty() && last().isDigit() && (digits ?: word).first().isDigit()
+            if (touchesNumber && (digits != null || words[i - 1] in numberWords)) append(' ')
+            append(digits ?: word)
+        }
+    }
+
+    /** Lowercase words without accents or punctuation. */
+    private fun words(text: String): List<String> {
         val folded = buildString(text.length) {
             for (c in text.lowercase()) append(foldedLetters[c] ?: c)
         }
@@ -77,10 +132,28 @@ object AnswerMatcher {
             .lowercase()
             .replace("&", " and ")
             .replace(apostrophes, "")
-        val tokens = plain.split(separators).filter { it.isNotEmpty() }.map { numberWords[it] ?: it }
-        val meaningful = if (tokens.size > 1 && tokens.first() in articles) tokens.drop(1) else tokens
-        return meaningful.joinToString(" ")
+        return plain.split(separators).filter { it.isNotEmpty() }
     }
+
+    /** False when the edits between two already-close strings fall where they make a different name. */
+    private fun plausibleTypo(typed: String, target: String): Boolean {
+        val typedWords = typed.split(' ')
+        val targetWords = target.split(' ')
+        // A missing or extra space moved the word boundaries; only the overall allowance applies.
+        if (typedWords.size != targetWords.size) return true
+        if (allowedEdits(target) == 1 && !startsAlike(typed, target)) return false
+        return typedWords.zip(targetWords).all { (a, b) -> a == b || plausibleWordTypo(a, b) }
+    }
+
+    private fun plausibleWordTypo(typed: String, target: String): Boolean {
+        if (target.length == 1 || target in romanNumerals) return false
+        return target.length > 7 || editDistance(typed, target) <= 1
+    }
+
+    private fun startsAlike(typed: String, target: String): Boolean =
+        typed.first() == target.first() ||
+            typed.startsWith(target.take(2).reversed()) || // the first two letters swapped
+            soundAlikes.any { typed.first() in it && target.first() in it }
 
     /** Typos forgiven for a normalised target of this shape. */
     fun allowedEdits(normalizedTarget: String): Int = when {

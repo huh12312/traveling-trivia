@@ -3,6 +3,7 @@ package io.github.huh12312.travelingtrivia.core.net
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
 import io.github.huh12312.travelingtrivia.core.session.GameSession
+import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
@@ -81,6 +82,10 @@ class RemoteGameSession(
 
     @Volatile
     private var client: HttpClient? = null
+
+    /** The last snapshot received and when. Only touched by [job]. */
+    private var lastRoom: RoomSnapshot? = null
+    private var lastRoomAt = 0L
 
     private val job: Job = scope.launch(Dispatchers.IO) { run() }
 
@@ -196,6 +201,8 @@ class RemoteGameSession(
                                     joined = true
                                     connected = true
                                     roomCode = room.roomCode
+                                    lastRoom = room
+                                    lastRoomAt = nowMs()
                                     _state.update { if (it is SessionState.Closed) it else SessionState.Active(room) }
                                 }
                                 is ServerMessage.Closed -> {
@@ -230,10 +237,21 @@ class RemoteGameSession(
         }
     }
 
-    private fun showDisconnected() = _state.update { current ->
-        if (current !is SessionState.Active) return@update current
-        val room = current.room
-        SessionState.Active(room.copy(players = room.players.map { if (it.id == room.youId) it.copy(connected = false) else it }))
+    /** Shows the last snapshot again with us offline, and its clocks moved on by the time since it arrived. */
+    private fun showDisconnected() {
+        val room = lastRoom ?: return
+        val age = nowMs() - lastRoomAt
+        val aged = room.copy(
+            players = room.players.map { if (it.id == room.youId) it.copy(connected = false) else it },
+            round = room.round?.let { round ->
+                round.copy(
+                    remainingMs = (round.remainingMs - age).coerceAtLeast(0),
+                    // 0 would mean "waiting for the host", so a running countdown stops at 1.
+                    reveal = round.reveal?.let { if (it.autoAdvanceMs > 0) it.copy(autoAdvanceMs = (it.autoAdvanceMs - age).coerceAtLeast(1)) else it },
+                )
+            },
+        )
+        _state.update { if (it is SessionState.Active) SessionState.Active(aged) else it }
     }
 
     private fun http(): HttpClient = client ?: HttpClient(OkHttp) {

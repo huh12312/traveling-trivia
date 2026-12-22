@@ -14,6 +14,9 @@ import kotlinx.serialization.json.Json
  * A connection opens with exactly one [ClientMessage.CreateRoom] or [ClientMessage.JoinRoom], both of
  * which carry the protocol version. The server answers with a stream of [ServerMessage.Snapshot]s, or
  * a single [ServerMessage.Closed] explaining why not. `Closed` is always the last message on a connection.
+ *
+ * The `playerId` a device sends is its private key to its seat. Snapshots identify players by a different,
+ * per-room id derived from it, so nobody can take over a seat with what they see on their own screen.
  */
 object Protocol {
     /** Bump on any change an older app could not understand. */
