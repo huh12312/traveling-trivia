@@ -1,6 +1,7 @@
 package io.github.huh12312.travelingtrivia.core.session
 
 import io.github.huh12312.travelingtrivia.core.net.Endpoint
+import io.github.huh12312.travelingtrivia.core.net.MessageLink
 import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
 import io.github.huh12312.travelingtrivia.core.net.RoomServer
@@ -65,7 +66,7 @@ object Sessions {
                 }
             }
             return when (val first = remote.state.first { it !is SessionState.Connecting }) {
-                is SessionState.Active -> HostedGame(session, actualPort, first.room.roomCode)
+                is SessionState.Active -> HostedGame(session, actualPort, first.room.roomCode, server)
                 else -> throw IOException((first as? SessionState.Closed)?.message ?: "Could not start hosting a game")
             }
         } catch (e: Throwable) {
@@ -92,6 +93,22 @@ object Sessions {
         playerId: String,
     ): GameSession = RemoteGameSession(scope, Net.parseAddress(address), roomCode, playerName, playerId)
 
+    /**
+     * Joins a friend's game over links from [connect] instead of the network. Otherwise the same as joining by address.
+     *
+     * @param connect opens a new link to the host's device; called again whenever the connection has to be
+     * restored. See the matching [RemoteGameSession] constructor.
+     * @param timings raise `connectTimeoutMs` (and `reconnectWindowMs` with it) for a transport that is slow to connect
+     */
+    fun join(
+        scope: CoroutineScope,
+        connect: suspend () -> MessageLink,
+        roomCode: String,
+        playerName: String,
+        playerId: String,
+        timings: RemoteGameSession.Timings = RemoteGameSession.Timings(),
+    ): GameSession = RemoteGameSession(scope, connect, roomCode, playerName, playerId, timings)
+
     private val SERVER_WATCH = CoroutineScope(Dispatchers.Default)
 }
 
@@ -103,7 +120,11 @@ class HostedGame internal constructor(
     val port: Int,
     /** The four-letter code friends type to join. */
     val roomCode: String,
+    private val server: RoomServer,
 ) {
+    /** Lets in a friend who is connected by something other than the network. See [RoomServer.attach]. */
+    fun attach(link: MessageLink) = server.attach(link)
+
     /** Same as `session.leave()`. Safe to call more than once. */
     fun close() = session.leave()
 }

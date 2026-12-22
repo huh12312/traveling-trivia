@@ -9,8 +9,8 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
 /**
- * The wire format between a player's device and a room server: one JSON object per WebSocket text
- * frame, with a `type` field naming the message.
+ * The wire format between a player's device and a room server: one JSON object per message of a
+ * [MessageLink] (on a WebSocket, one text frame), with a `type` field naming the message.
  *
  * A connection opens with exactly one [ClientMessage.CreateRoom] or [ClientMessage.JoinRoom], both of
  * which carry the protocol version. The server answers with a stream of [ServerMessage.Snapshot]s, or

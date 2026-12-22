@@ -10,24 +10,25 @@ import io.ktor.server.engine.embeddedServer
 import io.ktor.server.response.respondText
 import io.ktor.server.routing.get
 import io.ktor.server.routing.routing
-import io.ktor.server.websocket.DefaultWebSocketServerSession
 import io.ktor.server.websocket.WebSockets
 import io.ktor.server.websocket.webSocket
-import io.ktor.websocket.CloseReason
-import io.ktor.websocket.Frame
-import io.ktor.websocket.close
-import io.ktor.websocket.readText
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.DelicateCoroutinesApi
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.selects.select
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.intOrNull
 import kotlinx.serialization.json.jsonObject
@@ -43,6 +44,7 @@ import kotlin.random.Random
 
 /**
  * The game server: a WebSocket endpoint at `/ws` (see [Protocol]) and a plain `GET /health`.
+ * Players on any other transport come in through [attach], and can share a room with the WebSocket ones.
  * It runs unchanged inside the Android app (the host's phone) and headless on a PC or in Docker.
  *
  * Rooms are held in memory by four-letter code. Whoever sends "create room" is that room's host;
@@ -70,6 +72,16 @@ class RoomServer(
     private class EndedRoom(val message: String?, val unaware: MutableSet<String>)
     private val stopped = AtomicBoolean(false)
     private var server: EmbeddedServer<*, *>? = null
+
+    internal val connectionCount: Int get() = connections.get()
+
+    /** How long a new connection may take to say what it wants. Tests shorten it. */
+    @Volatile
+    internal var helloTimeoutMs = HELLO_TIMEOUT_MS
+
+    /** How long one message may take to hand over before the player counts as gone. Tests shorten it. */
+    @Volatile
+    internal var sendTimeoutMs = SEND_TIMEOUT_MS
 
     /** The port actually bound. 0 until [start] has returned. */
     @Volatile
@@ -146,6 +158,30 @@ class RoomServer(
         scope.cancel()
     }
 
+    /**
+     * Serves a player who is connected by [link] exactly like one on a WebSocket: the same handshake, checks,
+     * limits and goodbyes. Returns at once. From here on the link belongs to the server, which closes it when the
+     * player leaves, is refused or has been told that the room closed. Keep attaching links until [stop] has
+     * returned, so that a guest coming back at the last moment can hear how the game ended; after that
+     * they are just closed.
+     *
+     * @throws IllegalStateException if the server has not been started
+     */
+    @OptIn(DelicateCoroutinesApi::class, ExperimentalCoroutinesApi::class)
+    fun attach(link: MessageLink) {
+        check(port != 0 || stopped.get()) { "Start the server before attaching links" }
+        // ATOMIC: even if the server has stopped by now, this runs far enough to close the link.
+        scope.launch(start = CoroutineStart.ATOMIC) {
+            try {
+                accept(link)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                log("A connection failed: $e")
+            }
+        }
+    }
+
     private fun anyoneUnaware(): Boolean = synchronized(endedRooms) { endedRooms.values.any { it.unaware.isNotEmpty() } }
 
     private inline fun waitUntil(timeoutMs: Long, done: () -> Boolean) {
@@ -171,23 +207,38 @@ class RoomServer(
         install(WebSockets) {
             pingPeriodMillis = PING_PERIOD_MS
             timeoutMillis = PING_TIMEOUT_MS
-            maxFrameSize = MAX_FRAME_BYTES
+            maxFrameSize = MessageLinks.MAX_MESSAGE_BYTES.toLong()
         }
         routing {
             get("/health") { call.respondText("ok") }
-            webSocket(Net.WS_PATH) {
-                try {
-                    // Beyond the cap, hang up at once: a phone should not hold sockets open for a flood.
-                    if (connections.incrementAndGet() <= maxConnections(maxRooms)) serve(this)
-                } finally {
-                    connections.decrementAndGet()
-                }
-            }
+            webSocket(Net.WS_PATH) { accept(WebSocketLink(this)) }
         }
     }
 
-    /** One connection, from its first frame to its last. */
-    private suspend fun serve(ws: DefaultWebSocketServerSession) {
+    /** A new connection of any kind. Returns when it is over, with [link] closed. */
+    private suspend fun accept(link: MessageLink) {
+        try {
+            // Beyond the cap, hang up at once: a phone should not hold connections open for a flood.
+            if (connections.incrementAndGet() <= maxConnections(maxRooms)) serve(link)
+        } finally {
+            withContext(NonCancellable) { hangUp(link) }
+            connections.decrementAndGet()
+        }
+    }
+
+    private suspend fun hangUp(link: MessageLink) {
+        try {
+            withTimeoutOrNull(CLOSE_TIMEOUT_MS) { link.close() }
+        } catch (_: Exception) {
+            // It was broken already.
+        }
+    }
+
+    /** The next message, or null once the client is gone or has sent more than it may. */
+    private suspend fun receive(link: MessageLink): String? = link.receive()?.takeUnless(MessageLinks::isOversized)
+
+    /** One connection, from its first message to its last. */
+    private suspend fun serve(link: MessageLink): Unit = coroutineScope {
         val outbox = Channel<ServerMessage>(Channel.UNLIMITED)
         val sink = object : RoomEngine.Sink {
             override fun snapshot(room: RoomSnapshot) {
@@ -199,31 +250,24 @@ class RoomServer(
                 outbox.close()
             }
         }
-        // Everything the client is told goes through this one writer, so frames never interleave.
-        val writer = ws.launch {
+        // Everything the client is told goes through this one writer, so messages never interleave.
+        val writer = launch {
             try {
-                for (message in outbox) ws.send(Frame.Text(Protocol.encode(message)))
-                ws.close(CloseReason(CloseReason.Codes.NORMAL, ""))
+                for (message in outbox) {
+                    withTimeoutOrNull(sendTimeoutMs) { link.send(Protocol.encode(message)) } ?: return@launch
+                }
+                hangUp(link)
             } catch (e: CancellationException) {
                 throw e
             } catch (_: Exception) {
-                // The client is gone; the read loop below notices and cleans up.
+                // The client is gone; that ends the connection below.
             }
         }
 
         var room: RoomEngine? = null
         var playerId = ""
         try {
-            val hello = withTimeoutOrNull(HELLO_TIMEOUT_MS) {
-                var text: String? = null
-                for (frame in ws.incoming) {
-                    if (frame is Frame.Text) {
-                        text = frame.readText()
-                        break
-                    }
-                }
-                text
-            }
+            val hello = withTimeoutOrNull(helloTimeoutMs) { receive(link) }
             val entered = if (hello == null) null else enter(hello, sink) { message ->
                 outbox.trySend(ServerMessage.Closed(message, unknownRoom = true))
                 outbox.close()
@@ -232,36 +276,47 @@ class RoomServer(
                 // enter() has already queued the reason; a silent or vanished client just gets hung up on.
                 if (hello == null) outbox.close()
                 writer.join()
-                return
+                return@coroutineScope
             }
             room = entered.first
             playerId = entered.second
 
-            while (true) {
-                // Once the writer has said goodbye (room closed, player left or replaced) there is nothing
-                // more to read; returning lets the socket be closed instead of waiting on the client.
-                val frame = select<Frame?> {
-                    ws.incoming.onReceiveCatching { it.getOrNull() }
-                    writer.onJoin { null }
-                } ?: break
-                if (frame !is Frame.Text) continue
-                when (val message = Protocol.decodeClient(frame.readText())) {
-                    is ClientMessage.PlanGame -> room.planGame(playerId, message.planned)
-                    is ClientMessage.StartGame -> room.startGame(playerId, message.config, message.questions)
-                    is ClientMessage.SubmitAnswer -> room.submitAnswer(playerId, message.answer, message.questionIndex)
-                    ClientMessage.Next -> room.next(playerId)
-                    ClientMessage.BackToLobby -> room.backToLobby(playerId)
-                    ClientMessage.Leave -> room.leave(playerId)
-                    is ClientMessage.CreateRoom, is ClientMessage.JoinRoom, null -> Unit
+            val reader = launch {
+                try {
+                    while (true) handle(receive(link) ?: break, entered.first, entered.second)
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (_: Exception) {
+                    // The connection broke; to the game that is the same as the player dropping out.
                 }
             }
+            // Once the writer has said goodbye (room closed, player left or replaced) there is nothing
+            // more to read; returning lets the link be closed instead of waiting on the client.
+            select<Unit> {
+                reader.onJoin {}
+                writer.onJoin {}
+            }
+            reader.cancel()
         } catch (e: CancellationException) {
             throw e
         } catch (_: Exception) {
-            // The connection broke; to the game that is the same as the player dropping out.
+            // The connection broke before the player was in.
         } finally {
             room?.disconnect(playerId, sink)
             outbox.close()
+            writer.cancel()
+        }
+    }
+
+    private fun handle(text: String, room: RoomEngine, playerId: String) {
+        when (val message = Protocol.decodeClient(text)) {
+            is ClientMessage.PlanGame -> room.planGame(playerId, message.planned)
+            is ClientMessage.StartGame -> room.startGame(playerId, message.config, message.questions)
+            is ClientMessage.SubmitAnswer -> room.submitAnswer(playerId, message.answer, message.questionIndex)
+            ClientMessage.Next -> room.next(playerId)
+            ClientMessage.BackToLobby -> room.backToLobby(playerId)
+            ClientMessage.Leave -> room.leave(playerId)
+            is ClientMessage.CreateRoom, is ClientMessage.JoinRoom, null -> Unit
         }
     }
 
@@ -376,7 +431,10 @@ class RoomServer(
         private const val HELLO_TIMEOUT_MS = 10_000L
         private const val PING_PERIOD_MS = 5_000L
         private const val PING_TIMEOUT_MS = 10_000L
-        private const val MAX_FRAME_BYTES = 512 * 1024L
+
+        /** Longer than the pings take to give up on a WebSocket, so this only ever ends other links. */
+        private const val SEND_TIMEOUT_MS = 20_000L
+        private const val CLOSE_TIMEOUT_MS = 2_000L
         private const val JANITOR_PERIOD_MS = 60_000L
         private const val FLUSH_MS = 250L
         private const val MAX_FLUSH_MS = 750L

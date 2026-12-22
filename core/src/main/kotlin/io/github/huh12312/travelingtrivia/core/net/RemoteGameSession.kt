@@ -9,12 +9,8 @@ import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
-import io.ktor.client.plugins.websocket.DefaultClientWebSocketSession
 import io.ktor.client.plugins.websocket.WebSockets
 import io.ktor.client.plugins.websocket.webSocketSession
-import io.ktor.websocket.Frame
-import io.ktor.websocket.close
-import io.ktor.websocket.readText
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -35,8 +31,9 @@ import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 
 /**
- * A [GameSession] played over a WebSocket to a [RoomServer], whether that server is on this device
- * (hosting), on a friend's phone, or on a PC.
+ * A [GameSession] played over a connection to a [RoomServer], whether that server is on this device
+ * (hosting), on a friend's phone, or on a PC. The connection is a WebSocket to an [Endpoint] or, with the other
+ * constructor, any [MessageLink]; everything below is the same for both.
  *
  * - Starts in [SessionState.Connecting]. If the server cannot be reached, or refuses (wrong code,
  *   room full, version mismatch), the session ends in [SessionState.Closed] with a message for the
@@ -46,26 +43,58 @@ import java.util.concurrent.atomic.AtomicBoolean
  *   this player marked `connected = false`. After that: `Closed("Lost connection to the game")`.
  * - Cancelling [scope] releases everything, like [leave].
  *
- * @param endpoint where the server is; null (an address that could not be parsed) closes immediately with a message
  * @param roomCode the room to join, or null to create a new room and become its host
  */
-class RemoteGameSession(
+class RemoteGameSession private constructor(
     private val scope: CoroutineScope,
-    private val endpoint: Endpoint?,
+    private val transport: Transport?,
     roomCode: String?,
     private val playerName: String,
     private val playerId: String,
-    private val timings: Timings = Timings(),
-    private val protocolVersion: Int = Protocol.VERSION,
+    private val timings: Timings,
+    private val protocolVersion: Int,
 ) : GameSession {
 
+    /**
+     * Plays over a WebSocket.
+     *
+     * @param endpoint where the server is; null (an address that could not be parsed) closes immediately with a message
+     */
+    constructor(
+        scope: CoroutineScope,
+        endpoint: Endpoint?,
+        roomCode: String?,
+        playerName: String,
+        playerId: String,
+        timings: Timings = Timings(),
+        protocolVersion: Int = Protocol.VERSION,
+    ) : this(scope, endpoint?.let { WebSocketTransport(it, timings) }, roomCode, playerName, playerId, timings, protocolVersion)
+
+    /**
+     * Plays over links from [connect].
+     *
+     * @param connect opens a new link to the server. Called for the first connection and again for every attempt to
+     * reconnect, never twice at once. It may throw to say that it failed, and is cancelled after
+     * [Timings.connectTimeoutMs]; in both cases it must clean up after itself. A link it returns is closed by this session.
+     */
+    constructor(
+        scope: CoroutineScope,
+        connect: suspend () -> MessageLink,
+        roomCode: String?,
+        playerName: String,
+        playerId: String,
+        timings: Timings = Timings(),
+        protocolVersion: Int = Protocol.VERSION,
+    ) : this(scope, LinkTransport(connect), roomCode, playerName, playerId, timings, protocolVersion)
+
     data class Timings(
-        /** Longest wait for the socket to open, and then for the server's first reply. */
+        /** Longest wait for the connection to open, and then for the server's first reply. */
         val connectTimeoutMs: Long = 6_000,
         /** How long to keep trying after a drop before giving up. */
         val reconnectWindowMs: Long = 20_000,
         val firstBackoffMs: Long = 400,
         val maxBackoffMs: Long = 3_000,
+        /** WebSocket only. */
         val pingMs: Long = 5_000,
     )
 
@@ -82,9 +111,6 @@ class RemoteGameSession(
     @Volatile
     private var connected = false
 
-    @Volatile
-    private var client: HttpClient? = null
-
     /** The latest settings from [planGame], sent again on every new connection in case they were lost with the old one. */
     @Volatile
     private var plan: GameSummary? = null
@@ -99,7 +125,7 @@ class RemoteGameSession(
         // Also runs when the scope was cancelled before the coroutine ever started.
         job.invokeOnCompletion {
             finish(null)
-            client?.close()
+            transport?.close()
         }
     }
 
@@ -149,12 +175,12 @@ class RemoteGameSession(
     }
 
     private suspend fun run() {
-        val target = endpoint ?: return finish(BAD_ADDRESS)
+        val transport = transport ?: return finish(BAD_ADDRESS)
         var everJoined = false
         var lostAt = 0L
         var backoff = timings.firstBackoffMs
         while (true) {
-            val outcome = connectAndServe(target, rejoining = everJoined)
+            val outcome = connectAndServe(transport, rejoining = everJoined)
             if (left.get()) return
             when (outcome) {
                 is Outcome.Ended -> return finish(outcome.message)
@@ -164,7 +190,7 @@ class RemoteGameSession(
                         lostAt = nowMs()
                         backoff = timings.firstBackoffMs
                     } else if (!everJoined) {
-                        return finish("Couldn't reach a game at ${target.host}. Check the address and that you're on the same network.")
+                        return finish(transport.unreachable)
                     }
                 }
             }
@@ -176,12 +202,14 @@ class RemoteGameSession(
         }
     }
 
-    private suspend fun connectAndServe(target: Endpoint, rejoining: Boolean): Outcome {
+    private suspend fun connectAndServe(transport: Transport, rejoining: Boolean): Outcome {
         var joined = false
         try {
-            val session = withTimeoutOrNull(timings.connectTimeoutMs) { http().webSocketSession(target.url) }
-                ?: return Outcome.Dropped(false)
+            var opened: MessageLink? = null
             try {
+                // Assigned inside, so that a link which opens just as the time runs out still gets closed.
+                withTimeoutOrNull(timings.connectTimeoutMs) { opened = transport.open() }
+                val link = opened ?: return Outcome.Dropped(false)
                 while (outbox.tryReceive().isSuccess) {
                     // Commands queued while offline belonged to a moment that has passed.
                 }
@@ -191,20 +219,20 @@ class RemoteGameSession(
                 } else {
                     ClientMessage.JoinRoom(protocolVersion, code, playerId, playerName)
                 }
-                session.send(Frame.Text(Protocol.encode(hello)))
+                withTimeoutOrNull(timings.connectTimeoutMs) { link.send(Protocol.encode(hello)) } ?: return Outcome.Dropped(false)
 
                 return coroutineScope {
                     val writer = launch {
                         for (message in outbox) {
-                            session.send(Frame.Text(Protocol.encode(message)))
+                            link.send(Protocol.encode(message))
                             if (message == ClientMessage.Leave) {
-                                session.close()
+                                link.close()
                                 break
                             }
                         }
                     }
                     try {
-                        var message = withTimeoutOrNull(timings.connectTimeoutMs) { receive(session) }
+                        var message = withTimeoutOrNull(timings.connectTimeoutMs) { receive(link) }
                         while (message != null) {
                             when (message) {
                                 is ServerMessage.Snapshot -> {
@@ -228,7 +256,7 @@ class RemoteGameSession(
                                     return@coroutineScope Outcome.Ended(reason)
                                 }
                             }
-                            message = receive(session)
+                            message = receive(link)
                         }
                         Outcome.Dropped(joined)
                     } finally {
@@ -237,7 +265,7 @@ class RemoteGameSession(
                 }
             } finally {
                 connected = false
-                withContext(NonCancellable) { withTimeoutOrNull(CLOSE_TIMEOUT_MS) { runCatching { session.close() } } }
+                withContext(NonCancellable) { withTimeoutOrNull(CLOSE_TIMEOUT_MS) { runCatching { opened?.close() } } }
             }
         } catch (_: Exception) {
             // Being cancelled ourselves is not a dropped connection.
@@ -247,10 +275,10 @@ class RemoteGameSession(
     }
 
     /** The next message from the server, or null once the connection has ended. */
-    private suspend fun receive(session: DefaultClientWebSocketSession): ServerMessage? {
+    private suspend fun receive(link: MessageLink): ServerMessage? {
         while (true) {
-            val frame = session.incoming.receiveCatching().getOrNull() ?: return null
-            if (frame is Frame.Text) Protocol.decodeServer(frame.readText())?.let { return it }
+            val text = link.receive() ?: return null
+            Protocol.decodeServer(text)?.let { return it }
         }
     }
 
@@ -260,21 +288,12 @@ class RemoteGameSession(
         _state.update { if (it is SessionState.Active) SessionState.Active(aged) else it }
     }
 
-    private fun http(): HttpClient = client ?: HttpClient(OkHttp) {
-        install(WebSockets) { pingIntervalMillis = timings.pingMs }
-        engine {
-            config {
-                connectTimeout(timings.connectTimeoutMs, TimeUnit.MILLISECONDS)
-                pingInterval(timings.pingMs, TimeUnit.MILLISECONDS)
-            }
-        }
-    }.also { client = it }
-
     private fun nowMs(): Long = System.nanoTime() / 1_000_000
 
     companion object {
         const val LOST_CONNECTION = "Lost connection to the game"
         const val BAD_ADDRESS = "That address doesn't look right. Try something like 192.168.1.20"
+        const val LINK_UNREACHABLE = "Couldn't reach the game. Make sure the host is nearby and the game is still open."
 
         /** [room] as its own player should see it [age] ms after it arrived, now that the connection is gone. */
         internal fun offlineView(room: RoomSnapshot, age: Long): RoomSnapshot = room.copy(
@@ -294,4 +313,45 @@ class RemoteGameSession(
         private const val LEAVE_FLUSH_MS = 500L
         private const val CLOSE_TIMEOUT_MS = 500L
     }
+}
+
+/** How a [RemoteGameSession] gets its connections. */
+private interface Transport {
+    /** What to tell the player if the first connection fails. */
+    val unreachable: String
+
+    /** Opens a new connection, or throws. */
+    suspend fun open(): MessageLink
+
+    /** Releases whatever is shared between connections. */
+    fun close() {}
+}
+
+private class LinkTransport(private val connect: suspend () -> MessageLink) : Transport {
+    override val unreachable get() = RemoteGameSession.LINK_UNREACHABLE
+    override suspend fun open(): MessageLink = connect()
+}
+
+private class WebSocketTransport(private val endpoint: Endpoint, private val timings: RemoteGameSession.Timings) : Transport {
+    @Volatile
+    private var client: HttpClient? = null
+
+    override val unreachable
+        get() = "Couldn't reach a game at ${endpoint.host}. Check the address and that you're on the same network."
+
+    override suspend fun open(): MessageLink = WebSocketLink(http().webSocketSession(endpoint.url))
+
+    override fun close() {
+        client?.close()
+    }
+
+    private fun http(): HttpClient = client ?: HttpClient(OkHttp) {
+        install(WebSockets) { pingIntervalMillis = timings.pingMs }
+        engine {
+            config {
+                connectTimeout(timings.connectTimeoutMs, TimeUnit.MILLISECONDS)
+                pingInterval(timings.pingMs, TimeUnit.MILLISECONDS)
+            }
+        }
+    }.also { client = it }
 }
