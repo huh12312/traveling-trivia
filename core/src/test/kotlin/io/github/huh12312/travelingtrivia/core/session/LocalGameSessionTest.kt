@@ -89,4 +89,12 @@ class LocalGameSessionTest {
         // 300 + speed 150 * 18/22.5 = 120
         assertEquals(420, session.room.you?.score)
     }
+
+    @Test
+    fun `removing a player does nothing in a solo game`() = runTest {
+        val session = LocalGameSession(backgroundScope, "Sam", clock = { testScheduler.currentTime })
+        val before = session.state.value
+        session.removePlayer(session.room.youId)
+        assertEquals(before, session.state.value)
+    }
 }

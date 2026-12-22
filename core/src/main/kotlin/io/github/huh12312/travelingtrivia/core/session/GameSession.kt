@@ -47,6 +47,13 @@ interface GameSession {
     /** Host only, from FINISHED (or mid-game to abandon it): return everyone to the LOBBY, keeping the room and players. */
     fun backToLobby()
 
+    /**
+     * Host only, in any phase: take another player out of the room. They are told so, their session ends, and they
+     * cannot come back to this room. Ignored for the host and for unknown ids; does nothing in solo games.
+     * @param playerId the player's [PlayerState.id]
+     */
+    fun removePlayer(playerId: String) {}
+
     /** Leave the room and release all resources. If the host leaves, the room closes for everyone. */
     fun leave()
 }

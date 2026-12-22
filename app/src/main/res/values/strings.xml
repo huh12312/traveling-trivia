@@ -592,4 +592,10 @@
     <string name="lobby_no_network_bluetooth">No Wi-Fi here, so friends join over Bluetooth: “Join a game”, then tap yours.</string>
     <string name="lobby_no_network_offer">No network found. Turn on “Let friends join without Wi-Fi” below, or connect to Wi-Fi or Tailscale.</string>
     <string name="lobby_share_text_bluetooth">Join my Traveling Trivia game! Open “Join a game” close to me with Bluetooth on. Room code: %1$s</string>
+
+    <!-- Host: removing a player -->
+    <string name="remove_player">Remove a player</string>
+    <string name="remove_player_named">Remove %1$s</string>
+    <string name="remove_player_title">Remove %1$s from the game?</string>
+    <string name="remove_player_body">They won\'t be able to rejoin this game.</string>
 </resources>

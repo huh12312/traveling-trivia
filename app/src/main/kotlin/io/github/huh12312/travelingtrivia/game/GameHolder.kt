@@ -314,6 +314,11 @@ class GameHolder(
         session?.backToLobby()
     }
 
+    /** Host: take another player out of the room for good. */
+    fun removePlayer(playerId: String) {
+        session?.removePlayer(playerId)
+    }
+
     /** Leaves the game. If this device is the host, the room closes for everyone. */
     fun leave() {
         val s = session

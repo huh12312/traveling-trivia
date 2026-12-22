@@ -89,6 +89,10 @@ fun GameRoute(
 
     var confirmLeave by rememberSaveable { mutableStateOf(false) }
 
+    /** Host: picking someone to remove, and then the id of the player to confirm. */
+    var choosingRemoval by rememberSaveable { mutableStateOf(false) }
+    var removing by rememberSaveable { mutableStateOf<String?>(null) }
+
     /** Index of the question being flagged, while the "why?" dialog is up. */
     var flagging by rememberSaveable { mutableStateOf<Int?>(null) }
     // Its game is over and another has begun: do not come back at that game's question of the same number.
@@ -132,6 +136,7 @@ fun GameRoute(
                             },
                             onEditSettings = onEditSettings,
                             onRefreshAddresses = holder::refreshAddresses,
+                            onRemovePlayer = { removing = it },
                             onClose = { confirmLeave = true },
                             bluetooth = container.bluetooth,
                         )
@@ -148,7 +153,7 @@ fun GameRoute(
                                     if (holder.isFlagged(entry, progress.flagged)) holder.unflag(entry) else flagging = entry.index
                                 }
                             },
-                            paused = flagging != null || confirmLeave,
+                            paused = flagging != null || confirmLeave || choosingRemoval || removing != null,
                             hintsSeen = settings?.hintsSeen.orEmpty(),
                             onHintSeen = { hint -> container.scope.launch { container.settings.markHintSeen(hint) } },
                             soundOn = settings?.sound ?: false,
@@ -162,6 +167,7 @@ fun GameRoute(
                             feedback = feedback,
                             onAnswer = holder::submitAnswer,
                             onNext = holder::next,
+                            onRemovePlayer = { choosingRemoval = true },
                             onClose = { confirmLeave = true },
                         )
                     }
@@ -180,8 +186,28 @@ fun GameRoute(
                             }
                         },
                         onReview = onReview,
+                        onRemovePlayer = { choosingRemoval = true },
                         onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
                     )
+                }
+
+                // Held by id: if that player goes by themselves, or the host drops offline, there is nothing left to ask.
+                val removable = removablePlayers(room)
+                val target = removable.firstOrNull { it.id == removing }
+                LaunchedEffect(target == null, removable.isEmpty()) {
+                    if (target == null) removing = null
+                    if (removable.isEmpty()) choosingRemoval = false
+                }
+                if (target != null) {
+                    ConfirmRemovePlayerDialog(target, onDismiss = { removing = null }) {
+                        removing = null
+                        holder.removePlayer(target.id)
+                    }
+                } else if (choosingRemoval && removable.isNotEmpty()) {
+                    ChoosePlayerToRemoveDialog(removable, onDismiss = { choosingRemoval = false }) {
+                        choosingRemoval = false
+                        removing = it.id
+                    }
                 }
             }
 

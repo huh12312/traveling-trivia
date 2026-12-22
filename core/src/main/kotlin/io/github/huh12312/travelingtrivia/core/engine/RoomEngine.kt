@@ -103,6 +103,9 @@ class RoomEngine(
 
     /** When each player whose connection broke was last here. Someone who leaves on purpose is not in it. */
     private val droppedAt = HashMap<String, Long>()
+
+    /** Ids the host removed, who may not come back. Oldest first; holds the last [MAX_REMOVED]. */
+    private val removed = LinkedHashSet<String>()
     private var closed = false
     private var lastActivityAt = clock()
 
@@ -129,6 +132,7 @@ class RoomEngine(
     fun join(playerId: String, name: String, sink: Sink): JoinResult = synchronized(lock) {
         if (closed) return JoinResult.Rejected(closedMessage ?: ENDED)
         if (playerId.isBlank() || playerId.length > MAX_ID_LENGTH) return JoinResult.Rejected("Could not join this game")
+        if (playerId in removed) return JoinResult.Rejected(REMOVED)
         lastActivityAt = clock()
         droppedAt -= playerId
 
@@ -175,6 +179,21 @@ class RoomEngine(
         player.sink?.closed(null)
         player.sink = null
         if (playerId == hostId) close(HOST_LEFT) else detach(player)
+    }
+
+    /**
+     * Host only, in any phase: takes another player out of the room, connected or not. Unlike someone who leaves
+     * mid-game they do not keep their place on the scoreboard, and [join] refuses them from now on.
+     */
+    fun removePlayer(playerId: String, targetId: String): Unit = synchronized(lock) {
+        if (closed || playerId != hostId || targetId == hostId) return
+        val target = players.remove(targetId) ?: return
+        lastActivityAt = clock()
+        removed += targetId
+        if (removed.size > MAX_REMOVED) removed.remove(removed.first())
+        droppedAt -= targetId
+        target.sink?.closed(REMOVED)
+        detach(target)
     }
 
     /** Host only, in the LOBBY: the settings to show in lobby snapshots. */
@@ -337,8 +356,12 @@ class RoomEngine(
 
     private fun canAnswer(player: Player): Boolean = eligible.isEmpty() || player.id in eligible
 
-    /** True when at least one player who may answer is connected and none of those players is still thinking. */
+    /**
+     * True when at least one player who may answer is connected and none of those players is still thinking.
+     * Also when the host has removed everyone who was in the tie-break: there is nobody left to wait for.
+     */
     private fun everyoneConnectedAnswered(): Boolean {
+        if (players.values.none(::canAnswer)) return true
         val awaited = players.values.filter { it.connected && canAnswer(it) }
         return awaited.isNotEmpty() && awaited.all { it.answer != null }
     }
@@ -557,6 +580,9 @@ class RoomEngine(
         const val ENDED = "This game has ended"
         const val HOST_LEFT = "The host ended the game"
         const val HOST_GONE = "The host lost connection, so the game has ended"
+
+        const val REMOVED = "The host removed you from the game"
+        internal const val MAX_REMOVED = 32
 
         /** Zero-width and text-direction characters: a name made of these looks blank or garbles the scoreboard. */
         private val invisible = ('\u200B'..'\u200C') + ('\u200E'..'\u200F') + ('\u202A'..'\u202E') + ('\u2060'..'\u2069') + '\uFEFF'

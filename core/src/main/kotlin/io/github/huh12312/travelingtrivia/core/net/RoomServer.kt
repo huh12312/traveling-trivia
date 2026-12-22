@@ -315,6 +315,7 @@ class RoomServer(
             is ClientMessage.SubmitAnswer -> room.submitAnswer(playerId, message.answer, message.questionIndex)
             ClientMessage.Next -> room.next(playerId)
             ClientMessage.BackToLobby -> room.backToLobby(playerId)
+            is ClientMessage.RemovePlayer -> room.removePlayer(playerId, message.playerId)
             ClientMessage.Leave -> room.leave(playerId)
             is ClientMessage.CreateRoom, is ClientMessage.JoinRoom, null -> Unit
         }

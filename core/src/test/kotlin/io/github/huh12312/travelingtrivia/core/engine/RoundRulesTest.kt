@@ -403,4 +403,52 @@ class RoundRulesTest {
         engine.backToLobby("h")
         assertEquals(7, ann.last.planned?.totalQuestions)
     }
+
+    @Test
+    fun `removing a tie-break contestant leaves the win to the other`() = runTest {
+        val (engine, seats) = tied(listOf("h", "a"), listOf("b"), reserves = 3)
+        val host = seats.getValue("h")
+        engine.next("h")
+        engine.submitAnswer("h", wrong(1))
+        assertEquals(RoomPhase.QUESTION, host.last.phase)
+        engine.removePlayer("h", "a")
+        assertEquals(RoomPhase.REVEAL, host.last.phase)
+        assertEquals(false, host.round.reveal?.tieBreakNext)
+        engine.next("h")
+        assertEquals(RoomPhase.FINISHED, host.last.phase)
+        assertEquals(listOf("h", "b"), host.last.players.map { it.id })
+        assertTrue(host.scores().getValue("h") > host.scores().getValue("b"))
+    }
+
+    @Test
+    fun `removing every tie-break contestant ends the question without opening it to the rest`() = runTest {
+        // The host misses the regular question, so it is not in the tie.
+        val engine = room(leadIn = { 0 })
+        val host = engine.seat("h")
+        for (id in listOf("a", "b")) engine.seat(id)
+        engine.startGame("h", config, listOf(mc) + (1..3).map(::extra))
+        engine.submitAnswer("h", "Errol")
+        for (id in listOf("a", "b")) engine.submitAnswer(id, "Hedwig")
+        engine.next("h")
+        assertTrue(host.round.tieBreak)
+        engine.removePlayer("h", "a")
+        assertEquals(RoomPhase.QUESTION, host.last.phase)
+        engine.removePlayer("h", "b")
+        assertEquals(RoomPhase.REVEAL, host.last.phase)
+        assertFalse(host.round.canAnswer("h"))
+        engine.next("h")
+        assertEquals(RoomPhase.FINISHED, host.last.phase)
+        assertEquals(mapOf("h" to 0), host.scores())
+    }
+
+    @Test
+    fun `removing a tied player before the tie-break calls it off`() = runTest {
+        val (engine, seats) = tied(listOf("h", "a"), listOf("b"), reserves = 3)
+        val host = seats.getValue("h")
+        assertEquals(true, host.round.reveal?.tieBreakNext)
+        engine.removePlayer("h", "a")
+        assertEquals(false, host.round.reveal?.tieBreakNext)
+        engine.next("h")
+        assertEquals(RoomPhase.FINISHED, host.last.phase)
+    }
 }

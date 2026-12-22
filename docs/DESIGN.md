@@ -197,6 +197,12 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 - **Scoreboard [J]:** show all eight players. Staging: old order, deltas count up over 600 ms, rows
   move to their new places over 500 ms, rank arrows; your own device adds "40 behind Sam".
 - **Podium [J]:** third at 0 ms, second at 800 ms, first at 1,600 ms.
+- **Removing a player:** host only, because anyone nearby can walk in. In the lobby each other player has an ×;
+  during a game one quiet button beside the scoreboard and final-scores headings opens a list to pick from, so the
+  rows and the question itself stay uncluttered. Both ask first. The player vanishes for everyone, from the
+  scores too (someone who leaves by themselves mid-game stays, greyed out), and their device reads "The host removed
+  you from the game". The room refuses that device for as long as it is open (it remembers the last 32). It is known by
+  its install id, so reinstalling the app gets round it.
 - **Without Wi-Fi:** a Bluetooth guest is just a guest; nothing after the join list looks different. The host
   lobby has one switch, "Let friends join without Wi-Fi": off until first turned on, then remembered. Under it goes
   one status line ("Bluetooth on") or the one thing in the way, with a button to the right system screen. With no

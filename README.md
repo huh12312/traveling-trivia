@@ -41,7 +41,8 @@ The host's phone is the game server, so the host should keep the app open until 
 ### Without Wi-Fi
 
 Playing with no network uses Bluetooth, through Google's Nearby Connections. Wi-Fi and Bluetooth
-players can share a room.
+players can share a room. Anyone close by can join, so the host can remove a player at any time, and
+that device can't rejoin the game.
 
 - Every device needs Google Play services. Without it the app leaves the option out, and everything
   else works as usual.

@@ -78,6 +78,11 @@ sealed interface ClientMessage {
     @SerialName("lobby")
     data object BackToLobby : ClientMessage
 
+    /** Host only. [playerId] is the id snapshots show. Servers from before this message existed ignore it. */
+    @Serializable
+    @SerialName("remove")
+    data class RemovePlayer(val playerId: String) : ClientMessage
+
     @Serializable
     @SerialName("leave")
     data object Leave : ClientMessage

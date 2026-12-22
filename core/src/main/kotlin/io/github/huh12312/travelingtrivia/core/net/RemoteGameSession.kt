@@ -171,6 +171,8 @@ class RemoteGameSession private constructor(
 
     override fun backToLobby() = send(ClientMessage.BackToLobby)
 
+    override fun removePlayer(playerId: String) = send(ClientMessage.RemovePlayer(playerId))
+
     override fun leave() {
         if (!left.compareAndSet(false, true)) return
         finish(null)

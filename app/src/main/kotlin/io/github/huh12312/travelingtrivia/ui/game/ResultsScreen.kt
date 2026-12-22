@@ -85,6 +85,7 @@ fun ResultsScreen(
     onPlayAgain: () -> Unit,
     onNewGame: () -> Unit,
     onReview: (index: Int?) -> Unit,
+    onRemovePlayer: () -> Unit,
     onLeave: () -> Unit,
 ) {
     val layout = Trivia.layout
@@ -154,7 +155,10 @@ fun ResultsScreen(
     val list: @Composable () -> Unit = {
         if (!room.solo) {
             Column(Modifier.fillMaxWidth()) {
-                Text(stringResource(R.string.results_final_scores), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(bottom = 6.dp).semantics { heading() })
+                Row(Modifier.fillMaxWidth().padding(bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(stringResource(R.string.results_final_scores), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f).semantics { heading() })
+                    RemovePlayerButton(room, onRemovePlayer)
+                }
                 Standings.rows(room).forEach { row ->
                     ScoreboardRow(row, stage = 2, tall = layout.wide && !layout.short, showDelta = false)
                 }

@@ -739,4 +739,105 @@ class RoomEngineTest {
         engine.startGame("h", timed, three)
         assertEquals(0, engine.idleMs())
     }
+
+    // ---- the host removes a player ----
+
+    private fun assertRemoved(engine: RoomEngine, id: String, seat: Seat, host: Seat) {
+        assertEquals(RoomEngine.REMOVED, seat.closedMessage)
+        assertTrue(host.last.players.none { it.id == id })
+        assertEquals(RoomEngine.JoinResult.Rejected(RoomEngine.REMOVED), engine.join(id, "Back", Seat()))
+    }
+
+    @Test
+    fun `the host can remove a player in every phase`() = runTest {
+        val engine = room()
+        val host = engine.seat("h")
+        val ids = listOf("lobby", "question", "reveal", "finished")
+        val seats = ids.associateWith { engine.seat(it) }
+        val stays = engine.seat("stays")
+        fun remove(id: String, phase: RoomPhase) {
+            assertEquals(phase, host.last.phase)
+            engine.removePlayer("h", id)
+            assertEquals(phase, host.last.phase)
+            assertRemoved(engine, id, seats.getValue(id), host)
+            assertEquals(host.last.players, stays.last.players)
+        }
+
+        remove("lobby", RoomPhase.LOBBY)
+        engine.startGame("h", timed.copy(questionCount = 1), listOf(q1))
+        remove("question", RoomPhase.QUESTION)
+        for (id in listOf("h", "stays", "reveal", "finished")) engine.submitAnswer(id, "Hedwig")
+        remove("reveal", RoomPhase.REVEAL)
+        engine.next("h")
+        remove("finished", RoomPhase.FINISHED)
+        assertEquals(listOf("h", "stays"), host.last.players.map { it.id })
+
+        engine.backToLobby("h")
+        engine.seat("new")
+        assertEquals(RoomEngine.JoinResult.Rejected(RoomEngine.REMOVED), engine.join("lobby", "Back", Seat()), "still refused in the next game")
+        assertEquals(3, host.last.players.size)
+    }
+
+    @Test
+    fun `only the host can remove and never themselves or a stranger`() = runTest {
+        val engine = room()
+        val host = engine.seat("h")
+        val ann = engine.seat("a")
+        val bob = engine.seat("b")
+        val before = host.snapshots.size
+        engine.removePlayer("a", "b")
+        engine.removePlayer("a", "a")
+        engine.removePlayer("a", "h")
+        engine.removePlayer("nobody", "a")
+        engine.removePlayer("h", "h")
+        engine.removePlayer("h", "nobody")
+        assertEquals(before, host.snapshots.size)
+        assertFalse(host.closed || ann.closed || bob.closed || engine.isClosed)
+        engine.seat("nobody") // a failed removal bars no one
+    }
+
+    @Test
+    fun `removing the last player still thinking ends the round`() = runTest {
+        val engine = room()
+        val host = engine.seat("h")
+        engine.seat("a")
+        val slow = engine.seat("b")
+        engine.startGame("h", timed, three)
+        engine.submitAnswer("h", "Hedwig")
+        engine.submitAnswer("a", "Errol")
+        assertEquals(RoomPhase.QUESTION, host.last.phase)
+        engine.removePlayer("h", "b")
+        assertEquals(RoomPhase.REVEAL, host.last.phase)
+        assertEquals(listOf("h" to true, "a" to false), host.last.players.map { it.id to it.lastRound?.correct })
+        assertRemoved(engine, "b", slow, host)
+    }
+
+    @Test
+    fun `a disconnected player can be removed and is not waited for when the room closes`() = runTest {
+        val engine = room()
+        val host = engine.seat("h")
+        val ann = engine.seat("a")
+        engine.startGame("h", timed, three)
+        engine.disconnect("a", ann)
+        assertFalse(host.last.player("a").connected)
+        engine.removePlayer("h", "a")
+        assertEquals(RoomPhase.QUESTION, host.last.phase)
+        assertFalse(ann.closed)
+        assertTrue(host.last.players.none { it.id == "a" })
+        assertEquals(RoomEngine.JoinResult.Rejected(RoomEngine.REMOVED), engine.join("a", "a", Seat()))
+        engine.leave("h")
+        assertEquals(emptySet(), engine.unaware)
+    }
+
+    @Test
+    fun `only the latest removals are remembered`() = runTest {
+        val engine = room()
+        engine.seat("h")
+        for (n in 0..RoomEngine.MAX_REMOVED) {
+            engine.seat("p$n")
+            engine.removePlayer("h", "p$n")
+        }
+        engine.seat("p0")
+        for (n in 1..RoomEngine.MAX_REMOVED) assertIs<RoomEngine.JoinResult.Rejected>(engine.join("p$n", "x", Seat()))
+    }
 }

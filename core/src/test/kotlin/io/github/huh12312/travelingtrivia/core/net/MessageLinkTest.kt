@@ -360,4 +360,62 @@ class MessageLinkTest {
         assertFalse(MessageLinks.isOversized("x".repeat(MessageLinks.MAX_MESSAGE_BYTES)))
         assertTrue(MessageLinks.isOversized("x".repeat(MessageLinks.MAX_MESSAGE_BYTES + 1)))
     }
+
+    @Test
+    fun `a removed player is told, stops reconnecting and is refused on every transport`() {
+        val server = server()
+        val host = server.player(null, "Host")
+        val code = awaitPhase(host, RoomPhase.LOBBY).roomCode
+        val radio = Radio(server::attach)
+        val ann = radio.play(code, "Ann")
+        awaitRoom(ann, "Ann in") { it.players.size == 2 }
+        val seat = awaitRoom(host, "Ann joined") { it.players.size == 2 }.players.last().id
+
+        ann.removePlayer(awaitPhase(ann, RoomPhase.LOBBY).hostId) // only the host may
+        host.removePlayer(seat)
+        assertEquals(SessionState.Closed(RoomEngine.REMOVED), awaitClosed(ann))
+        assertEquals(listOf("Host"), awaitRoom(host, "Ann gone") { it.players.size == 1 }.players.map { it.name })
+        Thread.sleep(300) // several times the first pause before reconnecting
+        assertEquals(1, radio.attempts.get())
+
+        assertEquals(SessionState.Closed(RoomEngine.REMOVED), awaitClosed(server.player(code, "Ann")))
+        val overWifi = Sessions.join(scope, "127.0.0.1:${server.port}", code, "Someone else", "Ann-id")
+        assertEquals(SessionState.Closed(RoomEngine.REMOVED), awaitClosed(overWifi))
+        awaitRoom(server.player(code, "Bob"), "a new device gets in") { it.players.size == 2 }
+    }
+
+    @Test
+    fun `a player removed while offline is told on coming back`() {
+        val server = server()
+        val host = server.player(null, "Host")
+        val code = awaitPhase(host, RoomPhase.LOBBY).roomCode
+        val radio = Radio(server::attach)
+        val ann = radio.play(code, "Ann")
+        awaitRoom(ann, "Ann in") { it.players.size == 2 }
+        awaitRoom(host, "Ann joined") { it.players.size == 2 }
+        host.startGame(config, listOf(q1, q2))
+        awaitPhase(ann, RoomPhase.QUESTION, 0)
+        radio.inRange = false
+        radio.drop()
+        val away = awaitRoom(host, "Ann offline") { !it.players.last().connected }
+        host.removePlayer(away.players.last().id)
+        awaitRoom(host, "seat cleared") { it.players.size == 1 }
+        radio.inRange = true
+        assertEquals(SessionState.Closed(RoomEngine.REMOVED), awaitClosed(ann))
+        val attempts = radio.attempts.get()
+        Thread.sleep(300)
+        assertEquals(attempts, radio.attempts.get())
+    }
+
+    @Test
+    fun `a server ignores a command it does not know and the player stays`() {
+        val server = server()
+        val host = server.raw()
+        host.say(Protocol.encode(ClientMessage.CreateRoom(Protocol.VERSION, "host-id", "Host")))
+        val room = assertIs<ServerMessage.Snapshot>(host.hear()).room
+        host.say("""{"type":"from-a-newer-app","playerId":"${room.youId}"}""")
+        host.say(Protocol.encode(ClientMessage.StartGame(config, listOf(q1, q2))))
+        assertEquals(RoomPhase.QUESTION, assertIs<ServerMessage.Snapshot>(host.hear()).room.phase)
+        assertEquals("""{"type":"remove","playerId":"x"}""", Protocol.encode(ClientMessage.RemovePlayer("x")))
+    }
 }

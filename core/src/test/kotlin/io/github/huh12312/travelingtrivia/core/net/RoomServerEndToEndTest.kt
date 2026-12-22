@@ -859,4 +859,24 @@ class RoomServerEndToEndTest {
             dropConnections()
         }
     }
+
+    @Test
+    fun `a hosting phone can remove a player over WebSockets`() {
+        val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = 0) }
+        fun join(name: String, id: String) = Sessions.join(scope, "127.0.0.1:${hosted.port}", hosted.roomCode, name, id)
+        val ann = join("Ann", "ann-id")
+        val bob = join("Bob", "bob-id")
+        for (s in listOf(hosted.session, ann, bob)) awaitRoom(s, "three players") { it.players.size == 3 }
+        hosted.session.startGame(config, listOf(q1, q2, q3))
+        val room = awaitPhase(hosted.session, RoomPhase.QUESTION, 0)
+        hosted.session.submitAnswer("Hedwig")
+        bob.submitAnswer("Hedwig")
+
+        hosted.session.removePlayer(room.players.single { it.name == "Ann" }.id)
+        assertEquals(SessionState.Closed(RoomEngine.REMOVED), awaitClosed(ann))
+        for (s in listOf(hosted.session, bob)) assertEquals(2, awaitPhase(s, RoomPhase.REVEAL, 0).players.size)
+        assertEquals(SessionState.Closed(RoomEngine.REMOVED), awaitClosed(join("Ann again", "ann-id")))
+        awaitRoom(join("Ann", "another-device"), "a new device gets in") { it.players.size == 3 }
+        hosted.close()
+    }
 }

@@ -211,12 +211,15 @@ private fun RankArrow(change: Int) {
 }
 
 @Composable
-fun ScoreboardHeader(room: RoomSnapshot, modifier: Modifier = Modifier) {
-    Column(modifier.fillMaxWidth().padding(bottom = 6.dp)) {
-        Text(stringResource(R.string.scoreboard_title), style = MaterialTheme.typography.titleLarge)
-        standingLine(room)?.let {
-            Spacer(Modifier.size(2.dp))
-            Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+fun ScoreboardHeader(room: RoomSnapshot, onRemovePlayer: () -> Unit, modifier: Modifier = Modifier) {
+    Row(modifier.fillMaxWidth().padding(bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f)) {
+            Text(stringResource(R.string.scoreboard_title), style = MaterialTheme.typography.titleLarge)
+            standingLine(room)?.let {
+                Spacer(Modifier.size(2.dp))
+                Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
         }
+        RemovePlayerButton(room, onRemovePlayer)
     }
 }

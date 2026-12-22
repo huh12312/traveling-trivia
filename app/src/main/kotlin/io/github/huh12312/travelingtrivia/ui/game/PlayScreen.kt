@@ -143,6 +143,8 @@ fun PlayScreen(
     feedback: Feedback,
     onAnswer: (String) -> Unit,
     onNext: () -> Unit,
+    /** Host: choose someone to remove. Offered with the scores only. */
+    onRemovePlayer: () -> Unit,
     onClose: () -> Unit,
 ) {
     val room = active.room
@@ -308,7 +310,7 @@ fun PlayScreen(
                     LazyColumn(Modifier.weight(1f).fillMaxHeight()) {
                         item(key = "banner") { banner(Modifier.padding(bottom = 12.dp), false) }
                         if (multiplayer) {
-                            item(key = "header") { ScoreboardHeader(room) }
+                            item(key = "header") { ScoreboardHeader(room, onRemovePlayer) }
                             scoreboardRows(room, stage, tall = false)
                         }
                     }
@@ -325,7 +327,7 @@ fun PlayScreen(
                     CappedBanner(banner, Modifier.padding(bottom = 16.dp))
                 }
                 Column(Modifier.widthIn(max = 560.dp).weight(0.8f).fillMaxHeight()) {
-                    ScoreboardHeader(room)
+                    ScoreboardHeader(room, onRemovePlayer)
                     LazyColumn(Modifier.fillMaxSize()) { scoreboardRows(room, stage, tall = true) }
                 }
             }
@@ -380,7 +382,7 @@ fun PlayScreen(
                         }
                     }
                     if (multiplayer && shown != null && tab == 1) {
-                        ScoreboardHeader(room, Modifier.padding(top = 8.dp))
+                        ScoreboardHeader(room, onRemovePlayer, Modifier.padding(top = 8.dp))
                         LazyColumn(Modifier.weight(1f).fillMaxWidth()) { scoreboardRows(room, stage, tall = layout.wide) }
                     } else {
                         QuestionAndAnswers(pinned = round.kind == QuestionKind.FILL_IN && shown == null, question, answers, Modifier.weight(1f))

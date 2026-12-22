@@ -28,6 +28,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Bluetooth
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Public
@@ -71,6 +72,7 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
+import io.github.huh12312.travelingtrivia.ui.game.removablePlayers
 import io.github.huh12312.travelingtrivia.ui.setup.ConfigSummary
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
@@ -90,6 +92,8 @@ fun LobbyScreen(
     onStart: () -> Unit,
     onEditSettings: () -> Unit,
     onRefreshAddresses: () -> Unit,
+    /** Host: asks to remove the player with this id. */
+    onRemovePlayer: (String) -> Unit,
     onClose: () -> Unit,
     /** Host only, and only when the game runs on this device. */
     bluetooth: BluetoothPlay? = null,
@@ -149,7 +153,7 @@ fun LobbyScreen(
                 JoinerCodeCard(room.roomCode, hostName)
             }
         }
-        val players: @Composable (Boolean) -> Unit = { grid -> PlayersSection(room, grid) }
+        val players: @Composable (Boolean) -> Unit = { grid -> PlayersSection(room, grid, onRemovePlayer) }
         val settings: @Composable () -> Unit = {
             when {
                 room.isHost && config != null -> TriviaCard(Modifier.fillMaxWidth()) {
@@ -332,7 +336,9 @@ private fun JoinerCodeCard(code: String, hostName: String) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun PlayersSection(room: RoomSnapshot, grid: Boolean) {
+private fun PlayersSection(room: RoomSnapshot, grid: Boolean, onRemovePlayer: (String) -> Unit) {
+    val removable = removablePlayers(room).map { it.id }
+    fun removal(p: PlayerState?): (() -> Unit)? = p?.id?.takeIf { it in removable }?.let { id -> { onRemovePlayer(id) } }
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(
             stringResource(R.string.lobby_players, room.players.size, GameConfig.MAX_PLAYERS),
@@ -344,13 +350,13 @@ private fun PlayersSection(room: RoomSnapshot, grid: Boolean) {
             val seats: List<PlayerState?> = room.players + List((GameConfig.MAX_PLAYERS - room.players.size).coerceAtLeast(0)) { null }
             seats.chunked(4).forEach { rowSeats ->
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    rowSeats.forEach { p -> Seat(p, room, Modifier.weight(1f)) }
+                    rowSeats.forEach { p -> Seat(p, room, removal(p), Modifier.weight(1f)) }
                     repeat(4 - rowSeats.size) { Spacer(Modifier.weight(1f)) }
                 }
             }
         } else {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                room.players.forEach { p -> PlayerChip(p, room) }
+                room.players.forEach { p -> PlayerChip(p, room, removal(p)) }
             }
         }
     }
@@ -365,32 +371,53 @@ private fun playerLabel(p: PlayerState, room: RoomSnapshot): String = when {
 }
 
 @Composable
-private fun PlayerChip(p: PlayerState, room: RoomSnapshot) {
+private fun RemoveButton(p: PlayerState, onRemove: () -> Unit) {
+    IconButton(onClick = onRemove) {
+        Icon(
+            Icons.Rounded.Close,
+            contentDescription = stringResource(R.string.remove_player_named, p.name),
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.size(20.dp),
+        )
+    }
+}
+
+@Composable
+private fun PlayerChip(p: PlayerState, room: RoomSnapshot, onRemove: (() -> Unit)?) {
     val label = playerLabel(p, room)
     Surface(
         shape = CircleShape,
         color = if (p.id == room.youId) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
-        Row(
-            Modifier.padding(start = 6.dp, end = 14.dp, top = 6.dp, bottom = 6.dp).heightIn(min = 36.dp).clearAndSetSemantics { contentDescription = label },
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            Avatar(p.name, p.id, size = 32.dp, dimmed = !p.connected)
-            Text(p.name, style = TriviaType.scoreRow, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 180.dp))
-            if (p.id == room.hostId) Icon(Icons.Rounded.Star, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(
+                Modifier
+                    .weight(1f, fill = false)
+                    .padding(start = 6.dp, end = if (onRemove == null) 14.dp else 0.dp, top = 6.dp, bottom = 6.dp)
+                    .heightIn(min = 36.dp)
+                    .clearAndSetSemantics { contentDescription = label },
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Avatar(p.name, p.id, size = 32.dp, dimmed = !p.connected)
+                Text(p.name, style = TriviaType.scoreRow, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 180.dp))
+                if (p.id == room.hostId) Icon(Icons.Rounded.Star, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
+            }
+            if (onRemove != null) RemoveButton(p, onRemove)
         }
     }
 }
 
 @Composable
-private fun Seat(p: PlayerState?, room: RoomSnapshot, modifier: Modifier = Modifier) {
+private fun Seat(p: PlayerState?, room: RoomSnapshot, onRemove: (() -> Unit)?, modifier: Modifier = Modifier) {
     val shape = RoundedCornerShape(20.dp)
+    // The host's seats are all tall enough for a remove button, so a row stays level.
+    val minHeight = if (room.isHost) 164.dp else 120.dp
     if (p == null) {
         val open = stringResource(R.string.lobby_open_seat)
         Surface(
-            modifier = modifier.heightIn(min = 120.dp).clearAndSetSemantics { contentDescription = open },
+            modifier = modifier.heightIn(min = minHeight).clearAndSetSemantics { contentDescription = open },
             shape = shape,
             color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
             border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
@@ -402,18 +429,21 @@ private fun Seat(p: PlayerState?, room: RoomSnapshot, modifier: Modifier = Modif
     } else {
         val label = playerLabel(p, room)
         Surface(
-            modifier = modifier.heightIn(min = 120.dp).clearAndSetSemantics { contentDescription = label },
+            modifier = modifier.heightIn(min = minHeight),
             shape = shape,
             color = if (p.id == room.youId) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
             border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
         ) {
             Column(Modifier.padding(10.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                Avatar(p.name, p.id, size = 48.dp, dimmed = !p.connected)
-                Spacer(Modifier.height(8.dp))
-                Text(p.name, style = TriviaType.scoreRow, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
-                if (p.id == room.hostId) {
-                    Text(stringResource(R.string.lobby_host_tag), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Column(Modifier.clearAndSetSemantics { contentDescription = label }, horizontalAlignment = Alignment.CenterHorizontally) {
+                    Avatar(p.name, p.id, size = 48.dp, dimmed = !p.connected)
+                    Spacer(Modifier.height(8.dp))
+                    Text(p.name, style = TriviaType.scoreRow, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
+                    if (p.id == room.hostId) {
+                        Text(stringResource(R.string.lobby_host_tag), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
+                if (onRemove != null) RemoveButton(p, onRemove)
             }
         }
     }
