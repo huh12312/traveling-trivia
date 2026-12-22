@@ -133,6 +133,7 @@ fun GameRoute(
                             onEditSettings = onEditSettings,
                             onRefreshAddresses = holder::refreshAddresses,
                             onClose = { confirmLeave = true },
+                            bluetooth = container.bluetooth,
                         )
                     }
 

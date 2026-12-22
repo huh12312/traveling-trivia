@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.Bluetooth
 import androidx.compose.material.icons.rounded.Groups
 import androidx.compose.material.icons.rounded.WifiFind
 import androidx.compose.material3.CircularProgressIndicator
@@ -36,27 +37,33 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
 import io.github.huh12312.travelingtrivia.net.NearbyGame
+import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
+import io.github.huh12312.travelingtrivia.net.nearby.mergeGames
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
 
 /**
- * Games being hosted on this Wi-Fi, one tap to join. Searching runs only while this is on screen and
+ * Games being hosted on this Wi-Fi and, given [bluetooth], within Bluetooth range; one tap to join. Searching runs only while this is on screen and
  * the app is in the foreground.
  */
 @Composable
-fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modifier: Modifier = Modifier) {
+fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modifier: Modifier = Modifier, bluetooth: BluetoothPlay? = null) {
     LifecycleResumeEffect(discovery) {
         discovery.startBrowsing()
         onPauseOrDispose { discovery.stopBrowsing() }
     }
-    val games by discovery.nearby.collectAsStateWithLifecycle()
-    val browsing by discovery.browsing.collectAsStateWithLifecycle()
+    val wifiGames by discovery.nearby.collectAsStateWithLifecycle()
+    val wifiBrowsing by discovery.browsing.collectAsStateWithLifecycle()
+    val bluetoothGames = bluetooth?.guest?.games?.collectAsStateWithLifecycle()?.value.orEmpty()
+    val bluetoothSearching = bluetooth?.guest?.searching?.collectAsStateWithLifecycle()?.value ?: false
+    val games = mergeGames(wifiGames, bluetoothGames)
+    val browsing = wifiBrowsing || bluetoothSearching
 
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Text(
-                stringResource(R.string.nearby_title),
+                stringResource(if (bluetoothSearching) R.string.nearby_title_bluetooth else R.string.nearby_title),
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.weight(1f).semantics { heading() },
@@ -73,7 +80,7 @@ fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modi
                             style = MaterialTheme.typography.bodyLarge,
                         )
                         Text(
-                            stringResource(R.string.nearby_hint),
+                            stringResource(if (bluetoothSearching) R.string.nearby_hint_bluetooth else R.string.nearby_hint),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -83,6 +90,7 @@ fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modi
         } else {
             games.forEach { game -> NearbyGameRow(game) { onJoin(game) } }
         }
+        if (bluetooth != null) BluetoothSearch(bluetooth)
     }
 }
 
@@ -90,11 +98,12 @@ fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modi
 private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
     val full = game.players >= GameConfig.MAX_PLAYERS
     val status = when {
+        game.bluetooth -> stringResource(R.string.nearby_tap_to_join_bluetooth)
         full -> stringResource(R.string.nearby_full)
         game.inGame -> stringResource(R.string.nearby_in_game)
         else -> stringResource(R.string.nearby_tap_to_join)
     }
-    val spoken = stringResource(R.string.nearby_row_spoken, game.hostName, game.themes.ifBlank { "-" }, game.players, GameConfig.MAX_PLAYERS, status)
+    val spoken = if (game.bluetooth) stringResource(R.string.nearby_row_spoken_bluetooth, game.hostName, status) else stringResource(R.string.nearby_row_spoken, game.hostName, game.themes.ifBlank { "-" }, game.players, GameConfig.MAX_PLAYERS, status)
     Surface(
         onClick = onJoin,
         enabled = !full,
@@ -119,7 +128,9 @@ private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
                 }
                 Text(status, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            if (game.bluetooth) {
+                Icon(Icons.Rounded.Bluetooth, contentDescription = null, modifier = Modifier.size(20.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
+            } else Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 Icon(Icons.Rounded.Groups, contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
                 Text("${game.players}/${GameConfig.MAX_PLAYERS}", style = MaterialTheme.typography.labelLarge)
             }

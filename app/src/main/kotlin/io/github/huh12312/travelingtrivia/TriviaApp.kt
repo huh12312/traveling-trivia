@@ -16,6 +16,9 @@ import io.github.huh12312.travelingtrivia.game.GenerationHolder
 import io.github.huh12312.travelingtrivia.llm.LlmClient
 import io.github.huh12312.travelingtrivia.llm.QuestionGenerators
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
+import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
+import io.github.huh12312.travelingtrivia.net.nearby.GmsNearbyRadio
+import io.github.huh12312.travelingtrivia.net.nearby.NearbyAccess
 import io.github.huh12312.travelingtrivia.ui.game.SoundEffects
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -60,7 +63,16 @@ class AppContainer(private val app: Application) {
 
     val sounds = SoundEffects(app)
     val discovery = LanDiscovery(app)
-    val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime)
+    private val nearbyAccess = NearbyAccess(app, scope)
+    val bluetooth = BluetoothPlay(
+        radio = GmsNearbyRadio(app),
+        readiness = nearbyAccess.readiness,
+        refresh = nearbyAccess::refresh,
+        enabled = settings.settings.map { it?.bluetoothHosting == true },
+        setEnabled = { on -> scope.launch { settings.setBluetoothHosting(on) } },
+        scope = scope,
+    )
+    val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth)
 
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }

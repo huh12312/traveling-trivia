@@ -22,6 +22,9 @@ import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.net.HostAdvert
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
+import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
+import io.github.huh12312.travelingtrivia.net.nearby.HostRoom
+import io.github.huh12312.travelingtrivia.net.nearby.NearbyAdvert
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -101,6 +104,7 @@ class GameHolder(
     private val progress: QuestionProgress,
     private val discovery: LanDiscovery,
     private val clock: () -> Long,
+    private val bluetooth: BluetoothPlay,
 ) {
     private val _ui = MutableStateFlow<GameUi>(GameUi.Idle)
     val ui: StateFlow<GameUi> = _ui.asStateFlow()
@@ -175,6 +179,7 @@ class GameHolder(
                 // Binding the port and waiting for the room must not hold up the main thread.
                 val hosted = withContext(Dispatchers.Default) { Sessions.host(scope, me.playerName, me.playerId) }
                 _hostInfo.value = HostInfo(hosted.port, hosted.roomCode, localAddresses())
+                bluetooth.roomOpened(HostRoom(NearbyAdvert(hosted.roomCode, me.playerName), hosted::attach))
                 attach(hosted.session)
             } catch (e: CancellationException) {
                 throw e
@@ -193,6 +198,18 @@ class GameHolder(
             val me = settings.current()
             val name = playerName?.takeIf { it.isNotBlank() } ?: me.playerName
             attach(Sessions.join(scope, address.trim(), roomCode.trim().uppercase(), name, me.playerId))
+        }
+    }
+
+    /** Joins a game found over Bluetooth. The connection is made, and restored after a drop, without any network. */
+    fun joinOverBluetooth(roomCode: String, playerName: String? = null) {
+        release()
+        mode = PlayMode.JOIN
+        _ui.value = GameUi.Connecting(PlayMode.JOIN)
+        starter = scope.launch {
+            val me = settings.current()
+            val name = playerName?.takeIf { it.isNotBlank() } ?: me.playerName
+            attach(Sessions.join(scope, { bluetooth.guest.connect(roomCode) }, roomCode, name, me.playerId, BluetoothPlay.TIMINGS))
         }
     }
 
@@ -324,6 +341,7 @@ class GameHolder(
         if (old != null && _ui.value !is GameUi.Closed) old.leave()
         _hostInfo.value = null
         discovery.stopAdvertising()
+        bluetooth.roomClosed()
     }
 
     // ---- observing ----
@@ -342,6 +360,7 @@ class GameHolder(
             }
             is SessionState.Closed -> {
                 discovery.stopAdvertising()
+                bluetooth.roomClosed()
                 _hostInfo.value = null
                 _ui.value = GameUi.Closed(state.message, mode, wasConnected)
             }

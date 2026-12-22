@@ -66,6 +66,7 @@ fun HowToPlayScreen(onBack: () -> Unit) {
                 }
                 Section(stringResource(R.string.how_friends_title)) {
                     Body(stringResource(R.string.how_friends_body, GameConfig.MAX_PLAYERS))
+                    Body(stringResource(R.string.how_friends_bluetooth))
                 }
                 Section(stringResource(R.string.how_tie_title)) {
                     Body(stringResource(R.string.how_tie_body, GameConfig.MAX_TIE_BREAKS))

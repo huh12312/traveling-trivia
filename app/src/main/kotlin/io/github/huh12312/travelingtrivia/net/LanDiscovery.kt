@@ -26,6 +26,8 @@ data class NearbyGame(
     val players: Int,
     val themes: String,
     val inGame: Boolean,
+    /** Found over Bluetooth: there is no [address], and [players] and [themes] are not known. */
+    val bluetooth: Boolean = false,
 )
 
 /** What the host tells the network about its room. */

@@ -98,6 +98,15 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
         onJoining()
     }
 
+    fun joinOverBluetooth(roomCode: String) {
+        val clean = NameGenerator.clean(name)
+        container.scope.launch {
+            if (clean.isNotEmpty()) container.settings.setPlayerName(clean)
+        }
+        container.game.joinOverBluetooth(roomCode, clean.ifEmpty { null })
+        onJoining()
+    }
+
     fun joinByAddress() {
         if (Net.parseAddress(address) == null) {
             addressError = true
@@ -133,7 +142,11 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
                 onSeen = { container.scope.launch { container.settings.markHintSeen(Hint.JOINING) } },
             )
         }
-        NearbyGamesPanel(container.discovery, onJoin = { game -> join(game.address, game.roomCode) })
+        NearbyGamesPanel(
+            container.discovery,
+            onJoin = { game -> if (game.bluetooth) joinOverBluetooth(game.roomCode) else join(game.address, game.roomCode) },
+            bluetooth = container.bluetooth,
+        )
     }
     val manual: @Composable () -> Unit = {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {

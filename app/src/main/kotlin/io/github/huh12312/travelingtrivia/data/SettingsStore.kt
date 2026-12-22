@@ -45,6 +45,8 @@ data class AppSettings(
     val lastServerAddress: String = "",
     /** One-time hints that have already been shown, by [Hint] name. */
     val hintsSeen: Set<String> = emptySet(),
+    /** Hosting: also let friends join over Bluetooth. */
+    val bluetoothHosting: Boolean = false,
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
 }
@@ -68,6 +70,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val joinAddress = stringPreferencesKey("join_address")
         val serverAddress = stringPreferencesKey("server_address")
         val hints = stringSetPreferencesKey("hints_seen")
+        val bluetoothHosting = booleanPreferencesKey("bluetooth_hosting")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
@@ -103,6 +106,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         lastJoinAddress = p[Keys.joinAddress].orEmpty(),
         lastServerAddress = p[Keys.serverAddress].orEmpty(),
         hintsSeen = p[Keys.hints].orEmpty(),
+        bluetoothHosting = p[Keys.bluetoothHosting] ?: false,
     )
 
     suspend fun setPlayerName(name: String) {
@@ -129,6 +133,8 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
     suspend fun setProvider(provider: LlmProvider) = store.edit { it[Keys.provider] = provider.name }.let { }
     suspend fun setLastJoinAddress(address: String) = store.edit { it[Keys.joinAddress] = address.trim() }.let { }
     suspend fun setLastServerAddress(address: String) = store.edit { it[Keys.serverAddress] = address.trim() }.let { }
+
+    suspend fun setBluetoothHosting(on: Boolean) = store.edit { it[Keys.bluetoothHosting] = on }.let { }
 
     suspend fun setModel(provider: LlmProvider, model: String) {
         store.edit { p ->

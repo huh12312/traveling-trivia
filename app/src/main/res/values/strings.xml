@@ -230,7 +230,7 @@
     <string name="starting_game">Getting your questions ready…</string>
     <string name="connecting_host">Opening your room…</string>
     <string name="connecting_join">Joining the game…</string>
-    <string name="connecting_join_hint">This takes a few seconds. If it doesn\'t work, check that you\'re on the same network as the host.</string>
+    <string name="connecting_join_hint">This takes a few seconds, or up to half a minute over Bluetooth. If it doesn\'t work, check that you\'re on the same network as the host, or close by with Bluetooth on.</string>
     <string name="closed_title_join">You\'re out of the game</string>
     <string name="closed_title_host">The room has closed</string>
     <string name="closed_title_solo">The game has ended</string>
@@ -514,6 +514,7 @@
     <string name="how_typed_body">Capitals and punctuation don\'t matter, and small spelling slips and other common names still count. You get %1$d%% more time than for multiple choice.</string>
     <string name="how_friends_title">Playing with friends</string>
     <string name="how_friends_body">One person taps “Host a game” and up to %1$d can play, each on their own device. On the same Wi-Fi the game shows up under “Join a game”. On other networks, use Tailscale or a room server, then type the address and room code from the host\'s screen.</string>
+    <string name="how_friends_bluetooth">No Wi-Fi at all, say in a car or on a plane? The host turns on “Let friends join without Wi-Fi” in the lobby, and friends sitting close by find the game under “Join a game”. This uses Bluetooth and needs Google Play services on every device; where that\'s missing, the option isn\'t shown.</string>
     <string name="how_tie_title">Tie-breaks</string>
     <string name="how_tie_body">If players finish level in first place, only they get up to %1$d more questions. Miss one that another player gets right and you\'re out. If that doesn\'t settle it, first place is shared.</string>
     <string name="how_flag_title">Something wrong with a question?</string>
@@ -564,4 +565,31 @@
     <string name="answer_offline">No connection. You can answer as soon as you\'re back.</string>
     <string name="answer_offline_sending">No connection. Your answer will be sent when you\'re back, if the question is still open.</string>
     <string name="typed_offline_label">No connection</string>
+    <!-- Playing over Bluetooth -->
+    <string name="bt_host_title">Let friends join without Wi-Fi</string>
+    <string name="bt_host_hint">Uses Bluetooth. Works anywhere, best with up to about 5 players close together.</string>
+    <string name="bt_starting">Turning on…</string>
+    <string name="bt_on">Bluetooth on. Friends close by see the game in “Join a game”.</string>
+    <plurals name="bt_on_guests">
+        <item quantity="one">Bluetooth on. %1$d friend is connected this way, and turning it off disconnects them.</item>
+        <item quantity="other">Bluetooth on. %1$d friends are connected this way, and turning it off disconnects them.</item>
+    </plurals>
+    <string name="bt_failed">Bluetooth isn\'t responding. Still trying. Switching Bluetooth off and on again may help.</string>
+    <string name="bt_off">Bluetooth is switched off.</string>
+    <string name="bt_location_off">Location is switched off. This version of Android only finds devices nearby while it\'s on. The game doesn\'t use your location.</string>
+    <string name="bt_denied">Playing over Bluetooth needs your permission to connect to devices nearby.</string>
+    <string name="bt_blocked">Playing over Bluetooth needs a permission that\'s turned off for this app. You can allow it under Permissions in the app\'s settings.</string>
+    <string name="bt_location_why">This version of Android calls it “Location”. If it offers a choice, pick the precise kind. The game doesn\'t use or store your location.</string>
+    <string name="bt_search_offer">No Wi-Fi? Friends\' games close by can also be found over Bluetooth. Android will ask for your permission.</string>
+    <string name="bt_allow">Allow</string>
+    <string name="bt_open_app_settings">Open app settings</string>
+    <string name="bt_open_bluetooth">Open Bluetooth settings</string>
+    <string name="bt_open_location">Open location settings</string>
+    <string name="nearby_title_bluetooth">Games nearby</string>
+    <string name="nearby_hint_bluetooth">A friend\'s game appears here once they open a lobby on the same Wi-Fi, or close by with “Let friends join without Wi-Fi” on.</string>
+    <string name="nearby_tap_to_join_bluetooth">Bluetooth. Tap to join</string>
+    <string name="nearby_row_spoken_bluetooth">%1$s\'s game. %2$s</string>
+    <string name="lobby_no_network_bluetooth">No Wi-Fi here, so friends join over Bluetooth: “Join a game”, then tap yours.</string>
+    <string name="lobby_no_network_offer">No network found. Turn on “Let friends join without Wi-Fi” below, or connect to Wi-Fi or Tailscale.</string>
+    <string name="lobby_share_text_bluetooth">Join my Traveling Trivia game! Open “Join a game” close to me with Bluetooth on. Room code: %1$s</string>
 </resources>

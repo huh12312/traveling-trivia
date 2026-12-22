@@ -32,10 +32,24 @@ One person taps **Host a game**, picks the settings, and gets a four-letter room
 |---|---|
 | On the same Wi-Fi | **Join a game** → the host's game appears in the list → tap it. |
 | Same Wi-Fi, but the game doesn't appear | Some routers block device discovery. Type the address and room code shown on the host's lobby screen. |
+| No Wi-Fi at all (a car, a plane) | The host turns on **Let friends join without Wi-Fi** in the lobby. Friends sitting close by choose **Join a game**, allow Bluetooth search, and tap the game. See below. |
 | Somewhere else, and you all use [Tailscale](https://tailscale.com) | Type the host's Tailscale address (shown on the host's lobby screen) and the room code. |
 | Somewhere else, no Tailscale | Run the room server below and share its public address. |
 
 The host's phone is the game server, so the host should keep the app open until the game ends.
+
+### Without Wi-Fi
+
+Playing with no network uses Bluetooth, through Google's Nearby Connections. Wi-Fi and Bluetooth
+players can share a room.
+
+- Every device needs Google Play services. Without it the app leaves the option out, and everything
+  else works as usual.
+- The app asks for the "Nearby devices" permission. Android 12 also asks for "Location", and Android 11
+  and older ask only for that and need location switched on. The app never reads your location.
+- In airplane mode, switch Bluetooth back on.
+- Up to about 5 players close together is a sensible limit. A full room of 8 is at the edge of what
+  the technology can do and has not been tested.
 
 ### Optional: a room server for friends anywhere
 

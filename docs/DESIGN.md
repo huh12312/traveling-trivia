@@ -197,6 +197,18 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 - **Scoreboard [J]:** show all eight players. Staging: old order, deltas count up over 600 ms, rows
   move to their new places over 500 ms, rank arrows; your own device adds "40 behind Sam".
 - **Podium [J]:** third at 0 ms, second at 800 ms, first at 1,600 ms.
+- **Without Wi-Fi:** a Bluetooth guest is just a guest; nothing after the join list looks different. The host
+  lobby has one switch, "Let friends join without Wi-Fi": off until first turned on, then remembered. Under it goes
+  one status line ("Bluetooth on") or the one thing in the way, with a button to the right system screen. With no
+  Wi-Fi address the room-code card points to Bluetooth instead of showing an empty address.
+- **Finding Bluetooth games:** they share the list with Wi-Fi games on the Join screen, marked "Bluetooth" and
+  without a player count, which is not known until you join. A room found both ways shows once and joins over
+  Wi-Fi. Permission is only asked for on a tap; until then, or after a refusal, a quiet row offers it. The search
+  stops while connecting and connected. Home does not search over Bluetooth. Without Google Play services
+  the feature is absent; "How to play" says why.
+- **How it is wired:** Nearby Connections in a star around the host, one message per payload, behind the small
+  `NearbyRadio` interface (`app/.../net/nearby/`). The room code and game handshake decide who gets in, as on Wi-Fi.
+  The host keeps listening for 6 s after closing, so a guest who had dropped out still hears how it ended.
 
 ## 7. Accessibility and pitfalls
 

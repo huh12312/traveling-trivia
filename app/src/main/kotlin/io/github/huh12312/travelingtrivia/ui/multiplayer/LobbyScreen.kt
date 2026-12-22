@@ -27,6 +27,7 @@ import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Bluetooth
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Public
@@ -62,6 +63,7 @@ import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.core.session.PlayerState
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.game.HostInfo
+import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
@@ -89,6 +91,8 @@ fun LobbyScreen(
     onEditSettings: () -> Unit,
     onRefreshAddresses: () -> Unit,
     onClose: () -> Unit,
+    /** Host only, and only when the game runs on this device. */
+    bluetooth: BluetoothPlay? = null,
 ) {
     val layout = Trivia.layout
     val hostName = room.players.firstOrNull { it.id == room.hostId }?.name.orEmpty()
@@ -137,7 +141,13 @@ fun LobbyScreen(
         },
     ) { padding ->
         val codeCard: @Composable () -> Unit = {
-            if (room.isHost) HostCodeCard(room.roomCode, hostInfo) else JoinerCodeCard(room.roomCode, hostName)
+            if (room.isHost) {
+                val canUseBluetooth = bluetooth != null && hostInfo != null && hostInfo.serverAddress == null
+                HostCodeCard(room.roomCode, hostInfo, if (canUseBluetooth) bluetoothHint(bluetooth) else null)
+                if (canUseBluetooth) BluetoothHostCard(bluetooth)
+            } else {
+                JoinerCodeCard(room.roomCode, hostName)
+            }
         }
         val players: @Composable (Boolean) -> Unit = { grid -> PlayersSection(room, grid) }
         val settings: @Composable () -> Unit = {
@@ -218,13 +228,13 @@ private fun RoomCode(code: String, modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun HostCodeCard(code: String, info: HostInfo?) {
+private fun HostCodeCard(code: String, info: HostInfo?, bluetooth: BluetoothHint?) {
     val context = LocalContext.current
     val addresses = info?.addresses.orEmpty()
     val server = info?.serverAddress
     val port = info?.port ?: Net.DEFAULT_PORT
     fun display(a: LocalAddress) = if (port == Net.DEFAULT_PORT) a.address else "${a.address}:$port"
-    val shareText = stringResource(
+    val shareText = if (bluetooth == BluetoothHint.ON && server == null && addresses.isEmpty()) stringResource(R.string.lobby_share_text_bluetooth, code) else stringResource(
         R.string.lobby_share_text,
         code,
         server ?: addresses.joinToString(" / ") { display(it) }.ifEmpty { "-" },
@@ -256,9 +266,16 @@ private fun HostCodeCard(code: String, info: HostInfo?) {
             AddressRow(stringResource(R.string.lobby_address_server), server, copied)
         } else {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Icon(if (addresses.isEmpty()) Icons.Rounded.WifiOff else Icons.Rounded.Wifi, contentDescription = null, modifier = Modifier.size(20.dp))
+                Icon(if (addresses.isEmpty()) (if (bluetooth == BluetoothHint.ON) Icons.Rounded.Bluetooth else Icons.Rounded.WifiOff) else Icons.Rounded.Wifi, contentDescription = null, modifier = Modifier.size(20.dp))
                 Text(
-                    stringResource(if (addresses.isEmpty()) R.string.lobby_no_network else R.string.lobby_same_wifi),
+                    stringResource(
+                        when {
+                            addresses.isNotEmpty() -> R.string.lobby_same_wifi
+                            bluetooth == BluetoothHint.ON -> R.string.lobby_no_network_bluetooth
+                            bluetooth == BluetoothHint.OFFER -> R.string.lobby_no_network_offer
+                            else -> R.string.lobby_no_network
+                        },
+                    ),
                     style = MaterialTheme.typography.bodyLarge,
                 )
             }
