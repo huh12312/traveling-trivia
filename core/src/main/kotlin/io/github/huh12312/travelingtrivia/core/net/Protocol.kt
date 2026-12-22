@@ -2,6 +2,7 @@ package io.github.huh12312.travelingtrivia.core.net
 
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
+import io.github.huh12312.travelingtrivia.core.session.GameSummary
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -20,7 +21,7 @@ import kotlinx.serialization.json.Json
  */
 object Protocol {
     /** Bump on any change an older app could not understand. */
-    const val VERSION = 1
+    const val VERSION = 2
 
     const val UPDATE_APP = "Update the app to join this game"
     const val UPDATE_HOST = "The host needs to update the app before you can join"
@@ -54,6 +55,11 @@ sealed interface ClientMessage {
     @SerialName("join")
     data class JoinRoom(val protocol: Int, val roomCode: String, val playerId: String, val name: String) : ClientMessage
 
+    /** Host only, in the lobby: the settings to show everyone while they wait. */
+    @Serializable
+    @SerialName("plan")
+    data class PlanGame(val planned: GameSummary) : ClientMessage
+
     /** Host only. The questions carry their answers; they stay on the server until each reveal. */
     @Serializable
     @SerialName("start")
@@ -83,8 +89,11 @@ sealed interface ServerMessage {
     @SerialName("snapshot")
     data class Snapshot(val room: RoomSnapshot) : ServerMessage
 
-    /** Terminal. [message] is shown to the player; null means an ordinary goodbye. */
+    /**
+     * Terminal. [message] is shown to the player; null means an ordinary goodbye. [unknownRoom] says there is
+     * no trace of the room asked for, which means something else to a player who was in it a moment ago.
+     */
     @Serializable
     @SerialName("closed")
-    data class Closed(val message: String? = null) : ServerMessage
+    data class Closed(val message: String? = null, val unknownRoom: Boolean = false) : ServerMessage
 }

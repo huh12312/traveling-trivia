@@ -49,8 +49,9 @@ class RoomEngineTest {
     private val three = listOf(q1, q2, q3)
     private val timed = GameConfig(packIds = listOf("p"), questionCount = 3, secondsPerQuestion = 20)
 
+    /** No lead-in: these tests are about everything else. See [RoundRulesTest] for that. */
     private fun TestScope.room(solo: Boolean = false, code: String = "BCDF") =
-        RoomEngine(backgroundScope, code, solo = solo, clock = { testScheduler.currentTime })
+        RoomEngine(backgroundScope, code, solo = solo, clock = { testScheduler.currentTime }, leadIn = { 0 })
 
     private fun TestScope.pass(ms: Long) {
         advanceTimeBy(ms)
@@ -175,7 +176,7 @@ class RoomEngineTest {
         engine.submitAnswer("h", "  pikacu ")
         engine.submitAnswer("a", "Raichu")
         assertEquals(RoomPhase.QUESTION, host.last.phase, "Bob is connected and has not answered")
-        pass(19_999)
+        pass(29_999) // typed questions get half as long again
         assertEquals(RoomPhase.QUESTION, host.last.phase)
         pass(1)
         assertEquals(RoomPhase.REVEAL, host.last.phase)
@@ -682,7 +683,7 @@ class RoomEngineTest {
         val engine = room()
         val host = engine.seat("h")
         val many = (1..40).map { multipleChoice(question("m$it")) }
-        engine.startGame("h", timed.copy(secondsPerQuestion = 0, autoAdvanceSeconds = -4), many)
+        engine.startGame("h", timed.copy(questionCount = 40, secondsPerQuestion = 0, autoAdvanceSeconds = -4), many)
         assertEquals(GameConfig.DEFAULT_SECONDS * 1000L, host.last.round?.durationMs)
         assertEquals(GameConfig.DEFAULT_SECONDS, host.last.game?.config?.secondsPerQuestion)
         assertEquals(0, host.last.game?.config?.autoAdvanceSeconds)

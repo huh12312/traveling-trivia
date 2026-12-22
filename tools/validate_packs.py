@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Validate question packs in content/packs against content/SCHEMA.md.
 
-Usage: python3 tools/validate_packs.py [pack.json ...] [--expect-per-difficulty N]
+Usage: python3 tools/validate_packs.py [pack.json ...] [--expect-per-difficulty N] [--spoilers]
 With no files, validates every pack in content/packs. Exits non-zero on any error.
+
+Warnings never fail the run. Among them is how many pairs of questions give each other's answers
+away; --spoilers lists the pairs. The game keeps such pairs in a safe order, or apart, by itself
+(QuestionSelector), so they only need fixing where a pack has very many.
 """
 import json
 import re
@@ -25,7 +29,45 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-def validate(path: Path, expect: int | None) -> tuple[list[str], list[str]]:
+MAX_TAG_SHARE = 0.25
+MAX_TAGS = 14
+MIN_SPOILER_LENGTH = 4
+
+
+def spoiler_pairs(questions: list[dict]) -> list[tuple[dict, dict, str]]:
+    """(a, b, giveaway) where a's prompt or explanation contains b's answer or an alias of it.
+
+    The rule Spoilers.kt applies when a game is put together: whole words, normalised, ignoring
+    answers under four characters and plain numbers.
+    """
+    texts = [(f" {norm(q['prompt'])} ", f" {norm(q['explanation'])} ") for q in questions]
+    giveaways = []
+    for q in questions:
+        answers = dict.fromkeys(norm(a) for a in [q["answer"], *q["aliases"]])
+        giveaways.append([a for a in answers if len(a) >= MIN_SPOILER_LENGTH and not re.fullmatch(r"[0-9 ]+", a)])
+    pairs = []
+    for i, a in enumerate(questions):
+        for j, b in enumerate(questions):
+            if i == j:
+                continue
+            hit = next((g for g in giveaways[j] if any(f" {g} " in t for t in texts[i])), None)
+            if hit:
+                pairs.append((a, b, hit))
+    return pairs
+
+
+def tag_warnings(questions: list[dict]) -> list[str]:
+    warns = []
+    for tag, n in Counter(q["tags"][0] for q in questions).most_common():
+        if n > MAX_TAG_SHARE * len(questions):
+            warns.append(f"{n} of {len(questions)} questions have '{tag}' as their first tag (over {MAX_TAG_SHARE:.0%})")
+    distinct = {t for q in questions for t in q["tags"]}
+    if len(distinct) > MAX_TAGS:
+        warns.append(f"{len(distinct)} distinct tags (over {MAX_TAGS})")
+    return warns
+
+
+def validate(path: Path, expect: int | None, list_spoilers: bool = False) -> tuple[list[str], list[str]]:
     errs, warns = [], []
     try:
         pack = json.loads(path.read_text(encoding="utf-8"))
@@ -102,6 +144,16 @@ def validate(path: Path, expect: int | None) -> tuple[list[str], list[str]]:
         for d in DIFFS:
             if per_diff[d] != expect:
                 errs.append(f"expected {expect} {d} questions, found {per_diff[d]}")
+    if not errs:  # these need well-formed questions
+        warns += tag_warnings(pack["questions"])
+        pairs = spoiler_pairs(pack["questions"])
+        if pairs:
+            found = {(a["id"], b["id"]) for a, b, _ in pairs}
+            mutual = sum((y, x) in found for x, y in found) // 2
+            hint = "" if list_spoilers else "; list them with --spoilers"
+            warns.append(f"{len(pairs)} spoiler pairs, {mutual} of them mutual{hint}")
+            if list_spoilers:
+                warns += [f"{a['id']} gives away {b['id']}: '{hit}'" for a, b, hit in pairs]
     print(f"{path.name}: {len(pack['questions'])} questions " + " ".join(f"{d}={per_diff[d]}" for d in DIFFS))
     return errs, warns
 
@@ -113,6 +165,8 @@ def main() -> int:
         i = args.index("--expect-per-difficulty")
         expect = int(args[i + 1])
         del args[i : i + 2]
+    list_spoilers = "--spoilers" in args
+    args = [a for a in args if a != "--spoilers"]
     root = Path(__file__).resolve().parent.parent
     files = [Path(a) for a in args] or sorted((root / "content" / "packs").glob("*.json"))
     if not files:
@@ -120,7 +174,7 @@ def main() -> int:
         return 1
     failed = False
     for f in files:
-        errs, warns = validate(f, expect)
+        errs, warns = validate(f, expect, list_spoilers)
         for w in warns:
             print(f"  warn: {w}")
         for e in errs:

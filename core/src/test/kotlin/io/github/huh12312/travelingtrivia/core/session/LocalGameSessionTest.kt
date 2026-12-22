@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.core.session
 
+import io.github.huh12312.travelingtrivia.core.engine.Pacing
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.multipleChoice
@@ -72,7 +73,7 @@ class LocalGameSessionTest {
         val session = LocalGameSession(backgroundScope, "Sam", clock = { testScheduler.currentTime })
         session.startGame(GameConfig(listOf("p"), secondsPerQuestion = 15), listOf(q1, q2))
         assertEquals(15_000, session.room.round?.remainingMs)
-        advanceTimeBy(14_999)
+        advanceTimeBy(Pacing.leadInMs(q1.question.prompt) + 14_999)
         runCurrent()
         assertEquals(RoomPhase.QUESTION, session.room.phase)
         advanceTimeBy(1)
@@ -82,9 +83,10 @@ class LocalGameSessionTest {
         assertNull(session.room.you?.lastRound?.answer)
 
         session.next()
-        advanceTimeBy(3_000)
+        assertEquals(22_500, session.room.round?.durationMs)
+        advanceTimeBy(Pacing.leadInMs(q2.question.prompt) + 4_500)
         session.submitAnswer("Tom Bombadil")
-        // 300 + speed 150 * 12/15 = 120
+        // 300 + speed 150 * 18/22.5 = 120
         assertEquals(420, session.room.you?.score)
     }
 }

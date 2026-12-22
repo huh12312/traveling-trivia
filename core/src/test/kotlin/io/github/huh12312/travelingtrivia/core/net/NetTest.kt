@@ -3,6 +3,9 @@ package io.github.huh12312.travelingtrivia.core.net
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.multipleChoice
 import io.github.huh12312.travelingtrivia.core.question
+import io.github.huh12312.travelingtrivia.core.session.GameSummary
+import java.net.Inet4Address
+import java.net.InetAddress
 import kotlin.random.Random
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -78,6 +81,26 @@ class NetTest {
     }
 
     @Test
+    fun `mobile data addresses are not offered to friends`() {
+        fun ip(text: String) = InetAddress.getByName(text) as Inet4Address
+        val found = listOf(
+            "rmnet_data0" to ip("10.20.30.40"), "rmnet1" to ip("100.70.1.2"), "r_rmnet_data0" to ip("10.1.1.1"),
+            "v4-rmnet_data2" to ip("192.0.0.4"), "ccmni0" to ip("10.2.2.2"), "cc3mni1" to ip("10.2.2.3"), "pdp_ip0" to ip("10.3.3.3"),
+            "wwan0" to ip("10.4.4.4"), "radio0" to ip("10.0.2.15"), "clat4" to ip("192.0.0.1"),
+            "tun0" to ip("100.101.102.103"), "eth1" to ip("8.8.4.4"), "wlan0" to ip("192.168.1.20"), "eth0" to ip("172.16.0.9"),
+            "ap0" to ip("192.168.43.1"), "wlan0" to ip("169.254.3.3"), "lo" to ip("127.0.0.1"), "br0" to ip("192.168.1.20"),
+        )
+        val lan = LocalAddress.Kind.LAN
+        assertEquals(
+            listOf(
+                LocalAddress("192.168.1.20", lan, "wlan0"), LocalAddress("172.16.0.9", lan, "eth0"), LocalAddress("192.168.43.1", lan, "ap0"),
+                LocalAddress("8.8.4.4", lan, "eth1"), LocalAddress("100.101.102.103", LocalAddress.Kind.TAILSCALE, "tun0"),
+            ),
+            Net.shareable(found),
+        )
+    }
+
+    @Test
     fun `room codes are four unambiguous capital letters`() {
         val random = Random(7)
         repeat(500) {
@@ -94,6 +117,7 @@ class NetTest {
         val messages = listOf(
             ClientMessage.CreateRoom(Protocol.VERSION, "id", "Name"),
             ClientMessage.JoinRoom(Protocol.VERSION, "BCDF", "id", "Name"),
+            ClientMessage.PlanGame(GameSummary(GameConfig(listOf("p")), listOf("P"), 10)),
             start,
             ClientMessage.SubmitAnswer("x", 3),
             ClientMessage.Next,
@@ -101,9 +125,9 @@ class NetTest {
             ClientMessage.Leave,
         )
         for (message in messages) assertEquals(message, Protocol.decodeClient(Protocol.encode(message)))
-        assertEquals("""{"type":"join","protocol":1,"roomCode":"BCDF","playerId":"id","name":"Name"}""", Protocol.encode(messages[1]))
+        assertEquals("""{"type":"join","protocol":2,"roomCode":"BCDF","playerId":"id","name":"Name"}""", Protocol.encode(messages[1]))
         assertEquals("""{"type":"next"}""", Protocol.encode(ClientMessage.Next))
-        assertEquals("""{"type":"closed","message":"bye"}""", Protocol.encode(ServerMessage.Closed("bye")))
+        assertEquals("""{"type":"closed","message":"bye","unknownRoom":false}""", Protocol.encode(ServerMessage.Closed("bye")))
         assertEquals(ServerMessage.Closed(null), Protocol.decodeServer("""{"type":"closed","extra":true}"""))
         assertNull(Protocol.decodeClient("not json"))
         assertNull(Protocol.decodeClient("""{"type":"from-the-future"}"""))

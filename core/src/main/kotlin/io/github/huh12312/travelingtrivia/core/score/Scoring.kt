@@ -12,11 +12,17 @@ import io.github.huh12312.travelingtrivia.core.session.RoundResult
  * - **Streak bonus**: +10% of base for each correct answer in a row *before* this one, capped at +50%
  *   (five or more in a row).
  * - A wrong answer or no answer scores 0 and resets the streak.
+ *
+ * **Tie-break questions** are outside all of this. When one splits the tied players, each who got it right
+ * earns a flat [TIE_BREAK_POINTS]; otherwise nobody scores. Everyone in a tie-break already has the highest
+ * score, so this puts the survivors strictly above those they eliminated and cannot reorder anyone else.
+ * Streaks and correct-answer counts are left alone.
  */
 object Scoring {
     const val MAX_SPEED_BONUS_PERCENT = 50
     const val STREAK_STEP_PERCENT = 10
     const val MAX_STREAK_BONUS_PERCENT = 50
+    const val TIE_BREAK_POINTS = 10
 
     fun basePoints(difficulty: Difficulty): Int = when (difficulty) {
         Difficulty.EASY -> 100

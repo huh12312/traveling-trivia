@@ -119,11 +119,12 @@ object Net {
 
     /**
      * This device's non-loopback IPv4 addresses, for a "share this address" line in the lobby.
-     * LAN addresses come first (private ranges before anything else), then Tailscale.
+     * LAN addresses come first (private ranges before anything else), then Tailscale. Mobile-data
+     * addresses are left out: nobody else can connect to them.
      * Never throws; returns an empty list when the network cannot be inspected.
      */
     fun localAddresses(): List<LocalAddress> {
-        val found = mutableListOf<Pair<LocalAddress, Int>>()
+        val found = mutableListOf<Pair<String, Inet4Address>>()
         try {
             val interfaces = NetworkInterface.getNetworkInterfaces() ?: return emptyList()
             for (nif in interfaces) {
@@ -133,28 +134,28 @@ object Net {
                     false
                 }
                 if (!usable) continue
-                for (address in nif.inetAddresses) {
-                    if (address !is Inet4Address || address.isLoopbackAddress || address.isLinkLocalAddress) continue
-                    val bytes = address.address
-                    val carrierGradeNat = (bytes[0].toInt() and 0xFF) == 100 && (bytes[1].toInt() and 0xC0) == 64
-                    val name = nif.name.orEmpty()
-                    val mobileData = cellularPrefixes.any { name.startsWith(it) }
-                    // 100.64.0.0/10 is Tailscale's range, but mobile carriers use it too; those are not joinable.
-                    if (carrierGradeNat && mobileData) continue
-                    val kind = if (carrierGradeNat) LocalAddress.Kind.TAILSCALE else LocalAddress.Kind.LAN
-                    val rank = when {
-                        kind == LocalAddress.Kind.TAILSCALE -> 2
-                        address.isSiteLocalAddress && !mobileData -> 0
-                        else -> 1
-                    }
-                    found += LocalAddress(address.hostAddress.orEmpty(), kind, name) to rank
-                }
+                for (address in nif.inetAddresses) if (address is Inet4Address) found += nif.name.orEmpty() to address
             }
         } catch (_: Exception) {
             // SocketException or a security restriction: report what was found so far.
         }
-        return found.sortedBy { it.second }.map { it.first }.distinctBy { it.address }
+        return shareable(found)
     }
 
-    private val cellularPrefixes = listOf("rmnet", "ccmni", "pdp", "wwan")
+    /** Picks, labels and orders the addresses worth sharing from (interface name, address) pairs. */
+    internal fun shareable(found: List<Pair<String, Inet4Address>>): List<LocalAddress> = found
+        .filter { (name, ip) -> !ip.isLoopbackAddress && !ip.isLinkLocalAddress && !isMobileData(name) }
+        .map { (name, ip) ->
+            // 100.64.0.0/10 is Tailscale's range. Mobile carriers use it too, but those are gone by now.
+            val bytes = ip.address
+            val tailscale = (bytes[0].toInt() and 0xFF) == 100 && (bytes[1].toInt() and 0xC0) == 64
+            val rank = if (tailscale) 2 else if (ip.isSiteLocalAddress) 0 else 1
+            LocalAddress(ip.hostAddress.orEmpty(), if (tailscale) LocalAddress.Kind.TAILSCALE else LocalAddress.Kind.LAN, name) to rank
+        }
+        .sortedBy { it.second }.map { it.first }.distinctBy { it.address }
+
+    /** Modem interfaces as the various chipset makers name them, including wrapped ones such as `v4-rmnet_data0`. */
+    private fun isMobileData(interfaceName: String): Boolean = mobileData.containsMatchIn(interfaceName.lowercase())
+
+    private val mobileData = Regex("rmnet|cc[a-z0-9]?mni|^(v4-)?(pdp|wwan|radio|seth_)|^clat")
 }

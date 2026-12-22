@@ -15,13 +15,33 @@ import kotlinx.coroutines.flow.StateFlow
 interface GameSession {
     val state: StateFlow<SessionState>
 
-    /** Host only, from LOBBY: start a game with questions the host device selected. */
+    /**
+     * Host only, in the LOBBY: show everyone the settings being lined up for the next game, as
+     * [RoomSnapshot.planned]. Call it again whenever they change. [GameSummary.totalQuestions] is however many
+     * questions the host expects to have. It is display only: [startGame] still decides what is played.
+     */
+    fun planGame(planned: GameSummary) {}
+
+    /**
+     * Host only, from LOBBY: start a game with questions the host device selected.
+     *
+     * The first [GameConfig.questionCount] of [questions] are the game. Any after that are tie-break reserves
+     * (`QuestionSelector.select(..., reserve = GameConfig.MAX_TIE_BREAKS)` returns them in this shape): if the
+     * game ends with two or more connected players sharing the highest score, only those players answer reserve
+     * questions, one at a time, and whoever misses one that another tied player gets right is out. It ends when
+     * one player is left, or when [GameConfig.MAX_TIE_BREAKS] questions or the reserves run out, in which case
+     * the players still in share first place. Reserves are ignored in solo games and when
+     * [GameConfig.tieBreak] is off; without any, a tie simply stands.
+     */
     fun startGame(config: GameConfig, questions: List<GameQuestion>)
 
-    /** During QUESTION: lock in an answer (the option text for multiple choice, the typed text for fill-in). First answer wins. */
+    /**
+     * During QUESTION: lock in an answer (the option text for multiple choice, the typed text for fill-in). First answer wins.
+     * Ignored during the lead-in ([RoundState.leadInMs] above 0) and from players sitting out a tie-break.
+     */
     fun submitAnswer(answer: String)
 
-    /** Host only, during REVEAL: move to the next question, or to FINISHED after the last one. */
+    /** Host only, during REVEAL: move to the next question (or tie-break), or to FINISHED after the last one. */
     fun next()
 
     /** Host only, from FINISHED (or mid-game to abandon it): return everyone to the LOBBY, keeping the room and players. */

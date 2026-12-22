@@ -42,6 +42,8 @@ class LocalGameSession(
         if (joined is RoomEngine.JoinResult.Rejected) close(joined.message)
     }
 
+    override fun planGame(planned: GameSummary) = engine.planGame(PLAYER_ID, planned)
+
     override fun startGame(config: GameConfig, questions: List<GameQuestion>) = engine.startGame(PLAYER_ID, config, questions)
 
     override fun submitAnswer(answer: String) = engine.submitAnswer(PLAYER_ID, answer)

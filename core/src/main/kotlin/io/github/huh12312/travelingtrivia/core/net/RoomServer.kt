@@ -63,6 +63,11 @@ class RoomServer(
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
     private val rooms = ConcurrentHashMap<String, RoomEngine>()
     private val connections = AtomicInteger(0)
+
+    /** Why recent rooms closed, for players who were offline at the time and come back to ask. Oldest first. */
+    private val endedRooms = LinkedHashMap<String, EndedRoom>()
+
+    private class EndedRoom(val message: String?, val unaware: MutableSet<String>)
     private val stopped = AtomicBoolean(false)
     private var server: EmbeddedServer<*, *>? = null
 
@@ -117,19 +122,35 @@ class RoomServer(
 
     /**
      * Closes every room (players see [message]) and stops listening. Idempotent, and safe to call
-     * without [start]. Blocks for up to about a second while the goodbyes are flushed.
+     * without [start]. Blocks for up to about a second while the goodbyes are flushed, or up to
+     * [LINGER_MS] longer when a guest had just lost their connection and still has to come back to be told.
      */
     fun stop(message: String? = RoomEngine.HOST_LEFT) {
         if (!stopped.compareAndSet(false, true)) return
-        val hadPlayers = rooms.values.any { it.playerCount > 0 }
+        // The host's own goodbye may already have closed the room, so go by the connections, not the rooms.
+        val hadPlayers = connections.get() > 0
         for (room in rooms.values.toList()) room.close(message)
         val running = synchronized(this) { server.also { server = null } }
         if (running != null) {
-            if (hadPlayers) quietly { Thread.sleep(FLUSH_MS) }
+            quietly {
+                if (hadPlayers) Thread.sleep(FLUSH_MS)
+                waitUntil(MAX_FLUSH_MS) { connections.get() == 0 }
+                if (anyoneUnaware()) {
+                    waitUntil(LINGER_MS) { !anyoneUnaware() }
+                    Thread.sleep(FLUSH_MS)
+                }
+            }
             quietly { running.stop(STOP_GRACE_MS, STOP_TIMEOUT_MS) }
             log("Stopped")
         }
         scope.cancel()
+    }
+
+    private fun anyoneUnaware(): Boolean = synchronized(endedRooms) { endedRooms.values.any { it.unaware.isNotEmpty() } }
+
+    private inline fun waitUntil(timeoutMs: Long, done: () -> Boolean) {
+        val deadline = System.nanoTime() + timeoutMs * 1_000_000
+        while (!done() && System.nanoTime() < deadline) Thread.sleep(POLL_MS)
     }
 
     /** For shutdown steps where a failure leaves nothing better to do than carry on. */
@@ -203,7 +224,10 @@ class RoomServer(
                 }
                 text
             }
-            val entered = if (hello == null) null else enter(hello, sink)
+            val entered = if (hello == null) null else enter(hello, sink) { message ->
+                outbox.trySend(ServerMessage.Closed(message, unknownRoom = true))
+                outbox.close()
+            }
             if (entered == null) {
                 // enter() has already queued the reason; a silent or vanished client just gets hung up on.
                 if (hello == null) outbox.close()
@@ -222,6 +246,7 @@ class RoomServer(
                 } ?: break
                 if (frame !is Frame.Text) continue
                 when (val message = Protocol.decodeClient(frame.readText())) {
+                    is ClientMessage.PlanGame -> room.planGame(playerId, message.planned)
                     is ClientMessage.StartGame -> room.startGame(playerId, message.config, message.questions)
                     is ClientMessage.SubmitAnswer -> room.submitAnswer(playerId, message.answer, message.questionIndex)
                     ClientMessage.Next -> room.next(playerId)
@@ -240,8 +265,8 @@ class RoomServer(
         }
     }
 
-    /** Handles the first message. Returns the room and player id, or null after telling [sink] why not. */
-    private fun enter(text: String, sink: RoomEngine.Sink): Pair<RoomEngine, String>? {
+    /** Handles the first message. Returns the room and player id, or null after telling the player why not. */
+    private fun enter(text: String, sink: RoomEngine.Sink, unknownRoom: (String) -> Unit): Pair<RoomEngine, String>? {
         val version = runCatching {
             Protocol.json.parseToJsonElement(text).jsonObject["protocol"]?.jsonPrimitive?.intOrNull
         }.getOrNull()
@@ -274,7 +299,8 @@ class RoomServer(
                 name = message.name
                 val code = message.roomCode.trim().uppercase()
                 room = rooms[code] ?: run {
-                    sink.closed("No game found with the code ${code.take(8).ifEmpty { "you entered" }}. Check it and try again.")
+                    if (sayHowItEnded(code, playerId, sink)) return null
+                    unknownRoom("No game found with the code ${code.take(8).ifEmpty { "you entered" }}. Check it and try again.")
                     return null
                 }
             }
@@ -295,6 +321,13 @@ class RoomServer(
         }
     }
 
+    /** Passes on the goodbye of a room that has closed. False if there was no such room lately. */
+    private fun sayHowItEnded(code: String, playerId: String, sink: RoomEngine.Sink): Boolean {
+        val ended = synchronized(endedRooms) { endedRooms[code]?.also { it.unaware -= publicId(code, playerId) } } ?: return false
+        sink.closed(ended.message ?: RoomEngine.ENDED)
+        return true
+    }
+
     /**
      * What the engine, and so every snapshot, knows a player by. The id a device sends is what lets it back
      * into its seat (the host's included), so it must never be shown to the other players; a one-way hash can be.
@@ -305,18 +338,23 @@ class RoomServer(
     /** One at a time, so that two requests at once cannot both take the last room. */
     private fun openRoom(): RoomEngine? = synchronized(rooms) {
         repeat(CODE_ATTEMPTS) {
-            if (rooms.size >= maxRooms) return null
+            if (stopped.get() || rooms.size >= maxRooms) return null
             val code = newRoomCode()
             val room = RoomEngine(
                 scope = scope,
                 roomCode = code,
                 hostGraceMs = hostGraceMs,
                 onClosed = { closedRoom ->
+                    synchronized(endedRooms) {
+                        endedRooms[code] = EndedRoom(closedRoom.closedMessage, closedRoom.unaware.toMutableSet())
+                        if (endedRooms.size > MAX_ENDED_ROOMS) endedRooms.remove(endedRooms.keys.first())
+                    }
                     rooms.remove(code, closedRoom)
                     log("Room $code closed")
                 },
             )
             if (rooms.putIfAbsent(code, room) == null) {
+                synchronized(endedRooms) { endedRooms.remove(code) }
                 log("Room $code opened")
                 return room
             }
@@ -341,6 +379,12 @@ class RoomServer(
         private const val MAX_FRAME_BYTES = 512 * 1024L
         private const val JANITOR_PERIOD_MS = 60_000L
         private const val FLUSH_MS = 250L
+        private const val MAX_FLUSH_MS = 750L
+
+        /** Longer than the longest pause between an app's attempts to reconnect. */
+        private const val LINGER_MS = 4_000L
+        private const val POLL_MS = 20L
+        private const val MAX_ENDED_ROOMS = 200
         private const val STOP_GRACE_MS = 100L
         private const val STOP_TIMEOUT_MS = 500L
 

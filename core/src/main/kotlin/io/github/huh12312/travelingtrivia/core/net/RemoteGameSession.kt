@@ -3,6 +3,8 @@ package io.github.huh12312.travelingtrivia.core.net
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
 import io.github.huh12312.travelingtrivia.core.session.GameSession
+import io.github.huh12312.travelingtrivia.core.session.GameSummary
+import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.ktor.client.HttpClient
@@ -83,6 +85,10 @@ class RemoteGameSession(
     @Volatile
     private var client: HttpClient? = null
 
+    /** The latest settings from [planGame], sent again on every new connection in case they were lost with the old one. */
+    @Volatile
+    private var plan: GameSummary? = null
+
     /** The last snapshot received and when. Only touched by [job]. */
     private var lastRoom: RoomSnapshot? = null
     private var lastRoomAt = 0L
@@ -95,6 +101,11 @@ class RemoteGameSession(
             finish(null)
             client?.close()
         }
+    }
+
+    override fun planGame(planned: GameSummary) {
+        plan = planned
+        send(ClientMessage.PlanGame(planned))
     }
 
     override fun startGame(config: GameConfig, questions: List<GameQuestion>) = send(ClientMessage.StartGame(config, questions))
@@ -198,16 +209,22 @@ class RemoteGameSession(
                             when (message) {
                                 is ServerMessage.Snapshot -> {
                                     val room = message.room
+                                    val first = !joined
                                     joined = true
                                     connected = true
                                     roomCode = room.roomCode
                                     lastRoom = room
                                     lastRoomAt = nowMs()
                                     _state.update { if (it is SessionState.Closed) it else SessionState.Active(room) }
+                                    // After the state change: from here on planGame() sends for itself.
+                                    if (first && room.isHost && room.phase == RoomPhase.LOBBY) plan?.let { send(ClientMessage.PlanGame(it)) }
                                 }
                                 is ServerMessage.Closed -> {
-                                    // A room that vanished while we were away is, to the player, a lost game.
-                                    val reason = if (rejoining && !joined) LOST_CONNECTION else message.message
+                                    // Coming back to find the room gone is, to the player, a lost game, and so is
+                                    // a host hearing that the room gave up waiting for it. A guest who missed the
+                                    // goodbye while away is told how the game ended.
+                                    val vanished = message.unknownRoom || lastRoom?.isHost == true
+                                    val reason = if (rejoining && !joined && vanished) LOST_CONNECTION else message.message
                                     return@coroutineScope Outcome.Ended(reason)
                                 }
                             }
@@ -239,18 +256,7 @@ class RemoteGameSession(
 
     /** Shows the last snapshot again with us offline, and its clocks moved on by the time since it arrived. */
     private fun showDisconnected() {
-        val room = lastRoom ?: return
-        val age = nowMs() - lastRoomAt
-        val aged = room.copy(
-            players = room.players.map { if (it.id == room.youId) it.copy(connected = false) else it },
-            round = room.round?.let { round ->
-                round.copy(
-                    remainingMs = (round.remainingMs - age).coerceAtLeast(0),
-                    // 0 would mean "waiting for the host", so a running countdown stops at 1.
-                    reveal = round.reveal?.let { if (it.autoAdvanceMs > 0) it.copy(autoAdvanceMs = (it.autoAdvanceMs - age).coerceAtLeast(1)) else it },
-                )
-            },
-        )
+        val aged = offlineView(lastRoom ?: return, nowMs() - lastRoomAt)
         _state.update { if (it is SessionState.Active) SessionState.Active(aged) else it }
     }
 
@@ -269,6 +275,22 @@ class RemoteGameSession(
     companion object {
         const val LOST_CONNECTION = "Lost connection to the game"
         const val BAD_ADDRESS = "That address doesn't look right. Try something like 192.168.1.20"
+
+        /** [room] as its own player should see it [age] ms after it arrived, now that the connection is gone. */
+        internal fun offlineView(room: RoomSnapshot, age: Long): RoomSnapshot = room.copy(
+            players = room.players.map { if (it.id == room.youId) it.copy(connected = false) else it },
+            round = room.round?.let { round ->
+                round.copy(
+                    // 0 would mean "answers are open", but the options never got here.
+                    leadInMs = if (round.leadInMs > 0) (round.leadInMs - age).coerceAtLeast(1) else 0,
+                    // The clock only runs once the lead-in is over.
+                    remainingMs = (round.remainingMs - (age - round.leadInMs).coerceAtLeast(0)).coerceAtLeast(0),
+                    // 0 would mean "waiting for the host", so a running countdown stops at 1.
+                    reveal = round.reveal?.let { if (it.autoAdvanceMs > 0) it.copy(autoAdvanceMs = (it.autoAdvanceMs - age).coerceAtLeast(1)) else it },
+                )
+            },
+        )
+
         private const val LEAVE_FLUSH_MS = 500L
         private const val CLOSE_TIMEOUT_MS = 500L
     }

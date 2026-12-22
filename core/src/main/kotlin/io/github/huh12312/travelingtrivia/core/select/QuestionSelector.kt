@@ -7,6 +7,8 @@ import io.github.huh12312.travelingtrivia.core.model.GameQuestion
 import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.model.Question
 import io.github.huh12312.travelingtrivia.core.model.QuestionKind
+import java.util.Collections
+import java.util.IdentityHashMap
 import kotlin.random.Random
 
 /**
@@ -15,11 +17,16 @@ import kotlin.random.Random
  * The selection is every question in the chosen packs at the chosen difficulties. The draw is:
  * 1. Split the requested count evenly across the packs, and each pack's share evenly across the
  *    difficulties (odd remainders go to randomly chosen packs/difficulties).
- * 2. Each pack/difficulty bucket gives its share, questions the player has not seen first.
+ * 2. Each pack/difficulty bucket gives its share: questions the player has not seen first, then those
+ *    whose subtopic (first tag) has come up least in this game so far, then at random.
  * 3. A bucket that runs short is topped up from the rest of its own pack, then from anything left
- *    in the selection, again unseen first.
- * 4. Fewer questions than requested come back only when the whole selection is used up.
- * 5. The result is shuffled.
+ *    in the selection, by the same preferences.
+ * 4. Two questions with the same answer never meet in one game.
+ * 5. Fewer questions than requested come back only when the whole selection is used up.
+ * 6. The result is shuffled, except that a question which gives away another's answer in its prompt or
+ *    explanation comes after it. Where no order can do that (two questions that spoil each other), one of
+ *    them is swapped for another from the same pack and difficulty, a seen one if need be. If there is
+ *    nothing to swap in, it stays.
  *
  * Presentation follows [GameConfig.answerMode]:
  * - MULTIPLE_CHOICE: everything is multiple choice.
@@ -31,26 +38,32 @@ import kotlin.random.Random
  */
 object QuestionSelector {
 
+    /**
+     * @param reserve how many extra questions to add after the game itself, for tie-breaks
+     *   ([GameConfig.MAX_TIE_BREAKS] is as many as a game will use). They are drawn by the same rules, and
+     *   nothing before a reserve gives away its answer. Pass the whole list to `GameSession.startGame`. There
+     *   may be fewer than asked for, and there are none when the game itself came up short.
+     */
     fun select(
         packs: List<Pack>,
         config: GameConfig,
         seenQuestionIds: Set<String> = emptySet(),
         random: Random = Random.Default,
+        reserve: Int = 0,
     ): List<GameQuestion> {
         val chosenPacks = config.packIds.distinct().mapNotNull { id -> packs.firstOrNull { it.id == id } }
         val levels = config.difficulties.ifEmpty { Difficulty.entries.toSet() }.sortedBy { it.ordinal }
         val wanted = config.questionCount.coerceIn(0, GameConfig.MAX_QUESTIONS)
         if (chosenPacks.isEmpty() || wanted == 0) return emptyList()
 
-        val picked = mutableListOf<Picked>()
-        if (config.answerMode == AnswerMode.FILL_IN) {
-            draw(chosenPacks, levels, wanted, seenQuestionIds, random, picked) { it.fillIn }
-            draw(chosenPacks, levels, wanted - picked.size, seenQuestionIds, random, picked) { !it.fillIn }
-        } else {
-            draw(chosenPacks, levels, wanted, seenQuestionIds, random, picked) { true }
-        }
+        val draw = Draw(chosenPacks, levels, config.answerMode, seenQuestionIds, random)
+        val main = draw.questions(wanted)
+        val extra = if (reserve > 0 && main.size == wanted) draw.questions(reserve.coerceAtMost(GameConfig.MAX_QUESTIONS), after = main) else emptyList()
+        return present(main, config.answerMode, random) + present(extra, config.answerMode, random)
+    }
 
-        val typed: Set<Picked> = when (config.answerMode) {
+    private fun present(picked: List<Picked>, mode: AnswerMode, random: Random): List<GameQuestion> {
+        val typed: Set<Picked> = when (mode) {
             AnswerMode.MULTIPLE_CHOICE -> emptySet()
             AnswerMode.FILL_IN -> picked.filter { it.question.fillIn }.toSet()
             AnswerMode.MIXED -> {
@@ -60,8 +73,7 @@ object QuestionSelector {
                 typable.take(half).toSet()
             }
         }
-
-        return picked.shuffled(random).map { item ->
+        return picked.map { item ->
             val q = item.question
             if (item in typed) {
                 GameQuestion(q, item.pack.id, item.pack.name, QuestionKind.FILL_IN)
@@ -78,61 +90,148 @@ object QuestionSelector {
     /** Identity semantics on purpose: two packs may reuse a question id. */
     private class Picked(val pack: Pack, val question: Question)
 
-    /** Adds up to [count] questions matching [eligible] to [picked], spread evenly over packs and levels. */
-    private fun draw(
-        packs: List<Pack>,
-        levels: List<Difficulty>,
-        count: Int,
-        seen: Set<String>,
-        random: Random,
-        picked: MutableList<Picked>,
-        eligible: (Question) -> Boolean,
+    /** One game's draw. Remembers what has been picked, so that later picks fit in with earlier ones. */
+    private class Draw(
+        private val packs: List<Pack>,
+        private val levels: List<Difficulty>,
+        private val mode: AnswerMode,
+        private val seen: Set<String>,
+        private val random: Random,
     ) {
-        if (count <= 0) return
-        val target = picked.size + count
-        val taken = picked.mapTo(HashSet()) { it.question }
+        private val spoilers = Spoilers()
+        private val usedQuestions: MutableSet<Question> = Collections.newSetFromMap(IdentityHashMap())
+        private val usedAnswers = HashSet<String>()
+        private val tagCounts = HashMap<String, Int>()
 
-        fun unseenFirst(questions: List<Question>): MutableList<Question> =
-            questions.shuffled(random).sortedBy { it.id in seen }.toMutableList()
-
-        // buckets[pack][level]: what is still available, in the order it should be drawn.
-        val buckets: List<List<MutableList<Question>>> = packs.map { pack ->
-            val usable = pack.questions.filter { it.difficulty in levels && eligible(it) && it !in taken }
-            levels.map { level -> unseenFirst(usable.filter { it.difficulty == level }) }
+        /** [count] questions in playing order (fewer if they run out), to be played once [after] have been. */
+        fun questions(count: Int, after: List<Picked> = emptyList()): List<Picked> {
+            val picked = mutableListOf<Picked>()
+            if (mode == AnswerMode.FILL_IN) {
+                draw(count, picked) { it.fillIn }
+                draw(count - picked.size, picked) { !it.fillIn }
+            } else {
+                draw(count, picked) { true }
+            }
+            untangle(picked, after)
+            // Unlike a regular question, a spoiled reserve is worse than none.
+            picked.removeAll { isSpoiled(it, after) }
+            return inPlayingOrder(picked)
         }
 
-        fun take(pack: Int, from: MutableList<Question>, n: Int): Int {
+        private fun tag(q: Question) = q.tags.firstOrNull().orEmpty()
+
+        private fun use(q: Question) {
+            usedQuestions += q
+            usedAnswers += spoilers.answerKey(q)
+            tagCounts.merge(tag(q), 1, Int::plus)
+        }
+
+        private fun release(q: Question) {
+            usedQuestions -= q
+            usedAnswers -= spoilers.answerKey(q)
+            tagCounts.merge(tag(q), -1, Int::plus)
+        }
+
+        private fun isFree(q: Question) = q !in usedQuestions && spoilers.answerKey(q) !in usedAnswers
+
+        /** Best first: not seen before, then the least used subtopic so far. */
+        private val preference = compareBy<Picked>({ it.question.id in seen }, { tagCounts[tag(it.question)] ?: 0 })
+
+        /** Moves up to [n] of the best questions in [from], which is in random order, to [picked]. */
+        private fun take(from: MutableList<Picked>, n: Int, picked: MutableList<Picked>): Int {
             var got = 0
-            while (got < n && from.isNotEmpty() && picked.size < target) {
-                picked += Picked(packs[pack], from.removeAt(0))
+            while (got < n) {
+                val best = from.minWithOrNull(preference) ?: break
+                from.remove(best)
+                if (!isFree(best.question)) continue
+                use(best.question)
+                picked += best
                 got++
             }
             return got
         }
 
-        val packShare = split(count, packs.size, random)
-        for (p in packs.indices) {
-            val levelShare = split(packShare[p], levels.size, random)
-            var got = 0
-            for (l in levels.indices) got += take(p, buckets[p][l], levelShare[l])
-            if (got < packShare[p]) {
-                // This pack is short at some level: make it up from its other levels.
-                val rest = unseenFirst(buckets[p].flatten())
-                buckets[p].forEach { it.clear() }
-                take(p, rest, packShare[p] - got)
-                buckets[p][0].addAll(rest)
+        /** Adds up to [count] questions matching [eligible] to [picked], spread evenly over packs and levels. */
+        private fun draw(count: Int, picked: MutableList<Picked>, eligible: (Question) -> Boolean) {
+            if (count <= 0) return
+            // buckets[pack][level]: what is still available, in random order.
+            val buckets = packs.map { pack ->
+                levels.map { level ->
+                    pack.questions.filter { it.difficulty == level && eligible(it) && isFree(it) }
+                        .shuffled(random).mapTo(mutableListOf()) { Picked(pack, it) }
+                }
+            }
+            var missing = count
+            val packShare = split(count, packs.size, random)
+            for (p in packs.indices) {
+                val levelShare = split(packShare[p], levels.size, random)
+                var got = 0
+                for (l in levels.indices) got += take(buckets[p][l], levelShare[l], picked)
+                if (got < packShare[p]) {
+                    // This pack is short at some level: make it up from its other levels.
+                    val rest = buckets[p].flatten().shuffled(random).toMutableList()
+                    buckets[p].forEach { it.clear() }
+                    got += take(rest, packShare[p] - got, picked)
+                    buckets[p][0].addAll(rest)
+                }
+                missing -= got
+            }
+            // Some pack is exhausted: make it up from whatever the other packs still have.
+            if (missing > 0) take(buckets.flatten().flatten().shuffled(random).toMutableList(), missing, picked)
+        }
+
+        private fun isSpoiled(item: Picked, after: List<Picked>) = after.any { spoilers.spoils(it.question, item.question) }
+
+        /**
+         * True when no order of [items] can keep [item] clear of spoilers. Whatever [item] spoils has to come
+         * before it, and so on down the line; the trouble starts when that line leads back to [item].
+         */
+        private fun isTangled(item: Picked, items: List<Picked>): Boolean {
+            val visited = HashSet<Picked>()
+            val queue = ArrayDeque(listOf(item))
+            while (queue.isNotEmpty()) {
+                val current = queue.removeFirst()
+                for (other in items) {
+                    if (!spoilers.spoils(current.question, other.question)) continue
+                    if (other === item) return true
+                    if (visited.add(other)) queue += other
+                }
+            }
+            return false
+        }
+
+        /** Swaps out questions that ordering cannot help, as long as there is something better to swap in. */
+        private fun untangle(picked: MutableList<Picked>, after: List<Picked>) {
+            // A replacement is never tangled itself, so each swap leaves fewer tangled questions than before.
+            for (i in picked.indices.shuffled(random)) {
+                val item = picked[i]
+                if (!isSpoiled(item, after) && !isTangled(item, picked)) continue
+                release(item.question)
+                val others = picked.filter { it !== item }
+                val replacement = item.pack.questions
+                    .filter {
+                        it !== item.question && it.difficulty == item.question.difficulty && isFree(it) &&
+                            (mode != AnswerMode.FILL_IN || it.fillIn == item.question.fillIn)
+                    }
+                    .shuffled(random).map { Picked(item.pack, it) }.sortedWith(preference)
+                    .firstOrNull { !isSpoiled(it, after) && !isTangled(it, others + it) }
+                use((replacement ?: item).question)
+                if (replacement != null) picked[i] = replacement
             }
         }
 
-        if (picked.size < target) {
-            // Some pack is exhausted: make it up from whatever the other packs still have.
-            val rest = buckets.flatMapIndexed { p, levelsOfPack -> levelsOfPack.flatten().map { p to it } }
-                .shuffled(random)
-                .sortedBy { (_, q) -> q.id in seen }
-            for ((p, q) in rest) {
-                if (picked.size >= target) break
-                picked += Picked(packs[p], q)
+        /** Shuffled, but with everything a question would spoil moved ahead of it. */
+        private fun inPlayingOrder(picked: List<Picked>): List<Picked> {
+            val shuffled = picked.shuffled(random)
+            val ordered = LinkedHashSet<Picked>()
+            val visited = HashSet<Picked>()
+            fun place(item: Picked) {
+                if (!visited.add(item)) return
+                for (other in shuffled) if (spoilers.spoils(item.question, other.question)) place(other)
+                ordered += item
             }
+            shuffled.forEach(::place)
+            return ordered.toList()
         }
     }
 

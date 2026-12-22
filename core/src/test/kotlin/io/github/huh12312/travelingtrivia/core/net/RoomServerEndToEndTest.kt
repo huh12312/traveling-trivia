@@ -3,12 +3,16 @@ package io.github.huh12312.travelingtrivia.core.net
 import io.github.huh12312.travelingtrivia.core.engine.RoomEngine
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
+import io.github.huh12312.travelingtrivia.core.model.QuestionKind
 import io.github.huh12312.travelingtrivia.core.multipleChoice
 import io.github.huh12312.travelingtrivia.core.question
+import io.github.huh12312.travelingtrivia.core.score.Scoring
 import io.github.huh12312.travelingtrivia.core.session.GameSession
+import io.github.huh12312.travelingtrivia.core.session.GameSummary
 import io.github.huh12312.travelingtrivia.core.session.HostedGame
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import io.github.huh12312.travelingtrivia.core.session.RoundState
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.github.huh12312.travelingtrivia.core.session.Sessions
 import io.github.huh12312.travelingtrivia.core.typed
@@ -94,7 +98,10 @@ class RoomServerEndToEndTest {
     }
 
     private fun awaitPhase(session: GameSession, phase: RoomPhase, index: Int? = null) =
-        awaitRoom(session, "$phase ${index ?: ""}") { it.phase == phase && (index == null || it.round?.index == index) }
+        awaitRoom(session, "$phase ${index ?: ""}") {
+            // A question counts as open once its lead-in is over and answers are accepted.
+            it.phase == phase && (index == null || it.round?.index == index) && (it.round?.leadInMs ?: 0L) == 0L
+        }
 
     @Test
     fun `three players play a whole game and agree on the scores`() {
@@ -469,6 +476,113 @@ class RoomServerEndToEndTest {
             hosted.close()
             for (f in friends) assertEquals(SessionState.Closed(RoomEngine.HOST_LEFT), awaitClosed(f, 3_000), "round $round")
         }
+    }
+
+    @Test
+    fun `a guest who dropped and reconnected still hears that the host left`() {
+        val timings = RemoteGameSession.Timings(firstBackoffMs = 50)
+        repeat(6) { round ->
+            val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = 0) }
+            val relay = Relay(hosted.port).also { closeables += it }
+            val ann = RemoteGameSession(scope, endpoint(relay.port), hosted.roomCode, "Ann", "ann-id", timings)
+            awaitRoom(ann, "both in lobby") { it.players.size == 2 }
+            hosted.session.startGame(config, listOf(q1))
+            awaitRoom(ann, "a question") { it.phase == RoomPhase.QUESTION }
+
+            relay.dropConnections()
+            awaitRoom(ann, "Ann offline") { it.you?.connected == false }
+            awaitRoom(ann, "Ann back") { it.you?.connected == true }
+            Thread.sleep(round * 20L)
+            hosted.close()
+            assertEquals(SessionState.Closed(RoomEngine.HOST_LEFT), awaitClosed(ann, 5_000), "round $round")
+        }
+    }
+
+    @Test
+    fun `a guest whose connection drops again just as the host leaves is told so when they get back`() {
+        for (inGame in listOf(true, false)) {
+            val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = 0) }
+            val relay = Relay(hosted.port).also { closeables += it }
+            val timings = RemoteGameSession.Timings(firstBackoffMs = 100)
+            val ann = RemoteGameSession(scope, endpoint(relay.port), hosted.roomCode, "Ann", "ann-id", timings)
+            awaitRoom(ann, "both in lobby") { it.players.size == 2 }
+            if (inGame) {
+                hosted.session.startGame(config, listOf(q1))
+                awaitRoom(ann, "a question") { it.phase == RoomPhase.QUESTION }
+            }
+            relay.dropConnections()
+            awaitRoom(ann, "Ann offline") { it.you?.connected == false }
+            awaitRoom(ann, "Ann back") { it.you?.connected == true }
+
+            relay.accepting = false
+            relay.dropConnections()
+            awaitRoom(hosted.session, "host sees Ann gone") { r -> r.players.none { it.name == "Ann" && it.connected } }
+            hosted.close()
+            Thread.sleep(600)
+            relay.accepting = true
+            assertEquals(SessionState.Closed(RoomEngine.HOST_LEFT), awaitClosed(ann, 6_000), "in game: $inGame")
+            // Once she has been told, the server has no reason to stay.
+            awaitPortFree(hosted.port)
+        }
+    }
+
+    @Test
+    fun `everyone in the lobby sees what the host is planning, also after a reconnect`() {
+        val port = server().port
+        val relay = Relay(port).also { closeables += it }
+        val timings = RemoteGameSession.Timings(firstBackoffMs = 100)
+        val host = RemoteGameSession(scope, endpoint(relay.port), null, "Host", "host-id", timings)
+        val first = GameSummary(config, listOf("Disney"), 3)
+        host.planGame(first) // not connected yet: sent as soon as it is
+        val code = awaitRoom(host, "own plan") { it.planned == first }.roomCode
+        val ann = Sessions.join(scope, "127.0.0.1:$port", code, "Ann", "ann-id")
+        awaitRoom(ann, "the plan") { it.planned == first && it.game == null }
+
+        ann.planGame(GameSummary(config, listOf("Mine"), 1)) // guests have no say
+        relay.accepting = false
+        relay.dropConnections()
+        awaitRoom(host, "host offline") { it.you?.connected == false }
+        val second = GameSummary(config.copy(questionCount = 12), listOf("Disney", "Pokemon"), 12)
+        host.planGame(second)
+        relay.accepting = true
+        awaitRoom(ann, "the new plan") { it.planned == second }
+
+        host.startGame(config, listOf(q1))
+        assertNull(awaitPhase(ann, RoomPhase.QUESTION, 0).planned)
+    }
+
+    @Test
+    fun `a tie-break is played over the network with the reserves the host sent`() {
+        val hosted = runBlocking { Sessions.host(scope, "Host", "host-id", port = 0) }
+        val host = hosted.session
+        val ann = Sessions.join(scope, "127.0.0.1:${hosted.port}", hosted.roomCode, "Ann", "ann-id")
+        awaitRoom(ann, "both in lobby") { it.players.size == 2 }
+        host.startGame(config.copy(questionCount = 1), listOf(q1, q3))
+        for (s in listOf(host, ann)) assertEquals(1, awaitPhase(s, RoomPhase.QUESTION, 0).game?.totalQuestions)
+        host.submitAnswer("Errol")
+        ann.submitAnswer("Errol")
+        assertEquals(true, awaitPhase(host, RoomPhase.REVEAL, 0).round?.reveal?.tieBreakNext)
+        host.next()
+        for (s in listOf(host, ann)) assertEquals(true, awaitPhase(s, RoomPhase.QUESTION, 1).round?.tieBreak)
+        host.submitAnswer("Raichu")
+        ann.submitAnswer("Pikachu")
+        awaitPhase(host, RoomPhase.REVEAL, 1)
+        host.next()
+        assertEquals(listOf(0, Scoring.TIE_BREAK_POINTS), awaitPhase(ann, RoomPhase.FINISHED).players.map { it.score })
+        hosted.close()
+    }
+
+    @Test
+    fun `the view while offline ages the lead-in before the clock`() {
+        val round = RoundState(
+            0, "Prompt?", QuestionKind.MULTIPLE_CHOICE, emptyList(), "p", "P", Difficulty.EASY,
+            durationMs = 20_000, remainingMs = 20_000, leadInMs = 2_000,
+        )
+        val room = RoomSnapshot("BCDF", RoomPhase.QUESTION, "a", "h", emptyList(), round = round)
+        fun after(ms: Long) = RemoteGameSession.offlineView(room, ms).round!!.let { it.leadInMs to it.remainingMs }
+        assertEquals(1_500L to 20_000L, after(500))
+        assertEquals(1L to 17_000L, after(5_000)) // never "open" without its options
+        assertEquals(1L to 0L, after(60_000))
     }
 
     @Test

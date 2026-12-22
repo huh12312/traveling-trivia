@@ -19,16 +19,27 @@ data class GameConfig(
     /** One or more levels; more than one means a mixed-difficulty game. */
     val difficulties: Set<Difficulty> = setOf(Difficulty.MEDIUM),
     val answerMode: AnswerMode = AnswerMode.MULTIPLE_CHOICE,
-    /** Seconds allowed per question. 0 = untimed (solo only; multiplayer is always timed). */
+    /**
+     * Seconds allowed per question. 0 = untimed (solo only; multiplayer is always timed). Typed questions
+     * get 1.5 times this; the time a particular question allows is `RoundState.durationMs`.
+     */
     val secondsPerQuestion: Int = DEFAULT_SECONDS,
     /** Multiplayer: seconds the answer reveal stays up before moving on. 0 = wait for the host to tap Next. */
     val autoAdvanceSeconds: Int = 0,
+    /**
+     * Multiplayer: settle a tie for first place with up to [MAX_TIE_BREAKS] sudden-death questions. They come
+     * from the reserves passed to `GameSession.startGame`; without reserves a tie simply stands. Ignored in solo.
+     */
+    val tieBreak: Boolean = true,
 ) {
     companion object {
         const val MIN_QUESTIONS = 5
         const val MAX_QUESTIONS = 30
         const val DEFAULT_SECONDS = 20
         const val MAX_PLAYERS = 8
+
+        /** Most tie-break questions one game will play, and so how many reserves are worth selecting. */
+        const val MAX_TIE_BREAKS = 3
     }
 }
 

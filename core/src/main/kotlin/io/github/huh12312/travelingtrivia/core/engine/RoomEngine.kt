@@ -33,6 +33,7 @@ import kotlin.random.Random
  * @param roomCode shown in snapshots; empty for solo
  * @param solo one player, may be untimed, closes as soon as that player disconnects
  * @param clock monotonic milliseconds; tests pass virtual time
+ * @param leadIn reading time in ms for a prompt, before the clock of a timed question starts (0 = none)
  * @param hostGraceMs how long a multiplayer room survives without its host before closing for everyone
  * @param onClosed called once, after the room has closed and every sink has been told
  */
@@ -41,6 +42,7 @@ class RoomEngine(
     val roomCode: String,
     private val solo: Boolean = false,
     private val clock: () -> Long = { System.nanoTime() / 1_000_000 },
+    private val leadIn: (prompt: String) -> Long = Pacing::leadInMs,
     private val hostGraceMs: Long = HOST_GRACE_MS,
     private val onClosed: (RoomEngine) -> Unit = {},
 ) {
@@ -74,17 +76,45 @@ class RoomEngine(
     private var phase = RoomPhase.LOBBY
     private var summary: GameSummary? = null
     private var config: GameConfig? = null
+    private var planned: GameSummary? = null
+
+    /** The regular questions, then the tie-break reserves. */
     private var questions: List<GameQuestion> = emptyList()
+    private var regularCount = 0
     private var index = 0
+
+    /** False during the lead-in: the question is showing but its clock has not started. */
+    private var accepting = false
+
+    /** When the clock started or, during the lead-in, when it is due to. */
     private var startedAt = 0L
     private var durationMs = 0L
     private var advanceAt = 0L
 
+    /** Ids of the players still in the running for first place. Only meaningful once a tie-break has begun. */
+    private var contenders: Set<String> = emptySet()
+
+    /** Ids of the players who may answer the current question; empty = everyone. */
+    private var eligible: Set<String> = emptySet()
+
     private var timer: Job? = null
     private var timerToken = 0
     private var hostGrace: Job? = null
+
+    /** When each player whose connection broke was last here. Someone who leaves on purpose is not in it. */
+    private val droppedAt = HashMap<String, Long>()
     private var closed = false
     private var lastActivityAt = clock()
+
+    /** Once closed: what the players were told. */
+    @Volatile
+    var closedMessage: String? = null
+        private set
+
+    /** Once closed: guests who had just lost their connection, so they may be on their way back and do not know yet. */
+    @Volatile
+    var unaware: Set<String> = emptySet()
+        private set
 
     val isClosed: Boolean get() = synchronized(lock) { closed }
     val playerCount: Int get() = synchronized(lock) { players.size }
@@ -97,9 +127,10 @@ class RoomEngine(
      * they are marked connected, and any previous connection of theirs is closed.
      */
     fun join(playerId: String, name: String, sink: Sink): JoinResult = synchronized(lock) {
-        if (closed) return JoinResult.Rejected("This game has ended")
+        if (closed) return JoinResult.Rejected(closedMessage ?: ENDED)
         if (playerId.isBlank() || playerId.length > MAX_ID_LENGTH) return JoinResult.Rejected("Could not join this game")
         lastActivityAt = clock()
+        droppedAt -= playerId
 
         val existing = players[playerId]
         if (existing != null) {
@@ -132,6 +163,8 @@ class RoomEngine(
     fun disconnect(playerId: String, sink: Sink): Unit = synchronized(lock) {
         val player = players[playerId] ?: return
         if (closed || player.sink !== sink) return
+        droppedAt.values.removeAll { clock() - it > RETURN_WINDOW_MS }
+        droppedAt[playerId] = clock()
         detach(player)
     }
 
@@ -144,26 +177,31 @@ class RoomEngine(
         if (playerId == hostId) close(HOST_LEFT) else detach(player)
     }
 
-    /** Host only, from LOBBY. */
+    /** Host only, in the LOBBY: the settings to show in lobby snapshots. */
+    fun planGame(playerId: String, planned: GameSummary): Unit = synchronized(lock) {
+        if (closed || playerId != hostId || phase != RoomPhase.LOBBY) return
+        lastActivityAt = clock()
+        val settled = planned.copy(config = settle(planned.config))
+        if (settled == this.planned) return
+        this.planned = settled
+        broadcast()
+    }
+
+    /** Host only, from LOBBY. Questions beyond the configured count are tie-break reserves; see `GameSession.startGame`. */
     fun startGame(playerId: String, config: GameConfig, questions: List<GameQuestion>): Unit = synchronized(lock) {
         if (closed || playerId != hostId || phase != RoomPhase.LOBBY || questions.isEmpty()) return
         lastActivityAt = clock()
-        val seconds = when {
-            config.secondsPerQuestion > 0 -> config.secondsPerQuestion.coerceAtMost(MAX_SECONDS_PER_QUESTION)
-            solo -> 0
-            else -> GameConfig.DEFAULT_SECONDS // multiplayer is always timed
-        }
-        val settled = config.copy(
-            secondsPerQuestion = seconds,
-            // A multiplayer-only setting: a solo player always moves on when ready.
-            autoAdvanceSeconds = if (solo) 0 else config.autoAdvanceSeconds.coerceIn(0, MAX_AUTO_ADVANCE_SECONDS),
-        )
+        val settled = settle(config)
         this.config = settled
-        this.questions = questions.take(GameConfig.MAX_QUESTIONS).map(::playable)
+        val regular = questions.take(config.questionCount.coerceIn(1, GameConfig.MAX_QUESTIONS))
+        val reserves = if (settled.tieBreak) questions.drop(regular.size).take(GameConfig.MAX_TIE_BREAKS) else emptyList()
+        this.questions = (regular + reserves).map(::playable)
+        regularCount = regular.size
+        contenders = emptySet()
         summary = GameSummary(
             config = settled,
-            packNames = this.questions.map { it.packName }.distinct(),
-            totalQuestions = this.questions.size,
+            packNames = regular.map { it.packName }.distinct(),
+            totalQuestions = regular.size,
         )
         for (p in players.values) {
             p.score = 0
@@ -174,15 +212,16 @@ class RoomEngine(
     }
 
     /**
-     * During QUESTION: lock in [answer]. The first answer wins; blanks are ignored.
+     * During QUESTION: lock in [answer]. The first answer wins; blanks are ignored, and so is anything sent
+     * during the lead-in or by a player who is not in the tie-break being played.
      * @param questionIndex the question the player was looking at, so a late message cannot land on the next one
      */
     fun submitAnswer(playerId: String, answer: String, questionIndex: Int? = null): Unit = synchronized(lock) {
-        if (closed || phase != RoomPhase.QUESTION) return
+        if (closed || phase != RoomPhase.QUESTION || !accepting) return
         if (questionIndex != null && questionIndex != index) return
         val player = players[playerId] ?: return
         val text = answer.trim().take(MAX_ANSWER_LENGTH)
-        if (player.answer != null || text.isEmpty()) return
+        if (player.answer != null || text.isEmpty() || !canAnswer(player)) return
         lastActivityAt = clock()
         val elapsed = (clock() - startedAt).coerceAtLeast(0)
         player.answer = text
@@ -190,7 +229,7 @@ class RoomEngine(
         if (everyoneConnectedAnswered()) endRound() else broadcast()
     }
 
-    /** Host only, during REVEAL: the next question, or FINISHED after the last. */
+    /** Host only, during REVEAL: the next question (or tie-break), or FINISHED after the last. */
     fun next(playerId: String): Unit = synchronized(lock) {
         if (closed || playerId != hostId || phase != RoomPhase.REVEAL) return
         lastActivityAt = clock()
@@ -218,6 +257,8 @@ class RoomEngine(
     fun close(message: String?): Unit = synchronized(lock) {
         if (closed) return
         closed = true
+        closedMessage = message
+        unaware = droppedAt.filter { (id, at) -> id != hostId && clock() - at <= RETURN_WINDOW_MS }.keys.toSet()
         cancelTimer()
         hostGrace?.cancel()
         hostGrace = null
@@ -250,6 +291,18 @@ class RoomEngine(
         if (phase == RoomPhase.QUESTION && everyoneConnectedAnswered()) endRound() else broadcast()
     }
 
+    /** [config] with every value this room will actually play by. */
+    private fun settle(config: GameConfig): GameConfig = config.copy(
+        secondsPerQuestion = when {
+            config.secondsPerQuestion > 0 -> config.secondsPerQuestion.coerceAtMost(MAX_SECONDS_PER_QUESTION)
+            solo -> 0
+            else -> GameConfig.DEFAULT_SECONDS // multiplayer is always timed
+        },
+        // Multiplayer-only settings: a solo player always moves on when ready, and has nobody to tie with.
+        autoAdvanceSeconds = if (solo) 0 else config.autoAdvanceSeconds.coerceIn(0, MAX_AUTO_ADVANCE_SECONDS),
+        tieBreak = config.tieBreak && !solo,
+    )
+
     private fun openQuestion(i: Int) {
         index = i
         phase = RoomPhase.QUESTION
@@ -258,22 +311,52 @@ class RoomEngine(
             p.answerMs = null
             p.lastRound = null
         }
-        startedAt = clock()
-        durationMs = (config?.secondsPerQuestion ?: 0) * 1000L
+        eligible = if (inTieBreak) contenders else emptySet()
+        durationMs = Pacing.durationMs(config?.secondsPerQuestion ?: 0, questions[i].kind)
         advanceAt = 0
+        val readingMs = if (durationMs > 0) leadIn(questions[i].question.prompt) else 0
+        if (readingMs > 0) {
+            accepting = false
+            startedAt = clock() + readingMs
+            schedule(readingMs) { startClock() }
+            broadcast()
+        } else {
+            startClock()
+        }
+    }
+
+    /** Answers open, and in a timed game the countdown begins. */
+    private fun startClock() {
+        accepting = true
+        startedAt = clock()
         if (durationMs > 0) schedule(durationMs) { endRound() } else cancelTimer()
         broadcast()
     }
 
-    /** True when at least one player is connected and none of the connected players is still thinking. */
+    private val inTieBreak: Boolean get() = index >= regularCount
+
+    private fun canAnswer(player: Player): Boolean = eligible.isEmpty() || player.id in eligible
+
+    /** True when at least one player who may answer is connected and none of those players is still thinking. */
     private fun everyoneConnectedAnswered(): Boolean {
-        val connected = players.values.filter { it.connected }
-        return connected.isNotEmpty() && connected.all { it.answer != null }
+        val awaited = players.values.filter { it.connected && canAnswer(it) }
+        return awaited.isNotEmpty() && awaited.all { it.answer != null }
     }
 
     private fun endRound() {
         if (phase != RoomPhase.QUESTION) return
         cancelTimer()
+        if (inTieBreak) scoreTieBreak() else scoreRound()
+        phase = RoomPhase.REVEAL
+        val autoMs = (config?.autoAdvanceSeconds ?: 0) * 1000L
+        if (autoMs > 0) {
+            advanceAt = clock() + autoMs
+            schedule(autoMs) { advance() }
+        }
+        broadcast()
+    }
+
+    private fun scoreRound() {
         val current = questions[index]
         for (p in players.values) {
             val answer = p.answer
@@ -294,21 +377,50 @@ class RoomEngine(
                 p.streak = 0
             }
         }
-        phase = RoomPhase.REVEAL
-        val autoMs = (config?.autoAdvanceSeconds ?: 0) * 1000L
-        if (autoMs > 0) {
-            advanceAt = clock() + autoMs
-            schedule(autoMs) { advance() }
-        }
-        broadcast()
     }
+
+    /** A round that some contenders get right and others miss knocks the latter out; any other changes nothing. */
+    private fun scoreTieBreak() {
+        val current = questions[index]
+        val playing = players.values.filter { it.id in contenders }
+        val right = playing.filter { p -> p.answer?.let { isCorrect(current, it) } == true }
+        val decisive = right.isNotEmpty() && right.size < playing.size
+        for (p in playing) {
+            val correct = p in right
+            val points = if (decisive && correct) Scoring.TIE_BREAK_POINTS else 0
+            p.lastRound = RoundResult(correct = correct, answer = p.answer, points = points, answerMs = p.answerMs)
+            p.score += points
+        }
+        if (decisive) contenders = right.mapTo(LinkedHashSet()) { it.id }
+    }
+
+    /** Who is level at the top: everyone with the highest score or, once a tie-break is on, whoever it has left in. */
+    private fun tiedForFirst(): List<Player> {
+        if (inTieBreak) return players.values.filter { it.id in contenders }
+        val best = players.values.maxOfOrNull { it.score }
+        return players.values.filter { it.score == best }
+    }
+
+    /** True when first place is undecided and there is a reserve question to decide it with. */
+    private fun tieBreakPossible(): Boolean =
+        index + 1 in regularCount until questions.size && tiedForFirst().size > 1
+
+    /** Players who dropped out stay in the tie (they may be back in time) but do not keep one going by themselves. */
+    private fun tieBreakNext(): Boolean = tieBreakPossible() && tiedForFirst().count { it.connected } > 1
 
     private fun advance() {
         if (phase != RoomPhase.REVEAL) return
         cancelTimer()
-        if (index + 1 < questions.size) {
+        if (index + 1 < regularCount) {
+            openQuestion(index + 1)
+        } else if (tieBreakNext()) {
+            contenders = tiedForFirst().mapTo(LinkedHashSet()) { it.id }
             openQuestion(index + 1)
         } else {
+            if (inTieBreak && tieBreakPossible()) {
+                // Another question was due but the opponents have gone: whoever is still here wins.
+                tiedForFirst().singleOrNull { it.connected }?.let { it.score += Scoring.TIE_BREAK_POINTS }
+            }
             phase = RoomPhase.FINISHED
             broadcast()
         }
@@ -382,6 +494,7 @@ class RoomEngine(
             )
         }
         val round = if (inRound) roundState(now) else null
+        val game = if (inRound && inTieBreak) summary?.copy(totalQuestions = index + 1) else summary
         for (p in players.values) {
             val sink = p.sink ?: continue
             sink.snapshot(
@@ -391,9 +504,10 @@ class RoomEngine(
                     youId = p.id,
                     hostId = hostId,
                     players = states,
-                    game = summary,
+                    game = game,
                     round = round?.copy(yourAnswer = p.answer),
                     solo = solo,
+                    planned = if (phase == RoomPhase.LOBBY) planned else null,
                 ),
             )
         }
@@ -407,15 +521,17 @@ class RoomEngine(
                 explanation = q.question.explanation,
                 // Never 0 while the timer is pending: 0 means "waiting for the host".
                 autoAdvanceMs = if (advanceAt > 0) (advanceAt - now).coerceAtLeast(1) else 0,
+                tieBreakNext = tieBreakNext(),
             )
         } else {
             null
         }
+        val reading = phase == RoomPhase.QUESTION && !accepting
         return RoundState(
             index = index,
             prompt = q.question.prompt,
             kind = q.kind,
-            options = q.options,
+            options = if (reading) emptyList() else q.options,
             packId = q.packId,
             packName = q.packName,
             difficulty = q.question.difficulty,
@@ -426,17 +542,27 @@ class RoomEngine(
                 0
             },
             reveal = reveal,
+            questionId = q.question.id,
+            // Never 0 before the clock has really started: 0 means "answers are open".
+            leadInMs = if (reading) (startedAt - now).coerceAtLeast(1) else 0,
+            tieBreak = inTieBreak,
+            tieBreakNumber = if (inTieBreak) index - regularCount + 1 else 0,
+            eligiblePlayerIds = eligible.toList(),
         )
     }
 
     companion object {
         const val HOST_GRACE_MS = 45_000L
         const val MAX_NAME_LENGTH = 16
+        const val ENDED = "This game has ended"
         const val HOST_LEFT = "The host ended the game"
         const val HOST_GONE = "The host lost connection, so the game has ended"
 
         /** Zero-width and text-direction characters: a name made of these looks blank or garbles the scoreboard. */
         private val invisible = ('\u200B'..'\u200C') + ('\u200E'..'\u200F') + ('\u202A'..'\u202E') + ('\u2060'..'\u2069') + '\uFEFF'
+
+        /** A little longer than an app keeps trying to reconnect. */
+        private const val RETURN_WINDOW_MS = 25_000L
         private const val MAX_RAW_NAME = 200
         private const val MAX_ID_LENGTH = 64
         private const val MAX_ANSWER_LENGTH = 120
