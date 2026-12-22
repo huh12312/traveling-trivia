@@ -7,6 +7,8 @@ kotlin { jvmToolchain(21) }
 
 dependencies {
     implementation(project(":core"))
+    // Ktor logs through SLF4J; without a binding, server-side errors would vanish.
+    runtimeOnly(libs.slf4j.simple)
 }
 
 application {

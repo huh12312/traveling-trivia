@@ -1,0 +1,103 @@
+package io.github.huh12312.travelingtrivia.core.session
+
+import io.github.huh12312.travelingtrivia.core.net.Endpoint
+import io.github.huh12312.travelingtrivia.core.net.Net
+import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
+import io.github.huh12312.travelingtrivia.core.net.RoomServer
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.IOException
+import java.util.concurrent.atomic.AtomicBoolean
+import kotlin.concurrent.thread
+
+/** How the app gets a [GameSession]. */
+object Sessions {
+
+    /** A single-player game on this device. Active (in the LOBBY) immediately; no network involved. */
+    fun solo(scope: CoroutineScope, playerName: String): GameSession = LocalGameSession(scope, playerName)
+
+    /**
+     * Hosts a multiplayer game on this device: starts a [RoomServer] here, connects to it over
+     * loopback as the host, and returns once the room exists.
+     *
+     * Friends join with [HostedGame.roomCode] and this device's address ([Net.localAddresses]) on
+     * [HostedGame.port]. The server stops when the session ends for any reason: [GameSession.leave],
+     * [HostedGame.close], or [scope] being cancelled.
+     *
+     * @param playerId a stable id for this install (e.g. a stored UUID), so the host can be recognised again
+     * @param port preferred port; the next nine are tried if it is busy
+     * @throws IOException when no port could be bound or the room could not be created
+     */
+    suspend fun host(
+        scope: CoroutineScope,
+        playerName: String,
+        playerId: String,
+        port: Int = Net.DEFAULT_PORT,
+    ): HostedGame {
+        val server = RoomServer(requestedPort = port, maxRooms = 1)
+        val actualPort = withContext(Dispatchers.IO) { server.start() }
+        val stopped = AtomicBoolean(false)
+        val stopServer = {
+            // stop() waits for goodbyes to flush, so it gets its own thread rather than the caller's.
+            if (stopped.compareAndSet(false, true)) thread(name = "trivia-server-stop", isDaemon = true) { server.stop() }
+        }
+        val loopback = Endpoint("ws://127.0.0.1:$actualPort${Net.WS_PATH}", "127.0.0.1", actualPort, secure = false)
+        val remote = RemoteGameSession(scope, loopback, roomCode = null, playerName = playerName, playerId = playerId)
+        // The session always reaches Closed, even when the scope is cancelled, so this never leaks the server.
+        SERVER_WATCH.launch {
+            remote.state.first { it is SessionState.Closed }
+            stopServer()
+        }
+        try {
+            val session = object : GameSession by remote {
+                override fun leave() {
+                    remote.leave()
+                    stopServer()
+                }
+            }
+            return when (val first = remote.state.first { it !is SessionState.Connecting }) {
+                is SessionState.Active -> HostedGame(session, actualPort, first.room.roomCode)
+                else -> throw IOException((first as? SessionState.Closed)?.message ?: "Could not start hosting a game")
+            }
+        } catch (e: Throwable) {
+            // Failed, or the caller was cancelled while waiting: leave nothing running.
+            remote.leave()
+            stopServer()
+            throw e
+        }
+    }
+
+    /**
+     * Joins a friend's game. Returns at once with a session in [SessionState.Connecting]; a wrong
+     * address or room code shows up shortly afterwards as [SessionState.Closed] with a message.
+     *
+     * @param address anything [Net.parseAddress] accepts: a LAN or Tailscale IP, a host name, or a `ws(s)://` / `http(s)://` URL
+     * @param roomCode the four letters shown on the host's screen (case and surrounding spaces are ignored)
+     * @param playerId a stable id for this install, which is what lets a dropped player back into their seat
+     */
+    fun join(
+        scope: CoroutineScope,
+        address: String,
+        roomCode: String,
+        playerName: String,
+        playerId: String,
+    ): GameSession = RemoteGameSession(scope, Net.parseAddress(address), roomCode, playerName, playerId)
+
+    private val SERVER_WATCH = CoroutineScope(Dispatchers.Default)
+}
+
+/** A multiplayer game this device is hosting. */
+class HostedGame internal constructor(
+    /** The host's own seat in the game. [GameSession.leave] ends the game for everyone and stops the server. */
+    val session: GameSession,
+    /** The port the server is listening on (it may differ from the one requested). */
+    val port: Int,
+    /** The four-letter code friends type to join. */
+    val roomCode: String,
+) {
+    /** Same as `session.leave()`. Safe to call more than once. */
+    fun close() = session.leave()
+}

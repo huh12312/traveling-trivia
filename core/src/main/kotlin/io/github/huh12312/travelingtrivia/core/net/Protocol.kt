@@ -1,0 +1,87 @@
+package io.github.huh12312.travelingtrivia.core.net
+
+import io.github.huh12312.travelingtrivia.core.model.GameConfig
+import io.github.huh12312.travelingtrivia.core.model.GameQuestion
+import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+
+/**
+ * The wire format between a player's device and a room server: one JSON object per WebSocket text
+ * frame, with a `type` field naming the message.
+ *
+ * A connection opens with exactly one [ClientMessage.CreateRoom] or [ClientMessage.JoinRoom], both of
+ * which carry the protocol version. The server answers with a stream of [ServerMessage.Snapshot]s, or
+ * a single [ServerMessage.Closed] explaining why not. `Closed` is always the last message on a connection.
+ */
+object Protocol {
+    /** Bump on any change an older app could not understand. */
+    const val VERSION = 1
+
+    const val UPDATE_APP = "Update the app to join this game"
+    const val UPDATE_HOST = "The host needs to update the app before you can join"
+
+    val json: Json = Json {
+        ignoreUnknownKeys = true
+        encodeDefaults = true
+        classDiscriminator = "type"
+    }
+
+    fun encode(message: ClientMessage): String = json.encodeToString(ClientMessage.serializer(), message)
+    fun encode(message: ServerMessage): String = json.encodeToString(ServerMessage.serializer(), message)
+
+    /** Null when the text is not a message this version understands. */
+    fun decodeClient(text: String): ClientMessage? =
+        runCatching { json.decodeFromString(ClientMessage.serializer(), text) }.getOrNull()
+
+    fun decodeServer(text: String): ServerMessage? =
+        runCatching { json.decodeFromString(ServerMessage.serializer(), text) }.getOrNull()
+}
+
+@Serializable
+sealed interface ClientMessage {
+    /** First message: open a new room. The sender becomes its host. */
+    @Serializable
+    @SerialName("create")
+    data class CreateRoom(val protocol: Int, val playerId: String, val name: String) : ClientMessage
+
+    /** First message: enter an existing room, or return to it after a dropped connection (same [playerId]). */
+    @Serializable
+    @SerialName("join")
+    data class JoinRoom(val protocol: Int, val roomCode: String, val playerId: String, val name: String) : ClientMessage
+
+    /** Host only. The questions carry their answers; they stay on the server until each reveal. */
+    @Serializable
+    @SerialName("start")
+    data class StartGame(val config: GameConfig, val questions: List<GameQuestion>) : ClientMessage
+
+    /** [questionIndex] is the question the player was looking at; an answer that arrives too late is dropped. */
+    @Serializable
+    @SerialName("answer")
+    data class SubmitAnswer(val answer: String, val questionIndex: Int? = null) : ClientMessage
+
+    @Serializable
+    @SerialName("next")
+    data object Next : ClientMessage
+
+    @Serializable
+    @SerialName("lobby")
+    data object BackToLobby : ClientMessage
+
+    @Serializable
+    @SerialName("leave")
+    data object Leave : ClientMessage
+}
+
+@Serializable
+sealed interface ServerMessage {
+    @Serializable
+    @SerialName("snapshot")
+    data class Snapshot(val room: RoomSnapshot) : ServerMessage
+
+    /** Terminal. [message] is shown to the player; null means an ordinary goodbye. */
+    @Serializable
+    @SerialName("closed")
+    data class Closed(val message: String? = null) : ServerMessage
+}
