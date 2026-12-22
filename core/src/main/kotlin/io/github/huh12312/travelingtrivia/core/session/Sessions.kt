@@ -52,7 +52,12 @@ object Sessions {
             throw e
         }
         val loopback = Endpoint("ws://127.0.0.1:$actualPort${Net.WS_PATH}", "127.0.0.1", actualPort, secure = false)
-        val remote = RemoteGameSession(scope, loopback, roomCode = null, playerName = playerName, playerId = playerId)
+        // The server is on this device, so a slow first reply means a slow start (the first game after an install
+        // has all of the networking code to load), not an unreachable host: wait far longer than for a friend's game.
+        val remote = RemoteGameSession(
+            scope, loopback, roomCode = null, playerName = playerName, playerId = playerId,
+            timings = RemoteGameSession.Timings(connectTimeoutMs = HOST_START_TIMEOUT_MS),
+        )
         // The session always reaches Closed, even when the scope is cancelled, so this never leaks the server.
         SERVER_WATCH.launch {
             remote.state.first { it is SessionState.Closed }
@@ -76,6 +81,9 @@ object Sessions {
             throw e
         }
     }
+
+    /** How long the host's own connection to its new server may take. A cold start on a slow phone needs several seconds. */
+    private const val HOST_START_TIMEOUT_MS = 30_000L
 
     /**
      * Joins a friend's game. Returns at once with a session in [SessionState.Connecting]; a wrong

@@ -15,7 +15,9 @@ object PlayerLooks {
 
     /**
      * Works out a look per player from ids in join order, so every device agrees. Each id prefers the colour it
-     * hashes to and moves along only when an earlier player has it. First letters that clash grow to two.
+     * hashes to and moves along only when an earlier player has it. First letters that clash grow to two:
+     * the initials of the first two words ("Plucky Seal" and "Plucky Wren" become PS and PW), or the first two
+     * letters of a one-word name.
      */
     fun assign(players: List<Pair<String, String>>): Map<String, PlayerLook> {
         val used = mutableSetOf<Int>()
@@ -24,9 +26,16 @@ object PlayerLooks {
             val preferred = Math.floorMod(id.hashCode(), HUES.size)
             val slot = HUES.indices.map { (preferred + it) % HUES.size }.firstOrNull { it !in used } ?: preferred
             used += slot
-            val length = if (initials.getValue(letters(name, 1)) > 1) 2 else 1
-            id to PlayerLook(PaletteMath.paletteFor(HUES[slot]).primary, letters(name, length))
+            val shown = if (initials.getValue(letters(name, 1)) > 1) twoLetters(name) else letters(name, 1)
+            id to PlayerLook(PaletteMath.paletteFor(HUES[slot]).primary, shown)
         }
+    }
+
+    /** "PS" for "Plucky Seal"; "De" for "Dee"; "?" for a blank name. */
+    fun twoLetters(name: String): String {
+        val words = name.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
+        if (words.size < 2) return letters(name, 2)
+        return letters(words[0], 1) + letters(words[1], 1)
     }
 
     /** "D", or "De" when [count] is 2; "?" for a blank name. */

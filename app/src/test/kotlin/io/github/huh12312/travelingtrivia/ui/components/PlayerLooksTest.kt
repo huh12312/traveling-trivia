@@ -16,7 +16,9 @@ class PlayerLooksTest {
 
     @Test
     fun `clashing initials grow to two letters`() {
-        assertEquals(listOf("Da", "De", "F"), PlayerLooks.assign(room("Daring Stoat", "dev", "Fay")).values.map { it.letters })
+        assertEquals(listOf("DS", "De", "F"), PlayerLooks.assign(room("Daring Stoat", "dev", "Fay")).values.map { it.letters })
+        // The app's suggested names are two words that often share a first letter.
+        assertEquals(listOf("PS", "PW"), PlayerLooks.assign(room("Plucky Seal", "plucky  wren")).values.map { it.letters })
     }
 
     @Test
