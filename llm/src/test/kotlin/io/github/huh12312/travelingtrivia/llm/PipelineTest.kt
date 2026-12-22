@@ -26,10 +26,12 @@ class PipelineTest {
     private inner class Script(
         val onResearch: () -> String = { "[common] A fact." },
         val onWrite: (difficulty: String, call: Int) -> String = { difficulty, _ -> Fixtures.batch(difficulty, 3) },
+        val onRead: (user: String, call: Int) -> String = { user, _ -> readerReply(user) },
     ) : ProviderBackend, ProviderSession {
         val researchPrompts = mutableListOf<Pair<String, String>>()
         val writePrompts = mutableListOf<Pair<String, String>>()
         val schemas = mutableListOf<JsonObject>()
+        val readPrompts = mutableListOf<Pair<String, String>>()
         var opened = 0
         var closed = 0
 
@@ -43,6 +45,10 @@ class PipelineTest {
         }
 
         override suspend fun write(system: String, user: String, schema: JsonObject): String {
+            if (isReaderPrompt(user)) {
+                readPrompts += system to user
+                return onRead(user, readPrompts.size)
+            }
             writePrompts += system to user
             schemas += schema
             return onWrite(difficultyIn(user), writePrompts.size)

@@ -31,6 +31,11 @@ data class GenerationRequest(
     val existing: Pack? = null,
     /** Let the model search the web for facts before writing. */
     val webResearch: Boolean = true,
+    /**
+     * Have the model read each new question back without being told the answer, and drop the ones
+     * it answers differently or finds unfair. Costs one more model call per difficulty level.
+     */
+    val verify: Boolean = true,
 )
 
 sealed interface GenerationProgress {
@@ -40,7 +45,7 @@ sealed interface GenerationProgress {
     /**
      * Finished. [pack] holds only the newly written, validated questions (with ids that do not clash
      * with [GenerationRequest.existing]); the caller merges and saves. [dropped] counts questions
-     * the validator rejected.
+     * rejected by the validator or the second reader.
      */
     data class Done(val pack: Pack, val dropped: Int) : GenerationProgress
 

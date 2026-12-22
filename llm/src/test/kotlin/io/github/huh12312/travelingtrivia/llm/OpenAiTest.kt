@@ -59,6 +59,7 @@ class OpenAiTest {
 
     private fun happy(seen: Seen): MockResponse = when {
         isResearch(seen) -> completed("[common] Moomintroll lives in Moominvalley.", searched = true)
+        isReaderPrompt(seen.json.text("input")!!) -> completed(readerReply(seen.json.text("input")!!))
         else -> completed(Fixtures.batch(difficultyIn(seen.json.text("input")!!), 3))
     }
 
@@ -74,7 +75,7 @@ class OpenAiTest {
         assertEquals(8, pack.questions.size)
         assertEquals(listOf("moo-e-001", "moo-e-002", "moo-m-001"), pack.questions.take(3).map { it.id })
 
-        assertEquals(5, server.seen.size)
+        assertEquals(9, server.seen.size)
         server.seen.forEach { seen ->
             assertEquals("POST", seen.method)
             assertEquals("/v1/responses", seen.path)
@@ -95,7 +96,7 @@ class OpenAiTest {
         assertContains(research.json.text("input")!!, "Moomins")
         assertContains(research.json.text("input")!!, "books only")
 
-        val writes = server.seen.drop(1)
+        val writes = server.seen.drop(1).filterNot { isReaderPrompt(it.json.text("input")!!) }
         assertEquals(listOf("easy", "medium", "hard", "expert"), writes.map { difficultyIn(it.json.text("input")!!) })
         writes.forEach { write ->
             assertNull(write.json["tools"])
@@ -114,6 +115,38 @@ class OpenAiTest {
             assertEquals((item["properties"] as JsonObject).keys, item.list("required").map { (it as JsonPrimitive).content }.toSet())
             assertContains(write.json.text("input")!!, "Moomintroll lives in Moominvalley")
         }
+    }
+
+    @Test
+    fun `the second reader goes through structured output and its rejections count`() = FakeServer { seen ->
+        val input = seen.json.text("input")!!
+        if (isReaderPrompt(input)) {
+            completed(readerReply(input) { q -> if (q.id == "q1") verdict(q.id, "none") else null })
+        } else {
+            happy(seen)
+        }
+    }.use { server ->
+        val done = server.generate().done()
+
+        assertEquals(4, done.dropped)
+        val reads = server.seen.filter { isReaderPrompt(it.json.text("input")!!) }
+        assertEquals(4, reads.size)
+        reads.forEach { read ->
+            assertNull(read.json["tools"])
+            assertEquals("gpt-6.3-astra", read.json.text("model"))
+            assertEquals("json_schema", read.json.text("text", "format", "type"))
+            assertEquals("array", read.json.text("text", "format", "schema", "properties", "results", "type"))
+        }
+    }
+
+    @Test
+    fun `a rate-limited second reader keeps the questions already paid for`() = FakeServer { seen ->
+        if (isReaderPrompt(seen.json.text("input")!!)) error(429, "rate_limit_exceeded", "rate_limit_error") else happy(seen)
+    }.use { server ->
+        val events = server.generate()
+
+        assertEquals(8, events.done().pack.questions.size)
+        assertEquals(4, events.messages().count { "Double-check skipped" in it })
     }
 
     @Test
@@ -259,7 +292,7 @@ class OpenAiTest {
             val backend = OpenAiBackend(server.url("/v1"), maxRetries = 2, retryBaseMillis = 1)
             val events = PipelineQuestionGenerator { backend }.generate(settings, request.copy(webResearch = false)).run()
             assertEquals(8, events.done().pack.questions.size)
-            assertEquals(6, server.seen.size)
+            assertEquals(10, server.seen.size)
         }
     }
 

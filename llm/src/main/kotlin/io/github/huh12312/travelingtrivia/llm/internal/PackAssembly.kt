@@ -31,13 +31,7 @@ internal object PackAssembly {
      * reply as a whole is not JSON, which is what a cut-off reply looks like.
      */
     fun parseBatch(reply: String, difficulty: Difficulty, context: CallContext): Batch {
-        val root = try {
-            json.parseToJsonElement(extractJson(reply))
-        } catch (e: SerializationException) {
-            throw context.failure(LlmErrorKind.BAD_OUTPUT)
-        } catch (e: IllegalArgumentException) {
-            throw context.failure(LlmErrorKind.BAD_OUTPUT)
-        }
+        val root = parseReply(reply, context)
         val items: JsonArray = when (root) {
             is JsonArray -> root
             is JsonObject -> root["questions"] as? JsonArray ?: throw context.failure(LlmErrorKind.BAD_OUTPUT)
@@ -49,6 +43,15 @@ internal object PackAssembly {
             (item as? JsonObject)?.let { toQuestion(it, difficulty) } ?: run { malformed++; null }
         }
         return Batch(description, questions, malformed)
+    }
+
+    /** The JSON in a model reply; throws BAD_OUTPUT when there is none, or it is cut off. */
+    fun parseReply(reply: String, context: CallContext): JsonElement = try {
+        json.parseToJsonElement(extractJson(reply))
+    } catch (e: SerializationException) {
+        throw context.failure(LlmErrorKind.BAD_OUTPUT)
+    } catch (e: IllegalArgumentException) {
+        throw context.failure(LlmErrorKind.BAD_OUTPUT)
     }
 
     /** Models without enforced structured output sometimes wrap the object in a code fence or a sentence. */
@@ -133,17 +136,47 @@ internal object PackAssembly {
         Difficulty.EXPERT -> 'x'
     }
 
+    private val stalePhrase =
+        Regex("""\b(?<!at the )latest\b|\bmost[ -]recent(ly)?\b|\bnewest\b|\bcurrently\b""", RegexOption.IGNORE_CASE)
+
+    private val asOfToday = Regex("""\bas of (today|now)\b""", RegexOption.IGNORE_CASE)
+
+    private const val UNIT = "(season|series|book|film|movie|game|episode|chapter|volume|part|generation|arc)"
+
+    /** Wording that fixes a question to one moment: a year, "as of X", or a numbered instalment. */
+    private val pin = Regex(
+        """\b(19|20)\d{2}\b|\bas of\b|\bat the (time|end|start|beginning|close) of\b|""" +
+            """\bwhen\b.*\b(released|launched|published|premiered|aired)\b|""" +
+            """\b$UNIT (\d+|[ivx]+|one|two|three|four|five|six|seven|eight|nine|ten)\b|""" +
+            """\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|final|original|\d+(st|nd|rd|th)) $UNIT\b""",
+        RegexOption.IGNORE_CASE,
+    )
+
+    /** True when the answer to [prompt] may change over time and nothing in it says as of when. */
+    fun isStale(prompt: String): Boolean =
+        asOfToday.containsMatchIn(prompt) || (stalePhrase.containsMatchIn(prompt) && !pin.containsMatchIn(prompt))
+
+    /**
+     * The structural check: drops stale prompts, questions that fail [PackValidator] and repeats of
+     * each other or of [existing]. The survivors carry placeholder ids.
+     */
+    fun screen(shell: Pack, drafts: List<Question>, existing: Pack?): List<Question> {
+        // Placeholder ids only need to be unique.
+        val placeholders = drafts.filterNot { isStale(it.prompt) }.mapIndexed { i, q -> q.copy(id = "~draft-$i") }
+        return PackValidator.sanitize(shell.copy(questions = placeholders), existing).first.questions
+    }
+
     data class Assembled(val pack: Pack, val dropped: Int)
 
     /**
-     * The check step. Drops questions that fail [PackValidator] or repeat [existing], keeps at most
+     * The last step. Drops questions that [screen] rejects, keeps at most
      * [perDifficulty] per level, and numbers the survivors after the highest id [existing] already
      * uses. [shell] supplies the pack id, name, description and version.
      */
     fun assemble(shell: Pack, drafts: List<Question>, existing: Pack?, perDifficulty: Int): Assembled {
-        // Validate before numbering so ids come out without gaps. Placeholder ids only need to be unique.
-        val placeholders = drafts.mapIndexed { i, q -> q.copy(id = "~draft-$i") }
-        val (clean, droppedFirst) = PackValidator.sanitize(shell.copy(questions = placeholders), existing)
+        // Validate before numbering so ids come out without gaps.
+        val clean = screen(shell, drafts, existing)
+        val droppedFirst = drafts.size - clean.size
 
         val prefix = idPrefix(shell.id, existing)
         val numbered = Difficulty.entries.flatMap { level ->
@@ -153,7 +186,7 @@ internal object PackAssembly {
                     ?.takeIf { it[1] == prefix && it[2] == letter.toString() }?.get(3)?.toIntOrNull()
             }
             val first = (taken.maxOrNull() ?: 0) + 1
-            clean.questions.filter { it.difficulty == level }.take(perDifficulty).mapIndexed { i, q ->
+            clean.filter { it.difficulty == level }.take(perDifficulty).mapIndexed { i, q ->
                 q.copy(id = "$prefix-$letter-${(first + i).toString().padStart(3, '0')}")
             }
         }

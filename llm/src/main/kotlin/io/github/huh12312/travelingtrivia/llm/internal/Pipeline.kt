@@ -21,11 +21,14 @@ import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.withContext
 import kotlin.math.ceil
+import kotlin.random.Random
 
 /** Research, write, check: the provider-independent part of generating a pack. */
 internal class PipelineQuestionGenerator(
     /** Wait before repeating a step whose connection or stream broke; null never repeats one. */
     private val retryDelayMillis: Long? = null,
+    /** Shuffles the options the second reader sees. */
+    private val random: Random = Random.Default,
     private val backendFor: (LlmProvider) -> ProviderBackend,
 ) : QuestionGenerator {
 
@@ -103,7 +106,8 @@ internal class PipelineQuestionGenerator(
         var description: String? = null
         var malformed = 0
         var lastError: LlmException? = null
-        val askFor = ceil(request.perDifficulty * EXTRA).toInt().coerceAtLeast(request.perDifficulty + 1)
+        val extra = if (request.verify) EXTRA_WITH_READER else EXTRA
+        val askFor = ceil(request.perDifficulty * extra).toInt().coerceAtLeast(request.perDifficulty + 1)
 
         for ((index, level) in Difficulty.entries.withIndex()) {
             val label = Prompts.label(level)
@@ -112,19 +116,7 @@ internal class PipelineQuestionGenerator(
             val write: suspend () -> PackAssembly.Batch = {
                 PackAssembly.parseBatch(session.write(Prompts.writeSystem, user, Prompts.questionsSchema), level, context)
             }
-            var batch = attempt(context, write)
-            if (batch is Outcome.Err && batch.error.kind == LlmErrorKind.BAD_OUTPUT) {
-                // A cut-off or schema-violating reply is usually a one-off; asking again tends to work.
-                emit(GenerationProgress.Working(Stage.WRITING, "The $label batch came back garbled. Asking again…"))
-                batch = attempt(context, write)
-            }
-            if (batch is Outcome.Err && isBrokenConnection(batch.error)) {
-                // Errors inside an open stream are not retried below this level, and giving up here
-                // would throw away research that is already paid for.
-                emit(GenerationProgress.Working(Stage.WRITING, "The connection broke. Trying the $label questions again…"))
-                delay(retryDelayMillis ?: 0)
-                batch = attempt(context, write)
-            }
+            val batch = attemptPatiently(context, Stage.WRITING, "$label batch", "$label questions", write)
             when (batch) {
                 is Outcome.Ok -> {
                     drafts += batch.value.questions
@@ -158,7 +150,15 @@ internal class PipelineQuestionGenerator(
             version = existing?.version ?: 1,
             questions = emptyList(),
         )
-        val assembled = PackAssembly.assemble(shell, drafts, existing, request.perDifficulty)
+        // Screen first, so the second reader is only paid to look at questions that could be used.
+        var usable = PackAssembly.screen(shell, drafts, existing)
+        var dropped = malformed + (drafts.size - usable.size)
+        if (request.verify) {
+            val verified = secondRead(session, context, request, factSheet, usable, lastError)
+            dropped += usable.size - verified.size
+            usable = verified
+        }
+        val assembled = PackAssembly.assemble(shell, usable, existing, request.perDifficulty)
         val wanted = request.perDifficulty * Difficulty.entries.size
         val got = assembled.pack.questions.size
         if (got * 2 < wanted) {
@@ -166,8 +166,90 @@ internal class PipelineQuestionGenerator(
                 ?: "Too few of the model's questions passed the quality checks. Try again, or adjust the theme or notes."
             emit(GenerationProgress.Failed("$reason (Only $got of $wanted questions were usable, so nothing was saved.)"))
         } else {
-            emit(GenerationProgress.Done(assembled.pack, assembled.dropped + malformed))
+            emit(GenerationProgress.Done(assembled.pack, dropped + assembled.dropped))
         }
+    }
+
+    /**
+     * Has the model judge the new questions blind, one call per difficulty, and returns the ones
+     * that were not rejected. This is all after writing so the stages the player sees only move
+     * forward. A check that cannot be done keeps its questions: the player has already paid for them.
+     */
+    private suspend fun FlowCollector<GenerationProgress>.secondRead(
+        session: ProviderSession,
+        context: CallContext,
+        request: GenerationRequest,
+        factSheet: String?,
+        questions: List<Question>,
+        writeError: LlmException?,
+    ): List<Question> {
+        // A key or credit problem would fail every check too.
+        var blocker = writeError?.takeIf { it.kind in FATAL }
+        var rejected = 0
+        val kept = mutableListOf<Question>()
+        for ((level, batch) in questions.groupBy { it.difficulty }) {
+            val label = Prompts.label(level)
+            val what = "${batch.size} $label ${if (batch.size == 1) "question" else "questions"}"
+            blocker?.let {
+                emit(GenerationProgress.Working(Stage.CHECKING, "Double-check skipped for $what. ${it.message}"))
+                kept += batch
+                continue
+            }
+            emit(GenerationProgress.Working(Stage.CHECKING, "Double-checking $what…"))
+            val sheet = ReaderSheet(batch, random)
+            val user = Prompts.readerUser(request.themeName.trim(), request.notes, factSheet, sheet.blind)
+            val read: suspend () -> ReaderSheet.Verdict = {
+                sheet.judge(session.write(Prompts.readerSystem, user, Prompts.readerSchema), context)
+            }
+            when (val verdict = attemptPatiently(context, Stage.CHECKING, "$label double-check", "$label double-check", read)) {
+                is Outcome.Ok -> {
+                    kept += verdict.value.kept
+                    rejected += verdict.value.rejected
+                    val missed = verdict.value.uncovered
+                    if (missed > 0) {
+                        val missedWhat = "$missed $label ${if (missed == 1) "question" else "questions"}"
+                        emit(GenerationProgress.Working(Stage.CHECKING, "The double-check did not cover $missedWhat, so they were kept as written."))
+                    }
+                }
+                is Outcome.Err -> {
+                    kept += batch
+                    if (verdict.error.kind in FATAL) blocker = verdict.error
+                    val why = if (verdict.error.kind in FATAL) " ${verdict.error.message}" else ""
+                    emit(GenerationProgress.Working(Stage.CHECKING, "Double-check skipped for $what, which were kept as written.$why"))
+                }
+            }
+        }
+        if (rejected > 0) {
+            val what = if (rejected == 1) "1 question" else "$rejected questions"
+            emit(GenerationProgress.Working(Stage.CHECKING, "The double-check removed $what."))
+        }
+        return kept
+    }
+
+    /**
+     * [attempt], asking once more after a garbled reply and once more after a broken connection.
+     * Errors inside an open stream are not retried below this level, and giving up here would throw
+     * away work that is already paid for.
+     */
+    private suspend fun <T> FlowCollector<GenerationProgress>.attemptPatiently(
+        context: CallContext,
+        stage: Stage,
+        replyName: String,
+        retryName: String,
+        block: suspend () -> T,
+    ): Outcome<T> {
+        var result = attempt(context, block)
+        if (result is Outcome.Err && result.error.kind == LlmErrorKind.BAD_OUTPUT) {
+            // A cut-off or schema-violating reply is usually a one-off; asking again tends to work.
+            emit(GenerationProgress.Working(stage, "The $replyName came back garbled. Asking again…"))
+            result = attempt(context, block)
+        }
+        if (result is Outcome.Err && isBrokenConnection(result.error)) {
+            emit(GenerationProgress.Working(stage, "The connection broke. Trying the $retryName again…"))
+            delay(retryDelayMillis ?: 0)
+            result = attempt(context, block)
+        }
+        return result
     }
 
     private fun isBrokenConnection(error: LlmException): Boolean =
@@ -195,6 +277,9 @@ internal class PipelineQuestionGenerator(
 
         /** Ask for a quarter more than needed so validation losses do not leave a level short. */
         const val EXTRA = 1.25
+
+        /** The second reader drops more, so ask for more when it is on (14 to keep 10). */
+        const val EXTRA_WITH_READER = 1.4
 
         const val MAX_DESCRIPTION = 160
 

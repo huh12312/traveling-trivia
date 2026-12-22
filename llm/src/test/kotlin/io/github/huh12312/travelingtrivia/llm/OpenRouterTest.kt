@@ -44,8 +44,11 @@ class OpenRouterTest {
     private fun userPrompt(seen: Seen) = seen.json.list("messages").last().text("content")!!
 
     private fun happy(seen: Seen): MockResponse =
-        if (isResearch(seen)) streamed("[common] Moomintroll lives in Moominvalley.")
-        else streamed(Fixtures.batch(difficultyIn(userPrompt(seen)), 3))
+        when {
+            isResearch(seen) -> streamed("[common] Moomintroll lives in Moominvalley.")
+            isReaderPrompt(userPrompt(seen)) -> streamed(readerReply(userPrompt(seen)))
+            else -> streamed(Fixtures.batch(difficultyIn(userPrompt(seen)), 3))
+        }
 
     private fun error(status: Int, message: String, metadata: String = "{}"): MockResponse =
         jsonResponse(status, """{"error":{"code":$status,"message":${quoted(message)},"metadata":$metadata}}""")
@@ -55,7 +58,7 @@ class OpenRouterTest {
         val pack = server.generate().done().pack
 
         assertEquals(8, pack.questions.size)
-        assertEquals(5, server.seen.size)
+        assertEquals(9, server.seen.size)
         server.seen.forEach { seen ->
             assertEquals("POST", seen.method)
             assertEquals("/api/v1/chat/completions", seen.path)
@@ -75,7 +78,7 @@ class OpenRouterTest {
         assertNull(research.json["response_format"])
         assertContains(research.json.list("messages").first().text("content")!!, "fact sheet")
 
-        val writes = server.seen.drop(1)
+        val writes = server.seen.drop(1).filterNot { isReaderPrompt(userPrompt(it)) }
         assertEquals(listOf("easy", "medium", "hard", "expert"), writes.map { difficultyIn(userPrompt(it)) })
         writes.forEach { write ->
             assertNull(write.json["tools"])
@@ -85,6 +88,27 @@ class OpenRouterTest {
             assertEquals(JsonPrimitive(true), schema["strict"])
             assertEquals("array", schema.text("schema", "properties", "questions", "type"))
             assertContains(userPrompt(write), "Moomintroll lives in Moominvalley")
+        }
+    }
+
+    @Test
+    fun `the second reader goes through structured output and its rejections count`() = FakeServer { seen ->
+        if (!isResearch(seen) && isReaderPrompt(userPrompt(seen))) {
+            streamed(readerReply(userPrompt(seen)) { q -> if (q.id == "q1") verdict(q.id, "none") else null })
+        } else {
+            happy(seen)
+        }
+    }.use { server ->
+        val done = server.generate().done()
+
+        assertEquals(4, done.dropped)
+        val reads = server.seen.drop(1).filter { isReaderPrompt(userPrompt(it)) }
+        assertEquals(4, reads.size)
+        reads.forEach { read ->
+            assertNull(read.json["tools"])
+            assertEquals("anthropic/claude-opus-5.6", read.json.text("model"))
+            assertEquals("json_schema", read.json.text("response_format", "type"))
+            assertEquals("array", read.json.text("response_format", "json_schema", "schema", "properties", "results", "type"))
         }
     }
 
@@ -170,7 +194,7 @@ class OpenRouterTest {
         if (seen.json["max_completion_tokens"] != null) error(400, "max_tokens is too large for this model") else happy(seen)
     }.use { server ->
         assertEquals(8, server.generate().done().pack.questions.size)
-        assertEquals(10, server.seen.size)
+        assertEquals(18, server.seen.size)
         assertNull(server.seen[1].json["max_completion_tokens"])
         // Everything else is unchanged on the second try.
         assertEquals(server.seen[0].json - "max_completion_tokens", server.seen[1].json)

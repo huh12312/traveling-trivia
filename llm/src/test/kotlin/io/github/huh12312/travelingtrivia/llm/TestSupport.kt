@@ -9,6 +9,7 @@ import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import mockwebserver3.Dispatcher
 import mockwebserver3.MockResponse
@@ -113,6 +114,42 @@ internal fun JsonElement?.text(vararg path: String): String? = (at(*path) as? Js
 
 internal fun JsonElement?.list(vararg path: String): JsonArray =
     at(*path) as? JsonArray ?: fail("no array at ${path.joinToString(".")} in $this")
+
+/** A second-reader request, told apart from research and writing by its question list. */
+internal fun isReaderPrompt(prompt: String): Boolean = "<questions>" in prompt
+
+/** A question as the second reader was shown it; [options] is letter to text. */
+internal data class Shown(val id: String, val prompt: String, val options: Map<String, String>) {
+    fun letterOf(prefix: String): String? = options.entries.firstOrNull { it.value.startsWith(prefix) }?.key
+}
+
+internal fun shownIn(prompt: String): List<Shown> =
+    Json.parseToJsonElement(prompt.substringAfter("<questions>").substringBefore("</questions>").trim()).jsonArray.map { item ->
+        Shown(
+            item.text("id")!!,
+            item.text("prompt")!!,
+            (item.at("options") as JsonObject).mapValues { (it.value as JsonPrimitive).content },
+        )
+    }
+
+internal fun verdict(
+    id: String,
+    choice: String,
+    otherDefensible: Boolean = false,
+    ambiguous: Boolean = false,
+    givesAway: Boolean = false,
+    outdated: Boolean = false,
+): String = """{"id": "$id", "choice": "$choice", "otherDefensible": $otherDefensible, "ambiguous": $ambiguous, "givesAway": $givesAway, "outdated": $outdated}"""
+
+/**
+ * A reader that agrees with every [Fixtures] question (whose answer starts "Answer "). [judge] may
+ * answer differently for a question, or return null to fall back to agreeing. Questions it cannot
+ * solve get no entry.
+ */
+internal fun readerReply(prompt: String, judge: (Shown) -> String? = { null }): String {
+    val results = shownIn(prompt).mapNotNull { q -> judge(q) ?: q.letterOf("Answer ")?.let { verdict(q.id, it) } }
+    return """{"results": [${results.joinToString(",")}]}"""
+}
 
 /** Which difficulty a write request asked for, read from the user prompt. */
 internal fun difficultyIn(prompt: String): String =

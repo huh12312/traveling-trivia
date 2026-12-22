@@ -138,6 +138,7 @@ class AnthropicTest {
     private fun happy(seen: Seen): MockResponse = when {
         isModels(seen) -> modelInfo()
         isResearch(seen) -> message(researchReply)
+        isReaderPrompt(userPrompt(seen)) -> message(listOf(Block.Thinking, Block.Text(readerReply(userPrompt(seen)))))
         else -> message(listOf(Block.Thinking, Block.Text(Fixtures.batch(difficultyIn(userPrompt(seen)), 3))))
     }
 
@@ -156,7 +157,8 @@ class AnthropicTest {
         assertEquals("GET", lookup.method)
         assertEquals("/v1/models/claude-opus-5-6", lookup.path)
 
-        assertEquals(5, server.posts.size)
+        // Research, four batches, then one second reading of each batch.
+        assertEquals(9, server.posts.size)
         server.seen.forEach { seen ->
             val credential = seen.header("x-api-key") ?: seen.header("Authorization")?.removePrefix("Bearer ")
             assertEquals(TEST_KEY, credential, "the key goes in the SDK's auth header")
@@ -186,7 +188,7 @@ class AnthropicTest {
         assertContains(research.json.text("system")!!, "fact sheet")
         assertContains(userPrompt(research), "books only")
 
-        val writes = server.posts.drop(1)
+        val writes = server.posts.drop(1).filterNot { isReaderPrompt(userPrompt(it)) }
         assertEquals(listOf("easy", "medium", "hard", "expert"), writes.map { difficultyIn(userPrompt(it)) })
         writes.forEach { write ->
             assertNull(write.json["tools"])
@@ -200,6 +202,28 @@ class AnthropicTest {
             // Only the text after the last search is the fact sheet; the narration before it is not.
             assertContains(userPrompt(write), "Moomintroll lives in Moominvalley")
             assertFalse("I'll look that up" in userPrompt(write))
+        }
+    }
+
+    @Test
+    fun `the second reader goes through structured output and its rejections count`() = FakeServer { seen ->
+        if (!isModels(seen) && !isResearch(seen) && isReaderPrompt(userPrompt(seen))) {
+            val reply = readerReply(userPrompt(seen)) { q -> if (q.id == "q1") verdict(q.id, "none") else null }
+            message(listOf(Block.Text(reply)))
+        } else {
+            happy(seen)
+        }
+    }.use { server ->
+        val done = server.generate().done()
+
+        assertEquals(4, done.dropped)
+        val reads = server.posts.drop(1).filter { isReaderPrompt(userPrompt(it)) }
+        assertEquals(4, reads.size)
+        reads.forEach { read ->
+            assertNull(read.json["tools"])
+            assertEquals("claude-opus-5-6", read.json.text("model"))
+            assertEquals("json_schema", read.json.text("output_config", "format", "type"))
+            assertEquals("array", read.json.text("output_config", "format", "schema", "properties", "results", "type"))
         }
     }
 
