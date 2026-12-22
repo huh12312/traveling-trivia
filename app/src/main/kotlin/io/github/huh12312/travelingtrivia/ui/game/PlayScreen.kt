@@ -7,6 +7,7 @@ import androidx.compose.material.icons.automirrored.rounded.VolumeOff
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material3.IconToggleButton
 import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalAccessibilityManager
@@ -39,6 +40,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.rememberScrollState
@@ -150,6 +153,8 @@ fun PlayScreen(
     val reveal = round.reveal.takeIf { room.phase == RoomPhase.REVEAL }
     val reading = reveal == null && round.leadInMs > 0
     val taking = round.canAnswer(room.youId)
+    // While reconnecting, the last snapshot stays up but nothing can be sent.
+    val online = room.you?.connected != false
     val result = room.you?.lastRound
 
     // The clock has started: say so once per question, not again after a rotation.
@@ -174,11 +179,20 @@ fun PlayScreen(
     }
     val shown = reveal?.takeIf { revealShown }
 
-    // Lock in on the tap itself rather than waiting for the server to echo it back.
-    var pending by rememberSaveable(round.index) { mutableStateOf<String?>(null) }
-    val chosen = round.yourAnswer ?: pending
+    // One tap is all a player gets, so input closes on the tap itself; but only the game can say it is locked in.
+    // The question id is there because the next game has a question with this number too.
+    var pending by rememberSaveable(round.index, round.questionId) { mutableStateOf<String?>(null) }
+    val sending = isSending(round, pending)
+    val chosen = if (sending) pending else round.yourAnswer
+    LaunchedEffect(round.index, round.questionId, online) {
+        // Back again: the session resends the answer if it was lost. Should even that fail, let the player answer again.
+        if (online && pending != null) {
+            delay(RESEND_MS)
+            pending = null
+        }
+    }
     val answer: (String) -> Unit = { text ->
-        if (chosen == null && acceptsAnswer(round, room.youId)) {
+        if (online && chosen == null && acceptsAnswer(round, room.youId)) {
             pending = text
             feedback.lockIn()
             onAnswer(text)
@@ -192,8 +206,8 @@ fun PlayScreen(
     val remaining = if (reading) round.durationMs else clock
 
     // The last seconds only press a player who still has an answer to give.
-    val undecided = ticking && taking && chosen == null
-    var lastTick by remember(round.index) { mutableStateOf<Int?>(null) }
+    val undecided = ticking && taking && online && chosen == null
+    var lastTick by rememberSaveable(round.index) { mutableStateOf<Int?>(null) }
     LaunchedEffect(round.index, undecided, deadline) {
         while (undecided) {
             val (second, wait) = Urgency.nextTick(deadline - SystemClock.elapsedRealtime(), lastTick) ?: break
@@ -241,6 +255,8 @@ fun PlayScreen(
             room = room,
             round = round,
             chosen = chosen,
+            sending = sending,
+            online = online,
             reading = reading,
             taking = taking,
             correctAnswer = shown?.correctAnswer,
@@ -248,7 +264,7 @@ fun PlayScreen(
             animateReveal = animateReveal,
             // Beside the reveal on a phone held sideways the tiles share half the width: stack them so words stay whole.
             grid = layout.tileGrid && !(layout.short && shown != null),
-            waitingForOthers = multiplayer && chosen != null && reveal == null,
+            waitingForOthers = multiplayer && round.yourAnswer != null && reveal == null,
             onAnswer = answer,
         )
     }
@@ -382,6 +398,15 @@ fun PlayScreen(
 }
 
 private const val HOLD_STEP_MS = 100L
+
+/** How long a resent answer gets to be confirmed after reconnecting. */
+private const val RESEND_MS = 3_000L
+
+/** On a normal connection an answer is confirmed well within this, and mentioning it would only flicker. */
+private const val SENDING_NOTE_MS = 400L
+
+/** The reveal banner slides in under the answers and takes some of their room; by now it has. */
+private const val BANNER_SETTLED_MS = 300L
 
 /** Roughly what a one-time hint adds to the reading. */
 private const val HINT_LENGTH = 70
@@ -567,6 +592,9 @@ private fun AnswersBlock(
     room: RoomSnapshot,
     round: RoundState,
     chosen: String?,
+    /** [chosen] is on its way; the game has not confirmed it. */
+    sending: Boolean,
+    online: Boolean,
     /** The lead-in: the question is there to be read and answers are not open yet. */
     reading: Boolean,
     /** False for players watching a tie-break. */
@@ -582,6 +610,22 @@ private fun AnswersBlock(
         if (round.kind == QuestionKind.MULTIPLE_CHOICE) {
             val pickers = if (correctAnswer != null && !room.solo) room.players.groupBy { it.lastRound?.answer } else emptyMap()
             val options = if (reading) AnswerTileStyle.entries.map { "" } else round.options
+            val correctInView = remember { BringIntoViewRequester() }
+            val pickInView = remember { BringIntoViewRequester() }
+            LaunchedEffect(correctAnswer) {
+                if (correctAnswer == null) return@LaunchedEffect
+                // The player's own pick first and the right answer last, so that one wins when they do not both fit.
+                // Follows the system's animation setting: with animations off it jumps.
+                suspend fun show() {
+                    pickInView.bringIntoView()
+                    correctInView.bringIntoView()
+                }
+                withFrameNanos { }
+                withFrameNanos { }
+                show()
+                delay(BANNER_SETTLED_MS)
+                show()
+            }
             val tile: @Composable (Int, Modifier) -> Unit = { index, modifier ->
                 val option = options[index]
                 val state = when {
@@ -590,9 +634,10 @@ private fun AnswersBlock(
                         chosen -> TileState.WRONG_PICK
                         else -> TileState.NEUTRAL
                     }
-                    chosen != null -> if (option == chosen) TileState.CHOSEN else TileState.FADED
+                    chosen != null -> if (option != chosen) TileState.FADED else if (sending) TileState.SENDING else TileState.CHOSEN
                     !taking -> TileState.NEUTRAL
                     locked -> TileState.FADED
+                    !online -> TileState.NEUTRAL
                     else -> TileState.OPEN
                 }
                 if (reading) {
@@ -602,7 +647,11 @@ private fun AnswersBlock(
                     text = option,
                     state = state,
                     onClick = { onAnswer(option) },
-                    modifier = modifier,
+                    modifier = when (state) {
+                        TileState.CORRECT -> modifier.bringIntoViewRequester(correctInView)
+                        TileState.WRONG_PICK -> modifier.bringIntoViewRequester(pickInView)
+                        else -> modifier
+                    },
                     minHeight = if (grid) 88.dp else 64.dp,
                     animate = animateReveal,
                     pickers = pickers[option].orEmpty().map { TilePicker(it.name, it.id, isYou = it.id == room.youId) },
@@ -636,11 +685,26 @@ private fun AnswersBlock(
                 modifier = Modifier.padding(vertical = 16.dp),
             )
         } else {
-            TypedAnswer(round.index, chosen, reading, locked, onAnswer)
+            TypedAnswer(round.index, chosen, sending, online, reading, locked, onAnswer)
         }
-        if (waitingForOthers) {
+        val note = when {
+            locked || !taking -> null
+            sending -> {
+                var slow by remember { mutableStateOf(false) }
+                LaunchedEffect(Unit) {
+                    delay(SENDING_NOTE_MS)
+                    slow = true
+                }
+                if (!online) R.string.answer_offline_sending else if (slow) R.string.answer_sending else null
+            }
+            !online && chosen == null -> R.string.answer_offline
+            waitingForOthers -> R.string.locked_in_waiting
+            else -> null
+        }
+        if (note != null) {
             Text(
-                stringResource(R.string.locked_in_waiting),
+                stringResource(note),
+                textAlign = TextAlign.Center,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = 10.dp),
@@ -649,16 +713,22 @@ private fun AnswersBlock(
     }
 }
 
-/** One 56dp field, focused as soon as answers open; the keyboard's action key submits. Disabled while [reading]. */
+/** One 56dp field, focused as soon as answers open; the keyboard's action key submits. Disabled while [reading] or not [online]. */
 @Composable
-private fun TypedAnswer(roundIndex: Int, chosen: String?, reading: Boolean, locked: Boolean, onAnswer: (String) -> Unit) {
+private fun TypedAnswer(roundIndex: Int, chosen: String?, sending: Boolean, online: Boolean, reading: Boolean, locked: Boolean, onAnswer: (String) -> Unit) {
     var text by rememberSaveable(roundIndex) { mutableStateOf("") }
     val focus = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
     val done = chosen != null || locked
-    val open = !done && !reading
+    val open = !done && !reading && online
     LaunchedEffect(roundIndex, open, done) {
-        if (done) keyboard?.hide() else if (open) runCatching { focus.requestFocus() }
+        if (done) {
+            keyboard?.hide()
+        } else if (open) {
+            runCatching { focus.requestFocus() }
+            // Already focused when only the connection was away.
+            keyboard?.show()
+        }
     }
     val submit = {
         val answer = text.trim()
@@ -668,12 +738,16 @@ private fun TypedAnswer(roundIndex: Int, chosen: String?, reading: Boolean, lock
         OutlinedTextField(
             value = chosen ?: text,
             onValueChange = { if (open) text = it.take(80) },
-            enabled = open,
+            enabled = !done && !reading,
+            // Not disabled: losing the focus would send the next key press somewhere else.
+            readOnly = !online,
             singleLine = true,
             textStyle = TriviaType.answer,
             label = { Text(stringResource(
                             when {
+                                sending -> R.string.typed_label
                                 chosen != null -> R.string.typed_locked_label
+                                !online -> R.string.typed_offline_label
                                 reading -> R.string.typed_soon_label
                                 else -> R.string.typed_label
                             },
@@ -687,7 +761,7 @@ private fun TypedAnswer(roundIndex: Int, chosen: String?, reading: Boolean, lock
             ),
             keyboardActions = KeyboardActions(onDone = { submit() }),
             trailingIcon = {
-                if (chosen != null) {
+                if (chosen != null && !sending) {
                     Icon(Icons.Rounded.Lock, contentDescription = null)
                 } else {
                     FilledIconButton(onClick = submit, enabled = text.isNotBlank() && open, modifier = Modifier.padding(end = 4.dp)) {

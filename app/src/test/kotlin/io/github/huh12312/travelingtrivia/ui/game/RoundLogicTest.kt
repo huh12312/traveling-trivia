@@ -125,6 +125,30 @@ class RoundLogicTest {
     }
 
     @Test
+    fun `picking up after a rotation never repeats a tick`() {
+        val ticked = mutableListOf<Int>()
+        var last: Int? = null
+        var remaining = 6_000L
+        while (true) {
+            val (second, wait) = Urgency.nextTick(remaining, last) ?: break
+            // The screen is rebuilt halfway through each wait and 100 ms after each tick; only the last tick survives.
+            assertEquals(second, Urgency.nextTick(remaining - wait / 2, last)?.first)
+            remaining -= wait + 100
+            last = second
+            ticked += second
+        }
+        assertEquals(listOf(5, 4, 3, 2, 1), ticked)
+    }
+
+    @Test
+    fun `an answer is being sent until the game confirms it or the reveal comes without it`() {
+        assertFalse(isSending(round(), null))
+        assertTrue(isSending(round(), "x"))
+        assertFalse(isSending(round().copy(yourAnswer = "x"), "x"))
+        assertFalse(isSending(round(reveal = RevealState("y", "")), "x"))
+    }
+
+    @Test
     fun `more pickers than fit become a count`() {
         assertEquals(Overflow(listOf(1, 2, 3), 0), Overflow.of(listOf(1, 2, 3), 5))
         assertEquals(Overflow(listOf(1, 2, 3, 4, 5), 3), Overflow.of((1..8).toList(), 5))

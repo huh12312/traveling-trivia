@@ -6,6 +6,7 @@ import io.github.huh12312.travelingtrivia.core.session.GameSession
 import io.github.huh12312.travelingtrivia.core.session.GameSummary
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import io.github.huh12312.travelingtrivia.core.session.RoundState
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
@@ -41,6 +42,8 @@ import java.util.concurrent.atomic.AtomicBoolean
  * - If the connection drops mid-session it reconnects by itself with the same player id, backing
  *   off between attempts, for [Timings.reconnectWindowMs]. Meanwhile the last snapshot stays up with
  *   this player marked `connected = false`. After that: `Closed("Lost connection to the game")`.
+ * - Commands given while disconnected are dropped. An answer given just before the drop was noticed may have been
+ *   lost with the connection, so it is sent again on coming back, if the same question is still open and unanswered.
  * - Cancelling [scope] releases everything, like [leave].
  *
  * @param roomCode the room to join, or null to create a new room and become its host
@@ -115,6 +118,12 @@ class RemoteGameSession private constructor(
     @Volatile
     private var plan: GameSummary? = null
 
+    /** An answer given while connected that no snapshot has shown as [RoundState.yourAnswer] yet, and its question. */
+    private class Unconfirmed(val message: ClientMessage.SubmitAnswer, val round: RoundState)
+
+    @Volatile
+    private var unconfirmed: Unconfirmed? = null
+
     /** The last snapshot received and when. Only touched by [job]. */
     private var lastRoom: RoomSnapshot? = null
     private var lastRoomAt = 0L
@@ -137,9 +146,26 @@ class RemoteGameSession private constructor(
     override fun startGame(config: GameConfig, questions: List<GameQuestion>) = send(ClientMessage.StartGame(config, questions))
 
     override fun submitAnswer(answer: String) {
-        val round = (_state.value as? SessionState.Active)?.room?.round ?: return
-        send(ClientMessage.SubmitAnswer(answer, round.index))
+        val room = (_state.value as? SessionState.Active)?.room ?: return
+        val round = room.round ?: return
+        val message = ClientMessage.SubmitAnswer(answer, round.index)
+        // The first answer to a question is the one that counts, so it is also the one to keep.
+        if (room.you?.connected == true && unconfirmed?.round?.isSameQuestion(round) != true) unconfirmed = Unconfirmed(message, round)
+        send(message)
     }
+
+    /** Forgets the answer in [unconfirmed] once [room] shows that it arrived or no longer matters; otherwise returns it. */
+    private fun stillUnconfirmed(room: RoomSnapshot): ClientMessage.SubmitAnswer? {
+        val waiting = unconfirmed ?: return null
+        val round = room.round
+        if (room.phase == RoomPhase.QUESTION && round != null && round.yourAnswer == null && round.isSameQuestion(waiting.round)) return waiting.message
+        unconfirmed = null
+        return null
+    }
+
+    /** The number alone would also match a question of the next game. */
+    private fun RoundState.isSameQuestion(other: RoundState): Boolean =
+        index == other.index && packId == other.packId && questionId == other.questionId && prompt == other.prompt
 
     override fun next() = send(ClientMessage.Next)
 
@@ -243,9 +269,11 @@ class RemoteGameSession private constructor(
                                     roomCode = room.roomCode
                                     lastRoom = room
                                     lastRoomAt = nowMs()
+                                    val lostAnswer = stillUnconfirmed(room).takeIf { first }
                                     _state.update { if (it is SessionState.Closed) it else SessionState.Active(room) }
                                     // After the state change: from here on planGame() sends for itself.
                                     if (first && room.isHost && room.phase == RoomPhase.LOBBY) plan?.let { send(ClientMessage.PlanGame(it)) }
+                                    lostAnswer?.let(::send)
                                 }
                                 is ServerMessage.Closed -> {
                                     // Coming back to find the room gone is, to the player, a lost game, and so is

@@ -12,10 +12,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 
 /** Tiles 20dp, cards 24dp, sheets 28dp, chips 12dp; buttons keep Material's pill default. */
 internal val TriviaShapes = Shapes(
@@ -71,8 +75,12 @@ fun TravelingTriviaTheme(
     content: @Composable () -> Unit,
 ) {
     val context = LocalContext.current
-    val reducedMotion = remember(context) {
-        Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
+    fun animationsOff() = Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
+    var reducedMotion by remember(context) { mutableStateOf(animationsOff()) }
+    // The player can only change it outside the app.
+    LifecycleResumeEffect(context) {
+        reducedMotion = animationsOff()
+        onPauseOrDispose { }
     }
     CompositionLocalProvider(
         LocalTriviaColors provides if (darkTheme) DarkTriviaColors else LightTriviaColors,

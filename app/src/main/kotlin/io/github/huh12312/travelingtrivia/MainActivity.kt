@@ -55,4 +55,14 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+
+    override fun onResume() {
+        super.onResume()
+        appContainer.sounds.resume()
+    }
+
+    override fun onPause() {
+        appContainer.sounds.pause(cutOff = !isChangingConfigurations)
+        super.onPause()
+    }
 }

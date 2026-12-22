@@ -4,6 +4,9 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -11,6 +14,8 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import io.github.huh12312.travelingtrivia.AppContainer
+import io.github.huh12312.travelingtrivia.core.session.RoomPhase
+import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.ui.create.CreateThemeScreen
 import io.github.huh12312.travelingtrivia.ui.game.GameRoute
 import io.github.huh12312.travelingtrivia.ui.game.ReviewScreen
@@ -182,6 +187,12 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
             Routes.REVIEW,
             arguments = listOf(navArgument("index") { type = NavType.StringType; nullable = true; defaultValue = null }),
         ) { entry ->
+            // The host has moved everyone on: go back to the game, which shows the lobby or the question.
+            val game by container.game.ui.collectAsStateWithLifecycle()
+            val movedOn = (game as? GameUi.Active)?.let { it.room.phase != RoomPhase.FINISHED } == true
+            LaunchedEffect(movedOn) {
+                if (movedOn) navController.popBackStack(Routes.GAME, inclusive = false)
+            }
             ReviewScreen(container, startAt = entry.arguments?.getString("index")?.toIntOrNull(), onBack = { navController.popBackStack() })
         }
 

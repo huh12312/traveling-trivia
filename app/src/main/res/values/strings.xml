@@ -558,4 +558,10 @@
     <string name="create_confirm_verify">That includes double-checking every question, which adds roughly a third to the tokens used.</string>
     <string name="settings_ai_remove_title">Remove your %1$s key?</string>
     <string name="settings_ai_remove_body">It will be deleted from this device. To create questions with this provider again you\'ll need to paste a key.</string>
+
+    <!-- Sending an answer, and losing the connection -->
+    <string name="answer_sending">Sending your answer…</string>
+    <string name="answer_offline">No connection. You can answer as soon as you\'re back.</string>
+    <string name="answer_offline_sending">No connection. Your answer will be sent when you\'re back, if the question is still open.</string>
+    <string name="typed_offline_label">No connection</string>
 </resources>

@@ -30,8 +30,10 @@ data class AppSettings(
     val playerName: String,
     /** Stable id for this install, so a player who drops and rejoins a room keeps their score. */
     val playerId: String,
-    /** The options used for the last game; the setup screen starts from these. */
+    /** The options used for the last solo game; Quick play repeats them and the solo setup screen starts from them. */
     val lastSetup: GameConfig,
+    /** The options used for the last hosted game, which the host setup screen starts from; null before the first. */
+    val lastHostSetup: GameConfig? = null,
     val haptics: Boolean = true,
     val sound: Boolean = true,
     val provider: LlmProvider = LlmProvider.ANTHROPIC,
@@ -50,14 +52,16 @@ data class AppSettings(
 /** Tips shown once each, at the moment they first matter. */
 enum class Hint { SPEED_BONUS, STREAK_BONUS, TYPED_ANSWERS, JOINING }
 
-class SettingsStore(context: Context, scope: CoroutineScope) {
-    private val store = context.applicationContext.settingsDataStore
+class SettingsStore internal constructor(private val store: DataStore<Preferences>, scope: CoroutineScope) {
+    constructor(context: Context, scope: CoroutineScope) : this(context.applicationContext.settingsDataStore, scope)
+
     private val json = Json { ignoreUnknownKeys = true }
 
     private object Keys {
         val name = stringPreferencesKey("player_name")
         val id = stringPreferencesKey("player_id")
         val setup = stringPreferencesKey("last_setup")
+        val hostSetup = stringPreferencesKey("last_host_setup")
         val haptics = booleanPreferencesKey("haptics")
         val sound = booleanPreferencesKey("sound")
         val provider = stringPreferencesKey("ai_provider")
@@ -91,6 +95,7 @@ class SettingsStore(context: Context, scope: CoroutineScope) {
         lastSetup = p[Keys.setup]
             ?.let { runCatching { json.decodeFromString(GameConfig.serializer(), it) }.getOrNull() }
             ?: GameConfig(packIds = emptyList()),
+        lastHostSetup = p[Keys.hostSetup]?.let { runCatching { json.decodeFromString(GameConfig.serializer(), it) }.getOrNull() },
         haptics = p[Keys.haptics] ?: true,
         sound = p[Keys.sound] ?: true,
         provider = p[Keys.provider]?.let { runCatching { LlmProvider.valueOf(it) }.getOrNull() } ?: LlmProvider.ANTHROPIC,
@@ -105,14 +110,16 @@ class SettingsStore(context: Context, scope: CoroutineScope) {
         if (clean.isNotEmpty()) store.edit { it[Keys.name] = clean }
     }
 
-    suspend fun setLastSetup(config: GameConfig) {
-        store.edit { it[Keys.setup] = json.encodeToString(GameConfig.serializer(), config) }
+    /** Called when a game starts. Solo and hosted games are kept apart: a hosted game is always timed, for one. */
+    suspend fun rememberSetup(config: GameConfig, solo: Boolean) {
+        store.edit { it[if (solo) Keys.setup else Keys.hostSetup] = json.encodeToString(GameConfig.serializer(), config) }
     }
 
     suspend fun setSecondsPerQuestion(seconds: Int) {
         store.edit { p ->
-            val current = read(p).lastSetup
-            p[Keys.setup] = json.encodeToString(GameConfig.serializer(), current.copy(secondsPerQuestion = seconds))
+            val current = read(p)
+            p[Keys.setup] = json.encodeToString(GameConfig.serializer(), current.lastSetup.copy(secondsPerQuestion = seconds))
+            current.lastHostSetup?.let { p[Keys.hostSetup] = json.encodeToString(GameConfig.serializer(), it.copy(secondsPerQuestion = seconds)) }
         }
     }
 

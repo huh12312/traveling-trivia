@@ -82,6 +82,7 @@ import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.multiplayer.NearbyGamesPanel
 import io.github.huh12312.travelingtrivia.ui.setup.answerModeLabel
 import io.github.huh12312.travelingtrivia.ui.setup.difficultiesLabel
+import io.github.huh12312.travelingtrivia.ui.setup.timerLabel
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import kotlinx.coroutines.launch
 import kotlin.random.Random
@@ -231,6 +232,7 @@ private fun QuickPlayButton(quick: QuickPlay, onClick: () -> Unit) {
         pluralStringResource(R.plurals.questions, quick.questions, quick.questions),
         difficultiesLabel(quick.config.difficulties),
         answerModeLabel(quick.config.answerMode),
+        timerLabel(quick.config.secondsPerQuestion),
     ).joinToString(" · ")
     Surface(
         onClick = onClick,

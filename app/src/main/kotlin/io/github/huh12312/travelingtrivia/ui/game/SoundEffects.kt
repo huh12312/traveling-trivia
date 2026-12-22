@@ -35,6 +35,25 @@ class SoundEffects(context: Context) {
     // Only touched on the worker.
     private var pool: SoundPool? = null
     private val ids = HashMap<Sfx, Int>()
+    private val streams = ArrayDeque<Int>()
+
+    /** Whether the player is looking at the app. While it is not in front, games make no sound or vibration. */
+    @Volatile
+    var inFront = false
+        private set
+
+    fun resume() {
+        inFront = true
+    }
+
+    /** @param cutOff also stop what is playing now; not wanted when the screen is only being rebuilt */
+    fun pause(cutOff: Boolean) {
+        inFront = false
+        if (cutOff) onWorker {
+            streams.forEach { pool?.stop(it) }
+            streams.clear()
+        }
+    }
 
     fun load() = onWorker {
         if (pool != null) return@onWorker
@@ -58,14 +77,19 @@ class SoundEffects(context: Context) {
     }
 
     fun play(sfx: Sfx) = onWorker {
+        // Checked here, last thing, so a sound asked for just before the app was left stays silent too.
+        if (!inFront) return@onWorker
         val id = ids[sfx] ?: return@onWorker
-        pool?.play(id, sfx.volume, sfx.volume, 1, 0, 1f)
+        val stream = pool?.play(id, sfx.volume, sfx.volume, 1, 0, 1f) ?: return@onWorker
+        if (streams.size == MAX_STREAMS) streams.removeFirst()
+        streams.addLast(stream)
     }
 
     fun release() = onWorker {
         pool?.release()
         pool = null
         ids.clear()
+        streams.clear()
     }
 
     private fun onWorker(block: () -> Unit) = worker.execute {

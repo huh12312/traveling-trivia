@@ -78,6 +78,12 @@ class AwardsTest {
     }
 
     @Test
+    fun `as many rounds as the game had is not the same as every round`() {
+        val log = listOf(0, 2, 3).map { round(it, "ann" to hit(2_000), "bob" to nothing) }
+        assertEquals(setOf(AwardKind.MOST_CORRECT), winners(Awards.of(players(log, "ann", "bob"), log, totalQuestions = 3)).keys)
+    }
+
+    @Test
     fun `awards need company`() {
         val log = listOf(round(0, "ann" to hit(900)))
         assertEquals(emptyList(), Awards.of(players(log, "ann"), log, totalQuestions = 1))

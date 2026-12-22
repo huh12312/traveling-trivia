@@ -26,7 +26,8 @@ object Awards {
     fun of(players: List<PlayerState>, log: List<ReviewEntry>, totalQuestions: Int): List<Award> {
         if (players.size < 2) return emptyList()
         val rounds = log.filter { it.tieBreakNumber == 0 }.sortedBy { it.index }
-        val complete = totalQuestions > 0 && rounds.size >= totalQuestions
+        val seen = rounds.map { it.index }.toSet()
+        val complete = totalQuestions > 0 && (0 until totalQuestions).all { it in seen }
         return listOfNotNull(
             best(AwardKind.MOST_CORRECT, players, highest = true) { p -> p.correctCount.takeIf { it > 0 } },
             if (complete) best(AwardKind.FASTEST, players, highest = false) { meanTenths(it.id, rounds) } else null,

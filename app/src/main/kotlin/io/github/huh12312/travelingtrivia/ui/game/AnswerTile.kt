@@ -53,6 +53,9 @@ enum class TileState {
     /** Open for a tap. */
     OPEN,
 
+    /** The player's pick, on its way: the game has not confirmed it yet. */
+    SENDING,
+
     /** The player's locked-in pick, before the reveal. */
     CHOSEN,
 
@@ -73,6 +76,7 @@ enum class TileState {
 data class TilePicker(val name: String, val id: String, val isYou: Boolean)
 
 private const val MAX_PICKERS = 5
+private const val MAX_BADGE_GROWTH = 1.5f
 
 /**
  * One multiple-choice answer. Colour is never the only cue: the tile always shows its letter in its own
@@ -103,7 +107,7 @@ fun AnswerTile(
             content = style.onColor
             border = BorderStroke(2.dp, scheme.outline)
         }
-        TileState.CHOSEN -> {
+        TileState.SENDING, TileState.CHOSEN -> {
             container = style.color
             content = style.onColor
             border = BorderStroke(4.dp, scheme.onBackground)
@@ -155,6 +159,7 @@ fun AnswerTile(
 
     val stateText = when (state) {
         TileState.OPEN -> null
+        TileState.SENDING -> stringResource(R.string.answer_sending)
         TileState.CHOSEN -> stringResource(R.string.tile_state_locked)
         TileState.FADED -> stringResource(R.string.tile_state_not_chosen)
         TileState.CORRECT -> stringResource(R.string.tile_state_correct)
@@ -223,17 +228,23 @@ private fun Pickers(pickers: List<TilePicker>, ring: Color) {
     }
 }
 
-/** The tile's letter inside its shape: circle, hexagon, square or four-point star. */
+/**
+ * The tile's letter inside its shape: circle, hexagon, square or four-point star. The badge grows with the font
+ * size, up to a point, and the letter keeps its proportion to the badge so it always fits.
+ */
 @Composable
 fun LetterBadge(style: AnswerTileStyle, onTile: Color, tile: Color, outlined: Boolean, modifier: Modifier = Modifier, size: Dp = 36.dp) {
+    val density = LocalDensity.current
+    val grown = size * density.fontScale.coerceIn(1f, MAX_BADGE_GROWTH)
+    val letter = with(density) { (grown / 2).toSp() }
     Box(
         modifier
-            .size(size)
+            .size(grown)
             .then(
                 if (outlined) Modifier.border(2.dp, onTile, style.badge) else Modifier.clip(style.badge).background(onTile),
             ),
         contentAlignment = Alignment.Center,
     ) {
-        Text(style.letter, style = TriviaType.badgeLetter, color = if (outlined) onTile else tile)
+        Text(style.letter, style = TriviaType.badgeLetter.copy(fontSize = letter, lineHeight = letter), color = if (outlined) onTile else tile)
     }
 }

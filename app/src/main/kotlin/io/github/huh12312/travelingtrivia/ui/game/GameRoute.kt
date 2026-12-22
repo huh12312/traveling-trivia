@@ -91,6 +91,8 @@ fun GameRoute(
 
     /** Index of the question being flagged, while the "why?" dialog is up. */
     var flagging by rememberSaveable { mutableStateOf<Int?>(null) }
+    // Its game is over and another has begun: do not come back at that game's question of the same number.
+    LaunchedEffect(review) { if (review.none { it.index == flagging }) flagging = null }
 
     when (val state = ui) {
         GameUi.Idle -> LaunchedEffect(Unit) { onExit() }

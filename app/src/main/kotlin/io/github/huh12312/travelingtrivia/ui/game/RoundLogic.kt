@@ -65,6 +65,13 @@ fun upcomingAfter(round: RoundState, game: GameSummary?): Upcoming = when {
 fun acceptsAnswer(round: RoundState, youId: String): Boolean =
     round.leadInMs <= 0 && round.reveal == null && round.yourAnswer == null && round.canAnswer(youId)
 
+/**
+ * Whether [pending], the answer given on this device, is still waiting for the game to confirm it. Once the answer
+ * is showing it never is: what did not arrive in time did not count, and must not be shown as if it had.
+ */
+fun isSending(round: RoundState, pending: String?): Boolean =
+    pending != null && round.yourAnswer == null && round.reveal == null
+
 /** One segment of the progress bar. Solo games colour (and shape) past questions by how they went. */
 enum class ProgressSegment { RIGHT, WRONG, MISSED, DONE, CURRENT, UPCOMING }
 

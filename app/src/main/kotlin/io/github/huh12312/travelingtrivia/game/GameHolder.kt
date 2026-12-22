@@ -113,7 +113,10 @@ class GameHolder(
     private val _hostInfo = MutableStateFlow<HostInfo?>(null)
     val hostInfo: StateFlow<HostInfo?> = _hostInfo.asStateFlow()
 
+    private val log = GameLog()
     private val _review = MutableStateFlow<List<ReviewEntry>>(emptyList())
+
+    /** The finished questions of the current game, or of the one that just ended. Never of an earlier session. */
     val review: StateFlow<List<ReviewEntry>> = _review.asStateFlow()
 
     private val _notice = MutableStateFlow<String?>(null)
@@ -248,8 +251,7 @@ class GameHolder(
             s.state.first { it is SessionState.Active && it.room.phase == RoomPhase.LOBBY || it is SessionState.Closed }
         }
         if (session !== s) return
-        _review.value = emptyList()
-        settings.setLastSetup(config)
+        settings.rememberSetup(config, solo = mode == PlayMode.SOLO)
         s.startGame(config, picked)
     }
 
@@ -317,6 +319,8 @@ class GameHolder(
         val old = session
         session = null
         wasConnected = false
+        log.clear()
+        _review.value = emptyList()
         if (old != null && _ui.value !is GameUi.Closed) old.leave()
         _hostInfo.value = null
         discovery.stopAdvertising()
@@ -346,35 +350,9 @@ class GameHolder(
 
     /** Remembers each revealed question for the review screen and the awards, and marks it as seen. */
     private fun record(room: RoomSnapshot) {
-        val round = room.round ?: return
-        val questionId = round.questionId.ifBlank { null }
-        // A different question under a number already in the log means a new game has begun.
-        val known = _review.value.firstOrNull { it.index == round.index }
-        if (known != null && (room.phase == RoomPhase.QUESTION || known.questionId != questionId || known.prompt != round.prompt)) {
-            _review.value = emptyList()
-        } else if (known != null) {
-            return
-        }
-        val reveal = round.reveal ?: return
-        if (room.phase != RoomPhase.REVEAL) return
-        val mine = room.you?.lastRound
-        _review.value += ReviewEntry(
-            index = round.index,
-            questionId = questionId,
-            prompt = round.prompt,
-            kind = round.kind,
-            options = round.options,
-            packId = round.packId,
-            packName = round.packName,
-            difficulty = round.difficulty,
-            yourAnswer = round.yourAnswer,
-            correctAnswer = reveal.correctAnswer,
-            explanation = reveal.explanation,
-            result = mine,
-            tieBreakNumber = round.tieBreakNumber,
-            results = room.players.mapNotNull { p -> p.lastRound?.let { p.id to it } }.toMap(),
-        )
-        if (questionId != null) progress.markSeen(round.packId, questionId, mine?.correct)
+        val added = log.record(room)
+        _review.value = log.entries
+        if (added?.questionId != null) progress.markSeen(added.packId, added.questionId, added.result?.correct)
     }
 
     fun isFlagged(entry: ReviewEntry, flagged: Set<String>): Boolean =

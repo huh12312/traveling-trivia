@@ -88,11 +88,12 @@ class AppContainer(private val app: Application) {
     }
 
     /**
-     * Starts a fresh setup from the options used last time. Themes that are no longer installed are
+     * Starts a fresh setup from the options used last time (hosting for the first time: the last solo ones). Themes that are no longer installed are
      * dropped; multiplayer is always timed.
      */
     fun beginSetup(multiplayer: Boolean) {
-        val last = settings.settings.value?.lastSetup ?: GameConfig(packIds = emptyList())
+        val stored = settings.settings.value
+        val last = stored?.lastHostSetup.takeIf { multiplayer } ?: stored?.lastSetup ?: GameConfig(packIds = emptyList())
         val installed = packs.packs.value?.map { it.id }?.toSet()
         // Hosting on this device is always the default; only the address is remembered.
         hostServerDraft.value = HostServerDraft(enabled = false, address = settings.settings.value?.lastServerAddress.orEmpty())

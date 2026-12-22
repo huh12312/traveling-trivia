@@ -10,7 +10,8 @@ import androidx.compose.ui.platform.LocalView
 
 /**
  * Every sound and vibration in a game (docs/DESIGN.md section 5), each behind its own switch. One call makes at
- * most one sound, so cues never pile up. Vibrations are the system's short taps, never a long buzz.
+ * most one sound, so cues never pile up. Vibrations are the system's short taps, never a long buzz. Nothing is
+ * heard or felt while the app is not in front ([SoundEffects.inFront]).
  */
 class Feedback internal constructor(
     private val view: View,
@@ -64,7 +65,7 @@ class Feedback internal constructor(
     fun gameOver(won: Boolean) = play(if (won) Sfx.WIN else Sfx.FINISH)
 
     private fun buzz(constant: Int) {
-        if (haptics()) view.performHapticFeedback(constant)
+        if (haptics() && sounds.inFront) view.performHapticFeedback(constant)
     }
 
     private fun play(sfx: Sfx) {

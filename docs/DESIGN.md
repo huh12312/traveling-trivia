@@ -82,7 +82,7 @@ within 30°; derive the theme colour from that hue at a saturation/lightness tha
 Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns cap at 640dp.
 
 **Home** — "Quick play" (amber, with a one-line summary of what it starts) once a solo game has been set
-up before; hidden until then. Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
+up before; hidden until then. Hosted games keep their own settings and never change it. Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
 Settings. Tablet: actions left, nearby games right so joining is one tap.
 
 **Theme picker** — `GridCells.Adaptive(160.dp)` cards (two columns on phones, four or five on
@@ -112,7 +112,8 @@ in; unchosen tiles fade to 40%.
 reveal says "Accepted as …".
 
 **Answer reveal** — Same layout restyled so it looks clearly different from the question: the correct
-tile turns success with a tick, a wrong pick gets an error outline and a cross, the rest go neutral.
+tile turns success with a tick, a wrong pick gets an error outline and a cross, the rest go neutral. Where the
+tiles scroll, the correct one is brought into view, along with the player's own pick if both fit.
 Bottom banner: verdict word, points (with the speed/streak split), canonical answer, explanation, and
 "Flag question". The
 button to move on is pinned; at large font sizes the text above it scrolls. Verdicts come from small pools
@@ -143,7 +144,8 @@ Nothing is sent by itself.
 own row tinted; 52dp rows, 64dp and 560dp wide on tablets. Host can skip ahead.
 
 **Final results** — Podium for the top three above the full list; side by side on tablets. Players level on
-points stand level on the podium. Awards: Most correct, Fastest finger (mean time over right answers) and
+points stand level on the podium. If the host moves on while a player is reading "Review answers", they are
+taken back to the game. Awards: Most correct, Fastest finger (mean time over right answers) and
 Longest streak (two or more); ties share an award, and one with no real winner is left out. A device that
 joined late leaves out the two that need every round. Solo shows a strip of numbered right, wrong and
 out-of-time chips instead; tapping one opens the review at that question. Actions:
@@ -178,7 +180,7 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   ±6dp for 240 ms; the banner slides up in 250 ms.
 - **Score:** counts up over 600 ms, starting with the reveal so it never gives the answer away. Streak badge from three in a row.
 - **Haptics and sound:** `HapticFeedbackConstants.CONFIRM` / `REJECT` for right and wrong, a key-press
-  tick on lock-in, a double pulse for out of time; never long buzzes. Sound is on by default at the media
+  tick on lock-in, a double pulse for out of time; never long buzzes. Silent whenever the app is not in front. Sound is on by default at the media
   volume, with the toggle in the top bar and in Settings. Eleven short original effects; one per moment, so
   a streak of three or more replaces the "correct" sound rather than adding to it.
 - **Reduced motion [J]:** when the system animator scale is 0, use 150 ms cross-fades only.
@@ -187,6 +189,9 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 
 - **Presence:** an avatar strip with a tick as each player locks in, never showing which answer. The
   round ends early once everyone has answered.
+- **Losing the connection:** the last question stays up under a "Reconnecting…" pill, with input closed and a note
+  saying so. An answer is "locked in" only once the game confirms it; until then it is being sent. One lost with
+  the connection is sent again on return if its question is still open, and otherwise did not count.
 - **Speed bonus:** show the split ("Correct 200 + Speed 64 + Streak 20"); the timer bar doubles as the
   bonus meter.
 - **Scoreboard [J]:** show all eight players. Staging: old order, deltas count up over 600 ms, rows
