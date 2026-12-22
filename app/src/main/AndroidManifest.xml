@@ -9,10 +9,12 @@
     <!--
         Playing over Bluetooth: Google's list for Nearby Connections
         (developers.google.com/nearby/connections/android/get-started). ACCESS_WIFI_STATE above has no upper
-        limit because the same-Wi-Fi search needs it on every version. ACCESS_LOCAL_NETWORK is only for apps
-        targeting API 37, so it has to be added along with that.
+        limit because the same-Wi-Fi search needs it on every version. CHANGE_WIFI_STATE has none either:
+        that page caps it, but Google Play services on Android 16 refuses to advertise without it
+        ("Missing required permissions, aborting call to startAdvertising"). ACCESS_LOCAL_NETWORK is only
+        for apps targeting API 37, so it has to be added along with that.
     -->
-    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
     <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" android:maxSdkVersion="32" />
