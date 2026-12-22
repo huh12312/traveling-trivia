@@ -107,6 +107,8 @@ internal class HttpTransport(
                 .writeTimeout(Duration.ofMinutes(1))
                 .readTimeout(Duration.ofMinutes(5))
                 .callTimeout(Duration.ofMinutes(30))
+                // Notices a connection that died when the phone changed networks (HTTP/2 only).
+                .pingInterval(Duration.ofMinutes(1))
                 .build()
         }
 

@@ -334,6 +334,44 @@ class PipelineTest {
         assertEquals(listOf("quotes", "places"), easy.tags)
     }
 
+    @Test
+    fun `research is told what the pack already asks`() {
+        val existing = Pack("harry-potter", "Harry Potter", questions = listOf(
+            existingQuestion("hp-e-001", Difficulty.EASY, "What is the name of Harry Potter's owl?", "Hedwig"),
+        ))
+        val script = Script()
+        script.generate(GenerationRequest("Harry Potter", perDifficulty = 2, existing = existing)).done()
+
+        assertContains(script.researchPrompts.single().second, "Harry Potter's owl? -> Hedwig")
+    }
+
+    @Test
+    fun `a dropped connection during research is retried once`() {
+        var calls = 0
+        val script = Script(onResearch = { if (calls++ == 0) throw context.failure(LlmErrorKind.NETWORK) else "[fan] A late fact." })
+        val events = PipelineQuestionGenerator(retryDelayMillis = 1) { script }
+            .generate(settings, GenerationRequest("Theme", perDifficulty = 2)).run()
+
+        events.done()
+        assertEquals(2, calls)
+        assertContains(script.writePrompts.first().second, "A late fact.")
+    }
+
+    @Test
+    fun `settings checks do their network work off the calling thread`() {
+        val caller = Thread.currentThread()
+        val threads = mutableListOf<Thread>()
+        val backend = object : ProviderBackend by Script() {
+            override suspend fun testKey(settings: LlmSettings) { threads += Thread.currentThread() }
+            override suspend fun listModels(settings: LlmSettings): List<String> { threads += Thread.currentThread(); return emptyList() }
+        }
+        kotlinx.coroutines.runBlocking {
+            QuestionGenerators.DispatchingClient { backend }.apply { testKey(settings); listModels(settings) }
+        }
+        assertEquals(2, threads.size)
+        assertTrue(threads.none { it === caller })
+    }
+
     private fun existingQuestion(id: String, difficulty: Difficulty, prompt: String, answer: String) =
         Question(id, difficulty, prompt, answer, distractors = listOf("One", "Two", "Three"))
 }

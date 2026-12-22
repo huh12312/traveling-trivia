@@ -15,7 +15,10 @@ data class LlmSettings(
     val apiKey: String,
     /** Provider model id; blank means [LlmDefaults.defaultModel] for the provider. */
     val model: String = "",
-)
+) {
+    /** Leaves the key out, so settings that end up in a log or crash report do not leak it. */
+    override fun toString(): String = "LlmSettings(provider=$provider, apiKey=[key hidden], model=$model)"
+}
 
 data class GenerationRequest(
     /** The theme to research, e.g. "Studio Ghibli films". */

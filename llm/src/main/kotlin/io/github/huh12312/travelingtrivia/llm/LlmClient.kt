@@ -8,6 +8,8 @@ import io.github.huh12312.travelingtrivia.llm.internal.ProviderBackend
 import io.github.huh12312.travelingtrivia.llm.internal.keyProblem
 import io.github.huh12312.travelingtrivia.llm.internal.toLlmException
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /** Per-provider defaults shown in the settings screen. */
 object LlmDefaults {
@@ -106,10 +108,10 @@ object QuestionGenerators {
      * holds no key and no connection between calls, so one instance can live for the whole app.
      */
     fun create(endpoints: LlmEndpoints = LlmEndpoints()): QuestionGenerator =
-        PipelineQuestionGenerator { backendFor(it, endpoints) }
+        PipelineQuestionGenerator(retryDelayMillis = if (endpoints.maxRetries > 0) 3_000 else null) { backendFor(it, endpoints) }
 
     /** An [LlmClient] that picks the provider from [LlmSettings.provider] on each call. */
-    fun client(endpoints: LlmEndpoints = LlmEndpoints()): LlmClient = DispatchingClient(endpoints)
+    fun client(endpoints: LlmEndpoints = LlmEndpoints()): LlmClient = DispatchingClient { backendFor(it, endpoints) }
 
     internal fun backendFor(provider: LlmProvider, endpoints: LlmEndpoints): ProviderBackend = when (provider) {
         LlmProvider.ANTHROPIC -> AnthropicBackend(endpoints.anthropicBaseUrl, endpoints.maxRetries)
@@ -117,16 +119,18 @@ object QuestionGenerators {
         LlmProvider.OPENROUTER -> OpenRouterBackend(endpoints.openRouterBaseUrl, endpoints.maxRetries)
     }
 
-    private class DispatchingClient(private val endpoints: LlmEndpoints) : LlmClient {
+    internal class DispatchingClient(private val backendFor: (LlmProvider) -> ProviderBackend) : LlmClient {
         override suspend fun testKey(settings: LlmSettings): Result<Unit> =
-            guarded(settings) { backendFor(settings.provider, endpoints).testKey(settings) }
+            guarded(settings) { backendFor(settings.provider).testKey(settings) }
 
         override suspend fun listModels(settings: LlmSettings): Result<List<String>> =
-            guarded(settings) { backendFor(settings.provider, endpoints).listModels(settings).distinct().sorted() }
+            guarded(settings) { backendFor(settings.provider).listModels(settings).distinct().sorted() }
 
+        // Callers are usually on Android's main thread. Building an HTTP client is slow, and closing one
+        // closes TLS sockets, which Android forbids there (NetworkOnMainThreadException).
         private suspend fun <T> guarded(settings: LlmSettings, block: suspend () -> T): Result<T> = try {
             keyProblem(settings)?.let { throw LlmException(LlmErrorKind.AUTH, it) }
-            Result.success(block())
+            Result.success(withContext(Dispatchers.IO) { block() })
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {

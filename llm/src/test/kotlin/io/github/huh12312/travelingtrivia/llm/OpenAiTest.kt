@@ -308,4 +308,30 @@ class OpenAiTest {
         assertEquals(LlmErrorKind.AUTH, assertIs<LlmException>(result.exceptionOrNull()).kind)
         assertEquals(0, server.seen.size)
     }
+
+    @Test
+    fun `web searches are capped`() = FakeServer(::happy).use { server ->
+        server.generate().done()
+        assertEquals(JsonPrimitive(20), server.seen.first().json["max_tool_calls"])
+        assertTrue(server.seen.drop(1).none { "max_tool_calls" in it.json })
+    }
+
+    @Test
+    fun `a redirect to another host does not carry the key`() = FakeServer(::happy).use { elsewhere ->
+        // Read values one by one: Headers.toString() masks Authorization.
+        fun carriesKey(seen: Seen) = seen.request.headers.any { (_, value) -> TEST_KEY in value }
+        // 127.0.0.1 and localhost are different hosts to the HTTP client.
+        fun redirecting() = FakeServer { seen ->
+            jsonResponse(307, "", "Location" to elsewhere.url(seen.target).replace("localhost", "127.0.0.1"))
+        }
+        LlmProvider.entries.forEach { provider ->
+            redirecting().use { server ->
+                val endpoints = LlmEndpoints(server.url(), server.url("/v1"), server.url("/api/v1"), maxRetries = 0)
+                runBlocking { QuestionGenerators.client(endpoints).testKey(LlmSettings(provider, TEST_KEY)) }
+                assertTrue(carriesKey(server.seen.first()), "the provider itself does get the key")
+            }
+        }
+        assertTrue(elsewhere.seen.isNotEmpty(), "the redirect was never followed, so this proves nothing")
+        elsewhere.seen.forEach { assertFalse(carriesKey(it) || TEST_KEY in it.target) }
+    }
 }

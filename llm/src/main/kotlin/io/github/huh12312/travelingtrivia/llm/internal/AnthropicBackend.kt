@@ -3,6 +3,7 @@ package io.github.huh12312.travelingtrivia.llm.internal
 import com.anthropic.client.AnthropicClientAsync
 import com.anthropic.client.okhttp.AnthropicOkHttpClientAsync
 import com.anthropic.core.JsonValue
+import com.anthropic.core.LogLevel
 import com.anthropic.core.http.AsyncStreamResponse
 import com.anthropic.errors.AnthropicIoException
 import com.anthropic.errors.AnthropicServiceException
@@ -35,8 +36,11 @@ import io.github.huh12312.travelingtrivia.llm.LlmErrorKind
 import io.github.huh12312.travelingtrivia.llm.LlmException
 import io.github.huh12312.travelingtrivia.llm.LlmSettings
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.asExecutor
 import kotlinx.coroutines.future.await
 import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonNull
@@ -80,6 +84,8 @@ internal class AnthropicBackend(
             .apiKey(settings.apiKey.trim())
             .baseUrl(baseUrl)
             .maxRetries(maxRetries)
+            // Otherwise read from the ANTHROPIC_LOG environment variable; prompts do not belong in logs.
+            .logLevel(LogLevel.OFF)
             .build()
 
     override suspend fun testKey(settings: LlmSettings) {
@@ -196,8 +202,15 @@ internal class AnthropicBackend(
                     else -> break
                 }
             }
-            // The fact sheet is what the model wrote after its last search; text before that is narration.
-            val lastTool = blocks.indexOfLast { !(it.isText() || it.isThinking() || it.isRedactedThinking()) }
+            // A failed search is reported inside a normal 200 reply. When none worked, the "fact
+            // sheet" is only the model's memory, and the player should not be told it was researched.
+            val searches = blocks.filter { it.isWebSearchToolResult() }.map { it.asWebSearchToolResult().content() }
+            if (searches.isNotEmpty() && searches.all { it.isError() }) throw context.failure(LlmErrorKind.UNKNOWN)
+            // The fact sheet is what the model wrote after its last search; text before that is
+            // narration. A fallback block only marks where another model carried on.
+            val lastTool = blocks.indexOfLast {
+                !(it.isText() || it.isThinking() || it.isRedactedThinking() || it.isFallback())
+            }
             val answer = blocks.drop(lastTool + 1).text().ifBlank { blocks.text() }
             if (answer.isBlank()) throw context.failure(LlmErrorKind.BAD_OUTPUT)
             return answer
@@ -250,10 +263,19 @@ internal class AnthropicBackend(
 
         /** Streams one request and returns the message the SDK assembled from its events. */
         private suspend fun stream(params: MessageCreateParams): BetaMessage = try {
+            // The SDK limits silence on an open stream but not its total length.
+            withTimeoutOrNull(MAX_STREAM_MILLIS) { collect(params) } ?: throw context.failure(LlmErrorKind.TIMEOUT)
+        } catch (e: Exception) {
+            throw context.mapped(e)
+        }
+
+        private suspend fun collect(params: MessageCreateParams): BetaMessage =
             suspendCancellableCoroutine { continuation ->
                 val accumulator = BetaMessageAccumulator.create()
                 val response = client.beta().messages().createStreaming(params)
-                continuation.invokeOnCancellation { response.close() }
+                // Runs on the cancelling thread, often Android's main thread, where touching a
+                // socket throws; so close from a background thread.
+                continuation.invokeOnCancellation { Dispatchers.IO.asExecutor().execute { response.close() } }
                 response.subscribe(object : AsyncStreamResponse.Handler<BetaRawMessageStreamEvent> {
                     override fun onNext(value: BetaRawMessageStreamEvent) {
                         accumulator.accumulate(value)
@@ -276,9 +298,6 @@ internal class AnthropicBackend(
                     }
                 })
             }
-        } catch (e: Exception) {
-            throw context.mapped(e)
-        }
 
         private fun refusal(message: BetaMessage): LlmException =
             context.failure(LlmErrorKind.REFUSAL, message.stopDetails().flatMap { it.explanation() }.getOrNull())
@@ -292,6 +311,7 @@ internal class AnthropicBackend(
         const val LEGACY_MAX_TOKENS = 8_192L
         const val MAX_SEARCHES = 10L
         const val MAX_RESUMES = 5
+        const val MAX_STREAM_MILLIS = 30 * 60_000L
         const val MODELS_PAGE_SIZE = 1_000L
     }
 }

@@ -48,6 +48,8 @@ internal data class CallContext(val provider: LlmProvider, val model: String, va
     constructor(settings: LlmSettings) : this(settings.provider, LlmDefaults.resolvedModel(settings), settings.apiKey)
 
     val name: String get() = provider.displayName
+
+    override fun toString(): String = "CallContext(provider=$provider, model=$model, apiKey=[key hidden])"
 }
 
 /**
@@ -68,7 +70,7 @@ internal fun CallContext.failure(kind: LlmErrorKind, detail: String? = null): Ll
             "$name is rate-limiting this key right now. Wait a minute and try again."
         LlmErrorKind.MODEL_NOT_FOUND ->
             "$name does not have a model called \"$model\", or this key cannot use it. Pick a " +
-                "different model in settings."
+                "different model in settings." + extra.asSuffix()
         LlmErrorKind.REFUSAL ->
             "The model declined to write about this theme. Try rewording the theme or your notes." +
                 extra.asSuffix()

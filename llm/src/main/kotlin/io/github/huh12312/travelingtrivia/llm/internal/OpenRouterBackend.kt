@@ -48,14 +48,24 @@ internal class OpenRouterBackend(
     override suspend fun open(settings: LlmSettings): ProviderSession = Session(CallContext(settings))
 
     private inner class Session(private val context: CallContext) : ProviderSession {
-        override suspend fun research(system: String, user: String): String = complete(system, user) {
-            putJsonArray("tools") {
-                addJsonObject {
-                    put("type", "openrouter:web_search")
-                    // A ceiling on searches (and so on search fees) for one fact sheet.
-                    putJsonObject("parameters") { put("max_total_results", MAX_SEARCH_RESULTS) }
+        override suspend fun research(system: String, user: String): String = try {
+            complete(system, user) {
+                putJsonArray("tools") {
+                    addJsonObject {
+                        put("type", "openrouter:web_search")
+                        // Ceilings on searches (and so on search fees) for one fact sheet. Claude's
+                        // own search, used for Claude models, is only documented to honour max_uses.
+                        putJsonObject("parameters") {
+                            put("max_uses", MAX_SEARCHES)
+                            put("max_total_results", MAX_SEARCH_RESULTS)
+                        }
+                    }
                 }
             }
+        } catch (e: LlmException) {
+            // 404 also means "no endpoint of this model takes tools". Writing needs no tools, and if
+            // the model really does not exist the first write says so.
+            throw if (e.kind == LlmErrorKind.MODEL_NOT_FOUND) context.failure(LlmErrorKind.NO_WEB_SEARCH) else e
         }
 
         override suspend fun write(system: String, user: String, schema: JsonObject): String = complete(system, user) {
@@ -83,9 +93,10 @@ internal class OpenRouterBackend(
             return try {
                 post(body(capTokens = true))
             } catch (e: LlmException) {
-                // The cap suits current models; a model with a smaller output limit may reject it,
-                // so try once more with the provider's own default.
-                if (e.kind != LlmErrorKind.BAD_REQUEST) throw e
+                // The cap suits current models. One with a smaller output limit may reject it, or
+                // OpenRouter may find no endpoint allowing that length (404), so try once more
+                // with the provider's own default.
+                if (e.kind != LlmErrorKind.BAD_REQUEST && e.kind != LlmErrorKind.MODEL_NOT_FOUND) throw e
                 post(body(capTokens = false))
             }
         }
@@ -151,6 +162,7 @@ internal class OpenRouterBackend(
     private companion object {
         /** Room for a full batch plus the model's reasoning; current models allow well over this. */
         const val MAX_COMPLETION_TOKENS = 32_000
+        const val MAX_SEARCHES = 10
         const val MAX_SEARCH_RESULTS = 40
     }
 }
@@ -170,9 +182,13 @@ private fun CallContext.classify(status: Int, error: JsonObject?): LlmException 
     return when (status) {
         401 -> failure(LlmErrorKind.AUTH)
         402 -> failure(LlmErrorKind.BILLING)
-        // 403 covers both a key without permission and input flagged by moderation.
-        403 -> if (error.obj("metadata")?.containsKey("reasons") == true) failure(LlmErrorKind.REFUSAL) else failure(LlmErrorKind.AUTH)
-        404 -> failure(LlmErrorKind.MODEL_NOT_FOUND)
+        // 403 covers a key without permission, input flagged by moderation, and a model's refusal.
+        403 -> {
+            val metadata = error.obj("metadata")
+            val declined = metadata?.containsKey("reasons") == true || metadata.str("error_type") in DECLINED
+            failure(if (declined) LlmErrorKind.REFUSAL else LlmErrorKind.AUTH)
+        }
+        404 -> failure(LlmErrorKind.MODEL_NOT_FOUND, message)
         408, 504 -> failure(LlmErrorKind.TIMEOUT)
         429 -> failure(LlmErrorKind.RATE_LIMIT)
         in 500..599 -> failure(LlmErrorKind.SERVER, message)
@@ -180,3 +196,5 @@ private fun CallContext.classify(status: Int, error: JsonObject?): LlmException 
         else -> failure(LlmErrorKind.UNKNOWN, message)
     }
 }
+
+private val DECLINED = setOf("refusal", "content_policy_violation")

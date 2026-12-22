@@ -51,6 +51,8 @@ internal class OpenAiBackend(
             create(buildJsonObject {
                 common(system, user)
                 putJsonArray("tools") { addJsonObject { put("type", "web_search") } }
+                // Each search is billed; opening a result page also counts towards this.
+                put("max_tool_calls", MAX_TOOL_CALLS)
             })
 
         override suspend fun write(system: String, user: String, schema: JsonObject): String =
@@ -120,6 +122,8 @@ internal class OpenAiBackend(
     }
 
     private companion object {
+        const val MAX_TOOL_CALLS = 20
+
         val NOT_TEXT = listOf(
             "embedding", "whisper", "tts", "dall-e", "image", "audio", "realtime", "transcribe",
             "moderation", "sora", "babbage", "davinci",
@@ -147,7 +151,7 @@ private fun CallContext.httpError(status: Int, body: String): LlmException {
 
 /** Maps an error reported inside a 200 reply (a failed response, or an `error` stream event). */
 private fun CallContext.codeError(code: String?, message: String?): LlmException = when (code) {
-    "rate_limit_exceeded" -> failure(LlmErrorKind.RATE_LIMIT)
+    "rate_limit_exceeded", "slow_down" -> failure(LlmErrorKind.RATE_LIMIT)
     in BILLING_CODES -> failure(LlmErrorKind.BILLING)
     "model_not_found" -> failure(LlmErrorKind.MODEL_NOT_FOUND)
     "server_error", "server_is_overloaded" -> failure(LlmErrorKind.SERVER)

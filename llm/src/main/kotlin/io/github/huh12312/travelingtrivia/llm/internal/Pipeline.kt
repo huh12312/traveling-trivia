@@ -14,6 +14,7 @@ import io.github.huh12312.travelingtrivia.llm.QuestionGenerator
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.FlowCollector
 import kotlinx.coroutines.flow.flow
@@ -23,6 +24,8 @@ import kotlin.math.ceil
 
 /** Research, write, check: the provider-independent part of generating a pack. */
 internal class PipelineQuestionGenerator(
+    /** Wait before repeating a step whose connection or stream broke; null never repeats one. */
+    private val retryDelayMillis: Long? = null,
     private val backendFor: (LlmProvider) -> ProviderBackend,
 ) : QuestionGenerator {
 
@@ -69,8 +72,13 @@ internal class PipelineQuestionGenerator(
         if (request.webResearch) {
             emit(GenerationProgress.Working(Stage.RESEARCHING, "Researching \"$theme\" on the web. This can take a few minutes…"))
             val factTarget = (request.perDifficulty * Difficulty.entries.size * 2).coerceIn(60, 160)
-            val researched = attempt(context) {
-                session.research(Prompts.researchSystem(factTarget), Prompts.researchUser(theme, request.notes))
+            val user = Prompts.researchUser(theme, request.notes, existing?.questions.orEmpty().map { Prompts.Covered(it.prompt, it.answer) })
+            val research: suspend () -> String = { session.research(Prompts.researchSystem(factTarget), user) }
+            var researched = attempt(context, research)
+            if (researched is Outcome.Err && isBrokenConnection(researched.error)) {
+                emit(GenerationProgress.Working(Stage.RESEARCHING, "The connection broke. Trying the research again…"))
+                delay(retryDelayMillis ?: 0)
+                researched = attempt(context, research)
             }
             when (researched) {
                 is Outcome.Ok -> factSheet = researched.value.trim().take(MAX_FACT_SHEET_CHARS).ifEmpty { null }
@@ -108,6 +116,13 @@ internal class PipelineQuestionGenerator(
             if (batch is Outcome.Err && batch.error.kind == LlmErrorKind.BAD_OUTPUT) {
                 // A cut-off or schema-violating reply is usually a one-off; asking again tends to work.
                 emit(GenerationProgress.Working(Stage.WRITING, "The $label batch came back garbled. Asking again…"))
+                batch = attempt(context, write)
+            }
+            if (batch is Outcome.Err && isBrokenConnection(batch.error)) {
+                // Errors inside an open stream are not retried below this level, and giving up here
+                // would throw away research that is already paid for.
+                emit(GenerationProgress.Working(Stage.WRITING, "The connection broke. Trying the $label questions again…"))
+                delay(retryDelayMillis ?: 0)
                 batch = attempt(context, write)
             }
             when (batch) {
@@ -154,6 +169,9 @@ internal class PipelineQuestionGenerator(
             emit(GenerationProgress.Done(assembled.pack, assembled.dropped + malformed))
         }
     }
+
+    private fun isBrokenConnection(error: LlmException): Boolean =
+        retryDelayMillis != null && (error.kind == LlmErrorKind.NETWORK || error.kind == LlmErrorKind.SERVER)
 
     private sealed interface Outcome<out T> {
         data class Ok<T>(val value: T) : Outcome<T>

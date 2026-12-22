@@ -35,6 +35,8 @@ class AnthropicTest {
         data object Thinking : Block
         data object Search : Block
         data object SearchResult : Block
+        data class SearchError(val code: String) : Block
+        data object Fallback : Block
     }
 
     private fun event(name: String, data: String) = "event: $name\ndata: $data\n\n"
@@ -73,6 +75,13 @@ class AnthropicTest {
                 }
                 Block.SearchResult -> out += start(
                     """{"type":"web_search_tool_result","tool_use_id":"srvtoolu_01","content":[{"type":"web_search_result","title":"Moomin","url":"https://example.com/moomin","encrypted_content":"EqgfCioIARgBIiQ3","page_age":"April 30, 2025"}]}""",
+                )
+                // A failed search is still HTTP 200: `content` is one error object instead of a list.
+                is Block.SearchError -> out += start(
+                    """{"type":"web_search_tool_result","tool_use_id":"srvtoolu_01","content":{"type":"web_search_tool_result_error","error_code":"${block.code}"}}""",
+                )
+                Block.Fallback -> out += start(
+                    """{"type":"fallback","from":{"model":"claude-opus-5-6"},"to":{"model":"claude-opus-5-5"}}""",
                 )
             }
             out += event("content_block_stop", """{"type":"content_block_stop","index":$i}""")
@@ -391,5 +400,67 @@ class AnthropicTest {
         assertEquals(LlmErrorKind.AUTH, failure.kind)
         assertFalse(TEST_KEY in failure.message.orEmpty())
         assertFalse(TEST_KEY in failure.stackTraceToString())
+    }
+
+    @Test
+    fun `research whose every search failed is not passed off as researched`() = FakeServer { seen ->
+        if (!isModels(seen) && isResearch(seen)) {
+            message(listOf(Block.Search, Block.SearchError("unavailable"), Block.Text("[common] Something half remembered.")))
+        } else {
+            happy(seen)
+        }
+    }.use { server ->
+        val events = server.generate()
+
+        assertEquals(8, events.done().pack.questions.size)
+        assertTrue(events.messages().any { "own knowledge" in it }, events.messages().toString())
+        server.posts.drop(1).forEach { assertFalse("half remembered" in userPrompt(it)) }
+    }
+
+    @Test
+    fun `running out of searches after some worked keeps the fact sheet`() = FakeServer { seen ->
+        if (!isModels(seen) && isResearch(seen)) {
+            message(listOf(Block.Search, Block.SearchResult, Block.Search, Block.SearchError("max_uses_exceeded"), Block.Text("[fan] A checked fact.")))
+        } else {
+            happy(seen)
+        }
+    }.use { server ->
+        server.generate().done()
+        assertContains(userPrompt(server.posts[1]), "A checked fact.")
+    }
+
+    @Test
+    fun `a fact sheet finished by the fallback model keeps both halves`() = FakeServer { seen ->
+        if (!isModels(seen) && isResearch(seen)) {
+            message(listOf(Block.Search, Block.SearchResult, Block.Text("[fan] First half."), Block.Fallback, Block.Text("[fan] Second half.")))
+        } else {
+            happy(seen)
+        }
+    }.use { server ->
+        server.generate().done()
+        val prompt = userPrompt(server.posts[1])
+        assertContains(prompt, "First half.")
+        assertContains(prompt, "Second half.")
+    }
+
+    @Test
+    fun `a stream that breaks once does not throw away the research`() {
+        var writes = 0
+        FakeServer { seen ->
+            when {
+                isModels(seen) || isResearch(seen) -> happy(seen)
+                writes++ == 0 -> sseResponse(
+                    event("message_start", """{"type":"message_start","message":{"id":"msg_01","type":"message","role":"assistant","model":"claude-opus-5-6","content":[],"stop_reason":null,"stop_sequence":null,"usage":{"input_tokens":25,"output_tokens":1}}}""") +
+                        event("error", """{"type":"error","error":{"type":"overloaded_error","message":"Overloaded"}}"""),
+                )
+                else -> happy(seen)
+            }
+        }.use { server ->
+            val endpoints = server.endpoints().copy(maxRetries = 1)
+            val events = QuestionGenerators.create(endpoints).generate(settings, request).run()
+
+            assertEquals(8, events.done().pack.questions.size)
+            assertEquals(1, server.posts.count { isResearch(it) }, "the research is paid for once")
+        }
     }
 }

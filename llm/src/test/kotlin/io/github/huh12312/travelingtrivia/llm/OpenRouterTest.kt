@@ -112,9 +112,9 @@ class OpenRouterTest {
             assertContains(message, "out of credit")
             assertEquals(1, calls)
         }
-        failureFor(error(404, "No endpoints found for nope/model")).let { (message, calls) ->
+        failureFor(error(404, "No endpoints found for nope/model")).let { (message, _) ->
             assertContains(message, "does not have a model called")
-            assertEquals(1, calls)
+            assertContains(message, "No endpoints found for nope/model")
         }
         assertContains(failureFor(error(429, "Rate limit exceeded")).first, "rate-limiting")
         assertContains(failureFor(error(502, "Provider returned error")).first, "having trouble")
@@ -203,5 +203,38 @@ class OpenRouterTest {
         val failure = assertIs<LlmException>(result.exceptionOrNull())
         assertEquals(LlmErrorKind.AUTH, failure.kind)
         assertFalse(TEST_KEY in failure.message.orEmpty())
+    }
+
+    @Test
+    fun `a refusal sent as a 403 is not mistaken for a bad key`() = FakeServer { seen ->
+        if (isResearch(seen)) error(403, "The provider declined.", """{"error_type":"refusal","provider_name":"Anthropic"}""") else happy(seen)
+    }.use { server ->
+        val events = server.generate()
+        assertEquals(8, events.done().pack.questions.size)
+        assertTrue(events.messages().any { "own knowledge" in it })
+    }
+
+    @Test
+    fun `a model with no tool-capable endpoint still writes questions`() = FakeServer { seen ->
+        if (isResearch(seen)) error(404, "No endpoints found that support tool use.") else happy(seen)
+    }.use { server ->
+        val events = server.generate()
+        assertEquals(8, events.done().pack.questions.size)
+        assertTrue(events.messages().any { "cannot search the web" in it })
+    }
+
+    @Test
+    fun `a token cap no endpoint can meet is dropped`() = FakeServer { seen ->
+        // OpenRouter only routes to endpoints that support the requested length.
+        if (seen.json["max_completion_tokens"] != null) error(404, "No endpoints found that can handle the requested parameters.") else happy(seen)
+    }.use { server ->
+        assertEquals(8, server.generate().done().pack.questions.size)
+    }
+
+    @Test
+    fun `searches are capped in the way native Claude search honours`() = FakeServer(::happy).use { server ->
+        server.generate().done()
+        val tool = server.seen.first().json.list("tools").single()
+        assertEquals(JsonPrimitive(10), tool.at("parameters", "max_uses"))
     }
 }

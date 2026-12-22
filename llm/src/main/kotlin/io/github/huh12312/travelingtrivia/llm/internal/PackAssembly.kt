@@ -65,6 +65,7 @@ internal object PackAssembly {
         val answer = o.string("answer") ?: return null
         val distractors = o.strings("distractors") ?: return null
         val answerKey = PackValidator.normalize(answer)
+        if (givesAwayAnswer(prompt, answerKey)) return null
         val aliases = o.strings("aliases").orEmpty()
             .filter { it.isNotBlank() && PackValidator.normalize(it) != answerKey }
             .distinctBy(PackValidator::normalize)
@@ -79,10 +80,18 @@ internal object PackAssembly {
             distractors = distractors,
             // Long or many-word answers are unfair to type whatever the model said.
             fillIn = fillIn && answer.length <= 30 && answer.split(' ').size <= 4,
-            explanation = o.string("explanation").orEmpty(),
+            explanation = shorten(o.string("explanation").orEmpty(), PackValidator.MAX_EXPLANATION),
             tags = tags.ifEmpty { listOf("general") },
         )
     }
+
+    /** The same check as tools/validate_packs.py: the whole answer appears in the prompt. */
+    private fun givesAwayAnswer(prompt: String, answerKey: String): Boolean =
+        answerKey.length >= 4 && " $answerKey " in " ${PackValidator.normalize(prompt)} "
+
+    /** Models overshoot character limits a little; that is no reason to lose a good question. */
+    private fun shorten(text: String, max: Int): String =
+        if (text.length <= max) text else text.take(max - 1).substringBeforeLast(' ').trimEnd(' ', ',', ';', ':', '.') + "…"
 
     private fun JsonObject.string(key: String): String? =
         (this[key] as? JsonPrimitive)?.takeIf { it !is JsonNull }?.content?.trim()?.takeIf { it.isNotEmpty() }
@@ -93,9 +102,14 @@ internal object PackAssembly {
     /** A kebab-case pack id for a new theme, e.g. "Studio Ghibli films" -> "studio-ghibli-films". */
     fun slug(themeName: String): String {
         val ascii = Normalizer.normalize(themeName, Normalizer.Form.NFKD).replace(Regex("\\p{M}+"), "")
-        val slug = ascii.lowercase().replace(Regex("[^a-z0-9]+"), "-").trim('-').take(48).trim('-')
-        // Names with no Latin letters or digits still need a stable, valid id.
-        return slug.ifEmpty { "theme-" + (themeName.trim().hashCode().toLong() and 0xffffffffL).toString(36) }
+        val full = ascii.lowercase().replace(Regex("[^a-z0-9]+"), "-").trim('-')
+        val slug = full.take(48).trim('-')
+        val lostLetters = ascii.any { it.isLetterOrDigit() && it.lowercaseChar() !in 'a'..'z' && it !in '0'..'9' }
+        if (slug.isNotEmpty() && slug == full && !lostLetters) return slug
+        // Part of the name is missing from the slug, so two themes could share it and overwrite each
+        // other. A hash of the whole name keeps the id stable and distinct.
+        val hash = (themeName.trim().lowercase().hashCode().toLong() and 0xffffffffL).toString(36)
+        return slug.ifEmpty { "theme" } + "-" + hash
     }
 
     /**
