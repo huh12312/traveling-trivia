@@ -319,8 +319,9 @@ class RemoteGameSession private constructor(
     }
 
     private fun finish(message: String?) {
-        _state.update { if (it is SessionState.Closed) it else SessionState.Closed(message) }
+        // Before the state: whoever sees the session closed must not still see it trying another route.
         _tryingAnotherRoute.value = false
+        _state.update { if (it is SessionState.Closed) it else SessionState.Closed(message) }
         tvChanges.value = TV_OVER
     }
 
