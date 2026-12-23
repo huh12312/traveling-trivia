@@ -288,9 +288,16 @@ private fun HostCodeCard(code: String, info: HostInfo?, bluetooth: BluetoothHint
                 )
             }
         }
+        val firstLan = addresses.firstOrNull { it.kind != LocalAddress.Kind.TAILSCALE }
         addresses.forEach { address ->
             AddressRow(
-                stringResource(if (address.kind == LocalAddress.Kind.TAILSCALE) R.string.lobby_address_tailscale else R.string.lobby_address_lan),
+                stringResource(
+                    when {
+                        address.kind == LocalAddress.Kind.TAILSCALE -> R.string.lobby_address_tailscale
+                        address === firstLan -> R.string.lobby_address_lan
+                        else -> R.string.lobby_address_lan_more
+                    },
+                ),
                 display(address),
                 copied,
             )

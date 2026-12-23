@@ -9,10 +9,10 @@ import androidx.compose.material.icons.rounded.Castle
 import androidx.compose.material.icons.rounded.Landscape
 import androidx.compose.material.icons.rounded.Pets
 import androidx.compose.material.icons.rounded.Shield
+import androidx.compose.material.icons.rounded.SmartToy
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.SportsScore
 import androidx.compose.material.icons.rounded.Star
-import androidx.compose.material.icons.rounded.Toys
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
@@ -63,7 +63,7 @@ class ThemePalettes private constructor(private val byId: Map<String, ThemePalet
             "cars" to Curated(0xFF3A3F47, 0xFFD9412B, 0xFFF4C542, Icons.Rounded.SportsScore),
             "shrek" to Curated(0xFF5F7318, 0xFF3A2E1E, 0xFFE9D97A, Icons.Rounded.Castle),
             "frozen" to Curated(0xFF1F6CA6, 0xFF14284B, 0xFFDDF1FA, Icons.Rounded.AcUnit),
-            "pixar" to Curated(0xFF0E7C86, 0xFF17324A, 0xFFFFD166, Icons.Rounded.Toys),
+            "pixar" to Curated(0xFF0E7C86, 0xFF17324A, 0xFFFFD166, Icons.Rounded.SmartToy),
             "mario" to Curated(0xFFB52B2B, 0xFF5A3A22, 0xFFF7C948, Icons.Rounded.SportsEsports),
             "zelda" to Curated(0xFF8A5A1C, 0xFF1F3A2E, 0xFFBFE3D0, Icons.Rounded.Shield),
         )

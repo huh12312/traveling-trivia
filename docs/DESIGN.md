@@ -61,7 +61,7 @@ Amber (secondary) is a fill, never text on a light background.
 | Cars | asphalt #3A3F47, signal red #D9412B, lane yellow #F4C542 | finish flag (`SportsScore`) |
 | Shrek | swamp #5F7318, mud #3A2E1E, lily #E9D97A | fairy-tale castle (`Castle`) |
 | Frozen | glacier #1F6CA6, fjord #14284B, frost #DDF1FA | snowflake (`AcUnit`) |
-| Pixar | lagoon #0E7C86, dusk #17324A, sunbeam #FFD166 | toys (`Toys`) |
+| Pixar | lagoon #0E7C86, dusk #17324A, sunbeam #FFD166 | friendly robot (`SmartToy`) |
 | Super Mario | brick red #B52B2B, soil #5A3A22, coin #F7C948 | gamepad (`SportsEsports`) |
 | The Legend of Zelda | bronze #8A5A1C, deep wood #1F3A2E, glade #BFE3D0 | shield (`Shield`) |
 
