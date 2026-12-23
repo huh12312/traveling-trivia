@@ -1,0 +1,4113 @@
+{
+  "id": "world-history",
+  "name": "World History",
+  "category": "knowledge",
+  "description": "Pharaohs, empires, explorers, revolutions and treaties from Sumer to the late 20th century.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wh-e-001",
+      "difficulty": "easy",
+      "prompt": "Which river's yearly flood made farming possible in ancient Egypt?",
+      "answer": "Nile",
+      "aliases": [
+        "River Nile",
+        "Nile River"
+      ],
+      "distractors": [
+        "Euphrates",
+        "Tigris",
+        "Indus"
+      ],
+      "fillIn": true,
+      "explanation": "The flood left behind dark, fertile silt that farmers planted as the water fell.",
+      "tags": [
+        "ancient-world"
+      ]
+    },
+    {
+      "id": "wh-e-002",
+      "difficulty": "easy",
+      "prompt": "What title is commonly used for the kings of ancient Egypt?",
+      "answer": "Pharaoh",
+      "aliases": [
+        "Pharoah"
+      ],
+      "distractors": [
+        "Caesar",
+        "Shah",
+        "Sultan"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from an Egyptian term meaning \"great house\".",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-003",
+      "difficulty": "easy",
+      "prompt": "Which young Egyptian king's nearly intact tomb was found by Howard Carter's team in 1922?",
+      "answer": "Tutankhamun",
+      "aliases": [
+        "King Tut",
+        "Tut",
+        "Tutankhamen",
+        "Tutankhamon"
+      ],
+      "distractors": [
+        "Ramesses II",
+        "Khufu",
+        "Akhenaten"
+      ],
+      "fillIn": true,
+      "explanation": "The tomb lies in the Valley of the Kings and held a solid gold inner coffin.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-004",
+      "difficulty": "easy",
+      "prompt": "Which inscribed slab, found in Egypt in 1799, gave scholars the key to reading hieroglyphs?",
+      "answer": "Rosetta Stone",
+      "aliases": [
+        "Rosetta"
+      ],
+      "distractors": [
+        "Moabite Stone",
+        "Narmer Palette",
+        "Black Obelisk"
+      ],
+      "fillIn": true,
+      "explanation": "It carries the same decree in hieroglyphic, Demotic and Ancient Greek.",
+      "tags": [
+        "ancient-world",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-e-005",
+      "difficulty": "easy",
+      "prompt": "Which queen of Egypt was allied with both Julius Caesar and Mark Antony?",
+      "answer": "Cleopatra",
+      "aliases": [
+        "Cleopatra VII"
+      ],
+      "distractors": [
+        "Nefertiti",
+        "Hatshepsut",
+        "Arsinoe"
+      ],
+      "fillIn": true,
+      "explanation": "She belonged to the Ptolemaic dynasty, which was of Macedonian Greek origin.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-006",
+      "difficulty": "easy",
+      "prompt": "Which volcano buried the Roman town of Pompeii in AD 79?",
+      "answer": "Vesuvius",
+      "aliases": [
+        "Mount Vesuvius",
+        "Mt Vesuvius"
+      ],
+      "distractors": [
+        "Etna",
+        "Stromboli",
+        "Vulcano"
+      ],
+      "fillIn": true,
+      "explanation": "The same eruption also buried the nearby town of Herculaneum.",
+      "tags": [
+        "ancient-world"
+      ]
+    },
+    {
+      "id": "wh-e-007",
+      "difficulty": "easy",
+      "prompt": "Which Roman leader was assassinated on the Ides of March in 44 BC?",
+      "answer": "Julius Caesar",
+      "aliases": [
+        "Caesar",
+        "Gaius Julius Caesar"
+      ],
+      "distractors": [
+        "Mark Antony",
+        "Pompey",
+        "Cicero"
+      ],
+      "fillIn": true,
+      "explanation": "A group of senators led by Brutus and Cassius carried out the killing.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-008",
+      "difficulty": "easy",
+      "prompt": "Which city-state, known for its strict military training, led Athens' enemies in the Peloponnesian War?",
+      "answer": "Sparta",
+      "aliases": [],
+      "distractors": [
+        "Corinth",
+        "Thebes",
+        "Argos"
+      ],
+      "fillIn": true,
+      "explanation": "The war ended in 404 BC with the surrender of Athens.",
+      "tags": [
+        "ancient-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-009",
+      "difficulty": "easy",
+      "prompt": "Which king of Macedon conquered the Persian Empire in the 4th century BC?",
+      "answer": "Alexander the Great",
+      "aliases": [
+        "Alexander"
+      ],
+      "distractors": [
+        "Philip II",
+        "Pyrrhus",
+        "Seleucus"
+      ],
+      "fillIn": true,
+      "explanation": "He died in Babylon in 323 BC, aged 32.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-010",
+      "difficulty": "easy",
+      "prompt": "Which Carthaginian general took war elephants across the Alps to fight Rome?",
+      "answer": "Hannibal",
+      "aliases": [
+        "Hannibal Barca"
+      ],
+      "distractors": [
+        "Hamilcar",
+        "Hasdrubal",
+        "Scipio"
+      ],
+      "fillIn": true,
+      "explanation": "He made the crossing in 218 BC, at the start of the Second Punic War.",
+      "tags": [
+        "ancient-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the name of the wedge-shaped writing used in ancient Mesopotamia?",
+      "answer": "Cuneiform",
+      "aliases": [
+        "Cuneiform script"
+      ],
+      "distractors": [
+        "Hieroglyphs",
+        "Runes",
+        "Sanskrit"
+      ],
+      "fillIn": true,
+      "explanation": "Scribes usually pressed the signs into wet clay with a reed stylus.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-012",
+      "difficulty": "easy",
+      "prompt": "What material is the life-size army buried near the tomb of China's First Emperor made of?",
+      "answer": "Terracotta",
+      "aliases": [
+        "Clay",
+        "Terra cotta",
+        "Fired clay",
+        "Baked clay"
+      ],
+      "distractors": [
+        "Bronze",
+        "Jade",
+        "Marble"
+      ],
+      "fillIn": true,
+      "explanation": "Farmers digging a well discovered the figures in 1974.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-013",
+      "difficulty": "easy",
+      "prompt": "Which network of trade routes between China and the Mediterranean is named after a Chinese textile?",
+      "answer": "Silk Road",
+      "aliases": [
+        "Silk Roads",
+        "Silk Route",
+        "Silk Routes"
+      ],
+      "distractors": [
+        "Amber Road",
+        "Spice Route",
+        "Incense Route"
+      ],
+      "fillIn": true,
+      "explanation": "A German geographer popularised the name in the 19th century.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-014",
+      "difficulty": "easy",
+      "prompt": "Which conqueror united the Mongol tribes and founded their empire in 1206?",
+      "answer": "Genghis Khan",
+      "aliases": [
+        "Chinggis Khan",
+        "Temujin",
+        "Ghengis Khan",
+        "Jenghis Khan"
+      ],
+      "distractors": [
+        "Kublai Khan",
+        "Attila",
+        "Tamerlane"
+      ],
+      "fillIn": true,
+      "explanation": "Born Temujin, he took his famous title at an assembly in 1206.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-015",
+      "difficulty": "easy",
+      "prompt": "Which Venetian merchant described his years at the court of the Mongol ruler of China?",
+      "answer": "Marco Polo",
+      "aliases": [
+        "Polo"
+      ],
+      "distractors": [
+        "Ibn Battuta",
+        "John Cabot",
+        "Amerigo Vespucci"
+      ],
+      "fillIn": true,
+      "explanation": "He set out in 1271 and told his story while a prisoner in Genoa.",
+      "tags": [
+        "medieval-world",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-e-016",
+      "difficulty": "easy",
+      "prompt": "What name is given to the plague pandemic that swept Europe from 1347 to the early 1350s?",
+      "answer": "Black Death",
+      "aliases": [
+        "The Plague",
+        "Bubonic plague"
+      ],
+      "distractors": [
+        "Spanish flu",
+        "Cholera",
+        "Sweating sickness"
+      ],
+      "fillIn": true,
+      "explanation": "It was caused by the bacterium Yersinia pestis.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-017",
+      "difficulty": "easy",
+      "prompt": "Which charter did King John of England agree to at Runnymede in 1215?",
+      "answer": "Magna Carta",
+      "aliases": [
+        "Magna Charta",
+        "Great Charter"
+      ],
+      "distractors": [
+        "Domesday Book",
+        "Bill of Rights",
+        "Petition of Right"
+      ],
+      "fillIn": true,
+      "explanation": "Its Latin name means \"Great Charter\".",
+      "tags": [
+        "medieval-world",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-e-018",
+      "difficulty": "easy",
+      "prompt": "In which battle of 1066 did William of Normandy defeat King Harold of England?",
+      "answer": "Battle of Hastings",
+      "aliases": [
+        "Hastings"
+      ],
+      "distractors": [
+        "Battle of Agincourt",
+        "Battle of Bosworth",
+        "Battle of Bannockburn"
+      ],
+      "fillIn": true,
+      "explanation": "William was crowned in Westminster Abbey on Christmas Day that year.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-019",
+      "difficulty": "easy",
+      "prompt": "Which French peasant girl helped lift the siege of Orléans in 1429 and was later made a saint?",
+      "answer": "Joan of Arc",
+      "aliases": [
+        "Jeanne d'Arc",
+        "Saint Joan",
+        "St Joan"
+      ],
+      "distractors": [
+        "Catherine of Siena",
+        "Eleanor of Aquitaine",
+        "Isabeau of Bavaria"
+      ],
+      "fillIn": true,
+      "explanation": "She was put to death in 1431 and canonised in 1920.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-020",
+      "difficulty": "easy",
+      "prompt": "What were the warriors of Japan's feudal military class called?",
+      "answer": "Samurai",
+      "aliases": [
+        "Bushi"
+      ],
+      "distractors": [
+        "Ninja",
+        "Mandarins",
+        "Janissaries"
+      ],
+      "fillIn": true,
+      "explanation": "Their privileged status was abolished in the 1870s.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-021",
+      "difficulty": "easy",
+      "prompt": "Which Inca site in the Andes did Hiram Bingham bring to world attention after a 1911 visit?",
+      "answer": "Machu Picchu",
+      "aliases": [
+        "Machu Pichu",
+        "Macchu Picchu"
+      ],
+      "distractors": [
+        "Chichen Itza",
+        "Teotihuacan",
+        "Tikal"
+      ],
+      "fillIn": true,
+      "explanation": "It was built in the 15th century on a ridge above the Urubamba River.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-022",
+      "difficulty": "easy",
+      "prompt": "Which empire had its capital at Tenochtitlan when Spanish forces arrived in 1519?",
+      "answer": "Aztec Empire",
+      "aliases": [
+        "Aztec",
+        "Aztecs",
+        "Mexica"
+      ],
+      "distractors": [
+        "Inca Empire",
+        "Maya",
+        "Toltec Empire"
+      ],
+      "fillIn": true,
+      "explanation": "Mexico City now stands on the site of the old island capital.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-023",
+      "difficulty": "easy",
+      "prompt": "What are the Scandinavian seafarers who raided the monastery of Lindisfarne in 793 called?",
+      "answer": "Vikings",
+      "aliases": [
+        "Norsemen",
+        "Norse"
+      ],
+      "distractors": [
+        "Saxons",
+        "Picts",
+        "Vandals"
+      ],
+      "fillIn": true,
+      "explanation": "The attack is often used to mark the start of their age in British history.",
+      "tags": [
+        "medieval-world",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-e-024",
+      "difficulty": "easy",
+      "prompt": "Which craftsman of Mainz printed a famous Latin Bible with movable metal type in the 1450s?",
+      "answer": "Johannes Gutenberg",
+      "aliases": [
+        "Gutenberg",
+        "Johann Gutenberg"
+      ],
+      "distractors": [
+        "William Caxton",
+        "Aldus Manutius",
+        "Albrecht Dürer"
+      ],
+      "fillIn": true,
+      "explanation": "His Bible is also called the 42-line Bible, after the lines on each page.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-025",
+      "difficulty": "easy",
+      "prompt": "Which German monk issued the Ninety-five Theses in 1517?",
+      "answer": "Martin Luther",
+      "aliases": [
+        "Luther"
+      ],
+      "distractors": [
+        "John Calvin",
+        "Thomas Müntzer",
+        "Philip Melanchthon"
+      ],
+      "fillIn": true,
+      "explanation": "The theses attacked the sale of indulgences.",
+      "tags": [
+        "early-modern",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-e-026",
+      "difficulty": "easy",
+      "prompt": "Which king of England married six times and broke with the Church of Rome?",
+      "answer": "Henry VIII",
+      "aliases": [
+        "Henry the Eighth",
+        "King Henry VIII",
+        "Henry 8"
+      ],
+      "distractors": [
+        "Henry VII",
+        "Edward VI",
+        "James I"
+      ],
+      "fillIn": false,
+      "explanation": "The 1534 Act of Supremacy declared him head of the Church of England.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-027",
+      "difficulty": "easy",
+      "prompt": "Which Portuguese navigator led the 1519 expedition that became the first to sail around the world?",
+      "answer": "Ferdinand Magellan",
+      "aliases": [
+        "Magellan"
+      ],
+      "distractors": [
+        "Vasco da Gama",
+        "Bartolomeu Dias",
+        "Pedro Álvares Cabral"
+      ],
+      "fillIn": true,
+      "explanation": "He was killed in the Philippines in 1521, so Juan Sebastián Elcano finished the voyage.",
+      "tags": [
+        "early-modern",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-e-028",
+      "difficulty": "easy",
+      "prompt": "In which year did Christopher Columbus first cross the Atlantic?",
+      "answer": "1492",
+      "aliases": [],
+      "distractors": [
+        "1453",
+        "1519",
+        "1588"
+      ],
+      "fillIn": false,
+      "explanation": "He made four Atlantic voyages in all, sponsored by the Spanish crown.",
+      "tags": [
+        "early-modern",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-e-029",
+      "difficulty": "easy",
+      "prompt": "Which British navigator charted New Zealand and Australia's east coast aboard HMS Endeavour?",
+      "answer": "James Cook",
+      "aliases": [
+        "Captain Cook",
+        "Cook",
+        "Captain James Cook"
+      ],
+      "distractors": [
+        "Matthew Flinders",
+        "Francis Drake",
+        "George Vancouver"
+      ],
+      "fillIn": true,
+      "explanation": "He was killed in Hawaii in 1779, during his third Pacific voyage.",
+      "tags": [
+        "early-modern",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-e-030",
+      "difficulty": "easy",
+      "prompt": "Which monument in Agra was built by the Mughal emperor Shah Jahan as a tomb for his wife?",
+      "answer": "Taj Mahal",
+      "aliases": [],
+      "distractors": [
+        "Red Fort",
+        "Humayun's Tomb",
+        "Qutb Minar"
+      ],
+      "fillIn": true,
+      "explanation": "His wife, Mumtaz Mahal, died in 1631.",
+      "tags": [
+        "early-modern",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-031",
+      "difficulty": "easy",
+      "prompt": "Which Paris fortress and prison was stormed on 14 July 1789?",
+      "answer": "Bastille",
+      "aliases": [
+        "The Bastille"
+      ],
+      "distractors": [
+        "Louvre",
+        "Tuileries",
+        "Conciergerie"
+      ],
+      "fillIn": true,
+      "explanation": "Only seven prisoners were being held there at the time.",
+      "tags": [
+        "early-modern",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-e-032",
+      "difficulty": "easy",
+      "prompt": "Which beheading machine is closely linked with the French Revolution?",
+      "answer": "Guillotine",
+      "aliases": [],
+      "distractors": [
+        "Garrotte",
+        "Gallows",
+        "Pillory"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a doctor who called for a more humane method of execution.",
+      "tags": [
+        "early-modern",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-e-033",
+      "difficulty": "easy",
+      "prompt": "At which battle in June 1815 was Napoleon finally defeated?",
+      "answer": "Battle of Waterloo",
+      "aliases": [
+        "Waterloo"
+      ],
+      "distractors": [
+        "Battle of Trafalgar",
+        "Battle of Leipzig",
+        "Battle of Austerlitz"
+      ],
+      "fillIn": true,
+      "explanation": "Afterwards he was exiled to the Atlantic island of Saint Helena.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-034",
+      "difficulty": "easy",
+      "prompt": "Which Scottish engineer greatly improved the steam engine and has a unit of power named after him?",
+      "answer": "James Watt",
+      "aliases": [
+        "Watt"
+      ],
+      "distractors": [
+        "Thomas Newcomen",
+        "George Stephenson",
+        "Thomas Telford"
+      ],
+      "fillIn": true,
+      "explanation": "His key improvement was a separate condenser, which wasted far less heat.",
+      "tags": [
+        "early-modern",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-035",
+      "difficulty": "easy",
+      "prompt": "Which British monarch reigned from 1837 to 1901?",
+      "answer": "Queen Victoria",
+      "aliases": [
+        "Victoria"
+      ],
+      "distractors": [
+        "George IV",
+        "Edward VII",
+        "Queen Anne"
+      ],
+      "fillIn": true,
+      "explanation": "She also held the title Empress of India from 1876.",
+      "tags": [
+        "nineteenth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-036",
+      "difficulty": "easy",
+      "prompt": "The repeated failure of which crop led to Ireland's Great Famine in the 1840s?",
+      "answer": "Potato",
+      "aliases": [
+        "Potatoes"
+      ],
+      "distractors": [
+        "Wheat",
+        "Barley",
+        "Oats"
+      ],
+      "fillIn": true,
+      "explanation": "A disease known as blight destroyed the plants.",
+      "tags": [
+        "nineteenth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-037",
+      "difficulty": "easy",
+      "prompt": "Which French general crowned himself emperor in Notre-Dame cathedral in Paris in 1804?",
+      "answer": "Napoleon Bonaparte",
+      "aliases": [
+        "Napoleon",
+        "Bonaparte",
+        "Napoléon Bonaparte"
+      ],
+      "distractors": [
+        "Louis XVI",
+        "Louis XVIII",
+        "Charles X"
+      ],
+      "fillIn": true,
+      "explanation": "Pope Pius VII was present, but Napoleon placed the crown on his own head.",
+      "tags": [
+        "nineteenth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-038",
+      "difficulty": "easy",
+      "prompt": "In which city was Archduke Franz Ferdinand assassinated in June 1914?",
+      "answer": "Sarajevo",
+      "aliases": [],
+      "distractors": [
+        "Belgrade",
+        "Vienna",
+        "Zagreb"
+      ],
+      "fillIn": true,
+      "explanation": "The gunman, Gavrilo Princip, was a Bosnian Serb student.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-039",
+      "difficulty": "easy",
+      "prompt": "Which treaty, signed in June 1919, formally ended the war between Germany and the Allied Powers?",
+      "answer": "Treaty of Versailles",
+      "aliases": [
+        "Versailles"
+      ],
+      "distractors": [
+        "Treaty of Trianon",
+        "Treaty of Sèvres",
+        "Treaty of Lausanne"
+      ],
+      "fillIn": true,
+      "explanation": "It was signed in the palace's Hall of Mirrors.",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-e-040",
+      "difficulty": "easy",
+      "prompt": "Who led the Bolsheviks to power in Russia in 1917?",
+      "answer": "Vladimir Lenin",
+      "aliases": [
+        "Lenin",
+        "V. I. Lenin"
+      ],
+      "distractors": [
+        "Leon Trotsky",
+        "Alexander Kerensky",
+        "Nikita Khrushchev"
+      ],
+      "fillIn": true,
+      "explanation": "He was born Vladimir Ulyanov and died in 1924.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-e-041",
+      "difficulty": "easy",
+      "prompt": "Which country did Germany invade on 1 September 1939, starting the Second World War in Europe?",
+      "answer": "Poland",
+      "aliases": [],
+      "distractors": [
+        "France",
+        "Belgium",
+        "Czechoslovakia"
+      ],
+      "fillIn": true,
+      "explanation": "Britain and France declared war on Germany two days later.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-042",
+      "difficulty": "easy",
+      "prompt": "Who became Britain's prime minister in May 1940?",
+      "answer": "Winston Churchill",
+      "aliases": [
+        "Churchill"
+      ],
+      "distractors": [
+        "Clement Attlee",
+        "Neville Chamberlain",
+        "Anthony Eden"
+      ],
+      "fillIn": true,
+      "explanation": "He lost the 1945 general election but returned to office in 1951.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-e-043",
+      "difficulty": "easy",
+      "prompt": "Which British ocean liner sank on its first voyage in April 1912 after striking an iceberg?",
+      "answer": "Titanic",
+      "aliases": [
+        "RMS Titanic",
+        "The Titanic"
+      ],
+      "distractors": [
+        "Lusitania",
+        "Britannic",
+        "Olympic"
+      ],
+      "fillIn": true,
+      "explanation": "It was sailing from Southampton to New York.",
+      "tags": [
+        "twentieth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-044",
+      "difficulty": "easy",
+      "prompt": "Which barrier, put up in 1961, was opened to crossings on 9 November 1989?",
+      "answer": "Berlin Wall",
+      "aliases": [
+        "The Wall"
+      ],
+      "distractors": [
+        "Maginot Line",
+        "Hadrian's Wall",
+        "Siegfried Line"
+      ],
+      "fillIn": true,
+      "explanation": "Germany was reunified less than a year later, on 3 October 1990.",
+      "tags": [
+        "twentieth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-045",
+      "difficulty": "easy",
+      "prompt": "Which Indian leader walked to the sea at Dandi in 1930 to protest against the British salt tax?",
+      "answer": "Mahatma Gandhi",
+      "aliases": [
+        "Gandhi",
+        "Mohandas Gandhi",
+        "M. K. Gandhi"
+      ],
+      "distractors": [
+        "Jawaharlal Nehru",
+        "Subhas Chandra Bose",
+        "Vallabhbhai Patel"
+      ],
+      "fillIn": true,
+      "explanation": "The march covered about 240 miles from his ashram near Ahmedabad.",
+      "tags": [
+        "twentieth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-e-046",
+      "difficulty": "easy",
+      "prompt": "Who was elected president of South Africa in 1994 after spending 27 years in prison?",
+      "answer": "Nelson Mandela",
+      "aliases": [
+        "Mandela"
+      ],
+      "distractors": [
+        "Desmond Tutu",
+        "F. W. de Klerk",
+        "Thabo Mbeki"
+      ],
+      "fillIn": true,
+      "explanation": "He had shared the Nobel Peace Prize the year before.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-e-047",
+      "difficulty": "easy",
+      "prompt": "Who led the revolution that toppled Cuba's ruler Fulgencio Batista in January 1959?",
+      "answer": "Fidel Castro",
+      "aliases": [
+        "Castro"
+      ],
+      "distractors": [
+        "Hugo Chávez",
+        "Daniel Ortega",
+        "Augusto Pinochet"
+      ],
+      "fillIn": true,
+      "explanation": "Batista fled the country in the first hours of 1 January 1959.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-e-048",
+      "difficulty": "easy",
+      "prompt": "Which Soviet cosmonaut became the first human in space in April 1961?",
+      "answer": "Yuri Gagarin",
+      "aliases": [
+        "Gagarin",
+        "Yury Gagarin"
+      ],
+      "distractors": [
+        "Valentina Tereshkova",
+        "Alexei Leonov",
+        "Gherman Titov"
+      ],
+      "fillIn": true,
+      "explanation": "His single orbit of the Earth in Vostok 1 lasted 108 minutes from launch to landing.",
+      "tags": [
+        "twentieth-century",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-e-049",
+      "difficulty": "easy",
+      "prompt": "Who proclaimed the People's Republic of China in Beijing on 1 October 1949?",
+      "answer": "Mao Zedong",
+      "aliases": [
+        "Mao",
+        "Chairman Mao",
+        "Mao Tse-tung"
+      ],
+      "distractors": [
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Deng Xiaoping"
+      ],
+      "fillIn": true,
+      "explanation": "The defeated Nationalist government moved to Taiwan.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-e-050",
+      "difficulty": "easy",
+      "prompt": "What name is given to the wars that European Christians launched from 1095 to win control of Jerusalem?",
+      "answer": "The Crusades",
+      "aliases": [
+        "Crusades",
+        "Crusade",
+        "The Crusade"
+      ],
+      "distractors": [
+        "The Hundred Years' War",
+        "The Wars of the Roses",
+        "The Reconquista"
+      ],
+      "fillIn": true,
+      "explanation": "Pope Urban II called for the first of them at Clermont in 1095.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-001",
+      "difficulty": "medium",
+      "prompt": "Which Babylonian king had a famous set of laws carved on a tall stone stele?",
+      "answer": "Hammurabi",
+      "aliases": [
+        "Hammurapi",
+        "Khammurabi"
+      ],
+      "distractors": [
+        "Nebuchadnezzar II",
+        "Gilgamesh",
+        "Nabonidus"
+      ],
+      "fillIn": true,
+      "explanation": "The stele was found in 1901 at Susa, in present-day Iran, and is now in the Louvre.",
+      "tags": [
+        "ancient-world",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-m-002",
+      "difficulty": "medium",
+      "prompt": "Which Persian king founded the Achaemenid Empire and captured Babylon in 539 BC?",
+      "answer": "Cyrus the Great",
+      "aliases": [
+        "Cyrus"
+      ],
+      "distractors": [
+        "Darius the Great",
+        "Xerxes I",
+        "Artaxerxes I"
+      ],
+      "fillIn": true,
+      "explanation": "His tomb still stands at Pasargadae, in Iran.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-003",
+      "difficulty": "medium",
+      "prompt": "Which Mauryan emperor turned to Buddhism after his bloody conquest of Kalinga?",
+      "answer": "Ashoka",
+      "aliases": [
+        "Asoka",
+        "Ashoka the Great"
+      ],
+      "distractors": [
+        "Chandragupta",
+        "Kanishka",
+        "Harsha"
+      ],
+      "fillIn": true,
+      "explanation": "His edicts were carved on rocks and pillars across the Indian subcontinent.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-004",
+      "difficulty": "medium",
+      "prompt": "Which wife of the pharaoh Akhenaten is known from a painted bust kept in Berlin?",
+      "answer": "Nefertiti",
+      "aliases": [
+        "Queen Nefertiti"
+      ],
+      "distractors": [
+        "Meritaten",
+        "Hatshepsut",
+        "Tiye"
+      ],
+      "fillIn": true,
+      "explanation": "A German team found the bust in 1912 in a sculptor's workshop at Amarna.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-005",
+      "difficulty": "medium",
+      "prompt": "At which battle in 490 BC did the Athenians and Plataeans defeat a Persian invasion force?",
+      "answer": "Battle of Marathon",
+      "aliases": [
+        "Marathon"
+      ],
+      "distractors": [
+        "Battle of Salamis",
+        "Battle of Plataea",
+        "Battle of Thermopylae"
+      ],
+      "fillIn": true,
+      "explanation": "The long-distance race takes its name from a legend about a messenger after the battle.",
+      "tags": [
+        "ancient-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-006",
+      "difficulty": "medium",
+      "prompt": "What name did Octavian receive from the Senate in 27 BC, as Rome's first emperor?",
+      "answer": "Augustus",
+      "aliases": [
+        "Caesar Augustus"
+      ],
+      "distractors": [
+        "Tiberius",
+        "Germanicus",
+        "Caligula"
+      ],
+      "fillIn": true,
+      "explanation": "The month of August is named after him.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-007",
+      "difficulty": "medium",
+      "prompt": "Which North African city fought Rome in the three Punic Wars?",
+      "answer": "Carthage",
+      "aliases": [],
+      "distractors": [
+        "Utica",
+        "Cyrene",
+        "Alexandria"
+      ],
+      "fillIn": true,
+      "explanation": "Rome destroyed the city in 146 BC, and its ruins lie near modern Tunis.",
+      "tags": [
+        "ancient-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-008",
+      "difficulty": "medium",
+      "prompt": "Which Roman emperor won the Battle of the Milvian Bridge in 312 and later backed Christianity?",
+      "answer": "Constantine the Great",
+      "aliases": [
+        "Constantine",
+        "Constantine I"
+      ],
+      "distractors": [
+        "Diocletian",
+        "Theodosius I",
+        "Julian"
+      ],
+      "fillIn": false,
+      "explanation": "The Edict of Milan, linked with him and Licinius, granted religious toleration in 313.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-009",
+      "difficulty": "medium",
+      "prompt": "Which gladiator led a major slave revolt against Rome from 73 to 71 BC?",
+      "answer": "Spartacus",
+      "aliases": [],
+      "distractors": [
+        "Crixus",
+        "Vercingetorix",
+        "Jugurtha"
+      ],
+      "fillIn": true,
+      "explanation": "He escaped from a gladiator school at Capua, and Crassus finally defeated his army.",
+      "tags": [
+        "ancient-world",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-m-010",
+      "difficulty": "medium",
+      "prompt": "Which Chinese dynasty followed the Qin and gave its name to China's largest ethnic group?",
+      "answer": "Han",
+      "aliases": [
+        "Han dynasty"
+      ],
+      "distractors": [
+        "Tang",
+        "Song",
+        "Zhou"
+      ],
+      "fillIn": false,
+      "explanation": "Founded by Liu Bang, it lasted about four centuries, with a break under Wang Mang.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-011",
+      "difficulty": "medium",
+      "prompt": "Which king of the Huns invaded Gaul in 451 and Italy in 452?",
+      "answer": "Attila",
+      "aliases": [
+        "Attila the Hun"
+      ],
+      "distractors": [
+        "Alaric",
+        "Genseric",
+        "Theodoric"
+      ],
+      "fillIn": true,
+      "explanation": "He was checked in Gaul at the Battle of the Catalaunian Plains.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Byzantine emperor had Hagia Sophia rebuilt in the 530s and ordered a great code of Roman law?",
+      "answer": "Justinian",
+      "aliases": [
+        "Justinian I",
+        "Justinian the Great"
+      ],
+      "distractors": [
+        "Heraclius",
+        "Basil II",
+        "Alexios I"
+      ],
+      "fillIn": false,
+      "explanation": "His legal collection became known as the Corpus Juris Civilis.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-013",
+      "difficulty": "medium",
+      "prompt": "Which king of the Franks was crowned emperor in Rome on Christmas Day 800?",
+      "answer": "Charlemagne",
+      "aliases": [
+        "Charles the Great",
+        "Karl der Grosse"
+      ],
+      "distractors": [
+        "Clovis I",
+        "Pepin the Short",
+        "Otto I"
+      ],
+      "fillIn": true,
+      "explanation": "Pope Leo III placed the crown on his head in Old St. Peter's Basilica.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-014",
+      "difficulty": "medium",
+      "prompt": "Which sultan captured Jerusalem from the Crusaders in 1187?",
+      "answer": "Saladin",
+      "aliases": [
+        "Salah ad-Din",
+        "Salah al-Din"
+      ],
+      "distractors": [
+        "Baybars",
+        "Nur ad-Din",
+        "Mehmed II"
+      ],
+      "fillIn": true,
+      "explanation": "He founded the Ayyubid dynasty and was of Kurdish origin.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-015",
+      "difficulty": "medium",
+      "prompt": "Which ruler of Mali became famous for the gold he gave away on his 1324 pilgrimage to Mecca?",
+      "answer": "Mansa Musa",
+      "aliases": [
+        "Musa",
+        "Kankan Musa"
+      ],
+      "distractors": [
+        "Sundiata Keita",
+        "Askia Muhammad",
+        "Sunni Ali"
+      ],
+      "fillIn": true,
+      "explanation": "His lavish spending in Cairo was remembered there for years afterwards.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-016",
+      "difficulty": "medium",
+      "prompt": "Which ruined medieval stone city in southern Africa gave its name to a modern country?",
+      "answer": "Great Zimbabwe",
+      "aliases": [
+        "Zimbabwe"
+      ],
+      "distractors": [
+        "Mapungubwe",
+        "Khami",
+        "Thulamela"
+      ],
+      "fillIn": true,
+      "explanation": "Its walls were built without mortar, mainly from the 11th to the 15th century.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-017",
+      "difficulty": "medium",
+      "prompt": "Which city was founded by the caliph al-Mansur in 762 as the Abbasid capital?",
+      "answer": "Baghdad",
+      "aliases": [
+        "Bagdad"
+      ],
+      "distractors": [
+        "Damascus",
+        "Cairo",
+        "Samarkand"
+      ],
+      "fillIn": true,
+      "explanation": "Its original core was laid out in a circle and is known as the Round City.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-018",
+      "difficulty": "medium",
+      "prompt": "Which Cambodian temple was built in the 12th century for the Khmer king Suryavarman II?",
+      "answer": "Angkor Wat",
+      "aliases": [],
+      "distractors": [
+        "Borobudur",
+        "Prambanan",
+        "Bayon"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a Hindu temple and gradually became a Buddhist one.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-019",
+      "difficulty": "medium",
+      "prompt": "What were the knotted cords used by the Inca to keep records called?",
+      "answer": "Quipu",
+      "aliases": [
+        "Khipu",
+        "Quipus",
+        "Khipus"
+      ],
+      "distractors": [
+        "Codex",
+        "Chasqui",
+        "Ayllu"
+      ],
+      "fillIn": true,
+      "explanation": "Many recorded numbers, using a base-ten system of knots.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Ming admiral led seven great fleets across the Indian Ocean between 1405 and 1433?",
+      "answer": "Zheng He",
+      "aliases": [
+        "Cheng Ho"
+      ],
+      "distractors": [
+        "Yi Sun-sin",
+        "Koxinga",
+        "Zhang Qian"
+      ],
+      "fillIn": true,
+      "explanation": "His voyages reached as far as the coast of East Africa.",
+      "tags": [
+        "medieval-world",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-m-021",
+      "difficulty": "medium",
+      "prompt": "Which Beijing palace complex was home to Ming and Qing emperors?",
+      "answer": "Forbidden City",
+      "aliases": [
+        "Purple Forbidden City",
+        "Imperial Palace"
+      ],
+      "distractors": [
+        "Summer Palace",
+        "Temple of Heaven",
+        "Potala Palace"
+      ],
+      "fillIn": true,
+      "explanation": "It was built between 1406 and 1420, under the Yongle Emperor.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Portuguese navigator reached India by sailing around Africa in 1498?",
+      "answer": "Vasco da Gama",
+      "aliases": [
+        "Da Gama",
+        "Gama"
+      ],
+      "distractors": [
+        "Bartolomeu Dias",
+        "Afonso de Albuquerque",
+        "Henry the Navigator"
+      ],
+      "fillIn": true,
+      "explanation": "He landed near Calicut, on India's south-west coast.",
+      "tags": [
+        "early-modern",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-m-023",
+      "difficulty": "medium",
+      "prompt": "Which 1494 treaty divided newly found lands outside Europe between Spain and Portugal?",
+      "answer": "Treaty of Tordesillas",
+      "aliases": [
+        "Tordesillas"
+      ],
+      "distractors": [
+        "Treaty of Utrecht",
+        "Treaty of Madrid",
+        "Treaty of Zaragoza"
+      ],
+      "fillIn": true,
+      "explanation": "The line was set 370 leagues west of the Cape Verde islands.",
+      "tags": [
+        "early-modern",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-m-024",
+      "difficulty": "medium",
+      "prompt": "Which conquistador captured the Inca ruler Atahualpa in 1532?",
+      "answer": "Francisco Pizarro",
+      "aliases": [
+        "Pizarro"
+      ],
+      "distractors": [
+        "Hernán Cortés",
+        "Diego de Almagro",
+        "Pedro de Alvarado"
+      ],
+      "fillIn": true,
+      "explanation": "The capture took place at Cajamarca, in northern Peru.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-025",
+      "difficulty": "medium",
+      "prompt": "Which Ottoman sultan, who ruled from 1520 to 1566, was known at home as \"the Lawgiver\"?",
+      "answer": "Suleiman the Magnificent",
+      "aliases": [
+        "Suleiman",
+        "Suleiman I",
+        "Suleyman",
+        "Suleyman the Magnificent",
+        "Süleyman I"
+      ],
+      "distractors": [
+        "Mehmed II",
+        "Selim I",
+        "Murad IV"
+      ],
+      "fillIn": false,
+      "explanation": "His army besieged Vienna in 1529 but failed to take it.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-026",
+      "difficulty": "medium",
+      "prompt": "Which banking family dominated Renaissance Florence?",
+      "answer": "Medici",
+      "aliases": [
+        "De' Medici",
+        "Medici family",
+        "House of Medici"
+      ],
+      "distractors": [
+        "Sforza",
+        "Borgia",
+        "Este"
+      ],
+      "fillIn": true,
+      "explanation": "Two of its members became Popes Leo X and Clement VII.",
+      "tags": [
+        "early-modern",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-027",
+      "difficulty": "medium",
+      "prompt": "Which tsar founded Saint Petersburg in 1703?",
+      "answer": "Peter the Great",
+      "aliases": [
+        "Peter I"
+      ],
+      "distractors": [
+        "Ivan the Terrible",
+        "Boris Godunov",
+        "Alexander I"
+      ],
+      "fillIn": false,
+      "explanation": "The city stood on land taken from Sweden in the Great Northern War.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-028",
+      "difficulty": "medium",
+      "prompt": "Which family of shoguns ruled Japan from 1603 until the 1860s?",
+      "answer": "Tokugawa",
+      "aliases": [
+        "Tokugawa clan",
+        "Tokugawa shogunate"
+      ],
+      "distractors": [
+        "Ashikaga",
+        "Minamoto",
+        "Hojo"
+      ],
+      "fillIn": true,
+      "explanation": "Their period of rule is also called the Edo period, after their seat of government.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-029",
+      "difficulty": "medium",
+      "prompt": "Which 1598 edict of Henry IV granted rights to French Protestants?",
+      "answer": "Edict of Nantes",
+      "aliases": [
+        "Nantes"
+      ],
+      "distractors": [
+        "Edict of Worms",
+        "Edict of Milan",
+        "Edict of Fontainebleau"
+      ],
+      "fillIn": true,
+      "explanation": "Louis XIV revoked it in 1685, and many Huguenots left France.",
+      "tags": [
+        "early-modern",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-m-030",
+      "difficulty": "medium",
+      "prompt": "Which long European war was ended by the Peace of Westphalia in 1648?",
+      "answer": "Thirty Years' War",
+      "aliases": [
+        "30 Years War"
+      ],
+      "distractors": [
+        "Seven Years' War",
+        "Hundred Years' War",
+        "War of the Roses"
+      ],
+      "fillIn": true,
+      "explanation": "It had begun in 1618 with a revolt in Bohemia.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-031",
+      "difficulty": "medium",
+      "prompt": "Who ruled England, Scotland and Ireland as Lord Protector from 1653 to 1658?",
+      "answer": "Oliver Cromwell",
+      "aliases": [
+        "Cromwell"
+      ],
+      "distractors": [
+        "John Pym",
+        "Thomas Fairfax",
+        "George Monck"
+      ],
+      "fillIn": true,
+      "explanation": "After the monarchy returned, his body was dug up and posthumously executed.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-032",
+      "difficulty": "medium",
+      "prompt": "Which former slave became the best-known leader of the Haitian Revolution?",
+      "answer": "Toussaint Louverture",
+      "aliases": [
+        "Toussaint",
+        "Louverture",
+        "Toussaint L'Ouverture",
+        "L'Ouverture"
+      ],
+      "distractors": [
+        "Henri Christophe",
+        "Alexandre Pétion",
+        "Vincent Ogé"
+      ],
+      "fillIn": true,
+      "explanation": "He was seized by the French in 1802 and died in a French prison the next year.",
+      "tags": [
+        "early-modern",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Venezuelan-born general, called \"El Libertador\", helped free much of South America from Spain?",
+      "answer": "Simón Bolívar",
+      "aliases": [
+        "Bolivar"
+      ],
+      "distractors": [
+        "Antonio José de Sucre",
+        "José de San Martín",
+        "Francisco de Miranda"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first president of Gran Colombia, and Bolivia is named after him.",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-m-034",
+      "difficulty": "medium",
+      "prompt": "Which leading figure of the Reign of Terror was himself guillotined in July 1794?",
+      "answer": "Maximilien Robespierre",
+      "aliases": [
+        "Robespierre"
+      ],
+      "distractors": [
+        "Georges Danton",
+        "Jean-Paul Marat",
+        "Camille Desmoulins"
+      ],
+      "fillIn": true,
+      "explanation": "His fall is called the Thermidorian Reaction, after a month in the revolutionary calendar.",
+      "tags": [
+        "early-modern",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-m-035",
+      "difficulty": "medium",
+      "prompt": "Which multi-spindle machine is credited to James Hargreaves in the 1760s?",
+      "answer": "Spinning jenny",
+      "aliases": [
+        "Jenny"
+      ],
+      "distractors": [
+        "Water frame",
+        "Power loom",
+        "Flying shuttle"
+      ],
+      "fillIn": true,
+      "explanation": "It let one worker spin several threads at the same time.",
+      "tags": [
+        "early-modern",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-036",
+      "difficulty": "medium",
+      "prompt": "Which congress of 1814 and 1815 redrew the map of Europe after the Napoleonic Wars?",
+      "answer": "Congress of Vienna",
+      "aliases": [
+        "Vienna"
+      ],
+      "distractors": [
+        "Congress of Berlin",
+        "Congress of Verona",
+        "Congress of Paris"
+      ],
+      "fillIn": true,
+      "explanation": "The Austrian statesman Metternich chaired it.",
+      "tags": [
+        "nineteenth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-m-037",
+      "difficulty": "medium",
+      "prompt": "Which emperor's name is given to the 1868 restoration of imperial rule in Japan?",
+      "answer": "Meiji",
+      "aliases": [
+        "Emperor Meiji",
+        "Mutsuhito",
+        "Meiji Restoration"
+      ],
+      "distractors": [
+        "Taisho",
+        "Showa",
+        "Komei"
+      ],
+      "fillIn": true,
+      "explanation": "Japan industrialised rapidly during his reign, which lasted until 1912.",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-m-038",
+      "difficulty": "medium",
+      "prompt": "Which statesman, called the \"Iron Chancellor\", oversaw the unification of Germany in 1871?",
+      "answer": "Otto von Bismarck",
+      "aliases": [
+        "Bismarck"
+      ],
+      "distractors": [
+        "Helmuth von Moltke",
+        "Klemens von Metternich",
+        "Friedrich Ebert"
+      ],
+      "fillIn": true,
+      "explanation": "Kaiser Wilhelm II pushed him to resign in 1890.",
+      "tags": [
+        "nineteenth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-039",
+      "difficulty": "medium",
+      "prompt": "Who led the volunteer \"Redshirts\" who landed in Sicily in 1860 during the unification of Italy?",
+      "answer": "Giuseppe Garibaldi",
+      "aliases": [
+        "Garibaldi"
+      ],
+      "distractors": [
+        "Giuseppe Mazzini",
+        "Count Cavour",
+        "Victor Emmanuel II"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier fought in Brazil and Uruguay.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-040",
+      "difficulty": "medium",
+      "prompt": "Which island did China cede to Britain in the Treaty of Nanking in 1842?",
+      "answer": "Hong Kong",
+      "aliases": [
+        "Hong Kong Island"
+      ],
+      "distractors": [
+        "Macau",
+        "Hainan",
+        "Formosa"
+      ],
+      "fillIn": true,
+      "explanation": "The treaty ended the First Opium War.",
+      "tags": [
+        "nineteenth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-m-041",
+      "difficulty": "medium",
+      "prompt": "Which 1840 agreement was signed by representatives of the British Crown and Māori chiefs?",
+      "answer": "Treaty of Waitangi",
+      "aliases": [
+        "Waitangi"
+      ],
+      "distractors": [
+        "Treaty of Tientsin",
+        "Treaty of Pretoria",
+        "Treaty of Vereeniging"
+      ],
+      "fillIn": true,
+      "explanation": "The English and Māori texts differ in meaning, which has led to long debate.",
+      "tags": [
+        "nineteenth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-m-042",
+      "difficulty": "medium",
+      "prompt": "In 1893, which became the first self-governing country to give women the vote in national elections?",
+      "answer": "New Zealand",
+      "aliases": [
+        "NZ",
+        "Aotearoa"
+      ],
+      "distractors": [
+        "Australia",
+        "Finland",
+        "Norway"
+      ],
+      "fillIn": true,
+      "explanation": "The suffragist Kate Sheppard was a leading voice in the campaign.",
+      "tags": [
+        "nineteenth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-043",
+      "difficulty": "medium",
+      "prompt": "During which war of the 1850s did Florence Nightingale nurse soldiers at Scutari?",
+      "answer": "Crimean War",
+      "aliases": [
+        "Crimea"
+      ],
+      "distractors": [
+        "Boer War",
+        "Franco-Prussian War",
+        "Austro-Prussian War"
+      ],
+      "fillIn": true,
+      "explanation": "Russia lost to an alliance of the Ottoman Empire, France, Britain and Sardinia.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-044",
+      "difficulty": "medium",
+      "prompt": "On which Ottoman peninsula did Australian and New Zealand troops land on 25 April 1915?",
+      "answer": "Gallipoli",
+      "aliases": [
+        "Gallipoli Peninsula",
+        "Gelibolu"
+      ],
+      "distractors": [
+        "Sinai",
+        "Crimea",
+        "Peloponnese"
+      ],
+      "fillIn": true,
+      "explanation": "The date is marked every year as Anzac Day.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-m-045",
+      "difficulty": "medium",
+      "prompt": "Who became the first provisional president of the Republic of China in 1912?",
+      "answer": "Sun Yat-sen",
+      "aliases": [
+        "Sun Zhongshan",
+        "Sun Yixian",
+        "Sun Wen"
+      ],
+      "distractors": [
+        "Chiang Kai-shek",
+        "Yuan Shikai",
+        "Puyi"
+      ],
+      "fillIn": true,
+      "explanation": "He had trained as a doctor in Hong Kong.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-m-046",
+      "difficulty": "medium",
+      "prompt": "Who was the first president of the Republic of Turkey, founded in 1923?",
+      "answer": "Mustafa Kemal Atatürk",
+      "aliases": [
+        "Ataturk",
+        "Mustafa Kemal",
+        "Kemal Ataturk"
+      ],
+      "distractors": [
+        "İsmet İnönü",
+        "Enver Pasha",
+        "Adnan Menderes"
+      ],
+      "fillIn": true,
+      "explanation": "The surname given to him by parliament in 1934 is usually translated as \"Father of the Turks\".",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-047",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian president nationalised the Suez Canal Company in 1956?",
+      "answer": "Gamal Abdel Nasser",
+      "aliases": [
+        "Nasser",
+        "Abdel Nasser"
+      ],
+      "distractors": [
+        "Anwar Sadat",
+        "Hosni Mubarak",
+        "Mohamed Naguib"
+      ],
+      "fillIn": true,
+      "explanation": "Israel, Britain and France then invaded, but withdrew under international pressure.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-048",
+      "difficulty": "medium",
+      "prompt": "Who led Ghana to independence from Britain in 1957?",
+      "answer": "Kwame Nkrumah",
+      "aliases": [
+        "Nkrumah"
+      ],
+      "distractors": [
+        "Jomo Kenyatta",
+        "Julius Nyerere",
+        "Nnamdi Azikiwe"
+      ],
+      "fillIn": true,
+      "explanation": "The country had been called the Gold Coast under British rule.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-m-049",
+      "difficulty": "medium",
+      "prompt": "Which Polish trade union was founded at the Gdańsk shipyard in 1980?",
+      "answer": "Solidarity",
+      "aliases": [
+        "Solidarnosc"
+      ],
+      "distractors": [
+        "Charter 77",
+        "Civic Forum",
+        "Sajudis"
+      ],
+      "fillIn": true,
+      "explanation": "Its leader, Lech Wałęsa, became president of Poland in 1990.",
+      "tags": [
+        "twentieth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-m-050",
+      "difficulty": "medium",
+      "prompt": "Which Soviet leader introduced the policies of glasnost and perestroika?",
+      "answer": "Mikhail Gorbachev",
+      "aliases": [
+        "Gorbachev",
+        "Gorbachov"
+      ],
+      "distractors": [
+        "Leonid Brezhnev",
+        "Yuri Andropov",
+        "Boris Yeltsin"
+      ],
+      "fillIn": true,
+      "explanation": "He won the Nobel Peace Prize in 1990 and resigned in December 1991.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-001",
+      "difficulty": "hard",
+      "prompt": "Which king of Akkad built one of the earliest known empires in Mesopotamia in the 24th-23rd century BC?",
+      "answer": "Sargon",
+      "aliases": [
+        "Sargon of Akkad",
+        "Sargon the Great"
+      ],
+      "distractors": [
+        "Ur-Nammu",
+        "Shulgi",
+        "Gudea"
+      ],
+      "fillIn": false,
+      "explanation": "He defeated Lugalzagesi of Uruk to win control of Sumer.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-002",
+      "difficulty": "hard",
+      "prompt": "Which female pharaoh sent a famous trading expedition to the Land of Punt?",
+      "answer": "Hatshepsut",
+      "aliases": [
+        "Hatchepsut"
+      ],
+      "distractors": [
+        "Sobekneferu",
+        "Twosret",
+        "Nefertari"
+      ],
+      "fillIn": true,
+      "explanation": "The expedition is pictured on the walls of her mortuary temple at Deir el-Bahari.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-003",
+      "difficulty": "hard",
+      "prompt": "Which people, based in Anatolia, fought Ramesses II at the Battle of Kadesh?",
+      "answer": "Hittites",
+      "aliases": [
+        "Hittite",
+        "Hittite Empire"
+      ],
+      "distractors": [
+        "Hurrians",
+        "Assyrians",
+        "Elamites"
+      ],
+      "fillIn": true,
+      "explanation": "The two powers later made one of the earliest peace treaties whose text survives.",
+      "tags": [
+        "ancient-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-004",
+      "difficulty": "hard",
+      "prompt": "Which ancient Greek script did the architect Michael Ventris decipher in the 1950s?",
+      "answer": "Linear B",
+      "aliases": [],
+      "distractors": [
+        "Linear A",
+        "Cretan hieroglyphs",
+        "Phaistos Disc"
+      ],
+      "fillIn": false,
+      "explanation": "He showed that it recorded an early form of Greek, used by the Mycenaeans.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-005",
+      "difficulty": "hard",
+      "prompt": "The Great Bath was uncovered at which city of the Indus Valley civilisation in Sindh?",
+      "answer": "Mohenjo-daro",
+      "aliases": [
+        "Mohenjo Daro",
+        "Mohenjodaro",
+        "Moenjodaro"
+      ],
+      "distractors": [
+        "Harappa",
+        "Lothal",
+        "Dholavira"
+      ],
+      "fillIn": true,
+      "explanation": "The brick-lined tank dates from the third millennium BC.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-006",
+      "difficulty": "hard",
+      "prompt": "Which Assyrian king gathered a great library of clay tablets at Nineveh in the 7th century BC?",
+      "answer": "Ashurbanipal",
+      "aliases": [
+        "Assurbanipal"
+      ],
+      "distractors": [
+        "Sennacherib",
+        "Esarhaddon",
+        "Tiglath-Pileser III"
+      ],
+      "fillIn": true,
+      "explanation": "Tablets from its ruins preserve much of the Epic of Gilgamesh.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-007",
+      "difficulty": "hard",
+      "prompt": "Which queen of Palmyra broke away from Rome and was defeated by the emperor Aurelian?",
+      "answer": "Zenobia",
+      "aliases": [
+        "Septimia Zenobia"
+      ],
+      "distractors": [
+        "Boudica",
+        "Berenice",
+        "Julia Domna"
+      ],
+      "fillIn": true,
+      "explanation": "Her forces had taken Egypt by about 270.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-008",
+      "difficulty": "hard",
+      "prompt": "Which emperor set up the Tetrarchy, a system of four rulers sharing the Roman Empire?",
+      "answer": "Diocletian",
+      "aliases": [],
+      "distractors": [
+        "Aurelian",
+        "Constantius II",
+        "Septimius Severus"
+      ],
+      "fillIn": true,
+      "explanation": "He gave up power in 305 and retired to a palace at what is now Split, Croatia.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-009",
+      "difficulty": "hard",
+      "prompt": "Under King Ezana, which African kingdom adopted Christianity in the 4th century?",
+      "answer": "Aksum",
+      "aliases": [
+        "Axum",
+        "Kingdom of Aksum",
+        "Aksumite Empire"
+      ],
+      "distractors": [
+        "Kush",
+        "Numidia",
+        "Makuria"
+      ],
+      "fillIn": true,
+      "explanation": "It minted its own coins, and Ezana's later issues carry a Christian cross.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-010",
+      "difficulty": "hard",
+      "prompt": "Who was the only woman to rule China as emperor in her own name?",
+      "answer": "Wu Zetian",
+      "aliases": [
+        "Empress Wu",
+        "Wu Zhao",
+        "Wu Hou"
+      ],
+      "distractors": [
+        "Empress Lü",
+        "Yang Guifei",
+        "Empress Dowager Cixi"
+      ],
+      "fillIn": false,
+      "explanation": "From 690 to 705 she ruled under a dynasty of her own, the Zhou.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-011",
+      "difficulty": "hard",
+      "prompt": "Which general recaptured North Africa and much of Italy for the emperor Justinian?",
+      "answer": "Belisarius",
+      "aliases": [
+        "Flavius Belisarius"
+      ],
+      "distractors": [
+        "Stilicho",
+        "Aetius",
+        "Mundus"
+      ],
+      "fillIn": true,
+      "explanation": "He defeated the Vandal kingdom in 533 and 534.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-012",
+      "difficulty": "hard",
+      "prompt": "Which Frankish leader defeated a Muslim army from Spain near Poitiers in 732?",
+      "answer": "Charles Martel",
+      "aliases": [
+        "Martel"
+      ],
+      "distractors": [
+        "Pepin of Herstal",
+        "Carloman",
+        "Odo of Aquitaine"
+      ],
+      "fillIn": true,
+      "explanation": "His byname means \"the Hammer\".",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-013",
+      "difficulty": "hard",
+      "prompt": "At which 1260 battle in Palestine did the Mamluks of Egypt defeat a Mongol army?",
+      "answer": "Ain Jalut",
+      "aliases": [
+        "Battle of Ain Jalut",
+        "Ayn Jalut"
+      ],
+      "distractors": [
+        "Hattin",
+        "Homs",
+        "Manzikert"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is commonly taken to mean \"Spring of Goliath\".",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-014",
+      "difficulty": "hard",
+      "prompt": "Which conqueror, who made Samarkand his capital, sacked Delhi in 1398?",
+      "answer": "Timur",
+      "aliases": [
+        "Tamerlane",
+        "Timur the Lame",
+        "Timur Lang",
+        "Tamburlaine"
+      ],
+      "distractors": [
+        "Ögedei",
+        "Hulagu",
+        "Toghon Temür"
+      ],
+      "fillIn": true,
+      "explanation": "In 1402 he defeated and captured the Ottoman sultan Bayezid I near Ankara.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-015",
+      "difficulty": "hard",
+      "prompt": "Which Moroccan traveller set out from Tangier in 1325 and journeyed as far as India and China?",
+      "answer": "Ibn Battuta",
+      "aliases": [
+        "Battuta",
+        "Ibn Batuta"
+      ],
+      "distractors": [
+        "Leo Africanus",
+        "Ibn Khaldun",
+        "Al-Idrisi"
+      ],
+      "fillIn": true,
+      "explanation": "He served as a judge in Delhi, and later crossed the Sahara to visit Mali.",
+      "tags": [
+        "medieval-world",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-h-016",
+      "difficulty": "hard",
+      "prompt": "Which Ethiopian town is famous for medieval churches carved out of solid rock?",
+      "answer": "Lalibela",
+      "aliases": [],
+      "distractors": [
+        "Gondar",
+        "Harar",
+        "Adulis"
+      ],
+      "fillIn": true,
+      "explanation": "The town is named after a king of the Zagwe dynasty.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-017",
+      "difficulty": "hard",
+      "prompt": "Which 15th-century ruler turned the kingdom of Cusco into the Inca Empire?",
+      "answer": "Pachacuti",
+      "aliases": [
+        "Pachacutec",
+        "Pachakutiq",
+        "Pachakuti"
+      ],
+      "distractors": [
+        "Huayna Capac",
+        "Manco Capac",
+        "Huascar"
+      ],
+      "fillIn": true,
+      "explanation": "He came to the fore by defending Cusco against the Chankas.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Korean king introduced the hangul alphabet in the 15th century?",
+      "answer": "Sejong the Great",
+      "aliases": [
+        "Sejong",
+        "King Sejong"
+      ],
+      "distractors": [
+        "Taejo",
+        "Gojong",
+        "Gwanggaeto"
+      ],
+      "fillIn": false,
+      "explanation": "The new script was published in 1446, in the \"Hunminjeongeum\".",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Korean admiral defeated Japanese fleets in the 1590s and is linked with the turtle ship?",
+      "answer": "Yi Sun-sin",
+      "aliases": [
+        "Admiral Yi",
+        "Yi Sunsin",
+        "Yi Soon-shin"
+      ],
+      "distractors": [
+        "Won Gyun",
+        "Gwon Yul",
+        "Yi Eokgi"
+      ],
+      "fillIn": true,
+      "explanation": "He was killed at the Battle of Noryang in 1598.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-020",
+      "difficulty": "hard",
+      "prompt": "Which battle of October 1600 left Tokugawa Ieyasu the strongest lord in Japan?",
+      "answer": "Battle of Sekigahara",
+      "aliases": [
+        "Sekigahara"
+      ],
+      "distractors": [
+        "Battle of Nagashino",
+        "Battle of Okehazama",
+        "Battle of Dan-no-ura"
+      ],
+      "fillIn": true,
+      "explanation": "He was appointed shogun three years later.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-021",
+      "difficulty": "hard",
+      "prompt": "Who founded the Mughal Empire after winning the First Battle of Panipat in 1526?",
+      "answer": "Babur",
+      "aliases": [
+        "Baber",
+        "Zahir ud-Din Babur"
+      ],
+      "distractors": [
+        "Humayun",
+        "Akbar",
+        "Sher Shah Suri"
+      ],
+      "fillIn": true,
+      "explanation": "He was descended from both Timur and Genghis Khan.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-022",
+      "difficulty": "hard",
+      "prompt": "Which league of northern European trading towns had Lübeck as its leading city?",
+      "answer": "Hanseatic League",
+      "aliases": [
+        "Hansa",
+        "Hanse",
+        "The Hanse"
+      ],
+      "distractors": [
+        "Lombard League",
+        "Swabian League",
+        "Schmalkaldic League"
+      ],
+      "fillIn": true,
+      "explanation": "It kept trading posts abroad, including one in London called the Steelyard.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-023",
+      "difficulty": "hard",
+      "prompt": "At which 1571 naval battle did the Holy League defeat the main Ottoman fleet?",
+      "answer": "Battle of Lepanto",
+      "aliases": [
+        "Lepanto"
+      ],
+      "distractors": [
+        "Battle of Preveza",
+        "Battle of Djerba",
+        "Battle of Actium"
+      ],
+      "fillIn": true,
+      "explanation": "Miguel de Cervantes, later the author of \"Don Quixote\", was wounded in it.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-024",
+      "difficulty": "hard",
+      "prompt": "Which Dutch navigator reached Van Diemen's Land and New Zealand in 1642?",
+      "answer": "Abel Tasman",
+      "aliases": [
+        "Tasman",
+        "Abel Janszoon Tasman"
+      ],
+      "distractors": [
+        "Willem Janszoon",
+        "Dirk Hartog",
+        "Willem Barentsz"
+      ],
+      "fillIn": true,
+      "explanation": "Van Diemen's Land was later renamed Tasmania in his honour.",
+      "tags": [
+        "early-modern",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-h-025",
+      "difficulty": "hard",
+      "prompt": "Which 17th-century queen of Ndongo and Matamba, in present-day Angola, resisted the Portuguese?",
+      "answer": "Nzinga",
+      "aliases": [
+        "Njinga",
+        "Queen Nzinga",
+        "Ana Nzinga",
+        "Nzinga Mbande"
+      ],
+      "distractors": [
+        "Amina",
+        "Ranavalona I",
+        "Kimpa Vita"
+      ],
+      "fillIn": true,
+      "explanation": "She allied for a time with the Dutch, who had seized Luanda in 1641.",
+      "tags": [
+        "early-modern",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-026",
+      "difficulty": "hard",
+      "prompt": "Who proclaimed the independence of Haiti on 1 January 1804?",
+      "answer": "Jean-Jacques Dessalines",
+      "aliases": [
+        "Dessalines"
+      ],
+      "distractors": [
+        "Henri Christophe",
+        "Alexandre Pétion",
+        "Jean-Pierre Boyer"
+      ],
+      "fillIn": true,
+      "explanation": "He became Haiti's first ruler, took the title of emperor and was killed in 1806.",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Argentine-born general commanded the Army of the Andes that crossed into Chile in 1817 to fight Spanish rule?",
+      "answer": "José de San Martín",
+      "aliases": [
+        "San Martin"
+      ],
+      "distractors": [
+        "Bernardo O'Higgins",
+        "Manuel Belgrano",
+        "Antonio José de Sucre"
+      ],
+      "fillIn": true,
+      "explanation": "He went on to proclaim the independence of Peru in Lima in 1821.",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-028",
+      "difficulty": "hard",
+      "prompt": "Which priest launched Mexico's war of independence with the \"Cry of Dolores\" in 1810?",
+      "answer": "Miguel Hidalgo",
+      "aliases": [
+        "Hidalgo",
+        "Miguel Hidalgo y Costilla",
+        "Father Hidalgo"
+      ],
+      "distractors": [
+        "José María Morelos",
+        "Agustín de Iturbide",
+        "Vicente Guerrero"
+      ],
+      "fillIn": true,
+      "explanation": "He was captured and executed the following year.",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-029",
+      "difficulty": "hard",
+      "prompt": "Who declared Brazil's independence from Portugal in 1822 and became its first emperor?",
+      "answer": "Pedro I",
+      "aliases": [
+        "Dom Pedro I",
+        "Pedro I of Brazil",
+        "Dom Pedro",
+        "Peter I"
+      ],
+      "distractors": [
+        "John VI",
+        "Miguel I",
+        "Tiradentes"
+      ],
+      "fillIn": false,
+      "explanation": "He was the son of the Portuguese king and gave up the Brazilian throne in 1831.",
+      "tags": [
+        "nineteenth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-030",
+      "difficulty": "hard",
+      "prompt": "At which battle in January 1879 did a Zulu army defeat a British force?",
+      "answer": "Battle of Isandlwana",
+      "aliases": [
+        "Isandlwana",
+        "Isandhlwana"
+      ],
+      "distractors": [
+        "Battle of Ulundi",
+        "Battle of Blood River",
+        "Battle of Majuba Hill"
+      ],
+      "fillIn": true,
+      "explanation": "The defence of the nearby mission station at Rorke's Drift began the same day.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-031",
+      "difficulty": "hard",
+      "prompt": "At which 1896 battle did Ethiopia defeat an invading Italian army?",
+      "answer": "Battle of Adwa",
+      "aliases": [
+        "Adwa",
+        "Adowa",
+        "Adua"
+      ],
+      "distractors": [
+        "Battle of Dogali",
+        "Battle of Omdurman",
+        "Battle of Maychew"
+      ],
+      "fillIn": true,
+      "explanation": "Emperor Menelik II led the Ethiopian forces.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-032",
+      "difficulty": "hard",
+      "prompt": "Which European capital hosted the 1884-85 conference on the partition of Africa?",
+      "answer": "Berlin",
+      "aliases": [],
+      "distractors": [
+        "Paris",
+        "Brussels",
+        "London"
+      ],
+      "fillIn": true,
+      "explanation": "Germany's chancellor, Bismarck, hosted it, and no African states took part.",
+      "tags": [
+        "nineteenth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-h-033",
+      "difficulty": "hard",
+      "prompt": "Hong Xiuquan led which huge rebellion against the Qing dynasty between 1850 and 1864?",
+      "answer": "Taiping Rebellion",
+      "aliases": [
+        "Taiping",
+        "Taiping Revolution",
+        "Taiping Civil War"
+      ],
+      "distractors": [
+        "Boxer Rebellion",
+        "White Lotus Rebellion",
+        "Nian Rebellion"
+      ],
+      "fillIn": true,
+      "explanation": "The rebels made Nanjing the capital of their \"Heavenly Kingdom\".",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-034",
+      "difficulty": "hard",
+      "prompt": "Which queen of Jhansi became a famous leader in the Indian Rebellion of 1857?",
+      "answer": "Lakshmibai",
+      "aliases": [
+        "Rani Lakshmibai",
+        "Rani of Jhansi",
+        "Lakshmi Bai",
+        "Laxmibai"
+      ],
+      "distractors": [
+        "Begum Hazrat Mahal",
+        "Ahilyabai Holkar",
+        "Rani Durgavati"
+      ],
+      "fillIn": true,
+      "explanation": "She was killed in fighting near Gwalior in June 1858.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-035",
+      "difficulty": "hard",
+      "prompt": "At which goldfield in Victoria, Australia, did miners make a stand at the Eureka Stockade in 1854?",
+      "answer": "Ballarat",
+      "aliases": [],
+      "distractors": [
+        "Bendigo",
+        "Castlemaine",
+        "Beechworth"
+      ],
+      "fillIn": true,
+      "explanation": "The miners were protesting against costly licences, among other grievances.",
+      "tags": [
+        "nineteenth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-036",
+      "difficulty": "hard",
+      "prompt": "Which country fought Brazil, Argentina and Uruguay in the War of the Triple Alliance?",
+      "answer": "Paraguay",
+      "aliases": [],
+      "distractors": [
+        "Bolivia",
+        "Chile",
+        "Peru"
+      ],
+      "fillIn": false,
+      "explanation": "The war lasted from 1864 to 1870.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-037",
+      "difficulty": "hard",
+      "prompt": "In which 1905 naval battle did Japan destroy Russia's Baltic Fleet?",
+      "answer": "Battle of Tsushima",
+      "aliases": [
+        "Tsushima",
+        "Tsushima Strait"
+      ],
+      "distractors": [
+        "Battle of Port Arthur",
+        "Battle of the Yalu River",
+        "Battle of the Yellow Sea"
+      ],
+      "fillIn": true,
+      "explanation": "Admiral Togo Heihachiro commanded the Japanese fleet.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-038",
+      "difficulty": "hard",
+      "prompt": "Which secret 1916 agreement between Britain and France planned to share out Ottoman lands?",
+      "answer": "Sykes-Picot Agreement",
+      "aliases": [
+        "Sykes-Picot",
+        "Sykes Picot"
+      ],
+      "distractors": [
+        "Balfour Declaration",
+        "Treaty of Lausanne",
+        "Entente Cordiale"
+      ],
+      "fillIn": true,
+      "explanation": "The Bolsheviks made its text public in November 1917.",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-h-039",
+      "difficulty": "hard",
+      "prompt": "Which treaty of March 1918 took Soviet Russia out of World War I?",
+      "answer": "Treaty of Brest-Litovsk",
+      "aliases": [
+        "Brest-Litovsk",
+        "Brest Litovsk"
+      ],
+      "distractors": [
+        "Treaty of Rapallo",
+        "Treaty of Riga",
+        "Treaty of Portsmouth"
+      ],
+      "fillIn": true,
+      "explanation": "It was annulled later that year, after Germany's defeat.",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-h-040",
+      "difficulty": "hard",
+      "prompt": "In the Chaco War of 1932 to 1935, which country fought Paraguay?",
+      "answer": "Bolivia",
+      "aliases": [],
+      "distractors": [
+        "Argentina",
+        "Brazil",
+        "Chile"
+      ],
+      "fillIn": true,
+      "explanation": "They fought over a dry lowland region that was thought to be rich in oil.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Basque town was bombed by German and Italian aircraft in April 1937?",
+      "answer": "Guernica",
+      "aliases": [
+        "Gernika"
+      ],
+      "distractors": [
+        "Bilbao",
+        "Irun",
+        "San Sebastián"
+      ],
+      "fillIn": true,
+      "explanation": "The raid took place during the Spanish Civil War, in support of Franco's side.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-042",
+      "difficulty": "hard",
+      "prompt": "Which emperor of Ethiopia was overthrown in 1974?",
+      "answer": "Haile Selassie",
+      "aliases": [
+        "Haile Selassie I",
+        "Selassie",
+        "Ras Tafari",
+        "Tafari Makonnen"
+      ],
+      "distractors": [
+        "Menelik II",
+        "Lij Iyasu",
+        "Tewodros II"
+      ],
+      "fillIn": true,
+      "explanation": "He had appealed to the League of Nations in 1936 after Italy invaded.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-043",
+      "difficulty": "hard",
+      "prompt": "Which 1954 battle ended in a decisive French defeat by the Viet Minh?",
+      "answer": "Dien Bien Phu",
+      "aliases": [
+        "Battle of Dien Bien Phu",
+        "Điện Biên Phủ"
+      ],
+      "distractors": [
+        "Khe Sanh",
+        "Na San",
+        "Cao Bang"
+      ],
+      "fillIn": true,
+      "explanation": "General Vo Nguyen Giap commanded the Viet Minh forces.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-h-044",
+      "difficulty": "hard",
+      "prompt": "Which Indonesian city hosted a conference of Asian and African states in April 1955?",
+      "answer": "Bandung",
+      "aliases": [],
+      "distractors": [
+        "Jakarta",
+        "Surabaya",
+        "Yogyakarta"
+      ],
+      "fillIn": true,
+      "explanation": "The meeting was a step towards the Non-Aligned Movement.",
+      "tags": [
+        "twentieth-century",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-h-045",
+      "difficulty": "hard",
+      "prompt": "Who became the first prime minister of the independent Congo (Léopoldville) in June 1960?",
+      "answer": "Patrice Lumumba",
+      "aliases": [
+        "Lumumba"
+      ],
+      "distractors": [
+        "Joseph Kasa-Vubu",
+        "Moïse Tshombe",
+        "Mobutu Sese Seko"
+      ],
+      "fillIn": true,
+      "explanation": "He was removed within months and killed in January 1961.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-046",
+      "difficulty": "hard",
+      "prompt": "Who was the reformist leader of Czechoslovakia during the Prague Spring of 1968?",
+      "answer": "Alexander Dubček",
+      "aliases": [
+        "Dubcek"
+      ],
+      "distractors": [
+        "Gustáv Husák",
+        "Václav Havel",
+        "Antonín Novotný"
+      ],
+      "fillIn": true,
+      "explanation": "Warsaw Pact troops invaded that August to halt his reforms.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-047",
+      "difficulty": "hard",
+      "prompt": "Which country's dictatorship was ended by the Carnation Revolution of April 1974?",
+      "answer": "Portugal",
+      "aliases": [],
+      "distractors": [
+        "Spain",
+        "Greece",
+        "Hungary"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the flowers placed in soldiers' rifles.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-048",
+      "difficulty": "hard",
+      "prompt": "Which country's Sirimavo Bandaranaike became the world's first woman prime minister in 1960?",
+      "answer": "Ceylon",
+      "aliases": [
+        "Sri Lanka"
+      ],
+      "distractors": [
+        "Burma",
+        "Pakistan",
+        "Nepal"
+      ],
+      "fillIn": true,
+      "explanation": "The country changed its name in 1972, during her second period in office.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-h-049",
+      "difficulty": "hard",
+      "prompt": "Which elected president of Chile died during the military coup of 11 September 1973?",
+      "answer": "Salvador Allende",
+      "aliases": [
+        "Allende"
+      ],
+      "distractors": [
+        "Eduardo Frei",
+        "Patricio Aylwin",
+        "Jorge Alessandri"
+      ],
+      "fillIn": true,
+      "explanation": "Air force jets had bombed the presidential palace, La Moneda, that day.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-h-050",
+      "difficulty": "hard",
+      "prompt": "Which Hungarian prime minister was executed in 1958 for his role in the 1956 uprising?",
+      "answer": "Imre Nagy",
+      "aliases": [
+        "Nagy"
+      ],
+      "distractors": [
+        "János Kádár",
+        "Mátyás Rákosi",
+        "Ernő Gerő"
+      ],
+      "fillIn": true,
+      "explanation": "He was given a public reburial in Budapest in June 1989.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-x-001",
+      "difficulty": "expert",
+      "prompt": "Which official of King Djoser is traditionally credited as architect of the Step Pyramid at Saqqara?",
+      "answer": "Imhotep",
+      "aliases": [],
+      "distractors": [
+        "Hemiunu",
+        "Senenmut",
+        "Ineni"
+      ],
+      "fillIn": false,
+      "explanation": "Centuries later Egyptians worshipped him as a god of healing.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-002",
+      "difficulty": "expert",
+      "prompt": "Which Kushite king conquered Egypt in the 8th century BC and recorded it on a victory stele?",
+      "answer": "Piye",
+      "aliases": [
+        "Piankhi",
+        "Piankhy"
+      ],
+      "distractors": [
+        "Taharqa",
+        "Shabaka",
+        "Tantamani"
+      ],
+      "fillIn": true,
+      "explanation": "The stele was set up at Jebel Barkal, in present-day Sudan.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-003",
+      "difficulty": "expert",
+      "prompt": "Which cliff inscription of Darius I, in three languages, helped scholars decipher cuneiform?",
+      "answer": "Behistun Inscription",
+      "aliases": [
+        "Behistun",
+        "Bisotun",
+        "Bisitun"
+      ],
+      "distractors": [
+        "Naqsh-e Rostam",
+        "Ganjnameh",
+        "Taq-e Bostan"
+      ],
+      "fillIn": true,
+      "explanation": "Henry Rawlinson copied parts of it in the 1830s and 1840s.",
+      "tags": [
+        "ancient-world",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Greek envoy to Chandragupta Maurya's court wrote a book about India called \"Indica\"?",
+      "answer": "Megasthenes",
+      "aliases": [],
+      "distractors": [
+        "Onesicritus",
+        "Nearchus",
+        "Hecataeus"
+      ],
+      "fillIn": true,
+      "explanation": "The work is lost and known only through later authors who quoted it.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-005",
+      "difficulty": "expert",
+      "prompt": "Large numbers of Shang dynasty oracle bones were dug up near which modern Chinese city?",
+      "answer": "Anyang",
+      "aliases": [],
+      "distractors": [
+        "Xi'an",
+        "Luoyang",
+        "Zhengzhou"
+      ],
+      "fillIn": true,
+      "explanation": "The site, called Yinxu, was the last capital of the Shang.",
+      "tags": [
+        "ancient-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-006",
+      "difficulty": "expert",
+      "prompt": "Which Athenian reformer reorganised the citizens into ten tribes around 508 BC?",
+      "answer": "Cleisthenes",
+      "aliases": [
+        "Kleisthenes"
+      ],
+      "distractors": [
+        "Solon",
+        "Draco",
+        "Ephialtes"
+      ],
+      "fillIn": true,
+      "explanation": "He belonged to the powerful Alcmaeonid family.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-007",
+      "difficulty": "expert",
+      "prompt": "Near which town did the Parthians crush a Roman army under Crassus in 53 BC?",
+      "answer": "Carrhae",
+      "aliases": [
+        "Battle of Carrhae",
+        "Harran"
+      ],
+      "distractors": [
+        "Edessa",
+        "Ctesiphon",
+        "Nisibis"
+      ],
+      "fillIn": true,
+      "explanation": "The Parthian commander, Surena, relied on horse archers and armoured cavalry.",
+      "tags": [
+        "ancient-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Sasanian king captured the Roman emperor Valerian in 260?",
+      "answer": "Shapur I",
+      "aliases": [
+        "Shapur",
+        "Sapor I",
+        "Shapur the Great"
+      ],
+      "distractors": [
+        "Ardashir I",
+        "Khosrow I",
+        "Bahram V"
+      ],
+      "fillIn": false,
+      "explanation": "The victory is shown in rock reliefs, including one at Naqsh-e Rostam.",
+      "tags": [
+        "ancient-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-009",
+      "difficulty": "expert",
+      "prompt": "Which Han envoy's travels to Central Asia in the 2nd century BC opened the way for western trade?",
+      "answer": "Zhang Qian",
+      "aliases": [
+        "Chang Ch'ien"
+      ],
+      "distractors": [
+        "Ban Chao",
+        "Gan Ying",
+        "Sima Qian"
+      ],
+      "fillIn": false,
+      "explanation": "On his first mission he was captured by the Xiongnu, who held him for years.",
+      "tags": [
+        "ancient-world",
+        "exploration"
+      ]
+    },
+    {
+      "id": "wh-x-010",
+      "difficulty": "expert",
+      "prompt": "Which general of the Tang dynasty began a devastating rebellion in 755?",
+      "answer": "An Lushan",
+      "aliases": [],
+      "distractors": [
+        "Huang Chao",
+        "Guo Ziyi",
+        "Li Linfu"
+      ],
+      "fillIn": true,
+      "explanation": "He declared himself emperor of a new Yan dynasty and was murdered in 757 in a plot involving his son.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-011",
+      "difficulty": "expert",
+      "prompt": "Near which river did Abbasid forces defeat a Tang Chinese army in 751?",
+      "answer": "Talas",
+      "aliases": [
+        "Talas River",
+        "Battle of Talas"
+      ],
+      "distractors": [
+        "Oxus",
+        "Ili",
+        "Yarkand"
+      ],
+      "fillIn": false,
+      "explanation": "Gao Xianzhi led the Tang army, and Ziyad ibn Salih the Abbasid one.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-012",
+      "difficulty": "expert",
+      "prompt": "Which Buddhist trading empire, based around Palembang in Sumatra, flourished from the 7th century?",
+      "answer": "Srivijaya",
+      "aliases": [
+        "Sriwijaya"
+      ],
+      "distractors": [
+        "Majapahit",
+        "Mataram",
+        "Champa"
+      ],
+      "fillIn": true,
+      "explanation": "The Chinese monk Yijing stayed there on his way to India in 671.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-013",
+      "difficulty": "expert",
+      "prompt": "Which Korean kingdom unified much of the peninsula in the 7th century with help from Tang China?",
+      "answer": "Silla",
+      "aliases": [],
+      "distractors": [
+        "Goguryeo",
+        "Baekje",
+        "Goryeo"
+      ],
+      "fillIn": true,
+      "explanation": "Its capital was at present-day Gyeongju.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-014",
+      "difficulty": "expert",
+      "prompt": "Who became shogun in 1192 and ruled Japan from Kamakura?",
+      "answer": "Minamoto no Yoritomo",
+      "aliases": [
+        "Yoritomo",
+        "Minamoto Yoritomo"
+      ],
+      "distractors": [
+        "Ashikaga Takauji",
+        "Taira no Kiyomori",
+        "Hojo Tokimune"
+      ],
+      "fillIn": false,
+      "explanation": "His clan had defeated the rival Taira in the Genpei War.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Seljuk sultan defeated and captured the Byzantine emperor Romanos IV at Manzikert in 1071?",
+      "answer": "Alp Arslan",
+      "aliases": [],
+      "distractors": [
+        "Malik-Shah I",
+        "Tughril",
+        "Kilij Arslan"
+      ],
+      "fillIn": true,
+      "explanation": "He released the emperor after agreeing terms and a ransom.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-016",
+      "difficulty": "expert",
+      "prompt": "Which decree of 1356 fixed the number of electors who chose the king of the Romans?",
+      "answer": "Golden Bull",
+      "aliases": [
+        "Golden Bull of 1356"
+      ],
+      "distractors": [
+        "Concordat of Worms",
+        "Peace of Augsburg",
+        "Statute of Kalisz"
+      ],
+      "fillIn": true,
+      "explanation": "Issued by Emperor Charles IV, it named seven electors.",
+      "tags": [
+        "medieval-world",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-017",
+      "difficulty": "expert",
+      "prompt": "Which one-eyed general led the Hussites to victories in Bohemia in the early 1420s?",
+      "answer": "Jan Žižka",
+      "aliases": [
+        "Zizka",
+        "John Zizka"
+      ],
+      "distractors": [
+        "Jan Hus",
+        "Prokop the Great",
+        "George of Poděbrady"
+      ],
+      "fillIn": true,
+      "explanation": "He later lost his other eye but went on commanding, and used war wagons to great effect.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-018",
+      "difficulty": "expert",
+      "prompt": "Which union joined the crowns of Denmark, Norway and Sweden from 1397?",
+      "answer": "Kalmar Union",
+      "aliases": [
+        "Union of Kalmar",
+        "Kalmar"
+      ],
+      "distractors": [
+        "Union of Lublin",
+        "Union of Krewo",
+        "Pragmatic Sanction"
+      ],
+      "fillIn": true,
+      "explanation": "It was brought about by Queen Margaret I and broke up for good in 1523.",
+      "tags": [
+        "medieval-world",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-019",
+      "difficulty": "expert",
+      "prompt": "Chan Chan, a huge adobe city on Peru's coast, was the capital of which people?",
+      "answer": "Chimú",
+      "aliases": [
+        "Chimor",
+        "Chimu Empire",
+        "Kingdom of Chimor"
+      ],
+      "distractors": [
+        "Moche",
+        "Nazca",
+        "Wari"
+      ],
+      "fillIn": true,
+      "explanation": "They were conquered by the Inca around 1470.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Maya king of Palenque was buried in the Temple of the Inscriptions in 683?",
+      "answer": "Pakal",
+      "aliases": [
+        "K'inich Janaab Pakal",
+        "Pacal",
+        "Pakal the Great",
+        "Janaab Pakal",
+        "Kinich Janaab Pakal I"
+      ],
+      "distractors": [
+        "Yax K'uk' Mo'",
+        "Jasaw Chan K'awiil",
+        "Yuknoom the Great"
+      ],
+      "fillIn": false,
+      "explanation": "Archaeologist Alberto Ruz Lhuillier found his tomb in 1952.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-021",
+      "difficulty": "expert",
+      "prompt": "Which city completed the Aztec Triple Alliance with Tenochtitlan and Texcoco?",
+      "answer": "Tlacopan",
+      "aliases": [
+        "Tacuba"
+      ],
+      "distractors": [
+        "Tlaxcala",
+        "Cholula",
+        "Azcapotzalco"
+      ],
+      "fillIn": true,
+      "explanation": "The alliance was formed after the defeat of the Tepanecs in 1428.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-022",
+      "difficulty": "expert",
+      "prompt": "Which island city off present-day Tanzania grew rich on the medieval trade in gold and ivory?",
+      "answer": "Kilwa",
+      "aliases": [
+        "Kilwa Kisiwani"
+      ],
+      "distractors": [
+        "Lamu",
+        "Malindi",
+        "Sofala"
+      ],
+      "fillIn": true,
+      "explanation": "Ibn Battuta visited it in the 1330s.",
+      "tags": [
+        "medieval-world",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-023",
+      "difficulty": "expert",
+      "prompt": "Which dynasty founded Marrakesh in the 11th century and later ruled much of Muslim Spain?",
+      "answer": "Almoravids",
+      "aliases": [
+        "Almoravid",
+        "Almoravid dynasty"
+      ],
+      "distractors": [
+        "Almohads",
+        "Marinids",
+        "Fatimids"
+      ],
+      "fillIn": false,
+      "explanation": "Under Yusuf ibn Tashfin they defeated Castile at Sagrajas in 1086.",
+      "tags": [
+        "medieval-world",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-024",
+      "difficulty": "expert",
+      "prompt": "Which West African empire was defeated by a Moroccan army at the Battle of Tondibi in 1591?",
+      "answer": "Songhai",
+      "aliases": [
+        "Songhai Empire",
+        "Songhay"
+      ],
+      "distractors": [
+        "Kanem-Bornu",
+        "Oyo",
+        "Ashanti"
+      ],
+      "fillIn": true,
+      "explanation": "The Moroccans had firearms, and were led by Judar Pasha.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-025",
+      "difficulty": "expert",
+      "prompt": "Which king of Portugal was killed at the Battle of Alcácer Quibir in Morocco in 1578?",
+      "answer": "Sebastian",
+      "aliases": [
+        "Sebastian I",
+        "Sebastião",
+        "King Sebastian"
+      ],
+      "distractors": [
+        "John III",
+        "Manuel I",
+        "Afonso VI"
+      ],
+      "fillIn": false,
+      "explanation": "He left no children, and the succession crisis that followed brought Portugal under the Spanish king in 1580.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-026",
+      "difficulty": "expert",
+      "prompt": "To which artificial island in Nagasaki harbour were Dutch traders in Japan confined from 1641?",
+      "answer": "Dejima",
+      "aliases": [
+        "Deshima"
+      ],
+      "distractors": [
+        "Hirado",
+        "Tsushima",
+        "Tanegashima"
+      ],
+      "fillIn": true,
+      "explanation": "It had first been built to house Portuguese traders.",
+      "tags": [
+        "early-modern",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-027",
+      "difficulty": "expert",
+      "prompt": "Who drove the Dutch from their fort on Taiwan in 1662?",
+      "answer": "Koxinga",
+      "aliases": [
+        "Zheng Chenggong",
+        "Cheng Ch'eng-kung",
+        "Zheng Sen"
+      ],
+      "distractors": [
+        "Shi Lang",
+        "Wu Sangui",
+        "Li Zicheng"
+      ],
+      "fillIn": true,
+      "explanation": "A Ming loyalist, he was born in Japan to a Chinese father and a Japanese mother.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Persian ruler sacked Delhi in 1739 and carried off the Peacock Throne?",
+      "answer": "Nader Shah",
+      "aliases": [
+        "Nadir Shah",
+        "Nader",
+        "Tahmasp Qoli Khan"
+      ],
+      "distractors": [
+        "Ahmad Shah Durrani",
+        "Shah Abbas I",
+        "Karim Khan Zand"
+      ],
+      "fillIn": true,
+      "explanation": "He had defeated the Mughal army at Karnal that February.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-029",
+      "difficulty": "expert",
+      "prompt": "Which 1689 treaty was the first between Russia and Qing China?",
+      "answer": "Treaty of Nerchinsk",
+      "aliases": [
+        "Nerchinsk"
+      ],
+      "distractors": [
+        "Treaty of Kyakhta",
+        "Treaty of Aigun",
+        "Treaty of Peking"
+      ],
+      "fillIn": true,
+      "explanation": "Jesuits acted as translators, and the authoritative text was in Latin.",
+      "tags": [
+        "early-modern",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-030",
+      "difficulty": "expert",
+      "prompt": "In which 1699 treaty did the Ottomans give up most of Hungary to the Habsburgs?",
+      "answer": "Treaty of Karlowitz",
+      "aliases": [
+        "Karlowitz",
+        "Peace of Karlowitz"
+      ],
+      "distractors": [
+        "Treaty of Passarowitz",
+        "Treaty of Belgrade",
+        "Treaty of Edirne"
+      ],
+      "fillIn": true,
+      "explanation": "It followed the Ottoman defeat at the Battle of Zenta in 1697.",
+      "tags": [
+        "early-modern",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-031",
+      "difficulty": "expert",
+      "prompt": "Under what name did José Gabriel Condorcanqui lead a great Andean revolt from 1780?",
+      "answer": "Túpac Amaru II",
+      "aliases": [
+        "Tupac Amaru"
+      ],
+      "distractors": [
+        "Túpac Katari",
+        "Manco Inca",
+        "Atahualpa"
+      ],
+      "fillIn": false,
+      "explanation": "He took his name from the last Inca ruler of Vilcabamba, executed in 1572.",
+      "tags": [
+        "early-modern",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-x-032",
+      "difficulty": "expert",
+      "prompt": "Which settlement of escaped slaves in north-eastern Brazil had Zumbi as its last leader?",
+      "answer": "Palmares",
+      "aliases": [
+        "Quilombo dos Palmares"
+      ],
+      "distractors": [
+        "Canudos",
+        "Salvador",
+        "Olinda"
+      ],
+      "fillIn": true,
+      "explanation": "Portuguese colonial forces destroyed its main town in 1694.",
+      "tags": [
+        "early-modern",
+        "culture-and-inventions"
+      ]
+    },
+    {
+      "id": "wh-x-033",
+      "difficulty": "expert",
+      "prompt": "Which king had united all the Hawaiian Islands under his rule by 1810?",
+      "answer": "Kamehameha I",
+      "aliases": [
+        "Kamehameha",
+        "Kamehameha the Great"
+      ],
+      "distractors": [
+        "Kalākaua",
+        "Kalaniʻōpuʻu",
+        "Kaumualiʻi"
+      ],
+      "fillIn": false,
+      "explanation": "The ruler of Kauai agreed to accept him as overlord that year.",
+      "tags": [
+        "nineteenth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-034",
+      "difficulty": "expert",
+      "prompt": "Which Māori chief had the British flagstaff at Kororāreka cut down repeatedly in 1844 and 1845?",
+      "answer": "Hōne Heke",
+      "aliases": [
+        "Heke",
+        "Hone Heke Pokai"
+      ],
+      "distractors": [
+        "Hongi Hika",
+        "Te Rauparaha",
+        "Te Kooti"
+      ],
+      "fillIn": true,
+      "explanation": "He had been an early signatory of the Treaty of Waitangi.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-035",
+      "difficulty": "expert",
+      "prompt": "Which founder of the Wassoulou Empire fought the French in West Africa until his capture in 1898?",
+      "answer": "Samori Ture",
+      "aliases": [
+        "Samory Toure",
+        "Samori",
+        "Samory",
+        "Samori Toure"
+      ],
+      "distractors": [
+        "El Hadj Umar Tall",
+        "Lat Jor",
+        "Behanzin"
+      ],
+      "fillIn": true,
+      "explanation": "He was exiled to Gabon, where he died in 1900.",
+      "tags": [
+        "nineteenth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-036",
+      "difficulty": "expert",
+      "prompt": "Which queen mother of Ejisu led the Ashanti in the 1900 War of the Golden Stool?",
+      "answer": "Yaa Asantewaa",
+      "aliases": [
+        "Asantewaa",
+        "Yaa Asantewa"
+      ],
+      "distractors": [
+        "Ranavalona III",
+        "Muhumusa",
+        "Labotsibeni"
+      ],
+      "fillIn": true,
+      "explanation": "The British exiled her to the Seychelles, where she died.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-037",
+      "difficulty": "expert",
+      "prompt": "Which 1895 treaty ended the First Sino-Japanese War?",
+      "answer": "Treaty of Shimonoseki",
+      "aliases": [
+        "Shimonoseki"
+      ],
+      "distractors": [
+        "Treaty of Portsmouth",
+        "Treaty of Kanagawa",
+        "Treaty of Tientsin"
+      ],
+      "fillIn": true,
+      "explanation": "China recognised Korea's independence and ceded Taiwan to Japan.",
+      "tags": [
+        "nineteenth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-038",
+      "difficulty": "expert",
+      "prompt": "Which president of Paraguay was killed at Cerro Corá in 1870?",
+      "answer": "Francisco Solano López",
+      "aliases": [
+        "Solano Lopez",
+        "Lopez",
+        "Francisco Lopez"
+      ],
+      "distractors": [
+        "Carlos Antonio López",
+        "Bernardino Caballero",
+        "Venancio Flores"
+      ],
+      "fillIn": false,
+      "explanation": "He had succeeded his father as president in 1862.",
+      "tags": [
+        "nineteenth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-039",
+      "difficulty": "expert",
+      "prompt": "In which Italian town did Germany and Soviet Russia sign a treaty in April 1922?",
+      "answer": "Rapallo",
+      "aliases": [],
+      "distractors": [
+        "Locarno",
+        "Stresa",
+        "Genoa"
+      ],
+      "fillIn": true,
+      "explanation": "The two states renounced war claims on each other and restored diplomatic relations.",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Soviet general, later a famous marshal, led the 1939 victory over Japanese forces at Khalkhin Gol?",
+      "answer": "Georgy Zhukov",
+      "aliases": [
+        "Zhukov",
+        "Georgi Zhukov"
+      ],
+      "distractors": [
+        "Vasily Chuikov",
+        "Ivan Konev",
+        "Semyon Timoshenko"
+      ],
+      "fillIn": true,
+      "explanation": "The fighting took place on the border between Mongolia and Manchuria.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-041",
+      "difficulty": "expert",
+      "prompt": "What was the code name of the Soviet offensive that began in Belarus in June 1944?",
+      "answer": "Operation Bagration",
+      "aliases": [
+        "Bagration"
+      ],
+      "distractors": [
+        "Operation Uranus",
+        "Operation Citadel",
+        "Operation Mars"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after a general of the Napoleonic Wars and shattered Germany's Army Group Centre.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-042",
+      "difficulty": "expert",
+      "prompt": "Along which track across Papua's Owen Stanley Range did Australian and Japanese troops fight in 1942?",
+      "answer": "Kokoda Track",
+      "aliases": [
+        "Kokoda",
+        "Kokoda Trail"
+      ],
+      "distractors": [
+        "Bulldog Track",
+        "Black Cat Track",
+        "Burma Road"
+      ],
+      "fillIn": true,
+      "explanation": "The Japanese aimed to reach Port Moresby overland from the north coast.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-043",
+      "difficulty": "expert",
+      "prompt": "Which 1967 declaration by Julius Nyerere set out Tanzania's policy of socialism and self-reliance?",
+      "answer": "Arusha Declaration",
+      "aliases": [
+        "Arusha"
+      ],
+      "distractors": [
+        "Freedom Charter",
+        "Lusaka Manifesto",
+        "Khartoum Resolution"
+      ],
+      "fillIn": true,
+      "explanation": "Its programme is associated with the Swahili word \"ujamaa\".",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-044",
+      "difficulty": "expert",
+      "prompt": "Who led the breakaway state of Biafra during the Nigerian Civil War?",
+      "answer": "Odumegwu Ojukwu",
+      "aliases": [
+        "Ojukwu",
+        "Chukwuemeka Odumegwu Ojukwu",
+        "Emeka Ojukwu"
+      ],
+      "distractors": [
+        "Yakubu Gowon",
+        "Murtala Mohammed",
+        "Aguiyi Ironsi"
+      ],
+      "fillIn": true,
+      "explanation": "He went into exile in Ivory Coast in 1970 and returned to Nigeria in 1982.",
+      "tags": [
+        "twentieth-century",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-045",
+      "difficulty": "expert",
+      "prompt": "Which president changed the name of Upper Volta to Burkina Faso in 1984?",
+      "answer": "Thomas Sankara",
+      "aliases": [
+        "Sankara"
+      ],
+      "distractors": [
+        "Blaise Compaoré",
+        "Maurice Yaméogo",
+        "Sangoulé Lamizana"
+      ],
+      "fillIn": true,
+      "explanation": "He was killed in a coup in October 1987.",
+      "tags": [
+        "twentieth-century",
+        "rulers"
+      ]
+    },
+    {
+      "id": "wh-x-046",
+      "difficulty": "expert",
+      "prompt": "Which 1992 High Court of Australia case rejected the idea that the land had been \"terra nullius\"?",
+      "answer": "Mabo",
+      "aliases": [
+        "Mabo v Queensland",
+        "Mabo case",
+        "Mabo v Queensland No 2"
+      ],
+      "distractors": [
+        "Wik",
+        "Yorta Yorta",
+        "Milirrpum"
+      ],
+      "fillIn": true,
+      "explanation": "The case concerned the Murray Islands in the Torres Strait and recognised native title.",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    },
+    {
+      "id": "wh-x-047",
+      "difficulty": "expert",
+      "prompt": "Who led the independence movement of Guinea-Bissau and Cape Verde until he was murdered in 1973?",
+      "answer": "Amílcar Cabral",
+      "aliases": [
+        "Cabral"
+      ],
+      "distractors": [
+        "Agostinho Neto",
+        "Samora Machel",
+        "Eduardo Mondlane"
+      ],
+      "fillIn": true,
+      "explanation": "An agronomist by training, he was killed in Conakry months before independence was declared.",
+      "tags": [
+        "twentieth-century",
+        "revolutions"
+      ]
+    },
+    {
+      "id": "wh-x-048",
+      "difficulty": "expert",
+      "prompt": "Which November 1620 battle near Prague crushed the revolt of the Bohemian nobles?",
+      "answer": "Battle of White Mountain",
+      "aliases": [
+        "White Mountain",
+        "Bila Hora"
+      ],
+      "distractors": [
+        "Battle of Lützen",
+        "Battle of Breitenfeld",
+        "Battle of Nördlingen"
+      ],
+      "fillIn": true,
+      "explanation": "Frederick V, nicknamed the \"Winter King\", lost the Bohemian throne and fled into exile.",
+      "tags": [
+        "early-modern",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-049",
+      "difficulty": "expert",
+      "prompt": "At which 1212 battle did Christian kings of Spain defeat the Almohad caliph?",
+      "answer": "Las Navas de Tolosa",
+      "aliases": [
+        "Navas de Tolosa",
+        "Battle of Las Navas de Tolosa"
+      ],
+      "distractors": [
+        "Alarcos",
+        "Covadonga",
+        "Zallaqa"
+      ],
+      "fillIn": true,
+      "explanation": "The kings of Castile, Aragon and Navarre fought together.",
+      "tags": [
+        "medieval-world",
+        "wars-and-battles"
+      ]
+    },
+    {
+      "id": "wh-x-050",
+      "difficulty": "expert",
+      "prompt": "Which plan did Emiliano Zapata proclaim in November 1911, demanding land reform in Mexico?",
+      "answer": "Plan of Ayala",
+      "aliases": [
+        "Plan de Ayala",
+        "Ayala"
+      ],
+      "distractors": [
+        "Plan of Guadalupe",
+        "Plan of Iguala",
+        "Plan of Tuxtepec"
+      ],
+      "fillIn": false,
+      "explanation": "It denounced President Francisco Madero for betraying the aims of the revolution.",
+      "tags": [
+        "twentieth-century",
+        "treaties-and-laws"
+      ]
+    }
+  ]
+}

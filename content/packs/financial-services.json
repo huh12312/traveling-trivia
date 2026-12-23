@@ -1,0 +1,4018 @@
+{
+  "id": "financial-services",
+  "name": "Financial Services",
+  "category": "business",
+  "description": "Banks, markets, insurance, money and the booms, busts and people behind them.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fin-e-001",
+      "difficulty": "easy",
+      "prompt": "What do the letters ATM stand for on a cash machine?",
+      "answer": "Automated teller machine",
+      "aliases": [
+        "Automatic teller machine",
+        "Automated telling machine"
+      ],
+      "distractors": [
+        "Account transfer machine",
+        "Automated transaction monitor",
+        "Authorized token machine"
+      ],
+      "fillIn": true,
+      "explanation": "The machines let customers withdraw cash without going to the counter.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-002",
+      "difficulty": "easy",
+      "prompt": "Which short secret code do you key in to use a debit card at a cash machine?",
+      "answer": "PIN",
+      "aliases": [
+        "Personal identification number",
+        "PIN number",
+        "PIN code"
+      ],
+      "distractors": [
+        "Routing number",
+        "Expiration date",
+        "Account number"
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for personal identification number, so \"PIN number\" says number twice.",
+      "tags": [
+        "payments",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the regular summary of an account's deposits and withdrawals sent by a bank called?",
+      "answer": "Bank statement",
+      "aliases": [
+        "Statement",
+        "Account statement"
+      ],
+      "distractors": [
+        "Tax return",
+        "Promissory note",
+        "Credit report"
+      ],
+      "fillIn": true,
+      "explanation": "Checking it regularly is a good way to spot mistakes or fraud.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-004",
+      "difficulty": "easy",
+      "prompt": "What is a long-term loan used to buy a home, with the home itself as security, called?",
+      "answer": "Mortgage",
+      "aliases": [
+        "Home loan",
+        "Mortgage loan",
+        "Home mortgage"
+      ],
+      "distractors": [
+        "Overdraft",
+        "Payday loan",
+        "Student loan"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from Old French words meaning \"dead pledge.\"",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-005",
+      "difficulty": "easy",
+      "prompt": "Which type of payment card takes money directly from your checking account?",
+      "answer": "Debit card",
+      "aliases": [
+        "Debit",
+        "Check card"
+      ],
+      "distractors": [
+        "Charge card",
+        "Library card",
+        "Credit card"
+      ],
+      "fillIn": true,
+      "explanation": "Nothing is borrowed, because the money is already yours.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-e-006",
+      "difficulty": "easy",
+      "prompt": "Which animal is the symbol of a stock market whose prices are rising?",
+      "answer": "Bull",
+      "aliases": [
+        "Bull market"
+      ],
+      "distractors": [
+        "Bear",
+        "Eagle",
+        "Horse"
+      ],
+      "fillIn": true,
+      "explanation": "One popular explanation is that the animal attacks by thrusting its horns upward.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-e-007",
+      "difficulty": "easy",
+      "prompt": "In the name of the US savings account called an IRA, what does the R stand for?",
+      "answer": "Retirement",
+      "aliases": [],
+      "distractors": [
+        "Revenue",
+        "Reserve",
+        "Return"
+      ],
+      "fillIn": true,
+      "explanation": "The usual full name is individual retirement account, though the IRS also uses \"arrangement.\"",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-008",
+      "difficulty": "easy",
+      "prompt": "Whose portrait is on the front of the US $1 bill?",
+      "answer": "George Washington",
+      "aliases": [
+        "Washington"
+      ],
+      "distractors": [
+        "John Adams",
+        "James Monroe",
+        "James Madison"
+      ],
+      "fillIn": true,
+      "explanation": "The portrait is based on an unfinished painting by Gilbert Stuart.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-e-009",
+      "difficulty": "easy",
+      "prompt": "Whose portrait is on the front of the US $5 bill?",
+      "answer": "Abraham Lincoln",
+      "aliases": [
+        "Lincoln",
+        "Abe Lincoln"
+      ],
+      "distractors": [
+        "Theodore Roosevelt",
+        "John Adams",
+        "James Garfield"
+      ],
+      "fillIn": true,
+      "explanation": "The back of the note shows his memorial on the National Mall.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-e-010",
+      "difficulty": "easy",
+      "prompt": "Whose portrait is on the front of the US $100 bill?",
+      "answer": "Benjamin Franklin",
+      "aliases": [
+        "Franklin",
+        "Ben Franklin"
+      ],
+      "distractors": [
+        "Samuel Adams",
+        "John Hancock",
+        "Patrick Henry"
+      ],
+      "fillIn": true,
+      "explanation": "He was a printer by trade, and he printed paper money for several colonies.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-e-011",
+      "difficulty": "easy",
+      "prompt": "The yen is the currency of which country?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "South Korea",
+        "Thailand",
+        "Vietnam"
+      ],
+      "fillIn": true,
+      "explanation": "It was adopted in 1871, during the Meiji era.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-e-012",
+      "difficulty": "easy",
+      "prompt": "Which currency replaced the French franc, the German mark and the Italian lira?",
+      "answer": "Euro",
+      "aliases": [
+        "Euros"
+      ],
+      "distractors": [
+        "Pound sterling",
+        "Swedish krona",
+        "Swiss franc"
+      ],
+      "fillIn": true,
+      "explanation": "Notes and coins entered circulation at the start of 2002.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the currency of the United Kingdom?",
+      "answer": "Pound sterling",
+      "aliases": [
+        "Pound",
+        "Pounds",
+        "Sterling",
+        "British pound",
+        "GBP"
+      ],
+      "distractors": [
+        "Euro",
+        "Shilling",
+        "Guinea"
+      ],
+      "fillIn": true,
+      "explanation": "It was divided into 20 shillings until the country went decimal in 1971.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the name for the money a bank pays you on your savings, or charges you on a loan?",
+      "answer": "Interest",
+      "aliases": [
+        "Interest payment",
+        "Interest payments"
+      ],
+      "distractors": [
+        "Principal",
+        "Equity",
+        "Tariff"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually quoted as a percentage of the amount per year.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-015",
+      "difficulty": "easy",
+      "prompt": "What is the regular payment that keeps an insurance policy in force called?",
+      "answer": "Premium",
+      "aliases": [
+        "Insurance premium",
+        "Premiums"
+      ],
+      "distractors": [
+        "Claim",
+        "Copay",
+        "Benefit"
+      ],
+      "fillIn": true,
+      "explanation": "It may be charged monthly, twice a year or once a year.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-e-016",
+      "difficulty": "easy",
+      "prompt": "What is the amount you must pay on a loss yourself before your insurance starts to pay?",
+      "answer": "Deductible",
+      "aliases": [
+        "Excess"
+      ],
+      "distractors": [
+        "Annuity",
+        "Rider",
+        "Dividend"
+      ],
+      "fillIn": true,
+      "explanation": "British insurers call it the excess.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-e-017",
+      "difficulty": "easy",
+      "prompt": "What do you file with your insurer to ask it to pay for a loss?",
+      "answer": "A claim",
+      "aliases": [
+        "Insurance claim"
+      ],
+      "distractors": [
+        "A premium",
+        "A quote",
+        "A rider"
+      ],
+      "fillIn": true,
+      "explanation": "An adjuster may be sent to work out how much the damage is worth.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-e-018",
+      "difficulty": "easy",
+      "prompt": "Which kind of insurance pays out when the insured person dies?",
+      "answer": "Life insurance",
+      "aliases": [
+        "Life",
+        "Life assurance"
+      ],
+      "distractors": [
+        "Liability insurance",
+        "Disability insurance",
+        "Title insurance"
+      ],
+      "fillIn": true,
+      "explanation": "In Britain it is often called life assurance.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-e-019",
+      "difficulty": "easy",
+      "prompt": "What is a payment of company profits to its shareholders called?",
+      "answer": "Dividend",
+      "aliases": [
+        "Dividends"
+      ],
+      "distractors": [
+        "Royalty",
+        "Commission",
+        "Rebate"
+      ],
+      "fillIn": true,
+      "explanation": "In the US these payments are commonly made every quarter.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-020",
+      "difficulty": "easy",
+      "prompt": "What word describes earning interest on both your savings and the interest already added?",
+      "answer": "Compounding",
+      "aliases": [
+        "Compound interest",
+        "Compound"
+      ],
+      "distractors": [
+        "Depreciation",
+        "Withholding",
+        "Refinancing"
+      ],
+      "fillIn": true,
+      "explanation": "The effect grows with time, because each round of growth builds on the last.",
+      "tags": [
+        "banking",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-021",
+      "difficulty": "easy",
+      "prompt": "What is a written plan for how you will use your income called?",
+      "answer": "Budget",
+      "aliases": [
+        "Spending plan",
+        "Household budget"
+      ],
+      "distractors": [
+        "Receipt",
+        "Invoice",
+        "Ledger"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from an old French word for a small leather bag.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-022",
+      "difficulty": "easy",
+      "prompt": "What is a general rise in prices across an economy called?",
+      "answer": "Inflation",
+      "aliases": [],
+      "distractors": [
+        "Recession",
+        "Stagnation",
+        "Depreciation"
+      ],
+      "fillIn": false,
+      "explanation": "As prices go up, each unit of money buys a little less.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-e-023",
+      "difficulty": "easy",
+      "prompt": "What is it called when a payment takes your bank account below zero?",
+      "answer": "Overdraft",
+      "aliases": [
+        "Overdrawn",
+        "Overdrawing"
+      ],
+      "distractors": [
+        "Deposit",
+        "Refund",
+        "Direct debit"
+      ],
+      "fillIn": true,
+      "explanation": "The bank covers the shortfall and may charge a fee for it.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-024",
+      "difficulty": "easy",
+      "prompt": "What is a written order telling a bank to pay someone from your account?",
+      "answer": "A check",
+      "aliases": [
+        "Cheque",
+        "Bank check",
+        "Personal check"
+      ],
+      "distractors": [
+        "A receipt",
+        "A passbook",
+        "A coupon"
+      ],
+      "fillIn": true,
+      "explanation": "The British spell the word \"cheque.\"",
+      "tags": [
+        "payments",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-025",
+      "difficulty": "easy",
+      "prompt": "What is the job title of the person who serves customers at a bank counter?",
+      "answer": "Teller",
+      "aliases": [
+        "Bank teller",
+        "Cashier",
+        "Bank clerk"
+      ],
+      "distractors": [
+        "Broker",
+        "Auditor",
+        "Actuary"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from an old sense of \"tell\" that meant to count.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-026",
+      "difficulty": "easy",
+      "prompt": "Which US agency was set up in 1933 to protect bank customers' deposits?",
+      "answer": "Federal Deposit Insurance Corporation",
+      "aliases": [
+        "FDIC"
+      ],
+      "distractors": [
+        "Federal Trade Commission",
+        "Small Business Administration",
+        "Internal Revenue Service"
+      ],
+      "fillIn": false,
+      "explanation": "Thousands of banks had failed in the years before it was created.",
+      "tags": [
+        "institutions",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-027",
+      "difficulty": "easy",
+      "prompt": "What do the letters IOU on a note of debt mean?",
+      "answer": "I owe you",
+      "aliases": [],
+      "distractors": [
+        "I owe unpaid",
+        "Interest on usage",
+        "In order of use"
+      ],
+      "fillIn": false,
+      "explanation": "The letters are a phonetic shorthand and are used informally to admit a debt.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-028",
+      "difficulty": "easy",
+      "prompt": "Which cryptocurrency was launched in 2009 by someone using the name Satoshi Nakamoto?",
+      "answer": "Bitcoin",
+      "aliases": [
+        "BTC"
+      ],
+      "distractors": [
+        "Ethereum",
+        "Dogecoin",
+        "Solana"
+      ],
+      "fillIn": true,
+      "explanation": "The first block in its chain of transactions was created on January 3, 2009.",
+      "tags": [
+        "payments",
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-e-029",
+      "difficulty": "easy",
+      "prompt": "Which online payment company did eBay buy in 2002?",
+      "answer": "PayPal",
+      "aliases": [
+        "Pay Pal"
+      ],
+      "distractors": [
+        "Stripe",
+        "Venmo",
+        "Square"
+      ],
+      "fillIn": true,
+      "explanation": "It became a separate company again in 2015.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-e-030",
+      "difficulty": "easy",
+      "prompt": "Which US government body makes the nation's coins?",
+      "answer": "US Mint",
+      "aliases": [
+        "Mint",
+        "United States Mint",
+        "U.S. Mint"
+      ],
+      "distractors": [
+        "Federal Reserve",
+        "Secret Service",
+        "Smithsonian Institution"
+      ],
+      "fillIn": true,
+      "explanation": "Congress created it in 1792, and its first home was in Philadelphia.",
+      "tags": [
+        "institutions",
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-e-031",
+      "difficulty": "easy",
+      "prompt": "On a loan offer, what do the letters APR stand for?",
+      "answer": "Annual percentage rate",
+      "aliases": [],
+      "distractors": [
+        "Average payment ratio",
+        "Annual principal repayment",
+        "Adjusted prime rate"
+      ],
+      "fillIn": true,
+      "explanation": "On a mortgage it can take in certain fees as well as interest.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-032",
+      "difficulty": "easy",
+      "prompt": "Which type of fraud pays earlier investors with money from newer ones?",
+      "answer": "Ponzi scheme",
+      "aliases": [
+        "Ponzi"
+      ],
+      "distractors": [
+        "Money laundering",
+        "Insider trading",
+        "Identity theft"
+      ],
+      "fillIn": false,
+      "explanation": "It takes its name from a swindler who ran one in Boston in 1920.",
+      "tags": [
+        "scandals"
+      ]
+    },
+    {
+      "id": "fin-e-033",
+      "difficulty": "easy",
+      "prompt": "What is the crime of making illegally earned money look legitimate called?",
+      "answer": "Money laundering",
+      "aliases": [
+        "Laundering",
+        "Laundering money"
+      ],
+      "distractors": [
+        "Embezzlement",
+        "Forgery",
+        "Tax evasion"
+      ],
+      "fillIn": true,
+      "explanation": "Banks must watch for it and report suspicious activity.",
+      "tags": [
+        "scandals",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-034",
+      "difficulty": "easy",
+      "prompt": "Which retirement plan offered by for-profit US employers is named after a section of the tax code?",
+      "answer": "401(k)",
+      "aliases": [
+        "401k",
+        "401(k) plan",
+        "401k plan"
+      ],
+      "distractors": [
+        "Pension",
+        "Social Security",
+        "Medicare"
+      ],
+      "fillIn": true,
+      "explanation": "The section was added by the Revenue Act of 1978.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-035",
+      "difficulty": "easy",
+      "prompt": "The advice \"don't put all your eggs in one basket\" describes which investing idea?",
+      "answer": "Diversification",
+      "aliases": [
+        "Diversify",
+        "Diversifying"
+      ],
+      "distractors": [
+        "Speculation",
+        "Leverage",
+        "Market timing"
+      ],
+      "fillIn": true,
+      "explanation": "If one holding does badly, others may make up for it.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-036",
+      "difficulty": "easy",
+      "prompt": "What is property pledged to a lender in case a loan is not repaid called?",
+      "answer": "Collateral",
+      "aliases": [
+        "Security"
+      ],
+      "distractors": [
+        "Principal",
+        "Premium",
+        "Dividend"
+      ],
+      "fillIn": true,
+      "explanation": "With a typical car loan, the car itself does this job.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-037",
+      "difficulty": "easy",
+      "prompt": "What is sounded to start and end each day's trading at the New York Stock Exchange?",
+      "answer": "A bell",
+      "aliases": [
+        "Opening bell",
+        "Closing bell"
+      ],
+      "distractors": [
+        "A horn",
+        "A whistle",
+        "A siren"
+      ],
+      "fillIn": true,
+      "explanation": "Before 1903 the exchange used a gong instead.",
+      "tags": [
+        "markets",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-e-038",
+      "difficulty": "easy",
+      "prompt": "Fort Knox in Kentucky is famous for storing large US government reserves of which metal?",
+      "answer": "Gold",
+      "aliases": [
+        "Gold bars",
+        "Gold bullion"
+      ],
+      "distractors": [
+        "Silver",
+        "Platinum",
+        "Copper"
+      ],
+      "fillIn": true,
+      "explanation": "The bullion depository there received its first shipments in 1937.",
+      "tags": [
+        "currency",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-e-039",
+      "difficulty": "easy",
+      "prompt": "Which US coin is worth five cents?",
+      "answer": "Nickel",
+      "aliases": [],
+      "distractors": [
+        "Dime",
+        "Penny",
+        "Quarter"
+      ],
+      "fillIn": true,
+      "explanation": "Despite its name, it is mostly copper.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-e-040",
+      "difficulty": "easy",
+      "prompt": "What is the legal process for people or companies that cannot pay their debts?",
+      "answer": "Bankruptcy",
+      "aliases": [
+        "Filing for bankruptcy",
+        "Insolvency"
+      ],
+      "distractors": [
+        "Probate",
+        "Arbitration",
+        "Escrow"
+      ],
+      "fillIn": true,
+      "explanation": "In the US, special federal courts handle these cases.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-041",
+      "difficulty": "easy",
+      "prompt": "Which card network introduced its \"Priceless\" advertising campaign in 1997?",
+      "answer": "Mastercard",
+      "aliases": [
+        "Master Card"
+      ],
+      "distractors": [
+        "Visa",
+        "Discover",
+        "American Express"
+      ],
+      "fillIn": true,
+      "explanation": "The first commercial followed a father and son at a baseball game.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-e-042",
+      "difficulty": "easy",
+      "prompt": "Which animal gives its shape to the classic child's coin bank?",
+      "answer": "Pig",
+      "aliases": [
+        "Piggy",
+        "Piggy bank"
+      ],
+      "distractors": [
+        "Rabbit",
+        "Elephant",
+        "Tortoise"
+      ],
+      "fillIn": true,
+      "explanation": "Pig-shaped money boxes were made in Java centuries ago.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-043",
+      "difficulty": "easy",
+      "prompt": "What do you call the person named to receive the money from a life insurance policy?",
+      "answer": "Beneficiary",
+      "aliases": [
+        "Beneficiaries"
+      ],
+      "distractors": [
+        "Adjuster",
+        "Trustee",
+        "Guarantor"
+      ],
+      "fillIn": true,
+      "explanation": "A policyholder can name more than one and split the money between them.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-e-044",
+      "difficulty": "easy",
+      "prompt": "What is the part of a home's price that the buyer pays up front called?",
+      "answer": "Down payment",
+      "aliases": [
+        "Deposit",
+        "Downpayment"
+      ],
+      "distractors": [
+        "Closing cost",
+        "Property tax",
+        "Prepayment"
+      ],
+      "fillIn": true,
+      "explanation": "The rest of the price is usually borrowed.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-045",
+      "difficulty": "easy",
+      "prompt": "What three-digit rating tells lenders how reliably someone has repaid debts?",
+      "answer": "Credit score",
+      "aliases": [
+        "Credit rating"
+      ],
+      "distractors": [
+        "Tax bracket",
+        "Routing number",
+        "Net worth"
+      ],
+      "fillIn": true,
+      "explanation": "Payment history and the amounts owed are two of the main ingredients.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-e-046",
+      "difficulty": "easy",
+      "prompt": "Which company launched a contactless mobile wallet in the United States in October 2014?",
+      "answer": "Apple",
+      "aliases": [
+        "Apple Inc",
+        "Apple Pay"
+      ],
+      "distractors": [
+        "Samsung",
+        "Motorola",
+        "Nokia"
+      ],
+      "fillIn": true,
+      "explanation": "Apple Pay let iPhone 6 owners pay in shops by holding the phone near a contactless reader.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the heavily protected strongroom of a bank called?",
+      "answer": "Vault",
+      "aliases": [
+        "Bank vault"
+      ],
+      "distractors": [
+        "Lobby",
+        "Trading pit",
+        "Mint"
+      ],
+      "fillIn": true,
+      "explanation": "Many also contain safe deposit boxes rented by customers.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-e-048",
+      "difficulty": "easy",
+      "prompt": "What is a regular income that an employer's plan pays to a retired worker called?",
+      "answer": "Pension",
+      "aliases": [],
+      "distractors": [
+        "Severance",
+        "Bonus",
+        "Stipend"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from the Latin for payment.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-049",
+      "difficulty": "easy",
+      "prompt": "Which investor earned the nickname \"the Oracle of Omaha\"?",
+      "answer": "Warren Buffett",
+      "aliases": [
+        "Buffett",
+        "Warren Buffet"
+      ],
+      "distractors": [
+        "George Soros",
+        "Carl Icahn",
+        "Peter Lynch"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in the Nebraska city in 1930 and made his home there.",
+      "tags": [
+        "people",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-e-050",
+      "difficulty": "easy",
+      "prompt": "What is the currency of Mexico?",
+      "answer": "Peso",
+      "aliases": [
+        "Mexican peso",
+        "Pesos",
+        "MXN"
+      ],
+      "distractors": [
+        "Real",
+        "Quetzal",
+        "Lempira"
+      ],
+      "fillIn": true,
+      "explanation": "The Spanish word also means \"weight.\"",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the short code of letters that identifies a company's shares on a stock exchange called?",
+      "answer": "Ticker symbol",
+      "aliases": [
+        "Ticker",
+        "Stock symbol",
+        "Stock ticker",
+        "Trading symbol"
+      ],
+      "distractors": [
+        "Routing number",
+        "Call sign",
+        "Bar code"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the ticker tape machines that once printed share prices.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-002",
+      "difficulty": "medium",
+      "prompt": "What do the letters ETF stand for in the name of a popular type of investment?",
+      "answer": "Exchange-traded fund",
+      "aliases": [
+        "Exchange traded funds"
+      ],
+      "distractors": [
+        "Equity trust fund",
+        "Electronic transfer fund",
+        "Emerging trade finance"
+      ],
+      "fillIn": true,
+      "explanation": "Its shares can be bought and sold all day long, like those of a company.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-m-003",
+      "difficulty": "medium",
+      "prompt": "What is the practice of selling borrowed shares in the hope that the price falls?",
+      "answer": "Short selling",
+      "aliases": [
+        "Shorting",
+        "Short sale",
+        "Going short",
+        "Selling short"
+      ],
+      "distractors": [
+        "Day trading",
+        "Front running",
+        "Averaging down"
+      ],
+      "fillIn": true,
+      "explanation": "The trader has to buy the shares back later, and loses money if the price has risen.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-004",
+      "difficulty": "medium",
+      "prompt": "Which company's credit score, first offered in 1989, became a standard for US lenders?",
+      "answer": "FICO",
+      "aliases": [
+        "Fair Isaac",
+        "Fair Isaac Corporation",
+        "Fair, Isaac and Company"
+      ],
+      "distractors": [
+        "Moody's",
+        "Experian",
+        "TransUnion"
+      ],
+      "fillIn": true,
+      "explanation": "Its founders were an engineer and a mathematician.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-m-005",
+      "difficulty": "medium",
+      "prompt": "Which US credit bureau revealed a huge data breach in September 2017?",
+      "answer": "Equifax",
+      "aliases": [],
+      "distractors": [
+        "Experian",
+        "TransUnion",
+        "Dun & Bradstreet"
+      ],
+      "fillIn": true,
+      "explanation": "The Atlanta company's breach exposed the details of more than 140 million people.",
+      "tags": [
+        "scandals",
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-m-006",
+      "difficulty": "medium",
+      "prompt": "Which federal agency was created in 1934 to police US stock markets?",
+      "answer": "Securities and Exchange Commission",
+      "aliases": [
+        "SEC",
+        "Securities & Exchange Commission"
+      ],
+      "distractors": [
+        "Federal Trade Commission",
+        "Secret Service",
+        "Internal Revenue Service"
+      ],
+      "fillIn": true,
+      "explanation": "It was one of the reforms that followed the 1929 crash.",
+      "tags": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-m-007",
+      "difficulty": "medium",
+      "prompt": "What name was given to October 19, 1987, when the Dow fell by over 22 percent?",
+      "answer": "Black Monday",
+      "aliases": [],
+      "distractors": [
+        "Black Tuesday",
+        "Black Wednesday",
+        "Black Thursday"
+      ],
+      "fillIn": false,
+      "explanation": "Markets around the world plunged at about the same time.",
+      "tags": [
+        "markets",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-008",
+      "difficulty": "medium",
+      "prompt": "Which US investment bank filed for bankruptcy on September 15, 2008?",
+      "answer": "Lehman Brothers",
+      "aliases": [
+        "Lehman",
+        "Lehman Bros"
+      ],
+      "distractors": [
+        "Goldman Sachs",
+        "Merrill Lynch",
+        "Morgan Stanley"
+      ],
+      "fillIn": true,
+      "explanation": "The firm traced its roots to a store in 1840s Montgomery, Alabama.",
+      "tags": [
+        "scandals",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-009",
+      "difficulty": "medium",
+      "prompt": "Which financier pleaded guilty in 2009 to a multibillion-dollar investment fraud?",
+      "answer": "Bernie Madoff",
+      "aliases": [
+        "Madoff",
+        "Bernard Madoff",
+        "Bernard L. Madoff"
+      ],
+      "distractors": [
+        "Michael Milken",
+        "Ivan Boesky",
+        "Jordan Belfort"
+      ],
+      "fillIn": true,
+      "explanation": "He was sentenced to 150 years in prison.",
+      "tags": [
+        "scandals",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-010",
+      "difficulty": "medium",
+      "prompt": "Which Wall Street investment bank was sold to JPMorgan Chase in March 2008 in a rescue backed by the Federal Reserve?",
+      "answer": "Bear Stearns",
+      "aliases": [
+        "Bear Sterns",
+        "Bear Stearns Companies"
+      ],
+      "distractors": [
+        "Merrill Lynch",
+        "Morgan Stanley",
+        "Goldman Sachs"
+      ],
+      "fillIn": true,
+      "explanation": "The first offer was two dollars a share, later raised to ten.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-011",
+      "difficulty": "medium",
+      "prompt": "Whose portrait is on the front of the US $10 bill?",
+      "answer": "Alexander Hamilton",
+      "aliases": [
+        "Hamilton"
+      ],
+      "distractors": [
+        "Andrew Jackson",
+        "John Jay",
+        "James Madison"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first US secretary of the Treasury and was never president.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-012",
+      "difficulty": "medium",
+      "prompt": "Whose portrait is on the front of the US $50 bill?",
+      "answer": "Ulysses S. Grant",
+      "aliases": [
+        "Grant",
+        "Ulysses Grant"
+      ],
+      "distractors": [
+        "William McKinley",
+        "Woodrow Wilson",
+        "Robert E. Lee"
+      ],
+      "fillIn": true,
+      "explanation": "The US Capitol is shown on the back.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-013",
+      "difficulty": "medium",
+      "prompt": "Whose portrait is on the front of the US $2 bill?",
+      "answer": "Thomas Jefferson",
+      "aliases": [
+        "Jefferson"
+      ],
+      "distractors": [
+        "James Monroe",
+        "John Quincy Adams",
+        "Grover Cleveland"
+      ],
+      "fillIn": true,
+      "explanation": "The back shows the Declaration of Independence being presented to Congress.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-014",
+      "difficulty": "medium",
+      "prompt": "Apart from cotton, which plant fiber is used in the paper for US banknotes?",
+      "answer": "Linen",
+      "aliases": [
+        "Flax"
+      ],
+      "distractors": [
+        "Hemp",
+        "Bamboo",
+        "Jute"
+      ],
+      "fillIn": true,
+      "explanation": "The blend is one quarter linen and three quarters cotton.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the currency of Switzerland?",
+      "answer": "Swiss franc",
+      "aliases": [
+        "Franc",
+        "Francs",
+        "Swiss francs",
+        "CHF"
+      ],
+      "distractors": [
+        "Krone",
+        "Euro",
+        "Florin"
+      ],
+      "fillIn": true,
+      "explanation": "Its three-letter code, CHF, comes from the Latin name for the country.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the currency of India?",
+      "answer": "Rupee",
+      "aliases": [
+        "Indian rupee",
+        "Rupees"
+      ],
+      "distractors": [
+        "Taka",
+        "Dinar",
+        "Baht"
+      ],
+      "fillIn": true,
+      "explanation": "A new symbol combining Devanagari and Roman letters was adopted in 2010.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-m-017",
+      "difficulty": "medium",
+      "prompt": "Which US stock index, first published in 1896, was expanded to 30 companies in 1928?",
+      "answer": "Dow Jones Industrial Average",
+      "aliases": [
+        "Dow",
+        "Dow Jones",
+        "DJIA",
+        "Dow Jones Industrial"
+      ],
+      "distractors": [
+        "Russell 2000",
+        "Nasdaq Composite",
+        "Wilshire 5000"
+      ],
+      "fillIn": true,
+      "explanation": "Its first list was made up of 12 industrial firms, including General Electric.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-018",
+      "difficulty": "medium",
+      "prompt": "In the name of the S&P 500 index, what is the P short for?",
+      "answer": "Poor's",
+      "aliases": [
+        "Poor",
+        "Poors"
+      ],
+      "distractors": [
+        "Price's",
+        "Pierce's",
+        "Parker's"
+      ],
+      "fillIn": true,
+      "explanation": "Henry Varnum Poor published guides to US railroads in the 1800s.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-019",
+      "difficulty": "medium",
+      "prompt": "Which electronic US stock market opened in February 1971?",
+      "answer": "Nasdaq",
+      "aliases": [
+        "Nasdaq Stock Market"
+      ],
+      "distractors": [
+        "Chicago Board of Trade",
+        "American Stock Exchange",
+        "Pacific Exchange"
+      ],
+      "fillIn": true,
+      "explanation": "Its name began as an acronym that included the words \"automated quotations.\"",
+      "tags": [
+        "markets",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the nickname for a high-risk bond rated below investment grade?",
+      "answer": "Junk bond",
+      "aliases": [
+        "Junk",
+        "Junk bonds",
+        "High-yield bond"
+      ],
+      "distractors": [
+        "Penny bond",
+        "Baby bond",
+        "War bond"
+      ],
+      "fillIn": true,
+      "explanation": "Sellers prefer the politer name \"high-yield.\"",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-m-021",
+      "difficulty": "medium",
+      "prompt": "What type of fund simply aims to match a market benchmark instead of beating it?",
+      "answer": "Index fund",
+      "aliases": [
+        "Index tracker",
+        "Tracker fund",
+        "Index funds",
+        "Passive fund"
+      ],
+      "distractors": [
+        "Hedge fund",
+        "Venture fund",
+        "Sinking fund"
+      ],
+      "fillIn": true,
+      "explanation": "The approach is known as passive investing.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-m-022",
+      "difficulty": "medium",
+      "prompt": "What is it called when a neutral third party holds money until a deal's terms are met?",
+      "answer": "Escrow",
+      "aliases": [
+        "In escrow",
+        "Escrow account"
+      ],
+      "distractors": [
+        "Probate",
+        "Equity",
+        "Lien"
+      ],
+      "fillIn": true,
+      "explanation": "Home buyers often meet the word when they put down earnest money.",
+      "tags": [
+        "banking",
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-m-023",
+      "difficulty": "medium",
+      "prompt": "What is a lender's legal process of taking a home after missed loan payments called?",
+      "answer": "Foreclosure",
+      "aliases": [
+        "Foreclosing"
+      ],
+      "distractors": [
+        "Eminent domain",
+        "Refinancing",
+        "Appraisal"
+      ],
+      "fillIn": true,
+      "explanation": "In some US states it goes through the courts, and in others it does not.",
+      "tags": [
+        "credit"
+      ]
+    },
+    {
+      "id": "fin-m-024",
+      "difficulty": "medium",
+      "prompt": "At which New Hampshire resort was the postwar money system planned in July 1944?",
+      "answer": "Bretton Woods",
+      "aliases": [
+        "Mount Washington Hotel"
+      ],
+      "distractors": [
+        "Dumbarton Oaks",
+        "Camp David",
+        "Yalta"
+      ],
+      "fillIn": true,
+      "explanation": "The conference led to the International Monetary Fund and the World Bank.",
+      "tags": [
+        "history",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-m-025",
+      "difficulty": "medium",
+      "prompt": "Which Scottish thinker wrote The Wealth of Nations, published in 1776?",
+      "answer": "Adam Smith",
+      "aliases": [
+        "Smith"
+      ],
+      "distractors": [
+        "David Hume",
+        "David Ricardo",
+        "Thomas Malthus"
+      ],
+      "fillIn": true,
+      "explanation": "His famous \"invisible hand\" appears only once in the book.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-026",
+      "difficulty": "medium",
+      "prompt": "Which British economist wrote The General Theory of Employment, Interest and Money in 1936?",
+      "answer": "John Maynard Keynes",
+      "aliases": [
+        "Keynes",
+        "Maynard Keynes",
+        "J. M. Keynes"
+      ],
+      "distractors": [
+        "Alfred Marshall",
+        "Milton Friedman",
+        "Friedrich Hayek"
+      ],
+      "fillIn": true,
+      "explanation": "His name became an adjective for policies that use government spending to fight slumps.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-027",
+      "difficulty": "medium",
+      "prompt": "Which charge card for restaurants was launched in New York in 1950?",
+      "answer": "Diners Club",
+      "aliases": [
+        "Diners",
+        "Diner's Club",
+        "Diners Club card",
+        "Diners Club International"
+      ],
+      "distractors": [
+        "American Express",
+        "Discover",
+        "Carte Blanche"
+      ],
+      "fillIn": true,
+      "explanation": "The first cards were made of cardboard.",
+      "tags": [
+        "payments",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-028",
+      "difficulty": "medium",
+      "prompt": "What new name did the BankAmericard network take in 1976?",
+      "answer": "Visa",
+      "aliases": [
+        "Visa card",
+        "Visa Inc"
+      ],
+      "distractors": [
+        "Mastercard",
+        "Discover",
+        "Cirrus"
+      ],
+      "fillIn": true,
+      "explanation": "The name was picked partly because it sounds similar in many languages.",
+      "tags": [
+        "payments",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-029",
+      "difficulty": "medium",
+      "prompt": "What do the letters CD stand for when a bank sells you one as a savings product?",
+      "answer": "Certificate of deposit",
+      "aliases": [
+        "Certificates of deposit"
+      ],
+      "distractors": [
+        "Cash dividend",
+        "Compound deposit",
+        "Credit document"
+      ],
+      "fillIn": true,
+      "explanation": "The saver agrees to leave the money in place for a fixed period.",
+      "tags": [
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-m-030",
+      "difficulty": "medium",
+      "prompt": "Which bank, founded in 1852, uses a red and gold stagecoach as its emblem?",
+      "answer": "Wells Fargo",
+      "aliases": [
+        "Wells Fargo & Company",
+        "Wells Fargo Bank"
+      ],
+      "distractors": [
+        "Citibank",
+        "Chase",
+        "PNC Bank"
+      ],
+      "fillIn": true,
+      "explanation": "Its two founders had also helped to start American Express.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-031",
+      "difficulty": "medium",
+      "prompt": "Which London insurance market grew out of a 17th-century coffee house?",
+      "answer": "Lloyd's of London",
+      "aliases": [
+        "Lloyd's",
+        "Lloyds",
+        "Lloyd's of London market",
+        "Lloyds of London"
+      ],
+      "distractors": [
+        "Prudential",
+        "Aviva",
+        "Royal Exchange"
+      ],
+      "fillIn": true,
+      "explanation": "Ship captains and merchants met there to share news of voyages.",
+      "tags": [
+        "insurance",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-032",
+      "difficulty": "medium",
+      "prompt": "What is the job of a person who uses mathematics to calculate insurance risks?",
+      "answer": "Actuary",
+      "aliases": [
+        "Actuarial scientist"
+      ],
+      "distractors": [
+        "Adjuster",
+        "Auditor",
+        "Notary"
+      ],
+      "fillIn": true,
+      "explanation": "Mortality tables are among the classic tools of the trade.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-m-033",
+      "difficulty": "medium",
+      "prompt": "Which type of life insurance covers a person only for a set number of years?",
+      "answer": "Term",
+      "aliases": [
+        "Term life",
+        "Term life insurance",
+        "Term insurance"
+      ],
+      "distractors": [
+        "Whole",
+        "Universal",
+        "Variable"
+      ],
+      "fillIn": true,
+      "explanation": "If the holder outlives the policy, it normally pays nothing.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-m-034",
+      "difficulty": "medium",
+      "prompt": "Which flower's bulbs were at the center of a Dutch price craze that burst in 1637?",
+      "answer": "Tulip",
+      "aliases": [
+        "Tulips"
+      ],
+      "distractors": [
+        "Hyacinth",
+        "Daffodil",
+        "Lily"
+      ],
+      "fillIn": true,
+      "explanation": "Much of the trade was in contracts for bulbs that were in the ground.",
+      "tags": [
+        "history",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-035",
+      "difficulty": "medium",
+      "prompt": "Which US president stopped foreign governments from swapping dollars for gold in 1971?",
+      "answer": "Richard Nixon",
+      "aliases": [
+        "Nixon"
+      ],
+      "distractors": [
+        "Gerald Ford",
+        "Lyndon B. Johnson",
+        "Jimmy Carter"
+      ],
+      "fillIn": true,
+      "explanation": "He announced it in a televised speech on a Sunday evening in August.",
+      "tags": [
+        "history",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-m-036",
+      "difficulty": "medium",
+      "prompt": "Which casino game gave the investing world the term \"blue chip\" for a solid company?",
+      "answer": "Poker",
+      "aliases": [],
+      "distractors": [
+        "Roulette",
+        "Craps",
+        "Baccarat"
+      ],
+      "fillIn": true,
+      "explanation": "Blue was traditionally the color of the most valuable chips.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-037",
+      "difficulty": "medium",
+      "prompt": "Which cryptocurrency exchange led by Sam Bankman-Fried collapsed in November 2022?",
+      "answer": "FTX",
+      "aliases": [
+        "FTX Trading"
+      ],
+      "distractors": [
+        "Coinbase",
+        "Binance",
+        "Kraken"
+      ],
+      "fillIn": true,
+      "explanation": "He was convicted of fraud by a New York jury a year later.",
+      "tags": [
+        "scandals"
+      ]
+    },
+    {
+      "id": "fin-m-038",
+      "difficulty": "medium",
+      "prompt": "How many digits are in the routing number printed on a US check?",
+      "answer": "Nine",
+      "aliases": [
+        "9 digits"
+      ],
+      "distractors": [
+        "Seven",
+        "Twelve",
+        "Sixteen"
+      ],
+      "fillIn": true,
+      "explanation": "The last one is worked out from the others and helps to catch mistakes.",
+      "tags": [
+        "banking",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-m-039",
+      "difficulty": "medium",
+      "prompt": "Which California bank, popular with tech startups, failed in March 2023 after a run?",
+      "answer": "Silicon Valley Bank",
+      "aliases": [
+        "SVB"
+      ],
+      "distractors": [
+        "First Republic Bank",
+        "IndyMac",
+        "Washington Mutual"
+      ],
+      "fillIn": false,
+      "explanation": "Customers tried to withdraw 42 billion dollars in a single day.",
+      "tags": [
+        "banking",
+        "scandals"
+      ]
+    },
+    {
+      "id": "fin-m-040",
+      "difficulty": "medium",
+      "prompt": "Which giant insurer received a US government bailout in September 2008?",
+      "answer": "AIG",
+      "aliases": [
+        "American International Group"
+      ],
+      "distractors": [
+        "Allstate",
+        "MetLife",
+        "Aetna"
+      ],
+      "fillIn": true,
+      "explanation": "It had sold huge amounts of protection on mortgage-linked debt.",
+      "tags": [
+        "insurance",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-041",
+      "difficulty": "medium",
+      "prompt": "What is it called when someone trades shares using important non-public information?",
+      "answer": "Insider trading",
+      "aliases": [
+        "Insider dealing"
+      ],
+      "distractors": [
+        "Arbitrage",
+        "Program trading",
+        "Wash trading"
+      ],
+      "fillIn": false,
+      "explanation": "Passing on a tip can be illegal as well as acting on one.",
+      "tags": [
+        "scandals",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-042",
+      "difficulty": "medium",
+      "prompt": "What do you call the profit made by selling an asset for more than it cost?",
+      "answer": "Capital gain",
+      "aliases": [
+        "Capital gains",
+        "Capital profit"
+      ],
+      "distractors": [
+        "Earned income",
+        "Book value",
+        "Cash flow"
+      ],
+      "fillIn": true,
+      "explanation": "US tax rules treat gains differently if the asset was held for over a year.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-m-043",
+      "difficulty": "medium",
+      "prompt": "Which video game retailer's shares soared in January 2021 as Reddit users piled in?",
+      "answer": "GameStop",
+      "aliases": [
+        "Game Stop"
+      ],
+      "distractors": [
+        "Blockbuster",
+        "Best Buy",
+        "RadioShack"
+      ],
+      "fillIn": true,
+      "explanation": "Hedge funds that had bet on a fall in the price suffered heavy losses.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-044",
+      "difficulty": "medium",
+      "prompt": "Which insurance product turns a sum of money into a stream of regular payments?",
+      "answer": "Annuity",
+      "aliases": [
+        "Annuities"
+      ],
+      "distractors": [
+        "Endowment",
+        "Umbrella policy",
+        "Surety bond"
+      ],
+      "fillIn": true,
+      "explanation": "Some versions promise an income for as long as the buyer lives.",
+      "tags": [
+        "insurance",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-m-045",
+      "difficulty": "medium",
+      "prompt": "Which US city filed for Chapter 9 bankruptcy in July 2013?",
+      "answer": "Detroit",
+      "aliases": [],
+      "distractors": [
+        "Cleveland",
+        "Baltimore",
+        "Milwaukee"
+      ],
+      "fillIn": true,
+      "explanation": "The city's bankruptcy case formally ended in December 2014.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "fin-m-046",
+      "difficulty": "medium",
+      "prompt": "What is a not-for-profit financial cooperative owned by its account holders called?",
+      "answer": "Credit union",
+      "aliases": [
+        "Credit unions"
+      ],
+      "distractors": [
+        "Investment bank",
+        "Finance company",
+        "Savings and loan"
+      ],
+      "fillIn": true,
+      "explanation": "Account holders are called members, and each one normally has a single vote.",
+      "tags": [
+        "banking",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-m-047",
+      "difficulty": "medium",
+      "prompt": "How many regional Federal Reserve Banks are there in the United States?",
+      "answer": "Twelve",
+      "aliases": [
+        "12 banks"
+      ],
+      "distractors": [
+        "Seven",
+        "Fifty",
+        "Three"
+      ],
+      "fillIn": true,
+      "explanation": "Each one is identified by a letter as well as a number.",
+      "tags": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-m-048",
+      "difficulty": "medium",
+      "prompt": "What is the market for buying and selling shares after they are first issued called?",
+      "answer": "Secondary market",
+      "aliases": [
+        "Secondary",
+        "Aftermarket"
+      ],
+      "distractors": [
+        "Primary market",
+        "Money market",
+        "Futures market"
+      ],
+      "fillIn": true,
+      "explanation": "The company itself gets no money from these trades.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-m-049",
+      "difficulty": "medium",
+      "prompt": "Which country became the first to make bitcoin legal tender, in September 2021?",
+      "answer": "El Salvador",
+      "aliases": [
+        "Salvador"
+      ],
+      "distractors": [
+        "Honduras",
+        "Panama",
+        "Venezuela"
+      ],
+      "fillIn": true,
+      "explanation": "It had already been using the US dollar as its official currency since 2001.",
+      "tags": [
+        "currency",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-m-050",
+      "difficulty": "medium",
+      "prompt": "Which kind of bond is issued by US cities, states and counties to pay for public projects?",
+      "answer": "Municipal bond",
+      "aliases": [
+        "Municipal",
+        "Muni",
+        "Muni bond",
+        "Munis",
+        "Municipal bonds"
+      ],
+      "distractors": [
+        "Corporate bond",
+        "Savings bond",
+        "Brady bond"
+      ],
+      "fillIn": true,
+      "explanation": "The interest on them is often free of federal income tax.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-h-001",
+      "difficulty": "hard",
+      "prompt": "Who was the first chairman of the Securities and Exchange Commission?",
+      "answer": "Joseph P. Kennedy",
+      "aliases": [
+        "Joseph Kennedy",
+        "Joe Kennedy",
+        "Joseph Kennedy Sr.",
+        "Joseph P. Kennedy Sr.",
+        "Kennedy"
+      ],
+      "distractors": [
+        "William O. Douglas",
+        "Ferdinand Pecora",
+        "James Landis"
+      ],
+      "fillIn": true,
+      "explanation": "His son John became US president in 1961.",
+      "tags": [
+        "people",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-h-002",
+      "difficulty": "hard",
+      "prompt": "Which 1933 US law separated commercial banking from investment banking?",
+      "answer": "Glass-Steagall Act",
+      "aliases": [
+        "Glass-Steagall",
+        "Banking Act of 1933",
+        "Banking Act"
+      ],
+      "distractors": [
+        "Sherman Act",
+        "McFadden Act",
+        "Smoot-Hawley Act"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after a senator from Virginia and a congressman from Alabama.",
+      "tags": [
+        "history",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-h-003",
+      "difficulty": "hard",
+      "prompt": "Which British merchant bank collapsed in 1995 after losses by a trader in Singapore?",
+      "answer": "Barings",
+      "aliases": [
+        "Barings Bank",
+        "Baring Brothers"
+      ],
+      "distractors": [
+        "Kleinwort Benson",
+        "Hambros",
+        "Schroders"
+      ],
+      "fillIn": true,
+      "explanation": "The trader, Nick Leeson, had hidden his losses in an account numbered 88888.",
+      "tags": [
+        "scandals",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-h-004",
+      "difficulty": "hard",
+      "prompt": "Which hedge fund, with two Nobel laureates among its partners, was rescued in 1998?",
+      "answer": "Long-Term Capital Management",
+      "aliases": [
+        "LTCM"
+      ],
+      "distractors": [
+        "Tiger Management",
+        "Amaranth Advisors",
+        "Quantum Fund"
+      ],
+      "fillIn": true,
+      "explanation": "A group of 14 banks put in about 3.6 billion dollars to prevent a sudden collapse.",
+      "tags": [
+        "history",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-h-005",
+      "difficulty": "hard",
+      "prompt": "Which index, based on S&P 500 option prices, is often called the market's \"fear gauge\"?",
+      "answer": "VIX",
+      "aliases": [
+        "Volatility Index",
+        "Cboe Volatility Index"
+      ],
+      "distractors": [
+        "TED spread",
+        "Russell 2000",
+        "Baltic Dry Index"
+      ],
+      "fillIn": false,
+      "explanation": "It reflects how much movement traders expect over the next 30 days.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-006",
+      "difficulty": "hard",
+      "prompt": "What adjective describes a yield curve when short-term rates are higher than long-term ones?",
+      "answer": "Inverted",
+      "aliases": [
+        "Inverse"
+      ],
+      "distractors": [
+        "Flat",
+        "Humped",
+        "Steep"
+      ],
+      "fillIn": true,
+      "explanation": "Many economists watch for this shape because it has come before several US recessions.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-007",
+      "difficulty": "hard",
+      "prompt": "What is one hundredth of a percentage point called in finance?",
+      "answer": "Basis point",
+      "aliases": [
+        "Basis points"
+      ],
+      "distractors": [
+        "Tick",
+        "Handle",
+        "Point"
+      ],
+      "fillIn": true,
+      "explanation": "Traders shorten the term to \"bp\" and often pronounce it \"bip.\"",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-008",
+      "difficulty": "hard",
+      "prompt": "What did the A in the 2008 US rescue program known as TARP stand for?",
+      "answer": "Asset",
+      "aliases": [],
+      "distractors": [
+        "Assistance",
+        "American",
+        "Agency"
+      ],
+      "fillIn": false,
+      "explanation": "The full name was the Troubled Asset Relief Program.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-009",
+      "difficulty": "hard",
+      "prompt": "Which Federal Reserve chair fought double-digit US inflation from 1979?",
+      "answer": "Paul Volcker",
+      "aliases": [
+        "Volcker",
+        "Paul Volker"
+      ],
+      "distractors": [
+        "Arthur Burns",
+        "Alan Greenspan",
+        "William Miller"
+      ],
+      "fillIn": true,
+      "explanation": "He also gave his name to a rule limiting banks' trading with their own money.",
+      "tags": [
+        "people",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-010",
+      "difficulty": "hard",
+      "prompt": "Which Federal Reserve chair asked about \"irrational exuberance\" in a December 1996 speech?",
+      "answer": "Alan Greenspan",
+      "aliases": [
+        "Greenspan"
+      ],
+      "distractors": [
+        "Ben Bernanke",
+        "Janet Yellen",
+        "Arthur Burns"
+      ],
+      "fillIn": true,
+      "explanation": "Stock markets around the world dipped after the remark.",
+      "tags": [
+        "people",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-011",
+      "difficulty": "hard",
+      "prompt": "Which former Federal Reserve chair shared the 2022 Nobel prize in economics?",
+      "answer": "Ben Bernanke",
+      "aliases": [
+        "Bernanke"
+      ],
+      "distractors": [
+        "Janet Yellen",
+        "Alan Greenspan",
+        "Paul Volcker"
+      ],
+      "fillIn": true,
+      "explanation": "He was honored with Douglas Diamond and Philip Dybvig for research on banks and crises.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "fin-h-012",
+      "difficulty": "hard",
+      "prompt": "Which central bank was founded in 1694 to lend money to King William III's government?",
+      "answer": "Bank of England",
+      "aliases": [],
+      "distractors": [
+        "Bank of Scotland",
+        "Banque de France",
+        "Bank of Ireland"
+      ],
+      "fillIn": true,
+      "explanation": "It is nicknamed the Old Lady of Threadneedle Street.",
+      "tags": [
+        "institutions",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-013",
+      "difficulty": "hard",
+      "prompt": "Which country's central bank traces its founding to 1668?",
+      "answer": "Sweden",
+      "aliases": [],
+      "distractors": [
+        "Netherlands",
+        "Portugal",
+        "Denmark"
+      ],
+      "fillIn": true,
+      "explanation": "The bank also funds the prize in economics given in memory of Alfred Nobel.",
+      "tags": [
+        "institutions",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-014",
+      "difficulty": "hard",
+      "prompt": "In which Italian city does the bank Monte dei Paschi trace its founding to 1472?",
+      "answer": "Siena",
+      "aliases": [],
+      "distractors": [
+        "Genoa",
+        "Venice",
+        "Milan"
+      ],
+      "fillIn": false,
+      "explanation": "It has often been described as the world's oldest bank.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-015",
+      "difficulty": "hard",
+      "prompt": "Which family's bank, founded in Florence in 1397, kept branches across Europe?",
+      "answer": "Medici",
+      "aliases": [
+        "Medici family",
+        "De' Medici"
+      ],
+      "distractors": [
+        "Fugger",
+        "Rothschild",
+        "Borgia"
+      ],
+      "fillIn": true,
+      "explanation": "Papal business was a major source of its profits.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-016",
+      "difficulty": "hard",
+      "prompt": "Whose shares were traded at the Amsterdam exchange founded in the early 1600s?",
+      "answer": "Dutch East India Company",
+      "aliases": [
+        "VOC",
+        "Vereenigde Oostindische Compagnie",
+        "United East India Company"
+      ],
+      "distractors": [
+        "Hudson's Bay Company",
+        "Royal African Company",
+        "Muscovy Company"
+      ],
+      "fillIn": true,
+      "explanation": "The company was chartered in 1602 and offered shares to the public that year.",
+      "tags": [
+        "markets",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-017",
+      "difficulty": "hard",
+      "prompt": "New York stockbrokers signed a founding agreement in 1792 named after what kind of tree?",
+      "answer": "Buttonwood",
+      "aliases": [
+        "Sycamore",
+        "Buttonwood tree",
+        "American sycamore"
+      ],
+      "distractors": [
+        "Chestnut",
+        "White oak",
+        "Elm"
+      ],
+      "fillIn": true,
+      "explanation": "By tradition the 24 brokers met under one on Wall Street.",
+      "tags": [
+        "markets",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-018",
+      "difficulty": "hard",
+      "prompt": "Which banker organized the private rescue of banks during the Panic of 1907?",
+      "answer": "J. P. Morgan",
+      "aliases": [
+        "John Pierpont Morgan",
+        "Morgan",
+        "JP Morgan",
+        "J. Pierpont Morgan"
+      ],
+      "distractors": [
+        "Andrew Mellon",
+        "Jay Cooke",
+        "John D. Rockefeller"
+      ],
+      "fillIn": true,
+      "explanation": "He kept bankers in his private library overnight until they agreed to a deal.",
+      "tags": [
+        "people",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-019",
+      "difficulty": "hard",
+      "prompt": "Which US president signed the Federal Reserve Act in December 1913?",
+      "answer": "Woodrow Wilson",
+      "aliases": [
+        "Wilson"
+      ],
+      "distractors": [
+        "William Howard Taft",
+        "Theodore Roosevelt",
+        "Warren G. Harding"
+      ],
+      "fillIn": true,
+      "explanation": "He signed it two days before Christmas.",
+      "tags": [
+        "history",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-h-020",
+      "difficulty": "hard",
+      "prompt": "Off the coast of which state is Jekyll Island, where a central bank was planned in 1910?",
+      "answer": "Georgia",
+      "aliases": [],
+      "distractors": [
+        "South Carolina",
+        "Florida",
+        "Virginia"
+      ],
+      "fillIn": true,
+      "explanation": "A senator and a group of bankers traveled there under cover of a duck-hunting trip.",
+      "tags": [
+        "history",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-h-021",
+      "difficulty": "hard",
+      "prompt": "Which US state is home to two of the regional Federal Reserve Banks?",
+      "answer": "Missouri",
+      "aliases": [],
+      "distractors": [
+        "Pennsylvania",
+        "Ohio",
+        "California"
+      ],
+      "fillIn": true,
+      "explanation": "One is in St. Louis and the other is in Kansas City.",
+      "tags": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-h-022",
+      "difficulty": "hard",
+      "prompt": "In May 2024, most US stock trades moved to settling how many business days after the trade?",
+      "answer": "One",
+      "aliases": [
+        "1 day",
+        "One day"
+      ],
+      "distractors": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "fillIn": false,
+      "explanation": "The change cut the previous settlement time in half.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-023",
+      "difficulty": "hard",
+      "prompt": "The Black-Scholes formula, published in 1973, is used to put a price on what?",
+      "answer": "Options",
+      "aliases": [
+        "Stock options",
+        "Option",
+        "Option contracts",
+        "European options"
+      ],
+      "distractors": [
+        "Mortgages",
+        "Currencies",
+        "Insurance policies"
+      ],
+      "fillIn": true,
+      "explanation": "Robert Merton shared the 1997 Nobel prize with Myron Scholes for this field of work.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-024",
+      "difficulty": "hard",
+      "prompt": "Which economist's 1952 paper \"Portfolio Selection\" founded modern portfolio theory?",
+      "answer": "Harry Markowitz",
+      "aliases": [
+        "Markowitz"
+      ],
+      "distractors": [
+        "Eugene Fama",
+        "Paul Samuelson",
+        "William Sharpe"
+      ],
+      "fillIn": true,
+      "explanation": "He shared the 1990 Nobel prize in economics.",
+      "tags": [
+        "people",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-h-025",
+      "difficulty": "hard",
+      "prompt": "Which Greek letter names the measure of how a stock moves relative to the whole market?",
+      "answer": "Beta",
+      "aliases": [],
+      "distractors": [
+        "Gamma",
+        "Sigma",
+        "Lambda"
+      ],
+      "fillIn": false,
+      "explanation": "A value of one means the stock tends to move in step with the market.",
+      "tags": [
+        "investing",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-026",
+      "difficulty": "hard",
+      "prompt": "Which measure, given in years, shows how sensitive a bond's price is to interest rates?",
+      "answer": "Duration",
+      "aliases": [
+        "Modified duration",
+        "Macaulay duration"
+      ],
+      "distractors": [
+        "Maturity",
+        "Coupon",
+        "Seniority"
+      ],
+      "fillIn": true,
+      "explanation": "Frederick Macaulay introduced the idea in 1938.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-h-027",
+      "difficulty": "hard",
+      "prompt": "What kind of bond pays no regular interest and is sold at a discount to its face value?",
+      "answer": "Zero-coupon bond",
+      "aliases": [
+        "Zero coupon",
+        "Zeros",
+        "Discount bond"
+      ],
+      "distractors": [
+        "Floating-rate bond",
+        "Callable bond",
+        "Perpetual bond"
+      ],
+      "fillIn": true,
+      "explanation": "The buyer's return comes from the full face value being paid at the end.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-h-028",
+      "difficulty": "hard",
+      "prompt": "What nickname is given to a sterling bond issued in the UK by a foreign borrower?",
+      "answer": "Bulldog bond",
+      "aliases": [
+        "Bulldog"
+      ],
+      "distractors": [
+        "Yankee bond",
+        "Samurai bond",
+        "Kangaroo bond"
+      ],
+      "fillIn": false,
+      "explanation": "Other countries' markets have similar nicknames for bonds sold by foreign borrowers.",
+      "tags": [
+        "investing",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-029",
+      "difficulty": "hard",
+      "prompt": "Which London interest rate benchmark was at the center of a 2012 rigging scandal?",
+      "answer": "LIBOR",
+      "aliases": [
+        "London Interbank Offered Rate"
+      ],
+      "distractors": [
+        "SONIA",
+        "SOFR",
+        "EURIBOR"
+      ],
+      "fillIn": false,
+      "explanation": "Banks were fined for submitting false figures to make trading profits.",
+      "tags": [
+        "scandals",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-h-030",
+      "difficulty": "hard",
+      "prompt": "What is insurance bought by insurance companies to cover their own risks called?",
+      "answer": "Reinsurance",
+      "aliases": [
+        "Re-insurance"
+      ],
+      "distractors": [
+        "Title insurance",
+        "Self-insurance",
+        "Group insurance"
+      ],
+      "fillIn": true,
+      "explanation": "Great city fires in the 1800s spurred the growth of specialist firms.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-h-031",
+      "difficulty": "hard",
+      "prompt": "What term describes people taking more risk because they are insured against the cost?",
+      "answer": "Moral hazard",
+      "aliases": [],
+      "distractors": [
+        "Adverse selection",
+        "Loss aversion",
+        "Systemic risk"
+      ],
+      "fillIn": false,
+      "explanation": "Deductibles are one way for insurers to reduce the problem.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-h-032",
+      "difficulty": "hard",
+      "prompt": "What is it called when high-risk people are the most likely to buy insurance?",
+      "answer": "Adverse selection",
+      "aliases": [
+        "Anti-selection",
+        "Antiselection"
+      ],
+      "distractors": [
+        "Moral hazard",
+        "Risk pooling",
+        "Subrogation"
+      ],
+      "fillIn": false,
+      "explanation": "The problem arises when buyers know more about their risk than the insurer does.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-h-033",
+      "difficulty": "hard",
+      "prompt": "Which financier's failed Lincoln Savings became a symbol of a late-1980s banking crisis?",
+      "answer": "Charles Keating",
+      "aliases": [
+        "Keating",
+        "Charles H. Keating Jr.",
+        "Charles Keating Jr."
+      ],
+      "distractors": [
+        "Ivan Boesky",
+        "Michael Milken",
+        "Marc Rich"
+      ],
+      "fillIn": true,
+      "explanation": "Five US senators were investigated over their dealings with regulators on his behalf.",
+      "tags": [
+        "scandals",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-h-034",
+      "difficulty": "hard",
+      "prompt": "Which Seattle-based savings bank was seized by regulators in September 2008 and sold the same day to JPMorgan Chase?",
+      "answer": "Washington Mutual",
+      "aliases": [
+        "WaMu",
+        "Washington Mutual Bank"
+      ],
+      "distractors": [
+        "IndyMac",
+        "Wachovia",
+        "Countrywide"
+      ],
+      "fillIn": true,
+      "explanation": "It was the largest bank failure the United States had seen up to that time.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-035",
+      "difficulty": "hard",
+      "prompt": "Which French bank announced huge losses in January 2008 from unauthorized trades by Jérôme Kerviel?",
+      "answer": "Société Générale",
+      "aliases": [
+        "Societe Generale",
+        "SocGen",
+        "Soc Gen"
+      ],
+      "distractors": [
+        "BNP Paribas",
+        "Crédit Agricole",
+        "Crédit Lyonnais"
+      ],
+      "fillIn": true,
+      "explanation": "Kerviel was a junior trader who had built up enormous hidden positions in stock index futures.",
+      "tags": [
+        "scandals",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-h-036",
+      "difficulty": "hard",
+      "prompt": "At which investment bank did Michael Milken build his bond business in the 1980s?",
+      "answer": "Drexel Burnham Lambert",
+      "aliases": [
+        "Drexel",
+        "Drexel Burnham"
+      ],
+      "distractors": [
+        "Salomon Brothers",
+        "Kidder Peabody",
+        "First Boston"
+      ],
+      "fillIn": true,
+      "explanation": "The firm filed for bankruptcy in February 1990.",
+      "tags": [
+        "scandals",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-037",
+      "difficulty": "hard",
+      "prompt": "Which country's 1MDB state fund was the subject of a huge embezzlement scandal?",
+      "answer": "Malaysia",
+      "aliases": [],
+      "distractors": [
+        "Indonesia",
+        "Thailand",
+        "Singapore"
+      ],
+      "fillIn": true,
+      "explanation": "A former prime minister was convicted in 2020 in a case linked to the fund.",
+      "tags": [
+        "scandals"
+      ]
+    },
+    {
+      "id": "fin-h-038",
+      "difficulty": "hard",
+      "prompt": "Which German payments company collapsed in June 2020 after 1.9 billion euros proved missing?",
+      "answer": "Wirecard",
+      "aliases": [],
+      "distractors": [
+        "Adyen",
+        "Klarna",
+        "Commerzbank"
+      ],
+      "fillIn": true,
+      "explanation": "It had been a member of the DAX stock index since 2018.",
+      "tags": [
+        "scandals",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-h-039",
+      "difficulty": "hard",
+      "prompt": "Shares in which British company soared and then crashed in a famous bubble in 1720?",
+      "answer": "South Sea Company",
+      "aliases": [
+        "South Sea",
+        "South Seas Company"
+      ],
+      "distractors": [
+        "Hudson's Bay Company",
+        "Royal African Company",
+        "Levant Company"
+      ],
+      "fillIn": true,
+      "explanation": "Its plan was to take over much of the British government's debt.",
+      "tags": [
+        "history",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-040",
+      "difficulty": "hard",
+      "prompt": "Which investor's fund famously profited when Britain left the ERM in September 1992?",
+      "answer": "George Soros",
+      "aliases": [
+        "Soros"
+      ],
+      "distractors": [
+        "John Paulson",
+        "Julian Robertson",
+        "Paul Tudor Jones"
+      ],
+      "fillIn": true,
+      "explanation": "The day became known in Britain as Black Wednesday.",
+      "tags": [
+        "people",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-041",
+      "difficulty": "hard",
+      "prompt": "What is the brief, violent US stock market plunge of May 6, 2010, called?",
+      "answer": "Flash Crash",
+      "aliases": [
+        "2010 Flash Crash"
+      ],
+      "distractors": [
+        "Taper Tantrum",
+        "Black Friday",
+        "Quant Quake"
+      ],
+      "fillIn": false,
+      "explanation": "The Dow lost nearly 1,000 points and won most of them back within the hour.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-h-042",
+      "difficulty": "hard",
+      "prompt": "Which country launched the first M-Pesa mobile money service in 2007?",
+      "answer": "Kenya",
+      "aliases": [],
+      "distractors": [
+        "Ghana",
+        "Nigeria",
+        "Uganda"
+      ],
+      "fillIn": true,
+      "explanation": "The name joins an M for mobile with the Swahili word for money.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-h-043",
+      "difficulty": "hard",
+      "prompt": "In which European city is the Bank for International Settlements based?",
+      "answer": "Basel",
+      "aliases": [
+        "Basle"
+      ],
+      "distractors": [
+        "Geneva",
+        "Frankfurt",
+        "Luxembourg"
+      ],
+      "fillIn": true,
+      "explanation": "Its host committee's bank capital rules carry the city's name.",
+      "tags": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-h-044",
+      "difficulty": "hard",
+      "prompt": "Whose portrait appeared on the US $10,000 bill issued in the 1920s and 1930s?",
+      "answer": "Salmon P. Chase",
+      "aliases": [
+        "Salmon Chase",
+        "Chase",
+        "Salmon Portland Chase"
+      ],
+      "distractors": [
+        "William McKinley",
+        "Grover Cleveland",
+        "James Madison"
+      ],
+      "fillIn": true,
+      "explanation": "He was Treasury secretary during the Civil War and later chief justice.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-h-045",
+      "difficulty": "hard",
+      "prompt": "Which bank installed a pioneering cash machine in Enfield, London, in June 1967?",
+      "answer": "Barclays",
+      "aliases": [
+        "Barclays Bank"
+      ],
+      "distractors": [
+        "Lloyds",
+        "Midland",
+        "NatWest"
+      ],
+      "fillIn": true,
+      "explanation": "Comedy actor Reg Varney was the first person to use it.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-h-046",
+      "difficulty": "hard",
+      "prompt": "What does the E stand for in EMV, the technical standard for chip cards?",
+      "answer": "Europay",
+      "aliases": [
+        "Europay International"
+      ],
+      "distractors": [
+        "Electronic",
+        "Encrypted",
+        "Exchange"
+      ],
+      "fillIn": true,
+      "explanation": "The name combines the initials of the three companies that created the standard.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-h-047",
+      "difficulty": "hard",
+      "prompt": "What do the letters ACH stand for in the US network used for direct deposits?",
+      "answer": "Automated Clearing House",
+      "aliases": [
+        "Automatic Clearing House"
+      ],
+      "distractors": [
+        "Account Credit Handling",
+        "American Check Hub",
+        "Authorized Cash Handler"
+      ],
+      "fillIn": false,
+      "explanation": "Payments are gathered into batches instead of being sent one at a time.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-h-048",
+      "difficulty": "hard",
+      "prompt": "Which investor and teacher wrote The Intelligent Investor, published in 1949?",
+      "answer": "Benjamin Graham",
+      "aliases": [
+        "Graham",
+        "Ben Graham"
+      ],
+      "distractors": [
+        "Philip Fisher",
+        "John Templeton",
+        "Burton Malkiel"
+      ],
+      "fillIn": true,
+      "explanation": "He taught for many years at Columbia University.",
+      "tags": [
+        "people",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-h-049",
+      "difficulty": "hard",
+      "prompt": "Which law states that \"bad money drives out good\"?",
+      "answer": "Gresham's law",
+      "aliases": [
+        "Gresham",
+        "Gresham's",
+        "Greshams law"
+      ],
+      "distractors": [
+        "Say's law",
+        "Okun's law",
+        "Goodhart's law"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a financial agent of the Tudor kings and queens.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-h-050",
+      "difficulty": "hard",
+      "prompt": "The Hunt brothers of Texas tried to corner the market in which metal around 1980?",
+      "answer": "Silver",
+      "aliases": [],
+      "distractors": [
+        "Copper",
+        "Platinum",
+        "Nickel"
+      ],
+      "fillIn": true,
+      "explanation": "The price collapsed on a March day remembered by the metal's name and \"Thursday.\"",
+      "tags": [
+        "markets",
+        "scandals"
+      ]
+    },
+    {
+      "id": "fin-x-001",
+      "difficulty": "expert",
+      "prompt": "Who was president of the Second Bank of the United States during Andrew Jackson's \"Bank War\"?",
+      "answer": "Nicholas Biddle",
+      "aliases": [
+        "Biddle"
+      ],
+      "distractors": [
+        "Albert Gallatin",
+        "Stephen Girard",
+        "Robert Morris"
+      ],
+      "fillIn": true,
+      "explanation": "The bank's federal charter ran out in 1836.",
+      "tags": [
+        "people",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-002",
+      "difficulty": "expert",
+      "prompt": "Which bank opened in Philadelphia in January 1782 under a charter from Congress?",
+      "answer": "Bank of North America",
+      "aliases": [],
+      "distractors": [
+        "Bank of New York",
+        "Girard Bank",
+        "Bank of the Manhattan Company"
+      ],
+      "fillIn": true,
+      "explanation": "Robert Morris, who ran the young nation's finances, had proposed it.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Federal Reserve regulation covers the credit brokers give customers to buy securities?",
+      "answer": "Regulation T",
+      "aliases": [
+        "Reg T"
+      ],
+      "distractors": [
+        "Regulation Z",
+        "Regulation E",
+        "Regulation Q"
+      ],
+      "fillIn": false,
+      "explanation": "It is the rule behind initial margin requirements for stock purchases.",
+      "tags": [
+        "markets",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-x-004",
+      "difficulty": "expert",
+      "prompt": "Which former Federal Reserve rule put ceilings on the interest paid on bank deposits?",
+      "answer": "Regulation Q",
+      "aliases": [
+        "Reg Q"
+      ],
+      "distractors": [
+        "Regulation D",
+        "Regulation Z",
+        "Regulation T"
+      ],
+      "fillIn": false,
+      "explanation": "A 1980 law began phasing out the ceilings on savings accounts.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-005",
+      "difficulty": "expert",
+      "prompt": "Which regulation puts the US Truth in Lending Act into practice?",
+      "answer": "Regulation Z",
+      "aliases": [
+        "Reg Z"
+      ],
+      "distractors": [
+        "Regulation E",
+        "Regulation B",
+        "Regulation T"
+      ],
+      "fillIn": false,
+      "explanation": "The act itself was passed in 1968.",
+      "tags": [
+        "credit",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-x-006",
+      "difficulty": "expert",
+      "prompt": "Which option \"Greek\" is not actually a letter of the Greek alphabet?",
+      "answer": "Vega",
+      "aliases": [],
+      "distractors": [
+        "Theta",
+        "Delta",
+        "Rho"
+      ],
+      "fillIn": true,
+      "explanation": "It measures how an option's price reacts to changes in implied volatility.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-007",
+      "difficulty": "expert",
+      "prompt": "Which option \"Greek\" measures how fast an option's delta changes?",
+      "answer": "Gamma",
+      "aliases": [],
+      "distractors": [
+        "Vega",
+        "Theta",
+        "Rho"
+      ],
+      "fillIn": true,
+      "explanation": "In calculus terms, it is a second derivative with respect to the underlying price.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-008",
+      "difficulty": "expert",
+      "prompt": "What property describes the curve in the relationship between bond prices and yields?",
+      "answer": "Convexity",
+      "aliases": [
+        "Convex",
+        "Bond convexity"
+      ],
+      "distractors": [
+        "Skewness",
+        "Correlation",
+        "Seniority"
+      ],
+      "fillIn": true,
+      "explanation": "Callable bonds can show a negative version of it when yields are low.",
+      "tags": [
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-x-009",
+      "difficulty": "expert",
+      "prompt": "What is an insurer's right to pursue the party that caused a loss it has paid for?",
+      "answer": "Subrogation",
+      "aliases": [
+        "Right of subrogation",
+        "Subrogate"
+      ],
+      "distractors": [
+        "Rescission",
+        "Indemnity",
+        "Novation"
+      ],
+      "fillIn": true,
+      "explanation": "A car insurer might use it to recover money from the driver at fault.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-x-010",
+      "difficulty": "expert",
+      "prompt": "Below what combined ratio does a property insurer make an underwriting profit?",
+      "answer": "100 percent",
+      "aliases": [
+        "100%"
+      ],
+      "distractors": [
+        "50 percent",
+        "75 percent",
+        "150 percent"
+      ],
+      "fillIn": false,
+      "explanation": "The ratio compares losses and expenses with the premiums earned.",
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "fin-x-011",
+      "difficulty": "expert",
+      "prompt": "What is an arrangement in which survivors' payouts grow as other members die?",
+      "answer": "Tontine",
+      "aliases": [
+        "Tontines"
+      ],
+      "distractors": [
+        "Annuity",
+        "Usufruct",
+        "Viager"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Lorenzo de Tonti, a banker who promoted the idea in France in the 1650s.",
+      "tags": [
+        "insurance",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-012",
+      "difficulty": "expert",
+      "prompt": "Which US firm, founded in 1899, specializes in rating the strength of insurers?",
+      "answer": "A.M. Best",
+      "aliases": [
+        "AM Best",
+        "Best",
+        "A.M. Best Company",
+        "Alfred M. Best"
+      ],
+      "distractors": [
+        "Fitch",
+        "Moody's",
+        "Dun & Bradstreet"
+      ],
+      "fillIn": true,
+      "explanation": "Alfred Best started it in New York City.",
+      "tags": [
+        "insurance",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-x-013",
+      "difficulty": "expert",
+      "prompt": "Which developer set up a fire insurance business in London after the Great Fire of 1666?",
+      "answer": "Nicholas Barbon",
+      "aliases": [
+        "Barbon",
+        "Nicholas Barebone",
+        "Barebone"
+      ],
+      "distractors": [
+        "Christopher Wren",
+        "Edward Lloyd",
+        "Samuel Pepys"
+      ],
+      "fillIn": true,
+      "explanation": "His father, a preacher, gave his name to a Parliament of 1653.",
+      "tags": [
+        "insurance",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-014",
+      "difficulty": "expert",
+      "prompt": "The Resolution Trust Corporation was created in 1989 to deal with what kind of failed firms?",
+      "answer": "Savings and loans",
+      "aliases": [
+        "Savings and loan associations",
+        "Thrifts",
+        "S&Ls",
+        "Savings & loans",
+        "Savings and loan",
+        "Thrift"
+      ],
+      "distractors": [
+        "Insurance companies",
+        "Pension funds",
+        "Stockbrokers"
+      ],
+      "fillIn": false,
+      "explanation": "It resolved 747 institutions before closing at the end of 1995.",
+      "tags": [
+        "institutions",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Scottish financier was behind France's Mississippi Company bubble?",
+      "answer": "John Law",
+      "aliases": [
+        "Law"
+      ],
+      "distractors": [
+        "William Paterson",
+        "Robert Barclay",
+        "Thomas Coutts"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier been sentenced to death in London for killing a man in a duel.",
+      "tags": [
+        "people",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-016",
+      "difficulty": "expert",
+      "prompt": "Which German bank's 1974 closure gave its name to a kind of settlement risk?",
+      "answer": "Herstatt",
+      "aliases": [
+        "Herstatt Bank",
+        "Bankhaus Herstatt",
+        "Bankhaus I. D. Herstatt"
+      ],
+      "distractors": [
+        "Berenberg",
+        "Commerzbank",
+        "Dresdner Bank"
+      ],
+      "fillIn": true,
+      "explanation": "It was shut after receiving German marks but before paying out dollars in New York.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Chicago bank did US regulators rescue in 1984 after a run by big depositors?",
+      "answer": "Continental Illinois",
+      "aliases": [
+        "Continental Illinois National Bank"
+      ],
+      "distractors": [
+        "Harris Bank",
+        "Northern Trust",
+        "First Chicago"
+      ],
+      "fillIn": true,
+      "explanation": "The episode helped to popularize the phrase \"too big to fail.\"",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-018",
+      "difficulty": "expert",
+      "prompt": "The 1982 failure of the Penn Square Bank took place in which US state?",
+      "answer": "Oklahoma",
+      "aliases": [],
+      "distractors": [
+        "Pennsylvania",
+        "Texas",
+        "Louisiana"
+      ],
+      "fillIn": true,
+      "explanation": "The bank had sold many of its energy loans to larger banks elsewhere.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-019",
+      "difficulty": "expert",
+      "prompt": "Which US Treasury official led the American planning at the 1944 conference that founded the IMF?",
+      "answer": "Harry Dexter White",
+      "aliases": [
+        "White",
+        "Harry White"
+      ],
+      "distractors": [
+        "Dean Acheson",
+        "Cordell Hull",
+        "Marriner Eccles"
+      ],
+      "fillIn": true,
+      "explanation": "He later served as the first US executive director at the IMF.",
+      "tags": [
+        "people",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-x-020",
+      "difficulty": "expert",
+      "prompt": "What was the name of the world trade currency Britain proposed in the early 1940s?",
+      "answer": "Bancor",
+      "aliases": [],
+      "distractors": [
+        "Unitas",
+        "Ecu",
+        "Terra"
+      ],
+      "fillIn": true,
+      "explanation": "The name joins the French words for bank and gold.",
+      "tags": [
+        "currency",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-021",
+      "difficulty": "expert",
+      "prompt": "Which president's portrait appeared on the US $5,000 bill of 1928?",
+      "answer": "James Madison",
+      "aliases": [
+        "Madison"
+      ],
+      "distractors": [
+        "William McKinley",
+        "Grover Cleveland",
+        "James Monroe"
+      ],
+      "fillIn": true,
+      "explanation": "The Treasury announced in 1969 that it would stop issuing large bills such as this.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-x-022",
+      "difficulty": "expert",
+      "prompt": "Which president's portrait appeared on the US $500 bill of 1928?",
+      "answer": "William McKinley",
+      "aliases": [
+        "McKinley"
+      ],
+      "distractors": [
+        "Grover Cleveland",
+        "Chester Arthur",
+        "James Garfield"
+      ],
+      "fillIn": true,
+      "explanation": "The bill was last printed in 1945 and withdrawn from issue in 1969.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-x-023",
+      "difficulty": "expert",
+      "prompt": "Which woman appeared on the US $1 silver certificate of 1886?",
+      "answer": "Martha Washington",
+      "aliases": [],
+      "distractors": [
+        "Abigail Adams",
+        "Dolley Madison",
+        "Pocahontas"
+      ],
+      "fillIn": true,
+      "explanation": "Her portrait was used again on the 1891 version of the note.",
+      "tags": [
+        "currency",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Massachusetts company won the contract to supply paper for US banknotes in 1879?",
+      "answer": "Crane",
+      "aliases": [
+        "Crane & Co.",
+        "Crane and Company",
+        "Crane Currency",
+        "Crane & Company"
+      ],
+      "distractors": [
+        "Hammermill",
+        "Strathmore",
+        "Mohawk"
+      ],
+      "fillIn": true,
+      "explanation": "Its founder's father had sold currency paper to Paul Revere.",
+      "tags": [
+        "currency"
+      ]
+    },
+    {
+      "id": "fin-x-025",
+      "difficulty": "expert",
+      "prompt": "Which inventor led the De La Rue team behind the 1967 Enfield cash machine?",
+      "answer": "John Shepherd-Barron",
+      "aliases": [
+        "Shepherd-Barron"
+      ],
+      "distractors": [
+        "James Goodfellow",
+        "Alexander Bain",
+        "John Logie Baird"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in 1925 in Shillong, India.",
+      "tags": [
+        "people",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-x-026",
+      "difficulty": "expert",
+      "prompt": "Which programmer received the first bitcoin transaction, in January 2009?",
+      "answer": "Hal Finney",
+      "aliases": [
+        "Finney",
+        "Harold Finney"
+      ],
+      "distractors": [
+        "Gavin Andresen",
+        "Nick Szabo",
+        "Wei Dai"
+      ],
+      "fillIn": true,
+      "explanation": "He was sent ten coins by the system's anonymous creator.",
+      "tags": [
+        "payments",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-027",
+      "difficulty": "expert",
+      "prompt": "What did Laszlo Hanyecz buy for 10,000 bitcoins in May 2010?",
+      "answer": "Pizza",
+      "aliases": [
+        "Two pizzas",
+        "Pizzas",
+        "2 pizzas"
+      ],
+      "distractors": [
+        "A laptop",
+        "A used car",
+        "Concert tickets"
+      ],
+      "fillIn": true,
+      "explanation": "Enthusiasts mark the anniversary on May 22.",
+      "tags": [
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-x-028",
+      "difficulty": "expert",
+      "prompt": "Which businessman co-founded what is widely called the first multi-restaurant charge card, in 1950?",
+      "answer": "Frank McNamara",
+      "aliases": [
+        "McNamara",
+        "Frank X. McNamara"
+      ],
+      "distractors": [
+        "Joseph P. Williams",
+        "John Biggins",
+        "Dee Hock"
+      ],
+      "fillIn": false,
+      "explanation": "His partners included Ralph Schneider, who was his lawyer.",
+      "tags": [
+        "payments",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-029",
+      "difficulty": "expert",
+      "prompt": "Which IBM engineer is credited with putting a magnetic stripe on a plastic card?",
+      "answer": "Forrest Parry",
+      "aliases": [
+        "Parry",
+        "Forrest Corry Parry"
+      ],
+      "distractors": [
+        "Roland Moreno",
+        "Jack Kilby",
+        "Reynold Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "The story goes that his wife suggested melting it on with a clothes iron.",
+      "tags": [
+        "payments",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-030",
+      "difficulty": "expert",
+      "prompt": "Which US bank developed the ERMA check-processing computer with SRI in the 1950s?",
+      "answer": "Bank of America",
+      "aliases": [
+        "BofA",
+        "BoA"
+      ],
+      "distractors": [
+        "Chase Manhattan",
+        "First National City Bank",
+        "Manufacturers Hanover"
+      ],
+      "fillIn": true,
+      "explanation": "The project led to account numbers printed in magnetic ink.",
+      "tags": [
+        "banking",
+        "payments"
+      ]
+    },
+    {
+      "id": "fin-x-031",
+      "difficulty": "expert",
+      "prompt": "Who was the third founder of Dow Jones, with Charles Dow and Edward Jones?",
+      "answer": "Charles Bergstresser",
+      "aliases": [
+        "Bergstresser",
+        "Charles Milford Bergstresser"
+      ],
+      "distractors": [
+        "Clarence Barron",
+        "John Moody",
+        "Roger Babson"
+      ],
+      "fillIn": true,
+      "explanation": "All three were reporters when they founded the company in 1882.",
+      "tags": [
+        "people",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-032",
+      "difficulty": "expert",
+      "prompt": "Who was the first woman to buy a seat on the New York Stock Exchange, in 1967?",
+      "answer": "Muriel Siebert",
+      "aliases": [
+        "Siebert",
+        "Mickie Siebert",
+        "Muriel \"Mickie\" Siebert"
+      ],
+      "distractors": [
+        "Abby Joseph Cohen",
+        "Victoria Woodhull",
+        "Isabel Benham"
+      ],
+      "fillIn": true,
+      "explanation": "She later served as New York State's superintendent of banks.",
+      "tags": [
+        "people",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-033",
+      "difficulty": "expert",
+      "prompt": "Which famously frugal investor was nicknamed \"the Witch of Wall Street\"?",
+      "answer": "Hetty Green",
+      "aliases": [
+        "Green",
+        "Henrietta Green",
+        "Henrietta Howland Green",
+        "Hetty Robinson"
+      ],
+      "distractors": [
+        "Victoria Woodhull",
+        "Tennessee Claflin",
+        "Abigail Adams"
+      ],
+      "fillIn": true,
+      "explanation": "She came from a wealthy whaling family in New Bedford, Massachusetts.",
+      "tags": [
+        "people",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-x-034",
+      "difficulty": "expert",
+      "prompt": "Which speculator is thinly disguised in the 1923 book Reminiscences of a Stock Operator?",
+      "answer": "Jesse Livermore",
+      "aliases": [
+        "Livermore",
+        "Jesse Lauriston Livermore"
+      ],
+      "distractors": [
+        "Bernard Baruch",
+        "Daniel Drew",
+        "Jay Gould"
+      ],
+      "fillIn": true,
+      "explanation": "Edwin Lefevre wrote it as the life story of a trader called Larry Livingston.",
+      "tags": [
+        "people",
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-035",
+      "difficulty": "expert",
+      "prompt": "Who wrote Lombard Street, the 1873 book on how a central bank should act in a panic?",
+      "answer": "Walter Bagehot",
+      "aliases": [
+        "Bagehot"
+      ],
+      "distractors": [
+        "John Stuart Mill",
+        "Henry Thornton",
+        "David Ricardo"
+      ],
+      "fillIn": true,
+      "explanation": "He was also an editor of The Economist.",
+      "tags": [
+        "people",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the state of a futures market when prices rise with later delivery dates?",
+      "answer": "Contango",
+      "aliases": [
+        "In contango"
+      ],
+      "distractors": [
+        "Backwardation",
+        "Cornering",
+        "Parity"
+      ],
+      "fillIn": true,
+      "explanation": "The word dates from 19th-century London, where it was a fee for delaying settlement.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-037",
+      "difficulty": "expert",
+      "prompt": "What nickname is given to an option letting underwriters sell extra shares in an IPO?",
+      "answer": "Greenshoe",
+      "aliases": [
+        "Green shoe",
+        "Greenshoe option",
+        "Green shoe option"
+      ],
+      "distractors": [
+        "Red herring",
+        "Tombstone",
+        "Bought deal"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the shoe manufacturer that first allowed one in its share sale.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the name of the letter warning that SEC staff plan to recommend charges?",
+      "answer": "Wells notice",
+      "aliases": [
+        "Wells",
+        "Wells letter"
+      ],
+      "distractors": [
+        "Miranda notice",
+        "Comfort letter",
+        "Tombstone"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the head of a committee that proposed the process in 1972.",
+      "tags": [
+        "institutions",
+        "scandals"
+      ]
+    },
+    {
+      "id": "fin-x-039",
+      "difficulty": "expert",
+      "prompt": "Which lawyer led the Senate's hearings into the causes of the 1929 crash from 1933?",
+      "answer": "Ferdinand Pecora",
+      "aliases": [
+        "Pecora"
+      ],
+      "distractors": [
+        "Louis Brandeis",
+        "Felix Frankfurter",
+        "Thomas Corcoran"
+      ],
+      "fillIn": true,
+      "explanation": "His tough questioning of bankers helped to build support for new laws.",
+      "tags": [
+        "people",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Austrian bank's collapse in May 1931 spread a crisis across Europe?",
+      "answer": "Creditanstalt",
+      "aliases": [
+        "Credit-Anstalt",
+        "Kreditanstalt"
+      ],
+      "distractors": [
+        "Danatbank",
+        "Raiffeisen",
+        "Bankhaus Spangler"
+      ],
+      "fillIn": true,
+      "explanation": "A member of the Rothschild family had founded it in 1855.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-041",
+      "difficulty": "expert",
+      "prompt": "The failure of which London discount house set off the financial panic of May 1866?",
+      "answer": "Overend, Gurney and Company",
+      "aliases": [
+        "Overend Gurney",
+        "Overend, Gurney & Co.",
+        "Overend and Gurney"
+      ],
+      "distractors": [
+        "Baring Brothers",
+        "Glyn, Mills & Co.",
+        "City of Glasgow Bank"
+      ],
+      "fillIn": false,
+      "explanation": "Its directors were tried for fraud and acquitted.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-042",
+      "difficulty": "expert",
+      "prompt": "Which SEC filing must large investment managers use to report their US stock holdings?",
+      "answer": "Form 13F",
+      "aliases": [
+        "13F",
+        "13-F"
+      ],
+      "distractors": [
+        "Form 8-K",
+        "Form S-1",
+        "Form 10-Q"
+      ],
+      "fillIn": false,
+      "explanation": "It is due within 45 days of the end of each quarter.",
+      "tags": [
+        "institutions",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-x-043",
+      "difficulty": "expert",
+      "prompt": "Which US economist popularized the equation of exchange, MV = PT, with a 1911 book?",
+      "answer": "Irving Fisher",
+      "aliases": [
+        "Fisher"
+      ],
+      "distractors": [
+        "Wesley Mitchell",
+        "Frank Knight",
+        "Thorstein Veblen"
+      ],
+      "fillIn": true,
+      "explanation": "He lost a fortune in the crash of 1929.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-044",
+      "difficulty": "expert",
+      "prompt": "Which economist proposed a 1993 rule linking interest rates to inflation and output?",
+      "answer": "John Taylor",
+      "aliases": [
+        "Taylor",
+        "John B. Taylor"
+      ],
+      "distractors": [
+        "Robert Lucas",
+        "Bennett McCallum",
+        "Thomas Sargent"
+      ],
+      "fillIn": true,
+      "explanation": "He was a Stanford professor who also served as a Treasury under secretary.",
+      "tags": [
+        "people",
+        "institutions"
+      ]
+    },
+    {
+      "id": "fin-x-045",
+      "difficulty": "expert",
+      "prompt": "Which friar published a printed description of double-entry bookkeeping in Venice in 1494?",
+      "answer": "Luca Pacioli",
+      "aliases": [
+        "Pacioli",
+        "Fra Luca Pacioli",
+        "Luca de Pacioli"
+      ],
+      "distractors": [
+        "Benedetto Cotrugli",
+        "Leonardo Fibonacci",
+        "Bernardino of Siena"
+      ],
+      "fillIn": true,
+      "explanation": "He later worked with Leonardo da Vinci on a book about proportion.",
+      "tags": [
+        "history",
+        "people"
+      ]
+    },
+    {
+      "id": "fin-x-046",
+      "difficulty": "expert",
+      "prompt": "Which international bank, founded by Agha Hasan Abedi, was shut by regulators in July 1991?",
+      "answer": "BCCI",
+      "aliases": [
+        "Bank of Credit and Commerce International"
+      ],
+      "distractors": [
+        "Banco Ambrosiano",
+        "Nugan Hand",
+        "Banca Nazionale del Lavoro"
+      ],
+      "fillIn": true,
+      "explanation": "It was registered in Luxembourg and had head offices in London and Karachi.",
+      "tags": [
+        "scandals",
+        "banking"
+      ]
+    },
+    {
+      "id": "fin-x-047",
+      "difficulty": "expert",
+      "prompt": "Which family office defaulted on margin calls in March 2021, badly hurting Credit Suisse?",
+      "answer": "Archegos",
+      "aliases": [
+        "Archegos Capital Management",
+        "Archegos Capital"
+      ],
+      "distractors": [
+        "Melvin Capital",
+        "Greensill",
+        "Amaranth"
+      ],
+      "fillIn": true,
+      "explanation": "It was run by Bill Hwang, who was convicted of fraud in 2024.",
+      "tags": [
+        "scandals",
+        "investing"
+      ]
+    },
+    {
+      "id": "fin-x-048",
+      "difficulty": "expert",
+      "prompt": "Which 1927 US law kept national banks from opening branches across state lines?",
+      "answer": "McFadden Act",
+      "aliases": [
+        "McFadden"
+      ],
+      "distractors": [
+        "Edge Act",
+        "Riegle-Neal Act",
+        "Clayton Act"
+      ],
+      "fillIn": true,
+      "explanation": "It put national banks under the branching limits of their home states.",
+      "tags": [
+        "banking",
+        "history"
+      ]
+    },
+    {
+      "id": "fin-x-049",
+      "difficulty": "expert",
+      "prompt": "What nine-character code identifies most US and Canadian securities?",
+      "answer": "CUSIP",
+      "aliases": [
+        "CUSIP number"
+      ],
+      "distractors": [
+        "SEDOL",
+        "ISIN",
+        "SWIFT"
+      ],
+      "fillIn": true,
+      "explanation": "The last character is a check digit.",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "fin-x-050",
+      "difficulty": "expert",
+      "prompt": "Which US interest rate benchmark based on overnight Treasury repos began in 2018?",
+      "answer": "SOFR",
+      "aliases": [
+        "Secured Overnight Financing Rate"
+      ],
+      "distractors": [
+        "SONIA",
+        "ESTR",
+        "EONIA"
+      ],
+      "fillIn": true,
+      "explanation": "The Federal Reserve Bank of New York publishes it each business day.",
+      "tags": [
+        "markets",
+        "institutions"
+      ]
+    }
+  ]
+}

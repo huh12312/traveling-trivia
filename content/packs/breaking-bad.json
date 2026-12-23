@@ -1,0 +1,3948 @@
+{
+  "id": "breaking-bad",
+  "name": "Breaking Bad",
+  "category": "tv",
+  "description": "Walt, Jesse, Saul and Gus in Albuquerque, plus El Camino and Better Call Saul.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "brba-e-001",
+      "difficulty": "easy",
+      "prompt": "What subject does Walter White teach at the start of Breaking Bad?",
+      "answer": "Chemistry",
+      "aliases": [],
+      "distractors": [
+        "Physics",
+        "Biology",
+        "Mathematics"
+      ],
+      "fillIn": true,
+      "explanation": "He teaches it at a high school, where one of his former students was Jesse Pinkman.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-e-002",
+      "difficulty": "easy",
+      "prompt": "In which city is Breaking Bad mainly set?",
+      "answer": "Albuquerque",
+      "aliases": [
+        "Albuquerque, New Mexico",
+        "ABQ"
+      ],
+      "distractors": [
+        "Tucson",
+        "Santa Fe",
+        "El Paso"
+      ],
+      "fillIn": true,
+      "explanation": "The story was first planned for Riverside, California, before the production moved to New Mexico.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "brba-e-003",
+      "difficulty": "easy",
+      "prompt": "Which alias does Walter White use in the drug world?",
+      "answer": "Heisenberg",
+      "aliases": [
+        "Werner Heisenberg"
+      ],
+      "distractors": [
+        "Oppenheimer",
+        "Schrödinger",
+        "Bohr"
+      ],
+      "fillIn": true,
+      "explanation": "The real man of that name was a German physicist known for the uncertainty principle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the surname of Jesse, Walt's young partner?",
+      "answer": "Pinkman",
+      "aliases": [
+        "Jesse Pinkman"
+      ],
+      "distractors": [
+        "Mayhew",
+        "Galbraith",
+        "Merkert"
+      ],
+      "fillIn": true,
+      "explanation": "Walt taught him in high school before they became partners.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-005",
+      "difficulty": "easy",
+      "prompt": "What color is the product that makes Walt famous among dealers?",
+      "answer": "Blue",
+      "aliases": [
+        "Sky blue",
+        "Light blue"
+      ],
+      "distractors": [
+        "Green",
+        "Pink",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "The color becomes a calling card that investigators follow for years.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-e-006",
+      "difficulty": "easy",
+      "prompt": "What illness is Walt diagnosed with in the first episode?",
+      "answer": "Lung cancer",
+      "aliases": [
+        "Cancer"
+      ],
+      "distractors": [
+        "Leukemia",
+        "Heart disease",
+        "Diabetes"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps the news from his family at first.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-e-007",
+      "difficulty": "easy",
+      "prompt": "Which U.S. agency does Hank work for?",
+      "answer": "DEA",
+      "aliases": [
+        "Drug Enforcement Administration"
+      ],
+      "distractors": [
+        "FBI",
+        "U.S. Marshals Service",
+        "Secret Service"
+      ],
+      "fillIn": false,
+      "explanation": "He works out of its local field office alongside his partner and friend, Steve.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-008",
+      "difficulty": "easy",
+      "prompt": "What is the surname of Walt's in-laws Hank and Marie?",
+      "answer": "Schrader",
+      "aliases": [
+        "Schraeder"
+      ],
+      "distractors": [
+        "Merkert",
+        "Mayhew",
+        "Wolynetz"
+      ],
+      "fillIn": true,
+      "explanation": "Hank is a loud federal agent, and Marie works as a radiologic technologist.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-e-009",
+      "difficulty": "easy",
+      "prompt": "How is Hank related to Walt?",
+      "answer": "Brother-in-law",
+      "aliases": [
+        "Brother in law",
+        "His brother-in-law"
+      ],
+      "distractors": [
+        "Cousin",
+        "Half-brother",
+        "Stepbrother"
+      ],
+      "fillIn": true,
+      "explanation": "Hank married Marie, and Walt married Skyler.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-e-010",
+      "difficulty": "easy",
+      "prompt": "What food is the restaurant chain Los Pollos Hermanos known for?",
+      "answer": "Fried chicken",
+      "aliases": [
+        "Chicken"
+      ],
+      "distractors": [
+        "Hamburgers",
+        "Pizza",
+        "Tacos"
+      ],
+      "fillIn": true,
+      "explanation": "The name means \"The Chicken Brothers\" in Spanish.",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the surname of Gus, the calm and polite owner of Los Pollos Hermanos?",
+      "answer": "Fring",
+      "aliases": [
+        "Gus Fring",
+        "Gustavo Fring"
+      ],
+      "distractors": [
+        "Bolsa",
+        "Varga",
+        "Vuente"
+      ],
+      "fillIn": true,
+      "explanation": "In public he is a respected restaurant owner who supports local law enforcement.",
+      "tags": [
+        "businesses",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-012",
+      "difficulty": "easy",
+      "prompt": "What is Saul Goodman's profession in Breaking Bad?",
+      "answer": "Lawyer",
+      "aliases": [
+        "Attorney",
+        "Criminal lawyer"
+      ],
+      "distractors": [
+        "Accountant",
+        "Doctor",
+        "Journalist"
+      ],
+      "fillIn": true,
+      "explanation": "He first appears in season 2, when Badger needs help after an arrest.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-013",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle do Walt and Jesse turn into their first mobile lab?",
+      "answer": "An RV",
+      "aliases": [
+        "Recreational vehicle",
+        "Motorhome",
+        "Camper",
+        "Camper van"
+      ],
+      "distractors": [
+        "A school bus",
+        "A horse trailer",
+        "An ice cream truck"
+      ],
+      "fillIn": true,
+      "explanation": "Walt hands Jesse his savings to buy it in the first episode.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-e-014",
+      "difficulty": "easy",
+      "prompt": "Which condition does Walt's son live with, as does the actor who plays him?",
+      "answer": "Cerebral palsy",
+      "aliases": [],
+      "distractors": [
+        "Muscular dystrophy",
+        "Epilepsy",
+        "Multiple sclerosis"
+      ],
+      "fillIn": true,
+      "explanation": "Actor RJ Mitte has a milder form and learned to walk on crutches for the role.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-e-015",
+      "difficulty": "easy",
+      "prompt": "In the first episode, which breakfast food does Skyler use to spell Walt's age for him?",
+      "answer": "Bacon",
+      "aliases": [
+        "Veggie bacon"
+      ],
+      "distractors": [
+        "Sausages",
+        "Pancakes",
+        "Hash browns"
+      ],
+      "fillIn": true,
+      "explanation": "It is a birthday tradition, and the version served in the first episode is meat-free.",
+      "tags": [
+        "objects",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-e-016",
+      "difficulty": "easy",
+      "prompt": "What age does Walt turn in the first episode of Breaking Bad?",
+      "answer": "50",
+      "aliases": [],
+      "distractors": [
+        "40",
+        "45",
+        "60"
+      ],
+      "fillIn": false,
+      "explanation": "The family throws him a surprise party at the house.",
+      "tags": [
+        "episodes",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-017",
+      "difficulty": "easy",
+      "prompt": "What is the name of Walt and Skyler's baby daughter?",
+      "answer": "Holly",
+      "aliases": [
+        "Holly White"
+      ],
+      "distractors": [
+        "Kaylee",
+        "Stacey",
+        "Andrea"
+      ],
+      "fillIn": false,
+      "explanation": "Skyler is pregnant when the series begins, and the baby arrives late in season 2.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-e-018",
+      "difficulty": "easy",
+      "prompt": "At what kind of business does Walt have a second job in the first episode?",
+      "answer": "A car wash",
+      "aliases": [
+        "Carwash"
+      ],
+      "distractors": [
+        "A gas station",
+        "A supermarket",
+        "A diner"
+      ],
+      "fillIn": true,
+      "explanation": "He works the register but is also made to go outside and scrub vehicles.",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-e-019",
+      "difficulty": "easy",
+      "prompt": "Which color does Hank's wife Marie almost always wear?",
+      "answer": "Purple",
+      "aliases": [
+        "Violet",
+        "Lavender"
+      ],
+      "distractors": [
+        "Yellow",
+        "Red",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "Many things in her home are the same shade too.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-020",
+      "difficulty": "easy",
+      "prompt": "What bad habit gets Marie into trouble in seasons 1 and 4?",
+      "answer": "Shoplifting",
+      "aliases": [
+        "Stealing",
+        "Kleptomania",
+        "Theft"
+      ],
+      "distractors": [
+        "Gambling",
+        "Speeding",
+        "Forging checks"
+      ],
+      "fillIn": true,
+      "explanation": "In season 4 she takes small items from houses that are open for sale.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-021",
+      "difficulty": "easy",
+      "prompt": "What object does Hector Salamanca use to communicate?",
+      "answer": "A bell",
+      "aliases": [
+        "Desk bell",
+        "Hotel bell",
+        "Call bell"
+      ],
+      "distractors": [
+        "A whistle",
+        "A flashlight",
+        "A typewriter"
+      ],
+      "fillIn": true,
+      "explanation": "It is fixed to his wheelchair, since he can neither speak nor walk.",
+      "tags": [
+        "objects",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-022",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Walter White?",
+      "answer": "Bryan Cranston",
+      "aliases": [
+        "Cranston"
+      ],
+      "distractors": [
+        "Dean Norris",
+        "Jonathan Banks",
+        "Michael McKean"
+      ],
+      "fillIn": true,
+      "explanation": "He also directed episodes, including the season 2 and season 3 premieres.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-e-023",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Jesse, Walt's partner?",
+      "answer": "Aaron Paul",
+      "aliases": [],
+      "distractors": [
+        "Matt Jones",
+        "RJ Mitte",
+        "Charles Baker"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse was originally meant to die in season 1, but the creator was impressed by the performance.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-e-024",
+      "difficulty": "easy",
+      "prompt": "Which U.S. cable channel first aired Breaking Bad?",
+      "answer": "AMC",
+      "aliases": [],
+      "distractors": [
+        "HBO",
+        "FX",
+        "Showtime"
+      ],
+      "fillIn": false,
+      "explanation": "The first episode aired on January 20, 2008.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-e-025",
+      "difficulty": "easy",
+      "prompt": "How many seasons of Breaking Bad were made?",
+      "answer": "Five",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Six",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "The last one was shown in two halves, in 2012 and 2013.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-e-026",
+      "difficulty": "easy",
+      "prompt": "Who created Breaking Bad?",
+      "answer": "Vince Gilligan",
+      "aliases": [
+        "Gilligan"
+      ],
+      "distractors": [
+        "David Chase",
+        "Matthew Weiner",
+        "David Simon"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote and directed both the first and the last episode.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-e-027",
+      "difficulty": "easy",
+      "prompt": "Complete Jesse's delighted line from the season 1 finale: \"Yeah, Mr. White! Yeah, ...!\"",
+      "answer": "Science",
+      "aliases": [],
+      "distractors": [
+        "Magic",
+        "Money",
+        "Homework"
+      ],
+      "fillIn": true,
+      "explanation": "He says it after Walt explains a clever new plan.",
+      "tags": [
+        "episodes",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-028",
+      "difficulty": "easy",
+      "prompt": "What does Walt hurl onto the roof of his house in a season 3 scene?",
+      "answer": "A pizza",
+      "aliases": [
+        "Pizza pie"
+      ],
+      "distractors": [
+        "A suitcase",
+        "A garden chair",
+        "A bicycle"
+      ],
+      "fillIn": true,
+      "explanation": "Skyler has just refused to let him in for a family dinner.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-e-029",
+      "difficulty": "easy",
+      "prompt": "What kind of toy floats in a swimming pool in several season 2 openings?",
+      "answer": "A teddy bear",
+      "aliases": [
+        "Pink teddy bear",
+        "Bear",
+        "Stuffed bear"
+      ],
+      "distractors": [
+        "A rubber duck",
+        "A beach ball",
+        "A doll"
+      ],
+      "fillIn": true,
+      "explanation": "The black-and-white scenes show it in pink, missing an eye.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-e-030",
+      "difficulty": "easy",
+      "prompt": "Which insect gets into the lab and obsesses Walt for a whole season 3 episode?",
+      "answer": "A fly",
+      "aliases": [
+        "Housefly",
+        "House fly"
+      ],
+      "distractors": [
+        "A wasp",
+        "A moth",
+        "A cockroach"
+      ],
+      "fillIn": true,
+      "explanation": "Almost the entire episode features just Walt and Jesse.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-e-031",
+      "difficulty": "easy",
+      "prompt": "Which animal gives Jesse's friend Brandon Mayhew his nickname?",
+      "answer": "Badger",
+      "aliases": [
+        "A badger"
+      ],
+      "distractors": [
+        "Weasel",
+        "Raccoon",
+        "Otter"
+      ],
+      "fillIn": true,
+      "explanation": "He is often seen with Jesse's other close friend, Skinny Pete.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-032",
+      "difficulty": "easy",
+      "prompt": "How is Marie related to Skyler?",
+      "answer": "Sister",
+      "aliases": [
+        "Her sister",
+        "They are sisters"
+      ],
+      "distractors": [
+        "Cousin",
+        "Aunt",
+        "Stepdaughter"
+      ],
+      "fillIn": true,
+      "explanation": "Their relationship is strained in season 1 by a stolen gift.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-e-033",
+      "difficulty": "easy",
+      "prompt": "Complete Walt's boast to Skyler in season 4: \"I am the one who ...!\"",
+      "answer": "Knocks",
+      "aliases": [],
+      "distractors": [
+        "Waits",
+        "Wins",
+        "Shouts"
+      ],
+      "fillIn": true,
+      "explanation": "He says it in the episode \"Cornered\", when she fears he is in danger.",
+      "tags": [
+        "episodes",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-034",
+      "difficulty": "easy",
+      "prompt": "In the title of the 2019 film El Camino, what is the El Camino?",
+      "answer": "A car",
+      "aliases": [
+        "Pickup",
+        "Pickup truck",
+        "Chevrolet",
+        "Chevy",
+        "Automobile"
+      ],
+      "distractors": [
+        "A motel",
+        "A boat",
+        "A restaurant"
+      ],
+      "fillIn": true,
+      "explanation": "The Chevrolet of that name is part car and part pickup.",
+      "tags": [
+        "el-camino",
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-e-035",
+      "difficulty": "easy",
+      "prompt": "Which streaming service released the film El Camino in 2019?",
+      "answer": "Netflix",
+      "aliases": [],
+      "distractors": [
+        "Hulu",
+        "Disney+",
+        "Peacock"
+      ],
+      "fillIn": true,
+      "explanation": "The film also had a short run in some theaters.",
+      "tags": [
+        "el-camino"
+      ]
+    },
+    {
+      "id": "brba-e-036",
+      "difficulty": "easy",
+      "prompt": "In Better Call Saul, what is Saul's real name?",
+      "answer": "Jimmy McGill",
+      "aliases": [
+        "James McGill",
+        "James Morgan McGill",
+        "Jimmy"
+      ],
+      "distractors": [
+        "Howard Hamlin",
+        "Bill Oakley",
+        "Rich Schweikart"
+      ],
+      "fillIn": true,
+      "explanation": "His professional name is a play on \"It's all good, man\".",
+      "tags": [
+        "better-call-saul"
+      ]
+    },
+    {
+      "id": "brba-e-037",
+      "difficulty": "easy",
+      "prompt": "Which hot-tempered crime boss is Walt and Jesse's first big buyer?",
+      "answer": "Tuco Salamanca",
+      "aliases": [
+        "Tuco"
+      ],
+      "distractors": [
+        "Juan Bolsa",
+        "Declan",
+        "Jack Welker"
+      ],
+      "fillIn": true,
+      "explanation": "He first appears in season 1 and holds the pair captive early in season 2.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-038",
+      "difficulty": "easy",
+      "prompt": "Which landlady becomes Jesse's girlfriend in season 2?",
+      "answer": "Jane Margolis",
+      "aliases": [
+        "Jane"
+      ],
+      "distractors": [
+        "Wendy",
+        "Francesca Liddy",
+        "Stephanie Doswell"
+      ],
+      "fillIn": false,
+      "explanation": "She manages the apartment he rents and lives next door.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-039",
+      "difficulty": "easy",
+      "prompt": "Gus's secret lab is hidden beneath what kind of business?",
+      "answer": "A laundry",
+      "aliases": [
+        "Laundromat",
+        "Industrial laundry",
+        "Laundry facility"
+      ],
+      "distractors": [
+        "A bakery",
+        "A bowling alley",
+        "A car dealership"
+      ],
+      "fillIn": true,
+      "explanation": "Walt gets his first look at the lab in the season 3 episode \"Más\".",
+      "tags": [
+        "businesses",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-e-040",
+      "difficulty": "easy",
+      "prompt": "What drink does Hank make at home as a hobby?",
+      "answer": "Beer",
+      "aliases": [
+        "Home brew",
+        "Homebrew"
+      ],
+      "distractors": [
+        "Wine",
+        "Whiskey",
+        "Cider"
+      ],
+      "fillIn": true,
+      "explanation": "In season 2, some of the bottles burst in the night and he mistakes the noise for gunfire.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-e-041",
+      "difficulty": "easy",
+      "prompt": "What does Hank start collecting during his recovery in season 4?",
+      "answer": "Minerals",
+      "aliases": [
+        "Rocks",
+        "Rocks and minerals"
+      ],
+      "distractors": [
+        "Stamps",
+        "Coins",
+        "Model trains"
+      ],
+      "fillIn": true,
+      "explanation": "He is quick to correct Marie when she calls them by a simpler name.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-e-042",
+      "difficulty": "easy",
+      "prompt": "The highlighted letters in the opening titles are styled like entries from what?",
+      "answer": "The periodic table",
+      "aliases": [
+        "Periodic table of elements",
+        "Table of elements"
+      ],
+      "distractors": [
+        "A dictionary",
+        "A phone book",
+        "A passport"
+      ],
+      "fillIn": true,
+      "explanation": "The first two letters of each word match the symbols for bromine and barium.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-e-043",
+      "difficulty": "easy",
+      "prompt": "What color are the protective suits Walt and his assistants wear in Gus's lab?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Red",
+        "Black"
+      ],
+      "fillIn": true,
+      "explanation": "The Smithsonian's National Museum of American History has two of the show's suits.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-e-044",
+      "difficulty": "easy",
+      "prompt": "An inflatable copy of which landmark sits on the roof of Saul's office?",
+      "answer": "The Statue of Liberty",
+      "aliases": [
+        "Lady Liberty"
+      ],
+      "distractors": [
+        "The Eiffel Tower",
+        "The Liberty Bell",
+        "The White House"
+      ],
+      "fillIn": true,
+      "explanation": "Inside, the wallpaper is made to look like the U.S. Constitution.",
+      "tags": [
+        "businesses",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-e-045",
+      "difficulty": "easy",
+      "prompt": "What do Walt and his crew rob in the season 5 episode \"Dead Freight\"?",
+      "answer": "A train",
+      "aliases": [
+        "Freight train"
+      ],
+      "distractors": [
+        "A bank",
+        "A casino",
+        "A jewelry store"
+      ],
+      "fillIn": true,
+      "explanation": "Mike keeps watch while a dump truck blocks the crossing.",
+      "tags": [
+        "episodes",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-e-046",
+      "difficulty": "easy",
+      "prompt": "What do Walt and Jesse use to wreck a laptop in police custody in the season 5 premiere?",
+      "answer": "A magnet",
+      "aliases": [
+        "Electromagnet",
+        "Giant magnet"
+      ],
+      "distractors": [
+        "A laser",
+        "A bulldozer",
+        "A computer virus"
+      ],
+      "fillIn": true,
+      "explanation": "They borrow it from a junkyard and run it from a truck parked outside.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-e-047",
+      "difficulty": "easy",
+      "prompt": "What does Jesse usually call Walt, even once they are partners?",
+      "answer": "Mr. White",
+      "aliases": [
+        "Mister White"
+      ],
+      "distractors": [
+        "Professor",
+        "Doc",
+        "Sir"
+      ],
+      "fillIn": true,
+      "explanation": "It is a habit left over from his school days.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-048",
+      "difficulty": "easy",
+      "prompt": "In what does Walt bury his fortune in the desert in season 5?",
+      "answer": "Barrels",
+      "aliases": [
+        "Drums",
+        "Barrel"
+      ],
+      "distractors": [
+        "Suitcases",
+        "Safes",
+        "Coolers"
+      ],
+      "fillIn": true,
+      "explanation": "There are seven of them, and he digs the hole by himself.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-e-049",
+      "difficulty": "easy",
+      "prompt": "What does Walt do to his hair in season 1 when chemotherapy makes it fall out?",
+      "answer": "Shaves it all off",
+      "aliases": [
+        "Shaves his head",
+        "Shaves it"
+      ],
+      "distractors": [
+        "Wears a wig",
+        "Dyes it black",
+        "Hides it under a cap"
+      ],
+      "fillIn": false,
+      "explanation": "He keeps the look for most of the series.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-e-050",
+      "difficulty": "easy",
+      "prompt": "What is Walt wearing instead of trousers when he climbs out of the RV in the show's first scene?",
+      "answer": "Underpants",
+      "aliases": [
+        "Underwear",
+        "Briefs",
+        "White underpants",
+        "Tighty whities"
+      ],
+      "distractors": [
+        "A towel",
+        "Swimming trunks",
+        "Pajama bottoms"
+      ],
+      "fillIn": true,
+      "explanation": "His khaki trousers are seen blowing away across the desert.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-001",
+      "difficulty": "medium",
+      "prompt": "Which style of black hat becomes part of Walt's drug-lord look?",
+      "answer": "Pork pie",
+      "aliases": [
+        "Pork pie hat",
+        "Porkpie",
+        "Porkpie hat"
+      ],
+      "distractors": [
+        "Top hat",
+        "Cowboy hat",
+        "Beret"
+      ],
+      "fillIn": true,
+      "explanation": "One of the hats was given to the Smithsonian's National Museum of American History in 2015.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-m-002",
+      "difficulty": "medium",
+      "prompt": "Which model of Pontiac does Walt drive when Breaking Bad begins?",
+      "answer": "Aztek",
+      "aliases": [
+        "Pontiac Aztek",
+        "Aztec"
+      ],
+      "distractors": [
+        "Firebird",
+        "Grand Am",
+        "Bonneville"
+      ],
+      "fillIn": true,
+      "explanation": "Its windshield is broken more than once during the series.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-m-003",
+      "difficulty": "medium",
+      "prompt": "Which name does Walter Jr. choose for himself in season 2?",
+      "answer": "Flynn",
+      "aliases": [
+        "Flynn White"
+      ],
+      "distractors": [
+        "Louis",
+        "Jake",
+        "Brandon"
+      ],
+      "fillIn": true,
+      "explanation": "The name is still used for him in season 5, including at his school.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-m-004",
+      "difficulty": "medium",
+      "prompt": "Which company did Walt co-found before he became a teacher?",
+      "answer": "Gray Matter Technologies",
+      "aliases": [
+        "Gray Matter",
+        "Grey Matter"
+      ],
+      "distractors": [
+        "Madrigal Electromotive",
+        "Golden Moth Chemical",
+        "Beneke Fabricators"
+      ],
+      "fillIn": true,
+      "explanation": "The name blends the two founders' surnames: Schwartz comes from the German for \"black\".",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-m-005",
+      "difficulty": "medium",
+      "prompt": "From which South American country does Gus originally come?",
+      "answer": "Chile",
+      "aliases": [],
+      "distractors": [
+        "Peru",
+        "Argentina",
+        "Colombia"
+      ],
+      "fillIn": true,
+      "explanation": "Hank finds it odd that no record of him can be found there.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the surname of Mike, the fixer who works for Gus?",
+      "answer": "Ehrmantraut",
+      "aliases": [
+        "Mike Ehrmantraut",
+        "Ermantraut",
+        "Ehrmentraut"
+      ],
+      "distractors": [
+        "Alquist",
+        "Wachsberger",
+        "Boetticher"
+      ],
+      "fillIn": false,
+      "explanation": "He was created for the season 2 finale because the actor who plays Saul was unavailable.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-007",
+      "difficulty": "medium",
+      "prompt": "What was Mike's job in Philadelphia before he moved to New Mexico?",
+      "answer": "Police officer",
+      "aliases": [
+        "Policeman",
+        "Cop",
+        "Police"
+      ],
+      "distractors": [
+        "Firefighter",
+        "Prison guard",
+        "Boxer"
+      ],
+      "fillIn": true,
+      "explanation": "In season 3 he tells Walt a story from those days about a \"half measure\" he regrets.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the name of Mike's young granddaughter?",
+      "answer": "Kaylee",
+      "aliases": [
+        "Kaylee Ehrmantraut",
+        "Kayleigh",
+        "Kaylie"
+      ],
+      "distractors": [
+        "Stacey",
+        "Holly",
+        "Cynthia"
+      ],
+      "fillIn": true,
+      "explanation": "He sets money aside for her and takes her to the park in season 5.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the name of Saul's large, sleepy bodyguard?",
+      "answer": "Huell",
+      "aliases": [
+        "Huell Babineaux"
+      ],
+      "distractors": [
+        "Tyrus",
+        "Victor",
+        "Clovis"
+      ],
+      "fillIn": true,
+      "explanation": "Comedian Lavell Crawford plays him from season 4 onward.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-010",
+      "difficulty": "medium",
+      "prompt": "Which poison does Walt prepare for Tuco in season 2 and hide in his own home in season 5?",
+      "answer": "Ricin",
+      "aliases": [],
+      "distractors": [
+        "Arsenic",
+        "Cyanide",
+        "Strychnine"
+      ],
+      "fillIn": true,
+      "explanation": "The plan to use it on Tuco fails because of Hector, who has been watching.",
+      "tags": [
+        "plot",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-m-011",
+      "difficulty": "medium",
+      "prompt": "Inside what does Jesse hide the poison meant for Gus in season 4?",
+      "answer": "A cigarette",
+      "aliases": [
+        "Cigarette pack"
+      ],
+      "distractors": [
+        "A pen",
+        "A sugar packet",
+        "A lighter"
+      ],
+      "fillIn": true,
+      "explanation": "When it goes missing in \"End Times\", he fears that someone has swallowed the poison.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-m-012",
+      "difficulty": "medium",
+      "prompt": "To which U.S. state does Walt move under a false identity in \"Granite State\"?",
+      "answer": "New Hampshire",
+      "aliases": [
+        "NH"
+      ],
+      "distractors": [
+        "Vermont",
+        "Maine",
+        "Montana"
+      ],
+      "fillIn": true,
+      "explanation": "\"The Granite State\" is its official nickname.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-013",
+      "difficulty": "medium",
+      "prompt": "Which bakery chain does Saul work for in the Nebraska scenes of Better Call Saul?",
+      "answer": "Cinnabon",
+      "aliases": [],
+      "distractors": [
+        "Krispy Kreme",
+        "Auntie Anne's",
+        "Dunkin'"
+      ],
+      "fillIn": true,
+      "explanation": "The scenes grew out of a throwaway line Saul speaks near the end of Breaking Bad.",
+      "tags": [
+        "better-call-saul",
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-m-014",
+      "difficulty": "medium",
+      "prompt": "Which pest-control company serves as cover for Walt's crew in season 5?",
+      "answer": "Vamonos Pest",
+      "aliases": [
+        "Vámonos Pest",
+        "Vamonos",
+        "Vamanos Pest"
+      ],
+      "distractors": [
+        "Best Quality Vacuum",
+        "Golden Moth Chemical",
+        "Beneke Fabricators"
+      ],
+      "fillIn": true,
+      "explanation": "The crew works inside homes that have been tented for fumigation.",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-m-015",
+      "difficulty": "medium",
+      "prompt": "What kind of repair and sales shop is the front for Ed, who gives fugitives new identities?",
+      "answer": "Vacuum cleaner shop",
+      "aliases": [
+        "Vacuum shop",
+        "Vacuum store",
+        "Vacuum repair shop",
+        "Vacuum cleaners",
+        "Vacuums",
+        "Vacuum cleaner store"
+      ],
+      "distractors": [
+        "Shoe shop",
+        "Bicycle shop",
+        "Television shop"
+      ],
+      "fillIn": false,
+      "explanation": "Saul keeps Ed's business card locked in a safe.",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-m-016",
+      "difficulty": "medium",
+      "prompt": "Which polite but ruthless pest-control worker becomes Walt's assistant in season 5?",
+      "answer": "Todd Alquist",
+      "aliases": [
+        "Todd"
+      ],
+      "distractors": [
+        "Patrick Kuby",
+        "Tyrus Kitt",
+        "Emilio Koyama"
+      ],
+      "fillIn": true,
+      "explanation": "He first impresses Walt by finding and disabling a hidden nanny cam.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-017",
+      "difficulty": "medium",
+      "prompt": "Who is the coffee-loving chemist assigned as Walt's assistant in season 3?",
+      "answer": "Gale Boetticher",
+      "aliases": [
+        "Gale"
+      ],
+      "distractors": [
+        "Max Arciniega",
+        "Peter Schuler",
+        "Barry Goodman"
+      ],
+      "fillIn": true,
+      "explanation": "He describes himself as a libertarian and quotes poetry to Walt.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-018",
+      "difficulty": "medium",
+      "prompt": "Which American poet, who shares Walt's initials, does Gale admire?",
+      "answer": "Walt Whitman",
+      "aliases": [
+        "Whitman"
+      ],
+      "distractors": [
+        "Robert Frost",
+        "Edgar Allan Poe",
+        "William Carlos Williams"
+      ],
+      "fillIn": true,
+      "explanation": "The shared initials turn out to matter a great deal to the plot.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-m-019",
+      "difficulty": "medium",
+      "prompt": "Which room of the Whites' house is Hank in when he finally works out who he has been hunting?",
+      "answer": "The bathroom",
+      "aliases": [
+        "Toilet",
+        "Restroom",
+        "The master bathroom"
+      ],
+      "distractors": [
+        "The garage",
+        "The kitchen",
+        "The basement"
+      ],
+      "fillIn": true,
+      "explanation": "It happens at the very end of the season 5 episode \"Gliding Over All\".",
+      "tags": [
+        "plot",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the surname of Ted, Skyler's boss?",
+      "answer": "Beneke",
+      "aliases": [
+        "Ted Beneke"
+      ],
+      "distractors": [
+        "Wolynetz",
+        "Merkert",
+        "Hamlin"
+      ],
+      "fillIn": true,
+      "explanation": "He runs a manufacturing company that has been cheating on its taxes.",
+      "tags": [
+        "businesses",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-021",
+      "difficulty": "medium",
+      "prompt": "What kind of work does Skyler do when she goes back to her old office in season 2?",
+      "answer": "Bookkeeping",
+      "aliases": [
+        "Accounting",
+        "Bookkeeper",
+        "Accountant"
+      ],
+      "distractors": [
+        "Graphic design",
+        "Telephone sales",
+        "Law"
+      ],
+      "fillIn": false,
+      "explanation": "Her skill with figures later helps the family run a business of their own.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-022",
+      "difficulty": "medium",
+      "prompt": "To which Texas city is Hank transferred in season 2?",
+      "answer": "El Paso",
+      "aliases": [],
+      "distractors": [
+        "Dallas",
+        "San Antonio",
+        "Austin"
+      ],
+      "fillIn": true,
+      "explanation": "He struggles to fit in with his new colleagues and is soon back home.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "brba-m-023",
+      "difficulty": "medium",
+      "prompt": "In season 2, Danny Trejo plays an informant nicknamed after which slow-moving animal?",
+      "answer": "Tortoise",
+      "aliases": [
+        "Turtle"
+      ],
+      "distractors": [
+        "Sloth",
+        "Snail",
+        "Armadillo"
+      ],
+      "fillIn": true,
+      "explanation": "His nickname is \"Tortuga\", the Spanish word for the animal.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-024",
+      "difficulty": "medium",
+      "prompt": "In which country is Madrigal Electromotive, the parent company of Gus's restaurants, based?",
+      "answer": "Germany",
+      "aliases": [],
+      "distractors": [
+        "Switzerland",
+        "Sweden",
+        "Belgium"
+      ],
+      "fillIn": true,
+      "explanation": "The season 5 episode \"Madrigal\" opens at its headquarters.",
+      "tags": [
+        "businesses",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-m-025",
+      "difficulty": "medium",
+      "prompt": "What disaster happens in the sky above Walt's house in the season 2 finale?",
+      "answer": "A plane crash",
+      "aliases": [
+        "Mid-air collision",
+        "Plane collision",
+        "Airplane crash",
+        "Midair plane collision"
+      ],
+      "distractors": [
+        "A meteor strike",
+        "A tornado",
+        "A balloon accident"
+      ],
+      "fillIn": false,
+      "explanation": "Two aircraft collide, and wreckage falls across the neighborhood.",
+      "tags": [
+        "plot",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the job of Jane's father, Donald?",
+      "answer": "Air traffic controller",
+      "aliases": [
+        "Air traffic control",
+        "Air-traffic controller"
+      ],
+      "distractors": [
+        "Airline pilot",
+        "Flight attendant",
+        "Aircraft mechanic"
+      ],
+      "fillIn": true,
+      "explanation": "Walt has a drink beside him in a bar without knowing who he is.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-027",
+      "difficulty": "medium",
+      "prompt": "How is Hector Salamanca related to Tuco?",
+      "answer": "Uncle",
+      "aliases": [
+        "His uncle",
+        "Tío"
+      ],
+      "distractors": [
+        "Grandfather",
+        "Brother",
+        "Godfather"
+      ],
+      "fillIn": true,
+      "explanation": "Tuco looks after him at a remote desert house in season 2.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-m-028",
+      "difficulty": "medium",
+      "prompt": "What weapon do Hector's silent twin nephews bring to Walt's house in season 3?",
+      "answer": "An axe",
+      "aliases": [
+        "Ax"
+      ],
+      "distractors": [
+        "A crossbow",
+        "A sword",
+        "A harpoon"
+      ],
+      "fillIn": true,
+      "explanation": "They leave without using it after getting a one-word text message.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-m-029",
+      "difficulty": "medium",
+      "prompt": "What does Walter Jr. create in season 2 to raise money for his father's treatment?",
+      "answer": "A website",
+      "aliases": [
+        "Web page",
+        "Webpage",
+        "Donation website"
+      ],
+      "distractors": [
+        "A raffle",
+        "A charity run",
+        "A bake sale"
+      ],
+      "fillIn": true,
+      "explanation": "Saul uses it to feed Walt's own cash back to him as donations.",
+      "tags": [
+        "family",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-m-030",
+      "difficulty": "medium",
+      "prompt": "Which instrument does Skinny Pete turn out to play well in the season 5 episode \"Hazard Pay\"?",
+      "answer": "Piano",
+      "aliases": [
+        "Keyboard",
+        "Electric piano",
+        "Keyboards"
+      ],
+      "distractors": [
+        "Violin",
+        "Trumpet",
+        "Guitar"
+      ],
+      "fillIn": true,
+      "explanation": "Actor Charles Baker really can play, and he performs a piece by C. P. E. Bach.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-031",
+      "difficulty": "medium",
+      "prompt": "For which science-fiction series does Badger describe his own script idea in \"Blood Money\"?",
+      "answer": "Star Trek",
+      "aliases": [],
+      "distractors": [
+        "Doctor Who",
+        "Battlestar Galactica",
+        "Stargate"
+      ],
+      "fillIn": true,
+      "explanation": "His plot involves a pie-eating contest on board the ship.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-032",
+      "difficulty": "medium",
+      "prompt": "What does Hank call the beer he brews in his garage?",
+      "answer": "Schraderbräu",
+      "aliases": [
+        "Schraderbrau",
+        "Schrader Brau",
+        "Schrader Bräu"
+      ],
+      "distractors": [
+        "Löwenbräu",
+        "Warsteiner",
+        "Paulaner"
+      ],
+      "fillIn": true,
+      "explanation": "He sings a little tune about it while filling the bottles.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-m-033",
+      "difficulty": "medium",
+      "prompt": "Which song by Badfinger plays over the final scene of Breaking Bad?",
+      "answer": "Baby Blue",
+      "aliases": [],
+      "distractors": [
+        "Day After Day",
+        "No Matter What",
+        "Come and Get It"
+      ],
+      "fillIn": true,
+      "explanation": "Vince Gilligan picked it as a nod to the color of Walt's product.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-034",
+      "difficulty": "medium",
+      "prompt": "Which English poet wrote the poem that shares its title with the episode \"Ozymandias\"?",
+      "answer": "Percy Bysshe Shelley",
+      "aliases": [
+        "Shelley",
+        "Percy Shelley"
+      ],
+      "distractors": [
+        "John Keats",
+        "Lord Byron",
+        "William Wordsworth"
+      ],
+      "fillIn": true,
+      "explanation": "Bryan Cranston recited the poem in a trailer for the last run of episodes.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-m-035",
+      "difficulty": "medium",
+      "prompt": "Where in his house is Walt when he breaks into desperate laughter near the end of season 4?",
+      "answer": "The crawl space",
+      "aliases": [
+        "Crawlspace",
+        "Under the house"
+      ],
+      "distractors": [
+        "The attic",
+        "The garage",
+        "The swimming pool"
+      ],
+      "fillIn": true,
+      "explanation": "He has just learned that most of the cash stored there is gone.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-m-036",
+      "difficulty": "medium",
+      "prompt": "Which Dodge does Walt buy for his son in season 4?",
+      "answer": "Challenger",
+      "aliases": [
+        "Dodge Challenger"
+      ],
+      "distractors": [
+        "Charger",
+        "Viper",
+        "Durango"
+      ],
+      "fillIn": false,
+      "explanation": "Skyler insists that it be returned because it does not fit their cover story.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-m-037",
+      "difficulty": "medium",
+      "prompt": "What does Jesse give Walt for his 51st birthday?",
+      "answer": "A watch",
+      "aliases": [
+        "Wristwatch"
+      ],
+      "distractors": [
+        "A pen",
+        "A hat",
+        "A chess set"
+      ],
+      "fillIn": true,
+      "explanation": "Walt shows it to Skyler as proof that people can change their minds about him.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-m-038",
+      "difficulty": "medium",
+      "prompt": "Which nervous executive from Houston supplies the crew in season 5?",
+      "answer": "Lydia Rodarte-Quayle",
+      "aliases": [
+        "Lydia",
+        "Lydia Rodarte Quayle"
+      ],
+      "distractors": [
+        "Gretchen Schwartz",
+        "Carmen Molina",
+        "Paige Novick"
+      ],
+      "fillIn": true,
+      "explanation": "She is played by the Scottish actress Laura Fraser.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-039",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Gus in Breaking Bad and Better Call Saul?",
+      "answer": "Giancarlo Esposito",
+      "aliases": [
+        "Esposito"
+      ],
+      "distractors": [
+        "Steven Bauer",
+        "Raymond Cruz",
+        "Michael Mando"
+      ],
+      "fillIn": true,
+      "explanation": "He has said that yoga helped him find the character's stillness.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-m-040",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Saul?",
+      "answer": "Bob Odenkirk",
+      "aliases": [
+        "Odenkirk"
+      ],
+      "distractors": [
+        "Bill Burr",
+        "Patrick Fabian",
+        "John de Lancie"
+      ],
+      "fillIn": true,
+      "explanation": "He was first offered a guest role of only four episodes.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-m-041",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Hank?",
+      "answer": "Dean Norris",
+      "aliases": [
+        "Norris"
+      ],
+      "distractors": [
+        "Jonathan Banks",
+        "Michael Bowen",
+        "Christopher Cousins"
+      ],
+      "fillIn": true,
+      "explanation": "The character was first conceived mainly as comic relief.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-m-042",
+      "difficulty": "medium",
+      "prompt": "In which sitcom did Walt's actor play the father, Hal, before Breaking Bad?",
+      "answer": "Malcolm in the Middle",
+      "aliases": [
+        "Malcolm"
+      ],
+      "distractors": [
+        "Everybody Loves Raymond",
+        "The King of Queens",
+        "Home Improvement"
+      ],
+      "fillIn": true,
+      "explanation": "That comic role made AMC hesitate before casting him.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-m-043",
+      "difficulty": "medium",
+      "prompt": "Which fellow lawyer marries Saul in Better Call Saul?",
+      "answer": "Kim Wexler",
+      "aliases": [
+        "Kim"
+      ],
+      "distractors": [
+        "Erin Brill",
+        "Paige Novick",
+        "Suzanne Ericsen"
+      ],
+      "fillIn": true,
+      "explanation": "The two first meet while working at the same large law firm.",
+      "tags": [
+        "better-call-saul",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-044",
+      "difficulty": "medium",
+      "prompt": "Who is Saul's older brother in Better Call Saul?",
+      "answer": "Chuck McGill",
+      "aliases": [
+        "Chuck",
+        "Charles McGill"
+      ],
+      "distractors": [
+        "Howard Hamlin",
+        "Marco Pasternak",
+        "Cliff Main"
+      ],
+      "fillIn": true,
+      "explanation": "He is a respected lawyer who secretly blocks his brother's career.",
+      "tags": [
+        "better-call-saul",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-m-045",
+      "difficulty": "medium",
+      "prompt": "Who owns the car wash where Walt works in the first episode?",
+      "answer": "Bogdan Wolynetz",
+      "aliases": [
+        "Bogdan"
+      ],
+      "distractors": [
+        "Old Joe",
+        "Clovis",
+        "Lawson"
+      ],
+      "fillIn": true,
+      "explanation": "His bushy eyebrows feature in Walt's furious resignation.",
+      "tags": [
+        "businesses",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-046",
+      "difficulty": "medium",
+      "prompt": "Who is Hank's partner and close friend at work?",
+      "answer": "Steve Gomez",
+      "aliases": [
+        "Gomez",
+        "Steven Gomez",
+        "Gomie",
+        "Gomey"
+      ],
+      "distractors": [
+        "George Merkert",
+        "Tim Roberts",
+        "Austin Ramey"
+      ],
+      "fillIn": true,
+      "explanation": "He takes the transfer to Texas in season 3 after Hank backs out.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-047",
+      "difficulty": "medium",
+      "prompt": "What is the name of Andrea's young son, whom Jesse becomes close to?",
+      "answer": "Brock",
+      "aliases": [
+        "Brock Cantillo"
+      ],
+      "distractors": [
+        "Tomás",
+        "Jake",
+        "Louis"
+      ],
+      "fillIn": true,
+      "explanation": "His sudden illness late in season 4 turns Jesse's loyalties around.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-m-048",
+      "difficulty": "medium",
+      "prompt": "Which kind of game center does Saul push Walt to buy as a front in season 3?",
+      "answer": "Laser tag",
+      "aliases": [
+        "Laser tag arcade",
+        "Laser tag arena",
+        "Lazer tag"
+      ],
+      "distractors": [
+        "Bowling",
+        "Miniature golf",
+        "Paintball"
+      ],
+      "fillIn": true,
+      "explanation": "Skyler argues that nobody would believe Walt would buy such a place.",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-m-049",
+      "difficulty": "medium",
+      "prompt": "In which U.S. state does Jesse start a new life at the end of the film El Camino?",
+      "answer": "Alaska",
+      "aliases": [],
+      "distractors": [
+        "Oregon",
+        "Hawaii",
+        "Wyoming"
+      ],
+      "fillIn": true,
+      "explanation": "The idea comes from a riverside talk with Mike shown at the start of the film.",
+      "tags": [
+        "el-camino",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-m-050",
+      "difficulty": "medium",
+      "prompt": "What spirit does Gus bring as a gift for Don Eladio in the season 4 episode \"Salud\"?",
+      "answer": "Tequila",
+      "aliases": [],
+      "distractors": [
+        "Rum",
+        "Vodka",
+        "Brandy"
+      ],
+      "fillIn": true,
+      "explanation": "Gus drinks the first glass himself to put his host at ease.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the name of the high school where Walt teaches?",
+      "answer": "J.P. Wynne High School",
+      "aliases": [
+        "J.P. Wynne",
+        "Wynne",
+        "Wynne High School",
+        "JP Wynne High School",
+        "JP Wynne"
+      ],
+      "distractors": [
+        "Del Norte High School",
+        "La Cueva High School",
+        "Rio Rancho High School"
+      ],
+      "fillIn": true,
+      "explanation": "Vince Gilligan borrowed the name from a school he attended as a boy in Virginia.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "brba-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the name of the street where the White family lives?",
+      "answer": "Negra Arroyo Lane",
+      "aliases": [
+        "308 Negra Arroyo Lane",
+        "Negra Arroyo"
+      ],
+      "distractors": [
+        "Candelaria Road",
+        "Juan Tabo Boulevard",
+        "Isleta Boulevard"
+      ],
+      "fillIn": true,
+      "explanation": "The number of the house is 308.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-h-003",
+      "difficulty": "hard",
+      "prompt": "The title of the last episode, \"Felina\", is an anagram of which word?",
+      "answer": "Finale",
+      "aliases": [],
+      "distractors": [
+        "Flannel",
+        "Feline",
+        "Fragile"
+      ],
+      "fillIn": false,
+      "explanation": "It also nods to Feleena, the woman in Marty Robbins's song \"El Paso\".",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-004",
+      "difficulty": "hard",
+      "prompt": "Which sweetener does Lydia always stir into her tea?",
+      "answer": "Stevia",
+      "aliases": [],
+      "distractors": [
+        "Honey",
+        "Agave syrup",
+        "Maple syrup"
+      ],
+      "fillIn": true,
+      "explanation": "Her usual order is chamomile tea with soy milk.",
+      "tags": [
+        "objects",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-h-005",
+      "difficulty": "hard",
+      "prompt": "Four season 2 titles form a hidden message: \"Seven Thirty-Seven\", \"Down\", \"Over\" and which other?",
+      "answer": "ABQ",
+      "aliases": [],
+      "distractors": [
+        "Breakage",
+        "Phoenix",
+        "Mandala"
+      ],
+      "fillIn": false,
+      "explanation": "Read together, the four titles foretell the event that ends the season.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-006",
+      "difficulty": "hard",
+      "prompt": "Which airline's Flight 515 is involved in the disaster at the end of season 2?",
+      "answer": "Wayfarer",
+      "aliases": [
+        "Wayfarer Airlines",
+        "Wayfarer 515"
+      ],
+      "distractors": [
+        "Oceanic",
+        "Pan Am",
+        "Ajira"
+      ],
+      "fillIn": true,
+      "explanation": "The ribbons people wear in its memory appear early in season 3.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-h-007",
+      "difficulty": "hard",
+      "prompt": "Which fictional brand is on the bottle Gus gives Don Eladio in \"Salud\"?",
+      "answer": "Zafiro Añejo",
+      "aliases": [
+        "Zafiro"
+      ],
+      "distractors": [
+        "Don Julio",
+        "Patrón",
+        "Herradura"
+      ],
+      "fillIn": true,
+      "explanation": "The same brand and bottle design turn up again in Better Call Saul.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-h-008",
+      "difficulty": "hard",
+      "prompt": "What is the name of the nursing home where Hector lives?",
+      "answer": "Casa Tranquila",
+      "aliases": [],
+      "distractors": [
+        "Sandpiper Crossing",
+        "Shady Pines",
+        "Green Grove"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is Spanish for \"quiet house\".",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "brba-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the name of Gus's industrial laundry?",
+      "answer": "Lavandería Brillante",
+      "aliases": [
+        "Lavanderia Brilliante",
+        "Brillante"
+      ],
+      "distractors": [
+        "Golden Moth Chemical",
+        "Vamonos Pest",
+        "Beneke Fabricators"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is Spanish for \"bright laundry\".",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-h-010",
+      "difficulty": "hard",
+      "prompt": "Who runs the junkyard where the RV is crushed in season 3?",
+      "answer": "Old Joe",
+      "aliases": [
+        "Joe"
+      ],
+      "distractors": [
+        "Clovis",
+        "Lawson",
+        "Ira"
+      ],
+      "fillIn": true,
+      "explanation": "He later lends Walt's crew some heavy equipment in the season 5 premiere.",
+      "tags": [
+        "characters",
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-h-011",
+      "difficulty": "hard",
+      "prompt": "Which friend sold Jesse the RV, which really belonged to the friend's mother?",
+      "answer": "Combo",
+      "aliases": [
+        "Combo Ortega",
+        "Christian Ortega"
+      ],
+      "distractors": [
+        "Badger",
+        "Skinny Pete",
+        "Emilio"
+      ],
+      "fillIn": true,
+      "explanation": "A season 3 flashback shows he took the last $1,400 Jesse had for it.",
+      "tags": [
+        "characters",
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-h-012",
+      "difficulty": "hard",
+      "prompt": "On what does Walt keep a record of the coordinates of his buried money?",
+      "answer": "A lottery ticket",
+      "aliases": [
+        "Lotto ticket"
+      ],
+      "distractors": [
+        "A restaurant receipt",
+        "A postcard",
+        "A dollar bill"
+      ],
+      "fillIn": true,
+      "explanation": "He sticks it on the refrigerator door at home.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-h-013",
+      "difficulty": "hard",
+      "prompt": "What does Walt press to set off the machine gun hidden in his car in the last episode?",
+      "answer": "His car key remote",
+      "aliases": [
+        "Car key",
+        "Car keys",
+        "Key fob",
+        "Car key fob",
+        "Car remote"
+      ],
+      "distractors": [
+        "A cell phone",
+        "A garage door opener",
+        "A stopwatch"
+      ],
+      "fillIn": false,
+      "explanation": "It is part of the plan he puts together in the last episode.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-h-014",
+      "difficulty": "hard",
+      "prompt": "Which TV host interviews Gretchen and Elliott while Walt watches in \"Granite State\"?",
+      "answer": "Charlie Rose",
+      "aliases": [],
+      "distractors": [
+        "Larry King",
+        "Dan Rather",
+        "Barbara Walters"
+      ],
+      "fillIn": true,
+      "explanation": "The host appears as himself, and the interview makes Walt change his plans.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-015",
+      "difficulty": "hard",
+      "prompt": "What job has Skyler taken by the time of \"Granite State\"?",
+      "answer": "Taxi dispatcher",
+      "aliases": [
+        "Dispatcher",
+        "Cab dispatcher"
+      ],
+      "distractors": [
+        "Waitress",
+        "Supermarket cashier",
+        "School secretary"
+      ],
+      "fillIn": true,
+      "explanation": "By then she and the children have had to leave their home.",
+      "tags": [
+        "characters",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-h-016",
+      "difficulty": "hard",
+      "prompt": "What is Skyler's maiden name, which Walt also uses as an alias in season 5?",
+      "answer": "Lambert",
+      "aliases": [
+        "Skyler Lambert",
+        "Mr. Lambert"
+      ],
+      "distractors": [
+        "Costner",
+        "Blattner",
+        "Ericsen"
+      ],
+      "fillIn": true,
+      "explanation": "The name is on the New Hampshire driver's license he shows a waitress.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-h-017",
+      "difficulty": "hard",
+      "prompt": "Which 1980s song does Gale sing in the karaoke video seen in season 4?",
+      "answer": "Major Tom (Coming Home)",
+      "aliases": [
+        "Major Tom",
+        "Coming Home"
+      ],
+      "distractors": [
+        "Space Oddity",
+        "99 Luftballons",
+        "Rocket Man"
+      ],
+      "fillIn": false,
+      "explanation": "It was a hit for the German singer Peter Schilling, and the video has Thai subtitles.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-018",
+      "difficulty": "hard",
+      "prompt": "Whose museum do Jesse and Jane visit in a flashback at the start of \"Abiquiu\"?",
+      "answer": "Georgia O'Keeffe",
+      "aliases": [
+        "O'Keeffe",
+        "Georgia O'Keefe"
+      ],
+      "distractors": [
+        "Frida Kahlo",
+        "Mary Cassatt",
+        "Andy Warhol"
+      ],
+      "fillIn": true,
+      "explanation": "They disagree about why the artist kept painting the same door.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-019",
+      "difficulty": "hard",
+      "prompt": "Which superhero of her own invention does Jane draw and slip under Jesse's door?",
+      "answer": "Apology Girl",
+      "aliases": [],
+      "distractors": [
+        "Squirrel Girl",
+        "Supergirl",
+        "Batgirl"
+      ],
+      "fillIn": true,
+      "explanation": "She had pretended in front of her father that Jesse was only a tenant.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-h-020",
+      "difficulty": "hard",
+      "prompt": "Besides managing apartments, what does Jane do for a living?",
+      "answer": "Tattoo artist",
+      "aliases": [
+        "Tattooist",
+        "She is a tattoo artist"
+      ],
+      "distractors": [
+        "Photographer",
+        "Hairdresser",
+        "Art teacher"
+      ],
+      "fillIn": true,
+      "explanation": "Even so, she has no ink of her own.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-h-021",
+      "difficulty": "hard",
+      "prompt": "Where is Walt found wandering when he fakes a memory loss in season 2?",
+      "answer": "A supermarket",
+      "aliases": [
+        "Grocery store",
+        "Supermarket aisle"
+      ],
+      "distractors": [
+        "A church",
+        "A bus station",
+        "A library"
+      ],
+      "fillIn": true,
+      "explanation": "He uses the act to explain several days when his family could not find him.",
+      "tags": [
+        "plot",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-h-022",
+      "difficulty": "hard",
+      "prompt": "Into which river does Hank throw his trophy from the Tuco case?",
+      "answer": "The Rio Grande",
+      "aliases": [],
+      "distractors": [
+        "The Pecos River",
+        "The Colorado River",
+        "The Gila River"
+      ],
+      "fillIn": true,
+      "explanation": "The trophy is Tuco's dental grill, set in a clear block by his colleagues.",
+      "tags": [
+        "places",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-h-023",
+      "difficulty": "hard",
+      "prompt": "Who gives Hector his bell in Better Call Saul?",
+      "answer": "Lalo Salamanca",
+      "aliases": [
+        "Lalo",
+        "Eduardo Salamanca"
+      ],
+      "distractors": [
+        "Nacho Varga",
+        "Juan Bolsa",
+        "Arturo Colón"
+      ],
+      "fillIn": true,
+      "explanation": "It came from the front desk of a hotel.",
+      "tags": [
+        "better-call-saul",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-h-024",
+      "difficulty": "hard",
+      "prompt": "Which Salamanca lieutenant in Better Call Saul has a father who runs an upholstery shop?",
+      "answer": "Nacho Varga",
+      "aliases": [
+        "Nacho",
+        "Ignacio Varga"
+      ],
+      "distractors": [
+        "Arturo Colón",
+        "Domingo Molina",
+        "Gonzo"
+      ],
+      "fillIn": true,
+      "explanation": "A name Saul blurts out in his first Breaking Bad episode inspired the character.",
+      "tags": [
+        "better-call-saul",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-h-025",
+      "difficulty": "hard",
+      "prompt": "What does Saul's brother in Better Call Saul believe makes him physically ill?",
+      "answer": "Electricity",
+      "aliases": [
+        "Electromagnetic fields",
+        "Electromagnetism",
+        "Electronics",
+        "Electromagnetic waves"
+      ],
+      "distractors": [
+        "Sunlight",
+        "Dust mites",
+        "Tap water"
+      ],
+      "fillIn": true,
+      "explanation": "He lights his home with lanterns and has visitors leave their phones outside.",
+      "tags": [
+        "better-call-saul"
+      ]
+    },
+    {
+      "id": "brba-h-026",
+      "difficulty": "hard",
+      "prompt": "What stolen item does Marie give Skyler at her baby shower in season 1?",
+      "answer": "A tiara",
+      "aliases": [
+        "Baby tiara"
+      ],
+      "distractors": [
+        "A silver rattle",
+        "A music box",
+        "A cashmere blanket"
+      ],
+      "fillIn": true,
+      "explanation": "Skyler finds out it was stolen when she tries to return it to the store.",
+      "tags": [
+        "objects",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-h-027",
+      "difficulty": "hard",
+      "prompt": "Which brand of watch does Jesse give Walt in \"Fifty-One\"?",
+      "answer": "TAG Heuer",
+      "aliases": [
+        "Tag",
+        "Heuer",
+        "TAG Heuer Monaco"
+      ],
+      "distractors": [
+        "Rolex",
+        "Omega",
+        "Breitling"
+      ],
+      "fillIn": true,
+      "explanation": "The model is a Monaco, the kind Steve McQueen wore in the film Le Mans.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-h-028",
+      "difficulty": "hard",
+      "prompt": "For how much money does Walt sell his Pontiac to a mechanic in \"Fifty-One\"?",
+      "answer": "$50",
+      "aliases": [
+        "50 dollars"
+      ],
+      "distractors": [
+        "$100",
+        "$500",
+        "$1,000"
+      ],
+      "fillIn": false,
+      "explanation": "He then leases two far flashier cars for himself and his son.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-h-029",
+      "difficulty": "hard",
+      "prompt": "For how much did Walt sell his share of Gray Matter, as he tells Jesse in \"Buyout\"?",
+      "answer": "$5,000",
+      "aliases": [
+        "5000 dollars"
+      ],
+      "distractors": [
+        "$500",
+        "$50,000",
+        "$500,000"
+      ],
+      "fillIn": false,
+      "explanation": "He says that the company went on to be worth billions.",
+      "tags": [
+        "businesses",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-h-030",
+      "difficulty": "hard",
+      "prompt": "What creature does the boy on the dirt bike put in a jar at the start of \"Dead Freight\"?",
+      "answer": "A tarantula",
+      "aliases": [
+        "Spider"
+      ],
+      "distractors": [
+        "A scorpion",
+        "A lizard",
+        "A rattlesnake"
+      ],
+      "fillIn": true,
+      "explanation": "The meaning of the scene only becomes clear in the episode's last moments.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-031",
+      "difficulty": "hard",
+      "prompt": "Which broken object warns Walt that his prisoner Krazy-8 plans to attack him in season 1?",
+      "answer": "A plate",
+      "aliases": [
+        "Dinner plate",
+        "Broken plate"
+      ],
+      "distractors": [
+        "A mirror",
+        "A beer bottle",
+        "A window"
+      ],
+      "fillIn": true,
+      "explanation": "Walt pieces it back together and finds that one sharp piece is missing.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-h-032",
+      "difficulty": "hard",
+      "prompt": "Which filmmaker directed the episodes \"Fly\", \"Fifty-One\" and \"Ozymandias\"?",
+      "answer": "Rian Johnson",
+      "aliases": [
+        "Johnson"
+      ],
+      "distractors": [
+        "Edgar Wright",
+        "David Slade",
+        "Sam Raimi"
+      ],
+      "fillIn": true,
+      "explanation": "He later wrote and directed the mystery film Knives Out.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-h-033",
+      "difficulty": "hard",
+      "prompt": "Who composed the original score and main theme for Breaking Bad?",
+      "answer": "Dave Porter",
+      "aliases": [
+        "Porter"
+      ],
+      "distractors": [
+        "Ramin Djawadi",
+        "Bear McCreary",
+        "Jeff Beal"
+      ],
+      "fillIn": true,
+      "explanation": "A resonator guitar features in the theme.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-h-034",
+      "difficulty": "hard",
+      "prompt": "Which cast member won supporting actress Emmys for Breaking Bad in both 2013 and 2014?",
+      "answer": "Anna Gunn",
+      "aliases": [
+        "Gunn"
+      ],
+      "distractors": [
+        "Betsy Brandt",
+        "Krysten Ritter",
+        "Laura Fraser"
+      ],
+      "fillIn": true,
+      "explanation": "They were for the episodes \"Fifty-One\" and \"Ozymandias\".",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-h-035",
+      "difficulty": "hard",
+      "prompt": "Which actor plays Todd in Breaking Bad and El Camino?",
+      "answer": "Jesse Plemons",
+      "aliases": [
+        "Plemons"
+      ],
+      "distractors": [
+        "Kevin Rankin",
+        "Scott MacArthur",
+        "Matt Jones"
+      ],
+      "fillIn": true,
+      "explanation": "Vince Gilligan has called Todd a weirdly likeable sociopath.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-h-036",
+      "difficulty": "hard",
+      "prompt": "For which 1990s science-fiction series did Vince Gilligan write before Breaking Bad?",
+      "answer": "The X-Files",
+      "aliases": [
+        "X Files"
+      ],
+      "distractors": [
+        "Babylon 5",
+        "Sliders",
+        "Stargate SG-1"
+      ],
+      "fillIn": true,
+      "explanation": "He met his future leading man on an episode called \"Drive\".",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-h-037",
+      "difficulty": "hard",
+      "prompt": "Which agency does Kuby claim to represent when he pressures the car wash owner to sell?",
+      "answer": "EPA",
+      "aliases": [
+        "Environmental Protection Agency"
+      ],
+      "distractors": [
+        "OSHA",
+        "IRS",
+        "Health Department"
+      ],
+      "fillIn": false,
+      "explanation": "He says that the water running off the site is contaminated.",
+      "tags": [
+        "plot",
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-h-038",
+      "difficulty": "hard",
+      "prompt": "At which landmark does Skyler stop to think about running away in \"Cornered\"?",
+      "answer": "Four Corners Monument",
+      "aliases": [
+        "Four Corners"
+      ],
+      "distractors": [
+        "Hoover Dam",
+        "Gateway Arch",
+        "Carlsbad Caverns"
+      ],
+      "fillIn": true,
+      "explanation": "New Mexico, Arizona, Utah and Colorado all meet there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "brba-h-039",
+      "difficulty": "hard",
+      "prompt": "At which card game does Skyler claim Walt won the family's money?",
+      "answer": "Blackjack",
+      "aliases": [
+        "Black jack",
+        "21"
+      ],
+      "distractors": [
+        "Poker",
+        "Baccarat",
+        "Gin rummy"
+      ],
+      "fillIn": true,
+      "explanation": "She invents the story to explain how they can pay for Hank's therapy.",
+      "tags": [
+        "plot",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-h-040",
+      "difficulty": "hard",
+      "prompt": "Which make of car does Gus drive in Breaking Bad?",
+      "answer": "Volvo",
+      "aliases": [],
+      "distractors": [
+        "Subaru",
+        "Buick",
+        "Mercedes-Benz"
+      ],
+      "fillIn": true,
+      "explanation": "It is a modest station wagon, in keeping with his low-key public image.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-h-041",
+      "difficulty": "hard",
+      "prompt": "Which make of car does Saul drive in Breaking Bad?",
+      "answer": "Cadillac",
+      "aliases": [
+        "Cadillac DeVille",
+        "Caddy"
+      ],
+      "distractors": [
+        "Lincoln",
+        "Jaguar",
+        "Buick"
+      ],
+      "fillIn": true,
+      "explanation": "It is a white DeVille with a tag that reads LWYRUP.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-h-042",
+      "difficulty": "hard",
+      "prompt": "Under what street name are federal agents looking for Jesse in the first episode?",
+      "answer": "Cap'n Cook",
+      "aliases": [
+        "Captain Cook",
+        "Capn Cook"
+      ],
+      "distractors": [
+        "Krazy-8",
+        "No-Doze",
+        "Gonzo"
+      ],
+      "fillIn": true,
+      "explanation": "The tag on his car in that episode reads THE CAPN.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-h-043",
+      "difficulty": "hard",
+      "prompt": "Which folk saint's shrine do the Salamanca twins visit at the start of season 3?",
+      "answer": "Santa Muerte",
+      "aliases": [
+        "Saint Death",
+        "Holy Death",
+        "Our Lady of Holy Death"
+      ],
+      "distractors": [
+        "Jesús Malverde",
+        "Our Lady of Guadalupe",
+        "Saint Jude"
+      ],
+      "fillIn": true,
+      "explanation": "They leave a drawing of the man they are hunting there.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-044",
+      "difficulty": "hard",
+      "prompt": "What is the job of Hugo, who is arrested after Walt's lab equipment goes missing in season 1?",
+      "answer": "School janitor",
+      "aliases": [
+        "Janitor",
+        "Custodian",
+        "School custodian"
+      ],
+      "distractors": [
+        "Bus driver",
+        "Gym teacher",
+        "Cafeteria cook"
+      ],
+      "fillIn": false,
+      "explanation": "He had been kind to Walt when chemotherapy made him ill at work.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-h-045",
+      "difficulty": "hard",
+      "prompt": "Which country singer is on the T-shirts Walt and Jesse wear in the season 4 premiere?",
+      "answer": "Kenny Rogers",
+      "aliases": [],
+      "distractors": [
+        "Willie Nelson",
+        "Johnny Cash",
+        "Garth Brooks"
+      ],
+      "fillIn": true,
+      "explanation": "Vince Gilligan has said he thinks Mike just bought the first clean clothes he could find.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-046",
+      "difficulty": "hard",
+      "prompt": "What does Jesse ride alone to clear his head in the season 4 episode \"Open House\"?",
+      "answer": "A go-kart",
+      "aliases": [
+        "Go-karts",
+        "Go karts",
+        "Go cart",
+        "Kart"
+      ],
+      "distractors": [
+        "A roller coaster",
+        "A jet ski",
+        "A snowmobile"
+      ],
+      "fillIn": true,
+      "explanation": "Aaron Paul and the crew often raced them between episodes, which gave the writers the idea.",
+      "tags": [
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-h-047",
+      "difficulty": "hard",
+      "prompt": "In which household gadget does Walt plant a fake cigarette for Jesse to find in \"Madrigal\"?",
+      "answer": "A Roomba",
+      "aliases": [
+        "Robot vacuum",
+        "Robot vacuum cleaner",
+        "Vacuum cleaner",
+        "Robotic vacuum"
+      ],
+      "distractors": [
+        "A toaster",
+        "A games console",
+        "A stereo"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse bought it during his spending spree in season 4.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-h-048",
+      "difficulty": "hard",
+      "prompt": "Complete Walt's warning to Hank at the end of \"Blood Money\": \"Maybe your best course would be to ...\"",
+      "answer": "Tread lightly",
+      "aliases": [],
+      "distractors": [
+        "Look away",
+        "Walk softly",
+        "Forget it"
+      ],
+      "fillIn": false,
+      "explanation": "It follows Hank telling Walt that he does not know who he is.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-049",
+      "difficulty": "hard",
+      "prompt": "At which restaurant chain does Walt sit alone on his 52nd birthday in the season 5 premiere?",
+      "answer": "Denny's",
+      "aliases": [],
+      "distractors": [
+        "IHOP",
+        "Waffle House",
+        "Cracker Barrel"
+      ],
+      "fillIn": true,
+      "explanation": "He then meets an arms dealer there to pick up some keys.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-h-050",
+      "difficulty": "hard",
+      "prompt": "What kind of machine have Spooge and his partner stolen in the season 2 episode \"Peekaboo\"?",
+      "answer": "An ATM",
+      "aliases": [
+        "Cash machine",
+        "Cash dispenser",
+        "Automated teller machine"
+      ],
+      "distractors": [
+        "A slot machine",
+        "A vending machine",
+        "A jukebox"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse spends much of the episode looking after the couple's neglected little boy.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-001",
+      "difficulty": "expert",
+      "prompt": "Which arms dealer sells Walt a revolver in season 4 and a much bigger weapon in season 5?",
+      "answer": "Lawson",
+      "aliases": [],
+      "distractors": [
+        "Declan",
+        "Clovis",
+        "Kenny"
+      ],
+      "fillIn": true,
+      "explanation": "He is played by Jim Beaver, who was also a regular in the western series Deadwood.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-002",
+      "difficulty": "expert",
+      "prompt": "What is the name of Andrea's younger brother in season 3?",
+      "answer": "Tomás Cantillo",
+      "aliases": [
+        "Tomás",
+        "Tomas"
+      ],
+      "distractors": [
+        "Jake",
+        "Emilio",
+        "Drew"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse realizes that the boy is linked to the loss of his friend Combo.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-003",
+      "difficulty": "expert",
+      "prompt": "Who owns the lot where Jesse stores the RV in season 2?",
+      "answer": "Clovis",
+      "aliases": [],
+      "distractors": [
+        "Ira",
+        "Bogdan",
+        "Declan"
+      ],
+      "fillIn": true,
+      "explanation": "He also sells Jesse a used Toyota Tercel.",
+      "tags": [
+        "characters",
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-x-004",
+      "difficulty": "expert",
+      "prompt": "Which 2007 family film does Walt find two copies of in his snowbound cabin?",
+      "answer": "Mr. Magorium's Wonder Emporium",
+      "aliases": [
+        "Mr. Magorium",
+        "Magorium's Wonder Emporium",
+        "Mister Magorium's Wonder Emporium"
+      ],
+      "distractors": [
+        "The Golden Compass",
+        "Bridge to Terabithia",
+        "Enchanted"
+      ],
+      "fillIn": false,
+      "explanation": "The joke came out of the writers' room, and Vince Gilligan decided there should be two copies.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-005",
+      "difficulty": "expert",
+      "prompt": "Which Thomas Dolby song is Todd's ringtone for Walt in season 5?",
+      "answer": "She Blinded Me with Science",
+      "aliases": [
+        "Blinded Me with Science"
+      ],
+      "distractors": [
+        "Hyperactive!",
+        "Europa and the Pirate Twins",
+        "One of Our Submarines"
+      ],
+      "fillIn": false,
+      "explanation": "In the last episode, his ringtone for Lydia is a song made famous by Groucho Marx.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the boy on the dirt bike in \"Dead Freight\"?",
+      "answer": "Drew Sharp",
+      "aliases": [
+        "Drew"
+      ],
+      "distractors": [
+        "Louis Corbett",
+        "Jake Pinkman",
+        "Brock Cantillo"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse later tries to send half of his money to the boy's parents.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-007",
+      "difficulty": "expert",
+      "prompt": "\"Dead Freight\" was first given which title, dropped because a Steven Seagal film already used it?",
+      "answer": "Dark Territory",
+      "aliases": [],
+      "distractors": [
+        "Everybody Wins",
+        "Hazard Pay",
+        "Runaway Train"
+      ],
+      "fillIn": true,
+      "explanation": "It is a railroad term for a stretch of line without signals.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-008",
+      "difficulty": "expert",
+      "prompt": "At which bank does Mike's lawyer keep the safe-deposit boxes in season 5?",
+      "answer": "Cradock Marine Bank",
+      "aliases": [
+        "Cradock Marine",
+        "Craddock Marine Bank"
+      ],
+      "distractors": [
+        "Mesa Verde Bank",
+        "Wells Fargo",
+        "Bank of America"
+      ],
+      "fillIn": true,
+      "explanation": "He charms the employee in charge of the vault with baked treats.",
+      "tags": [
+        "businesses",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-x-009",
+      "difficulty": "expert",
+      "prompt": "Which company, run by Duane Chow, supplies Gus's operation?",
+      "answer": "Golden Moth Chemical",
+      "aliases": [
+        "Golden Moth",
+        "Golden Moth Chemicals"
+      ],
+      "distractors": [
+        "Gray Matter Technologies",
+        "Beneke Fabricators",
+        "Best Quality Vacuum"
+      ],
+      "fillIn": true,
+      "explanation": "Mike pays the company a visit in the season 3 finale, \"Full Measure\".",
+      "tags": [
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-x-010",
+      "difficulty": "expert",
+      "prompt": "Gus's old partner Max Arciniega shares his name with the actor who plays which dealer in season 1?",
+      "answer": "Krazy-8",
+      "aliases": [
+        "Krazy 8",
+        "Crazy 8",
+        "Crazy Eight",
+        "Domingo Molina",
+        "Domingo"
+      ],
+      "distractors": [
+        "Combo",
+        "Tuco",
+        "No-Doze"
+      ],
+      "fillIn": true,
+      "explanation": "The character's real first name is Domingo.",
+      "tags": [
+        "cast-and-crew",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-011",
+      "difficulty": "expert",
+      "prompt": "The episode title \"Gliding Over All\" comes from a poem in which book?",
+      "answer": "Leaves of Grass",
+      "aliases": [],
+      "distractors": [
+        "The Waste Land",
+        "Howl",
+        "A Boy's Will"
+      ],
+      "fillIn": true,
+      "explanation": "A copy of the same book plays a key part in the episode's last scene.",
+      "tags": [
+        "episodes",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-x-012",
+      "difficulty": "expert",
+      "prompt": "The title \"Crazy Handful of Nothin'\" comes from a line in which Paul Newman film?",
+      "answer": "Cool Hand Luke",
+      "aliases": [],
+      "distractors": [
+        "The Hustler",
+        "The Sting",
+        "Hud"
+      ],
+      "fillIn": true,
+      "explanation": "In the film it describes winning a card game with a bluff.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-013",
+      "difficulty": "expert",
+      "prompt": "The title \"A No-Rough-Stuff-Type Deal\" comes from a line in which film by the Coen brothers?",
+      "answer": "Fargo",
+      "aliases": [],
+      "distractors": [
+        "Raising Arizona",
+        "The Big Lebowski",
+        "Blood Simple"
+      ],
+      "fillIn": true,
+      "explanation": "In the film, a car salesman says it about a kidnapping plan.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-014",
+      "difficulty": "expert",
+      "prompt": "The titles of the second and third episodes of season 1 together quote which 1957 film?",
+      "answer": "Sweet Smell of Success",
+      "aliases": [
+        "The Sweet Smell of Success"
+      ],
+      "distractors": [
+        "12 Angry Men",
+        "Witness for the Prosecution",
+        "A Face in the Crowd"
+      ],
+      "fillIn": true,
+      "explanation": "The line is about a cat in a bag and a bag in a river.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-015",
+      "difficulty": "expert",
+      "prompt": "Which organic chemistry professor from Oklahoma advised the makers of Breaking Bad?",
+      "answer": "Donna Nelson",
+      "aliases": [
+        "Donna J. Nelson",
+        "Nelson"
+      ],
+      "distractors": [
+        "Frances Arnold",
+        "Carolyn Bertozzi",
+        "Jennifer Doudna"
+      ],
+      "fillIn": true,
+      "explanation": "She checked scripts and drew chemical structures that were used as props.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-x-016",
+      "difficulty": "expert",
+      "prompt": "A commitment to which sitcom kept the actor who plays Saul out of the Breaking Bad season 2 finale?",
+      "answer": "How I Met Your Mother",
+      "aliases": [
+        "HIMYM"
+      ],
+      "distractors": [
+        "The Big Bang Theory",
+        "Two and a Half Men",
+        "30 Rock"
+      ],
+      "fillIn": true,
+      "explanation": "With that actor unavailable, the writers created Mike to take over the scene written for Saul.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the title of the 2014 Spanish-language remake of Breaking Bad?",
+      "answer": "Metástasis",
+      "aliases": [],
+      "distractors": [
+        "Rosario Tijeras",
+        "El Cartel",
+        "Narcos"
+      ],
+      "fillIn": true,
+      "explanation": "It was made in Colombia, and its hero is called Walter Blanco.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-x-018",
+      "difficulty": "expert",
+      "prompt": "What is the name of the neighbor who drops her groceries when she sees Walt in \"Blood Money\"?",
+      "answer": "Carol",
+      "aliases": [],
+      "distractors": [
+        "Wendy",
+        "Stacey",
+        "Pamela"
+      ],
+      "fillIn": true,
+      "explanation": "Walt greets her by name as he leaves his abandoned house.",
+      "tags": [
+        "episodes",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-019",
+      "difficulty": "expert",
+      "prompt": "What legal term does Old Joe use for the RV to keep Hank from opening it?",
+      "answer": "Domicile",
+      "aliases": [
+        "A domicile",
+        "Private domicile"
+      ],
+      "distractors": [
+        "Embassy",
+        "Sanctuary",
+        "Monument"
+      ],
+      "fillIn": false,
+      "explanation": "He argues that Hank therefore needs a warrant to go inside.",
+      "tags": [
+        "vehicles",
+        "plot"
+      ]
+    },
+    {
+      "id": "brba-x-020",
+      "difficulty": "expert",
+      "prompt": "Who owns the pest-control company used by Walt's crew in season 5?",
+      "answer": "Ira",
+      "aliases": [],
+      "distractors": [
+        "Kenny",
+        "Casper",
+        "Lyle"
+      ],
+      "fillIn": true,
+      "explanation": "He is also a burglar, and he turns up again in Better Call Saul.",
+      "tags": [
+        "characters",
+        "businesses"
+      ]
+    },
+    {
+      "id": "brba-x-021",
+      "difficulty": "expert",
+      "prompt": "What is the surname of the oncologist who treats Walt from season 1?",
+      "answer": "Delcavoli",
+      "aliases": [
+        "Dr. Delcavoli",
+        "Doctor Delcavoli"
+      ],
+      "distractors": [
+        "Bravenec",
+        "Caldera",
+        "Soper"
+      ],
+      "fillIn": true,
+      "explanation": "Walt balks at the $90,000 cost of treatment under him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-022",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Ms. Molina, the assistant principal at Walt's school?",
+      "answer": "Carmen",
+      "aliases": [
+        "Carmen Molina"
+      ],
+      "distractors": [
+        "Francesca",
+        "Rebecca",
+        "Dorothy"
+      ],
+      "fillIn": true,
+      "explanation": "In season 3 she puts Walt on leave after he tries to kiss her.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-023",
+      "difficulty": "expert",
+      "prompt": "What is the surname of Dan, the lawyer Mike hires to pay his jailed men in season 5?",
+      "answer": "Wachsberger",
+      "aliases": [
+        "Dan Wachsberger"
+      ],
+      "distractors": [
+        "Oakley",
+        "Schweikart",
+        "Hamlin"
+      ],
+      "fillIn": false,
+      "explanation": "Mike poses as his paralegal in order to visit the prisoners.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Pontiac does Jesse borrow from Badger in the film El Camino?",
+      "answer": "Fiero",
+      "aliases": [
+        "Pontiac Fiero"
+      ],
+      "distractors": [
+        "Trans Am",
+        "Sunfire",
+        "Grand Prix"
+      ],
+      "fillIn": true,
+      "explanation": "Skinny Pete's own Ford Thunderbird is used as a decoy.",
+      "tags": [
+        "el-camino",
+        "vehicles"
+      ]
+    },
+    {
+      "id": "brba-x-025",
+      "difficulty": "expert",
+      "prompt": "Near which small Alaskan town does Jesse's story end in the film El Camino?",
+      "answer": "Haines",
+      "aliases": [
+        "Haines, Alaska"
+      ],
+      "distractors": [
+        "Skagway",
+        "Juneau",
+        "Sitka"
+      ],
+      "fillIn": true,
+      "explanation": "The parking lot scene there was really filmed at Sandia Crest in New Mexico.",
+      "tags": [
+        "el-camino",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-x-026",
+      "difficulty": "expert",
+      "prompt": "To which Arizona desert do Todd and Jesse drive in a flashback in the film El Camino?",
+      "answer": "The Painted Desert",
+      "aliases": [],
+      "distractors": [
+        "The Sonoran Desert",
+        "The Mojave Desert",
+        "The Black Rock Desert"
+      ],
+      "fillIn": true,
+      "explanation": "Vince Gilligan was keen to shoot in places outside New Mexico that the series could not reach.",
+      "tags": [
+        "el-camino",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the trade of Neil, whom Jesse confronts in the film El Camino?",
+      "answer": "Welder",
+      "aliases": [
+        "Welding"
+      ],
+      "distractors": [
+        "Locksmith",
+        "Electrician",
+        "Plumber"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse recognizes him as someone who once did a job for his captors.",
+      "tags": [
+        "el-camino",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-028",
+      "difficulty": "expert",
+      "prompt": "Where in Todd's apartment does Jesse find the hidden cash in the film El Camino?",
+      "answer": "The refrigerator door",
+      "aliases": [
+        "Refrigerator",
+        "Fridge",
+        "Fridge door",
+        "In the refrigerator"
+      ],
+      "distractors": [
+        "Under the bathtub",
+        "Behind an air vent",
+        "Inside a sofa"
+      ],
+      "fillIn": false,
+      "explanation": "He tears the place apart before he stumbles on it.",
+      "tags": [
+        "el-camino",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-x-029",
+      "difficulty": "expert",
+      "prompt": "From which fictional university did Saul earn his law degree by correspondence?",
+      "answer": "University of American Samoa",
+      "aliases": [
+        "American Samoa"
+      ],
+      "distractors": [
+        "University of Guam",
+        "University of Hawaii",
+        "University of Puerto Rico"
+      ],
+      "fillIn": true,
+      "explanation": "His brother is scornful of it in the first season of Better Call Saul.",
+      "tags": [
+        "better-call-saul"
+      ]
+    },
+    {
+      "id": "brba-x-030",
+      "difficulty": "expert",
+      "prompt": "Under what false name does Saul live in Nebraska in Better Call Saul?",
+      "answer": "Gene Takavic",
+      "aliases": [
+        "Gene",
+        "Takavic"
+      ],
+      "distractors": [
+        "Ed Galbraith",
+        "Lou Schanzer",
+        "Daniel Wormald"
+      ],
+      "fillIn": true,
+      "explanation": "Those scenes are shown almost entirely in black and white.",
+      "tags": [
+        "better-call-saul",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-031",
+      "difficulty": "expert",
+      "prompt": "In which Illinois town did Saul grow up, according to Better Call Saul?",
+      "answer": "Cicero",
+      "aliases": [
+        "Cicero, Illinois"
+      ],
+      "distractors": [
+        "Joliet",
+        "Evanston",
+        "Berwyn"
+      ],
+      "fillIn": true,
+      "explanation": "He worked in his parents' corner store there as a boy.",
+      "tags": [
+        "better-call-saul",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-x-032",
+      "difficulty": "expert",
+      "prompt": "Which German engineer is hired to build Gus's underground lab in Better Call Saul?",
+      "answer": "Werner Ziegler",
+      "aliases": [
+        "Werner",
+        "Ziegler"
+      ],
+      "distractors": [
+        "Peter Schuler",
+        "Casper",
+        "Kai"
+      ],
+      "fillIn": true,
+      "explanation": "Gus picks him over an overconfident French engineer.",
+      "tags": [
+        "better-call-saul",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-033",
+      "difficulty": "expert",
+      "prompt": "What is the title of the last episode of Better Call Saul?",
+      "answer": "Saul Gone",
+      "aliases": [],
+      "distractors": [
+        "Waterworks",
+        "Nippy",
+        "Fun and Games"
+      ],
+      "fillIn": true,
+      "explanation": "Like the lead character's name, it is a pun, this time on \"it's all gone\".",
+      "tags": [
+        "better-call-saul",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-034",
+      "difficulty": "expert",
+      "prompt": "Which kind of cheese is in the sandwich Mike brings to a job in season 1 of Better Call Saul?",
+      "answer": "Pimento",
+      "aliases": [
+        "Pimento cheese",
+        "Pimiento"
+      ],
+      "distractors": [
+        "Provolone",
+        "Blue cheese",
+        "Cream cheese"
+      ],
+      "fillIn": true,
+      "explanation": "It gives its name to the ninth episode of that season.",
+      "tags": [
+        "better-call-saul",
+        "objects"
+      ]
+    },
+    {
+      "id": "brba-x-035",
+      "difficulty": "expert",
+      "prompt": "Which band performs the ballad that opens the season 2 episode \"Negro y Azul\"?",
+      "answer": "Los Cuates de Sinaloa",
+      "aliases": [
+        "Los Cuates"
+      ],
+      "distractors": [
+        "Los Tigres del Norte",
+        "Los Tucanes de Tijuana",
+        "Los Lobos"
+      ],
+      "fillIn": false,
+      "explanation": "The song tells the legend of a mysterious new dealer in the style of a narcocorrido.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-036",
+      "difficulty": "expert",
+      "prompt": "In real life, the GPS coordinates seen in the episode \"Buried\" lead to which place?",
+      "answer": "Albuquerque Studios",
+      "aliases": [],
+      "distractors": [
+        "The Whites' house",
+        "The fried chicken restaurant",
+        "The desert dig site"
+      ],
+      "fillIn": false,
+      "explanation": "The series was filmed there.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-037",
+      "difficulty": "expert",
+      "prompt": "Which real New Mexico restaurant chain's building was used to film Los Pollos Hermanos?",
+      "answer": "Twisters",
+      "aliases": [
+        "Twister's"
+      ],
+      "distractors": [
+        "Blake's Lotaburger",
+        "Whataburger",
+        "Taco Cabana"
+      ],
+      "fillIn": true,
+      "explanation": "The real restaurant also makes a brief appearance in the film El Camino.",
+      "tags": [
+        "businesses",
+        "places"
+      ]
+    },
+    {
+      "id": "brba-x-038",
+      "difficulty": "expert",
+      "prompt": "What kind of store does Krazy-8's father own?",
+      "answer": "Furniture store",
+      "aliases": [
+        "Furniture",
+        "Furniture shop"
+      ],
+      "distractors": [
+        "Hardware store",
+        "Liquor store",
+        "Shoe store"
+      ],
+      "fillIn": true,
+      "explanation": "While talking to his captive, Walt realizes he was once a customer there.",
+      "tags": [
+        "businesses",
+        "family"
+      ]
+    },
+    {
+      "id": "brba-x-039",
+      "difficulty": "expert",
+      "prompt": "Which half-and-half sauce is on the tasting table at the start of \"Madrigal\"?",
+      "answer": "Franch",
+      "aliases": [],
+      "distractors": [
+        "Mayochup",
+        "Honey mustard",
+        "Fry sauce"
+      ],
+      "fillIn": false,
+      "explanation": "It is a blend of French and ranch dressing, sampled at Madrigal's headquarters in Germany.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-040",
+      "difficulty": "expert",
+      "prompt": "Which 1977 airport disaster does Walt bring up in his awkward speech at the school assembly?",
+      "answer": "Tenerife",
+      "aliases": [
+        "Tenerife airport disaster",
+        "Tenerife disaster",
+        "Los Rodeos"
+      ],
+      "distractors": [
+        "Lockerbie",
+        "Munich",
+        "Zagreb"
+      ],
+      "fillIn": false,
+      "explanation": "Two loaded 747s collided on the runway there.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-041",
+      "difficulty": "expert",
+      "prompt": "What was the first name of the aunt whose house Jesse lives in?",
+      "answer": "Ginny",
+      "aliases": [
+        "Aunt Ginny"
+      ],
+      "distractors": [
+        "Diane",
+        "Stacey",
+        "Ruth"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse looked after her during her final illness.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "brba-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Humphrey Bogart film is Mike watching on television in \"Madrigal\"?",
+      "answer": "The Caine Mutiny",
+      "aliases": [],
+      "distractors": [
+        "The Maltese Falcon",
+        "Casablanca",
+        "The African Queen"
+      ],
+      "fillIn": true,
+      "explanation": "It is one of Vince Gilligan's favorite films, and Sony already owned the rights.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-043",
+      "difficulty": "expert",
+      "prompt": "Which writer won a 2014 Emmy for the script of \"Ozymandias\"?",
+      "answer": "Moira Walley-Beckett",
+      "aliases": [
+        "Walley-Beckett",
+        "Moira Walley Beckett"
+      ],
+      "distractors": [
+        "Gennifer Hutchison",
+        "Peter Gould",
+        "Thomas Schnauz"
+      ],
+      "fillIn": true,
+      "explanation": "She had also co-written \"Fly\" with Sam Catlin.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "brba-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Tommy James and the Shondells song plays over the montage of Walt's empire in season 5?",
+      "answer": "Crystal Blue Persuasion",
+      "aliases": [],
+      "distractors": [
+        "Crimson and Clover",
+        "Mony Mony",
+        "Hanky Panky"
+      ],
+      "fillIn": true,
+      "explanation": "The montage appears in \"Gliding Over All\" and covers several months.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-045",
+      "difficulty": "expert",
+      "prompt": "Which band's song \"DLZ\" plays as Walt warns off rivals outside a hardware store in season 2?",
+      "answer": "TV on the Radio",
+      "aliases": [],
+      "distractors": [
+        "Arcade Fire",
+        "The National",
+        "Radiohead"
+      ],
+      "fillIn": true,
+      "explanation": "The scene closes the episode \"Over\".",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "brba-x-046",
+      "difficulty": "expert",
+      "prompt": "Under what surname does Ed give Jesse a new identity in the film El Camino?",
+      "answer": "Driscoll",
+      "aliases": [
+        "Mr. Driscoll"
+      ],
+      "distractors": [
+        "Lambert",
+        "Mayhew",
+        "Schanzer"
+      ],
+      "fillIn": true,
+      "explanation": "Ed uses the name as he wishes Jesse good luck near the end of the film.",
+      "tags": [
+        "el-camino",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-047",
+      "difficulty": "expert",
+      "prompt": "To which sea creature does Walt compare Jesse in a season 2 pep talk?",
+      "answer": "Blowfish",
+      "aliases": [
+        "Pufferfish",
+        "Puffer fish",
+        "A blowfish"
+      ],
+      "distractors": [
+        "Shark",
+        "Octopus",
+        "Stingray"
+      ],
+      "fillIn": true,
+      "explanation": "Walt's point is that it makes itself look bigger to scare off predators.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-048",
+      "difficulty": "expert",
+      "prompt": "What old summer job does Hank fondly remember in \"Gliding Over All\"?",
+      "answer": "Marking trees for loggers",
+      "aliases": [
+        "Tagging trees",
+        "Marking trees"
+      ],
+      "distractors": [
+        "Painting lighthouses",
+        "Cleaning swimming pools",
+        "Guarding a warehouse"
+      ],
+      "fillIn": false,
+      "explanation": "He compares it with his present work, which he calls chasing monsters.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-049",
+      "difficulty": "expert",
+      "prompt": "To which country do Jane and Jesse talk about running away in season 2?",
+      "answer": "New Zealand",
+      "aliases": [],
+      "distractors": [
+        "Australia",
+        "Iceland",
+        "Costa Rica"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse pictures himself as a bush pilot there while she paints.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "brba-x-050",
+      "difficulty": "expert",
+      "prompt": "Which of Krazy-8's sandwich habits does Walt go on to copy later in the series?",
+      "answer": "Cutting off the crusts",
+      "aliases": [
+        "Cutting the crusts off",
+        "Removing the crusts"
+      ],
+      "distractors": [
+        "Adding potato chips",
+        "Toasting the bread",
+        "Cutting it into triangles"
+      ],
+      "fillIn": false,
+      "explanation": "He made Krazy-8 several sandwiches while holding him in Jesse's basement.",
+      "tags": [
+        "characters"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3960 @@
+{
+  "id": "battlestar-galactica",
+  "name": "Battlestar Galactica",
+  "category": "tv",
+  "description": "Vipers, Cylons, prophecy and fleet politics from the 1978 and 2004 space sagas.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bsg-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the call sign of Viper pilot Kara Thrace in the 2004 series?",
+      "answer": "Starbuck",
+      "aliases": [],
+      "distractors": [
+        "Racetrack",
+        "Boomer",
+        "Hot Dog"
+      ],
+      "fillIn": true,
+      "explanation": "She inherits the name of a male character in the 1978 original.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-002",
+      "difficulty": "easy",
+      "prompt": "What is Captain Lee Adama's call sign in the 2004 series?",
+      "answer": "Apollo",
+      "aliases": [],
+      "distractors": [
+        "Helo",
+        "Crashdown",
+        "Husker"
+      ],
+      "fillIn": true,
+      "explanation": "In the 1978 series it was the character's name rather than a call sign.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-003",
+      "difficulty": "easy",
+      "prompt": "Which type of weapon do the Cylons mainly use to devastate the Colonies in the 2003 miniseries?",
+      "answer": "Nuclear weapons",
+      "aliases": [
+        "Nuclear",
+        "Nukes",
+        "Nuclear bombs",
+        "Nuclear missiles",
+        "Atomic bombs",
+        "Nuclear warheads"
+      ],
+      "distractors": [
+        "Nerve gas",
+        "Laser cannons",
+        "Killer viruses"
+      ],
+      "fillIn": true,
+      "explanation": "Billions die within hours, and only a few tens of thousands of people escape.",
+      "tags": [
+        "episodes",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-004",
+      "difficulty": "easy",
+      "prompt": "In the 2004 series, how many Colonies did humanity live on before the Cylon attack?",
+      "answer": "Twelve",
+      "aliases": [],
+      "distractors": [
+        "Seven",
+        "Nine",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "Each one takes its name from a sign of the zodiac.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-e-005",
+      "difficulty": "easy",
+      "prompt": "Which invented four-letter curse word do people constantly use in the 2004 series?",
+      "answer": "Frak",
+      "aliases": [
+        "Frack"
+      ],
+      "distractors": [
+        "Smeg",
+        "Gorram",
+        "Felgercarb"
+      ],
+      "fillIn": true,
+      "explanation": "The 1978 series used it first, usually spelled \"frack\".",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-e-006",
+      "difficulty": "easy",
+      "prompt": "Which legendary planet does Commander Adama promise to lead the survivors to in the 2003 miniseries?",
+      "answer": "Earth",
+      "aliases": [],
+      "distractors": [
+        "Kobol",
+        "Gemenon",
+        "Picon"
+      ],
+      "fillIn": true,
+      "explanation": "He privately admits to Laura Roslin that he has no idea where it is.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-e-007",
+      "difficulty": "easy",
+      "prompt": "Which cabinet post does Laura Roslin hold before the Cylon attack in the 2003 miniseries?",
+      "answer": "Secretary of Education",
+      "aliases": [
+        "Education Secretary",
+        "Education",
+        "Minister of Education"
+      ],
+      "distractors": [
+        "Secretary of Defense",
+        "Vice President",
+        "Attorney General"
+      ],
+      "fillIn": true,
+      "explanation": "Everyone ahead of her in the line of succession is dead or missing.",
+      "tags": [
+        "politics",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-008",
+      "difficulty": "easy",
+      "prompt": "Which illness is Laura Roslin diagnosed with at the start of the 2003 miniseries?",
+      "answer": "Breast cancer",
+      "aliases": [
+        "Cancer"
+      ],
+      "distractors": [
+        "Heart disease",
+        "Leukemia",
+        "Tuberculosis"
+      ],
+      "fillIn": true,
+      "explanation": "She gets the news at a doctor's office on Caprica, shortly before the Cylon attack.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the detection system on Galactica called, the show's version of radar, in the 2004 series?",
+      "answer": "DRADIS",
+      "aliases": [],
+      "distractors": [
+        "Sonar",
+        "LADAR",
+        "LIDAR"
+      ],
+      "fillIn": true,
+      "explanation": "Officers in CIC call out each new \"contact\" that shows up on it.",
+      "tags": [
+        "military",
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-e-010",
+      "difficulty": "easy",
+      "prompt": "What do the letters FTL stand for on ships in the 2004 series?",
+      "answer": "Faster than light",
+      "aliases": [
+        "Faster-than-light travel"
+      ],
+      "distractors": [
+        "Fuel transfer line",
+        "Fleet tactical link",
+        "Forward thrust limiter"
+      ],
+      "fillIn": true,
+      "explanation": "An FTL drive lets a ship \"jump\" instantly from one point in space to another.",
+      "tags": [
+        "ships",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-e-011",
+      "difficulty": "easy",
+      "prompt": "What are the metal, robotic foot soldiers of the Cylons called in both TV series?",
+      "answer": "Centurions",
+      "aliases": [
+        "Centurion",
+        "Cylon Centurions"
+      ],
+      "distractors": [
+        "Raiders",
+        "Hybrids",
+        "Sentinels"
+      ],
+      "fillIn": true,
+      "explanation": "The newer models in the 2004 series have guns built into their arms.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-012",
+      "difficulty": "easy",
+      "prompt": "What kind of single-seat space fighter does Kara Thrace fly from Galactica?",
+      "answer": "Viper",
+      "aliases": [
+        "Colonial Viper",
+        "Vipers"
+      ],
+      "distractors": [
+        "Raptor",
+        "Raider",
+        "Shuttle"
+      ],
+      "fillIn": true,
+      "explanation": "Pilots are launched through tubes along the sides of the flight pods.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the name of the small craft used for scouting, rescue and electronic warfare in the 2004 series?",
+      "answer": "Raptor",
+      "aliases": [
+        "Raptors"
+      ],
+      "distractors": [
+        "Viper",
+        "Raider",
+        "Basestar"
+      ],
+      "fillIn": true,
+      "explanation": "Sharon Valerii and Karl Agathon crew one together in the miniseries.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-e-014",
+      "difficulty": "easy",
+      "prompt": "What is Galactica about to be turned into when the 2003 miniseries begins?",
+      "answer": "A museum",
+      "aliases": [
+        "Museum ship"
+      ],
+      "distractors": [
+        "A hospital",
+        "A prison",
+        "A cargo hauler"
+      ],
+      "fillIn": true,
+      "explanation": "The attack comes on the day of her decommissioning ceremony.",
+      "tags": [
+        "ships",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-e-015",
+      "difficulty": "easy",
+      "prompt": "What rank does William Adama hold at the start of the 2003 miniseries?",
+      "answer": "Commander",
+      "aliases": [],
+      "distractors": [
+        "Captain",
+        "Colonel",
+        "Major"
+      ],
+      "fillIn": true,
+      "explanation": "President Roslin promotes him to admiral in season 2.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-016",
+      "difficulty": "easy",
+      "prompt": "In the first regular episode of the 2004 series, how many minutes pass between Cylon attacks?",
+      "answer": "33",
+      "aliases": [
+        "Thirty-three"
+      ],
+      "distractors": [
+        "15",
+        "45",
+        "60"
+      ],
+      "fillIn": true,
+      "explanation": "The exhausted crew has been awake for more than five days.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-e-017",
+      "difficulty": "easy",
+      "prompt": "What is Gaius Baltar's profession before the attack in the 2003 miniseries?",
+      "answer": "Scientist",
+      "aliases": [
+        "Computer scientist"
+      ],
+      "distractors": [
+        "Lawyer",
+        "Priest",
+        "Surgeon"
+      ],
+      "fillIn": true,
+      "explanation": "His work on defense software gives the Cylons their way in.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-018",
+      "difficulty": "easy",
+      "prompt": "What is Colonel Saul Tigh's great weakness when the 2004 series begins?",
+      "answer": "Alcohol",
+      "aliases": [
+        "Drinking",
+        "Drink",
+        "Alcoholism",
+        "Booze"
+      ],
+      "distractors": [
+        "Gambling",
+        "Cigars",
+        "Sleeping pills"
+      ],
+      "fillIn": true,
+      "explanation": "In the miniseries, Kara Thrace ends up in the brig for punching him during a card game.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-019",
+      "difficulty": "easy",
+      "prompt": "What does Colonel Tigh lose as a Cylon prisoner on New Caprica in the 2004 series?",
+      "answer": "An eye",
+      "aliases": [
+        "Right eye",
+        "His right eye",
+        "One eye"
+      ],
+      "distractors": [
+        "A hand",
+        "A thumb",
+        "A foot"
+      ],
+      "fillIn": true,
+      "explanation": "He wears a patch over the socket for the rest of the series.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-020",
+      "difficulty": "easy",
+      "prompt": "What is the name of the ship that serves as President Roslin's office in the 2004 series?",
+      "answer": "Colonial One",
+      "aliases": [],
+      "distractors": [
+        "Astral Queen",
+        "Cloud Nine",
+        "Rising Star"
+      ],
+      "fillIn": true,
+      "explanation": "It was an ordinary passenger liner until the day of the attack.",
+      "tags": [
+        "ships",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-e-021",
+      "difficulty": "easy",
+      "prompt": "Which other battlestar turns up unexpectedly in both the 1978 and 2004 series?",
+      "answer": "Pegasus",
+      "aliases": [
+        "Battlestar Pegasus"
+      ],
+      "distractors": [
+        "Valkyrie",
+        "Atlantia",
+        "Columbia"
+      ],
+      "fillIn": true,
+      "explanation": "In both versions a legendary officer named Cain commands it.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-e-022",
+      "difficulty": "easy",
+      "prompt": "What is Kara Thrace often seen smoking in the 2004 series?",
+      "answer": "Cigars",
+      "aliases": [
+        "Cigar",
+        "A cigar"
+      ],
+      "distractors": [
+        "Cigarettes",
+        "A pipe",
+        "A hookah"
+      ],
+      "fillIn": true,
+      "explanation": "Her counterpart in the 1978 series was fond of them too.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-023",
+      "difficulty": "easy",
+      "prompt": "Which actress plays Kara Thrace in the 2004 series?",
+      "answer": "Katee Sackhoff",
+      "aliases": [
+        "Sackhoff"
+      ],
+      "distractors": [
+        "Grace Park",
+        "Tricia Helfer",
+        "Kandyse McClure"
+      ],
+      "fillIn": true,
+      "explanation": "Fans of the original argued over the role being changed from a man to a woman.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-e-024",
+      "difficulty": "easy",
+      "prompt": "Which actor plays William Adama in the 2004 series?",
+      "answer": "Edward James Olmos",
+      "aliases": [
+        "Olmos",
+        "Eddie Olmos"
+      ],
+      "distractors": [
+        "Michael Hogan",
+        "Jamie Bamber",
+        "Lorne Greene"
+      ],
+      "fillIn": true,
+      "explanation": "He also directed several episodes and the TV film The Plan.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-e-025",
+      "difficulty": "easy",
+      "prompt": "Which actress plays President Laura Roslin in the 2004 series?",
+      "answer": "Mary McDonnell",
+      "aliases": [
+        "McDonnell"
+      ],
+      "distractors": [
+        "Kate Vernon",
+        "Lucy Lawless",
+        "Michelle Forbes"
+      ],
+      "fillIn": true,
+      "explanation": "She was already a two-time Oscar nominee when she took the part.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-e-026",
+      "difficulty": "easy",
+      "prompt": "Which solemn four-word phrase do Colonials say together after prayers and speeches in the 2004 series?",
+      "answer": "So say we all",
+      "aliases": [],
+      "distractors": [
+        "By your command",
+        "All hail the gods",
+        "Till we meet again"
+      ],
+      "fillIn": true,
+      "explanation": "Adama makes the crowd repeat it, louder each time, in the 2003 miniseries.",
+      "tags": [
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-e-027",
+      "difficulty": "easy",
+      "prompt": "What do human-looking Cylons go through when they die and wake up in a new body in the 2004 series?",
+      "answer": "Resurrection",
+      "aliases": [
+        "Downloading",
+        "Download",
+        "Resurrecting"
+      ],
+      "distractors": [
+        "Projection",
+        "Boxing",
+        "Jumping"
+      ],
+      "fillIn": true,
+      "explanation": "A Cylon's memories transfer to an identical body, as long as a resurrection ship is in range.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-028",
+      "difficulty": "easy",
+      "prompt": "What is Raptor pilot Sharon Valerii's call sign in season 1 of the 2004 series?",
+      "answer": "Boomer",
+      "aliases": [],
+      "distractors": [
+        "Racetrack",
+        "Starbuck",
+        "Kat"
+      ],
+      "fillIn": true,
+      "explanation": "In the 1978 series a male Viper pilot had the name.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-029",
+      "difficulty": "easy",
+      "prompt": "What is Karl Agathon's call sign in the 2004 series?",
+      "answer": "Helo",
+      "aliases": [],
+      "distractors": [
+        "Apollo",
+        "Crashdown",
+        "Hot Dog"
+      ],
+      "fillIn": true,
+      "explanation": "He is left behind on Caprica in the miniseries after giving up his seat.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-030",
+      "difficulty": "easy",
+      "prompt": "What one-word title does nearly everyone use for deck boss Galen Tyrol in the 2004 series?",
+      "answer": "Chief",
+      "aliases": [
+        "The Chief"
+      ],
+      "distractors": [
+        "Skipper",
+        "Doc",
+        "Major"
+      ],
+      "fillIn": true,
+      "explanation": "He runs the hangar deck and keeps the Vipers and Raptors flying.",
+      "tags": [
+        "characters",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-e-031",
+      "difficulty": "easy",
+      "prompt": "What nickname does the crew use for William Adama in the 2004 series?",
+      "answer": "The Old Man",
+      "aliases": [],
+      "distractors": [
+        "The Skipper",
+        "The Big Man",
+        "The Gray Wolf"
+      ],
+      "fillIn": true,
+      "explanation": "His official title changes from commander to admiral, but the nickname sticks.",
+      "tags": [
+        "characters",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-e-032",
+      "difficulty": "easy",
+      "prompt": "Which Colony is home to Gaius Baltar's house in the 2003 miniseries?",
+      "answer": "Caprica",
+      "aliases": [],
+      "distractors": [
+        "Picon",
+        "Tauron",
+        "Virgon"
+      ],
+      "fillIn": true,
+      "explanation": "It is also the seat of the Colonial government.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-e-033",
+      "difficulty": "easy",
+      "prompt": "What do the settlers name the bleak planet they move to at the end of season 2 of the 2004 series?",
+      "answer": "New Caprica",
+      "aliases": [],
+      "distractors": [
+        "New Kobol",
+        "New Picon",
+        "New Earth"
+      ],
+      "fillIn": true,
+      "explanation": "They live there for about a year before the Cylons find them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-e-034",
+      "difficulty": "easy",
+      "prompt": "How many gods does the Cylon religion worship in the 2004 series?",
+      "answer": "One",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Six",
+        "Twelve"
+      ],
+      "fillIn": true,
+      "explanation": "Most humans in the show pray to a whole family of gods, the Lords of Kobol.",
+      "tags": [
+        "prophecy",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-035",
+      "difficulty": "easy",
+      "prompt": "In which year did the original Battlestar Galactica series premiere on American television?",
+      "answer": "1978",
+      "aliases": [],
+      "distractors": [
+        "1968",
+        "1973",
+        "1985"
+      ],
+      "fillIn": false,
+      "explanation": "It arrived on ABC the year after Star Wars reached theaters.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-e-036",
+      "difficulty": "easy",
+      "prompt": "What color is the light that sweeps back and forth across a Cylon Centurion's visor in both series?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Blue",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "The moving eye was carried over from the 1978 series to the 2004 one.",
+      "tags": [
+        "cylons",
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-e-037",
+      "difficulty": "easy",
+      "prompt": "What is the name of Karl Agathon's half-human, half-Cylon daughter in the 2004 series?",
+      "answer": "Hera",
+      "aliases": [
+        "Hera Agathon"
+      ],
+      "distractors": [
+        "Kacey",
+        "Boxey",
+        "Demeter"
+      ],
+      "fillIn": true,
+      "explanation": "Both the humans and the Cylons see her as a key to the future.",
+      "tags": [
+        "characters",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-038",
+      "difficulty": "easy",
+      "prompt": "What short nickname does communications officer Anastasia Dualla go by in the 2004 series?",
+      "answer": "Dee",
+      "aliases": [
+        "D"
+      ],
+      "distractors": [
+        "Ana",
+        "Stacy",
+        "Dolly"
+      ],
+      "fillIn": true,
+      "explanation": "She works in CIC, relaying messages between Galactica and the fleet.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-039",
+      "difficulty": "easy",
+      "prompt": "Which substance fuels the ships in both Battlestar Galactica series?",
+      "answer": "Tylium",
+      "aliases": [
+        "Tyllium"
+      ],
+      "distractors": [
+        "Dilithium",
+        "Deuterium",
+        "Plutonium"
+      ],
+      "fillIn": true,
+      "explanation": "Its ore has to be mined and refined, so the fleet guards its refinery ship closely.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-e-040",
+      "difficulty": "easy",
+      "prompt": "Which ball game is Samuel Anders a professional player of before the attack in the 2004 series?",
+      "answer": "Pyramid",
+      "aliases": [],
+      "distractors": [
+        "Triad",
+        "Handball",
+        "Rugby"
+      ],
+      "fillIn": true,
+      "explanation": "Kara Thrace plays against him when they meet on occupied Caprica.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-041",
+      "difficulty": "easy",
+      "prompt": "What does William Adama build as a hobby in his quarters in the 2004 series?",
+      "answer": "A model ship",
+      "aliases": [
+        "Model ships",
+        "Ship model",
+        "Model sailing ship",
+        "Model boat",
+        "Sailing ship"
+      ],
+      "distractors": [
+        "A model train",
+        "A dollhouse",
+        "A grandfather clock"
+      ],
+      "fillIn": true,
+      "explanation": "It is a wooden sailing ship, and he works on it across many episodes.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-042",
+      "difficulty": "easy",
+      "prompt": "What does Commander Adama refuse to allow aboard Galactica in the 2003 miniseries?",
+      "answer": "Networked computers",
+      "aliases": [
+        "Computer networks",
+        "Computer network",
+        "A computer network",
+        "Linked computers"
+      ],
+      "distractors": [
+        "Civilian doctors",
+        "Live music",
+        "Female pilots"
+      ],
+      "fillIn": false,
+      "explanation": "The rule saves the ship, because the Cylons shut down newer vessels through their computers.",
+      "tags": [
+        "ships",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-e-043",
+      "difficulty": "easy",
+      "prompt": "What running total does President Roslin keep on the whiteboard in her office in the 2004 series?",
+      "answer": "Number of survivors",
+      "aliases": [
+        "Survivors",
+        "The number of survivors",
+        "Survivor count",
+        "Population",
+        "The population"
+      ],
+      "distractors": [
+        "Days since the attack",
+        "Ships lost in battle",
+        "Liters of water left"
+      ],
+      "fillIn": false,
+      "explanation": "The figure goes up as well as down: she raises it by one when a baby is born in \"33\".",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-e-044",
+      "difficulty": "easy",
+      "prompt": "What is odd about sheets of paper in the 2004 series?",
+      "answer": "Their corners are cut off",
+      "aliases": [],
+      "distractors": [
+        "They are perfectly round",
+        "They are always red",
+        "They are made of metal"
+      ],
+      "fillIn": false,
+      "explanation": "Documents, books and most photographs in the fleet share the same odd eight-sided shape.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-e-045",
+      "difficulty": "easy",
+      "prompt": "Which model number is the tall blonde Cylon who seduces Gaius Baltar in the 2003 miniseries?",
+      "answer": "Six",
+      "aliases": [
+        "Number Six"
+      ],
+      "distractors": [
+        "Three",
+        "Four",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "Tricia Helfer plays every copy of the model.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-046",
+      "difficulty": "easy",
+      "prompt": "Which Cylon model number is Sharon Valerii in the 2004 series?",
+      "answer": "Eight",
+      "aliases": [
+        "Number Eight"
+      ],
+      "distractors": [
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "fillIn": true,
+      "explanation": "Several copies appear, and two of them become major characters.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-047",
+      "difficulty": "easy",
+      "prompt": "What bad habit does ship's doctor Sherman Cottle keep up even while treating patients in the 2004 series?",
+      "answer": "Smoking",
+      "aliases": [
+        "Smoking cigarettes",
+        "Cigarettes"
+      ],
+      "distractors": [
+        "Whistling",
+        "Gambling",
+        "Nail biting"
+      ],
+      "fillIn": true,
+      "explanation": "The gruff major is hardly ever seen in sickbay without a cigarette.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-e-048",
+      "difficulty": "easy",
+      "prompt": "Which kitchen-appliance insult do humans use for Cylons in the 2004 series?",
+      "answer": "Toasters",
+      "aliases": [
+        "Toaster"
+      ],
+      "distractors": [
+        "Blenders",
+        "Microwaves",
+        "Can openers"
+      ],
+      "fillIn": true,
+      "explanation": "It suits the shiny metal Centurions, but people use it for any Cylon.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-049",
+      "difficulty": "easy",
+      "prompt": "In the 1978 series, which word completes the Cylon Centurions' obedient reply, \"By your...\"?",
+      "answer": "Command",
+      "aliases": [],
+      "distractors": [
+        "Leave",
+        "Order",
+        "Will"
+      ],
+      "fillIn": true,
+      "explanation": "They say it to their leaders in a flat, electronic voice.",
+      "tags": [
+        "original-series",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-e-050",
+      "difficulty": "easy",
+      "prompt": "What kind of real-life animal does the robot pet of the boy Boxey most resemble in the 1978 series?",
+      "answer": "A dog",
+      "aliases": [
+        "Dog",
+        "Puppy"
+      ],
+      "distractors": [
+        "A cat",
+        "A parrot",
+        "A rabbit"
+      ],
+      "fillIn": true,
+      "explanation": "It stands in for his real pet, a daggit, which dies in the Cylon attack.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-m-001",
+      "difficulty": "medium",
+      "prompt": "Which ancient oracle wrote the prophecy of a dying leader that Laura Roslin takes to heart in the 2004 series?",
+      "answer": "Pythia",
+      "aliases": [],
+      "distractors": [
+        "Elosha",
+        "Dodona Selloi",
+        "Yolanda Brenn"
+      ],
+      "fillIn": true,
+      "explanation": "Her book describes a leader who will guide the people but not live to enter the new land.",
+      "tags": [
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-m-002",
+      "difficulty": "medium",
+      "prompt": "Which herbal remedy gives Laura Roslin visions in the 2004 series?",
+      "answer": "Chamalla",
+      "aliases": [
+        "Chamalla extract",
+        "Camala",
+        "Chamala"
+      ],
+      "distractors": [
+        "Ambrosia",
+        "Morpha",
+        "Tylium"
+      ],
+      "fillIn": true,
+      "explanation": "She first takes it as an alternative treatment for her illness.",
+      "tags": [
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-m-003",
+      "difficulty": "medium",
+      "prompt": "What is the name of William Adama's younger son, a rookie pilot who died before the 2003 miniseries?",
+      "answer": "Zak",
+      "aliases": [
+        "Zak Adama",
+        "Zac"
+      ],
+      "distractors": [
+        "Joseph",
+        "Billy",
+        "Daniel"
+      ],
+      "fillIn": true,
+      "explanation": "He was engaged to Kara Thrace, who had been his flight instructor.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-004",
+      "difficulty": "medium",
+      "prompt": "Which officer outranks William Adama and takes over command of the fleet in season 2 of the 2004 series?",
+      "answer": "Admiral Cain",
+      "aliases": [
+        "Cain",
+        "Helena Cain",
+        "Admiral Helena Cain"
+      ],
+      "distractors": [
+        "Admiral Nagala",
+        "Colonel Fisk",
+        "Commander Garner"
+      ],
+      "fillIn": true,
+      "explanation": "She and Adama soon have their Vipers pointed at each other over two death sentences.",
+      "tags": [
+        "characters",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-m-005",
+      "difficulty": "medium",
+      "prompt": "Which vessel in the 2004 series is a prison transport carrying about 1,500 convicts?",
+      "answer": "Astral Queen",
+      "aliases": [],
+      "distractors": [
+        "Olympic Carrier",
+        "Rising Star",
+        "Gemenon Traveler"
+      ],
+      "fillIn": true,
+      "explanation": "Its inmates are asked to mine ice when the fleet runs short of water in season 1.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-m-006",
+      "difficulty": "medium",
+      "prompt": "Which jailed revolutionary leads the prisoners' uprising in the season 1 episode \"Bastille Day\"?",
+      "answer": "Tom Zarek",
+      "aliases": [
+        "Zarek"
+      ],
+      "distractors": [
+        "Romo Lampkin",
+        "Aaron Doral",
+        "Felix Gaeta"
+      ],
+      "fillIn": true,
+      "explanation": "He later enters politics and becomes a rival to Roslin.",
+      "tags": [
+        "politics",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-007",
+      "difficulty": "medium",
+      "prompt": "To which office is Gaius Baltar elected in the season 1 episode \"Colonial Day\"?",
+      "answer": "Vice President",
+      "aliases": [
+        "Vice President of the Colonies",
+        "VP",
+        "The vice presidency"
+      ],
+      "distractors": [
+        "President",
+        "Speaker of the Quorum",
+        "Attorney General"
+      ],
+      "fillIn": true,
+      "explanation": "Roslin backs him at the last minute to block a more dangerous candidate.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the first name of President Roslin's young aide who falls for Dualla in the 2004 series?",
+      "answer": "Billy",
+      "aliases": [
+        "Billy Keikeya"
+      ],
+      "distractors": [
+        "Felix",
+        "Karl",
+        "Brendan"
+      ],
+      "fillIn": true,
+      "explanation": "He is killed in season 2 during a hostage crisis while trying to protect Dualla.",
+      "tags": [
+        "characters",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-m-009",
+      "difficulty": "medium",
+      "prompt": "Who becomes President Roslin's aide after Billy Keikeya's death in the 2004 series?",
+      "answer": "Tory Foster",
+      "aliases": [
+        "Tory"
+      ],
+      "distractors": [
+        "Diana Seelix",
+        "Maya",
+        "Playa Palacios"
+      ],
+      "fillIn": false,
+      "explanation": "She arrives in time to run Roslin's election campaign.",
+      "tags": [
+        "characters",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-m-010",
+      "difficulty": "medium",
+      "prompt": "Which relic does Kara Thrace bring back from a museum on occupied Caprica in the 2004 series?",
+      "answer": "The Arrow of Apollo",
+      "aliases": [
+        "Arrow of Apollo",
+        "Apollo's arrow"
+      ],
+      "distractors": [
+        "The Sword of Ares",
+        "The Staff of Hermes",
+        "The Shield of Athena"
+      ],
+      "fillIn": true,
+      "explanation": "Roslin believes it will open a tomb that shows the way to Earth.",
+      "tags": [
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-m-011",
+      "difficulty": "medium",
+      "prompt": "What is the name of the planet where humanity first lived alongside the gods, according to scripture in the 2004 series?",
+      "answer": "Kobol",
+      "aliases": [],
+      "distractors": [
+        "Gemenon",
+        "Caprica",
+        "Sagittaron"
+      ],
+      "fillIn": true,
+      "explanation": "Its ruins include a tomb and an opera house.",
+      "tags": [
+        "places",
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Bob Dylan song draws four confused members of the fleet together at the end of season 3?",
+      "answer": "All Along the Watchtower",
+      "aliases": [
+        "Watchtower"
+      ],
+      "distractors": [
+        "Like a Rolling Stone",
+        "Knockin' on Heaven's Door",
+        "Blowin' in the Wind"
+      ],
+      "fillIn": true,
+      "explanation": "Composer Bear McCreary arranged a new version for the episode \"Crossroads\".",
+      "tags": [
+        "music",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-m-013",
+      "difficulty": "medium",
+      "prompt": "Which young deckhand does Galen Tyrol marry in the 2004 series?",
+      "answer": "Cally",
+      "aliases": [
+        "Cally Henderson",
+        "Callandra Henderson",
+        "Cally Tyrol"
+      ],
+      "distractors": [
+        "Seelix",
+        "Racetrack",
+        "Kat"
+      ],
+      "fillIn": false,
+      "explanation": "She is a member of his deck crew before she becomes his wife.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-014",
+      "difficulty": "medium",
+      "prompt": "What is the name of Samuel Anders's professional team before the attack in the 2004 series?",
+      "answer": "Caprica Buccaneers",
+      "aliases": [
+        "Buccaneers",
+        "C-Bucs",
+        "The Bucs"
+      ],
+      "distractors": [
+        "Delphi Legion",
+        "Picon Panthers",
+        "Tauron Bulls"
+      ],
+      "fillIn": true,
+      "explanation": "He and his teammates form the core of a resistance group in occupied territory.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-015",
+      "difficulty": "medium",
+      "prompt": "Whom does Kara Thrace marry on New Caprica in the 2004 series?",
+      "answer": "Samuel Anders",
+      "aliases": [
+        "Sam Anders",
+        "Anders",
+        "Sam",
+        "Samuel T. Anders"
+      ],
+      "distractors": [
+        "Lee Adama",
+        "Karl Agathon",
+        "Leoben Conoy"
+      ],
+      "fillIn": true,
+      "explanation": "The wedding comes the morning after she tells another man that she loves him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-016",
+      "difficulty": "medium",
+      "prompt": "Which Galactica officer does Lee Adama marry in the 2004 series?",
+      "answer": "Anastasia Dualla",
+      "aliases": [
+        "Dualla",
+        "Dee",
+        "Anastasia \"Dee\" Dualla"
+      ],
+      "distractors": [
+        "Margaret Edmondson",
+        "Louanne Katraine",
+        "Sharon Agathon"
+      ],
+      "fillIn": true,
+      "explanation": "The marriage breaks down over his feelings for Kara Thrace.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-017",
+      "difficulty": "medium",
+      "prompt": "Which bird gives its name to the stealth fighter Tyrol's deck crew builds in season 2 of the 2004 series?",
+      "answer": "Blackbird",
+      "aliases": [],
+      "distractors": [
+        "Nighthawk",
+        "Raven",
+        "Kestrel"
+      ],
+      "fillIn": true,
+      "explanation": "The crew paints the name \"Laura\" on it in honor of the President.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the secret jury that judges suspected collaborators after the Cylon occupation called in season 3 of the 2004 series?",
+      "answer": "The Circle",
+      "aliases": [
+        "Circle"
+      ],
+      "distractors": [
+        "The Quorum",
+        "Sons of Ares",
+        "The Tribunal"
+      ],
+      "fillIn": true,
+      "explanation": "Saul Tigh and Galen Tyrol are both among those who sit on it.",
+      "tags": [
+        "politics",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-m-019",
+      "difficulty": "medium",
+      "prompt": "Which cat-owning lawyer defends Gaius Baltar at his trial in season 3 of the 2004 series?",
+      "answer": "Romo Lampkin",
+      "aliases": [
+        "Lampkin",
+        "Romo"
+      ],
+      "distractors": [
+        "Alan Hughes",
+        "Tom Zarek",
+        "Joseph Adama"
+      ],
+      "fillIn": true,
+      "explanation": "He wears sunglasses indoors and has a habit of stealing small personal items.",
+      "tags": [
+        "characters",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-m-020",
+      "difficulty": "medium",
+      "prompt": "What verdict does the court reach at Gaius Baltar's trial in the season 3 finale?",
+      "answer": "Not guilty",
+      "aliases": [
+        "Acquitted",
+        "Innocent",
+        "Acquittal"
+      ],
+      "distractors": [
+        "Guilty",
+        "Mistrial",
+        "Guilty but insane"
+      ],
+      "fillIn": true,
+      "explanation": "The five judges split three to two.",
+      "tags": [
+        "politics",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-m-021",
+      "difficulty": "medium",
+      "prompt": "Which model number is the Cylon known as D'Anna Biers in the 2004 series?",
+      "answer": "Three",
+      "aliases": [
+        "Number Three"
+      ],
+      "distractors": [
+        "Two",
+        "Five",
+        "Six"
+      ],
+      "fillIn": true,
+      "explanation": "Her whole line is put into cold storage for trying to learn forbidden secrets.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-022",
+      "difficulty": "medium",
+      "prompt": "Which model number is the Cylon known as Leoben Conoy in the 2004 series?",
+      "answer": "Two",
+      "aliases": [
+        "Number Two"
+      ],
+      "distractors": [
+        "One",
+        "Four",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "He believes in destiny and becomes obsessed with Kara Thrace.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-023",
+      "difficulty": "medium",
+      "prompt": "Which model number is the Cylon known as Brother Cavil in the 2004 series?",
+      "answer": "One",
+      "aliases": [
+        "Number One"
+      ],
+      "distractors": [
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first of the humanoid models to be made after the war.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-024",
+      "difficulty": "medium",
+      "prompt": "What is D'Anna Biers's cover job when she comes aboard Galactica in \"Final Cut\" in the 2004 series?",
+      "answer": "Journalist",
+      "aliases": [
+        "Reporter",
+        "TV reporter",
+        "News reporter",
+        "Television reporter",
+        "Documentary maker",
+        "Filmmaker"
+      ],
+      "distractors": [
+        "Doctor",
+        "Priest",
+        "Lawyer"
+      ],
+      "fillIn": true,
+      "explanation": "She is allowed to film a warts-and-all documentary about the crew.",
+      "tags": [
+        "characters",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-025",
+      "difficulty": "medium",
+      "prompt": "Which actress, famous as a TV warrior princess, plays D'Anna Biers in the 2004 series?",
+      "answer": "Lucy Lawless",
+      "aliases": [
+        "Lawless"
+      ],
+      "distractors": [
+        "Renee O'Connor",
+        "Tricia Helfer",
+        "Michelle Forbes"
+      ],
+      "fillIn": true,
+      "explanation": "She had the title role in Xena: Warrior Princess.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-m-026",
+      "difficulty": "medium",
+      "prompt": "Which Bonanza star plays Commander Adama in the original 1978 series?",
+      "answer": "Lorne Greene",
+      "aliases": [
+        "Greene"
+      ],
+      "distractors": [
+        "Michael Landon",
+        "Dan Blocker",
+        "Pernell Roberts"
+      ],
+      "fillIn": true,
+      "explanation": "He returned to the role in the spin-off Galactica 1980.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-m-027",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Starbuck in the original 1978 series?",
+      "answer": "Dirk Benedict",
+      "aliases": [
+        "Benedict"
+      ],
+      "distractors": [
+        "Richard Hatch",
+        "Barry Van Dyke",
+        "Terry Carter"
+      ],
+      "fillIn": true,
+      "explanation": "He later played Face in The A-Team.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-m-028",
+      "difficulty": "medium",
+      "prompt": "Which actor played Apollo in the 1978 series and Tom Zarek in the 2004 series?",
+      "answer": "Richard Hatch",
+      "aliases": [
+        "Hatch"
+      ],
+      "distractors": [
+        "Dirk Benedict",
+        "Terry Carter",
+        "Noah Hathaway"
+      ],
+      "fillIn": true,
+      "explanation": "For years he campaigned for a continuation of the original show.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-m-029",
+      "difficulty": "medium",
+      "prompt": "What is the name of the boy Boxey's robotic pet in the original 1978 series?",
+      "answer": "Muffit",
+      "aliases": [
+        "Muffit II",
+        "Muffit Two",
+        "Muffet"
+      ],
+      "distractors": [
+        "Lucifer",
+        "Cy",
+        "Specter"
+      ],
+      "fillIn": true,
+      "explanation": "Inside the costume was a trained chimpanzee.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-m-030",
+      "difficulty": "medium",
+      "prompt": "What title does the supreme ruler of the Cylons have in the original 1978 series?",
+      "answer": "Imperious Leader",
+      "aliases": [
+        "The Imperious Leader"
+      ],
+      "distractors": [
+        "Grand Marshal",
+        "Prime Centurion",
+        "Supreme Commander"
+      ],
+      "fillIn": true,
+      "explanation": "When one is destroyed, another Cylon takes over the post.",
+      "tags": [
+        "original-series",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-031",
+      "difficulty": "medium",
+      "prompt": "Which noble title is given to the traitor Baltar in the original 1978 series?",
+      "answer": "Count",
+      "aliases": [
+        "Count Baltar",
+        "Lord"
+      ],
+      "distractors": [
+        "Duke",
+        "Baron",
+        "Prince"
+      ],
+      "fillIn": true,
+      "explanation": "He sells out humanity to the Cylons on purpose, unlike his 2004 namesake.",
+      "tags": [
+        "original-series",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-032",
+      "difficulty": "medium",
+      "prompt": "Which two-word slur do humans use for the human-looking Cylons in the 2004 series?",
+      "answer": "Skin job",
+      "aliases": [
+        "Skin jobs",
+        "Skinjob",
+        "Skinjobs"
+      ],
+      "distractors": [
+        "Tin can",
+        "Chrome dome",
+        "Bolt head"
+      ],
+      "fillIn": true,
+      "explanation": "The film Blade Runner used the same insult for its replicants.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-033",
+      "difficulty": "medium",
+      "prompt": "What was William Adama's call sign in his days as a Viper pilot in the 2004 series?",
+      "answer": "Husker",
+      "aliases": [],
+      "distractors": [
+        "Bulldog",
+        "Stinger",
+        "Hammerhead"
+      ],
+      "fillIn": true,
+      "explanation": "The TV film Razor and the prequel Blood & Chrome both show him using it.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-034",
+      "difficulty": "medium",
+      "prompt": "Which Galactica bridge officer leads the season 4 mutiny alongside Tom Zarek?",
+      "answer": "Felix Gaeta",
+      "aliases": [
+        "Gaeta",
+        "Lieutenant Gaeta"
+      ],
+      "distractors": [
+        "Louis Hoshi",
+        "Karl Agathon",
+        "Aaron Kelly"
+      ],
+      "fillIn": true,
+      "explanation": "He cannot accept the alliance with the rebel Cylons.",
+      "tags": [
+        "characters",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-m-035",
+      "difficulty": "medium",
+      "prompt": "Which part of his body does Felix Gaeta lose after being shot in season 4 of the 2004 series?",
+      "answer": "A leg",
+      "aliases": [
+        "Leg",
+        "His leg",
+        "Lower leg"
+      ],
+      "distractors": [
+        "A hand",
+        "An eye",
+        "An ear"
+      ],
+      "fillIn": true,
+      "explanation": "Samuel Anders shoots him to stop a standoff aboard the Demetrius.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the half-machine being that lies in a tank and controls a Cylon ship called in the 2004 series?",
+      "answer": "Hybrid",
+      "aliases": [
+        "A hybrid",
+        "The Hybrid"
+      ],
+      "distractors": [
+        "Oracle",
+        "Raider",
+        "Centurion"
+      ],
+      "fillIn": true,
+      "explanation": "She speaks in a constant stream of what sounds like poetry and nonsense.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-037",
+      "difficulty": "medium",
+      "prompt": "What are the Cylons' giant capital ships called in both TV series?",
+      "answer": "Basestars",
+      "aliases": [
+        "Basestar",
+        "Baseships",
+        "Baseship",
+        "Base stars"
+      ],
+      "distractors": [
+        "Battlestars",
+        "Raiders",
+        "Star Destroyers"
+      ],
+      "fillIn": false,
+      "explanation": "The 1978 version looks like two saucers stacked together, while the 2004 one has long, star-like arms.",
+      "tags": [
+        "ships",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-038",
+      "difficulty": "medium",
+      "prompt": "What does the fleet find when it first reaches Earth in the season 4 episode \"Revelations\"?",
+      "answer": "A radioactive wasteland",
+      "aliases": [
+        "Nuclear wasteland",
+        "A nuclear wasteland",
+        "Ruins"
+      ],
+      "distractors": [
+        "A Cylon shipyard",
+        "A peaceful farming village",
+        "A frozen ocean"
+      ],
+      "fillIn": false,
+      "explanation": "A nuclear war had destroyed it about 2,000 years earlier.",
+      "tags": [
+        "episodes",
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-m-039",
+      "difficulty": "medium",
+      "prompt": "How long before the present day does the 2004 series turn out to be set, according to its finale?",
+      "answer": "150,000 years",
+      "aliases": [
+        "150000 years"
+      ],
+      "distractors": [
+        "2,000 years",
+        "10,000 years",
+        "65 million years"
+      ],
+      "fillIn": false,
+      "explanation": "The final scene jumps forward to modern New York City.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-m-040",
+      "difficulty": "medium",
+      "prompt": "Who was the main composer for the weekly 2004 series across all four of its seasons?",
+      "answer": "Bear McCreary",
+      "aliases": [
+        "McCreary"
+      ],
+      "distractors": [
+        "Ramin Djawadi",
+        "Michael Giacchino",
+        "Murray Gold"
+      ],
+      "fillIn": true,
+      "explanation": "He gave the score its sound with taiko drums, duduk and other world instruments.",
+      "tags": [
+        "music",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-m-041",
+      "difficulty": "medium",
+      "prompt": "Which former Star Trek writer developed the 2004 series and ran it as showrunner?",
+      "answer": "Ronald D. Moore",
+      "aliases": [
+        "Ron Moore",
+        "Ronald Moore",
+        "Moore"
+      ],
+      "distractors": [
+        "Brannon Braga",
+        "Ira Steven Behr",
+        "Glen A. Larson"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked on The Next Generation and Deep Space Nine.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-m-042",
+      "difficulty": "medium",
+      "prompt": "What do the letters CIC stand for, the name of Galactica's command room in the 2004 series?",
+      "answer": "Combat Information Center",
+      "aliases": [
+        "Command Information Center"
+      ],
+      "distractors": [
+        "Central Intelligence Command",
+        "Colonial Interior Corridor",
+        "Combined Input Console"
+      ],
+      "fillIn": false,
+      "explanation": "It sits deep inside the ship and has no windows, much like the real ones on warships.",
+      "tags": [
+        "military",
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-m-043",
+      "difficulty": "medium",
+      "prompt": "What is the call sign of Louanne Katraine, a hotshot rookie pilot in the 2004 series?",
+      "answer": "Kat",
+      "aliases": [],
+      "distractors": [
+        "Racetrack",
+        "Hot Dog",
+        "Narcho"
+      ],
+      "fillIn": true,
+      "explanation": "She becomes Kara Thrace's main rival in the squadron.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-044",
+      "difficulty": "medium",
+      "prompt": "What is the name of the young Pegasus officer at the center of the 2007 TV film Razor?",
+      "answer": "Kendra Shaw",
+      "aliases": [
+        "Shaw",
+        "Major Shaw"
+      ],
+      "distractors": [
+        "Helena Cain",
+        "Gina Inviere",
+        "Tory Foster"
+      ],
+      "fillIn": true,
+      "explanation": "Lee Adama picks her as his second-in-command.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-045",
+      "difficulty": "medium",
+      "prompt": "What kind of sporting event lets the crew settle grudges in the season 3 episode \"Unfinished Business\"?",
+      "answer": "Boxing",
+      "aliases": [
+        "Boxing matches",
+        "Boxing match",
+        "A boxing match",
+        "Boxing night"
+      ],
+      "distractors": [
+        "Wrestling",
+        "Fencing",
+        "Arm wrestling"
+      ],
+      "fillIn": true,
+      "explanation": "Opponents challenge each other whatever their rank by dropping their tags in a box.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-m-046",
+      "difficulty": "medium",
+      "prompt": "What simple food source does the starving fleet harvest from a planet in season 3 of the 2004 series?",
+      "answer": "Algae",
+      "aliases": [],
+      "distractors": [
+        "Mushrooms",
+        "Krill",
+        "Moss"
+      ],
+      "fillIn": true,
+      "explanation": "To reach it, ships had to cross a deadly star cluster.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-m-047",
+      "difficulty": "medium",
+      "prompt": "How many years of silence between humans and Cylons are broken by the attack in the 2003 miniseries?",
+      "answer": "Forty",
+      "aliases": [
+        "40 years",
+        "Forty years"
+      ],
+      "distractors": [
+        "Ten",
+        "Twenty-five",
+        "One hundred"
+      ],
+      "fillIn": true,
+      "explanation": "The Cylons never once sent an envoy to the station set up for talks.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-m-048",
+      "difficulty": "medium",
+      "prompt": "What call sign is given to the Cylon Sharon who becomes a Colonial officer in the 2004 series?",
+      "answer": "Athena",
+      "aliases": [
+        "Sharon \"Athena\" Agathon"
+      ],
+      "distractors": [
+        "Artemis",
+        "Boomer",
+        "Hera"
+      ],
+      "fillIn": true,
+      "explanation": "The pilots choose it for her in the episode \"Torn\", since her old name belongs to someone else.",
+      "tags": [
+        "military",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-m-049",
+      "difficulty": "medium",
+      "prompt": "What two-word nickname do other Cylons give the war hero who seduced Gaius Baltar in the 2004 series?",
+      "answer": "Caprica Six",
+      "aliases": [
+        "Caprica-Six"
+      ],
+      "distractors": [
+        "Gina",
+        "Natalie",
+        "Shelly Godfrey"
+      ],
+      "fillIn": true,
+      "explanation": "The episode \"Downloaded\" shows her waking in a new body and beginning to have doubts.",
+      "tags": [
+        "cylons",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-m-050",
+      "difficulty": "medium",
+      "prompt": "What does Colonel Tigh's abbreviated job title, XO, stand for in the 2004 series?",
+      "answer": "Executive officer",
+      "aliases": [],
+      "distractors": [
+        "Extra officer",
+        "Examining officer",
+        "External operations"
+      ],
+      "fillIn": true,
+      "explanation": "He is the ship's second-in-command.",
+      "tags": [
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-h-001",
+      "difficulty": "hard",
+      "prompt": "From which Colony do both Tom Zarek and Anastasia Dualla come in the 2004 series?",
+      "answer": "Sagittaron",
+      "aliases": [],
+      "distractors": [
+        "Aerilon",
+        "Tauron",
+        "Aquaria"
+      ],
+      "fillIn": true,
+      "explanation": "Many of its people distrust modern medicine, as \"The Woman King\" shows.",
+      "tags": [
+        "places",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-h-002",
+      "difficulty": "hard",
+      "prompt": "What was Laura Roslin's place in the line of succession before the attack in the 2003 miniseries?",
+      "answer": "43rd",
+      "aliases": [
+        "43",
+        "Forty-third",
+        "Forty third"
+      ],
+      "distractors": [
+        "12th",
+        "19th",
+        "61st"
+      ],
+      "fillIn": false,
+      "explanation": "She knows all 42 people ahead of her, so she understands at once how bad things are.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-h-003",
+      "difficulty": "hard",
+      "prompt": "What name do Viper pilots give the deadly Cylon Raider ace they hunt in season 2 of the 2004 series?",
+      "answer": "Scar",
+      "aliases": [],
+      "distractors": [
+        "Razor",
+        "Ghost",
+        "Reaper"
+      ],
+      "fillIn": true,
+      "explanation": "It stalks the pilots guarding a mining operation in an asteroid field.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-h-004",
+      "difficulty": "hard",
+      "prompt": "Which model number is the Cylon known as Aaron Doral in the 2004 series?",
+      "answer": "Five",
+      "aliases": [
+        "Number Five"
+      ],
+      "distractors": [
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "fillIn": false,
+      "explanation": "He first appears as a public relations man running tours of Galactica.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-h-005",
+      "difficulty": "hard",
+      "prompt": "Which model number is the Cylon known as Simon in the 2004 series?",
+      "answer": "Four",
+      "aliases": [
+        "Number Four"
+      ],
+      "distractors": [
+        "One",
+        "Two",
+        "Five"
+      ],
+      "fillIn": false,
+      "explanation": "He is introduced as a doctor in the season 2 episode \"The Farm\".",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-h-006",
+      "difficulty": "hard",
+      "prompt": "What was the name of the lost Number Seven model, wiped out by a jealous Cavil in the 2004 series?",
+      "answer": "Daniel",
+      "aliases": [],
+      "distractors": [
+        "Simon",
+        "Aaron",
+        "Leoben"
+      ],
+      "fillIn": true,
+      "explanation": "He was a sensitive artist, and his line was sabotaged before it could be born.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-h-007",
+      "difficulty": "hard",
+      "prompt": "On which farming Colony was Gaius Baltar born, a fact he hid by changing his accent in the 2004 series?",
+      "answer": "Aerilon",
+      "aliases": [
+        "Aerelon"
+      ],
+      "distractors": [
+        "Sagittaron",
+        "Gemenon",
+        "Canceron"
+      ],
+      "fillIn": true,
+      "explanation": "He admits it to Tyrol from his cell in the season 3 episode \"Dirty Hands\".",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-008",
+      "difficulty": "hard",
+      "prompt": "What is the title of the book Gaius Baltar secretly writes in his cell in season 3 of the 2004 series?",
+      "answer": "My Triumphs, My Mistakes",
+      "aliases": [
+        "My Triumphs My Mistakes"
+      ],
+      "distractors": [
+        "A Murder on Picon",
+        "Searider Falcon",
+        "Dark Day"
+      ],
+      "fillIn": false,
+      "explanation": "Its pages are smuggled out and stir up workers across the fleet.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-h-009",
+      "difficulty": "hard",
+      "prompt": "What name does the Number Six held prisoner aboard Pegasus go by in the 2004 series?",
+      "answer": "Gina",
+      "aliases": [
+        "Gina Inviere"
+      ],
+      "distractors": [
+        "Natalie",
+        "Shelly",
+        "Natasi"
+      ],
+      "fillIn": true,
+      "explanation": "She had posed as a civilian computer expert and won Admiral Cain's trust.",
+      "tags": [
+        "cylons",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-010",
+      "difficulty": "hard",
+      "prompt": "Which Pegasus officer succeeds Admiral Cain in command and is murdered over illegal trading in \"Black Market\"?",
+      "answer": "Jack Fisk",
+      "aliases": [
+        "Fisk",
+        "Commander Fisk",
+        "Colonel Fisk"
+      ],
+      "distractors": [
+        "Barry Garner",
+        "Peter Laird",
+        "Jurgen Belzen"
+      ],
+      "fillIn": true,
+      "explanation": "Lee Adama is assigned to find out who killed him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-011",
+      "difficulty": "hard",
+      "prompt": "What is the name of the sewage ship Kara Thrace takes on her search for Earth in season 4?",
+      "answer": "Demetrius",
+      "aliases": [
+        "The Demetrius"
+      ],
+      "distractors": [
+        "Hitei Kan",
+        "Gideon",
+        "Scylla"
+      ],
+      "fillIn": true,
+      "explanation": "Her crew eventually rises against her when she wants to trust a Cylon.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-h-012",
+      "difficulty": "hard",
+      "prompt": "Which pilot turns out to be the real father of Cally's son Nicky in the 2004 series?",
+      "answer": "Hot Dog",
+      "aliases": [
+        "Brendan Costanza",
+        "Costanza",
+        "Brendan \"Hot Dog\" Costanza"
+      ],
+      "distractors": [
+        "Helo",
+        "Skulls",
+        "Crashdown"
+      ],
+      "fillIn": true,
+      "explanation": "Doctor Cottle tells Tyrol in season 4 that the boy is not his.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-013",
+      "difficulty": "hard",
+      "prompt": "Which scientific title for a shared female ancestor of modern humans goes to Hera in the 2004 series finale?",
+      "answer": "Mitochondrial Eve",
+      "aliases": [
+        "The Mitochondrial Eve"
+      ],
+      "distractors": [
+        "Lucy",
+        "Missing link",
+        "Turkana Girl"
+      ],
+      "fillIn": true,
+      "explanation": "The finale's closing scene in modern New York explains the discovery of her remains.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-014",
+      "difficulty": "hard",
+      "prompt": "What kind of event in space turns out to match the Eye of Jupiter in the season 3 episode \"Rapture\"?",
+      "answer": "An exploding star",
+      "aliases": [
+        "Supernova",
+        "Nova",
+        "A nova",
+        "A supernova"
+      ],
+      "distractors": [
+        "A solar eclipse",
+        "A passing comet",
+        "A black hole"
+      ],
+      "fillIn": false,
+      "explanation": "The blast matches a round painting found inside the Temple of Five.",
+      "tags": [
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the call sign of Daniel Novacek, the lost pilot who returns in the season 3 episode \"Hero\"?",
+      "answer": "Bulldog",
+      "aliases": [],
+      "distractors": [
+        "Husker",
+        "Stinger",
+        "Narcho"
+      ],
+      "fillIn": true,
+      "explanation": "The Cylons held him prisoner for three years after a secret mission went wrong.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-016",
+      "difficulty": "hard",
+      "prompt": "Which battlestar did William Adama command before Galactica, as shown in \"Hero\" in the 2004 series?",
+      "answer": "Valkyrie",
+      "aliases": [],
+      "distractors": [
+        "Atlantia",
+        "Columbia",
+        "Triton"
+      ],
+      "fillIn": true,
+      "explanation": "It carried out a secret scouting flight across the armistice line.",
+      "tags": [
+        "ships",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-h-017",
+      "difficulty": "hard",
+      "prompt": "Which officer does Gaius Baltar shoot on Kobol to save Cally's life in the 2004 series?",
+      "answer": "Crashdown",
+      "aliases": [
+        "Alex Quartararo",
+        "Lieutenant Crashdown"
+      ],
+      "distractors": [
+        "Racetrack",
+        "Socinus",
+        "Skulls"
+      ],
+      "fillIn": true,
+      "explanation": "He was threatening to kill her for refusing to join a hopeless attack.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-018",
+      "difficulty": "hard",
+      "prompt": "Who is responsible for Cally Tyrol's death in the season 4 episode \"The Ties That Bind\"?",
+      "answer": "Tory Foster",
+      "aliases": [
+        "Tory"
+      ],
+      "distractors": [
+        "Diana Seelix",
+        "Ellen Tigh",
+        "Felix Gaeta"
+      ],
+      "fillIn": false,
+      "explanation": "She acts to stop Cally from exposing a secret about the Cylons.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-019",
+      "difficulty": "hard",
+      "prompt": "What surname do the inventor Daniel and his daughter Zoe share in the prequel series Caprica?",
+      "answer": "Graystone",
+      "aliases": [
+        "Greystone"
+      ],
+      "distractors": [
+        "Willow",
+        "Rand",
+        "Singh"
+      ],
+      "fillIn": false,
+      "explanation": "His company builds the first Cylon.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-020",
+      "difficulty": "hard",
+      "prompt": "What does Joseph Adama, father of William, do for a living in the prequel series Caprica?",
+      "answer": "Lawyer",
+      "aliases": [
+        "Attorney",
+        "Defense lawyer",
+        "Defense attorney"
+      ],
+      "distractors": [
+        "Police officer",
+        "Surgeon",
+        "Journalist"
+      ],
+      "fillIn": true,
+      "explanation": "He has ties to a Tauron crime syndicate.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-021",
+      "difficulty": "hard",
+      "prompt": "Which woman from the 1978 series, first seen among the refugees, becomes a med tech aboard Galactica?",
+      "answer": "Cassiopeia",
+      "aliases": [],
+      "distractors": [
+        "Athena",
+        "Sheba",
+        "Serina"
+      ],
+      "fillIn": true,
+      "explanation": "She and Athena both take an interest in Starbuck.",
+      "tags": [
+        "original-series",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the name of Baltar's silky-voiced robot assistant in the original 1978 series?",
+      "answer": "Lucifer",
+      "aliases": [],
+      "distractors": [
+        "Muffit",
+        "Cy",
+        "Iblis"
+      ],
+      "fillIn": true,
+      "explanation": "Jonathan Harris of Lost in Space provided the voice.",
+      "tags": [
+        "original-series",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-h-023",
+      "difficulty": "hard",
+      "prompt": "Which actor plays Commander Cain in the original 1978 series?",
+      "answer": "Lloyd Bridges",
+      "aliases": [
+        "Bridges"
+      ],
+      "distractors": [
+        "Ray Milland",
+        "Patrick Macnee",
+        "John Colicos"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in the two-part story \"The Living Legend\".",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-h-024",
+      "difficulty": "hard",
+      "prompt": "Which boy genius advises Commander Adama in the spin-off series Galactica 1980?",
+      "answer": "Doctor Zee",
+      "aliases": [
+        "Dr. Zee",
+        "Zee",
+        "Dr Z"
+      ],
+      "distractors": [
+        "Boxey",
+        "Dillon",
+        "Wilker"
+      ],
+      "fillIn": true,
+      "explanation": "Two different young actors played him during the show's ten episodes.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-h-025",
+      "difficulty": "hard",
+      "prompt": "Which mysterious count offers to lead the fleet to Earth in the 1978 episode \"War of the Gods\"?",
+      "answer": "Count Iblis",
+      "aliases": [
+        "Iblis"
+      ],
+      "distractors": [
+        "Count Baltar",
+        "Count Lucifer",
+        "Count Carillon"
+      ],
+      "fillIn": true,
+      "explanation": "His name comes from the devil in Islamic tradition.",
+      "tags": [
+        "original-series",
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the name of Commander Cain's pilot daughter in the original 1978 series?",
+      "answer": "Sheba",
+      "aliases": [],
+      "distractors": [
+        "Athena",
+        "Serina",
+        "Kendra"
+      ],
+      "fillIn": true,
+      "explanation": "She stays with Galactica after her father's battlestar vanishes in battle.",
+      "tags": [
+        "original-series",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Hollywood dance legend guest stars as the con man Chameleon in the 1978 series?",
+      "answer": "Fred Astaire",
+      "aliases": [
+        "Astaire"
+      ],
+      "distractors": [
+        "Gene Kelly",
+        "Donald O'Connor",
+        "Ray Bolger"
+      ],
+      "fillIn": true,
+      "explanation": "A test shows that he is Starbuck's father, but he asks for it to be kept secret.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-h-028",
+      "difficulty": "hard",
+      "prompt": "What kind of living creatures first built the robot Cylons, according to the 1978 series?",
+      "answer": "Reptiles",
+      "aliases": [
+        "Reptile",
+        "Lizards",
+        "Reptilians",
+        "A reptilian race",
+        "Reptilian"
+      ],
+      "distractors": [
+        "Insects",
+        "Birds",
+        "Apes"
+      ],
+      "fillIn": true,
+      "explanation": "The makers died out, and their machines carried on the war against humanity.",
+      "tags": [
+        "original-series",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-h-029",
+      "difficulty": "hard",
+      "prompt": "What word do characters in the original 1978 series use for a year?",
+      "answer": "Yahren",
+      "aliases": [
+        "Yahrens",
+        "Yaren"
+      ],
+      "distractors": [
+        "Centon",
+        "Micron",
+        "Secton"
+      ],
+      "fillIn": true,
+      "explanation": "They count time in units such as microns, centons and sectons.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-h-030",
+      "difficulty": "hard",
+      "prompt": "Who turns out to be the last unidentified member of the Final Five Cylons in the 2004 series?",
+      "answer": "Ellen Tigh",
+      "aliases": [
+        "Ellen"
+      ],
+      "distractors": [
+        "Anastasia Dualla",
+        "Kara Thrace",
+        "Laura Roslin"
+      ],
+      "fillIn": true,
+      "explanation": "It comes to her husband in a flash of memory in \"Sometimes a Great Notion\".",
+      "tags": [
+        "cylons",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-031",
+      "difficulty": "hard",
+      "prompt": "Which priest swears in Laura Roslin as President in the 2003 miniseries?",
+      "answer": "Elosha",
+      "aliases": [
+        "Elosa"
+      ],
+      "distractors": [
+        "Cavil",
+        "Pythia",
+        "Selloi"
+      ],
+      "fillIn": true,
+      "explanation": "She later advises Roslin on scripture, until a landmine kills her on Kobol.",
+      "tags": [
+        "prophecy",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-h-032",
+      "difficulty": "hard",
+      "prompt": "What is the surname of the President who dies in the Cylon attack in both the 1978 and 2004 series?",
+      "answer": "Adar",
+      "aliases": [
+        "Richard Adar",
+        "President Adar"
+      ],
+      "distractors": [
+        "Nagala",
+        "Uri",
+        "Graystone"
+      ],
+      "fillIn": false,
+      "explanation": "In the 2004 version Laura Roslin served in his cabinet.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-h-033",
+      "difficulty": "hard",
+      "prompt": "Into what are Galactica and the empty ships of the fleet flown in the 2004 series finale?",
+      "answer": "The Sun",
+      "aliases": [
+        "Sun",
+        "A star",
+        "The star"
+      ],
+      "distractors": [
+        "A black hole",
+        "The Moon",
+        "The Pacific Ocean"
+      ],
+      "fillIn": true,
+      "explanation": "Samuel Anders, wired into the ship, steers them on the last trip.",
+      "tags": [
+        "ships",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-034",
+      "difficulty": "hard",
+      "prompt": "What kind of building do Laura Roslin and two Cylon women run through in their shared visions in the 2004 series?",
+      "answer": "An opera house",
+      "aliases": [
+        "Opera house",
+        "The Opera House"
+      ],
+      "distractors": [
+        "A cathedral",
+        "A museum",
+        "A library"
+      ],
+      "fillIn": true,
+      "explanation": "In the finale the visions come true in the corridors of a ship.",
+      "tags": [
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-h-035",
+      "difficulty": "hard",
+      "prompt": "What is the name of the strong alcoholic drink enjoyed by characters in both Battlestar Galactica series?",
+      "answer": "Ambrosia",
+      "aliases": [
+        "Ambrosa"
+      ],
+      "distractors": [
+        "Nectar",
+        "Chamalla",
+        "Absinthe"
+      ],
+      "fillIn": true,
+      "explanation": "It shares its name with the food of the gods in Greek myth.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-036",
+      "difficulty": "hard",
+      "prompt": "What risky move does Galactica make to launch Vipers over the settlement in \"Exodus, Part II\"?",
+      "answer": "Jumping into the atmosphere",
+      "aliases": [
+        "Jumps into the atmosphere",
+        "An atmospheric jump"
+      ],
+      "distractors": [
+        "Ramming a basestar",
+        "Landing in a lake",
+        "Hiding behind a moon"
+      ],
+      "fillIn": false,
+      "explanation": "The ship drops like a stone, then jumps away just before hitting the ground.",
+      "tags": [
+        "ships",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-037",
+      "difficulty": "hard",
+      "prompt": "Which civilian liner does Lee Adama help shoot down in \"33\", the first regular episode of the 2004 series?",
+      "answer": "Olympic Carrier",
+      "aliases": [
+        "The Olympic Carrier"
+      ],
+      "distractors": [
+        "Astral Queen",
+        "Gideon",
+        "Rising Star"
+      ],
+      "fillIn": true,
+      "explanation": "It had 1,345 people listed aboard and was suspected of leading the Cylons to the fleet.",
+      "tags": [
+        "ships",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-038",
+      "difficulty": "hard",
+      "prompt": "Which luxury liner in the 2004 series has a giant dome with artificial sky and gardens?",
+      "answer": "Cloud Nine",
+      "aliases": [
+        "Cloud 9"
+      ],
+      "distractors": [
+        "Rising Star",
+        "Zephyr",
+        "Colonial One"
+      ],
+      "fillIn": true,
+      "explanation": "A nuclear bomb destroys it at the end of season 2.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-h-039",
+      "difficulty": "hard",
+      "prompt": "Who composed the music for the original 1978 series?",
+      "answer": "Stu Phillips",
+      "aliases": [
+        "Phillips",
+        "Stuart Phillips"
+      ],
+      "distractors": [
+        "John Williams",
+        "Jerry Goldsmith",
+        "Mike Post"
+      ],
+      "fillIn": true,
+      "explanation": "His main theme resurfaces in the 2004 series in new arrangements by Bear McCreary.",
+      "tags": [
+        "music",
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-h-040",
+      "difficulty": "hard",
+      "prompt": "Which actress plays Admiral Helena Cain in the 2004 series?",
+      "answer": "Michelle Forbes",
+      "aliases": [
+        "Forbes"
+      ],
+      "distractors": [
+        "Kate Vernon",
+        "Lucy Lawless",
+        "Stephanie Jacobsen"
+      ],
+      "fillIn": true,
+      "explanation": "She returned to the role in the TV film Razor.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-h-041",
+      "difficulty": "hard",
+      "prompt": "What is the name of the lawmaking council with one delegate per Colony in the 2004 series?",
+      "answer": "Quorum of Twelve",
+      "aliases": [
+        "The Quorum",
+        "Quorum",
+        "Quorum of the Twelve"
+      ],
+      "distractors": [
+        "The Circle",
+        "The Guatrau",
+        "Sons of Ares"
+      ],
+      "fillIn": true,
+      "explanation": "Mormon belief, which inspired parts of the 1978 series, has a council with a similar name.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-h-042",
+      "difficulty": "hard",
+      "prompt": "Which season 3 episode ends with Kara Thrace's Viper exploding inside a giant storm?",
+      "answer": "Maelstrom",
+      "aliases": [],
+      "distractors": [
+        "Scar",
+        "The Passage",
+        "Rapture"
+      ],
+      "fillIn": true,
+      "explanation": "She had been chasing what looked like a Cylon ship only she could see.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Raptor pilot's misjump leads to the discovery of New Caprica in the 2004 series?",
+      "answer": "Racetrack",
+      "aliases": [
+        "Margaret Edmondson",
+        "Margaret \"Racetrack\" Edmondson"
+      ],
+      "distractors": [
+        "Boomer",
+        "Athena",
+        "Crashdown"
+      ],
+      "fillIn": true,
+      "explanation": "She was part of a rescue mission to Caprica when her ship went off course.",
+      "tags": [
+        "places",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-h-044",
+      "difficulty": "hard",
+      "prompt": "What nickname is given to the crowded refugee camp in one of Galactica's hangars in season 3?",
+      "answer": "Dogsville",
+      "aliases": [
+        "Camp Oil Slick"
+      ],
+      "distractors": [
+        "Tent City",
+        "Shantytown",
+        "Little Caprica"
+      ],
+      "fillIn": true,
+      "explanation": "Helo is put in charge of the people there in \"The Woman King\".",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-h-045",
+      "difficulty": "hard",
+      "prompt": "What is the name of the makeshift bar aboard Galactica in seasons 3 and 4 of the 2004 series?",
+      "answer": "Joe's Bar",
+      "aliases": [
+        "Joe's"
+      ],
+      "distractors": [
+        "Ten Forward",
+        "The Hub",
+        "Quark's"
+      ],
+      "fillIn": true,
+      "explanation": "After Cally's death, Admiral Adama finds Tyrol drinking alone there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Number Six who leads the rebel Cylons in season 4 of the 2004 series?",
+      "answer": "Natalie",
+      "aliases": [
+        "Natalie Faust"
+      ],
+      "distractors": [
+        "Gina",
+        "Shelly",
+        "Lida"
+      ],
+      "fillIn": true,
+      "explanation": "She is shot aboard Galactica by a mother afraid of losing her child.",
+      "tags": [
+        "cylons",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-047",
+      "difficulty": "hard",
+      "prompt": "What job does Galen Tyrol take on for the workers of New Caprica, and return to in \"Dirty Hands\"?",
+      "answer": "Union leader",
+      "aliases": [
+        "Union president",
+        "Union boss",
+        "Labor leader",
+        "Union representative"
+      ],
+      "distractors": [
+        "Judge",
+        "Schoolteacher",
+        "Police chief"
+      ],
+      "fillIn": true,
+      "explanation": "He calls a general strike over dangerous conditions in the fleet.",
+      "tags": [
+        "politics",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-h-048",
+      "difficulty": "hard",
+      "prompt": "What line of work does Gaius Baltar tearfully plan to return to in the 2004 series finale?",
+      "answer": "Farming",
+      "aliases": [
+        "Farmer",
+        "Agriculture",
+        "Being a farmer"
+      ],
+      "distractors": [
+        "Medicine",
+        "Law",
+        "Fishing"
+      ],
+      "fillIn": true,
+      "explanation": "He had spent years hiding his rural upbringing behind a polished city accent.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-049",
+      "difficulty": "hard",
+      "prompt": "In what does Kara Thrace fly home after crashing on a moon in season 1 of the 2004 series?",
+      "answer": "A captured Cylon Raider",
+      "aliases": [
+        "Cylon Raider",
+        "A Cylon Raider",
+        "Raider",
+        "A Raider"
+      ],
+      "distractors": [
+        "A repaired Viper",
+        "An abandoned Raptor",
+        "A mining shuttle"
+      ],
+      "fillIn": false,
+      "explanation": "She steers it by hand from inside its living, fleshy interior.",
+      "tags": [
+        "ships",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-h-050",
+      "difficulty": "hard",
+      "prompt": "Which older mark of Viper, meant for display in a museum, does Galactica rely on in the 2003 miniseries?",
+      "answer": "Mark II",
+      "aliases": [
+        "Mark 2",
+        "Mk II",
+        "Mark Two"
+      ],
+      "distractors": [
+        "Mark III",
+        "Mark VI",
+        "Mark VII"
+      ],
+      "fillIn": false,
+      "explanation": "The Cylons' computer trick that shuts down modern fighters does not affect it.",
+      "tags": [
+        "ships",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-x-001",
+      "difficulty": "expert",
+      "prompt": "Which adapted Hindu mantra is sung in the opening titles of the 2004 series?",
+      "answer": "Gayatri Mantra",
+      "aliases": [
+        "Gayatri",
+        "The Gayatri"
+      ],
+      "distractors": [
+        "Om Mani Padme Hum",
+        "Maha Mrityunjaya Mantra",
+        "Shanti Mantra"
+      ],
+      "fillIn": true,
+      "explanation": "It is a Sanskrit verse addressed to the sun god Savitr.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bsg-x-002",
+      "difficulty": "expert",
+      "prompt": "Who was the main composer of the 2003 miniseries, before his assistant took over the 2004 series?",
+      "answer": "Richard Gibbs",
+      "aliases": [
+        "Gibbs"
+      ],
+      "distractors": [
+        "Stu Phillips",
+        "Christopher Franke",
+        "Danny Elfman"
+      ],
+      "fillIn": true,
+      "explanation": "He had once played keyboards in the band Oingo Boingo.",
+      "tags": [
+        "music",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-x-003",
+      "difficulty": "expert",
+      "prompt": "Which real composer wrote the piano recording Kara Thrace puts on in her old apartment in \"Valley of Darkness\"?",
+      "answer": "Philip Glass",
+      "aliases": [
+        "Glass"
+      ],
+      "distractors": [
+        "Erik Satie",
+        "Michael Nyman",
+        "Steve Reich"
+      ],
+      "fillIn": true,
+      "explanation": "In the story, the recording is of her father playing.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bsg-x-004",
+      "difficulty": "expert",
+      "prompt": "Which instrument did Kara Thrace's father Dreilide play professionally in the 2004 series?",
+      "answer": "Piano",
+      "aliases": [
+        "The piano"
+      ],
+      "distractors": [
+        "Violin",
+        "Cello",
+        "Guitar"
+      ],
+      "fillIn": true,
+      "explanation": "In \"Someone to Watch Over Me\" she shares a song with a mysterious man at the keys.",
+      "tags": [
+        "music",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-005",
+      "difficulty": "expert",
+      "prompt": "How is the singer of the \"All Along the Watchtower\" version in \"Crossroads\" related to composer Bear McCreary?",
+      "answer": "He is his brother",
+      "aliases": [
+        "Brother",
+        "His brother"
+      ],
+      "distractors": [
+        "He is his father",
+        "He is his cousin",
+        "He is his son"
+      ],
+      "fillIn": false,
+      "explanation": "Brendan McCreary, also known as Bt4, recorded the vocals.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bsg-x-006",
+      "difficulty": "expert",
+      "prompt": "In the 2004 series, what does the theme tune of the 1978 show serve as within the story?",
+      "answer": "The Colonial anthem",
+      "aliases": [
+        "Colonial anthem",
+        "National anthem",
+        "Anthem"
+      ],
+      "distractors": [
+        "A funeral march",
+        "A wedding song",
+        "A wireless jingle"
+      ],
+      "fillIn": false,
+      "explanation": "It returns in the finale as the fleet makes its last voyage.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bsg-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the title of the piece Bear McCreary wrote for the teaser of \"Kobol's Last Gleaming, Part I\"?",
+      "answer": "Passacaglia",
+      "aliases": [],
+      "distractors": [
+        "Prelude to War",
+        "Roslin and Adama",
+        "Metamorphosis One"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from an old musical form built over a repeating bass line.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bsg-x-008",
+      "difficulty": "expert",
+      "prompt": "Which illness infects a stricken Cylon baseship in the season 3 episode \"A Measure of Salvation\"?",
+      "answer": "Lymphocytic encephalitis",
+      "aliases": [],
+      "distractors": [
+        "Bubonic plague",
+        "Smallpox",
+        "Bacterial meningitis"
+      ],
+      "fillIn": false,
+      "explanation": "Humans are immune to it, so Lee Adama proposes using it as a weapon.",
+      "tags": [
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-x-009",
+      "difficulty": "expert",
+      "prompt": "Which admiral takes command of the Colonial Fleet after its headquarters is destroyed in the 2003 miniseries?",
+      "answer": "Nagala",
+      "aliases": [
+        "Admiral Nagala"
+      ],
+      "distractors": [
+        "Cain",
+        "Corman",
+        "Hoshi"
+      ],
+      "fillIn": true,
+      "explanation": "His ship is soon destroyed, and Commander Adama then takes charge of what is left of the fleet.",
+      "tags": [
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-x-010",
+      "difficulty": "expert",
+      "prompt": "Which battlestar is lost with the President aboard in the 1978 pilot, and leads the doomed counterattack in the 2003 miniseries?",
+      "answer": "Atlantia",
+      "aliases": [
+        "Battlestar Atlantia"
+      ],
+      "distractors": [
+        "Columbia",
+        "Triton",
+        "Acropolis"
+      ],
+      "fillIn": true,
+      "explanation": "In both versions, Galactica escapes and gathers the surviving civilian ships.",
+      "tags": [
+        "ships",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-x-011",
+      "difficulty": "expert",
+      "prompt": "Which junior officer is left in command of the fleet as admiral during the rescue mission in the 2004 series finale?",
+      "answer": "Hoshi",
+      "aliases": [
+        "Louis Hoshi",
+        "Lieutenant Hoshi",
+        "Admiral Hoshi"
+      ],
+      "distractors": [
+        "Kelly",
+        "Seelix",
+        "Costanza"
+      ],
+      "fillIn": true,
+      "explanation": "He had served aboard Pegasus before moving to Galactica.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-012",
+      "difficulty": "expert",
+      "prompt": "Which civilian is made President as Galactica leaves on its last mission in the 2004 series finale?",
+      "answer": "Romo Lampkin",
+      "aliases": [
+        "Lampkin",
+        "Romo"
+      ],
+      "distractors": [
+        "Lee Adama",
+        "Playa Palacios",
+        "Paulla Schaffer"
+      ],
+      "fillIn": true,
+      "explanation": "He is installed as Adama and Galactica set off on the mission to rescue Hera.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-x-013",
+      "difficulty": "expert",
+      "prompt": "Which widow leads the hostage-takers in the season 2 episode \"Sacrifice\"?",
+      "answer": "Sesha Abinell",
+      "aliases": [
+        "Sesha",
+        "Abinell"
+      ],
+      "distractors": [
+        "Paulla Schaffer",
+        "Layne Ishay",
+        "Didi Cassidy"
+      ],
+      "fillIn": false,
+      "explanation": "She wants the Cylon prisoner Sharon handed over.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the name of the little girl Leoben tells Kara Thrace is her daughter on New Caprica?",
+      "answer": "Kacey",
+      "aliases": [
+        "Kacey Brynn",
+        "Casey"
+      ],
+      "distractors": [
+        "Maya",
+        "Hera",
+        "Paya"
+      ],
+      "fillIn": true,
+      "explanation": "Her real mother is found alive once everyone is back aboard Galactica.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-015",
+      "difficulty": "expert",
+      "prompt": "Which object does the resistance's secret informant turn over as a signal on New Caprica in the 2004 series?",
+      "answer": "A dog bowl",
+      "aliases": [
+        "Dog bowl",
+        "Dog dish",
+        "A dog's bowl",
+        "Dog's dish"
+      ],
+      "distractors": [
+        "A flower pot",
+        "A water bucket",
+        "A street lamp"
+      ],
+      "fillIn": true,
+      "explanation": "The bowl belongs to a dog named Jake, and remembering it later saves the informant's life.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-x-016",
+      "difficulty": "expert",
+      "prompt": "What lies dangerously close to the Cylon Colony that Galactica attacks in the 2004 series finale?",
+      "answer": "A black hole",
+      "aliases": [
+        "Black hole",
+        "Singularity",
+        "A singularity",
+        "Naked singularity"
+      ],
+      "distractors": [
+        "A supernova",
+        "An asteroid belt",
+        "A minefield"
+      ],
+      "fillIn": true,
+      "explanation": "Nuclear missiles knock the Colony out of orbit and send it falling in.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-x-017",
+      "difficulty": "expert",
+      "prompt": "What was the name of William Adama's ex-wife in the 2004 series?",
+      "answer": "Carolanne",
+      "aliases": [
+        "Carolanne Adama",
+        "Carol Anne"
+      ],
+      "distractors": [
+        "Evelyn",
+        "Shannon",
+        "Socrata"
+      ],
+      "fillIn": true,
+      "explanation": "\"A Day in the Life\" takes place on their wedding anniversary.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-018",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Kara Thrace's mother, a former Marine, in the 2004 series?",
+      "answer": "Socrata",
+      "aliases": [
+        "Socrata Thrace"
+      ],
+      "distractors": [
+        "Carolanne",
+        "Dreilide",
+        "Yolanda"
+      ],
+      "fillIn": true,
+      "explanation": "She fought in the first Cylon War and had terminal cancer when Kara walked out on her.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-019",
+      "difficulty": "expert",
+      "prompt": "Which first officer does Admiral Cain shoot for refusing an order, as shown in the TV film Razor?",
+      "answer": "Jurgen Belzen",
+      "aliases": [
+        "Belzen",
+        "Colonel Belzen"
+      ],
+      "distractors": [
+        "Jack Fisk",
+        "Barry Garner",
+        "Cole Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "He refused to send more Vipers into a target that proved far better defended than expected.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-020",
+      "difficulty": "expert",
+      "prompt": "Which former chief engineer briefly commands Pegasus in the season 2 episode \"The Captain's Hand\"?",
+      "answer": "Barry Garner",
+      "aliases": [
+        "Garner",
+        "Commander Garner"
+      ],
+      "distractors": [
+        "Peter Laird",
+        "Jack Fisk",
+        "Jurgen Belzen"
+      ],
+      "fillIn": true,
+      "explanation": "He dies repairing the ship's jump drive so that everyone else can escape.",
+      "tags": [
+        "characters",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-x-021",
+      "difficulty": "expert",
+      "prompt": "Which mob boss does Lee Adama shoot in the season 2 episode \"Black Market\"?",
+      "answer": "Phelan",
+      "aliases": [],
+      "distractors": [
+        "Valance",
+        "Meier",
+        "Enzo"
+      ],
+      "fillIn": true,
+      "explanation": "He runs the black market that Lee is sent to investigate.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Galactica officer is unmasked as the bomber targeting Gaius Baltar's lawyers in \"The Son Also Rises\"?",
+      "answer": "Captain Kelly",
+      "aliases": [
+        "Kelly",
+        "Aaron Kelly"
+      ],
+      "distractors": [
+        "Charlie Connor",
+        "Lieutenant Hoshi",
+        "Sergeant Mathias"
+      ],
+      "fillIn": false,
+      "explanation": "He has served as Galactica's landing signal officer since the miniseries.",
+      "tags": [
+        "military",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-023",
+      "difficulty": "expert",
+      "prompt": "What is the real first name of the pilot known as Kat, as revealed in the season 3 episode \"The Passage\"?",
+      "answer": "Sasha",
+      "aliases": [],
+      "distractors": [
+        "Lida",
+        "Naia",
+        "Maya"
+      ],
+      "fillIn": false,
+      "explanation": "She had worked for smugglers and had taken on another woman's identity.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-024",
+      "difficulty": "expert",
+      "prompt": "What is the name of the cat Romo Lampkin carries around in the 2004 series?",
+      "answer": "Lance",
+      "aliases": [],
+      "distractors": [
+        "Jake",
+        "Muffit",
+        "Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "It had belonged to his wife, and he claims to dislike it.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-025",
+      "difficulty": "expert",
+      "prompt": "Aboard which ship is a copy of Leoben captured in the season 1 episode \"Flesh and Bone\"?",
+      "answer": "Gemenon Traveler",
+      "aliases": [
+        "The Gemenon Traveler"
+      ],
+      "distractors": [
+        "Astral Queen",
+        "Olympic Carrier",
+        "Rising Star"
+      ],
+      "fillIn": false,
+      "explanation": "Kara Thrace is sent there to question him about a hidden nuclear bomb.",
+      "tags": [
+        "ships",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-x-026",
+      "difficulty": "expert",
+      "prompt": "What is the full name of Gaius Baltar's defense software, known as the CNP, in the 2003 miniseries?",
+      "answer": "Command Navigation Program",
+      "aliases": [
+        "The Command Navigation Program"
+      ],
+      "distractors": [
+        "Colonial Network Protocol",
+        "Central Nuclear Protocol",
+        "Combat Networking Program"
+      ],
+      "fillIn": false,
+      "explanation": "A hidden backdoor in it lets the Cylons switch off Colonial ships.",
+      "tags": [
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-x-027",
+      "difficulty": "expert",
+      "prompt": "Which respected civilian doctor secretly kills Sagittaron patients in the season 3 episode \"The Woman King\"?",
+      "answer": "Michael Robert",
+      "aliases": [
+        "Doctor Robert",
+        "Robert",
+        "Dr. Robert"
+      ],
+      "distractors": [
+        "Sherman Cottle",
+        "Layne Ishay",
+        "Alan Hughes"
+      ],
+      "fillIn": false,
+      "explanation": "Helo finds the truth even though his superiors do not want to hear it.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-x-028",
+      "difficulty": "expert",
+      "prompt": "Which sergeant leads the tribunal into the bombing aboard Galactica in the season 1 episode \"Litmus\"?",
+      "answer": "Hadrian",
+      "aliases": [
+        "Sergeant Hadrian"
+      ],
+      "distractors": [
+        "Mathias",
+        "Venner",
+        "Fischer"
+      ],
+      "fillIn": false,
+      "explanation": "Commander Adama shuts the inquiry down and has the sergeant confined.",
+      "tags": [
+        "military",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-x-029",
+      "difficulty": "expert",
+      "prompt": "What name does a Number Six use when she accuses Baltar of treason in \"Six Degrees of Separation\"?",
+      "answer": "Shelly Godfrey",
+      "aliases": [
+        "Shelley Godfrey",
+        "Godfrey"
+      ],
+      "distractors": [
+        "Gina Inviere",
+        "Natalie Faust",
+        "Didi Cassidy"
+      ],
+      "fillIn": true,
+      "explanation": "She produces a photo as evidence, but Gaeta proves that it is a fake.",
+      "tags": [
+        "cylons",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-030",
+      "difficulty": "expert",
+      "prompt": "What was Colonial One's original name before it became Laura Roslin's ship in the 2003 miniseries?",
+      "answer": "Colonial Heavy 798",
+      "aliases": [
+        "Colonial Heavy"
+      ],
+      "distractors": [
+        "Gemenon Traveler",
+        "Olympic Carrier",
+        "Faru Sadin"
+      ],
+      "fillIn": false,
+      "explanation": "It had carried Roslin to Galactica's decommissioning ceremony.",
+      "tags": [
+        "ships"
+      ]
+    },
+    {
+      "id": "bsg-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the name of the fleet's fuel refinery ship that mutinies in \"A Disquiet Follows My Soul\"?",
+      "answer": "Hitei Kan",
+      "aliases": [],
+      "distractors": [
+        "Zephyr",
+        "Faru Sadin",
+        "Monarch"
+      ],
+      "fillIn": false,
+      "explanation": "Its crew objects to the alliance with the rebel Cylons.",
+      "tags": [
+        "ships",
+        "politics"
+      ]
+    },
+    {
+      "id": "bsg-x-032",
+      "difficulty": "expert",
+      "prompt": "In which city's museum does Kara Thrace find the Arrow of Apollo on Caprica in the 2004 series?",
+      "answer": "Delphi",
+      "aliases": [],
+      "distractors": [
+        "Caprica City",
+        "Athens",
+        "Themis"
+      ],
+      "fillIn": true,
+      "explanation": "She has to fight a Number Six among the exhibits to get it.",
+      "tags": [
+        "places",
+        "prophecy"
+      ]
+    },
+    {
+      "id": "bsg-x-033",
+      "difficulty": "expert",
+      "prompt": "Which civilian aeronautical engineer is forced into service aboard Pegasus after the attack in the 2004 series?",
+      "answer": "Peter Laird",
+      "aliases": [
+        "Laird",
+        "Chief Laird"
+      ],
+      "distractors": [
+        "Jack Fisk",
+        "Kendra Shaw",
+        "Barry Garner"
+      ],
+      "fillIn": true,
+      "explanation": "He was taken from the civilian ship Scylla, which Admiral Cain's crew stripped of vital equipment.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-034",
+      "difficulty": "expert",
+      "prompt": "Which insect-like species runs the casino resort in the 1978 pilot \"Saga of a Star World\"?",
+      "answer": "Ovions",
+      "aliases": [
+        "Ovion"
+      ],
+      "distractors": [
+        "Nomen",
+        "Borays",
+        "Daggits"
+      ],
+      "fillIn": true,
+      "explanation": "They lure guests to the resort to serve as food for their hatching young.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-x-035",
+      "difficulty": "expert",
+      "prompt": "On which planet do the survivors find a too-good-to-be-true casino in the 1978 pilot?",
+      "answer": "Carillon",
+      "aliases": [
+        "Carrillon"
+      ],
+      "distractors": [
+        "Kobol",
+        "Proteus",
+        "Arcta"
+      ],
+      "fillIn": true,
+      "explanation": "The planet also has the tylium the fleet badly needs.",
+      "tags": [
+        "original-series",
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Avengers star plays Count Iblis and voices the Imperious Leader in the original 1978 series?",
+      "answer": "Patrick Macnee",
+      "aliases": [
+        "Macnee"
+      ],
+      "distractors": [
+        "John Colicos",
+        "Jonathan Harris",
+        "Ray Milland"
+      ],
+      "fillIn": true,
+      "explanation": "He was best known as the bowler-hatted spy John Steed.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-x-037",
+      "difficulty": "expert",
+      "prompt": "What does Starbuck name the Cylon he rebuilds for company in the Galactica 1980 episode \"The Return of Starbuck\"?",
+      "answer": "Cy",
+      "aliases": [
+        "Sy"
+      ],
+      "distractors": [
+        "Lucifer",
+        "Muffit",
+        "Specter"
+      ],
+      "fillIn": true,
+      "explanation": "The pair end up as friends while stranded together on a desert planet.",
+      "tags": [
+        "original-series",
+        "cylons"
+      ]
+    },
+    {
+      "id": "bsg-x-038",
+      "difficulty": "expert",
+      "prompt": "What name does the grown-up Boxey go by in Galactica 1980?",
+      "answer": "Troy",
+      "aliases": [
+        "Captain Troy"
+      ],
+      "distractors": [
+        "Dillon",
+        "Zac",
+        "Bojay"
+      ],
+      "fillIn": false,
+      "explanation": "He is one of the two heroes sent down to Earth, played by Kent McCord.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-x-039",
+      "difficulty": "expert",
+      "prompt": "Which newswoman, the mother of Boxey, does Jane Seymour play in the 1978 pilot?",
+      "answer": "Serina",
+      "aliases": [],
+      "distractors": [
+        "Sheba",
+        "Cassiopeia",
+        "Athena"
+      ],
+      "fillIn": true,
+      "explanation": "She marries Apollo but is killed soon afterward by a Cylon.",
+      "tags": [
+        "original-series",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-040",
+      "difficulty": "expert",
+      "prompt": "Which fierce Borellian hunters does Baltar team up with to break out of prison in the 1978 series?",
+      "answer": "Nomen",
+      "aliases": [
+        "Borellian Nomen",
+        "The Nomen",
+        "Noman"
+      ],
+      "distractors": [
+        "Ovions",
+        "Terrans",
+        "Daggits"
+      ],
+      "fillIn": true,
+      "explanation": "They break out together in the episode \"Baltar's Escape\".",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "bsg-x-041",
+      "difficulty": "expert",
+      "prompt": "Which squadron from the battlestar Pegasus does Sheba belong to in the 1978 series?",
+      "answer": "Silver Spar",
+      "aliases": [
+        "Silver Spar Squadron"
+      ],
+      "distractors": [
+        "Blue",
+        "Red",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "Her fellow Pegasus pilot Bojay also stays on to fly from Galactica.",
+      "tags": [
+        "original-series",
+        "military"
+      ]
+    },
+    {
+      "id": "bsg-x-042",
+      "difficulty": "expert",
+      "prompt": "Which pop singer plays Zac, Apollo's doomed younger brother, in the 1978 pilot?",
+      "answer": "Rick Springfield",
+      "aliases": [
+        "Springfield"
+      ],
+      "distractors": [
+        "Shaun Cassidy",
+        "Leif Garrett",
+        "Andy Gibb"
+      ],
+      "fillIn": true,
+      "explanation": "He had a number one hit in 1981 with \"Jessie's Girl\".",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-x-043",
+      "difficulty": "expert",
+      "prompt": "Which actor plays the young William Adama in the prequel Blood & Chrome?",
+      "answer": "Luke Pasqualino",
+      "aliases": [
+        "Pasqualino"
+      ],
+      "distractors": [
+        "Ben Cotton",
+        "Nico Cortez",
+        "Sasha Roiz"
+      ],
+      "fillIn": false,
+      "explanation": "In the story he is a rookie sent on a Raptor mission during the first Cylon war.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bsg-x-044",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Tauron crime syndicate in the prequel series Caprica?",
+      "answer": "Ha'la'tha",
+      "aliases": [
+        "Halatha",
+        "Ha la tha"
+      ],
+      "distractors": [
+        "Guatrau",
+        "Soldiers of the One",
+        "Graystone"
+      ],
+      "fillIn": false,
+      "explanation": "Sam Adama works for it as an enforcer.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the name of the headset that puts people into virtual worlds in the prequel series Caprica?",
+      "answer": "Holoband",
+      "aliases": [
+        "Holobands"
+      ],
+      "distractors": [
+        "Headjack",
+        "Cyberdeck",
+        "Datapad"
+      ],
+      "fillIn": true,
+      "explanation": "Daniel Graystone grew rich from inventing it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-x-046",
+      "difficulty": "expert",
+      "prompt": "Which defense attorney for Gaius Baltar is killed by a bomb early in the season 3 episode \"The Son Also Rises\"?",
+      "answer": "Alan Hughes",
+      "aliases": [
+        "Hughes"
+      ],
+      "distractors": [
+        "Wallace Gray",
+        "James McManus",
+        "Sekou Hamilton"
+      ],
+      "fillIn": true,
+      "explanation": "The bomb goes off aboard a small craft that is about to fly him to another ship.",
+      "tags": [
+        "politics",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-047",
+      "difficulty": "expert",
+      "prompt": "What shape gives its name to the nebula where a diseased Cylon ship is found in \"Torn\"?",
+      "answer": "A lion's head",
+      "aliases": [
+        "Lion's head",
+        "Lion",
+        "A lion",
+        "Lion head"
+      ],
+      "distractors": [
+        "A horse's head",
+        "A crab",
+        "An eagle"
+      ],
+      "fillIn": true,
+      "explanation": "An ancient beacon left near it by the Thirteenth Tribe carried the infection.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bsg-x-048",
+      "difficulty": "expert",
+      "prompt": "Near which nebula do the Cylons catch the fleet as season 3 of the 2004 series ends?",
+      "answer": "Ionian Nebula",
+      "aliases": [
+        "Ionian",
+        "The Ionian Nebula"
+      ],
+      "distractors": [
+        "Lion's Head Nebula",
+        "Orion Nebula",
+        "Crab Nebula"
+      ],
+      "fillIn": true,
+      "explanation": "The Raiders break off when one of them recognizes a pilot as something special.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bsg-x-049",
+      "difficulty": "expert",
+      "prompt": "Which pilot in the 2004 series is played by the real-life son of Edward James Olmos?",
+      "answer": "Hot Dog",
+      "aliases": [
+        "Brendan Costanza",
+        "Costanza"
+      ],
+      "distractors": [
+        "Helo",
+        "Crashdown",
+        "Skulls"
+      ],
+      "fillIn": true,
+      "explanation": "Bodie Olmos joined the cast as one of the raw recruits in season 1.",
+      "tags": [
+        "behind-the-scenes",
+        "characters"
+      ]
+    },
+    {
+      "id": "bsg-x-050",
+      "difficulty": "expert",
+      "prompt": "Which deckhand is jailed after giving a false confession in the season 1 episode \"Litmus\"?",
+      "answer": "Socinus",
+      "aliases": [
+        "Specialist Socinus"
+      ],
+      "distractors": [
+        "Prosna",
+        "Jammer",
+        "Seelix"
+      ],
+      "fillIn": true,
+      "explanation": "He lies to protect Chief Tyrol, who had been meeting Boomer in secret.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    }
+  ]
+}

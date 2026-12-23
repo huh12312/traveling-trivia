@@ -4,8 +4,17 @@ Themed trivia for Android phones and tablets. Play solo, or with up to eight fri
 the game and everyone else joins it over Wi-Fi, Bluetooth or the internet, with no account and no server
 you have to set up.
 
-- **Eleven bundled themes**, 200 fact-checked questions each (2,200 in all): Harry Potter, Sailor Moon,
-  Lord of the Rings, Pokémon, Disney, Pixar, Frozen, Cars, Shrek, Super Mario and The Legend of Zelda.
+- **32 bundled themes**, 200 fact-checked questions each (6,400 in all):
+  - *Animation:* Disney, Pixar, Frozen, Cars, Shrek, Sailor Moon, Futurama, Rick and Morty
+  - *Movies & pop culture:* Harry Potter, Lord of the Rings, The Matrix, Marvel Movies, DC Movies,
+    2000s Movies, Entertainment, Pop Culture
+  - *TV shows:* The Big Bang Theory, Breaking Bad, Battlestar Galactica
+  - *Video games:* Pokémon, Super Mario, The Legend of Zelda
+  - *Knowledge:* American History, World History, Geography, Science & Nature, Arts & Literature,
+    Sports & Leisure, Artificial Intelligence, International Cuisines
+  - *Business & money:* Financial Services, Corporate America
+- **Easy to find**: themes are grouped into categories such as Animation, TV shows and Knowledge. Tap a
+  category or search by name; themes you made are listed first.
 - **Your game, your rules**: 5–30 questions, easy to expert, one theme or several, multiple choice,
   typed answers, or a mix.
 - **Play with friends**: live rooms, a timer, a speed bonus, a scoreboard after every question, a
@@ -22,7 +31,7 @@ by the owners of any franchise its questions are about, and it contains no franc
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="24%" alt="Home screen with Play solo, Host a game and Join a game">
-  <img src="docs/screenshots/themes.png" width="24%" alt="Theme list showing the bundled themes">
+  <img src="docs/screenshots/themes.png" width="24%" alt="Theme list with a search box and category chips">
   <img src="docs/screenshots/setup.png" width="24%" alt="Game setup: themes, number of questions, difficulty and answer style">
   <img src="docs/screenshots/question.png" width="24%" alt="A multiple-choice question with the timer running">
 </p>
@@ -197,7 +206,7 @@ repository secrets; without them CI still builds an unsigned APK.
 
 ## Adding or fixing questions
 
-Packs are plain JSON. Edit a file in `content/packs/`, run `python3 tools/validate_packs.py`, and open
+Packs are plain JSON; `category` says which heading a theme is listed under. Edit a file in `content/packs/`, run `python3 tools/validate_packs.py`, and open
 a pull request. Corrections to wrong or ambiguous questions are especially welcome; please cite a
 source.
 

@@ -1,0 +1,3832 @@
+{
+  "id": "rick-and-morty",
+  "name": "Rick and Morty",
+  "category": "animation",
+  "description": "Portals, gadgets and family trouble from seasons 1 to 8 of the Adult Swim series.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ram-e-001",
+      "difficulty": "easy",
+      "prompt": "How is Rick related to Morty?",
+      "answer": "Grandfather",
+      "aliases": [
+        "Grandpa",
+        "Maternal grandfather",
+        "Granddad",
+        "Grandad"
+      ],
+      "distractors": [
+        "Uncle",
+        "Father",
+        "Older brother"
+      ],
+      "fillIn": true,
+      "explanation": "Rick is the father of Morty's mother.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-e-002",
+      "difficulty": "easy",
+      "prompt": "How is Summer related to Morty?",
+      "answer": "Sister",
+      "aliases": [
+        "Older sister",
+        "Big sister"
+      ],
+      "distractors": [
+        "Cousin",
+        "Aunt",
+        "Mother"
+      ],
+      "fillIn": true,
+      "explanation": "She is Morty's older sister, and she sometimes joins Rick's adventures herself.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-e-003",
+      "difficulty": "easy",
+      "prompt": "What kind of animal does Morty's mother, Beth, specialise in operating on?",
+      "answer": "Horses",
+      "aliases": [
+        "Horse"
+      ],
+      "distractors": [
+        "Dogs",
+        "Cats",
+        "Cows"
+      ],
+      "fillIn": true,
+      "explanation": "Beth is a horse surgeon and gets defensive when people compare her job with human medicine.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-e-004",
+      "difficulty": "easy",
+      "prompt": "What is Rick's surname?",
+      "answer": "Sanchez",
+      "aliases": [
+        "Rick Sanchez"
+      ],
+      "distractors": [
+        "Smith",
+        "Goldenfold",
+        "Clockberg"
+      ],
+      "fillIn": true,
+      "explanation": "He shares the family home with his daughter, her husband and their two children.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-005",
+      "difficulty": "easy",
+      "prompt": "What colour are the swirling portals that Rick opens with his portal gun?",
+      "answer": "Green",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Purple",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "The colour comes from the glowing portal fluid that powers the gun.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-e-006",
+      "difficulty": "easy",
+      "prompt": "Which handheld gadget does Rick use to open doorways to other dimensions?",
+      "answer": "Portal gun",
+      "aliases": [
+        "The portal gun",
+        "Portal device"
+      ],
+      "distractors": [
+        "Freeze ray",
+        "Love potion",
+        "Shrink ray"
+      ],
+      "fillIn": true,
+      "explanation": "It is loaded with glowing portal fluid.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-e-007",
+      "difficulty": "easy",
+      "prompt": "What does Rick turn himself into in season 3 to get out of family therapy?",
+      "answer": "A pickle",
+      "aliases": [
+        "Pickle",
+        "Pickle Rick"
+      ],
+      "distractors": [
+        "A carrot",
+        "A cucumber",
+        "A potato"
+      ],
+      "fillIn": true,
+      "explanation": "He ends up in a sewer and builds himself a body out of dead roaches and rats.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-008",
+      "difficulty": "easy",
+      "prompt": "What is the name shared by the blue helpers who appear when you press the button on Rick's box and ask for a favour?",
+      "answer": "Mr. Meeseeks",
+      "aliases": [
+        "Meeseeks",
+        "Mister Meeseeks"
+      ],
+      "distractors": [
+        "Mr. Needful",
+        "Mr. Goldenfold",
+        "Mr. Nimbus"
+      ],
+      "fillIn": true,
+      "explanation": "Each one exists to complete a single task and vanishes when it is done.",
+      "tags": [
+        "characters",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-e-009",
+      "difficulty": "easy",
+      "prompt": "In \"Meeseeks and Destroy\", which sport does Jerry ask for help improving at?",
+      "answer": "Golf",
+      "aliases": [],
+      "distractors": [
+        "Tennis",
+        "Bowling",
+        "Baseball"
+      ],
+      "fillIn": true,
+      "explanation": "He wants to take two strokes off his game, and it proves far harder than expected.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-010",
+      "difficulty": "easy",
+      "prompt": "Which winged, solemn-voiced alien is one of Rick's closest friends?",
+      "answer": "Birdperson",
+      "aliases": [
+        "Bird Person"
+      ],
+      "distractors": [
+        "Squanchy",
+        "Gearhead",
+        "Zeep Xanflorp"
+      ],
+      "fillIn": true,
+      "explanation": "He is voiced by one of the show's co-creators.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-e-011",
+      "difficulty": "easy",
+      "prompt": "Which cat-like friend of Rick's constantly drops a word based on his own name into his sentences?",
+      "answer": "Squanchy",
+      "aliases": [],
+      "distractors": [
+        "Snuffles",
+        "Birdperson",
+        "Gearhead"
+      ],
+      "fillIn": true,
+      "explanation": "He is voiced by Tom Kenny.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-e-012",
+      "difficulty": "easy",
+      "prompt": "Which nonsense phrase does Rick regularly shout in season 1?",
+      "answer": "Wubba lubba dub dub",
+      "aliases": [
+        "Wubba lubba dub-dub",
+        "Wubbalubbadubdub"
+      ],
+      "distractors": [
+        "Yabba dabba doo",
+        "Cowabunga",
+        "Bazinga"
+      ],
+      "fillIn": true,
+      "explanation": "Late in season 1 Morty learns what it means in another species' language.",
+      "tags": [
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-e-013",
+      "difficulty": "easy",
+      "prompt": "In \"Pilot\", where does Rick say he found the parts for his flying vehicle?",
+      "answer": "The garage",
+      "aliases": [
+        "Garage",
+        "In the garage",
+        "His garage"
+      ],
+      "distractors": [
+        "A junkyard",
+        "A spaceport",
+        "A pawn shop"
+      ],
+      "fillIn": true,
+      "explanation": "He shows it off to a half-asleep Morty in the opening scene.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-e-014",
+      "difficulty": "easy",
+      "prompt": "Which limited-time McDonald's dipping sauce does Rick long for in the season 3 premiere?",
+      "answer": "Szechuan sauce",
+      "aliases": [
+        "Szechuan",
+        "Sichuan sauce",
+        "Schezwan sauce"
+      ],
+      "distractors": [
+        "Honey mustard",
+        "Sweet and sour",
+        "Barbecue"
+      ],
+      "fillIn": true,
+      "explanation": "In a rant at the end of the episode he tells Morty that it is what drives him.",
+      "tags": [
+        "catchphrases",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-015",
+      "difficulty": "easy",
+      "prompt": "Which classmate does Morty have a crush on from the first episode?",
+      "answer": "Jessica",
+      "aliases": [],
+      "distractors": [
+        "Nancy",
+        "Tricia",
+        "Tammy"
+      ],
+      "fillIn": true,
+      "explanation": "Kari Wahlgren provides her voice.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-016",
+      "difficulty": "easy",
+      "prompt": "Which subject does Mr. Goldenfold teach Morty at school?",
+      "answer": "Math",
+      "aliases": [
+        "Maths",
+        "Mathematics"
+      ],
+      "distractors": [
+        "History",
+        "Science",
+        "Art"
+      ],
+      "fillIn": true,
+      "explanation": "Rick and Morty once entered his dreams to improve Morty's grades.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-017",
+      "difficulty": "easy",
+      "prompt": "What is the name of the Smiths' dog in \"Lawnmower Dog\", before he becomes super-intelligent?",
+      "answer": "Snuffles",
+      "aliases": [],
+      "distractors": [
+        "Biscuit",
+        "Buster",
+        "Sparky"
+      ],
+      "fillIn": true,
+      "explanation": "A helmet built by Rick makes the dog smart, and things soon get out of hand.",
+      "tags": [
+        "family",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-018",
+      "difficulty": "easy",
+      "prompt": "What is Jerry's relationship to Rick?",
+      "answer": "Son-in-law",
+      "aliases": [
+        "Son in law"
+      ],
+      "distractors": [
+        "Son",
+        "Brother",
+        "Nephew"
+      ],
+      "fillIn": true,
+      "explanation": "He is married to Rick's daughter, and the two men rarely get along.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-e-019",
+      "difficulty": "easy",
+      "prompt": "What colour is Morty's usual T-shirt?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Blue",
+        "Red"
+      ],
+      "fillIn": true,
+      "explanation": "He usually pairs it with white shoes.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-020",
+      "difficulty": "easy",
+      "prompt": "What type of coat does Rick wear almost all the time?",
+      "answer": "A lab coat",
+      "aliases": [
+        "Lab coat",
+        "White lab coat",
+        "Labcoat"
+      ],
+      "distractors": [
+        "A trench coat",
+        "A leather jacket",
+        "A raincoat"
+      ],
+      "fillIn": true,
+      "explanation": "He usually wears it over a turquoise top.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-021",
+      "difficulty": "easy",
+      "prompt": "Which dimension does the show's main Rick say he comes from?",
+      "answer": "C-137",
+      "aliases": [],
+      "distractors": [
+        "J-19-Zeta-7",
+        "35-C",
+        "D-99"
+      ],
+      "fillIn": false,
+      "explanation": "Season 6 sends him back to C-137, the universe where he lost his original family.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-e-022",
+      "difficulty": "easy",
+      "prompt": "On which late-night network did Rick and Morty premiere in 2013?",
+      "answer": "Adult Swim",
+      "aliases": [
+        "[adult swim]"
+      ],
+      "distractors": [
+        "MTV",
+        "Comedy Central",
+        "Syfy"
+      ],
+      "fillIn": true,
+      "explanation": "The first episode was shown on 2 December 2013.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-e-023",
+      "difficulty": "easy",
+      "prompt": "Which co-creator of Rick and Morty also created the sitcom Community?",
+      "answer": "Dan Harmon",
+      "aliases": [
+        "Harmon"
+      ],
+      "distractors": [
+        "Seth MacFarlane",
+        "Matt Groening",
+        "Mike Judge"
+      ],
+      "fillIn": true,
+      "explanation": "He co-founded Channel 101, the short film festival where the show has its roots.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-e-024",
+      "difficulty": "easy",
+      "prompt": "Rick and Morty grew out of a short cartoon that parodied which 1985 time-travel film?",
+      "answer": "Back to the Future",
+      "aliases": [],
+      "distractors": [
+        "The Terminator",
+        "Time Bandits",
+        "Flight of the Navigator"
+      ],
+      "fillIn": true,
+      "explanation": "The short starred spoof versions of the film's inventor and his teenage friend.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-e-025",
+      "difficulty": "easy",
+      "prompt": "In \"Anatomy Park\", what is the miniature theme park built inside?",
+      "answer": "A human body",
+      "aliases": [],
+      "distractors": [
+        "A whale",
+        "A snow globe",
+        "A dinosaur"
+      ],
+      "fillIn": false,
+      "explanation": "Rick shrinks Morty and sends him in to deal with escaped diseases.",
+      "tags": [
+        "places",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-026",
+      "difficulty": "easy",
+      "prompt": "\"Anatomy Park\" takes place on which holiday?",
+      "answer": "Christmas",
+      "aliases": [
+        "Christmas Day",
+        "Xmas"
+      ],
+      "distractors": [
+        "Thanksgiving",
+        "Halloween",
+        "Easter"
+      ],
+      "fillIn": true,
+      "explanation": "Back at the house, Jerry's parents have come to visit.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-027",
+      "difficulty": "easy",
+      "prompt": "What does the little robot Rick builds at the breakfast table learn is its only purpose?",
+      "answer": "Passing butter",
+      "aliases": [],
+      "distractors": [
+        "Pouring milk",
+        "Making toast",
+        "Cracking eggs"
+      ],
+      "fillIn": false,
+      "explanation": "The robot is not pleased to find out.",
+      "tags": [
+        "gadgets",
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-e-028",
+      "difficulty": "easy",
+      "prompt": "Which sword-fingered nightmare man do Rick and Morty meet in \"Lawnmower Dog\"?",
+      "answer": "Scary Terry",
+      "aliases": [],
+      "distractors": [
+        "Sleepy Gary",
+        "Freddy Krueger",
+        "Risotto Groupon"
+      ],
+      "fillIn": true,
+      "explanation": "They win him over by helping him in his own bad dream about school.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-029",
+      "difficulty": "easy",
+      "prompt": "In \"Get Schwifty\", what do the giant heads in the sky demand from Earth?",
+      "answer": "A song",
+      "aliases": [
+        "Song",
+        "Original song",
+        "A hit song",
+        "A new song"
+      ],
+      "distractors": [
+        "A dance",
+        "A sacrifice",
+        "A joke"
+      ],
+      "fillIn": true,
+      "explanation": "Planets that disappoint them are destroyed.",
+      "tags": [
+        "aliens",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-030",
+      "difficulty": "easy",
+      "prompt": "In \"Total Rickall\", what do the alien parasites plant in people's heads?",
+      "answer": "Fake memories",
+      "aliases": [
+        "Memories",
+        "False memories"
+      ],
+      "distractors": [
+        "Bad dreams",
+        "Secret codes",
+        "Catchy songs"
+      ],
+      "fillIn": true,
+      "explanation": "The house fills up with wacky \"old friends\" who were never there before.",
+      "tags": [
+        "aliens",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-031",
+      "difficulty": "easy",
+      "prompt": "What is the name of the secret city populated by countless versions of the two main characters?",
+      "answer": "The Citadel",
+      "aliases": [
+        "Citadel of Ricks",
+        "The Citadel of Ricks",
+        "Citadel"
+      ],
+      "distractors": [
+        "Atlantis",
+        "Froopyland",
+        "Anatomy Park"
+      ],
+      "fillIn": true,
+      "explanation": "\"The Ricklantis Mixup\" spends almost the whole episode there.",
+      "tags": [
+        "places",
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-e-032",
+      "difficulty": "easy",
+      "prompt": "What does Evil Morty wear on his face when he first appears in season 1?",
+      "answer": "An eyepatch",
+      "aliases": [
+        "Eyepatch",
+        "Eye patch",
+        "A patch"
+      ],
+      "distractors": [
+        "A moustache",
+        "A scar",
+        "Sunglasses"
+      ],
+      "fillIn": true,
+      "explanation": "At the end of that episode he takes it off, revealing the transmitter he used to control his Rick.",
+      "tags": [
+        "alternate-selves",
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-e-033",
+      "difficulty": "easy",
+      "prompt": "In which industry does Jerry work until he is fired in season 1?",
+      "answer": "Advertising",
+      "aliases": [
+        "Marketing and advertising",
+        "Adverts",
+        "Ads"
+      ],
+      "distractors": [
+        "Banking",
+        "Insurance",
+        "Real estate"
+      ],
+      "fillIn": true,
+      "explanation": "He loses the job right after pitching a slogan.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-e-034",
+      "difficulty": "easy",
+      "prompt": "Which fruit completes Jerry's proud slogan, \"Hungry for...\"?",
+      "answer": "Apples",
+      "aliases": [
+        "Apple"
+      ],
+      "distractors": [
+        "Bananas",
+        "Oranges",
+        "Grapes"
+      ],
+      "fillIn": true,
+      "explanation": "The pitch goes down brilliantly, but only inside a simulation.",
+      "tags": [
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-e-035",
+      "difficulty": "easy",
+      "prompt": "In \"Something Ricked This Way Comes\", which world does Jerry insist is a planet?",
+      "answer": "Pluto",
+      "aliases": [],
+      "distractors": [
+        "The Moon",
+        "Ceres",
+        "Titan"
+      ],
+      "fillIn": true,
+      "explanation": "Its grateful inhabitants treat him like a hero.",
+      "tags": [
+        "places",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-036",
+      "difficulty": "easy",
+      "prompt": "What nickname does Rick use after moving his mind into a teenage clone of himself?",
+      "answer": "Tiny Rick",
+      "aliases": [],
+      "distractors": [
+        "Doofus Rick",
+        "Simple Rick",
+        "Toxic Rick"
+      ],
+      "fillIn": true,
+      "explanation": "He quickly becomes popular at his grandchildren's school.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-e-037",
+      "difficulty": "easy",
+      "prompt": "What name do Rick and Morty give to the TV that shows programmes from endless realities?",
+      "answer": "Interdimensional cable",
+      "aliases": [
+        "Inter-dimensional cable"
+      ],
+      "distractors": [
+        "Ball Fondlers",
+        "Planet Music",
+        "How They Do It"
+      ],
+      "fillIn": true,
+      "explanation": "Rick upgrades the family's set because he is bored with Earth television.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-e-038",
+      "difficulty": "easy",
+      "prompt": "In \"Rixty Minutes\", what is wrong with TV salesman Johnson's eyes?",
+      "answer": "They're full of ants",
+      "aliases": [],
+      "distractors": [
+        "They're made of glass",
+        "They're upside down",
+        "They're on fire"
+      ],
+      "fillIn": false,
+      "explanation": "He cannot see what he is selling, or feel much either.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-e-039",
+      "difficulty": "easy",
+      "prompt": "Which bodily noise often interrupts Rick mid-sentence?",
+      "answer": "Burps",
+      "aliases": [
+        "Burp",
+        "Burping",
+        "Belch",
+        "Belching",
+        "Belches"
+      ],
+      "distractors": [
+        "Sneezes",
+        "Hiccups",
+        "Coughs"
+      ],
+      "fillIn": true,
+      "explanation": "It goes hand in hand with his heavy drinking.",
+      "tags": [
+        "characters",
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-e-040",
+      "difficulty": "easy",
+      "prompt": "How old is Morty when the series begins?",
+      "answer": "14",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "12",
+        "17"
+      ],
+      "fillIn": false,
+      "explanation": "He is still a schoolboy when Rick starts pulling him out of class for adventures.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-e-041",
+      "difficulty": "easy",
+      "prompt": "Which reward does Morty demand from Rick in \"Claw and Hoarder: Special Ricktim's Morty\"?",
+      "answer": "A dragon",
+      "aliases": [
+        "Dragon"
+      ],
+      "distractors": [
+        "A unicorn",
+        "A spaceship",
+        "A robot"
+      ],
+      "fillIn": true,
+      "explanation": "A wizard supplies one, along with a soul contract to sign.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-042",
+      "difficulty": "easy",
+      "prompt": "In \"Rattlestar Ricklactica\", what kind of creature lives on the planet facing a world war?",
+      "answer": "Snakes",
+      "aliases": [
+        "Snake",
+        "Space snakes"
+      ],
+      "distractors": [
+        "Spiders",
+        "Frogs",
+        "Rats"
+      ],
+      "fillIn": true,
+      "explanation": "Morty is bitten by one of their astronauts.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-e-043",
+      "difficulty": "easy",
+      "prompt": "Which prehistoric creatures return to Earth in the season 6 episode \"JuRicksic Mort\"?",
+      "answer": "Dinosaurs",
+      "aliases": [
+        "Dinosaur"
+      ],
+      "distractors": [
+        "Mammoths",
+        "Cavemen",
+        "Sabre-toothed cats"
+      ],
+      "fillIn": true,
+      "explanation": "They have advanced technology and gentle manners, and they soon take over running the planet.",
+      "tags": [
+        "aliens",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-044",
+      "difficulty": "easy",
+      "prompt": "Which film series is the working laser sword that Morty is given in the season 6 finale taken from?",
+      "answer": "Star Wars",
+      "aliases": [],
+      "distractors": [
+        "Star Trek",
+        "Flash Gordon",
+        "Transformers"
+      ],
+      "fillIn": true,
+      "explanation": "He drops it perfectly vertically and it starts burning down through the Earth.",
+      "tags": [
+        "gadgets",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-045",
+      "difficulty": "easy",
+      "prompt": "Which part of the world does Rick's rival Mr. Nimbus rule?",
+      "answer": "The ocean",
+      "aliases": [
+        "Ocean",
+        "The sea",
+        "Sea",
+        "Oceans",
+        "The oceans"
+      ],
+      "distractors": [
+        "The Moon",
+        "The desert",
+        "The Arctic"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in the season 5 premiere and can also control the police.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-e-046",
+      "difficulty": "easy",
+      "prompt": "\"The Vat of ___ Episode\": which word completes this season 4 title?",
+      "answer": "Acid",
+      "aliases": [],
+      "distractors": [
+        "Slime",
+        "Lava",
+        "Soup"
+      ],
+      "fillIn": true,
+      "explanation": "Rick hides in one to fool a gang of alien crooks.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-047",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle are Rick and Morty aboard in \"Never Ricking Morty\"?",
+      "answer": "A train",
+      "aliases": [
+        "Train",
+        "Story Train"
+      ],
+      "distractors": [
+        "A submarine",
+        "A bus",
+        "A cruise ship"
+      ],
+      "fillIn": true,
+      "explanation": "Its passengers all seem to have stories to tell about Rick.",
+      "tags": [
+        "adventures",
+        "places"
+      ]
+    },
+    {
+      "id": "ram-e-048",
+      "difficulty": "easy",
+      "prompt": "In \"Final DeSmithation\", which kind of treat gives Jerry an alarming prediction?",
+      "answer": "A fortune cookie",
+      "aliases": [
+        "Fortune cookie",
+        "Fortune cookies",
+        "Cookie"
+      ],
+      "distractors": [
+        "A birthday cake",
+        "A gumball",
+        "A chocolate egg"
+      ],
+      "fillIn": true,
+      "explanation": "He and Rick go to the factory to find out why the predictions come true.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-049",
+      "difficulty": "easy",
+      "prompt": "Which happy event brings the Smiths to another planet in the season 2 finale?",
+      "answer": "A wedding",
+      "aliases": [
+        "Wedding",
+        "A marriage",
+        "Marriage"
+      ],
+      "distractors": [
+        "A birthday",
+        "A graduation",
+        "A christening"
+      ],
+      "fillIn": true,
+      "explanation": "The day is ruined when secret agents are revealed among the guests.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-e-050",
+      "difficulty": "easy",
+      "prompt": "Which legendary hairy creature does Rick keep in a ball in the season 7 episode \"Mort: Ragnarick\"?",
+      "answer": "Bigfoot",
+      "aliases": [
+        "Sasquatch"
+      ],
+      "distractors": [
+        "Mothman",
+        "The Chupacabra",
+        "The Loch Ness Monster"
+      ],
+      "fillIn": true,
+      "explanation": "Rick needs a mighty enemy to defeat him so that he can enter Valhalla.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-001",
+      "difficulty": "medium",
+      "prompt": "According to Birdperson, what does \"Wubba lubba dub dub\" mean in his people's language?",
+      "answer": "I am in great pain, please help me",
+      "aliases": [],
+      "distractors": [
+        "Let the party begin",
+        "Fly high, old friend",
+        "Death comes for us all"
+      ],
+      "fillIn": false,
+      "explanation": "He tells Morty this at Rick's house party in \"Ricksy Business\".",
+      "tags": [
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-m-002",
+      "difficulty": "medium",
+      "prompt": "Which hive mind is an old flame of Rick's?",
+      "answer": "Unity",
+      "aliases": [],
+      "distractors": [
+        "Beta-Seven",
+        "Gaia",
+        "Planetina"
+      ],
+      "fillIn": true,
+      "explanation": "The two meet again in season 2 after Rick answers a distress call.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-m-003",
+      "difficulty": "medium",
+      "prompt": "The sauce Rick craves in \"The Rickshank Rickdemption\" was a 1998 tie-in with which Disney film?",
+      "answer": "Mulan",
+      "aliases": [],
+      "distractors": [
+        "Hercules",
+        "Tarzan",
+        "Aladdin"
+      ],
+      "fillIn": true,
+      "explanation": "McDonald's offered it for a limited time with Chicken McNuggets.",
+      "tags": [
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-m-004",
+      "difficulty": "medium",
+      "prompt": "Which rapper helps Rick and Morty save the planet in \"Get Schwifty\"?",
+      "answer": "Ice-T",
+      "aliases": [
+        "Ice T"
+      ],
+      "distractors": [
+        "Snoop Dogg",
+        "Kanye West",
+        "Eminem"
+      ],
+      "fillIn": true,
+      "explanation": "In this universe he is really a frozen alien exiled by his elders.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-005",
+      "difficulty": "medium",
+      "prompt": "What is the name of the alien arcade where Morty plays a game called Roy?",
+      "answer": "Blips and Chitz",
+      "aliases": [
+        "Blips & Chitz",
+        "Blitz and Chitz",
+        "Blips and Chits"
+      ],
+      "distractors": [
+        "Plim Plom Tavern",
+        "The Whirly Dirly",
+        "Planet Music"
+      ],
+      "fillIn": true,
+      "explanation": "The game lets a player live out a whole human life in minutes.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the day care centre where Ricks drop off their Jerrys called?",
+      "answer": "Jerryboree",
+      "aliases": [
+        "The Jerryboree"
+      ],
+      "distractors": [
+        "Jerryland",
+        "Froopyland",
+        "Nuptia 4"
+      ],
+      "fillIn": true,
+      "explanation": "It is found on an unregistered cross-temporal asteroid.",
+      "tags": [
+        "places",
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-m-007",
+      "difficulty": "medium",
+      "prompt": "What does Rick call the mutants that most of humanity turns into in \"Rick Potion #9\"?",
+      "answer": "Cronenbergs",
+      "aliases": [
+        "Cronenberg"
+      ],
+      "distractors": [
+        "Meeseeks",
+        "Cromulons",
+        "Gazorpians"
+      ],
+      "fillIn": true,
+      "explanation": "The name nods to the Canadian director of the 1986 film The Fly.",
+      "tags": [
+        "aliens",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-008",
+      "difficulty": "medium",
+      "prompt": "Which illness helps Morty's love potion spread out of control in \"Rick Potion #9\"?",
+      "answer": "The flu",
+      "aliases": [
+        "Flu",
+        "Influenza"
+      ],
+      "distractors": [
+        "Chickenpox",
+        "Measles",
+        "A cold"
+      ],
+      "fillIn": true,
+      "explanation": "The school was holding its Flu Season Dance that night.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-009",
+      "difficulty": "medium",
+      "prompt": "Which friend of Summer's marries Birdperson?",
+      "answer": "Tammy",
+      "aliases": [
+        "Tammy Gueterman",
+        "Tammy Guterman"
+      ],
+      "distractors": [
+        "Tricia",
+        "Nancy",
+        "Holly"
+      ],
+      "fillIn": false,
+      "explanation": "She is a guest at the party in \"Ricksy Business\", where the pair get together.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-010",
+      "difficulty": "medium",
+      "prompt": "What is Birdperson's name after he is rebuilt as a cyborg?",
+      "answer": "Phoenixperson",
+      "aliases": [
+        "Phoenix Person"
+      ],
+      "distractors": [
+        "Crocubot",
+        "Doomnomitron",
+        "Hemorrhage"
+      ],
+      "fillIn": true,
+      "explanation": "He is seen being revived in the closing scene of the season 3 premiere.",
+      "tags": [
+        "characters",
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-m-011",
+      "difficulty": "medium",
+      "prompt": "Which family therapist sees the Smiths in season 3?",
+      "answer": "Dr. Wong",
+      "aliases": [
+        "Doctor Wong",
+        "Wong",
+        "Helen Wong",
+        "Dr. Helen Wong"
+      ],
+      "distractors": [
+        "Dr. Bloom",
+        "Dr. Dogballs",
+        "Dr. Glip-Glop"
+      ],
+      "fillIn": true,
+      "explanation": "Rick arrives near the end of the session, badly hurt and in need of his serum.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-012",
+      "difficulty": "medium",
+      "prompt": "Which superhero team do Rick and Morty join for a mission in season 3?",
+      "answer": "The Vindicators",
+      "aliases": [
+        "Vindicators"
+      ],
+      "distractors": [
+        "The Avengers",
+        "The Tina-Teers",
+        "The Death Stalkers"
+      ],
+      "fillIn": true,
+      "explanation": "Morty is a huge admirer and Rick is not.",
+      "tags": [
+        "characters",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-013",
+      "difficulty": "medium",
+      "prompt": "In \"Vindicators 3\", which villain is the superhero team hunting when it calls on Rick and Morty again?",
+      "answer": "Worldender",
+      "aliases": [
+        "World Ender"
+      ],
+      "distractors": [
+        "Doomnomitron",
+        "Concerto",
+        "Rick Prime"
+      ],
+      "fillIn": true,
+      "explanation": "He turns out to have been beaten already, by a very drunk Rick.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-m-014",
+      "difficulty": "medium",
+      "prompt": "Which office is Evil Morty elected to in \"The Ricklantis Mixup\"?",
+      "answer": "President",
+      "aliases": [
+        "President of the Citadel"
+      ],
+      "distractors": [
+        "Mayor",
+        "Judge",
+        "Sheriff"
+      ],
+      "fillIn": true,
+      "explanation": "He makes a rousing speech in a televised debate and beats a field of Ricks.",
+      "tags": [
+        "alternate-selves",
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the imaginary world Rick built for Beth when she was a child called?",
+      "answer": "Froopyland",
+      "aliases": [
+        "Froopy Land"
+      ],
+      "distractors": [
+        "Garbtopia",
+        "Never Past Bedtime Land",
+        "Anatomy Park"
+      ],
+      "fillIn": true,
+      "explanation": "It was designed so that she could not get hurt there.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "ram-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the name of the giant-headed aliens who judge Earth's music in \"Get Schwifty\"?",
+      "answer": "The Cromulons",
+      "aliases": [
+        "Cromulon"
+      ],
+      "distractors": [
+        "The Zigerions",
+        "The Gromflomites",
+        "The Plutonians"
+      ],
+      "fillIn": true,
+      "explanation": "Their talent show is called Planet Music.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-m-017",
+      "difficulty": "medium",
+      "prompt": "Which insect-like aliens serve as the Galactic Federation's agents and soldiers?",
+      "answer": "Gromflomites",
+      "aliases": [
+        "Gromflomite"
+      ],
+      "distractors": [
+        "Zigerions",
+        "Cromulons",
+        "Monogatrons"
+      ],
+      "fillIn": true,
+      "explanation": "They police planets for the Federation, including Earth for a while at the start of season 3.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the name of the assassin who cheerfully says \"here I go killing again\"?",
+      "answer": "Krombopulos Michael",
+      "aliases": [
+        "Krombopulous Michael"
+      ],
+      "distractors": [
+        "Miles Knightly",
+        "Risotto Groupon",
+        "Diesel Weasel"
+      ],
+      "fillIn": true,
+      "explanation": "He buys an antimatter gun from Rick in \"Mortynight Run\".",
+      "tags": [
+        "villains",
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-m-019",
+      "difficulty": "medium",
+      "prompt": "In \"Total Rickall\", which memories are the parasites unable to create?",
+      "answer": "Bad ones",
+      "aliases": [],
+      "distractors": [
+        "Childhood ones",
+        "Holiday ones",
+        "Musical ones"
+      ],
+      "fillIn": false,
+      "explanation": "Morty works it out because he has plenty of that kind about Rick.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-m-020",
+      "difficulty": "medium",
+      "prompt": "What is Morty's first name short for?",
+      "answer": "Mortimer",
+      "aliases": [],
+      "distractors": [
+        "Morton",
+        "Montgomery",
+        "Maurice"
+      ],
+      "fillIn": false,
+      "explanation": "His half-alien son, Morty Jr., has the same full first name.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-021",
+      "difficulty": "medium",
+      "prompt": "What is powered by the tiny universe in \"The Ricks Must Be Crazy\"?",
+      "answer": "Rick's car battery",
+      "aliases": [],
+      "distractors": [
+        "The portal gun",
+        "The family TV",
+        "The garage door"
+      ],
+      "fillIn": false,
+      "explanation": "Rick has tricked its people into generating electricity for him.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-m-022",
+      "difficulty": "medium",
+      "prompt": "What is the name of the scientist from Rick's battery universe who builds a universe of his own?",
+      "answer": "Zeep Xanflorp",
+      "aliases": [
+        "Zeep"
+      ],
+      "distractors": [
+        "Kyle",
+        "Xenon Bloom",
+        "Scroopy Noopers"
+      ],
+      "fillIn": true,
+      "explanation": "Stephen Colbert provides his voice.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-023",
+      "difficulty": "medium",
+      "prompt": "What is the name of the magical ballerina lamb who claims to be Summer's friend in \"Total Rickall\"?",
+      "answer": "Tinkles",
+      "aliases": [],
+      "distractors": [
+        "Pencilvester",
+        "Hamurai",
+        "Snuffles"
+      ],
+      "fillIn": true,
+      "explanation": "She flies Summer off to a land where bedtime never comes.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-m-024",
+      "difficulty": "medium",
+      "prompt": "Who runs the shop of cursed antiques where Summer gets a job in season 1?",
+      "answer": "The Devil",
+      "aliases": [
+        "Devil",
+        "Satan",
+        "Mr. Needful",
+        "Lucius Needful",
+        "Needful"
+      ],
+      "distractors": [
+        "Dracula",
+        "The Grim Reaper",
+        "Rumpelstiltskin"
+      ],
+      "fillIn": true,
+      "explanation": "His goods come free of charge, and he goes by the name Mr. Needful.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-m-025",
+      "difficulty": "medium",
+      "prompt": "What new name does the super-intelligent family dog give himself in \"Lawnmower Dog\"?",
+      "answer": "Snowball",
+      "aliases": [],
+      "distractors": [
+        "Napoleon",
+        "Rex",
+        "Caesar"
+      ],
+      "fillIn": true,
+      "explanation": "He picks it because of his fur, which he calls pretty and white.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-m-026",
+      "difficulty": "medium",
+      "prompt": "In \"Meeseeks and Destroy\", what does Rick have the first Meeseeks open for Jerry?",
+      "answer": "A mayonnaise jar",
+      "aliases": [
+        "Mayonnaise",
+        "Mayo",
+        "Mayonnaise jar",
+        "Mayo jar"
+      ],
+      "distractors": [
+        "A pickle jar",
+        "A jam jar",
+        "A peanut butter jar"
+      ],
+      "fillIn": true,
+      "explanation": "Rick uses the request to show the family how the box works.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-m-027",
+      "difficulty": "medium",
+      "prompt": "In the \"Rixty Minutes\" parallel reality seen through goggles, what is Jerry's career?",
+      "answer": "Movie star",
+      "aliases": [
+        "Actor",
+        "Film star",
+        "Movie actor",
+        "Famous actor"
+      ],
+      "distractors": [
+        "Astronaut",
+        "Senator",
+        "Surgeon"
+      ],
+      "fillIn": true,
+      "explanation": "In that reality he and Beth never married.",
+      "tags": [
+        "alternate-selves",
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-m-028",
+      "difficulty": "medium",
+      "prompt": "Which orange cat from the comics is parodied by Gazorpazorpfield?",
+      "answer": "Garfield",
+      "aliases": [],
+      "distractors": [
+        "Heathcliff",
+        "Tigger",
+        "Hobbes"
+      ],
+      "fillIn": true,
+      "explanation": "The alien TV version craves enchiladas and is extremely rude to Jon.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-m-029",
+      "difficulty": "medium",
+      "prompt": "Which mysterious household object's manufacture is shown step by step on alien TV in season 2?",
+      "answer": "A plumbus",
+      "aliases": [
+        "Plumbus"
+      ],
+      "distractors": [
+        "A gooble box",
+        "A flooble crank",
+        "A brapple"
+      ],
+      "fillIn": true,
+      "explanation": "The narrator says that everyone has one, but not what it is for.",
+      "tags": [
+        "interdimensional-tv",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-m-030",
+      "difficulty": "medium",
+      "prompt": "Which event brings Gearhead, Squanchy and Abradolf Lincler to the Smiths' home in season 1?",
+      "answer": "Rick's house party",
+      "aliases": [],
+      "distractors": [
+        "Summer's birthday",
+        "A school dance",
+        "A family funeral"
+      ],
+      "fillIn": false,
+      "explanation": "It happens in \"Ricksy Business\" while Beth and Jerry are away.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-031",
+      "difficulty": "medium",
+      "prompt": "Which doomed ship is recreated for Beth and Jerry's getaway in \"Ricksy Business\"?",
+      "answer": "Titanic",
+      "aliases": [
+        "The Titanic",
+        "RMS Titanic"
+      ],
+      "distractors": [
+        "Lusitania",
+        "Bismarck",
+        "Andrea Doria"
+      ],
+      "fillIn": true,
+      "explanation": "To the guests' dismay, the replica fails to sink.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-m-032",
+      "difficulty": "medium",
+      "prompt": "Rick and Morty's planet-hop in \"Look Who's Purging Now\" starts with a search for which car product?",
+      "answer": "Wiper fluid",
+      "aliases": [
+        "Windshield wiper fluid",
+        "Windscreen washer fluid",
+        "Washer fluid"
+      ],
+      "distractors": [
+        "Engine oil",
+        "Antifreeze",
+        "Brake fluid"
+      ],
+      "fillIn": true,
+      "explanation": "They find it on a rural world with a deadly yearly festival.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-033",
+      "difficulty": "medium",
+      "prompt": "What do Rick and Morty try to have removed at the alien spa in \"Rest and Ricklaxation\"?",
+      "answer": "Their toxins",
+      "aliases": [],
+      "distractors": [
+        "Their memories",
+        "Their fingerprints",
+        "Their nightmares"
+      ],
+      "fillIn": false,
+      "explanation": "The machine pulls out what each person sees as their own worst traits, and those become living beings.",
+      "tags": [
+        "adventures",
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-m-034",
+      "difficulty": "medium",
+      "prompt": "What does the season 3 anthology \"Morty's Mind Blowers\" consist of?",
+      "answer": "Erased memories",
+      "aliases": [],
+      "distractors": [
+        "Bedtime stories",
+        "Home videos",
+        "Dreams"
+      ],
+      "fillIn": false,
+      "explanation": "Some were removed at Morty's request and others because Rick looked foolish in them.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-035",
+      "difficulty": "medium",
+      "prompt": "What is the name of the clone-or-original Beth who fights the Federation?",
+      "answer": "Space Beth",
+      "aliases": [],
+      "distractors": [
+        "Night Beth",
+        "Toxic Beth",
+        "Beth Prime"
+      ],
+      "fillIn": true,
+      "explanation": "She appears in the season 4 finale leading rebels.",
+      "tags": [
+        "alternate-selves",
+        "family"
+      ]
+    },
+    {
+      "id": "ram-m-036",
+      "difficulty": "medium",
+      "prompt": "What does Jerry's app do in \"The Old Man and the Seat\"?",
+      "answer": "Finds people a soulmate",
+      "aliases": [],
+      "distractors": [
+        "Predicts the weather",
+        "Counts calories",
+        "Translates cat language"
+      ],
+      "fillIn": false,
+      "explanation": "It keeps changing its mind, so users ditch one partner for another again and again.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-m-037",
+      "difficulty": "medium",
+      "prompt": "What can Morty foresee while he holds a crystal in the season 4 premiere?",
+      "answer": "How he will die",
+      "aliases": [],
+      "distractors": [
+        "Lottery numbers",
+        "The end of the world",
+        "What others think"
+      ],
+      "fillIn": false,
+      "explanation": "He becomes fixated on a future in which he grows old beside Jessica.",
+      "tags": [
+        "gadgets",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-038",
+      "difficulty": "medium",
+      "prompt": "Which kind of criminals' convention do Rick and Morty attend in season 4?",
+      "answer": "Heist convention",
+      "aliases": [],
+      "distractors": [
+        "Pirate convention",
+        "Hacker convention",
+        "Counterfeiters' convention"
+      ],
+      "fillIn": false,
+      "explanation": "To be let in as professionals, Rick must first put together a crew.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-m-039",
+      "difficulty": "medium",
+      "prompt": "What do the parasites in \"Promortyus\" latch on to?",
+      "answer": "Faces",
+      "aliases": [
+        "The face",
+        "People's faces",
+        "Face",
+        "Their host's face"
+      ],
+      "distractors": [
+        "Hands",
+        "Ankles",
+        "Shoulders"
+      ],
+      "fillIn": true,
+      "explanation": "The episode spoofs the creatures from the film Alien.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-m-040",
+      "difficulty": "medium",
+      "prompt": "Which superheroine modelled on Captain Planet does Morty date in season 5?",
+      "answer": "Planetina",
+      "aliases": [],
+      "distractors": [
+        "Supernova",
+        "Daphne",
+        "Kiara"
+      ],
+      "fillIn": true,
+      "explanation": "She is summoned when the Tina-Teers combine the powers of their elemental rings.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-041",
+      "difficulty": "medium",
+      "prompt": "In \"Mortyplicity\", what does Rick call the copies he has made of the family?",
+      "answer": "Decoys",
+      "aliases": [],
+      "distractors": [
+        "Clones",
+        "Androids",
+        "Stand-ins"
+      ],
+      "fillIn": false,
+      "explanation": "He insists that they are very different from clones.",
+      "tags": [
+        "alternate-selves",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-m-042",
+      "difficulty": "medium",
+      "prompt": "Which holiday tradition does Rick exploit to win a presidential pardon in season 5?",
+      "answer": "The turkey pardon",
+      "aliases": [
+        "Turkey pardon",
+        "Turkey pardoning",
+        "Thanksgiving turkey pardon"
+      ],
+      "distractors": [
+        "The Easter egg roll",
+        "Lighting the tree",
+        "Groundhog Day"
+      ],
+      "fillIn": true,
+      "explanation": "He disguises himself as the bird in question.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-m-043",
+      "difficulty": "medium",
+      "prompt": "What kind of birds become Rick's new partners at the end of season 5?",
+      "answer": "Crows",
+      "aliases": [
+        "Two crows",
+        "Crow"
+      ],
+      "distractors": [
+        "Owls",
+        "Parrots",
+        "Pigeons"
+      ],
+      "fillIn": false,
+      "explanation": "He picks them by spinning a wheel of possible replacements for Morty.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-m-044",
+      "difficulty": "medium",
+      "prompt": "As revealed in seasons 5 to 7, which villain killed the main Rick's wife?",
+      "answer": "Rick Prime",
+      "aliases": [],
+      "distractors": [
+        "Evil Rick",
+        "Doofus Rick",
+        "Zeta Alpha Rick"
+      ],
+      "fillIn": true,
+      "explanation": "The season 7 episode \"Unmortricken\" brings the long hunt to an end.",
+      "tags": [
+        "villains",
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-m-045",
+      "difficulty": "medium",
+      "prompt": "What was the name of Rick's wife?",
+      "answer": "Diane",
+      "aliases": [
+        "Diane Sanchez"
+      ],
+      "distractors": [
+        "Joyce",
+        "Amy",
+        "Daphne"
+      ],
+      "fillIn": false,
+      "explanation": "In \"Solaricks\" we learn that Rick built an AI that speaks to him as her.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-m-046",
+      "difficulty": "medium",
+      "prompt": "What do the Smiths use their \"night people\" for in the season 6 episode \"Night Family\"?",
+      "answer": "Chores and exercise",
+      "aliases": [],
+      "distractors": [
+        "Fighting crime",
+        "Robbing banks",
+        "Winning quiz shows"
+      ],
+      "fillIn": false,
+      "explanation": "A device lets their sleeping bodies do whatever they cannot be bothered with by day.",
+      "tags": [
+        "gadgets",
+        "family"
+      ]
+    },
+    {
+      "id": "ram-m-047",
+      "difficulty": "medium",
+      "prompt": "Which actor voiced Jerry in seasons 1 to 8?",
+      "answer": "Chris Parnell",
+      "aliases": [
+        "Parnell"
+      ],
+      "distractors": [
+        "Tom Kenny",
+        "Keith David",
+        "Jon Hamm"
+      ],
+      "fillIn": true,
+      "explanation": "He also voices Cyril Figgis in Archer.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-m-048",
+      "difficulty": "medium",
+      "prompt": "Which actress, known for playing Elliot Reid in Scrubs, voiced Beth in seasons 1 to 8?",
+      "answer": "Sarah Chalke",
+      "aliases": [
+        "Chalke"
+      ],
+      "distractors": [
+        "Kari Wahlgren",
+        "Spencer Grammer",
+        "Judy Reyes"
+      ],
+      "fillIn": true,
+      "explanation": "She also voiced other versions of the character.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-m-049",
+      "difficulty": "medium",
+      "prompt": "Which episode won Rick and Morty its first Emmy for Outstanding Animated Program, in 2018?",
+      "answer": "Pickle Rick",
+      "aliases": [],
+      "distractors": [
+        "Total Rickall",
+        "The Ricklantis Mixup",
+        "Rixty Minutes"
+      ],
+      "fillIn": true,
+      "explanation": "The show won the same award again in 2020.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-m-050",
+      "difficulty": "medium",
+      "prompt": "Which US city do the Smiths live near?",
+      "answer": "Seattle",
+      "aliases": [],
+      "distractors": [
+        "Denver",
+        "Chicago",
+        "Phoenix"
+      ],
+      "fillIn": true,
+      "explanation": "Their suburb is in Washington state.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "ram-h-001",
+      "difficulty": "hard",
+      "prompt": "In \"Lawnmower Dog\", what item of clothing is Scary Terry missing in his own nightmare about school?",
+      "answer": "Trousers",
+      "aliases": [
+        "Pants"
+      ],
+      "distractors": [
+        "Shoes",
+        "Hat",
+        "Gloves"
+      ],
+      "fillIn": true,
+      "explanation": "Morty wins him over by giving him a spare pair.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-h-002",
+      "difficulty": "hard",
+      "prompt": "Which rodent does Rick say his love potion chemical comes from in \"Rick Potion #9\"?",
+      "answer": "A vole",
+      "aliases": [],
+      "distractors": [
+        "A hamster",
+        "A beaver",
+        "A squirrel"
+      ],
+      "fillIn": false,
+      "explanation": "He explains that it is an animal that mates for life.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-h-003",
+      "difficulty": "hard",
+      "prompt": "In \"M. Night Shaym-Aliens!\", which secret recipe do the alien scammers try to trick out of Rick?",
+      "answer": "Concentrated dark matter",
+      "aliases": [
+        "Dark matter"
+      ],
+      "distractors": [
+        "Portal fluid",
+        "Szechuan sauce",
+        "Neutrino bombs"
+      ],
+      "fillIn": true,
+      "explanation": "The episode describes it as fuel for accelerated space travel.",
+      "tags": [
+        "gadgets",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-h-004",
+      "difficulty": "hard",
+      "prompt": "In \"JuRicksic Mort\", what are the deadly rivals of the dinosaurs who return to Earth?",
+      "answer": "Asteroids",
+      "aliases": [
+        "Sentient asteroids",
+        "Living asteroids",
+        "Asteroid"
+      ],
+      "distractors": [
+        "Living volcanoes",
+        "Living glaciers",
+        "Giant insects"
+      ],
+      "fillIn": true,
+      "explanation": "The dinosaurs' rivals are asteroids that can think, and one of them is heading for Earth.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-h-005",
+      "difficulty": "hard",
+      "prompt": "On which planet do Rick and Summer find a peaceful society run entirely by women in season 1?",
+      "answer": "Gazorpazorp",
+      "aliases": [],
+      "distractors": [
+        "Alphabetrium",
+        "Krootabulon",
+        "Nuptia 4"
+      ],
+      "fillIn": true,
+      "explanation": "The planet's males, who are violent by nature, live apart from them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-006",
+      "difficulty": "hard",
+      "prompt": "What is the title of the book Morty Jr. writes after growing up?",
+      "answer": "My Horrible Father",
+      "aliases": [
+        "Horrible Father"
+      ],
+      "distractors": [
+        "Dreams from My Father",
+        "Raised by Wolves",
+        "The Glass Castle"
+      ],
+      "fillIn": true,
+      "explanation": "Morty sees him promoting it on television when the episode ends.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-h-007",
+      "difficulty": "hard",
+      "prompt": "Which British actor voices the cursed-goods shopkeeper Mr. Needful in season 1?",
+      "answer": "Alfred Molina",
+      "aliases": [
+        "Molina"
+      ],
+      "distractors": [
+        "Ian McShane",
+        "Mark Hamill",
+        "Tim Curry"
+      ],
+      "fillIn": true,
+      "explanation": "The shop is called Needful Things, like the one in Stephen King's 1991 novel.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-h-008",
+      "difficulty": "hard",
+      "prompt": "Who is the king of Pluto in \"Something Ricked This Way Comes\"?",
+      "answer": "King Flippy Nips",
+      "aliases": [
+        "Flippy Nips",
+        "King Flippynips",
+        "Flippynips"
+      ],
+      "distractors": [
+        "Scroopy Noopers",
+        "Prince Nebulon",
+        "Zeep Xanflorp"
+      ],
+      "fillIn": true,
+      "explanation": "He is delighted by Jerry because his speeches distract people from the damage caused by mining.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-h-009",
+      "difficulty": "hard",
+      "prompt": "What name do the other Ricks give the gentle Rick who bakes brownies with Jerry in season 1?",
+      "answer": "Doofus Rick",
+      "aliases": [
+        "Doofus"
+      ],
+      "distractors": [
+        "Simple Rick",
+        "Slow Rick",
+        "Fly Fishing Rick"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike the rest, he treats Jerry with kindness and respect.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-h-010",
+      "difficulty": "hard",
+      "prompt": "In season 1, how many murdered Ricks does the Council of Ricks accuse the main Rick of killing?",
+      "answer": "27",
+      "aliases": [],
+      "distractors": [
+        "12",
+        "64",
+        "137"
+      ],
+      "fillIn": false,
+      "explanation": "The evidence had been planted, and their Mortys were being held captive.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-h-011",
+      "difficulty": "hard",
+      "prompt": "Which guest at Rick's \"Ricksy Business\" party can slow down time?",
+      "answer": "Slow Mobius",
+      "aliases": [
+        "Slow Moebius",
+        "Slo Mobius"
+      ],
+      "distractors": [
+        "Gearhead",
+        "Million Ants",
+        "Dr. Xenon Bloom"
+      ],
+      "fillIn": true,
+      "explanation": "His magic wands have clocks on the ends.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-012",
+      "difficulty": "hard",
+      "prompt": "What does Gearhead say his real name is in \"Mortynight Run\"?",
+      "answer": "Revolio Clockberg Jr.",
+      "aliases": [
+        "Revolio Clockberg",
+        "Revolio Clockberg Junior",
+        "Revolio"
+      ],
+      "distractors": [
+        "Vance Maximus",
+        "Glaxo Slimslom",
+        "Miles Knightly"
+      ],
+      "fillIn": true,
+      "explanation": "He is offended that Rick has never bothered to learn it.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-h-013",
+      "difficulty": "hard",
+      "prompt": "Which famous scientist gets beaten up after being mistaken for Rick at the end of \"A Rickle in Time\"?",
+      "answer": "Albert Einstein",
+      "aliases": [
+        "Einstein"
+      ],
+      "distractors": [
+        "Isaac Newton",
+        "Nikola Tesla",
+        "Stephen Hawking"
+      ],
+      "fillIn": true,
+      "explanation": "The attackers are the time-guarding creatures from earlier in the episode.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-014",
+      "difficulty": "hard",
+      "prompt": "Whose cats drift through the void surrounding the house in \"A Rickle in Time\"?",
+      "answer": "Schrödinger's",
+      "aliases": [
+        "Schrodinger",
+        "Schroedinger's",
+        "Schrödinger's cats",
+        "Erwin Schrödinger"
+      ],
+      "distractors": [
+        "Pavlov's",
+        "Heisenberg's",
+        "Einstein's"
+      ],
+      "fillIn": true,
+      "explanation": "Rick assumes that they both are and are not there.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-h-015",
+      "difficulty": "hard",
+      "prompt": "What song does the gaseous being sing to Morty in \"Mortynight Run\"?",
+      "answer": "Goodbye Moonmen",
+      "aliases": [
+        "Good bye Moonmen",
+        "Goodbye Moon Men"
+      ],
+      "distractors": [
+        "Get Schwifty",
+        "Head Bent Over",
+        "Let Me Out"
+      ],
+      "fillIn": true,
+      "explanation": "Jemaine Clement, of Flight of the Conchords, performs it.",
+      "tags": [
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-h-016",
+      "difficulty": "hard",
+      "prompt": "In the arcade game Roy, what kind of shop does Morty's character end up working in?",
+      "answer": "A carpet shop",
+      "aliases": [
+        "Carpet store",
+        "Carpet shop",
+        "Carpets"
+      ],
+      "distractors": [
+        "A shoe shop",
+        "A hardware shop",
+        "A pet shop"
+      ],
+      "fillIn": true,
+      "explanation": "Rick mocks him for beating a serious illness and then going back to that job.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Smiths' supposed butler in \"Total Rickall\"?",
+      "answer": "Mr. Beauregard",
+      "aliases": [
+        "Beauregard"
+      ],
+      "distractors": [
+        "Sleepy Gary",
+        "Uncle Steve",
+        "Reverse Giraffe"
+      ],
+      "fillIn": true,
+      "explanation": "He turns out to be a parasite, along with nearly everyone else in the house.",
+      "tags": [
+        "aliens",
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-018",
+      "difficulty": "hard",
+      "prompt": "In \"Get Schwifty\", what is the name of the planet where every being is a letter?",
+      "answer": "Alphabetrium",
+      "aliases": [],
+      "distractors": [
+        "Gazorpazorp",
+        "Gear World",
+        "Planet Squanch"
+      ],
+      "fillIn": true,
+      "explanation": "One of its citizens had been frozen and exiled for not caring enough about anything.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-019",
+      "difficulty": "hard",
+      "prompt": "Which enemies attack the planet of living letters after the credits of \"Get Schwifty\"?",
+      "answer": "The Numbericons",
+      "aliases": [
+        "Numbericons",
+        "Numbericon"
+      ],
+      "distractors": [
+        "The Decepticons",
+        "The Changeformers",
+        "The Cromulons"
+      ],
+      "fillIn": true,
+      "explanation": "A season 7 episode picks up the story of the war.",
+      "tags": [
+        "aliens",
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-h-020",
+      "difficulty": "hard",
+      "prompt": "Which foot-stomped device did Rick give the people of his battery universe?",
+      "answer": "Gooble box",
+      "aliases": [
+        "Gooble boxes",
+        "The gooble box"
+      ],
+      "distractors": [
+        "Flooble crank",
+        "Plumbus",
+        "Blooble yank"
+      ],
+      "fillIn": true,
+      "explanation": "It generates electricity for their homes, but it is also meant to power Rick's car.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-h-021",
+      "difficulty": "hard",
+      "prompt": "What alias does the vampire at Morty's school use in \"Big Trouble in Little Sanchez\"?",
+      "answer": "Coach Feratu",
+      "aliases": [
+        "Feratu"
+      ],
+      "distractors": [
+        "Coach Beard",
+        "Coach Carter",
+        "Coach Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "After the credits, a senior vampire complains about names like that giving the game away.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-h-022",
+      "difficulty": "hard",
+      "prompt": "In \"Interdimensional Cable 2: Tempting Fate\", which civil rights leader needs a new heart?",
+      "answer": "Shrimply Pibbles",
+      "aliases": [
+        "Pibbles"
+      ],
+      "distractors": [
+        "Glaxo Slimslom",
+        "Scroopy Noopers",
+        "Risotto Groupon"
+      ],
+      "fillIn": true,
+      "explanation": "Jerry is asked to be the donor, and the public turns on him when he hesitates.",
+      "tags": [
+        "aliens",
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-023",
+      "difficulty": "hard",
+      "prompt": "Which young woman steals Rick's ship in \"Look Who's Purging Now\"?",
+      "answer": "Arthricia",
+      "aliases": [],
+      "distractors": [
+        "Daphne",
+        "Lucy",
+        "Annie"
+      ],
+      "fillIn": true,
+      "explanation": "She later joins Rick in attacking the aristocrats behind the festival.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-024",
+      "difficulty": "hard",
+      "prompt": "In \"The Wedding Squanchers\", Rick flees a planet in panic because everything there is on a what?",
+      "answer": "A cob",
+      "aliases": [
+        "Cob",
+        "On a cob",
+        "Corn cob"
+      ],
+      "distractors": [
+        "A stick",
+        "A leash",
+        "A wheel"
+      ],
+      "fillIn": true,
+      "explanation": "The family was looking for a new home outside the Galactic Federation's control.",
+      "tags": [
+        "places",
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-h-025",
+      "difficulty": "hard",
+      "prompt": "Which US restaurant chain is the setting for Rick's mental interrogation in the season 3 premiere?",
+      "answer": "Shoney's",
+      "aliases": [
+        "Shoneys"
+      ],
+      "distractors": [
+        "Denny's",
+        "Waffle House",
+        "Applebee's"
+      ],
+      "fillIn": true,
+      "explanation": "Rick says that, emotionally speaking, it is his home.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Firefly star voices the agent who interrogates Rick in the season 3 premiere?",
+      "answer": "Nathan Fillion",
+      "aliases": [
+        "Fillion"
+      ],
+      "distractors": [
+        "Adam Baldwin",
+        "Alan Tudyk",
+        "Sean Maher"
+      ],
+      "fillIn": true,
+      "explanation": "His character is an insect-like agent of the Galactic Federation.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-h-027",
+      "difficulty": "hard",
+      "prompt": "What is Morty's giant borrowed limb in \"Rickmancing the Stone\" nicknamed?",
+      "answer": "Armothy",
+      "aliases": [],
+      "distractors": [
+        "Lefty",
+        "Hemorrhage",
+        "Eli"
+      ],
+      "fillIn": true,
+      "explanation": "It carries the muscle memory of its original owner, and it has old scores to settle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-028",
+      "difficulty": "hard",
+      "prompt": "Which prisoner is sent to kill Pickle Rick but ends up on his side?",
+      "answer": "Jaguar",
+      "aliases": [
+        "The Jaguar"
+      ],
+      "distractors": [
+        "Concerto",
+        "Hemorrhage",
+        "Vance Maximus"
+      ],
+      "fillIn": true,
+      "explanation": "Danny Trejo voices him, and he returns after the credits to save Rick and Morty.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-029",
+      "difficulty": "hard",
+      "prompt": "Which humble Vindicators crew member laughs at Rick's jokes during the briefing?",
+      "answer": "Noob-Noob",
+      "aliases": [
+        "Noob Noob"
+      ],
+      "distractors": [
+        "Million Ants",
+        "Crocubot",
+        "Alan Rails"
+      ],
+      "fillIn": true,
+      "explanation": "He sweeps up on the ship while the others go on missions.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-030",
+      "difficulty": "hard",
+      "prompt": "What can the Vindicators' Alan Rails summon by blowing his whistle?",
+      "answer": "Ghost trains",
+      "aliases": [
+        "Ghost train",
+        "A ghost train",
+        "Trains"
+      ],
+      "distractors": [
+        "Wolves",
+        "Lightning",
+        "Pirate ships"
+      ],
+      "fillIn": true,
+      "explanation": "He gained the power after his parents died in a railway accident.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-031",
+      "difficulty": "hard",
+      "prompt": "In \"The Whirly Dirly Conspiracy\", why can no one be killed at the alien resort?",
+      "answer": "It has an immortality field",
+      "aliases": [],
+      "distractors": [
+        "It is a simulation",
+        "Time is frozen there",
+        "Weapons are banned"
+      ],
+      "fillIn": false,
+      "explanation": "One ride dips just outside the protected area, which gives a would-be assassin his chance.",
+      "tags": [
+        "places",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-h-032",
+      "difficulty": "hard",
+      "prompt": "Which job does Morty take in New York after losing his toxic side in \"Rest and Ricklaxation\"?",
+      "answer": "Stockbroker",
+      "aliases": [
+        "Stock broker",
+        "Trader",
+        "Stock trader"
+      ],
+      "distractors": [
+        "Lawyer",
+        "Chef",
+        "Taxi driver"
+      ],
+      "fillIn": true,
+      "explanation": "Without a conscience to trouble him, he does very well at it.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-h-033",
+      "difficulty": "hard",
+      "prompt": "What snack is flavoured with Simple Rick's happiest memory in \"The Ricklantis Mixup\"?",
+      "answer": "Wafers",
+      "aliases": [
+        "Wafer cookies",
+        "Wafer",
+        "Simple Wafers",
+        "Wafer cookie"
+      ],
+      "distractors": [
+        "Pretzels",
+        "Doughnuts",
+        "Crackers"
+      ],
+      "fillIn": true,
+      "explanation": "The memory is of time spent with his young daughter.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-h-034",
+      "difficulty": "hard",
+      "prompt": "Which childhood friend did Beth leave behind in her fantasy world?",
+      "answer": "Tommy",
+      "aliases": [
+        "Tommy Lipnip"
+      ],
+      "distractors": [
+        "Davin",
+        "Ethan",
+        "Bruce"
+      ],
+      "fillIn": false,
+      "explanation": "\"The ABC's of Beth\" sees her go back to find him years later.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-h-035",
+      "difficulty": "hard",
+      "prompt": "Which video game are Rick and Morty caught playing when the President thinks they are busy?",
+      "answer": "Minecraft",
+      "aliases": [],
+      "distractors": [
+        "Fortnite",
+        "Tetris",
+        "Pac-Man"
+      ],
+      "fillIn": true,
+      "explanation": "He spots them by satellite in \"The Rickchurian Mortydate\".",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-h-036",
+      "difficulty": "hard",
+      "prompt": "Which other Rick does Rick pretend to be so that he can make peace with the President in the season 3 finale?",
+      "answer": "Fly Fishing Rick",
+      "aliases": [
+        "Fly-Fishing Rick"
+      ],
+      "distractors": [
+        "Doofus Rick",
+        "Cop Rick",
+        "Juggling Rick"
+      ],
+      "fillIn": true,
+      "explanation": "Posing as a stranger lets him call a truce without having to back down.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-h-037",
+      "difficulty": "hard",
+      "prompt": "What instruction is written on the forehead of Rick's intern Glootie?",
+      "answer": "Do not develop my app",
+      "aliases": [],
+      "distractors": [
+        "Do not feed",
+        "Property of Rick",
+        "Ask me about my app"
+      ],
+      "fillIn": false,
+      "explanation": "Jerry ignores it, and the matchmaking app that results causes chaos far beyond the family.",
+      "tags": [
+        "characters",
+        "catchphrases"
+      ]
+    },
+    {
+      "id": "ram-h-038",
+      "difficulty": "hard",
+      "prompt": "Which version of Rick helps him get home after a run of fascist realities in the season 4 premiere?",
+      "answer": "Wasp Rick",
+      "aliases": [],
+      "distractors": [
+        "Shrimp Rick",
+        "Doofus Rick",
+        "Tiny Rick"
+      ],
+      "fillIn": true,
+      "explanation": "He comes from a reality in which the whole family are wasps.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the name of the mind-controlling parasites in \"Promortyus\"?",
+      "answer": "The Glorzo",
+      "aliases": [
+        "Glorzo",
+        "Glorzos"
+      ],
+      "distractors": [
+        "The Gromflomites",
+        "The Monogatrons",
+        "The Boogens"
+      ],
+      "fillIn": true,
+      "explanation": "They want to spread to Earth and have their hosts building a superweapon.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-h-040",
+      "difficulty": "hard",
+      "prompt": "What saves Summer from being taken over by a parasite in \"Promortyus\"?",
+      "answer": "A toothpick",
+      "aliases": [
+        "Toothpick",
+        "Her toothpick"
+      ],
+      "distractors": [
+        "Chewing gum",
+        "A dental brace",
+        "A lollipop"
+      ],
+      "fillIn": true,
+      "explanation": "Chewing one was her new \"thing\", and it led to her being worshipped as a goddess.",
+      "tags": [
+        "family",
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-h-041",
+      "difficulty": "hard",
+      "prompt": "Which villain traps Rick and Morty on a train in \"Never Ricking Morty\"?",
+      "answer": "Story Lord",
+      "aliases": [
+        "Storylord"
+      ],
+      "distractors": [
+        "Concerto",
+        "Worldender",
+        "Risotto Groupon"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Giamatti voices him, and he returns in season 6.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-h-042",
+      "difficulty": "hard",
+      "prompt": "What is unusual about Gaia, the old flame who calls Rick in \"Childrick of Mort\"?",
+      "answer": "She is a planet",
+      "aliases": [],
+      "distractors": [
+        "She is a ghost",
+        "She is a computer",
+        "She is a cloud"
+      ],
+      "fillIn": false,
+      "explanation": "Rick talks to her with a seismic translator.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-h-043",
+      "difficulty": "hard",
+      "prompt": "To which US state does the talking cat ask Jerry to take him in season 4?",
+      "answer": "Florida",
+      "aliases": [],
+      "distractors": [
+        "California",
+        "Hawaii",
+        "Texas"
+      ],
+      "fillIn": true,
+      "explanation": "He says he just wants to have fun, but whatever is in his mind horrifies Rick and Jerry.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-044",
+      "difficulty": "hard",
+      "prompt": "Which transfer student do Morty and Summer try hard to impress in season 5?",
+      "answer": "Bruce Chutback",
+      "aliases": [
+        "Bruce",
+        "Chutback"
+      ],
+      "distractors": [
+        "Toby Matthews",
+        "Frank Palicky",
+        "Brad"
+      ],
+      "fillIn": true,
+      "explanation": "They take him joyriding in Rick's car, which has plans of its own.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-045",
+      "difficulty": "hard",
+      "prompt": "Which animals are the giant combining robots of the season 5 episode \"Gotron Jerrysis Rickvangelion\" based on?",
+      "answer": "Ferrets",
+      "aliases": [
+        "Ferret"
+      ],
+      "distractors": [
+        "Lions",
+        "Wolves",
+        "Weasels"
+      ],
+      "fillIn": true,
+      "explanation": "Five ferret robots combine into a Gotron, and five Gotrons can then combine into a GoGotron.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the walled-off set of realities where Rick is always the smartest being called?",
+      "answer": "Central Finite Curve",
+      "aliases": [
+        "The Central Finite Curve",
+        "Finite Curve"
+      ],
+      "distractors": [
+        "The Omega Device",
+        "The Meta",
+        "The Citadel"
+      ],
+      "fillIn": true,
+      "explanation": "Evil Morty breaks out of it in the season 5 finale.",
+      "tags": [
+        "alternate-selves",
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-047",
+      "difficulty": "hard",
+      "prompt": "Which Hollywood star joins Rick's friends on their night out in the season 7 premiere?",
+      "answer": "Hugh Jackman",
+      "aliases": [
+        "Jackman"
+      ],
+      "distractors": [
+        "Ryan Reynolds",
+        "Tom Hanks",
+        "Bradley Cooper"
+      ],
+      "fillIn": true,
+      "explanation": "He turns out to be a cousin-in-law of the Smiths' neighbour Gene.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-h-048",
+      "difficulty": "hard",
+      "prompt": "In \"Fear No Mort\", in which restaurant chain's bathroom is the Fear Hole?",
+      "answer": "Denny's",
+      "aliases": [
+        "Dennys"
+      ],
+      "distractors": [
+        "Shoney's",
+        "Waffle House",
+        "Arby's"
+      ],
+      "fillIn": true,
+      "explanation": "A man in a suit leads Rick and Morty there and promises them a real scare.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-h-049",
+      "difficulty": "hard",
+      "prompt": "The theft of which everyday item gets Morty and Summer put in a simulation in the season 8 premiere?",
+      "answer": "A phone charger",
+      "aliases": [
+        "Phone charger",
+        "Charger",
+        "Rick's phone charger"
+      ],
+      "distractors": [
+        "A TV remote",
+        "A cereal box",
+        "A car key"
+      ],
+      "fillIn": true,
+      "explanation": "They spend the simulated equivalent of 17 years inside.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-h-050",
+      "difficulty": "hard",
+      "prompt": "In a season 8 episode, which holiday figure does Jerry run over and then start turning into?",
+      "answer": "The Easter Bunny",
+      "aliases": [
+        "Easter Bunny",
+        "Easter Rabbit"
+      ],
+      "distractors": [
+        "Santa Claus",
+        "The Tooth Fairy",
+        "Cupid"
+      ],
+      "fillIn": true,
+      "explanation": "The creature is really an alien, and a squad of Space Christians is hunting it.",
+      "tags": [
+        "adventures",
+        "family"
+      ]
+    },
+    {
+      "id": "ram-x-001",
+      "difficulty": "expert",
+      "prompt": "In \"Pilot\", which dimension do Rick and Morty visit to collect mega seeds?",
+      "answer": "35-C",
+      "aliases": [],
+      "distractors": [
+        "C-137",
+        "C-500A",
+        "J-19-Zeta-7"
+      ],
+      "fillIn": false,
+      "explanation": "Rick says it has the perfect climate for the trees that grow them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-002",
+      "difficulty": "expert",
+      "prompt": "What is the name of Scary Terry's wife in \"Lawnmower Dog\"?",
+      "answer": "Melissa",
+      "aliases": [],
+      "distractors": [
+        "Joyce",
+        "Lucy",
+        "Nancy"
+      ],
+      "fillIn": true,
+      "explanation": "Rick and Morty overhear the couple talking at home. They also have a baby called Scary Brandon.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-x-003",
+      "difficulty": "expert",
+      "prompt": "Which TV heroine is Mr. Goldenfold watching when Rick and Morty enter his dreams?",
+      "answer": "Mrs. Pancakes",
+      "aliases": [
+        "Pancakes",
+        "Missus Pancakes"
+      ],
+      "distractors": [
+        "Mrs. Refrigerator",
+        "Mrs. Sullivan",
+        "Mrs. Tate"
+      ],
+      "fillIn": true,
+      "explanation": "She turns up in the dream as a flight attendant.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Anatomy Park ride is Rick furious to hear may be scrapped?",
+      "answer": "Pirates of the Pancreas",
+      "aliases": [],
+      "distractors": [
+        "Spleen Mountain",
+        "Bladder Falls",
+        "The Bone Train"
+      ],
+      "fillIn": true,
+      "explanation": "It was his own idea, and he is touchy about it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-005",
+      "difficulty": "expert",
+      "prompt": "Which British comedian voices Anatomy Park co-founder Dr. Xenon Bloom?",
+      "answer": "John Oliver",
+      "aliases": [
+        "Oliver"
+      ],
+      "distractors": [
+        "Ricky Gervais",
+        "Matt Berry",
+        "Richard Ayoade"
+      ],
+      "fillIn": true,
+      "explanation": "The character is a sentient amoeba.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the alien prince who leads the scammers in \"M. Night Shaym-Aliens!\"?",
+      "answer": "Prince Nebulon",
+      "aliases": [
+        "Nebulon"
+      ],
+      "distractors": [
+        "Fantabulous",
+        "Lord Dread Nought",
+        "Blagnar the Eternal"
+      ],
+      "fillIn": true,
+      "explanation": "David Cross provides his voice.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the name of the alien scammer species in \"M. Night Shaym-Aliens!\"?",
+      "answer": "Zigerions",
+      "aliases": [
+        "Zigerion",
+        "The Zigerions"
+      ],
+      "distractors": [
+        "Gazorpians",
+        "Krootabulans",
+        "Splorpians"
+      ],
+      "fillIn": true,
+      "explanation": "Rick calls them the galaxy's most ambitious, least successful con artists.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-008",
+      "difficulty": "expert",
+      "prompt": "Which insect's DNA does Rick use in his first failed antidote in \"Rick Potion #9\"?",
+      "answer": "Praying mantis",
+      "aliases": [
+        "Mantis",
+        "Mantises",
+        "Praying mantises"
+      ],
+      "distractors": [
+        "Honeybee",
+        "Dragonfly",
+        "Cockroach"
+      ],
+      "fillIn": true,
+      "explanation": "He argues that it is the opposite of the animal used in the original potion.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-x-009",
+      "difficulty": "expert",
+      "prompt": "Which cereal is Mr. Tophat Jones determined to keep to himself in \"Rixty Minutes\"?",
+      "answer": "Strawberry Smiggles",
+      "aliases": [
+        "Smiggles"
+      ],
+      "distractors": [
+        "Eyeholes",
+        "Lucky Charms",
+        "Trix"
+      ],
+      "fillIn": true,
+      "explanation": "The advert spoofs the kind in which children chase a cereal mascot.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-x-010",
+      "difficulty": "expert",
+      "prompt": "Which partner is assigned to the TV detective Baby Legs in \"Rixty Minutes\"?",
+      "answer": "Regular Legs",
+      "aliases": [
+        "Detective Regular Legs"
+      ],
+      "distractors": [
+        "Long Arms",
+        "Photography Raptor",
+        "Amish Cyborg"
+      ],
+      "fillIn": true,
+      "explanation": "Baby Legs resents it at first, then finds he cannot catch the killer by himself.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-x-011",
+      "difficulty": "expert",
+      "prompt": "Which 2012 film does Jerry see an alternate version of himself starring in during \"Rixty Minutes\"?",
+      "answer": "Cloud Atlas",
+      "aliases": [],
+      "distractors": [
+        "Looper",
+        "Life of Pi",
+        "Prometheus"
+      ],
+      "fillIn": true,
+      "explanation": "The family then switch from television to goggles that show their other lives.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-x-012",
+      "difficulty": "expert",
+      "prompt": "Which Plutonian scientist shows Morty the truth about the planet's core?",
+      "answer": "Scroopy Noopers",
+      "aliases": [
+        "Scroopy",
+        "Noopers"
+      ],
+      "distractors": [
+        "Shrimply Pibbles",
+        "Zeep Xanflorp",
+        "Lithium-P"
+      ],
+      "fillIn": true,
+      "explanation": "He explains that plutonium mining is making the planet shrink.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the dimension of the brownie-baking Rick who befriends Jerry in season 1?",
+      "answer": "J-19-Zeta-7",
+      "aliases": [],
+      "distractors": [
+        "C-137",
+        "C-500A",
+        "35-C"
+      ],
+      "fillIn": false,
+      "explanation": "He gives it himself, when the other Ricks mock him.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-x-014",
+      "difficulty": "expert",
+      "prompt": "In \"A Rickle in Time\", Jerry says the men collecting Beth's deer patient come from which institute?",
+      "answer": "Cervine Institute",
+      "aliases": [],
+      "distractors": [
+        "World Wildlife Fund",
+        "The Humane Society",
+        "National Park Service"
+      ],
+      "fillIn": false,
+      "explanation": "He later admits that there is no such institute: the rescue was his own scheme.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ram-x-015",
+      "difficulty": "expert",
+      "prompt": "Which character in \"The Ricks Must Be Crazy\" builds the third and smallest universe?",
+      "answer": "Kyle",
+      "aliases": [],
+      "distractors": [
+        "Zeep Xanflorp",
+        "Chris",
+        "Roger"
+      ],
+      "fillIn": true,
+      "explanation": "Nathan Fielder voices him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-x-016",
+      "difficulty": "expert",
+      "prompt": "What is the name of the generator Zeep Xanflorp gives to the people of his miniature universe?",
+      "answer": "Flooble crank",
+      "aliases": [
+        "Flooble cranks"
+      ],
+      "distractors": [
+        "Gooble box",
+        "Plumbus",
+        "Attribute slider"
+      ],
+      "fillIn": true,
+      "explanation": "Rick is outraged by it, although it works just like his own scheme.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-x-017",
+      "difficulty": "expert",
+      "prompt": "On which planet do Beth and Jerry have couples' counselling in \"Big Trouble in Little Sanchez\"?",
+      "answer": "Nuptia 4",
+      "aliases": [
+        "Nuptia Four",
+        "Nuptia"
+      ],
+      "distractors": [
+        "Dwarf Terrace-9",
+        "Dorian 5",
+        "Gear World"
+      ],
+      "fillIn": true,
+      "explanation": "Rick bills it as home to the galaxy's most successful marriage institute.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-018",
+      "difficulty": "expert",
+      "prompt": "Which real-life actor is multiplied by eight in a film trailer on alien TV in season 2?",
+      "answer": "Jan-Michael Vincent",
+      "aliases": [
+        "Jan Michael Vincent"
+      ],
+      "distractors": [
+        "Burt Reynolds",
+        "Lorenzo Lamas",
+        "David Hasselhoff"
+      ],
+      "fillIn": true,
+      "explanation": "The trailer's trouble is that there are more quadrants to police than copies of him to go round.",
+      "tags": [
+        "interdimensional-tv"
+      ]
+    },
+    {
+      "id": "ram-x-019",
+      "difficulty": "expert",
+      "prompt": "Which land does Tinkles take Summer to in a false memory in \"Total Rickall\"?",
+      "answer": "Never Past Bedtime Land",
+      "aliases": [
+        "Never-Past-Bedtime Land"
+      ],
+      "distractors": [
+        "Froopyland",
+        "Garbtopia",
+        "Earth World"
+      ],
+      "fillIn": true,
+      "explanation": "The memory comes complete with its own song.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-020",
+      "difficulty": "expert",
+      "prompt": "On which tiny planet does Rick leave the family at the end of season 2?",
+      "answer": "Dwarf Terrace-9",
+      "aliases": [],
+      "distractors": [
+        "Nuptia 4",
+        "Dorian 5",
+        "Forbodulon Prime"
+      ],
+      "fillIn": false,
+      "explanation": "He then calls the authorities, pretending to be Jerry, and gives himself up.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-021",
+      "difficulty": "expert",
+      "prompt": "What was the Galactic Federation's currency before Rick made it worthless?",
+      "answer": "Blemflarck",
+      "aliases": [
+        "Blemflarcks",
+        "Blemflark",
+        "Blemflarks"
+      ],
+      "distractors": [
+        "Brapple",
+        "Schmeckle",
+        "Flurbo"
+      ],
+      "fillIn": true,
+      "explanation": "He changed its value from one to zero using the Federation's own mainframe.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-022",
+      "difficulty": "expert",
+      "prompt": "What is the name of the agent who questions Rick inside his own mind in the season 3 premiere?",
+      "answer": "Cornvelious Daniel",
+      "aliases": [
+        "Agent Cornvelious Daniel",
+        "Cornvelious"
+      ],
+      "distractors": [
+        "Krombopulos Michael",
+        "Phillip Jacobs",
+        "Pat Gueterman"
+      ],
+      "fillIn": true,
+      "explanation": "He tries to get the secret of portal travel, and is given a virus instead.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-023",
+      "difficulty": "expert",
+      "prompt": "Which numbered substance is Rick after in \"Rickmancing the Stone\"?",
+      "answer": "Isotope 322",
+      "aliases": [],
+      "distractors": [
+        "Isotope 465",
+        "Isotope 317",
+        "Isotope 137"
+      ],
+      "fillIn": false,
+      "explanation": "The Death Stalkers own a large and valuable rock of it.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-x-024",
+      "difficulty": "expert",
+      "prompt": "Which musical villain tries to kill Rick and Morty in a season 3 post-credits scene?",
+      "answer": "Concerto",
+      "aliases": [],
+      "distractors": [
+        "Magma-Q",
+        "Worldender",
+        "Slow Mobius"
+      ],
+      "fillIn": true,
+      "explanation": "He tries to crush them with the hammers of a giant piano.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-025",
+      "difficulty": "expert",
+      "prompt": "Which planet did the Vindicators destroy in order to kill Doomnomitron?",
+      "answer": "Dorian 5",
+      "aliases": [
+        "Dorian Five"
+      ],
+      "distractors": [
+        "Nuptia 4",
+        "Ferkus 9",
+        "Forbodulon Prime"
+      ],
+      "fillIn": true,
+      "explanation": "The villain was a shapeshifter hiding there. Rick says he could have made a device to find him.",
+      "tags": [
+        "places",
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-026",
+      "difficulty": "expert",
+      "prompt": "Which alien blames Rick for the loss of his kingdom and recruits Jerry to kill him in season 3?",
+      "answer": "Risotto Groupon",
+      "aliases": [
+        "Risotto"
+      ],
+      "distractors": [
+        "Shnoopy Bloopers",
+        "Diesel Weasel",
+        "Cornvelious Daniel"
+      ],
+      "fillIn": true,
+      "explanation": "He is working as a restaurant's assistant general manager when Jerry meets him.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Rick runs the wafer factory in \"The Ricklantis Mixup\"?",
+      "answer": "Rick D. Sanchez III",
+      "aliases": [],
+      "distractors": [
+        "Riq IV",
+        "Zeta Alpha Rick",
+        "Maximums Rickimus"
+      ],
+      "fillIn": false,
+      "explanation": "He talks a rebellious worker round, then puts him to use as the next source of flavour.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-x-028",
+      "difficulty": "expert",
+      "prompt": "Which alien helper do Rick and Morty shelter inside on a freezing planet in \"Morty's Mind Blowers\"?",
+      "answer": "Beebo",
+      "aliases": [],
+      "distractors": [
+        "Gwendolyn",
+        "Roger",
+        "Glootie"
+      ],
+      "fillIn": true,
+      "explanation": "Just as the deadly cold is due, Rick stops to wonder whether they are even on the right planet.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-029",
+      "difficulty": "expert",
+      "prompt": "Which alien species is Jerry's girlfriend Kiara in \"The ABC's of Beth\"?",
+      "answer": "Krootabulan",
+      "aliases": [
+        "Krootabulans"
+      ],
+      "distractors": [
+        "Gazorpian",
+        "Zigerion",
+        "Plutonian"
+      ],
+      "fillIn": true,
+      "explanation": "She is a warrior priestess and a hunter with telekinetic powers.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-030",
+      "difficulty": "expert",
+      "prompt": "On which planet do Rick and Morty collect death crystals in the season 4 premiere?",
+      "answer": "Forbodulon Prime",
+      "aliases": [
+        "Forbodulon"
+      ],
+      "distractors": [
+        "Venzenulon Nine",
+        "Dwarf Terrace-9",
+        "Krootabulon"
+      ],
+      "fillIn": true,
+      "explanation": "Rick has to ask Morty politely to come along, under new family rules.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-031",
+      "difficulty": "expert",
+      "prompt": "Which director of Jojo Rabbit voices the intern Glootie in season 4?",
+      "answer": "Taika Waititi",
+      "aliases": [
+        "Waititi"
+      ],
+      "distractors": [
+        "Jemaine Clement",
+        "Edgar Wright",
+        "Jon Favreau"
+      ],
+      "fillIn": true,
+      "explanation": "Sam Neill and Kathleen Turner voice the leaders of the character's species.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-x-032",
+      "difficulty": "expert",
+      "prompt": "Which famous heist artist does Rick challenge at the season 4 crooks' convention?",
+      "answer": "Miles Knightly",
+      "aliases": [
+        "Knightly",
+        "Miles Knightley"
+      ],
+      "distractors": [
+        "Vance Maximus",
+        "Phillip Jacobs",
+        "Alan Rails"
+      ],
+      "fillIn": true,
+      "explanation": "Their contest is to steal the Crystal Skull of Horowitz.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-033",
+      "difficulty": "expert",
+      "prompt": "What is the name of the dragon that Morty signs a soul contract for in season 4?",
+      "answer": "Balthromaw",
+      "aliases": [],
+      "distractors": [
+        "Smaug",
+        "Draco",
+        "Falkor"
+      ],
+      "fillIn": true,
+      "explanation": "Liam Cunningham, known as Davos Seaworth in Game of Thrones, voices him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-x-034",
+      "difficulty": "expert",
+      "prompt": "What does Morty call the replacement snake he buys from a pet shop in \"Rattlestar Ricklactica\"?",
+      "answer": "Slippy",
+      "aliases": [],
+      "distractors": [
+        "Noodle",
+        "Kaa",
+        "Fang"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it to replace the snake astronaut who died after biting him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-x-035",
+      "difficulty": "expert",
+      "prompt": "What godlike being turns out to be the real father of Gaia's children in \"Childrick of Mort\"?",
+      "answer": "Reggie",
+      "aliases": [],
+      "distractors": [
+        "Helios",
+        "Blagnar the Eternal",
+        "Gary"
+      ],
+      "fillIn": true,
+      "explanation": "He is killed when a crashing spaceship hits him in the head.",
+      "tags": [
+        "aliens",
+        "family"
+      ]
+    },
+    {
+      "id": "ram-x-036",
+      "difficulty": "expert",
+      "prompt": "Which jeans brand partnered on the planet-destroying weapon in the season 4 finale?",
+      "answer": "Wrangler",
+      "aliases": [
+        "Wrangler Jeans"
+      ],
+      "distractors": [
+        "Levi's",
+        "Lee",
+        "Guess"
+      ],
+      "fillIn": true,
+      "explanation": "The weapon is called the NX-5 Planet Remover.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-x-037",
+      "difficulty": "expert",
+      "prompt": "Which goat-like alien helps Morty carry wine through a portal in the season 5 premiere?",
+      "answer": "Hoovy",
+      "aliases": [],
+      "distractors": [
+        "Japheth",
+        "Daphne",
+        "Beebo"
+      ],
+      "fillIn": true,
+      "explanation": "Time runs far faster on his side, so his good deed costs him a lifetime with his family.",
+      "tags": [
+        "characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-038",
+      "difficulty": "expert",
+      "prompt": "Which villain is the first one the heroine defeats in the season 5 episode \"A Rickconvenient Mort\"?",
+      "answer": "Diesel Weasel",
+      "aliases": [
+        "The Diesel Weasel"
+      ],
+      "distractors": [
+        "Cookie Magneto",
+        "Crow Scare",
+        "Concerto"
+      ],
+      "fillIn": true,
+      "explanation": "He is voiced by Rob Schrab, who co-founded the Channel 101 film festival.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-039",
+      "difficulty": "expert",
+      "prompt": "Which battle from Rick and Birdperson's past does Rick revisit in \"Rickternal Friendshine of the Spotless Mort\"?",
+      "answer": "Battle of Blood Ridge",
+      "aliases": [
+        "Blood Ridge",
+        "The Battle of Blood Ridge"
+      ],
+      "distractors": [
+        "Operation Phoenix",
+        "The Gear Wars",
+        "The Blood Dome"
+      ],
+      "fillIn": true,
+      "explanation": "A memory of Rick's own 35-year-old self comes along for the journey.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-040",
+      "difficulty": "expert",
+      "prompt": "Which evil scarecrow is Rick's arch-enemy while he adventures with birds in \"Rickmurai Jack\"?",
+      "answer": "Crow Scare",
+      "aliases": [
+        "Crowscare"
+      ],
+      "distractors": [
+        "Diesel Weasel",
+        "Worldender",
+        "Mr. Nimbus"
+      ],
+      "fillIn": true,
+      "explanation": "Rick finds him plotting with the birds and learns that they were with this villain first.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "ram-x-041",
+      "difficulty": "expert",
+      "prompt": "What cute creature does Season 2 Jerry let loose in the Smith house in \"Solaricks\"?",
+      "answer": "Mr. Frundles",
+      "aliases": [
+        "Frundles",
+        "Mister Frundles"
+      ],
+      "distractors": [
+        "Noob-Noob",
+        "Beebo",
+        "Churry"
+      ],
+      "fillIn": true,
+      "explanation": "It spreads so fast that the family has to move to another reality.",
+      "tags": [
+        "aliens"
+      ]
+    },
+    {
+      "id": "ram-x-042",
+      "difficulty": "expert",
+      "prompt": "What is the name of the video game character who leads the holdout pieces of Morty in \"Rick: A Mort Well Lived\"?",
+      "answer": "Marta",
+      "aliases": [],
+      "distractors": [
+        "Kendra",
+        "Gwendolyn",
+        "Daphne"
+      ],
+      "fillIn": false,
+      "explanation": "She negotiates with Rick, then stays behind inside the game.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Game of Thrones star voices Chans, the Die Hard-style alien villain of season 6?",
+      "answer": "Peter Dinklage",
+      "aliases": [
+        "Dinklage"
+      ],
+      "distractors": [
+        "Sean Bean",
+        "Kit Harington",
+        "Charles Dance"
+      ],
+      "fillIn": true,
+      "explanation": "Summer has to stop him while Rick is busy inside a video game.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ram-x-044",
+      "difficulty": "expert",
+      "prompt": "What is the name of the device that creates \"night people\" in the season 6 episode \"Night Family\"?",
+      "answer": "Somnambulator",
+      "aliases": [
+        "The Somnambulator"
+      ],
+      "distractors": [
+        "Attribute slider",
+        "Brainalyzer",
+        "Movie-Lizer"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from a formal word for sleepwalking.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "ram-x-045",
+      "difficulty": "expert",
+      "prompt": "Which real mythology scholar helps Rick and Morty in \"Full Meta Jackrick\"?",
+      "answer": "Joseph Campbell",
+      "aliases": [
+        "Campbell"
+      ],
+      "distractors": [
+        "Robert Graves",
+        "Carl Jung",
+        "James Frazer"
+      ],
+      "fillIn": true,
+      "explanation": "The \"story circle\" method used to write many episodes is based on his work.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-x-046",
+      "difficulty": "expert",
+      "prompt": "By what name do Rick and Jerry go as an adventuring duo when their minds are mixed in \"The Jerrick Trap\"?",
+      "answer": "Burger and Fries",
+      "aliases": [
+        "Burger & Fries",
+        "Fries and Burger"
+      ],
+      "distractors": [
+        "Salt and Pepper",
+        "Cheese and Crackers",
+        "Thunder and Lightning"
+      ],
+      "fillIn": true,
+      "explanation": "They later combine into a single being who calls himself Jerricky.",
+      "tags": [
+        "alternate-selves"
+      ]
+    },
+    {
+      "id": "ram-x-047",
+      "difficulty": "expert",
+      "prompt": "Which US state has been taken over by a hive mind in \"Air Force Wong\"?",
+      "answer": "Virginia",
+      "aliases": [],
+      "distractors": [
+        "Ohio",
+        "Nevada",
+        "Maryland"
+      ],
+      "fillIn": true,
+      "explanation": "The President becomes suspicious when the governor reaches a 100% approval rating.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ram-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the name of the snack Rick brings to life in \"Rickfending Your Mort\", which later swears revenge?",
+      "answer": "Churry",
+      "aliases": [],
+      "distractors": [
+        "Pencilvester",
+        "Mr. Celery",
+        "Mr. Frundles"
+      ],
+      "fillIn": false,
+      "explanation": "Morty befriended him and then left him on an uninhabited planet.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ram-x-049",
+      "difficulty": "expert",
+      "prompt": "Which film series do Rick and Morty try to fix by stealing a script from James Gunn in season 8?",
+      "answer": "Maximum Velocitree",
+      "aliases": [
+        "Maximum Velocity Tree"
+      ],
+      "distractors": [
+        "Ball Fondlers",
+        "Space Jam",
+        "The Fast and the Furious"
+      ],
+      "fillIn": true,
+      "explanation": "They end up trapped inside the next film, playing out its plot.",
+      "tags": [
+        "adventures"
+      ]
+    },
+    {
+      "id": "ram-x-050",
+      "difficulty": "expert",
+      "prompt": "Which composer wrote the Rick and Morty theme tune?",
+      "answer": "Ryan Elder",
+      "aliases": [
+        "Elder"
+      ],
+      "distractors": [
+        "Bear McCreary",
+        "Ludwig Göransson",
+        "Danny Elfman"
+      ],
+      "fillIn": true,
+      "explanation": "He first wrote it for \"Dog World\", a pilot of Justin Roiland's that was turned down.",
+      "tags": [
+        "production"
+      ]
+    }
+  ]
+}

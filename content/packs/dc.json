@@ -1,0 +1,4094 @@
+{
+  "id": "dc",
+  "name": "DC Movies",
+  "category": "movies",
+  "description": "Capes, cowls and villains from live-action DC films, from Superman (1978) to Superman (2025).",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dc-e-001",
+      "difficulty": "easy",
+      "prompt": "Which glowing green substance from his home planet weakens the hero of Superman (1978)?",
+      "answer": "Kryptonite",
+      "aliases": [
+        "Green kryptonite"
+      ],
+      "distractors": [
+        "Adamantium",
+        "Vibranium",
+        "Krypton gas"
+      ],
+      "fillIn": true,
+      "explanation": "Lex Luthor works out that a meteorite from Krypton will be lethal to Superman.",
+      "tags": [
+        "gear",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-002",
+      "difficulty": "easy",
+      "prompt": "Which newspaper hires Clark Kent as a reporter in Superman (1978)?",
+      "answer": "Daily Planet",
+      "aliases": [
+        "The Planet"
+      ],
+      "distractors": [
+        "The Daily Bugle",
+        "The Gotham Globe",
+        "The Gotham Gazette"
+      ],
+      "fillIn": true,
+      "explanation": "Perry White runs the paper, and Clark meets Lois Lane there.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-003",
+      "difficulty": "easy",
+      "prompt": "Which Kryptonian general leads the three criminals who conquer the White House in Superman II?",
+      "answer": "General Zod",
+      "aliases": [
+        "Zod"
+      ],
+      "distractors": [
+        "Jor-El",
+        "Ursa",
+        "Non"
+      ],
+      "fillIn": true,
+      "explanation": "Terence Stamp plays him, demanding that everyone kneel, including the President.",
+      "tags": [
+        "villains",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-004",
+      "difficulty": "easy",
+      "prompt": "In which Kansas town does Clark Kent grow up in Superman (1978)?",
+      "answer": "Smallville",
+      "aliases": [],
+      "distractors": [
+        "Metropolis",
+        "Hackensack",
+        "Gotham City"
+      ],
+      "fillIn": true,
+      "explanation": "Jonathan and Martha Kent find him there as an infant and adopt him.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-005",
+      "difficulty": "easy",
+      "prompt": "Which actor plays the title role in Superman (1978)?",
+      "answer": "Christopher Reeve",
+      "aliases": [],
+      "distractors": [
+        "George Reeves",
+        "Brandon Routh",
+        "Dean Cain"
+      ],
+      "fillIn": false,
+      "explanation": "He also played the part in three sequels, released from 1980 to 1987.",
+      "tags": [
+        "cast",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-006",
+      "difficulty": "easy",
+      "prompt": "Which actor plays the Joker in Batman (1989)?",
+      "answer": "Jack Nicholson",
+      "aliases": [
+        "Nicholson"
+      ],
+      "distractors": [
+        "Heath Ledger",
+        "Jared Leto",
+        "Cesar Romero"
+      ],
+      "fillIn": true,
+      "explanation": "He received a Golden Globe nomination for the performance.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-007",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Batman in Batman (1989) and Batman Returns (1992)?",
+      "answer": "Michael Keaton",
+      "aliases": [
+        "Keaton"
+      ],
+      "distractors": [
+        "Val Kilmer",
+        "George Clooney",
+        "Adam West"
+      ],
+      "fillIn": true,
+      "explanation": "Tim Burton directed him in both films.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-008",
+      "difficulty": "easy",
+      "prompt": "Which villain, played by Danny DeVito, was abandoned in Gotham's sewers as a baby in Batman Returns?",
+      "answer": "The Penguin",
+      "aliases": [
+        "Oswald Cobblepot",
+        "Cobblepot",
+        "Oswald"
+      ],
+      "distractors": [
+        "Mr. Freeze",
+        "The Scarecrow",
+        "The Riddler"
+      ],
+      "fillIn": true,
+      "explanation": "He teams up with a ruthless businessman and runs for mayor of Gotham.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-009",
+      "difficulty": "easy",
+      "prompt": "Which costumed identity does meek secretary Selina Kyle adopt in Batman Returns?",
+      "answer": "Catwoman",
+      "aliases": [
+        "Cat woman"
+      ],
+      "distractors": [
+        "Poison Ivy",
+        "Batgirl",
+        "Harley Quinn"
+      ],
+      "fillIn": false,
+      "explanation": "She takes it on after surviving a push from a high window by her boss.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-010",
+      "difficulty": "easy",
+      "prompt": "Which scarred former district attorney does Tommy Lee Jones play in Batman Forever?",
+      "answer": "Two-Face",
+      "aliases": [
+        "Harvey Two-Face"
+      ],
+      "distractors": [
+        "The Riddler",
+        "Mr. Freeze",
+        "Bane"
+      ],
+      "fillIn": true,
+      "explanation": "A mobster threw acid at him, and he blames Batman for not preventing it.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-011",
+      "difficulty": "easy",
+      "prompt": "Which icy villain does Arnold Schwarzenegger play in Batman & Robin (1997)?",
+      "answer": "Mr. Freeze",
+      "aliases": [
+        "Freeze",
+        "Victor Fries",
+        "Dr. Victor Fries"
+      ],
+      "distractors": [
+        "The Penguin",
+        "The Riddler",
+        "Two-Face"
+      ],
+      "fillIn": true,
+      "explanation": "A lab accident left him unable to survive at normal temperatures.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-012",
+      "difficulty": "easy",
+      "prompt": "Which plant-loving villain kills with a poisonous kiss in Batman & Robin (1997)?",
+      "answer": "Poison Ivy",
+      "aliases": [
+        "Pamela Isley",
+        "Dr. Pamela Isley",
+        "Ivy"
+      ],
+      "distractors": [
+        "Catwoman",
+        "Harley Quinn",
+        "Talia al Ghul"
+      ],
+      "fillIn": true,
+      "explanation": "Uma Thurman plays the botanist, who was transformed by toxins in a Brazilian lab.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-013",
+      "difficulty": "easy",
+      "prompt": "Which gems power the ice-cold villain's special suit in Batman & Robin (1997)?",
+      "answer": "Diamonds",
+      "aliases": [
+        "Diamond"
+      ],
+      "distractors": [
+        "Emeralds",
+        "Rubies",
+        "Sapphires"
+      ],
+      "fillIn": true,
+      "explanation": "He leaves a string of gem robberies across Gotham in order to survive.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-014",
+      "difficulty": "easy",
+      "prompt": "What does Commissioner Gordon unveil at the end of Batman (1989) so the police can call for help?",
+      "answer": "The Bat-Signal",
+      "aliases": [
+        "Bat Signal",
+        "Batsignal",
+        "The bat light"
+      ],
+      "distractors": [
+        "The Bat-Phone",
+        "The Batmobile",
+        "The Batcomputer"
+      ],
+      "fillIn": true,
+      "explanation": "Batman promises in a note to return if crime strikes Gotham again.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-015",
+      "difficulty": "easy",
+      "prompt": "Which actor plays the Joker in The Dark Knight (2008)?",
+      "answer": "Heath Ledger",
+      "aliases": [
+        "Ledger"
+      ],
+      "distractors": [
+        "Jack Nicholson",
+        "Joaquin Phoenix",
+        "Jared Leto"
+      ],
+      "fillIn": true,
+      "explanation": "He kept a diary in character while preparing for the part.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-016",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Bruce Wayne in Batman Begins, The Dark Knight and The Dark Knight Rises?",
+      "answer": "Christian Bale",
+      "aliases": [],
+      "distractors": [
+        "Ben Affleck",
+        "Val Kilmer",
+        "Robert Pattinson"
+      ],
+      "fillIn": false,
+      "explanation": "Christopher Nolan directed him in all three films, released from 2005 to 2012.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-017",
+      "difficulty": "easy",
+      "prompt": "Which district attorney does Bruce Wayne hope can take over from Batman in The Dark Knight?",
+      "answer": "Harvey Dent",
+      "aliases": [
+        "Dent"
+      ],
+      "distractors": [
+        "James Gordon",
+        "Lucius Fox",
+        "Coleman Reese"
+      ],
+      "fillIn": false,
+      "explanation": "He is also in a relationship with Bruce's childhood friend.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-018",
+      "difficulty": "easy",
+      "prompt": "What does the vengeful, half-burned district attorney toss to decide people's fates in The Dark Knight?",
+      "answer": "A coin",
+      "aliases": [
+        "Coin",
+        "Two-headed coin",
+        "Silver dollar"
+      ],
+      "distractors": [
+        "A pair of dice",
+        "A playing card",
+        "A knife"
+      ],
+      "fillIn": true,
+      "explanation": "It was two-headed until the explosion that burned him scarred one side of it.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-019",
+      "difficulty": "easy",
+      "prompt": "Which masked mercenary takes control of Gotham City in The Dark Knight Rises?",
+      "answer": "Bane",
+      "aliases": [],
+      "distractors": [
+        "Scarecrow",
+        "Ra's al Ghul",
+        "Deathstroke"
+      ],
+      "fillIn": false,
+      "explanation": "His mask supplies a gas that eases the pain of an old injury.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-020",
+      "difficulty": "easy",
+      "prompt": "Which part of Batman's body does the masked villain break in The Dark Knight Rises?",
+      "answer": "His back",
+      "aliases": [
+        "Back",
+        "Spine",
+        "His spine"
+      ],
+      "distractors": [
+        "His arm",
+        "His jaw",
+        "His leg"
+      ],
+      "fillIn": true,
+      "explanation": "Bruce is then left to recover in an underground prison.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-021",
+      "difficulty": "easy",
+      "prompt": "Which villain does Dr. Jonathan Crane become when he puts on a sack mask in Batman Begins?",
+      "answer": "Scarecrow",
+      "aliases": [],
+      "distractors": [
+        "Black Mask",
+        "The Riddler",
+        "Hush"
+      ],
+      "fillIn": true,
+      "explanation": "He sprays victims with a gas that makes them see their worst fears.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-022",
+      "difficulty": "easy",
+      "prompt": "Which secret organization trains Bruce Wayne in the mountains in Batman Begins?",
+      "answer": "The League of Shadows",
+      "aliases": [],
+      "distractors": [
+        "The Suicide Squad",
+        "The Justice Society",
+        "The Court of Owls"
+      ],
+      "fillIn": true,
+      "explanation": "Bruce refuses to be an executioner for the group and burns down its temple.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-023",
+      "difficulty": "easy",
+      "prompt": "What does the Joker set on fire in a giant pile in The Dark Knight?",
+      "answer": "Money",
+      "aliases": [
+        "Cash",
+        "Dollar bills",
+        "The mob's money",
+        "Stolen money"
+      ],
+      "distractors": [
+        "Police uniforms",
+        "Paintings",
+        "Ballot papers"
+      ],
+      "fillIn": true,
+      "explanation": "The mob's accountant dies in the blaze.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-024",
+      "difficulty": "easy",
+      "prompt": "What does the Joker dress up as to visit Gotham General Hospital in The Dark Knight?",
+      "answer": "A nurse",
+      "aliases": [
+        "Nurse",
+        "Hospital nurse"
+      ],
+      "distractors": [
+        "A priest",
+        "A police officer",
+        "A janitor"
+      ],
+      "fillIn": true,
+      "explanation": "He is there to persuade a patient to take revenge, and the hospital is blown up afterwards.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-025",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicles does the Joker rig with explosives near the end of The Dark Knight?",
+      "answer": "Ferries",
+      "aliases": [
+        "Ferry",
+        "Ferry boats",
+        "Boats",
+        "Ferryboats"
+      ],
+      "distractors": [
+        "School buses",
+        "Subway trains",
+        "Airplanes"
+      ],
+      "fillIn": true,
+      "explanation": "One carries civilians and the other prisoners, and each group refuses to blow up the other.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-026",
+      "difficulty": "easy",
+      "prompt": "Which sport is being played when the stadium field is blown up in The Dark Knight Rises?",
+      "answer": "American football",
+      "aliases": [
+        "Football"
+      ],
+      "distractors": [
+        "Baseball",
+        "Basketball",
+        "Ice hockey"
+      ],
+      "fillIn": true,
+      "explanation": "Real players from the Pittsburgh Steelers appear as the home team.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-027",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Superman in Man of Steel (2013)?",
+      "answer": "Henry Cavill",
+      "aliases": [
+        "Cavill"
+      ],
+      "distractors": [
+        "Brandon Routh",
+        "David Corenswet",
+        "Tom Welling"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first non-American actor to play the character on film.",
+      "tags": [
+        "cast",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-028",
+      "difficulty": "easy",
+      "prompt": "Which first name do both heroes' mothers share in Batman v Superman: Dawn of Justice?",
+      "answer": "Martha",
+      "aliases": [],
+      "distractors": [
+        "Lara",
+        "Mary",
+        "Diana"
+      ],
+      "fillIn": true,
+      "explanation": "Hearing the name makes Batman hesitate and stop the fight.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-029",
+      "difficulty": "easy",
+      "prompt": "On which hidden island does Diana grow up in Wonder Woman (2017)?",
+      "answer": "Themyscira",
+      "aliases": [
+        "Paradise Island"
+      ],
+      "distractors": [
+        "Atlantis",
+        "Santa Prisca",
+        "Corto Maltese"
+      ],
+      "fillIn": true,
+      "explanation": "It is home to the Amazons, ruled by Diana's mother, Hippolyta.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-030",
+      "difficulty": "easy",
+      "prompt": "Which glowing weapon forces people to tell the truth in Wonder Woman (2017)?",
+      "answer": "Her lasso",
+      "aliases": [
+        "Lasso of Truth",
+        "Lasso of Hestia",
+        "Golden lasso",
+        "Magic lasso",
+        "Lasso"
+      ],
+      "distractors": [
+        "Her sword",
+        "Her tiara",
+        "Her shield"
+      ],
+      "fillIn": true,
+      "explanation": "The Amazons use it to question a pilot who crashed off their shore.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-031",
+      "difficulty": "easy",
+      "prompt": "Which American pilot does Diana rescue from the sea in Wonder Woman (2017)?",
+      "answer": "Steve Trevor",
+      "aliases": [
+        "Steve",
+        "Captain Steve Trevor",
+        "Trevor"
+      ],
+      "distractors": [
+        "Hal Jordan",
+        "Rick Flag",
+        "Barry Allen"
+      ],
+      "fillIn": true,
+      "explanation": "He is an Allied spy who has stolen a notebook from an enemy chemist.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-032",
+      "difficulty": "easy",
+      "prompt": "During which war does the main story of Wonder Woman (2017) take place?",
+      "answer": "World War I",
+      "aliases": [
+        "The First World War",
+        "WWI",
+        "The Great War"
+      ],
+      "distractors": [
+        "World War II",
+        "The Cold War",
+        "The Korean War"
+      ],
+      "fillIn": false,
+      "explanation": "The heroine leaves her home in 1918, hoping to end the fighting.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-033",
+      "difficulty": "easy",
+      "prompt": "Which underwater kingdom is the home of Queen Atlanna, Arthur Curry's mother, in Aquaman (2018)?",
+      "answer": "Atlantis",
+      "aliases": [],
+      "distractors": [
+        "Themyscira",
+        "Lemuria",
+        "Kahndaq"
+      ],
+      "fillIn": true,
+      "explanation": "She fled an arranged marriage there and fell in love with a man on land.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-034",
+      "difficulty": "easy",
+      "prompt": "What kind of legendary weapon, guarded by a sea monster, does Arthur Curry claim in Aquaman (2018)?",
+      "answer": "A trident",
+      "aliases": [
+        "Trident",
+        "Trident of Atlan",
+        "Atlan's trident"
+      ],
+      "distractors": [
+        "A harpoon",
+        "A crossbow",
+        "A battle axe"
+      ],
+      "fillIn": true,
+      "explanation": "It once belonged to Atlan, the first king, and gives its owner command of the seas.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-035",
+      "difficulty": "easy",
+      "prompt": "What strikes Billy Batson when he says the magic word in Shazam! (2019)?",
+      "answer": "Lightning",
+      "aliases": [
+        "A lightning bolt",
+        "Bolt of lightning",
+        "Lightning bolt",
+        "Thunderbolt"
+      ],
+      "distractors": [
+        "A gust of wind",
+        "A meteor",
+        "A ray of sunlight"
+      ],
+      "fillIn": true,
+      "explanation": "Saying the word again turns him back into a teenager.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-036",
+      "difficulty": "easy",
+      "prompt": "Which actress plays Harley Quinn in Suicide Squad (2016)?",
+      "answer": "Margot Robbie",
+      "aliases": [
+        "Robbie"
+      ],
+      "distractors": [
+        "Cara Delevingne",
+        "Lady Gaga",
+        "Zoë Kravitz"
+      ],
+      "fillIn": true,
+      "explanation": "She returned to the role in Birds of Prey and The Suicide Squad.",
+      "tags": [
+        "cast",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-037",
+      "difficulty": "easy",
+      "prompt": "What is implanted in the neck of each prisoner in Suicide Squad (2016) to keep them obedient?",
+      "answer": "A bomb",
+      "aliases": [
+        "Bombs",
+        "Nanite bomb",
+        "Explosives",
+        "An explosive",
+        "Micro bomb"
+      ],
+      "distractors": [
+        "A microphone",
+        "A camera",
+        "A sleeping drug"
+      ],
+      "fillIn": true,
+      "explanation": "One prisoner decides the threat is a bluff, and does not survive his escape attempt.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-038",
+      "difficulty": "easy",
+      "prompt": "Which hero does Victor Stone, rebuilt with alien technology, become in Justice League (2017)?",
+      "answer": "Cyborg",
+      "aliases": [],
+      "distractors": [
+        "The Flash",
+        "Aquaman",
+        "Firestorm"
+      ],
+      "fillIn": true,
+      "explanation": "His father used the technology to save him after an accident.",
+      "tags": [
+        "heroes",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-039",
+      "difficulty": "easy",
+      "prompt": "Whose death does Barry Allen travel back in time to prevent in The Flash (2023)?",
+      "answer": "His mother's",
+      "aliases": [
+        "His mother",
+        "His mom",
+        "Nora Allen",
+        "Nora"
+      ],
+      "distractors": [
+        "Superman's",
+        "Bruce Wayne's",
+        "Iris West's"
+      ],
+      "fillIn": true,
+      "explanation": "He slips a missing item into her shopping cart, which changes the whole timeline.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-040",
+      "difficulty": "easy",
+      "prompt": "What kind of animal does Harley Quinn adopt as a pet in Birds of Prey (2020)?",
+      "answer": "A hyena",
+      "aliases": [
+        "Hyena",
+        "Spotted hyena"
+      ],
+      "distractors": [
+        "A crocodile",
+        "A tiger",
+        "A raccoon"
+      ],
+      "fillIn": true,
+      "explanation": "She gets it while recovering from her breakup with the Joker.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-041",
+      "difficulty": "easy",
+      "prompt": "What kind of sea creature does the giant alien in The Suicide Squad (2021) resemble?",
+      "answer": "A starfish",
+      "aliases": [
+        "Starfish",
+        "Sea star"
+      ],
+      "distractors": [
+        "An octopus",
+        "A jellyfish",
+        "A crab"
+      ],
+      "fillIn": true,
+      "explanation": "It releases small copies of itself that take control of people's bodies.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-042",
+      "difficulty": "easy",
+      "prompt": "Which big cat does Barbara Minerva come to resemble in Wonder Woman 1984?",
+      "answer": "A cheetah",
+      "aliases": [
+        "Cheetah"
+      ],
+      "distractors": [
+        "A tiger",
+        "A lioness",
+        "A jaguar"
+      ],
+      "fillIn": true,
+      "explanation": "Kristen Wiig plays the shy museum worker who wishes to be an apex predator.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-043",
+      "difficulty": "easy",
+      "prompt": "What is Arthur Curry's human father's job in Aquaman (2018)?",
+      "answer": "Lighthouse keeper",
+      "aliases": [
+        "He runs a lighthouse",
+        "Keeps a lighthouse",
+        "Lighthouse",
+        "Light keeper"
+      ],
+      "distractors": [
+        "Submarine captain",
+        "Marine biologist",
+        "Shipbuilder"
+      ],
+      "fillIn": true,
+      "explanation": "He finds an injured queen on the rocks during a storm in Maine in 1985.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-e-044",
+      "difficulty": "easy",
+      "prompt": "What does Arthur Fleck work as at the start of Joker (2019)?",
+      "answer": "A clown",
+      "aliases": [
+        "Clown",
+        "Party clown",
+        "Clown for hire"
+      ],
+      "distractors": [
+        "A taxi driver",
+        "A magician",
+        "A janitor"
+      ],
+      "fillIn": true,
+      "explanation": "He also dreams of becoming a stand-up comedian.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-045",
+      "difficulty": "easy",
+      "prompt": "What does Arthur Fleck's medical condition make him do uncontrollably in Joker (2019)?",
+      "answer": "Laugh",
+      "aliases": [
+        "Laughing",
+        "Laughter",
+        "He laughs",
+        "Laughs"
+      ],
+      "distractors": [
+        "Sneeze",
+        "Cry",
+        "Whistle"
+      ],
+      "fillIn": true,
+      "explanation": "The condition ruins his stand-up routine at a comedy club.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-046",
+      "difficulty": "easy",
+      "prompt": "Which villain leaves puzzling messages for Batman at his crime scenes in The Batman (2022)?",
+      "answer": "The Riddler",
+      "aliases": [
+        "Riddler",
+        "Edward Nashton"
+      ],
+      "distractors": [
+        "The Joker",
+        "Two-Face",
+        "The Scarecrow"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Dano plays the masked killer, who targets powerful people in Gotham.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-047",
+      "difficulty": "easy",
+      "prompt": "On which holiday does the story of The Batman (2022) begin?",
+      "answer": "Halloween",
+      "aliases": [
+        "Hallowe'en",
+        "October 31"
+      ],
+      "distractors": [
+        "Christmas Eve",
+        "New Year's Eve",
+        "Thanksgiving"
+      ],
+      "fillIn": true,
+      "explanation": "The mayor of Gotham City is murdered that night.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-e-048",
+      "difficulty": "easy",
+      "prompt": "What is the name of the superpowered dog in Superman (2025)?",
+      "answer": "Krypto",
+      "aliases": [],
+      "distractors": [
+        "Ace",
+        "Titus",
+        "Lockjaw"
+      ],
+      "fillIn": false,
+      "explanation": "Director James Gunn modeled the badly behaved dog on his own dog, Ozu.",
+      "tags": [
+        "allies",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-049",
+      "difficulty": "easy",
+      "prompt": "Which villain is played by Gene Hackman in Superman (1978) and Nicholas Hoult in Superman (2025)?",
+      "answer": "Lex Luthor",
+      "aliases": [
+        "Luthor",
+        "Lex"
+      ],
+      "distractors": [
+        "General Zod",
+        "Brainiac",
+        "Otis"
+      ],
+      "fillIn": true,
+      "explanation": "Jesse Eisenberg also played him, in Batman v Superman: Dawn of Justice.",
+      "tags": [
+        "villains",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-e-050",
+      "difficulty": "easy",
+      "prompt": "Whose face appears on the masks worn by V and his followers in V for Vendetta?",
+      "answer": "Guy Fawkes",
+      "aliases": [
+        "Fawkes"
+      ],
+      "distractors": [
+        "Oliver Cromwell",
+        "William Shakespeare",
+        "Robin Hood"
+      ],
+      "fillIn": true,
+      "explanation": "He was part of the failed Gunpowder Plot of 1605.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "dc-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of the crystal base that rises from the Arctic ice in Superman (1978)?",
+      "answer": "Fortress of Solitude",
+      "aliases": [
+        "The Fortress"
+      ],
+      "distractors": [
+        "The Hall of Justice",
+        "The Phantom Zone",
+        "The Rock of Eternity"
+      ],
+      "fillIn": true,
+      "explanation": "A green crystal from Clark's spaceship leads him north and creates it.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-002",
+      "difficulty": "medium",
+      "prompt": "Which fault line does the villain plan to hit with a missile in Superman (1978)?",
+      "answer": "San Andreas Fault",
+      "aliases": [
+        "San Andreas"
+      ],
+      "distractors": [
+        "New Madrid Fault",
+        "Hayward Fault",
+        "Denali Fault"
+      ],
+      "fillIn": true,
+      "explanation": "He wants to sink the coast so that his desert land becomes valuable seafront.",
+      "tags": [
+        "story",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-003",
+      "difficulty": "medium",
+      "prompt": "At which waterfalls does Lois start to suspect that Clark is a superhero in the theatrical cut of Superman II?",
+      "answer": "Niagara Falls",
+      "aliases": [
+        "Niagara"
+      ],
+      "distractors": [
+        "Victoria Falls",
+        "Yosemite Falls",
+        "Angel Falls"
+      ],
+      "fillIn": true,
+      "explanation": "She even jumps into the river there to make him reveal himself.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-004",
+      "difficulty": "medium",
+      "prompt": "In which otherworldly prison are the three Kryptonian criminals trapped at the start of Superman II?",
+      "answer": "The Phantom Zone",
+      "aliases": [],
+      "distractors": [
+        "The Negative Zone",
+        "Belle Reve",
+        "Arkham Asylum"
+      ],
+      "fillIn": true,
+      "explanation": "The shockwave of a hydrogen bomb in space sets them free.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-005",
+      "difficulty": "medium",
+      "prompt": "Which comedian plays computer whiz Gus Gorman in Superman III?",
+      "answer": "Richard Pryor",
+      "aliases": [
+        "Pryor"
+      ],
+      "distractors": [
+        "Eddie Murphy",
+        "Gene Wilder",
+        "Steve Martin"
+      ],
+      "fillIn": true,
+      "explanation": "He was cast after joking on The Tonight Show that he wanted to be in a Superman film.",
+      "tags": [
+        "cast",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-006",
+      "difficulty": "medium",
+      "prompt": "What does Superman tell the United Nations he will rid the world of in Superman IV: The Quest for Peace?",
+      "answer": "Nuclear weapons",
+      "aliases": [
+        "Nuclear arms",
+        "Nukes",
+        "Nuclear missiles",
+        "Nuclear bombs",
+        "Atomic weapons"
+      ],
+      "distractors": [
+        "Kryptonite",
+        "Chemical weapons",
+        "Oil tankers"
+      ],
+      "fillIn": true,
+      "explanation": "His archenemy uses the plan to create a superpowered opponent.",
+      "tags": [
+        "story",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the Joker's real name in Batman (1989)?",
+      "answer": "Jack Napier",
+      "aliases": [
+        "Napier"
+      ],
+      "distractors": [
+        "Arthur Fleck",
+        "Carl Grissom",
+        "Joe Chill"
+      ],
+      "fillIn": true,
+      "explanation": "He is a mob boss's second-in-command until he falls into a vat of chemicals.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-008",
+      "difficulty": "medium",
+      "prompt": "Which photojournalist does Bruce Wayne fall for in Batman (1989)?",
+      "answer": "Vicki Vale",
+      "aliases": [
+        "Vicky Vale",
+        "Vale"
+      ],
+      "distractors": [
+        "Selina Kyle",
+        "Chase Meridian",
+        "Rachel Dawes"
+      ],
+      "fillIn": true,
+      "explanation": "Kim Basinger took the part after Sean Young was hurt in a riding accident.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-009",
+      "difficulty": "medium",
+      "prompt": "Which pop star wrote and recorded songs for the soundtrack of Batman (1989)?",
+      "answer": "Prince",
+      "aliases": [],
+      "distractors": [
+        "Michael Jackson",
+        "David Bowie",
+        "George Michael"
+      ],
+      "fillIn": true,
+      "explanation": "Danny Elfman composed the orchestral score.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-010",
+      "difficulty": "medium",
+      "prompt": "Which ruthless businessman pushes Selina Kyle out of a window in Batman Returns?",
+      "answer": "Max Shreck",
+      "aliases": [
+        "Shreck",
+        "Maximillian Shreck"
+      ],
+      "distractors": [
+        "John Daggett",
+        "Carl Grissom",
+        "William Earle"
+      ],
+      "fillIn": false,
+      "explanation": "Christopher Walken plays the tycoon, who wants to drain Gotham's electricity.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-011",
+      "difficulty": "medium",
+      "prompt": "During which holiday season does Batman Returns take place?",
+      "answer": "Christmas",
+      "aliases": [
+        "Xmas",
+        "Christmastime"
+      ],
+      "distractors": [
+        "Halloween",
+        "Thanksgiving",
+        "Easter"
+      ],
+      "fillIn": true,
+      "explanation": "Gotham's tree-lighting ceremony ends in disaster in the film.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-012",
+      "difficulty": "medium",
+      "prompt": "Under what name does Dick Grayson's circus family perform in Batman Forever?",
+      "answer": "The Flying Graysons",
+      "aliases": [
+        "Flying Graysons",
+        "The Graysons"
+      ],
+      "distractors": [
+        "The Flying Wallendas",
+        "The Flying Zacchinis",
+        "The Flying Concellos"
+      ],
+      "fillIn": true,
+      "explanation": "They are acrobats, and Dick is the only survivor when criminals attack the show.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-013",
+      "difficulty": "medium",
+      "prompt": "Which superhero does Alfred's niece Barbara become in Batman & Robin (1997)?",
+      "answer": "Batgirl",
+      "aliases": [],
+      "distractors": [
+        "Catwoman",
+        "Batwoman",
+        "Huntress"
+      ],
+      "fillIn": false,
+      "explanation": "An artificial intelligence version of Alfred has already made a suit for her.",
+      "tags": [
+        "heroes",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-014",
+      "difficulty": "medium",
+      "prompt": "Which Seal ballad became a hit through the soundtrack of Batman Forever?",
+      "answer": "Kiss from a Rose",
+      "aliases": [
+        "Kissed by a Rose",
+        "A Kiss from a Rose"
+      ],
+      "distractors": [
+        "Crazy",
+        "Prayer for the Dying",
+        "Fly Like an Eagle"
+      ],
+      "fillIn": true,
+      "explanation": "Joel Schumacher, who directed the film, also directed a video for the song.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the armored car that Batman drives in Batman Begins called?",
+      "answer": "The Tumbler",
+      "aliases": [
+        "Tumbler"
+      ],
+      "distractors": [
+        "The Batwing",
+        "The Bat",
+        "The Redbird"
+      ],
+      "fillIn": true,
+      "explanation": "Wayne Enterprises developed it for the military.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-016",
+      "difficulty": "medium",
+      "prompt": "Which two-wheeled vehicle emerges from the wrecked Batmobile in The Dark Knight?",
+      "answer": "The Batpod",
+      "aliases": [
+        "Bat-Pod",
+        "Bat Pod"
+      ],
+      "distractors": [
+        "The Batcycle",
+        "The Batwing",
+        "The Redbird"
+      ],
+      "fillIn": true,
+      "explanation": "It is formed from the front wheels of the larger vehicle.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-017",
+      "difficulty": "medium",
+      "prompt": "Which childhood friend of Bruce Wayne is an assistant district attorney in Batman Begins?",
+      "answer": "Rachel Dawes",
+      "aliases": [
+        "Rachel",
+        "Dawes"
+      ],
+      "distractors": [
+        "Vicki Vale",
+        "Miranda Tate",
+        "Selina Kyle"
+      ],
+      "fillIn": true,
+      "explanation": "Katie Holmes plays her here, and Maggie Gyllenhaal in the sequel.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-018",
+      "difficulty": "medium",
+      "prompt": "Which mob boss tells young Bruce Wayne that real power comes from being feared in Batman Begins?",
+      "answer": "Carmine Falcone",
+      "aliases": [
+        "Falcone"
+      ],
+      "distractors": [
+        "Sal Maroni",
+        "Carl Grissom",
+        "Gambol"
+      ],
+      "fillIn": false,
+      "explanation": "He has been smuggling drugs into the city with a corrupt psychologist.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-019",
+      "difficulty": "medium",
+      "prompt": "What supply is secretly laced with a fear drug in Batman Begins?",
+      "answer": "Gotham's water",
+      "aliases": [
+        "Water",
+        "Water supply",
+        "The water supply",
+        "Drinking water",
+        "Tap water"
+      ],
+      "distractors": [
+        "Gotham's milk",
+        "Gotham's flour",
+        "Gotham's medicine"
+      ],
+      "fillIn": true,
+      "explanation": "The plan is to vaporize it with a stolen microwave emitter.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Wayne Enterprises CEO supplies Batman's equipment in The Dark Knight?",
+      "answer": "Lucius Fox",
+      "aliases": [
+        "Fox"
+      ],
+      "distractors": [
+        "William Earle",
+        "Coleman Reese",
+        "John Daggett"
+      ],
+      "fillIn": true,
+      "explanation": "Morgan Freeman plays him in all three of Christopher Nolan's Batman films.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-021",
+      "difficulty": "medium",
+      "prompt": "To which city does Batman travel to capture the mob's accountant in The Dark Knight?",
+      "answer": "Hong Kong",
+      "aliases": [],
+      "distractors": [
+        "Shanghai",
+        "Singapore",
+        "Tokyo"
+      ],
+      "fillIn": true,
+      "explanation": "The accountant has fled there to avoid extradition.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-022",
+      "difficulty": "medium",
+      "prompt": "Which everyday object does the Joker make \"disappear\" to shock the mob bosses in The Dark Knight?",
+      "answer": "A pencil",
+      "aliases": [
+        "Pencil"
+      ],
+      "distractors": [
+        "A spoon",
+        "A cigar",
+        "A wristwatch"
+      ],
+      "fillIn": true,
+      "explanation": "He does it when he interrupts their meeting to offer them a deal.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-023",
+      "difficulty": "medium",
+      "prompt": "Which young police officer works out Batman's identity in The Dark Knight Rises?",
+      "answer": "John Blake",
+      "aliases": [
+        "Blake",
+        "Robin John Blake",
+        "Officer Blake"
+      ],
+      "distractors": [
+        "Peter Foley",
+        "Max Eckhardt",
+        "Coleman Reese"
+      ],
+      "fillIn": true,
+      "explanation": "Joseph Gordon-Levitt plays the orphan, whose legal first name is Robin.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-024",
+      "difficulty": "medium",
+      "prompt": "Who is Wayne Enterprises executive Miranda Tate revealed to be in The Dark Knight Rises?",
+      "answer": "Talia al Ghul",
+      "aliases": [
+        "Talia",
+        "Ra's al Ghul's daughter"
+      ],
+      "distractors": [
+        "Selina Kyle",
+        "Barbara Gordon",
+        "Harley Quinn"
+      ],
+      "fillIn": true,
+      "explanation": "As a child, she escaped from an underground prison with a protector's help.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-025",
+      "difficulty": "medium",
+      "prompt": "In which Italian city does Alfred spot Bruce and Selina at the end of The Dark Knight Rises?",
+      "answer": "Florence",
+      "aliases": [
+        "Firenze"
+      ],
+      "distractors": [
+        "Venice",
+        "Rome",
+        "Milan"
+      ],
+      "fillIn": true,
+      "explanation": "They acknowledge each other with a smile.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-026",
+      "difficulty": "medium",
+      "prompt": "By what name does Bruce's mentor first introduce himself in Batman Begins?",
+      "answer": "Henri Ducard",
+      "aliases": [
+        "Ducard",
+        "Henry Ducard"
+      ],
+      "distractors": [
+        "Joe Chill",
+        "Jonathan Crane",
+        "William Earle"
+      ],
+      "fillIn": true,
+      "explanation": "Liam Neeson plays the man, who later turns up at Bruce's birthday party.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-027",
+      "difficulty": "medium",
+      "prompt": "What kind of disaster kills Jonathan Kent in Man of Steel (2013)?",
+      "answer": "A tornado",
+      "aliases": [
+        "Tornado",
+        "Twister"
+      ],
+      "distractors": [
+        "An earthquake",
+        "A house fire",
+        "A flood"
+      ],
+      "fillIn": true,
+      "explanation": "He refuses to let Clark save him, in order to protect his son's secret.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-028",
+      "difficulty": "medium",
+      "prompt": "What does the \"S\" symbol stand for on Krypton in Man of Steel (2013)?",
+      "answer": "Hope",
+      "aliases": [],
+      "distractors": [
+        "Strength",
+        "Justice",
+        "Honor"
+      ],
+      "fillIn": true,
+      "explanation": "It is the family crest of the House of El.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-029",
+      "difficulty": "medium",
+      "prompt": "Which monster kills Superman at the end of Batman v Superman: Dawn of Justice?",
+      "answer": "Doomsday",
+      "aliases": [],
+      "distractors": [
+        "Darkseid",
+        "Steppenwolf",
+        "Parallax"
+      ],
+      "fillIn": true,
+      "explanation": "It was engineered with DNA from General Zod's body.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the deadly ground between the trenches that Diana crosses alone in Wonder Woman (2017)?",
+      "answer": "No Man's Land",
+      "aliases": [
+        "No Mans Land"
+      ],
+      "distractors": [
+        "The Kill Zone",
+        "The Dead Line",
+        "The Iron Mile"
+      ],
+      "fillIn": true,
+      "explanation": "Her charge lets the Allied forces free the village beyond it.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-031",
+      "difficulty": "medium",
+      "prompt": "Which Greek god is the main villain of Wonder Woman (2017)?",
+      "answer": "Ares",
+      "aliases": [
+        "God of war"
+      ],
+      "distractors": [
+        "Hades",
+        "Poseidon",
+        "Hermes"
+      ],
+      "fillIn": true,
+      "explanation": "He has disguised himself as a British politician who speaks for peace.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-032",
+      "difficulty": "medium",
+      "prompt": "Which government official creates Task Force X in Suicide Squad (2016)?",
+      "answer": "Amanda Waller",
+      "aliases": [
+        "Waller"
+      ],
+      "distractors": [
+        "Emilia Harcourt",
+        "June Finch",
+        "Mercy Graves"
+      ],
+      "fillIn": true,
+      "explanation": "Viola Davis plays her in several of the DC Extended Universe films.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-033",
+      "difficulty": "medium",
+      "prompt": "Which expert marksman does Will Smith play in Suicide Squad (2016)?",
+      "answer": "Deadshot",
+      "aliases": [
+        "Floyd Lawton"
+      ],
+      "distractors": [
+        "Bloodsport",
+        "Captain Boomerang",
+        "Peacemaker"
+      ],
+      "fillIn": true,
+      "explanation": "He wants to be reunited with his daughter, Zoe.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-034",
+      "difficulty": "medium",
+      "prompt": "Which horned alien warrior attacks Earth with Parademons in Justice League (2017)?",
+      "answer": "Steppenwolf",
+      "aliases": [],
+      "distractors": [
+        "Doomsday",
+        "Kalibak",
+        "Starro"
+      ],
+      "fillIn": true,
+      "explanation": "He comes from the planet Apokolips and is played by Ciarán Hinds.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-035",
+      "difficulty": "medium",
+      "prompt": "Which three powerful objects does the invading villain try to unite in Justice League (2017)?",
+      "answer": "Mother Boxes",
+      "aliases": [
+        "Mother Box",
+        "The Mother Boxes"
+      ],
+      "distractors": [
+        "Infinity Stones",
+        "Omega Beams",
+        "Father Boxes"
+      ],
+      "fillIn": false,
+      "explanation": "They were hidden separately by the Amazons, the Atlanteans and humans.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-036",
+      "difficulty": "medium",
+      "prompt": "In which American city do Billy Batson and his foster family live in Shazam! (2019)?",
+      "answer": "Philadelphia",
+      "aliases": [
+        "Philly"
+      ],
+      "distractors": [
+        "Boston",
+        "Chicago",
+        "Pittsburgh"
+      ],
+      "fillIn": true,
+      "explanation": "Most of the film was actually shot in Toronto.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the name of Aquaman's half-brother, who rules Atlantis at the start of Aquaman (2018)?",
+      "answer": "Orm",
+      "aliases": [
+        "King Orm",
+        "Orm Marius",
+        "Ocean Master"
+      ],
+      "distractors": [
+        "Vulko",
+        "Nereus",
+        "Atlan"
+      ],
+      "fillIn": true,
+      "explanation": "Patrick Wilson plays him, and he wants war with the surface world.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-038",
+      "difficulty": "medium",
+      "prompt": "Which pirate in a high-tech diving suit blames Aquaman for his father's death in Aquaman (2018)?",
+      "answer": "Black Manta",
+      "aliases": [
+        "Manta",
+        "David Kane"
+      ],
+      "distractors": [
+        "Captain Murk",
+        "King Shark",
+        "Ocean Master"
+      ],
+      "fillIn": true,
+      "explanation": "Yahya Abdul-Mateen II plays him, and he returns in the sequel.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Gotham crime lord does Ewan McGregor play in Birds of Prey (2020)?",
+      "answer": "Black Mask",
+      "aliases": [
+        "Roman Sionis",
+        "Sionis"
+      ],
+      "distractors": [
+        "The Penguin",
+        "Victor Zsasz",
+        "Carmine Falcone"
+      ],
+      "fillIn": true,
+      "explanation": "He is hunting for a diamond that holds the key to a mob family's fortune.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-040",
+      "difficulty": "medium",
+      "prompt": "What is the name of Ratcatcher 2's pet rat in The Suicide Squad (2021)?",
+      "answer": "Sebastian",
+      "aliases": [],
+      "distractors": [
+        "Milton",
+        "Splinter",
+        "Ozu"
+      ],
+      "fillIn": true,
+      "explanation": "Rats named Jaws and Crisp Ratt played him on set.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-041",
+      "difficulty": "medium",
+      "prompt": "Which so-called peace-loving killer does John Cena play in The Suicide Squad (2021)?",
+      "answer": "Peacemaker",
+      "aliases": [
+        "Christopher Smith",
+        "Chris Smith"
+      ],
+      "distractors": [
+        "Bloodsport",
+        "Deadshot",
+        "Blackguard"
+      ],
+      "fillIn": true,
+      "explanation": "He secretly has orders to cover up American involvement in the island's experiments.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-042",
+      "difficulty": "medium",
+      "prompt": "What is the wish-granting artifact in Wonder Woman 1984 called?",
+      "answer": "The Dreamstone",
+      "aliases": [
+        "Dream Stone",
+        "Dreamstone"
+      ],
+      "distractors": [
+        "The Omegahedron",
+        "The Soul Stone",
+        "The Philosopher's Stone"
+      ],
+      "fillIn": true,
+      "explanation": "Every wish comes at a heavy price unless the wisher takes it back.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-m-043",
+      "difficulty": "medium",
+      "prompt": "Which talk show host does Arthur idolize in Joker (2019)?",
+      "answer": "Murray Franklin",
+      "aliases": [
+        "Murray",
+        "Franklin"
+      ],
+      "distractors": [
+        "Paddy Meyers",
+        "Jack Ryder",
+        "Gordon Deitrich"
+      ],
+      "fillIn": true,
+      "explanation": "Robert De Niro plays him.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-044",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Arthur Fleck in Joker (2019)?",
+      "answer": "Joaquin Phoenix",
+      "aliases": [
+        "Phoenix"
+      ],
+      "distractors": [
+        "Jared Leto",
+        "Barry Keoghan",
+        "Heath Ledger"
+      ],
+      "fillIn": true,
+      "explanation": "He won the Academy Award for Best Actor for the role.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-045",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Bruce Wayne in The Batman (2022)?",
+      "answer": "Robert Pattinson",
+      "aliases": [
+        "Pattinson"
+      ],
+      "distractors": [
+        "Ben Affleck",
+        "Christian Bale",
+        "Colin Farrell"
+      ],
+      "fillIn": true,
+      "explanation": "Matt Reeves directed the film.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-046",
+      "difficulty": "medium",
+      "prompt": "Which nightclub does the Penguin run in The Batman (2022)?",
+      "answer": "Iceberg Lounge",
+      "aliases": [
+        "The Iceberg",
+        "Iceberg"
+      ],
+      "distractors": [
+        "The Black Mask Club",
+        "Ace of Clubs",
+        "The Stacked Deck"
+      ],
+      "fillIn": true,
+      "explanation": "Selina works there as a waitress.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-m-047",
+      "difficulty": "medium",
+      "prompt": "What is the name of the hero team that fights alongside Superman in Superman (2025)?",
+      "answer": "The Justice Gang",
+      "aliases": [
+        "Justice Gang"
+      ],
+      "distractors": [
+        "The Justice Society",
+        "The Terrifics",
+        "The Authority"
+      ],
+      "fillIn": true,
+      "explanation": "The team is sponsored by the businessman Maxwell Lord.",
+      "tags": [
+        "heroes",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-048",
+      "difficulty": "medium",
+      "prompt": "Which gadget-using inventor helps Lois rescue Superman from the pocket universe in Superman (2025)?",
+      "answer": "Mister Terrific",
+      "aliases": [
+        "Mr. Terrific",
+        "Michael Holt"
+      ],
+      "distractors": [
+        "Metamorpho",
+        "Hawkgirl",
+        "Booster Gold"
+      ],
+      "fillIn": true,
+      "explanation": "Edi Gathegi plays him.",
+      "tags": [
+        "heroes",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-m-049",
+      "difficulty": "medium",
+      "prompt": "Which vigilante wears a mask with shifting black blots in Watchmen (2009)?",
+      "answer": "Rorschach",
+      "aliases": [
+        "Walter Kovacs",
+        "Rorshach",
+        "Rorschack"
+      ],
+      "distractors": [
+        "Nite Owl",
+        "The Comedian",
+        "Ozymandias"
+      ],
+      "fillIn": true,
+      "explanation": "He investigates the murder of the Comedian and keeps a journal.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dc-m-050",
+      "difficulty": "medium",
+      "prompt": "Which hero is chosen by a ring after an alien crash-lands on Earth in the 2011 film starring Ryan Reynolds?",
+      "answer": "Green Lantern",
+      "aliases": [
+        "Hal Jordan"
+      ],
+      "distractors": [
+        "Blue Beetle",
+        "Martian Manhunter",
+        "The Flash"
+      ],
+      "fillIn": true,
+      "explanation": "The test pilot is taken to the planet Oa to train with others like him.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "dc-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the surname of the villain's girlfriend, who saves Superman from drowning in Superman (1978)?",
+      "answer": "Teschmacher",
+      "aliases": [
+        "Eve Teschmacher",
+        "Miss Teschmacher"
+      ],
+      "distractors": [
+        "Kowalski",
+        "Ambrosia",
+        "Warfield"
+      ],
+      "fillIn": true,
+      "explanation": "Valerie Perrine plays her, and Sara Sampaio plays the character in Superman (2025).",
+      "tags": [
+        "allies",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-002",
+      "difficulty": "hard",
+      "prompt": "Which New Jersey town is a target of one of the hijacked missiles in Superman (1978)?",
+      "answer": "Hackensack",
+      "aliases": [],
+      "distractors": [
+        "Hoboken",
+        "Newark",
+        "Secaucus"
+      ],
+      "fillIn": true,
+      "explanation": "The villain's girlfriend objects because her mother lives there.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-003",
+      "difficulty": "hard",
+      "prompt": "Which continent does the human villain ask to rule in return for his help in Superman II?",
+      "answer": "Australia",
+      "aliases": [],
+      "distractors": [
+        "South America",
+        "Africa",
+        "Antarctica"
+      ],
+      "fillIn": true,
+      "explanation": "He offers to lead the three invaders to the son of their old jailer.",
+      "tags": [
+        "story",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-004",
+      "difficulty": "hard",
+      "prompt": "Which substance does Gus use in place of an unknown element when he makes fake kryptonite in Superman III?",
+      "answer": "Tar",
+      "aliases": [
+        "Cigarette tar",
+        "Tobacco tar"
+      ],
+      "distractors": [
+        "Lead",
+        "Sulfur",
+        "Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "The fake does not kill Superman, but it slowly corrupts him.",
+      "tags": [
+        "gear",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-005",
+      "difficulty": "hard",
+      "prompt": "Which South American country's coffee crop does Ross Webster try to destroy in Superman III?",
+      "answer": "Colombia",
+      "aliases": [
+        "Columbia"
+      ],
+      "distractors": [
+        "Brazil",
+        "Peru",
+        "Ecuador"
+      ],
+      "fillIn": true,
+      "explanation": "He has a weather satellite reprogrammed to create a storm.",
+      "tags": [
+        "story",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-006",
+      "difficulty": "hard",
+      "prompt": "What does the Joker call the deadly chemical that makes victims die laughing in Batman (1989)?",
+      "answer": "Smylex",
+      "aliases": [
+        "Smilex"
+      ],
+      "distractors": [
+        "Titan",
+        "Velocity 9",
+        "Fear Toxin"
+      ],
+      "fillIn": true,
+      "explanation": "He hides it in ordinary hygiene products.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-007",
+      "difficulty": "hard",
+      "prompt": "Which company owns the plant where the Joker falls into a chemical vat in Batman (1989)?",
+      "answer": "Axis Chemicals",
+      "aliases": [
+        "Axis",
+        "Axis Chemical"
+      ],
+      "distractors": [
+        "Ace Chemicals",
+        "Daggett Industries",
+        "LuthorCorp"
+      ],
+      "fillIn": false,
+      "explanation": "A police raid there has been arranged to get him killed.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-008",
+      "difficulty": "hard",
+      "prompt": "At which Gotham museum does the Joker meet Vicki Vale while his men wreck the art in Batman (1989)?",
+      "answer": "Flugelheim Museum",
+      "aliases": [
+        "Flugelheim",
+        "The Flugelheim"
+      ],
+      "distractors": [
+        "Guggenheim Museum",
+        "Whitney Museum",
+        "Frick Museum"
+      ],
+      "fillIn": true,
+      "explanation": "Batman rescues her and takes her to the Batcave.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-009",
+      "difficulty": "hard",
+      "prompt": "Which gang of former circus performers works for the main villain in Batman Returns?",
+      "answer": "Red Triangle Gang",
+      "aliases": [
+        "Red Triangle",
+        "Red Triangle Circus Gang"
+      ],
+      "distractors": [
+        "The False Face Society",
+        "The Mutants",
+        "The Royal Flush Gang"
+      ],
+      "fillIn": true,
+      "explanation": "Its members include an organ grinder, a sword swallower and a strongman.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-010",
+      "difficulty": "hard",
+      "prompt": "Which criminal psychologist does Nicole Kidman play in Batman Forever?",
+      "answer": "Dr. Chase Meridian",
+      "aliases": [
+        "Chase Meridian",
+        "Chase",
+        "Meridian",
+        "Dr. Meridian"
+      ],
+      "distractors": [
+        "Dr. Harleen Quinzel",
+        "Dr. Pamela Isley",
+        "Dr. Joan Leland"
+      ],
+      "fillIn": true,
+      "explanation": "Bruce chooses to tell her that he is Batman.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-011",
+      "difficulty": "hard",
+      "prompt": "Which disease is Alfred dying from in Batman & Robin (1997)?",
+      "answer": "MacGregor's syndrome",
+      "aliases": [
+        "MacGregor's",
+        "McGregor's syndrome",
+        "MacGregor syndrome"
+      ],
+      "distractors": [
+        "Huntington's disease",
+        "Parkinson's disease",
+        "Wilson's disease"
+      ],
+      "fillIn": true,
+      "explanation": "The illness is fictional, and one of the villains has a cure for its early stages.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-012",
+      "difficulty": "hard",
+      "prompt": "What is the first name of the frozen wife that the diamond thief hopes to cure in Batman & Robin (1997)?",
+      "answer": "Nora",
+      "aliases": [
+        "Nora Fries"
+      ],
+      "distractors": [
+        "Lisa",
+        "Gina",
+        "Vera"
+      ],
+      "fillIn": true,
+      "explanation": "Model Vendela Kirsebom plays her.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-013",
+      "difficulty": "hard",
+      "prompt": "In which country is Bruce Wayne in prison when his future mentor finds him in Batman Begins?",
+      "answer": "Bhutan",
+      "aliases": [],
+      "distractors": [
+        "Nepal",
+        "Mongolia",
+        "China"
+      ],
+      "fillIn": true,
+      "explanation": "The mountain training scenes were filmed on a glacier in Iceland.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-014",
+      "difficulty": "hard",
+      "prompt": "What is the name of the poor Gotham district where Arkham's inmates are released in Batman Begins?",
+      "answer": "The Narrows",
+      "aliases": [
+        "Narrows"
+      ],
+      "distractors": [
+        "The Bowery",
+        "Crime Alley",
+        "Burnley"
+      ],
+      "fillIn": true,
+      "explanation": "The set was built in a former airship hangar at Cardington in England.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-015",
+      "difficulty": "hard",
+      "prompt": "Which mugger kills Bruce Wayne's parents in Batman Begins?",
+      "answer": "Joe Chill",
+      "aliases": [
+        "Chill"
+      ],
+      "distractors": [
+        "Victor Zsasz",
+        "Jack Napier",
+        "Arnold Flass"
+      ],
+      "fillIn": true,
+      "explanation": "He is shot dead by an assassin years later, after agreeing to testify against a mob boss.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-016",
+      "difficulty": "hard",
+      "prompt": "Which Wayne Enterprises consultant tries to expose Batman's identity on television in The Dark Knight?",
+      "answer": "Coleman Reese",
+      "aliases": [
+        "Reese"
+      ],
+      "distractors": [
+        "Lucius Fox",
+        "Mike Engel",
+        "Philip Stryver"
+      ],
+      "fillIn": true,
+      "explanation": "The Joker then threatens to blow up a hospital unless someone kills him.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the name of the mob's accountant who hides their money in The Dark Knight?",
+      "answer": "Lau",
+      "aliases": [
+        "Mr. Lau"
+      ],
+      "distractors": [
+        "Gambol",
+        "Maroni",
+        "Chin"
+      ],
+      "fillIn": false,
+      "explanation": "Chin Han plays him.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Academy Award did The Dark Knight's Joker actor win after his death?",
+      "answer": "Best Supporting Actor",
+      "aliases": [
+        "Supporting Actor",
+        "Best Actor in a Supporting Role",
+        "Actor in a Supporting Role"
+      ],
+      "distractors": [
+        "Best Actor",
+        "Best Original Screenplay",
+        "Honorary Award"
+      ],
+      "fillIn": true,
+      "explanation": "He was the second performer to win an acting Oscar posthumously.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-019",
+      "difficulty": "hard",
+      "prompt": "What is the name of Gotham's football team in The Dark Knight Rises?",
+      "answer": "Gotham Rogues",
+      "aliases": [
+        "The Rogues",
+        "Rogues"
+      ],
+      "distractors": [
+        "Gotham Knights",
+        "Gotham Wildcats",
+        "Gotham Griffins"
+      ],
+      "fillIn": true,
+      "explanation": "Former Pittsburgh Steelers coach Bill Cowher appears as the head coach.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-020",
+      "difficulty": "hard",
+      "prompt": "Which law, giving police more power, has helped wipe out organized crime in The Dark Knight Rises?",
+      "answer": "The Dent Act",
+      "aliases": [
+        "Dent Act",
+        "Harvey Dent Act"
+      ],
+      "distractors": [
+        "The Keene Act",
+        "The Patriot Act",
+        "The Mutant Registration Act"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a man whose crimes the commissioner has kept secret.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-021",
+      "difficulty": "hard",
+      "prompt": "From which prison are Gotham's convicts set free by the masked villain in The Dark Knight Rises?",
+      "answer": "Blackgate",
+      "aliases": [
+        "Blackgate Penitentiary",
+        "Blackgate Prison"
+      ],
+      "distractors": [
+        "Belle Reve",
+        "Stonegate",
+        "Iron Heights"
+      ],
+      "fillIn": true,
+      "explanation": "The freed prisoners become the villain's private army.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-022",
+      "difficulty": "hard",
+      "prompt": "Which computer program does Selina Kyle want so she can erase her criminal record in The Dark Knight Rises?",
+      "answer": "Clean Slate",
+      "aliases": [
+        "The Clean Slate"
+      ],
+      "distractors": [
+        "Zero Day",
+        "Ghost Protocol",
+        "White Noise"
+      ],
+      "fillIn": true,
+      "explanation": "The businessman who promised it to her refuses to hand it over.",
+      "tags": [
+        "gear",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-023",
+      "difficulty": "hard",
+      "prompt": "Who acts as judge in the kangaroo court in The Dark Knight Rises?",
+      "answer": "Jonathan Crane",
+      "aliases": [
+        "Dr. Jonathan Crane",
+        "Crane",
+        "Scarecrow",
+        "Dr. Crane"
+      ],
+      "distractors": [
+        "Barsad",
+        "Philip Stryver",
+        "Peter Foley"
+      ],
+      "fillIn": false,
+      "explanation": "Cillian Murphy plays the character in all three of Christopher Nolan's Batman films.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-024",
+      "difficulty": "hard",
+      "prompt": "Which rival businessman hires mercenaries in a plot to take over Wayne Enterprises in The Dark Knight Rises?",
+      "answer": "John Daggett",
+      "aliases": [
+        "Daggett"
+      ],
+      "distractors": [
+        "William Earle",
+        "Max Shreck",
+        "Lucius Fox"
+      ],
+      "fillIn": true,
+      "explanation": "Ben Mendelsohn plays him, and he is killed once he is no longer needed.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-025",
+      "difficulty": "hard",
+      "prompt": "Which fierce warrior is General Zod's second-in-command in Man of Steel (2013)?",
+      "answer": "Faora",
+      "aliases": [
+        "Faora-Ul",
+        "Faora Ul"
+      ],
+      "distractors": [
+        "Ursa",
+        "Jax-Ur",
+        "Nam-Ek"
+      ],
+      "fillIn": true,
+      "explanation": "Antje Traue plays her, and she returns in The Flash (2023).",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-026",
+      "difficulty": "hard",
+      "prompt": "Which machine is sent to the Indian Ocean to transform Earth in Man of Steel (2013)?",
+      "answer": "The World Engine",
+      "aliases": [
+        "World Engine"
+      ],
+      "distractors": [
+        "The Mother Box",
+        "The Codex",
+        "The Omega Beam"
+      ],
+      "fillIn": true,
+      "explanation": "It works together with the invaders' ship, hovering over Metropolis.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-027",
+      "difficulty": "hard",
+      "prompt": "Which genetic record of the Kryptonian people is hidden in Clark's cells in Man of Steel (2013)?",
+      "answer": "The Codex",
+      "aliases": [
+        "Codex",
+        "The Growth Codex"
+      ],
+      "distractors": [
+        "The Omegahedron",
+        "The Mother Box",
+        "The Eradicator"
+      ],
+      "fillIn": true,
+      "explanation": "Jor-El stole it and placed it in his newborn son before Krypton was destroyed.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-028",
+      "difficulty": "hard",
+      "prompt": "Which US senator opposes the import of kryptonite in Batman v Superman: Dawn of Justice?",
+      "answer": "June Finch",
+      "aliases": [
+        "Finch",
+        "Senator Finch"
+      ],
+      "distractors": [
+        "Robert Hammond",
+        "Mercy Graves",
+        "Carrie Farris"
+      ],
+      "fillIn": true,
+      "explanation": "Holly Hunter plays her, and she dies in the bombing of the Capitol hearing.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-029",
+      "difficulty": "hard",
+      "prompt": "What is the surname of the chemist who makes poison gas for Germany in Wonder Woman (2017)?",
+      "answer": "Maru",
+      "aliases": [
+        "Isabel Maru",
+        "Dr. Maru",
+        "Doctor Poison",
+        "Dr. Isabel Maru"
+      ],
+      "distractors": [
+        "Moone",
+        "Minerva",
+        "Isley"
+      ],
+      "fillIn": true,
+      "explanation": "Elena Anaya plays the scientist, who hides part of her face behind a mask.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-030",
+      "difficulty": "hard",
+      "prompt": "Which cheerful London secretary helps Diana in Wonder Woman (2017)?",
+      "answer": "Etta Candy",
+      "aliases": [
+        "Etta"
+      ],
+      "distractors": [
+        "Mercy Graves",
+        "Jenny Kord",
+        "Lois Lane"
+      ],
+      "fillIn": true,
+      "explanation": "Lucy Davis plays her.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-031",
+      "difficulty": "hard",
+      "prompt": "Which laboratory does Cyborg's father work for in Justice League (2017)?",
+      "answer": "S.T.A.R. Labs",
+      "aliases": [
+        "Star Laboratories",
+        "S.T.A.R. Laboratories"
+      ],
+      "distractors": [
+        "Kord Industries",
+        "Cadmus Labs",
+        "Mercury Labs"
+      ],
+      "fillIn": true,
+      "explanation": "Invaders kidnap its staff while searching for an alien device.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-032",
+      "difficulty": "hard",
+      "prompt": "Which tyrant from Apokolips appears in Zack Snyder's Justice League (2021) but not in the 2017 version?",
+      "answer": "Darkseid",
+      "aliases": [],
+      "distractors": [
+        "Doomsday",
+        "Mongul",
+        "Brainiac"
+      ],
+      "fillIn": true,
+      "explanation": "Ray Porter plays the ruler through motion capture.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-033",
+      "difficulty": "hard",
+      "prompt": "Which mind-controlling formula is hidden on Earth in Zack Snyder's Justice League (2021)?",
+      "answer": "Anti-Life Equation",
+      "aliases": [
+        "The Anti-Life Equation",
+        "Antilife Equation"
+      ],
+      "distractors": [
+        "The Omega Formula",
+        "The Speed Force",
+        "The Unity Code"
+      ],
+      "fillIn": true,
+      "explanation": "The film's lead villains want it in order to control all free will.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-034",
+      "difficulty": "hard",
+      "prompt": "Which star of Mary Poppins (1964) voices the sea monster Karathen in Aquaman (2018)?",
+      "answer": "Julie Andrews",
+      "aliases": [
+        "Andrews",
+        "Dame Julie Andrews"
+      ],
+      "distractors": [
+        "Angela Lansbury",
+        "Maggie Smith",
+        "Judi Dench"
+      ],
+      "fillIn": true,
+      "explanation": "The creature guards the first king's weapon and later fights on Aquaman's side.",
+      "tags": [
+        "cast",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-035",
+      "difficulty": "hard",
+      "prompt": "In which magical temple does an ancient wizard give Billy Batson his powers in Shazam! (2019)?",
+      "answer": "Rock of Eternity",
+      "aliases": [],
+      "distractors": [
+        "Tower of Fate",
+        "House of Mystery",
+        "Hall of Justice"
+      ],
+      "fillIn": true,
+      "explanation": "Billy reaches it by way of a subway train.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-036",
+      "difficulty": "hard",
+      "prompt": "Which prison holds the members of Task Force X in Suicide Squad (2016)?",
+      "answer": "Belle Reve",
+      "aliases": [
+        "Belle Reve Penitentiary",
+        "Bell Reve",
+        "Belle Reve Prison"
+      ],
+      "distractors": [
+        "Blackgate",
+        "Arkham Asylum",
+        "Iron Heights"
+      ],
+      "fillIn": true,
+      "explanation": "The prisoners are promised shorter sentences in exchange for dangerous missions.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-037",
+      "difficulty": "hard",
+      "prompt": "On which fictional island nation does most of The Suicide Squad (2021) take place?",
+      "answer": "Corto Maltese",
+      "aliases": [
+        "Corto Maltesse"
+      ],
+      "distractors": [
+        "Santa Prisca",
+        "Bialya",
+        "Kahndaq"
+      ],
+      "fillIn": true,
+      "explanation": "The city of Colón in Panama was used for its streets.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-038",
+      "difficulty": "hard",
+      "prompt": "Whose golden winged armor does Diana wear in Wonder Woman 1984?",
+      "answer": "Asteria",
+      "aliases": [
+        "Asteria's"
+      ],
+      "distractors": [
+        "Antiope",
+        "Hippolyta",
+        "Artemis"
+      ],
+      "fillIn": true,
+      "explanation": "Lynda Carter, television's Wonder Woman, appears as this legendary Amazon.",
+      "tags": [
+        "heroes",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-039",
+      "difficulty": "hard",
+      "prompt": "Which actor makes a surprise appearance as Bruce Wayne in the final scene of The Flash (2023)?",
+      "answer": "George Clooney",
+      "aliases": [
+        "Clooney"
+      ],
+      "distractors": [
+        "Val Kilmer",
+        "Christian Bale",
+        "Robert Pattinson"
+      ],
+      "fillIn": true,
+      "explanation": "He had last played the character in 1997.",
+      "tags": [
+        "cast",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-040",
+      "difficulty": "hard",
+      "prompt": "Which fictional Middle Eastern country is the setting of Black Adam (2022)?",
+      "answer": "Kahndaq",
+      "aliases": [
+        "Khandaq",
+        "Kandaq",
+        "Kahndak"
+      ],
+      "distractors": [
+        "Bialya",
+        "Qurac",
+        "Jarhanpur"
+      ],
+      "fillIn": true,
+      "explanation": "Its people were enslaved to dig for a magical metal in ancient times.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-041",
+      "difficulty": "hard",
+      "prompt": "By what name is the crossbow-carrying vigilante in Birds of Prey (2020) known?",
+      "answer": "Huntress",
+      "aliases": [
+        "The Huntress",
+        "Helena Bertinelli"
+      ],
+      "distractors": [
+        "Black Canary",
+        "Batwoman",
+        "Katana"
+      ],
+      "fillIn": true,
+      "explanation": "She prefers it to the nickname \"Crossbow Killer\".",
+      "tags": [
+        "heroes",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-042",
+      "difficulty": "hard",
+      "prompt": "Which Titan is the father of the three powerful sisters in Shazam! Fury of the Gods?",
+      "answer": "Atlas",
+      "aliases": [],
+      "distractors": [
+        "Cronus",
+        "Prometheus",
+        "Hyperion"
+      ],
+      "fillIn": false,
+      "explanation": "Helen Mirren, Lucy Liu and Rachel Zegler play the sisters.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-043",
+      "difficulty": "hard",
+      "prompt": "In which fictional city does the Reyes family live in Blue Beetle (2023)?",
+      "answer": "Palmera City",
+      "aliases": [
+        "Palmera"
+      ],
+      "distractors": [
+        "Central City",
+        "Star City",
+        "Hub City"
+      ],
+      "fillIn": true,
+      "explanation": "Jaime comes back there after graduating from Gotham Law University.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-h-044",
+      "difficulty": "hard",
+      "prompt": "What is the first name of Arthur Fleck's mother in Joker (2019)?",
+      "answer": "Penny",
+      "aliases": [
+        "Penny Fleck"
+      ],
+      "distractors": [
+        "Martha",
+        "Sophie",
+        "Debra"
+      ],
+      "fillIn": true,
+      "explanation": "She once worked as a housekeeper for the Wayne family.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-045",
+      "difficulty": "hard",
+      "prompt": "What is the masked killer's real name in The Batman (2022)?",
+      "answer": "Edward Nashton",
+      "aliases": [
+        "Nashton",
+        "Eddie Nashton"
+      ],
+      "distractors": [
+        "Edward Nygma",
+        "Arthur Fleck",
+        "Thomas Elliot"
+      ],
+      "fillIn": true,
+      "explanation": "He is a forensic accountant who grew up in a Gotham orphanage.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-046",
+      "difficulty": "hard",
+      "prompt": "Which Nirvana song is heard twice in The Batman (2022)?",
+      "answer": "Something in the Way",
+      "aliases": [],
+      "distractors": [
+        "Come as You Are",
+        "Heart-Shaped Box",
+        "All Apologies"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from the band's 1991 album Nevermind.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-047",
+      "difficulty": "hard",
+      "prompt": "Which candidate wins the election for mayor of Gotham in The Batman (2022)?",
+      "answer": "Bella Reál",
+      "aliases": [
+        "Bella"
+      ],
+      "distractors": [
+        "Gil Colson",
+        "Don Mitchell Jr.",
+        "Pete Savage"
+      ],
+      "fillIn": true,
+      "explanation": "Online followers of the main villain try to kill her at her victory celebration.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-h-048",
+      "difficulty": "hard",
+      "prompt": "Which country tries to invade Jarhanpur in Superman (2025)?",
+      "answer": "Boravia",
+      "aliases": [],
+      "distractors": [
+        "Bialya",
+        "Markovia",
+        "Kahndaq"
+      ],
+      "fillIn": true,
+      "explanation": "The hero stops the invasion and warns its president, Vasil Ghurkos.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-049",
+      "difficulty": "hard",
+      "prompt": "Which shape-changing prisoner is forced to turn his hand into kryptonite in Superman (2025)?",
+      "answer": "Metamorpho",
+      "aliases": [
+        "Rex Mason"
+      ],
+      "distractors": [
+        "Clayface",
+        "Mister Handsome",
+        "Ultraman"
+      ],
+      "fillIn": true,
+      "explanation": "His baby son, Joey, is being used to blackmail him.",
+      "tags": [
+        "heroes",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-h-050",
+      "difficulty": "hard",
+      "prompt": "What is the name of the young TV network employee V rescues from the secret police in V for Vendetta?",
+      "answer": "Evey Hammond",
+      "aliases": [
+        "Evey",
+        "Evie",
+        "Evie Hammond"
+      ],
+      "distractors": [
+        "Valerie Page",
+        "Delia Surridge",
+        "Laurie Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "Natalie Portman plays her.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "dc-x-001",
+      "difficulty": "expert",
+      "prompt": "Which author of The Godfather received a writing credit on Superman (1978)?",
+      "answer": "Mario Puzo",
+      "aliases": [
+        "Puzo"
+      ],
+      "distractors": [
+        "Peter Benchley",
+        "William Goldman",
+        "Stephen King"
+      ],
+      "fillIn": true,
+      "explanation": "He delivered his script for the first two films in July 1975.",
+      "tags": [
+        "production",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-002",
+      "difficulty": "expert",
+      "prompt": "Which actor, a movie-serial Superman of 1948, plays Lois Lane's father in a restored scene of Superman (1978)?",
+      "answer": "Kirk Alyn",
+      "aliases": [
+        "Alyn"
+      ],
+      "distractors": [
+        "George Reeves",
+        "Buster Crabbe",
+        "Bud Collyer"
+      ],
+      "fillIn": true,
+      "explanation": "Noel Neill, the Lois Lane of those serials, plays her mother.",
+      "tags": [
+        "cast",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-003",
+      "difficulty": "expert",
+      "prompt": "Which fictional small town in Idaho do the three Kryptonians attack in Superman II?",
+      "answer": "East Houston",
+      "aliases": [
+        "Houston"
+      ],
+      "distractors": [
+        "Twin Falls",
+        "Idaho Falls",
+        "Coeur d'Alene"
+      ],
+      "fillIn": false,
+      "explanation": "The scenes were filmed on Chobham Common in Surrey, England.",
+      "tags": [
+        "places",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-004",
+      "difficulty": "expert",
+      "prompt": "Which tabloid tycoon takes over Clark Kent's newspaper in Superman IV: The Quest for Peace?",
+      "answer": "David Warfield",
+      "aliases": [
+        "Warfield"
+      ],
+      "distractors": [
+        "Ross Webster",
+        "Morgan Edge",
+        "Max Shreck"
+      ],
+      "fillIn": true,
+      "explanation": "His daughter Lacy develops a crush on Clark.",
+      "tags": [
+        "villains",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-005",
+      "difficulty": "expert",
+      "prompt": "Which power source does Kara chase to Earth in Supergirl (1984)?",
+      "answer": "The Omegahedron",
+      "aliases": [
+        "Omegahedron"
+      ],
+      "distractors": [
+        "The Codex",
+        "The Dreamstone",
+        "The Orb of Ra"
+      ],
+      "fillIn": true,
+      "explanation": "It powers Argo City, and a would-be witch named Selena finds it first.",
+      "tags": [
+        "gear",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the rich widow whose fortune the villain inherits in Superman Returns (2006)?",
+      "answer": "Gertrude Vanderworth",
+      "aliases": [
+        "Gertrude",
+        "Vanderworth",
+        "Mrs. Vanderworth"
+      ],
+      "distractors": [
+        "Kitty Kowalski",
+        "Lana Lang",
+        "Lacy Warfield"
+      ],
+      "fillIn": true,
+      "explanation": "She is played by Noel Neill, who was Lois Lane on 1950s television.",
+      "tags": [
+        "allies",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-007",
+      "difficulty": "expert",
+      "prompt": "Which corrupt police lieutenant is on the mob's payroll in Batman (1989)?",
+      "answer": "Max Eckhardt",
+      "aliases": [
+        "Eckhardt",
+        "Eckhart",
+        "Lt. Eckhardt"
+      ],
+      "distractors": [
+        "Harvey Bullock",
+        "Arnold Flass",
+        "Peter Foley"
+      ],
+      "fillIn": true,
+      "explanation": "William Hootkins plays him.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-008",
+      "difficulty": "expert",
+      "prompt": "What is the first name of the Joker's loyal right-hand man in Batman (1989)?",
+      "answer": "Bob",
+      "aliases": [
+        "Bob the Goon"
+      ],
+      "distractors": [
+        "Rick",
+        "Vinnie",
+        "Lawrence"
+      ],
+      "fillIn": false,
+      "explanation": "Tracey Walter, a close friend of Jack Nicholson, plays the henchman.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-009",
+      "difficulty": "expert",
+      "prompt": "Which mob boss is shot dead by his second-in-command in Batman (1989)?",
+      "answer": "Carl Grissom",
+      "aliases": [
+        "Grissom"
+      ],
+      "distractors": [
+        "Sal Maroni",
+        "Carmine Falcone",
+        "Rupert Thorne"
+      ],
+      "fillIn": true,
+      "explanation": "Jack Palance plays him.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-010",
+      "difficulty": "expert",
+      "prompt": "Which comic actor plays the Penguin's father at the start of Batman Returns?",
+      "answer": "Paul Reubens",
+      "aliases": [
+        "Reubens"
+      ],
+      "distractors": [
+        "Burgess Meredith",
+        "Christopher Lloyd",
+        "Jeffrey Jones"
+      ],
+      "fillIn": true,
+      "explanation": "Tim Burton had directed him in Pee-wee's Big Adventure.",
+      "tags": [
+        "cast",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-011",
+      "difficulty": "expert",
+      "prompt": "Which British band performs \"Face to Face\", the song at the costume ball in Batman Returns?",
+      "answer": "Siouxsie and the Banshees",
+      "aliases": [
+        "Siouxsie & the Banshees",
+        "The Banshees",
+        "Siouxsie"
+      ],
+      "distractors": [
+        "The Cure",
+        "Bauhaus",
+        "Depeche Mode"
+      ],
+      "fillIn": true,
+      "explanation": "The group also co-wrote the song.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-012",
+      "difficulty": "expert",
+      "prompt": "Which mad scientist runs the lab in Brazil where Bane is created in Batman & Robin (1997)?",
+      "answer": "Jason Woodrue",
+      "aliases": [
+        "Dr. Jason Woodrue",
+        "Woodrue",
+        "Dr. Woodrue"
+      ],
+      "distractors": [
+        "Kirk Langstrom",
+        "Hugo Strange",
+        "Achilles Milo"
+      ],
+      "fillIn": true,
+      "explanation": "John Glover plays him, and he is killed by the colleague he tried to murder.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the surname of the supervisor Edward Nygma kills in Batman Forever?",
+      "answer": "Stickley",
+      "aliases": [
+        "Fred Stickley"
+      ],
+      "distractors": [
+        "Borman",
+        "Eckhardt",
+        "Hawkins"
+      ],
+      "fillIn": true,
+      "explanation": "Nygma makes the death look like a suicide. Ed Begley Jr. plays the part uncredited.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-014",
+      "difficulty": "expert",
+      "prompt": "Which production designer shared the Best Art Direction Academy Award for Batman (1989)?",
+      "answer": "Anton Furst",
+      "aliases": [
+        "Furst"
+      ],
+      "distractors": [
+        "Bo Welch",
+        "Barbara Ling",
+        "Nathan Crowley"
+      ],
+      "fillIn": true,
+      "explanation": "Peter Young shared the Oscar with him.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-015",
+      "difficulty": "expert",
+      "prompt": "Which false title was used to disguise The Dark Knight during filming in Chicago?",
+      "answer": "Rory's First Kiss",
+      "aliases": [],
+      "distractors": [
+        "Blue Harvest",
+        "Magnus Rex",
+        "Group Hug"
+      ],
+      "fillIn": false,
+      "explanation": "The press soon worked out what was really being filmed.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-016",
+      "difficulty": "expert",
+      "prompt": "Which chant do prisoners shout as Bruce climbs out of the pit in The Dark Knight Rises?",
+      "answer": "Deshi Basara",
+      "aliases": [
+        "Deshi Deshi Basara Basara"
+      ],
+      "distractors": [
+        "Valar morghulis",
+        "Klaatu barada nikto",
+        "Kali Ma"
+      ],
+      "fillIn": false,
+      "explanation": "Composer Hans Zimmer asked the public to send in recordings of the chant.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-017",
+      "difficulty": "expert",
+      "prompt": "Which nuclear physicist is kidnapped from a plane at the start of The Dark Knight Rises?",
+      "answer": "Dr. Leonid Pavel",
+      "aliases": [
+        "Pavel",
+        "Leonid Pavel",
+        "Dr. Pavel"
+      ],
+      "distractors": [
+        "Dr. Emil Hamilton",
+        "Dr. Silas Stone",
+        "Dr. Jonathan Crane"
+      ],
+      "fillIn": true,
+      "explanation": "The kidnappers later force him to turn a fusion reactor core into a bomb.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-018",
+      "difficulty": "expert",
+      "prompt": "Which police officer is Commissioner Gordon's second-in-command in The Dark Knight Rises?",
+      "answer": "Peter Foley",
+      "aliases": [
+        "Foley",
+        "Deputy Commissioner Foley"
+      ],
+      "distractors": [
+        "Max Eckhardt",
+        "Gillian Loeb",
+        "John Blake"
+      ],
+      "fillIn": true,
+      "explanation": "Matthew Modine plays the officer, who has no respect for Batman.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-019",
+      "difficulty": "expert",
+      "prompt": "Over which country is the CIA plane attacked at the start of The Dark Knight Rises?",
+      "answer": "Uzbekistan",
+      "aliases": [],
+      "distractors": [
+        "Kazakhstan",
+        "Pakistan",
+        "Turkmenistan"
+      ],
+      "fillIn": false,
+      "explanation": "Aidan Gillen plays the CIA agent in charge of the flight.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-020",
+      "difficulty": "expert",
+      "prompt": "What is the name of John Daggett's assistant in The Dark Knight Rises?",
+      "answer": "Philip Stryver",
+      "aliases": [
+        "Stryver",
+        "Phillip Stryver"
+      ],
+      "distractors": [
+        "Coleman Reese",
+        "Fred Stickley",
+        "Alexander Knox"
+      ],
+      "fillIn": true,
+      "explanation": "Burn Gorman plays him.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Gotham police commissioner is murdered by the Joker in The Dark Knight?",
+      "answer": "Gillian Loeb",
+      "aliases": [
+        "Loeb",
+        "Commissioner Loeb",
+        "Gillian B. Loeb"
+      ],
+      "distractors": [
+        "Pete Savage",
+        "Peter Foley",
+        "Sarah Essen"
+      ],
+      "fillIn": true,
+      "explanation": "Colin McFarlane also played the commissioner in Batman Begins.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-022",
+      "difficulty": "expert",
+      "prompt": "Which detective in The Dark Knight helped the mob because of her mother's hospital bills?",
+      "answer": "Anna Ramirez",
+      "aliases": [
+        "Ramirez",
+        "Detective Ramirez"
+      ],
+      "distractors": [
+        "Renee Montoya",
+        "Ellen Yee",
+        "Sarah Essen"
+      ],
+      "fillIn": true,
+      "explanation": "She is spared later in the film by a lucky toss.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-023",
+      "difficulty": "expert",
+      "prompt": "Which judge is killed by the Joker during the mob trials in The Dark Knight?",
+      "answer": "Judge Surrillo",
+      "aliases": [
+        "Surrillo",
+        "Janet Surrillo",
+        "Surillo"
+      ],
+      "distractors": [
+        "Judge Faden",
+        "Judge Harkness",
+        "Judge Watkins"
+      ],
+      "fillIn": false,
+      "explanation": "Nydia Rodriguez Terracina plays her.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-024",
+      "difficulty": "expert",
+      "prompt": "Which opera is young Bruce watching when he becomes frightened in Batman Begins?",
+      "answer": "Mefistofele",
+      "aliases": [
+        "Mephistopheles"
+      ],
+      "distractors": [
+        "Faust",
+        "Die Fledermaus",
+        "Don Giovanni"
+      ],
+      "fillIn": false,
+      "explanation": "Arrigo Boito's work is based on the legend of Faust.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Wayne Enterprises division does Lucius Fox work in when he meets Bruce in Batman Begins?",
+      "answer": "Applied Sciences",
+      "aliases": [
+        "Applied Science",
+        "Applied Sciences Division",
+        "Applied Science Division"
+      ],
+      "distractors": [
+        "Special Projects",
+        "Advanced Weapons",
+        "Information Systems"
+      ],
+      "fillIn": true,
+      "explanation": "He has been demoted there, and it is full of unused military prototypes.",
+      "tags": [
+        "places",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-026",
+      "difficulty": "expert",
+      "prompt": "What is the surname of the Wayne Enterprises CEO whom Bruce fires in Batman Begins?",
+      "answer": "Earle",
+      "aliases": [
+        "William Earle",
+        "Earl",
+        "Mr. Earle"
+      ],
+      "distractors": [
+        "Shreck",
+        "Daggett",
+        "Reese"
+      ],
+      "fillIn": true,
+      "explanation": "Rutger Hauer plays the man, who was taking the company public.",
+      "tags": [
+        "villains",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-027",
+      "difficulty": "expert",
+      "prompt": "Which visiting football team is playing in Gotham when the field collapses in The Dark Knight Rises?",
+      "answer": "Rapid City Monuments",
+      "aliases": [
+        "Monuments",
+        "The Monuments"
+      ],
+      "distractors": [
+        "Metropolis Meteors",
+        "Central City Cougars",
+        "Star City Rockets"
+      ],
+      "fillIn": false,
+      "explanation": "Pittsburgh mayor Luke Ravenstahl appears as the team's kicker.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Kryptonian scientist discovers where the genetic record is hidden in Man of Steel (2013)?",
+      "answer": "Jax-Ur",
+      "aliases": [],
+      "distractors": [
+        "Nam-Ek",
+        "Dev-Em",
+        "Tor-An"
+      ],
+      "fillIn": true,
+      "explanation": "He finds that taking it out would kill Clark.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-029",
+      "difficulty": "expert",
+      "prompt": "Which Russian mercenary works for the villain in Batman v Superman: Dawn of Justice?",
+      "answer": "Anatoli Knyazev",
+      "aliases": [
+        "Knyazev",
+        "KGBeast",
+        "Anatoly Knyazev"
+      ],
+      "distractors": [
+        "Vasil Ghurkos",
+        "Slade Wilson",
+        "Leonid Pavel"
+      ],
+      "fillIn": true,
+      "explanation": "Callan Mulvey plays him.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-030",
+      "difficulty": "expert",
+      "prompt": "Which injured former Wayne employee blames Superman in Batman v Superman: Dawn of Justice?",
+      "answer": "Wallace Keefe",
+      "aliases": [
+        "Keefe",
+        "Wally Keefe"
+      ],
+      "distractors": [
+        "Coleman Reese",
+        "Jack O'Dwyer",
+        "Emil Hamilton"
+      ],
+      "fillIn": true,
+      "explanation": "He lost his legs during the battle in Metropolis. Scoot McNairy plays him.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the ship carrying kryptonite in Batman v Superman: Dawn of Justice called?",
+      "answer": "The White Portuguese",
+      "aliases": [
+        "White Portuguese"
+      ],
+      "distractors": [
+        "The Black Freighter",
+        "The Flying Dutchman",
+        "The Black Pearl"
+      ],
+      "fillIn": true,
+      "explanation": "Bruce first thinks the name belongs to a person.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-032",
+      "difficulty": "expert",
+      "prompt": "Whose identity has the Martian Manhunter been using in Zack Snyder's Justice League (2021)?",
+      "answer": "Calvin Swanwick",
+      "aliases": [
+        "Swanwick",
+        "General Swanwick",
+        "Secretary Swanwick"
+      ],
+      "distractors": [
+        "Silas Stone",
+        "Emil Hamilton",
+        "Perry White"
+      ],
+      "fillIn": true,
+      "explanation": "Harry Lennix had played the official since Man of Steel in 2013.",
+      "tags": [
+        "heroes",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-033",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Russian submarine hijacked by pirates in Aquaman (2018)?",
+      "answer": "Stalnoivolk",
+      "aliases": [],
+      "distractors": [
+        "Krasny Oktyabr",
+        "Konovalov",
+        "Kursk"
+      ],
+      "fillIn": false,
+      "explanation": "The pirate leader's death on board leads his son to swear revenge.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the \"lost kingdom\" of Aquaman and the Lost Kingdom called?",
+      "answer": "Necrus",
+      "aliases": [],
+      "distractors": [
+        "Xebel",
+        "Nanda Parbat",
+        "Skartaris"
+      ],
+      "fillIn": false,
+      "explanation": "It lies in Antarctica and was ruled by Kordax, brother of the first king of Atlantis.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-035",
+      "difficulty": "expert",
+      "prompt": "Which fast-food chain's box hides the alien Scarab in Blue Beetle (2023)?",
+      "answer": "Big Belly Burger",
+      "aliases": [
+        "Big Belly"
+      ],
+      "distractors": [
+        "Big Kahuna Burger",
+        "Planet Krypton",
+        "Jitters"
+      ],
+      "fillIn": true,
+      "explanation": "Jenny Kord hands Jaime the box to get it past her aunt's security.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the name of the sentient being inside the Scarab in Blue Beetle (2023)?",
+      "answer": "Khaji-Da",
+      "aliases": [
+        "Khaji Da",
+        "Khaji",
+        "Kaji-Da"
+      ],
+      "distractors": [
+        "Nabu",
+        "Sh'ri Valkyr",
+        "Jin Si"
+      ],
+      "fillIn": true,
+      "explanation": "Singer Becky G provides the voice.",
+      "tags": [
+        "allies",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-037",
+      "difficulty": "expert",
+      "prompt": "Which magical metal is the Crown of Sabbac made from in Black Adam (2022)?",
+      "answer": "Eternium",
+      "aliases": [],
+      "distractors": [
+        "Nth metal",
+        "Orichalcum",
+        "Promethium"
+      ],
+      "fillIn": true,
+      "explanation": "An ancient king enslaved his people to mine it.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the fortress laboratory in The Suicide Squad (2021) called?",
+      "answer": "Jötunheim",
+      "aliases": [
+        "Jotunheim"
+      ],
+      "distractors": [
+        "Nidavellir",
+        "Valhalla",
+        "Niflheim"
+      ],
+      "fillIn": true,
+      "explanation": "It was built in the Nazi era, and Project Starfish is hidden inside.",
+      "tags": [
+        "places",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-039",
+      "difficulty": "expert",
+      "prompt": "What is Katana's soul-trapping sword called in Suicide Squad (2016)?",
+      "answer": "The Soultaker",
+      "aliases": [
+        "Soul Taker",
+        "Soultaker",
+        "Soultaker Blade"
+      ],
+      "distractors": [
+        "The God Killer",
+        "The Shadowblade",
+        "The Muramasa"
+      ],
+      "fillIn": true,
+      "explanation": "It also holds the soul of her dead husband.",
+      "tags": [
+        "gear",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-040",
+      "difficulty": "expert",
+      "prompt": "What is the name of the dragon in Shazam! Fury of the Gods?",
+      "answer": "Ladon",
+      "aliases": [],
+      "distractors": [
+        "Fafnir",
+        "Smaug",
+        "Typhon"
+      ],
+      "fillIn": true,
+      "explanation": "Kalypso rides the creature while she hunts for the golden apple.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-041",
+      "difficulty": "expert",
+      "prompt": "What kind of creature does Nicolas Cage's Superman fight in The Flash (2023)?",
+      "answer": "A giant spider",
+      "aliases": [
+        "Spider",
+        "Giant spider",
+        "Spiders"
+      ],
+      "distractors": [
+        "A giant squid",
+        "A giant ape",
+        "A giant wasp"
+      ],
+      "fillIn": true,
+      "explanation": "The scene refers to Superman Lives, a Tim Burton film that was never made.",
+      "tags": [
+        "story",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-042",
+      "difficulty": "expert",
+      "prompt": "Who created the wish-granting stone in Wonder Woman 1984?",
+      "answer": "Dolos",
+      "aliases": [
+        "Duke of Deception",
+        "Mendacius",
+        "God of lies"
+      ],
+      "distractors": [
+        "Hades",
+        "Eris",
+        "Ares"
+      ],
+      "fillIn": false,
+      "explanation": "Diana learns that the maker was the god of lies.",
+      "tags": [
+        "villains",
+        "dceu-films"
+      ]
+    },
+    {
+      "id": "dc-x-043",
+      "difficulty": "expert",
+      "prompt": "Which composer won an Academy Award for the score of Joker (2019)?",
+      "answer": "Hildur Guðnadóttir",
+      "aliases": [
+        "Hildur",
+        "Guðnadóttir",
+        "Hildur Gudnadottir"
+      ],
+      "distractors": [
+        "Mica Levi",
+        "Rachel Portman",
+        "Anne Dudley"
+      ],
+      "fillIn": false,
+      "explanation": "The Icelandic musician was hired for the film in August 2018.",
+      "tags": [
+        "production",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-044",
+      "difficulty": "expert",
+      "prompt": "Which co-worker gives Arthur a gun in Joker (2019)?",
+      "answer": "Randall",
+      "aliases": [],
+      "distractors": [
+        "Gary",
+        "Javier",
+        "Hoyt"
+      ],
+      "fillIn": true,
+      "explanation": "Glenn Fleshler plays him, and Arthur later takes a terrible revenge.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Gotham district attorney is killed by a collar bomb in The Batman (2022)?",
+      "answer": "Gil Colson",
+      "aliases": [
+        "Colson"
+      ],
+      "distractors": [
+        "Harvey Dent",
+        "Don Mitchell Jr.",
+        "Pete Savage"
+      ],
+      "fillIn": true,
+      "explanation": "He refuses to answer the last of three riddles. Peter Sarsgaard plays him.",
+      "tags": [
+        "story",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-046",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Selina Kyle's missing roommate in The Batman (2022)?",
+      "answer": "Annika",
+      "aliases": [
+        "Annika Kosolov",
+        "Anika"
+      ],
+      "distractors": [
+        "Dory",
+        "Bella",
+        "Holly"
+      ],
+      "fillIn": true,
+      "explanation": "Photos of her with the murdered mayor turn up on a thumb drive.",
+      "tags": [
+        "allies",
+        "batman-films"
+      ]
+    },
+    {
+      "id": "dc-x-047",
+      "difficulty": "expert",
+      "prompt": "Which fictional band is Clark Kent a fan of in Superman (2025)?",
+      "answer": "The Mighty Crabjoys",
+      "aliases": [
+        "Mighty Crabjoys",
+        "Crabjoys"
+      ],
+      "distractors": [
+        "Wyld Stallyns",
+        "Spinal Tap",
+        "Crucial Taunt"
+      ],
+      "fillIn": true,
+      "explanation": "James Gunn co-wrote a theme song for the band, which plays over the end credits.",
+      "tags": [
+        "heroes",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the real name of the Engineer in Superman (2025)?",
+      "answer": "Angela Spica",
+      "aliases": [
+        "Spica",
+        "Angie Spica",
+        "Angela"
+      ],
+      "distractors": [
+        "Kendra Saunders",
+        "Sapphire Stagg",
+        "Cat Grant"
+      ],
+      "fillIn": true,
+      "explanation": "Tiny machines inside her body give her her powers.",
+      "tags": [
+        "villains",
+        "superman-films"
+      ]
+    },
+    {
+      "id": "dc-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the name of the fascist party that rules Britain in V for Vendetta?",
+      "answer": "Norsefire",
+      "aliases": [],
+      "distractors": [
+        "Ingsoc",
+        "Larkhill",
+        "Fingermen"
+      ],
+      "fillIn": true,
+      "explanation": "High Chancellor Adam Sutler, played by John Hurt, is its leader.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "dc-x-050",
+      "difficulty": "expert",
+      "prompt": "What is the heroine's real name in Catwoman (2004), starring Halle Berry?",
+      "answer": "Patience Phillips",
+      "aliases": [
+        "Patience",
+        "Patience Philips"
+      ],
+      "distractors": [
+        "Selina Kyle",
+        "Laurel Hedare",
+        "Ophelia Powers"
+      ],
+      "fillIn": true,
+      "explanation": "She is an artist at a cosmetics company who is revived by an Egyptian Mau cat.",
+      "tags": [
+        "heroes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3804 @@
+{
+  "id": "entertainment",
+  "name": "Entertainment",
+  "category": "movies",
+  "description": "Film, television, music, stage and radio, from the silent era to the 2010s.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ent-e-001",
+      "difficulty": "easy",
+      "prompt": "Which kind of animal terrorizes the beaches of Amity Island in the 1975 film Jaws?",
+      "answer": "A shark",
+      "aliases": [
+        "Great white shark",
+        "Great white",
+        "Sharks"
+      ],
+      "distractors": [
+        "A giant squid",
+        "A crocodile",
+        "A killer whale"
+      ],
+      "fillIn": true,
+      "explanation": "Steven Spielberg directed the film, which is based on a novel by Peter Benchley.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-002",
+      "difficulty": "easy",
+      "prompt": "In The Wizard of Oz (1939), what color is the brick road that leads Dorothy to the Emerald City?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "fillIn": true,
+      "explanation": "Glinda tells Dorothy to follow it from Munchkinland to find the Wizard.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-003",
+      "difficulty": "easy",
+      "prompt": "Which giant ape climbs the Empire State Building in a 1933 film?",
+      "answer": "King Kong",
+      "aliases": [
+        "Kong"
+      ],
+      "distractors": [
+        "Mighty Joe Young",
+        "Gorgo",
+        "Rodan"
+      ],
+      "fillIn": true,
+      "explanation": "Fay Wray plays Ann Darrow, the actress he carries up the tower.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-004",
+      "difficulty": "easy",
+      "prompt": "In Casablanca (1942), what is the name of the piano player at Rick's Café?",
+      "answer": "Sam",
+      "aliases": [],
+      "distractors": [
+        "Ugarte",
+        "Carl",
+        "Sacha"
+      ],
+      "fillIn": true,
+      "explanation": "Dooley Wilson plays him and sings \"As Time Goes By\" in the film.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-005",
+      "difficulty": "easy",
+      "prompt": "Which fictional British secret agent has the code number 007?",
+      "answer": "James Bond",
+      "aliases": [
+        "Bond"
+      ],
+      "distractors": [
+        "Harry Palmer",
+        "George Smiley",
+        "Austin Powers"
+      ],
+      "fillIn": true,
+      "explanation": "Ian Fleming created him in the 1953 novel Casino Royale.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-006",
+      "difficulty": "easy",
+      "prompt": "Who directed the films Vertigo (1958), Psycho (1960) and The Birds (1963)?",
+      "answer": "Alfred Hitchcock",
+      "aliases": [
+        "Hitchcock"
+      ],
+      "distractors": [
+        "Billy Wilder",
+        "Stanley Kubrick",
+        "John Huston"
+      ],
+      "fillIn": true,
+      "explanation": "He made brief cameo appearances in many of his own films.",
+      "tags": [
+        "classic-film",
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-007",
+      "difficulty": "easy",
+      "prompt": "Who is revealed to be Luke Skywalker's father in The Empire Strikes Back (1980)?",
+      "answer": "Darth Vader",
+      "aliases": [
+        "Vader",
+        "Anakin Skywalker",
+        "Anakin"
+      ],
+      "distractors": [
+        "Obi-Wan Kenobi",
+        "Emperor Palpatine",
+        "Boba Fett"
+      ],
+      "fillIn": true,
+      "explanation": "David Prowse wore the costume, while James Earl Jones provided the voice.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-008",
+      "difficulty": "easy",
+      "prompt": "Which insects, preserved in amber, supply the dinosaur DNA in the 1993 film Jurassic Park?",
+      "answer": "Mosquitoes",
+      "aliases": [
+        "Mosquito",
+        "Mosquitos"
+      ],
+      "distractors": [
+        "Dragonflies",
+        "Beetles",
+        "Termites"
+      ],
+      "fillIn": true,
+      "explanation": "The film's scientists fill the gaps in the dinosaurs' DNA with frog DNA.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-009",
+      "difficulty": "easy",
+      "prompt": "Which actor plays the penniless artist Jack Dawson in Titanic (1997)?",
+      "answer": "Leonardo DiCaprio",
+      "aliases": [
+        "DiCaprio",
+        "Leo DiCaprio"
+      ],
+      "distractors": [
+        "Matt Damon",
+        "Brad Pitt",
+        "Johnny Depp"
+      ],
+      "fillIn": true,
+      "explanation": "Kate Winslet plays Rose, the first-class passenger who falls in love with Jack.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-010",
+      "difficulty": "easy",
+      "prompt": "In which American city does the boxer Rocky Balboa live and train in the 1976 film Rocky?",
+      "answer": "Philadelphia",
+      "aliases": [
+        "Philly"
+      ],
+      "distractors": [
+        "New York City",
+        "Chicago",
+        "Baltimore"
+      ],
+      "fillIn": true,
+      "explanation": "Sylvester Stallone wrote the screenplay as well as playing the title role.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-011",
+      "difficulty": "easy",
+      "prompt": "Which make of car does Doc Brown turn into a time machine in Back to the Future (1985)?",
+      "answer": "DeLorean",
+      "aliases": [
+        "DMC DeLorean",
+        "DMC"
+      ],
+      "distractors": [
+        "Ferrari",
+        "Pontiac",
+        "Porsche"
+      ],
+      "fillIn": true,
+      "explanation": "The car has to reach 88 miles per hour to travel through time.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-012",
+      "difficulty": "easy",
+      "prompt": "Which actor plays the title role in Forrest Gump (1994)?",
+      "answer": "Tom Hanks",
+      "aliases": [
+        "Hanks"
+      ],
+      "distractors": [
+        "Kevin Costner",
+        "Robin Williams",
+        "Bill Murray"
+      ],
+      "fillIn": true,
+      "explanation": "He won the Academy Award for Best Actor for the role.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-013",
+      "difficulty": "easy",
+      "prompt": "Which magical nanny arrives at the Banks family home by umbrella in a 1964 musical film?",
+      "answer": "Mary Poppins",
+      "aliases": [
+        "Poppins"
+      ],
+      "distractors": [
+        "Nanny McPhee",
+        "Eglantine Price",
+        "Maria von Trapp"
+      ],
+      "fillIn": true,
+      "explanation": "Julie Andrews won the Academy Award for Best Actress in the role.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the surname of the singing Austrian family in The Sound of Music?",
+      "answer": "Von Trapp",
+      "aliases": [
+        "Trapp"
+      ],
+      "distractors": [
+        "Strauss",
+        "Von Karajan",
+        "Haydn"
+      ],
+      "fillIn": true,
+      "explanation": "Rodgers and Hammerstein wrote the songs for the 1959 stage musical.",
+      "tags": [
+        "stage",
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-015",
+      "difficulty": "easy",
+      "prompt": "Which silent-film star played the Little Tramp, with his bowler hat, cane and toothbrush mustache?",
+      "answer": "Charlie Chaplin",
+      "aliases": [
+        "Chaplin",
+        "Charles Chaplin"
+      ],
+      "distractors": [
+        "Buster Keaton",
+        "Harold Lloyd",
+        "Stan Laurel"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote, directed and starred in City Lights (1931).",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-016",
+      "difficulty": "easy",
+      "prompt": "Who dances through puddles with an umbrella in the title number of Singin' in the Rain (1952)?",
+      "answer": "Gene Kelly",
+      "aliases": [
+        "Kelly"
+      ],
+      "distractors": [
+        "Fred Astaire",
+        "Donald O'Connor",
+        "Bing Crosby"
+      ],
+      "fillIn": true,
+      "explanation": "He directed the film together with Stanley Donen.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-017",
+      "difficulty": "easy",
+      "prompt": "Who is the heroine of Gone with the Wind (1939), the daughter of the owner of the plantation Tara?",
+      "answer": "Scarlett O'Hara",
+      "aliases": [
+        "Scarlett"
+      ],
+      "distractors": [
+        "Melanie Hamilton",
+        "Belle Watling",
+        "India Wilkes"
+      ],
+      "fillIn": true,
+      "explanation": "Vivien Leigh won the Academy Award for Best Actress for playing her.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-018",
+      "difficulty": "easy",
+      "prompt": "What is the name of the coffeehouse where the main characters meet in the sitcom Friends?",
+      "answer": "Central Perk",
+      "aliases": [],
+      "distractors": [
+        "Café Nervosa",
+        "Monk's Café",
+        "MacLaren's"
+      ],
+      "fillIn": false,
+      "explanation": "Rachel works there as a waitress in the early seasons.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-019",
+      "difficulty": "easy",
+      "prompt": "In which town do The Simpsons live?",
+      "answer": "Springfield",
+      "aliases": [],
+      "distractors": [
+        "Quahog",
+        "South Park",
+        "Arlen"
+      ],
+      "fillIn": true,
+      "explanation": "The family's address is 742 Evergreen Terrace.",
+      "tags": [
+        "television",
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-e-020",
+      "difficulty": "easy",
+      "prompt": "Which grumpy Sesame Street character lives in a trash can?",
+      "answer": "Oscar the Grouch",
+      "aliases": [
+        "Oscar",
+        "The Grouch"
+      ],
+      "distractors": [
+        "Cookie Monster",
+        "Count von Count",
+        "Bert"
+      ],
+      "fillIn": true,
+      "explanation": "He was orange in the show's first season, then turned green.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-021",
+      "difficulty": "easy",
+      "prompt": "In Star Trek, which planet does Mr. Spock come from?",
+      "answer": "Vulcan",
+      "aliases": [
+        "Planet Vulcan"
+      ],
+      "distractors": [
+        "Romulus",
+        "Andoria",
+        "Bajor"
+      ],
+      "fillIn": true,
+      "explanation": "His mother, Amanda, is a human from Earth.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-022",
+      "difficulty": "easy",
+      "prompt": "What is the Doctor's time machine called in the BBC series Doctor Who?",
+      "answer": "TARDIS",
+      "aliases": [],
+      "distractors": [
+        "Moya",
+        "Liberator",
+        "Serenity"
+      ],
+      "fillIn": true,
+      "explanation": "On the outside it looks like a British police box.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-023",
+      "difficulty": "easy",
+      "prompt": "Which comedian starred as the scheming housewife in the 1950s sitcom I Love Lucy?",
+      "answer": "Lucille Ball",
+      "aliases": [],
+      "distractors": [
+        "Carol Burnett",
+        "Vivian Vance",
+        "Gracie Allen"
+      ],
+      "fillIn": true,
+      "explanation": "Her real-life husband, Desi Arnaz, played her husband Ricky Ricardo.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-024",
+      "difficulty": "easy",
+      "prompt": "During which war is the TV comedy-drama M*A*S*H set?",
+      "answer": "The Korean War",
+      "aliases": [
+        "Korea",
+        "Korean"
+      ],
+      "distractors": [
+        "The Vietnam War",
+        "World War II",
+        "World War I"
+      ],
+      "fillIn": true,
+      "explanation": "It follows the staff of the 4077th Mobile Army Surgical Hospital.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-025",
+      "difficulty": "easy",
+      "prompt": "What is the name of the prehistoric town where The Flintstones live?",
+      "answer": "Bedrock",
+      "aliases": [],
+      "distractors": [
+        "Orbit City",
+        "Frostbite Falls",
+        "Jellystone"
+      ],
+      "fillIn": true,
+      "explanation": "Fred Flintstone works there at a quarry run by Mr. Slate.",
+      "tags": [
+        "television",
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-e-026",
+      "difficulty": "easy",
+      "prompt": "Which member of Monty Python played the hotel owner Basil Fawlty in Fawlty Towers?",
+      "answer": "John Cleese",
+      "aliases": [
+        "Cleese"
+      ],
+      "distractors": [
+        "Michael Palin",
+        "Eric Idle",
+        "Terry Jones"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote the sitcom with Connie Booth, who played the waitress Polly.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-027",
+      "difficulty": "easy",
+      "prompt": "Which leather-jacketed, motorcycle-riding character does Henry Winkler play in the sitcom Happy Days?",
+      "answer": "The Fonz",
+      "aliases": [
+        "Fonzie",
+        "Arthur Fonzarelli",
+        "Fonzarelli"
+      ],
+      "distractors": [
+        "Potsie Weber",
+        "Ralph Malph",
+        "Danny Zuko"
+      ],
+      "fillIn": true,
+      "explanation": "His full name is Arthur Fonzarelli.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-028",
+      "difficulty": "easy",
+      "prompt": "In Game of Thrones, which noble family has the motto \"Winter Is Coming\"?",
+      "answer": "Stark",
+      "aliases": [
+        "House Stark",
+        "The Starks"
+      ],
+      "distractors": [
+        "Lannister",
+        "Targaryen",
+        "Baratheon"
+      ],
+      "fillIn": true,
+      "explanation": "The family's ancestral castle is Winterfell, in the North.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-e-029",
+      "difficulty": "easy",
+      "prompt": "Who wrote the musical Hamilton and played the title role in its original Broadway cast?",
+      "answer": "Lin-Manuel Miranda",
+      "aliases": [
+        "Miranda"
+      ],
+      "distractors": [
+        "Leslie Odom Jr.",
+        "Stephen Sondheim",
+        "Jonathan Larson"
+      ],
+      "fillIn": true,
+      "explanation": "He was inspired by Ron Chernow's biography of Alexander Hamilton.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-e-030",
+      "difficulty": "easy",
+      "prompt": "Which Shakespeare play is retold in the musical West Side Story?",
+      "answer": "Romeo and Juliet",
+      "aliases": [],
+      "distractors": [
+        "Othello",
+        "Much Ado About Nothing",
+        "The Tempest"
+      ],
+      "fillIn": true,
+      "explanation": "Its rival families become two New York street gangs, the Jets and the Sharks.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-e-031",
+      "difficulty": "easy",
+      "prompt": "Who composed the music for Evita, Cats and The Phantom of the Opera?",
+      "answer": "Andrew Lloyd Webber",
+      "aliases": [
+        "Lloyd Webber"
+      ],
+      "distractors": [
+        "Claude-Michel Schönberg",
+        "Richard Rodgers",
+        "Stephen Schwartz"
+      ],
+      "fillIn": true,
+      "explanation": "Tim Rice wrote the lyrics for Evita.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-e-032",
+      "difficulty": "easy",
+      "prompt": "What is the name of the orphan heroine's dog in the musical Annie?",
+      "answer": "Sandy",
+      "aliases": [],
+      "distractors": [
+        "Toto",
+        "Nana",
+        "Lassie"
+      ],
+      "fillIn": true,
+      "explanation": "The show is based on the comic strip Little Orphan Annie.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-e-033",
+      "difficulty": "easy",
+      "prompt": "Which comedy duo made the baseball routine \"Who's on First?\" famous on radio and film?",
+      "answer": "Abbott and Costello",
+      "aliases": [
+        "Abbott & Costello",
+        "Bud Abbott and Lou Costello",
+        "Abbott Costello"
+      ],
+      "distractors": [
+        "Laurel and Hardy",
+        "Burns and Allen",
+        "Martin and Lewis"
+      ],
+      "fillIn": true,
+      "explanation": "The routine turns on ballplayers with names such as Who, What and I Don't Know.",
+      "tags": [
+        "radio",
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-e-034",
+      "difficulty": "easy",
+      "prompt": "Which masked hero of 1930s American radio had a horse named Silver and a partner named Tonto?",
+      "answer": "The Lone Ranger",
+      "aliases": [],
+      "distractors": [
+        "The Cisco Kid",
+        "Zorro",
+        "The Green Hornet"
+      ],
+      "fillIn": true,
+      "explanation": "The show began on station WXYZ in 1933.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-e-035",
+      "difficulty": "easy",
+      "prompt": "Which group released the album Sgt. Pepper's Lonely Hearts Club Band in 1967?",
+      "answer": "The Beatles",
+      "aliases": [],
+      "distractors": [
+        "The Rolling Stones",
+        "The Kinks",
+        "The Who"
+      ],
+      "fillIn": true,
+      "explanation": "George Martin produced the album.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-e-036",
+      "difficulty": "easy",
+      "prompt": "Which British band released \"Bohemian Rhapsody\" in 1975?",
+      "answer": "Queen",
+      "aliases": [],
+      "distractors": [
+        "Genesis",
+        "Slade",
+        "Roxy Music"
+      ],
+      "fillIn": true,
+      "explanation": "Freddie Mercury wrote the song for the album A Night at the Opera.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-e-037",
+      "difficulty": "easy",
+      "prompt": "Who released the album Thriller in 1982?",
+      "answer": "Michael Jackson",
+      "aliases": [],
+      "distractors": [
+        "Prince",
+        "Lionel Richie",
+        "Stevie Wonder"
+      ],
+      "fillIn": true,
+      "explanation": "\"Beat It\" and \"Billie Jean\" are both on the album.",
+      "tags": [
+        "pop-music",
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-e-038",
+      "difficulty": "easy",
+      "prompt": "Which singer had 1950s hits with \"Heartbreak Hotel\", \"Hound Dog\" and \"Jailhouse Rock\"?",
+      "answer": "Elvis Presley",
+      "aliases": [
+        "Elvis",
+        "Presley"
+      ],
+      "distractors": [
+        "Jerry Lee Lewis",
+        "Buddy Holly",
+        "Little Richard"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Tupelo, Mississippi, in 1935.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-e-039",
+      "difficulty": "easy",
+      "prompt": "Which Swedish group won the 1974 Eurovision Song Contest with \"Waterloo\"?",
+      "answer": "ABBA",
+      "aliases": [],
+      "distractors": [
+        "Roxette",
+        "Ace of Base",
+        "Europe"
+      ],
+      "fillIn": true,
+      "explanation": "The contest that year was held in Brighton, England.",
+      "tags": [
+        "pop-music",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-e-040",
+      "difficulty": "easy",
+      "prompt": "Which Jamaican reggae star recorded \"No Woman, No Cry\" with his band the Wailers?",
+      "answer": "Bob Marley",
+      "aliases": [
+        "Marley"
+      ],
+      "distractors": [
+        "Jimmy Cliff",
+        "Desmond Dekker",
+        "Toots Hibbert"
+      ],
+      "fillIn": true,
+      "explanation": "The song first appeared on the 1974 album Natty Dread.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-e-041",
+      "difficulty": "easy",
+      "prompt": "Who sang \"I Will Always Love You\" on the soundtrack of The Bodyguard (1992)?",
+      "answer": "Whitney Houston",
+      "aliases": [],
+      "distractors": [
+        "Mariah Carey",
+        "Celine Dion",
+        "Diana Ross"
+      ],
+      "fillIn": true,
+      "explanation": "She also starred in the film, as the singer Rachel Marron.",
+      "tags": [
+        "pop-music",
+        "film"
+      ]
+    },
+    {
+      "id": "ent-e-042",
+      "difficulty": "easy",
+      "prompt": "Which country singer wrote and recorded the 1973 song \"Jolene\"?",
+      "answer": "Dolly Parton",
+      "aliases": [],
+      "distractors": [
+        "Tammy Wynette",
+        "Loretta Lynn",
+        "Patsy Cline"
+      ],
+      "fillIn": true,
+      "explanation": "In the song, a woman begs Jolene not to take her man.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-e-043",
+      "difficulty": "easy",
+      "prompt": "Which soul singer had a 1967 hit with \"Respect\"?",
+      "answer": "Aretha Franklin",
+      "aliases": [
+        "Aretha"
+      ],
+      "distractors": [
+        "Gladys Knight",
+        "Etta James",
+        "Dionne Warwick"
+      ],
+      "fillIn": true,
+      "explanation": "Otis Redding wrote the song and released his own version in 1965.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-e-044",
+      "difficulty": "easy",
+      "prompt": "Which rock star performed in the 1970s as his alter ego Ziggy Stardust?",
+      "answer": "David Bowie",
+      "aliases": [
+        "Bowie"
+      ],
+      "distractors": [
+        "Marc Bolan",
+        "Elton John",
+        "Iggy Pop"
+      ],
+      "fillIn": true,
+      "explanation": "He retired the character on stage in London in July 1973.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-e-045",
+      "difficulty": "easy",
+      "prompt": "Which instrument, besides singing, made Louis Armstrong famous?",
+      "answer": "Trumpet",
+      "aliases": [
+        "Cornet"
+      ],
+      "distractors": [
+        "Clarinet",
+        "Trombone",
+        "Saxophone"
+      ],
+      "fillIn": true,
+      "explanation": "He grew up in New Orleans and was nicknamed \"Satchmo\".",
+      "tags": [
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-e-046",
+      "difficulty": "easy",
+      "prompt": "Who released the 2014 pop album 1989, named after the year of her birth?",
+      "answer": "Taylor Swift",
+      "aliases": [],
+      "distractors": [
+        "Katy Perry",
+        "Ariana Grande",
+        "Miley Cyrus"
+      ],
+      "fillIn": true,
+      "explanation": "\"Shake It Off\" was the album's first single.",
+      "tags": [
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the name of Charlie Brown's pet beagle in the comic strip Peanuts?",
+      "answer": "Snoopy",
+      "aliases": [],
+      "distractors": [
+        "Odie",
+        "Marmaduke",
+        "Spike"
+      ],
+      "fillIn": true,
+      "explanation": "He imagines himself as a World War I flying ace.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-e-048",
+      "difficulty": "easy",
+      "prompt": "Which carrot-munching cartoon rabbit greets people with \"What's up, Doc?\"",
+      "answer": "Bugs Bunny",
+      "aliases": [
+        "Bugs"
+      ],
+      "distractors": [
+        "Roger Rabbit",
+        "Peter Rabbit",
+        "Crusader Rabbit"
+      ],
+      "fillIn": true,
+      "explanation": "Mel Blanc was his original voice.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-e-049",
+      "difficulty": "easy",
+      "prompt": "Which super-fast blue animal has starred in Sega's video games since 1991?",
+      "answer": "Sonic the Hedgehog",
+      "aliases": [
+        "Sonic"
+      ],
+      "distractors": [
+        "Crash Bandicoot",
+        "Spyro",
+        "Sly Cooper"
+      ],
+      "fillIn": true,
+      "explanation": "His main enemy is the scientist Dr. Robotnik, also called Eggman.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-e-050",
+      "difficulty": "easy",
+      "prompt": "Which giant monster first rose from the sea in a 1954 Japanese film?",
+      "answer": "Godzilla",
+      "aliases": [
+        "Gojira"
+      ],
+      "distractors": [
+        "Mothra",
+        "Gamera",
+        "Ghidorah"
+      ],
+      "fillIn": true,
+      "explanation": "Ishirō Honda directed the original film.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the dying word of the newspaper tycoon at the start of Citizen Kane (1941)?",
+      "answer": "Rosebud",
+      "aliases": [],
+      "distractors": [
+        "Xanadu",
+        "Susan",
+        "Inquirer"
+      ],
+      "fillIn": true,
+      "explanation": "It turns out to be the name of the sled he owned as a boy.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-m-002",
+      "difficulty": "medium",
+      "prompt": "In The Shawshank Redemption (1994), which film star is on the first poster Andy hangs in his cell?",
+      "answer": "Rita Hayworth",
+      "aliases": [
+        "Hayworth"
+      ],
+      "distractors": [
+        "Marilyn Monroe",
+        "Raquel Welch",
+        "Ava Gardner"
+      ],
+      "fillIn": true,
+      "explanation": "The film is based on a Stephen King novella with her name in its title.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-003",
+      "difficulty": "medium",
+      "prompt": "Who played the one-eyed marshal Rooster Cogburn in the 1969 film True Grit?",
+      "answer": "John Wayne",
+      "aliases": [],
+      "distractors": [
+        "Robert Duvall",
+        "Kirk Douglas",
+        "Robert Mitchum"
+      ],
+      "fillIn": false,
+      "explanation": "He won the Academy Award for Best Actor for the role.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-004",
+      "difficulty": "medium",
+      "prompt": "Which jealous rival composer narrates the story of Mozart in the film Amadeus (1984)?",
+      "answer": "Antonio Salieri",
+      "aliases": [
+        "Salieri"
+      ],
+      "distractors": [
+        "Joseph Haydn",
+        "Christoph Gluck",
+        "Muzio Clementi"
+      ],
+      "fillIn": true,
+      "explanation": "F. Murray Abraham won the Academy Award for Best Actor for the part.",
+      "tags": [
+        "film",
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-m-005",
+      "difficulty": "medium",
+      "prompt": "Which FBI trainee seeks Hannibal Lecter's help in The Silence of the Lambs (1991)?",
+      "answer": "Clarice Starling",
+      "aliases": [
+        "Clarice",
+        "Starling"
+      ],
+      "distractors": [
+        "Marge Gunderson",
+        "Ellen Ripley",
+        "Olivia Benson"
+      ],
+      "fillIn": true,
+      "explanation": "Jodie Foster won the Academy Award for Best Actress in the role.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the name of the spaceship in Ridley Scott's film Alien (1979)?",
+      "answer": "Nostromo",
+      "aliases": [
+        "USCSS Nostromo"
+      ],
+      "distractors": [
+        "Sulaco",
+        "Discovery One",
+        "Event Horizon"
+      ],
+      "fillIn": true,
+      "explanation": "It is a commercial towing ship that answers a mysterious signal on its way back to Earth.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the name of the isolated mountain hotel in Stanley Kubrick's The Shining (1980)?",
+      "answer": "The Overlook Hotel",
+      "aliases": [
+        "Overlook",
+        "Overlook Hotel",
+        "The Overlook"
+      ],
+      "distractors": [
+        "The Bates Motel",
+        "The Great Northern Hotel",
+        "The Grand Budapest Hotel"
+      ],
+      "fillIn": true,
+      "explanation": "Jack Nicholson plays Jack Torrance, who takes a job as its winter caretaker.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-008",
+      "difficulty": "medium",
+      "prompt": "In Pulp Fiction (1994), at which 1950s-themed restaurant do Vincent and Mia enter a twist contest?",
+      "answer": "Jack Rabbit Slim's",
+      "aliases": [
+        "Jackrabbit Slim's"
+      ],
+      "distractors": [
+        "Big Kahuna Burger",
+        "Hawthorne Grill",
+        "Double R Diner"
+      ],
+      "fillIn": true,
+      "explanation": "John Travolta and Uma Thurman play the dancing pair.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-009",
+      "difficulty": "medium",
+      "prompt": "Which Japanese animation studio, co-founded by Hayao Miyazaki, made My Neighbor Totoro (1988)?",
+      "answer": "Studio Ghibli",
+      "aliases": [
+        "Ghibli"
+      ],
+      "distractors": [
+        "Toei Animation",
+        "Madhouse",
+        "Gainax"
+      ],
+      "fillIn": true,
+      "explanation": "The studio's logo shows Totoro, the forest spirit from that film.",
+      "tags": [
+        "film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-m-010",
+      "difficulty": "medium",
+      "prompt": "Which Japanese director made Seven Samurai (1954) and Yojimbo (1961)?",
+      "answer": "Akira Kurosawa",
+      "aliases": [
+        "Kurosawa"
+      ],
+      "distractors": [
+        "Yasujirō Ozu",
+        "Kenji Mizoguchi",
+        "Masaki Kobayashi"
+      ],
+      "fillIn": true,
+      "explanation": "Seven Samurai was remade as the Western The Magnificent Seven.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-m-011",
+      "difficulty": "medium",
+      "prompt": "In which 2019 South Korean film does the poor Kim family talk its way into jobs with the rich Park family?",
+      "answer": "Parasite",
+      "aliases": [
+        "Gisaengchung"
+      ],
+      "distractors": [
+        "Burning",
+        "The Handmaiden",
+        "Okja"
+      ],
+      "fillIn": true,
+      "explanation": "Bong Joon-ho directed it, and it won the Palme d'Or at Cannes in 2019.",
+      "tags": [
+        "film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-m-012",
+      "difficulty": "medium",
+      "prompt": "In which Roman fountain does Anita Ekberg wade in La Dolce Vita (1960)?",
+      "answer": "Trevi Fountain",
+      "aliases": [
+        "Trevi",
+        "Fontana di Trevi"
+      ],
+      "distractors": [
+        "Triton Fountain",
+        "Fountain of the Four Rivers",
+        "Fountain of the Naiads"
+      ],
+      "fillIn": true,
+      "explanation": "Federico Fellini directed the film, with Marcello Mastroianni in the lead.",
+      "tags": [
+        "film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-m-013",
+      "difficulty": "medium",
+      "prompt": "Which duo's songs, including \"Mrs. Robinson\", feature in the film The Graduate (1967)?",
+      "answer": "Simon & Garfunkel",
+      "aliases": [
+        "Simon and Garfunkel"
+      ],
+      "distractors": [
+        "Sonny & Cher",
+        "The Everly Brothers",
+        "The Righteous Brothers"
+      ],
+      "fillIn": true,
+      "explanation": "Dustin Hoffman plays Benjamin Braddock, the graduate of the title.",
+      "tags": [
+        "pop-music",
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-014",
+      "difficulty": "medium",
+      "prompt": "In La La Land (2016), what does Ryan Gosling's character Sebastian dream of opening?",
+      "answer": "A jazz club",
+      "aliases": [
+        "Jazz bar",
+        "His own jazz club",
+        "Jazz nightclub"
+      ],
+      "distractors": [
+        "A record store",
+        "A piano school",
+        "A recording studio"
+      ],
+      "fillIn": true,
+      "explanation": "Emma Stone plays Mia, an aspiring actress he meets in Los Angeles.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-015",
+      "difficulty": "medium",
+      "prompt": "Who wrote and directed the 2017 horror film Get Out?",
+      "answer": "Jordan Peele",
+      "aliases": [
+        "Peele"
+      ],
+      "distractors": [
+        "Barry Jenkins",
+        "Ryan Coogler",
+        "Spike Lee"
+      ],
+      "fillIn": true,
+      "explanation": "He won the Academy Award for Best Original Screenplay for it.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-m-016",
+      "difficulty": "medium",
+      "prompt": "Whose murder brings FBI agent Dale Cooper to town in the 1990 series Twin Peaks?",
+      "answer": "Laura Palmer",
+      "aliases": [
+        "Laura"
+      ],
+      "distractors": [
+        "Audrey Horne",
+        "Donna Hayward",
+        "Shelly Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "David Lynch and Mark Frost created the series.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-017",
+      "difficulty": "medium",
+      "prompt": "What is the first name of Jerry's neighbor Kramer in the sitcom Seinfeld?",
+      "answer": "Cosmo",
+      "aliases": [],
+      "distractors": [
+        "Morty",
+        "Izzy",
+        "Newman"
+      ],
+      "fillIn": true,
+      "explanation": "Michael Richards played him in all nine seasons.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-018",
+      "difficulty": "medium",
+      "prompt": "In which city is the bar in the sitcom Cheers?",
+      "answer": "Boston",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "New York City",
+        "Philadelphia"
+      ],
+      "fillIn": true,
+      "explanation": "Ted Danson plays the bar's owner, former baseball pitcher Sam Malone.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-019",
+      "difficulty": "medium",
+      "prompt": "Who created, hosted and narrated the original 1959 series of The Twilight Zone?",
+      "answer": "Rod Serling",
+      "aliases": [
+        "Serling"
+      ],
+      "distractors": [
+        "Gene Roddenberry",
+        "Ray Bradbury",
+        "Richard Matheson"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote more than half of its episodes.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-020",
+      "difficulty": "medium",
+      "prompt": "In which American city is the crime drama The Wire set?",
+      "answer": "Baltimore",
+      "aliases": [],
+      "distractors": [
+        "Washington, D.C.",
+        "Newark",
+        "Cleveland"
+      ],
+      "fillIn": true,
+      "explanation": "David Simon, who created it, was once a police reporter there.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-021",
+      "difficulty": "medium",
+      "prompt": "What is the surname of the aristocratic family in Downton Abbey?",
+      "answer": "Crawley",
+      "aliases": [],
+      "distractors": [
+        "Bellamy",
+        "Carson",
+        "Levinson"
+      ],
+      "fillIn": false,
+      "explanation": "Its head at the start of the series is Robert, Earl of Grantham.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-022",
+      "difficulty": "medium",
+      "prompt": "Which character was shot in a famous 1980 cliffhanger in the TV series Dallas?",
+      "answer": "J.R. Ewing",
+      "aliases": [
+        "JR",
+        "J.R.",
+        "JR Ewing"
+      ],
+      "distractors": [
+        "Bobby Ewing",
+        "Cliff Barnes",
+        "Jock Ewing"
+      ],
+      "fillIn": true,
+      "explanation": "The shooter was revealed that November to be his sister-in-law, Kristin Shepard.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-023",
+      "difficulty": "medium",
+      "prompt": "Which two old men heckle The Muppet Show from a theater box?",
+      "answer": "Statler and Waldorf",
+      "aliases": [
+        "Waldorf and Statler",
+        "Statler & Waldorf"
+      ],
+      "distractors": [
+        "Bert and Ernie",
+        "Bunsen and Beaker",
+        "Rowlf and Fozzie"
+      ],
+      "fillIn": true,
+      "explanation": "Both characters are named after New York hotels.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-024",
+      "difficulty": "medium",
+      "prompt": "Which skeptical doctor is Fox Mulder's FBI partner when The X-Files begins?",
+      "answer": "Dana Scully",
+      "aliases": [
+        "Scully"
+      ],
+      "distractors": [
+        "Monica Reyes",
+        "Diana Fowley",
+        "Marita Covarrubias"
+      ],
+      "fillIn": true,
+      "explanation": "Gillian Anderson played her, opposite David Duchovny.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-025",
+      "difficulty": "medium",
+      "prompt": "In the 1960s puppet series Thunderbirds, what is the surname of the five brothers of International Rescue?",
+      "answer": "Tracy",
+      "aliases": [
+        "Tracey"
+      ],
+      "distractors": [
+        "Creighton-Ward",
+        "Hackenbacker",
+        "Parker"
+      ],
+      "fillIn": true,
+      "explanation": "Their father, Jeff, is a former astronaut.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the name of the psychiatrist Tony visits in The Sopranos?",
+      "answer": "Dr. Melfi",
+      "aliases": [
+        "Jennifer Melfi",
+        "Melfi",
+        "Doctor Melfi",
+        "Dr. Jennifer Melfi"
+      ],
+      "distractors": [
+        "Dr. Kupferberg",
+        "Dr. Cusamano",
+        "Dr. Krakower"
+      ],
+      "fillIn": true,
+      "explanation": "Lorraine Bracco played the part.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-m-027",
+      "difficulty": "medium",
+      "prompt": "Which Douglas Adams comedy about Arthur Dent began as a BBC radio series in 1978?",
+      "answer": "The Hitchhiker's Guide to the Galaxy",
+      "aliases": [
+        "Hitchhiker's Guide"
+      ],
+      "distractors": [
+        "Dirk Gently's Holistic Detective Agency",
+        "Red Dwarf",
+        "Starship Titanic"
+      ],
+      "fillIn": false,
+      "explanation": "The story starts with Earth being destroyed to make way for a hyperspace bypass.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-m-028",
+      "difficulty": "medium",
+      "prompt": "Which BBC radio soap opera is set in the farming village of Ambridge?",
+      "answer": "The Archers",
+      "aliases": [
+        "Archers"
+      ],
+      "distractors": [
+        "Mrs Dale's Diary",
+        "Waggoners' Walk",
+        "Westway"
+      ],
+      "fillIn": true,
+      "explanation": "Its national run on the BBC began on January 1, 1951.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-m-029",
+      "difficulty": "medium",
+      "prompt": "Which 1973 Pink Floyd album has a prism splitting light on its cover?",
+      "answer": "The Dark Side of the Moon",
+      "aliases": [
+        "Dark Side"
+      ],
+      "distractors": [
+        "Wish You Were Here",
+        "Animals",
+        "The Wall"
+      ],
+      "fillIn": false,
+      "explanation": "The songs \"Time\" and \"Money\" are both on the album.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-030",
+      "difficulty": "medium",
+      "prompt": "Which 1977 Fleetwood Mac album includes \"Go Your Own Way\" and \"Dreams\"?",
+      "answer": "Rumours",
+      "aliases": [
+        "Rumors"
+      ],
+      "distractors": [
+        "Tusk",
+        "Mirage",
+        "Tango in the Night"
+      ],
+      "fillIn": true,
+      "explanation": "Its songs were written while several couples connected to the band were breaking up.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-031",
+      "difficulty": "medium",
+      "prompt": "Which Canadian singer-songwriter released the 1971 album Blue?",
+      "answer": "Joni Mitchell",
+      "aliases": [],
+      "distractors": [
+        "Buffy Sainte-Marie",
+        "Anne Murray",
+        "Kate McGarrigle"
+      ],
+      "fillIn": true,
+      "explanation": "\"A Case of You\" and \"River\" are both on the album.",
+      "tags": [
+        "country-and-folk",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-m-032",
+      "difficulty": "medium",
+      "prompt": "Which band recorded \"Stairway to Heaven\" for its untitled fourth album in 1971?",
+      "answer": "Led Zeppelin",
+      "aliases": [
+        "Zeppelin"
+      ],
+      "distractors": [
+        "Deep Purple",
+        "Black Sabbath",
+        "Uriah Heep"
+      ],
+      "fillIn": true,
+      "explanation": "Jimmy Page and Robert Plant wrote the song.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-033",
+      "difficulty": "medium",
+      "prompt": "What is the baby swimming toward on the cover of Nirvana's 1991 album Nevermind?",
+      "answer": "A dollar bill",
+      "aliases": [
+        "Dollar",
+        "Money",
+        "Banknote",
+        "One dollar bill"
+      ],
+      "distractors": [
+        "A guitar",
+        "A fish",
+        "A rubber duck"
+      ],
+      "fillIn": true,
+      "explanation": "The album's first single was \"Smells Like Teen Spirit\".",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-034",
+      "difficulty": "medium",
+      "prompt": "Which British punk band released the album London Calling in 1979?",
+      "answer": "The Clash",
+      "aliases": [],
+      "distractors": [
+        "Sex Pistols",
+        "The Jam",
+        "The Damned"
+      ],
+      "fillIn": true,
+      "explanation": "The cover photo shows bassist Paul Simonon smashing his instrument on stage.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-035",
+      "difficulty": "medium",
+      "prompt": "Which singer was booed at the 1965 Newport Folk Festival after playing with an electric band?",
+      "answer": "Bob Dylan",
+      "aliases": [
+        "Dylan"
+      ],
+      "distractors": [
+        "Pete Seeger",
+        "Phil Ochs",
+        "Joan Baez"
+      ],
+      "fillIn": false,
+      "explanation": "\"Maggie's Farm\" was the first song of the electric set.",
+      "tags": [
+        "country-and-folk",
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-036",
+      "difficulty": "medium",
+      "prompt": "At which California prison did Johnny Cash record his famous live album of January 1968?",
+      "answer": "Folsom",
+      "aliases": [
+        "Folsom State Prison",
+        "Folsom Prison"
+      ],
+      "distractors": [
+        "San Quentin",
+        "Alcatraz",
+        "Soledad"
+      ],
+      "fillIn": true,
+      "explanation": "He had released a song about the prison in the 1950s.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-m-037",
+      "difficulty": "medium",
+      "prompt": "Which Motown singer released the socially conscious album What's Going On in 1971?",
+      "answer": "Marvin Gaye",
+      "aliases": [],
+      "distractors": [
+        "Stevie Wonder",
+        "Smokey Robinson",
+        "Edwin Starr"
+      ],
+      "fillIn": true,
+      "explanation": "\"Mercy Mercy Me\" and \"Inner City Blues\" are on the same album.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-m-038",
+      "difficulty": "medium",
+      "prompt": "In which American city did Berry Gordy found the company that became Motown?",
+      "answer": "Detroit",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "Memphis",
+        "Philadelphia"
+      ],
+      "fillIn": true,
+      "explanation": "The label's house on West Grand Boulevard was called Hitsville U.S.A.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-m-039",
+      "difficulty": "medium",
+      "prompt": "Which rap group recorded \"Walk This Way\" with members of Aerosmith in 1986?",
+      "answer": "Run-DMC",
+      "aliases": [
+        "Run DMC",
+        "RunDMC"
+      ],
+      "distractors": [
+        "Beastie Boys",
+        "Public Enemy",
+        "Whodini"
+      ],
+      "fillIn": true,
+      "explanation": "In the video, Steven Tyler smashes a hole in the wall between the two groups.",
+      "tags": [
+        "soul-and-hip-hop",
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-m-040",
+      "difficulty": "medium",
+      "prompt": "Which rapper won the 2018 Pulitzer Prize for Music for the album DAMN.?",
+      "answer": "Kendrick Lamar",
+      "aliases": [
+        "Kendrick"
+      ],
+      "distractors": [
+        "J. Cole",
+        "Jay-Z",
+        "Kanye West"
+      ],
+      "fillIn": true,
+      "explanation": "Earlier winners of the prize had come from classical music and jazz.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-m-041",
+      "difficulty": "medium",
+      "prompt": "Which French singer, nicknamed \"The Little Sparrow\", made \"La Vie en rose\" famous?",
+      "answer": "Édith Piaf",
+      "aliases": [
+        "Piaf"
+      ],
+      "distractors": [
+        "Juliette Gréco",
+        "Françoise Hardy",
+        "Mireille Mathieu"
+      ],
+      "fillIn": true,
+      "explanation": "Marion Cotillard played her in a 2007 film.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-m-042",
+      "difficulty": "medium",
+      "prompt": "Which French duo in robot helmets released the album Random Access Memories in 2013?",
+      "answer": "Daft Punk",
+      "aliases": [],
+      "distractors": [
+        "Justice",
+        "Air",
+        "Cassius"
+      ],
+      "fillIn": true,
+      "explanation": "The album's hit \"Get Lucky\" features Pharrell Williams and Nile Rodgers.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-m-043",
+      "difficulty": "medium",
+      "prompt": "Which police inspector hunts Jean Valjean in the musical Les Misérables?",
+      "answer": "Javert",
+      "aliases": [
+        "Inspector Javert"
+      ],
+      "distractors": [
+        "Thénardier",
+        "Enjolras",
+        "Marius"
+      ],
+      "fillIn": true,
+      "explanation": "His big solo in the show is called \"Stars\".",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-m-044",
+      "difficulty": "medium",
+      "prompt": "At which Berlin nightclub does Sally Bowles perform in the musical Cabaret?",
+      "answer": "The Kit Kat Club",
+      "aliases": [
+        "Kit Kat Klub",
+        "Kit Kat"
+      ],
+      "distractors": [
+        "The Blue Angel",
+        "The Eldorado",
+        "The Wintergarten"
+      ],
+      "fillIn": true,
+      "explanation": "John Kander and Fred Ebb wrote the songs for the 1966 show.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-m-045",
+      "difficulty": "medium",
+      "prompt": "Which George Bernard Shaw play was turned into the musical My Fair Lady?",
+      "answer": "Pygmalion",
+      "aliases": [],
+      "distractors": [
+        "Major Barbara",
+        "Candida",
+        "Arms and the Man"
+      ],
+      "fillIn": true,
+      "explanation": "Shaw named it after a sculptor in Greek myth.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-m-046",
+      "difficulty": "medium",
+      "prompt": "Who wrote the plays Death of a Salesman and The Crucible?",
+      "answer": "Arthur Miller",
+      "aliases": [
+        "Miller"
+      ],
+      "distractors": [
+        "Tennessee Williams",
+        "Eugene O'Neill",
+        "Edward Albee"
+      ],
+      "fillIn": false,
+      "explanation": "Death of a Salesman won the 1949 Pulitzer Prize for Drama.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-m-047",
+      "difficulty": "medium",
+      "prompt": "Which Rodgers and Hammerstein musical of 1943 opens with \"Oh, What a Beautiful Mornin'\"?",
+      "answer": "Oklahoma!",
+      "aliases": [],
+      "distractors": [
+        "Carousel",
+        "South Pacific",
+        "State Fair"
+      ],
+      "fillIn": true,
+      "explanation": "It is based on the play Green Grow the Lilacs by Lynn Riggs.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-m-048",
+      "difficulty": "medium",
+      "prompt": "What is the name of Tintin's white dog in English editions of the Belgian comics?",
+      "answer": "Snowy",
+      "aliases": [],
+      "distractors": [
+        "Dogmatix",
+        "Gnasher",
+        "Rantanplan"
+      ],
+      "fillIn": true,
+      "explanation": "In the original French he is called Milou.",
+      "tags": [
+        "comics-and-games",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-m-049",
+      "difficulty": "medium",
+      "prompt": "Which 1972 Atari arcade game is a simple version of table tennis?",
+      "answer": "Pong",
+      "aliases": [],
+      "distractors": [
+        "Breakout",
+        "Space Invaders",
+        "Asteroids"
+      ],
+      "fillIn": true,
+      "explanation": "Allan Alcorn created it as a training exercise set by Atari co-founder Nolan Bushnell.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-m-050",
+      "difficulty": "medium",
+      "prompt": "Which archaeologist and adventurer is the heroine of the 1996 video game Tomb Raider?",
+      "answer": "Lara Croft",
+      "aliases": [
+        "Lara"
+      ],
+      "distractors": [
+        "Jill Valentine",
+        "Samus Aran",
+        "Joanna Dark"
+      ],
+      "fillIn": true,
+      "explanation": "The British studio Core Design made the original game.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-h-001",
+      "difficulty": "hard",
+      "prompt": "Which instrument does Marilyn Monroe's character play in the band in Some Like It Hot (1959)?",
+      "answer": "Ukulele",
+      "aliases": [
+        "Uke"
+      ],
+      "distractors": [
+        "Saxophone",
+        "Double bass",
+        "Banjo"
+      ],
+      "fillIn": true,
+      "explanation": "Monroe plays Sugar Kane, a singer in an all-female band.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-h-002",
+      "difficulty": "hard",
+      "prompt": "Which stringed instrument plays the theme music of the film The Third Man (1949)?",
+      "answer": "Zither",
+      "aliases": [],
+      "distractors": [
+        "Balalaika",
+        "Mandolin",
+        "Hammered dulcimer"
+      ],
+      "fillIn": true,
+      "explanation": "Anton Karas composed and played the film's score.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-h-003",
+      "difficulty": "hard",
+      "prompt": "What is the name of the insurance salesman who narrates Double Indemnity (1944)?",
+      "answer": "Walter Neff",
+      "aliases": [
+        "Neff"
+      ],
+      "distractors": [
+        "Joe Gillis",
+        "Barton Keyes",
+        "Frank Chambers"
+      ],
+      "fillIn": true,
+      "explanation": "Fred MacMurray plays him, and Barbara Stanwyck plays Phyllis Dietrichson.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-h-004",
+      "difficulty": "hard",
+      "prompt": "Which Grieg tune does the killer whistle in the German film M (1931)?",
+      "answer": "In the Hall of the Mountain King",
+      "aliases": [
+        "Hall of the Mountain King"
+      ],
+      "distractors": [
+        "Morning Mood",
+        "Anitra's Dance",
+        "Solveig's Song"
+      ],
+      "fillIn": false,
+      "explanation": "A blind balloon seller recognizes the tune and helps to identify him.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-h-005",
+      "difficulty": "hard",
+      "prompt": "Who directed the French New Wave film The 400 Blows (1959)?",
+      "answer": "François Truffaut",
+      "aliases": [
+        "Truffaut"
+      ],
+      "distractors": [
+        "Jean-Luc Godard",
+        "Éric Rohmer",
+        "Alain Resnais"
+      ],
+      "fillIn": true,
+      "explanation": "Jean-Pierre Léaud plays the troubled boy, Antoine Doinel.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-h-006",
+      "difficulty": "hard",
+      "prompt": "In the Italian film Bicycle Thieves (1948), what is the job for which Antonio needs his bicycle?",
+      "answer": "Pasting up posters",
+      "aliases": [
+        "Putting up posters",
+        "Hanging posters"
+      ],
+      "distractors": [
+        "Delivering newspapers",
+        "Carrying mail",
+        "Selling bread"
+      ],
+      "fillIn": false,
+      "explanation": "His wife Maria pawns the family's bed sheets to get the bicycle back from the pawnshop.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Swedish actor plays the knight who challenges Death to a chess game in The Seventh Seal (1957)?",
+      "answer": "Max von Sydow",
+      "aliases": [
+        "Von Sydow"
+      ],
+      "distractors": [
+        "Gunnar Björnstrand",
+        "Erland Josephson",
+        "Ingmar Bergman"
+      ],
+      "fillIn": true,
+      "explanation": "His character is Antonius Block, a knight returning from the Crusades.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-h-008",
+      "difficulty": "hard",
+      "prompt": "Which Bengali director made Pather Panchali (1955), the first film of the Apu trilogy?",
+      "answer": "Satyajit Ray",
+      "aliases": [
+        "Ray"
+      ],
+      "distractors": [
+        "Ritwik Ghatak",
+        "Mrinal Sen",
+        "Bimal Roy"
+      ],
+      "fillIn": false,
+      "explanation": "Ravi Shankar composed the film's music.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-h-009",
+      "difficulty": "hard",
+      "prompt": "At which Spanish mission does the bell tower scene take place in Hitchcock's Vertigo?",
+      "answer": "San Juan Bautista",
+      "aliases": [
+        "Mission San Juan Bautista"
+      ],
+      "distractors": [
+        "San Juan Capistrano",
+        "Mission Dolores",
+        "San Carlos Borromeo"
+      ],
+      "fillIn": false,
+      "explanation": "The real mission had no such tower, so it was added with special effects.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-h-010",
+      "difficulty": "hard",
+      "prompt": "Which aging Broadway star does Bette Davis play in All About Eve (1950)?",
+      "answer": "Margo Channing",
+      "aliases": [
+        "Margo"
+      ],
+      "distractors": [
+        "Norma Desmond",
+        "Eve Harrington",
+        "Karen Richards"
+      ],
+      "fillIn": true,
+      "explanation": "Anne Baxter plays Eve, the fan who works her way into the star's life.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-h-011",
+      "difficulty": "hard",
+      "prompt": "What is the name of Jack Nicholson's private detective in Chinatown (1974)?",
+      "answer": "Jake Gittes",
+      "aliases": [
+        "Gittes",
+        "J.J. Gittes"
+      ],
+      "distractors": [
+        "Philip Marlowe",
+        "Harry Moseby",
+        "Lew Harper"
+      ],
+      "fillIn": true,
+      "explanation": "Robert Towne won an Academy Award for the film's screenplay.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-h-012",
+      "difficulty": "hard",
+      "prompt": "Which 1950 Billy Wilder film is narrated by a dead screenwriter, Joe Gillis?",
+      "answer": "Sunset Boulevard",
+      "aliases": [
+        "Sunset Blvd.",
+        "Sunset Blvd"
+      ],
+      "distractors": [
+        "Double Indemnity",
+        "The Apartment",
+        "Ace in the Hole"
+      ],
+      "fillIn": true,
+      "explanation": "Gloria Swanson plays Norma Desmond, a forgotten star of silent films.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-h-013",
+      "difficulty": "hard",
+      "prompt": "Which heavily pregnant police chief investigates the murders in the film Fargo (1996)?",
+      "answer": "Marge Gunderson",
+      "aliases": [
+        "Marge",
+        "Gunderson"
+      ],
+      "distractors": [
+        "Clarice Starling",
+        "Jean Lundegaard",
+        "Molly Solverson"
+      ],
+      "fillIn": true,
+      "explanation": "Frances McDormand won the Academy Award for Best Actress in the role.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-h-014",
+      "difficulty": "hard",
+      "prompt": "Which vodka and coffee liqueur cocktail does the Dude drink in The Big Lebowski (1998)?",
+      "answer": "White Russian",
+      "aliases": [
+        "Caucasian"
+      ],
+      "distractors": [
+        "Black Russian",
+        "Espresso martini",
+        "Mudslide"
+      ],
+      "fillIn": false,
+      "explanation": "Jeff Bridges plays the Dude, whose real name is Jeffrey Lebowski.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-h-015",
+      "difficulty": "hard",
+      "prompt": "In which fictional country is The Grand Budapest Hotel (2014) set?",
+      "answer": "Zubrowka",
+      "aliases": [
+        "Republic of Zubrowka"
+      ],
+      "distractors": [
+        "Freedonia",
+        "Ruritania",
+        "Borduria"
+      ],
+      "fillIn": false,
+      "explanation": "Ralph Fiennes plays the hotel's concierge, Monsieur Gustave.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-h-016",
+      "difficulty": "hard",
+      "prompt": "Which warlord controls the Citadel in Mad Max: Fury Road (2015)?",
+      "answer": "Immortan Joe",
+      "aliases": [],
+      "distractors": [
+        "Lord Humungus",
+        "Toecutter",
+        "Aunty Entity"
+      ],
+      "fillIn": true,
+      "explanation": "The actor who plays him also played the villain Toecutter in Mad Max (1979).",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Public Enemy song was written for Spike Lee's film Do the Right Thing (1989)?",
+      "answer": "Fight the Power",
+      "aliases": [],
+      "distractors": [
+        "Bring the Noise",
+        "Don't Believe the Hype",
+        "Rebel Without a Pause"
+      ],
+      "fillIn": true,
+      "explanation": "It plays over the opening credits as Rosie Perez dances.",
+      "tags": [
+        "soul-and-hip-hop",
+        "film"
+      ]
+    },
+    {
+      "id": "ent-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Italianate village in Wales was used as the main location for the 1967 series The Prisoner?",
+      "answer": "Portmeirion",
+      "aliases": [],
+      "distractors": [
+        "Beddgelert",
+        "Tenby",
+        "Laugharne"
+      ],
+      "fillIn": false,
+      "explanation": "The architect Clough Williams-Ellis designed the village.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-019",
+      "difficulty": "hard",
+      "prompt": "In which city is The Mary Tyler Moore Show set?",
+      "answer": "Minneapolis",
+      "aliases": [],
+      "distractors": [
+        "Milwaukee",
+        "Cincinnati",
+        "Denver"
+      ],
+      "fillIn": true,
+      "explanation": "Mary Richards works there in the newsroom of the fictional station WJM.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-020",
+      "difficulty": "hard",
+      "prompt": "Which British sitcom was the basis for the American series All in the Family?",
+      "answer": "Till Death Us Do Part",
+      "aliases": [
+        "Till Death Do Us Part"
+      ],
+      "distractors": [
+        "Steptoe and Son",
+        "Man About the House",
+        "Love Thy Neighbour"
+      ],
+      "fillIn": false,
+      "explanation": "Johnny Speight created the original, with Warren Mitchell as Alf Garnett.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-021",
+      "difficulty": "hard",
+      "prompt": "Which police lieutenant pursues Dr. Richard Kimble in the 1960s TV series The Fugitive?",
+      "answer": "Philip Gerard",
+      "aliases": [
+        "Gerard",
+        "Lieutenant Gerard",
+        "Lt. Gerard"
+      ],
+      "distractors": [
+        "Theo Kojak",
+        "Steve McGarrett",
+        "Frank Drebin"
+      ],
+      "fillIn": true,
+      "explanation": "Barry Morse played him, opposite David Janssen as Kimble.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-022",
+      "difficulty": "hard",
+      "prompt": "Which general does Stephen Fry play in Blackadder Goes Forth (1989)?",
+      "answer": "Melchett",
+      "aliases": [
+        "General Melchett"
+      ],
+      "distractors": [
+        "Haig",
+        "Darling",
+        "Flashheart"
+      ],
+      "fillIn": false,
+      "explanation": "The series is set in the trenches of World War I.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-023",
+      "difficulty": "hard",
+      "prompt": "In Mad Men, what is Don Draper's birth name?",
+      "answer": "Dick Whitman",
+      "aliases": [
+        "Richard Whitman",
+        "Whitman"
+      ],
+      "distractors": [
+        "Duck Phillips",
+        "Ted Chaough",
+        "Adam Whitman"
+      ],
+      "fillIn": true,
+      "explanation": "He took the name of an officer who was killed beside him in the Korean War.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-024",
+      "difficulty": "hard",
+      "prompt": "Which robber, code-named after a city, narrates the Spanish series Money Heist (La casa de papel)?",
+      "answer": "Tokyo",
+      "aliases": [
+        "Tokio"
+      ],
+      "distractors": [
+        "Nairobi",
+        "Berlin",
+        "Lisbon"
+      ],
+      "fillIn": true,
+      "explanation": "Úrsula Corberó plays her; the other robbers also have city code names.",
+      "tags": [
+        "television",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-h-025",
+      "difficulty": "hard",
+      "prompt": "In the 1930s radio series The Shadow, what is the hero's real name?",
+      "answer": "Lamont Cranston",
+      "aliases": [
+        "Cranston"
+      ],
+      "distractors": [
+        "Britt Reid",
+        "Richard Wentworth",
+        "Clark Savage Jr."
+      ],
+      "fillIn": true,
+      "explanation": "A radio drama series with him as its crime-fighting hero began in September 1937.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Welsh singer and comedian played Neddie Seagoon in The Goon Show on BBC radio?",
+      "answer": "Harry Secombe",
+      "aliases": [
+        "Secombe"
+      ],
+      "distractors": [
+        "Spike Milligan",
+        "Peter Sellers",
+        "Michael Bentine"
+      ],
+      "fillIn": true,
+      "explanation": "The show ran on the radio from 1951 to 1960.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-h-027",
+      "difficulty": "hard",
+      "prompt": "How many recordings is each guest asked to choose on the BBC radio program Desert Island Discs?",
+      "answer": "Eight",
+      "aliases": [],
+      "distractors": [
+        "Six",
+        "Ten",
+        "Twelve"
+      ],
+      "fillIn": true,
+      "explanation": "Roy Plomley created the program, which began in 1942.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-h-028",
+      "difficulty": "hard",
+      "prompt": "Who plays tenor saxophone on Miles Davis's 1959 album Kind of Blue?",
+      "answer": "John Coltrane",
+      "aliases": [
+        "Coltrane"
+      ],
+      "distractors": [
+        "Cannonball Adderley",
+        "Sonny Rollins",
+        "Wayne Shorter"
+      ],
+      "fillIn": true,
+      "explanation": "Bill Evans plays piano on every track but one.",
+      "tags": [
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-h-029",
+      "difficulty": "hard",
+      "prompt": "Which English singer released the 1985 album Hounds of Love?",
+      "answer": "Kate Bush",
+      "aliases": [],
+      "distractors": [
+        "Annie Lennox",
+        "Siouxsie Sioux",
+        "Alison Moyet"
+      ],
+      "fillIn": true,
+      "explanation": "\"Running Up That Hill\" is its opening track.",
+      "tags": [
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-h-030",
+      "difficulty": "hard",
+      "prompt": "In which German city was the electronic band Kraftwerk formed?",
+      "answer": "Düsseldorf",
+      "aliases": [
+        "Duesseldorf"
+      ],
+      "distractors": [
+        "Cologne",
+        "Munich",
+        "Hamburg"
+      ],
+      "fillIn": true,
+      "explanation": "Ralf Hütter and Florian Schneider founded the band there.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-h-031",
+      "difficulty": "hard",
+      "prompt": "Who was the lead singer of the band Talking Heads?",
+      "answer": "David Byrne",
+      "aliases": [
+        "Byrne"
+      ],
+      "distractors": [
+        "Tom Verlaine",
+        "Ric Ocasek",
+        "Fred Schneider"
+      ],
+      "fillIn": true,
+      "explanation": "He wore an oversized suit in the 1984 concert film Stop Making Sense.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-h-032",
+      "difficulty": "hard",
+      "prompt": "Which artist designed the banana on the cover of the Velvet Underground's 1967 debut album?",
+      "answer": "Andy Warhol",
+      "aliases": [
+        "Warhol"
+      ],
+      "distractors": [
+        "Roy Lichtenstein",
+        "Peter Blake",
+        "Robert Rauschenberg"
+      ],
+      "fillIn": true,
+      "explanation": "On early copies the banana skin was a sticker that could be peeled off.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-h-033",
+      "difficulty": "hard",
+      "prompt": "Who wrote \"Crazy\", a hit for Patsy Cline in 1961?",
+      "answer": "Willie Nelson",
+      "aliases": [],
+      "distractors": [
+        "Hank Cochran",
+        "Harlan Howard",
+        "Roger Miller"
+      ],
+      "fillIn": true,
+      "explanation": "He recorded his own version for his first album, released in 1962.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-h-034",
+      "difficulty": "hard",
+      "prompt": "Which American folk singer had \"This Machine Kills Fascists\" written on his guitar?",
+      "answer": "Woody Guthrie",
+      "aliases": [
+        "Guthrie"
+      ],
+      "distractors": [
+        "Pete Seeger",
+        "Lead Belly",
+        "Cisco Houston"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote \"This Land Is Your Land\" in 1940.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-h-035",
+      "difficulty": "hard",
+      "prompt": "In which Tennessee city was the soul label Stax Records based?",
+      "answer": "Memphis",
+      "aliases": [],
+      "distractors": [
+        "Nashville",
+        "Knoxville",
+        "Chattanooga"
+      ],
+      "fillIn": true,
+      "explanation": "Booker T. & the M.G.'s were its house band.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-h-036",
+      "difficulty": "hard",
+      "prompt": "Which singer's 1972 song supplies the sampled bass line of \"Can I Kick It?\" by A Tribe Called Quest?",
+      "answer": "Lou Reed",
+      "aliases": [
+        "Reed"
+      ],
+      "distractors": [
+        "Curtis Mayfield",
+        "Isaac Hayes",
+        "Bill Withers"
+      ],
+      "fillIn": true,
+      "explanation": "The sample comes from \"Walk on the Wild Side\".",
+      "tags": [
+        "soul-and-hip-hop",
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-h-037",
+      "difficulty": "hard",
+      "prompt": "Which singer and rapper won Album of the Year at the 1999 Grammys with her first solo album?",
+      "answer": "Lauryn Hill",
+      "aliases": [],
+      "distractors": [
+        "Erykah Badu",
+        "Missy Elliott",
+        "Mary J. Blige"
+      ],
+      "fillIn": true,
+      "explanation": "She was already known as a member of the Fugees.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-h-038",
+      "difficulty": "hard",
+      "prompt": "Which American guitarist produced the 1997 album Buena Vista Social Club?",
+      "answer": "Ry Cooder",
+      "aliases": [
+        "Cooder"
+      ],
+      "distractors": [
+        "Marc Ribot",
+        "Bill Frisell",
+        "David Lindley"
+      ],
+      "fillIn": true,
+      "explanation": "The album was recorded with veteran Cuban musicians in Havana in 1996.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-h-039",
+      "difficulty": "hard",
+      "prompt": "Who composed the music for the bossa nova song \"The Girl from Ipanema\"?",
+      "answer": "Antônio Carlos Jobim",
+      "aliases": [
+        "Jobim",
+        "Tom Jobim",
+        "Antonio Jobim"
+      ],
+      "distractors": [
+        "João Gilberto",
+        "Vinicius de Moraes",
+        "Luiz Bonfá"
+      ],
+      "fillIn": true,
+      "explanation": "Vinicius de Moraes wrote the original Portuguese words.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-h-040",
+      "difficulty": "hard",
+      "prompt": "Which South African singer had a 1967 American hit with \"Pata Pata\"?",
+      "answer": "Miriam Makeba",
+      "aliases": [
+        "Makeba"
+      ],
+      "distractors": [
+        "Brenda Fassie",
+        "Letta Mbulu",
+        "Yvonne Chaka Chaka"
+      ],
+      "fillIn": true,
+      "explanation": "She was widely known as \"Mama Africa\".",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-h-041",
+      "difficulty": "hard",
+      "prompt": "Which pie-shop owner becomes the barber's accomplice in the musical Sweeney Todd?",
+      "answer": "Mrs. Lovett",
+      "aliases": [
+        "Lovett",
+        "Nellie Lovett",
+        "Mrs Lovett"
+      ],
+      "distractors": [
+        "Miss Hannigan",
+        "Mrs. Potts",
+        "Madame Thénardier"
+      ],
+      "fillIn": true,
+      "explanation": "Angela Lansbury played the part in the original 1979 Broadway production.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the name of the lost family plantation in A Streetcar Named Desire?",
+      "answer": "Belle Reve",
+      "aliases": [],
+      "distractors": [
+        "Twelve Oaks",
+        "Elysian Fields",
+        "Shadow Lawn"
+      ],
+      "fillIn": false,
+      "explanation": "Blanche DuBois arrives at her sister Stella's New Orleans home after losing it.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Puccini opera is the basis for the musical Rent?",
+      "answer": "La bohème",
+      "aliases": [
+        "Boheme"
+      ],
+      "distractors": [
+        "Tosca",
+        "Turandot",
+        "Madama Butterfly"
+      ],
+      "fillIn": true,
+      "explanation": "Jonathan Larson wrote the show, moving the story to New York's East Village.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-h-044",
+      "difficulty": "hard",
+      "prompt": "In Beckett's Waiting for Godot, who keeps Vladimir company beside the tree?",
+      "answer": "Estragon",
+      "aliases": [
+        "Gogo"
+      ],
+      "distractors": [
+        "Pozzo",
+        "Lucky",
+        "Clov"
+      ],
+      "fillIn": true,
+      "explanation": "The two men call each other Didi and Gogo.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-h-045",
+      "difficulty": "hard",
+      "prompt": "Whose short stories inspired the musical Guys and Dolls?",
+      "answer": "Damon Runyon",
+      "aliases": [
+        "Runyon"
+      ],
+      "distractors": [
+        "Ring Lardner",
+        "O. Henry",
+        "James Thurber"
+      ],
+      "fillIn": true,
+      "explanation": "Frank Loesser wrote the songs for the 1950 show.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-h-046",
+      "difficulty": "hard",
+      "prompt": "Who is the would-be pirate hero of the 1990 adventure game The Secret of Monkey Island?",
+      "answer": "Guybrush Threepwood",
+      "aliases": [
+        "Guybrush",
+        "Threepwood"
+      ],
+      "distractors": [
+        "LeChuck",
+        "Roger Wilco",
+        "Bernard Bernoulli"
+      ],
+      "fillIn": true,
+      "explanation": "Ron Gilbert led the game's design at Lucasfilm Games.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-h-047",
+      "difficulty": "hard",
+      "prompt": "Which cartoonist made the 1914 animated film Gertie the Dinosaur?",
+      "answer": "Winsor McCay",
+      "aliases": [
+        "McCay"
+      ],
+      "distractors": [
+        "Max Fleischer",
+        "Otto Messmer",
+        "Émile Cohl"
+      ],
+      "fillIn": true,
+      "explanation": "He first presented Gertie as part of his vaudeville act.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-h-048",
+      "difficulty": "hard",
+      "prompt": "What is President Bartlet's first name, usually shortened to Jed, in The West Wing?",
+      "answer": "Josiah",
+      "aliases": [],
+      "distractors": [
+        "Jeremiah",
+        "Jedediah",
+        "Joshua"
+      ],
+      "fillIn": false,
+      "explanation": "Martin Sheen played him for all seven seasons.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-049",
+      "difficulty": "hard",
+      "prompt": "What is Ralph Kramden's job in the 1950s sitcom The Honeymooners?",
+      "answer": "Bus driver",
+      "aliases": [
+        "Driving a bus",
+        "New York City bus driver"
+      ],
+      "distractors": [
+        "Sewer worker",
+        "Taxi driver",
+        "Mail carrier"
+      ],
+      "fillIn": true,
+      "explanation": "Jackie Gleason starred, with Art Carney as his neighbor Ed Norton.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-h-050",
+      "difficulty": "hard",
+      "prompt": "Which silent comedian dangles from the hands of a giant clock in Safety Last! (1923)?",
+      "answer": "Harold Lloyd",
+      "aliases": [
+        "Lloyd"
+      ],
+      "distractors": [
+        "Buster Keaton",
+        "Harry Langdon",
+        "Roscoe Arbuckle"
+      ],
+      "fillIn": true,
+      "explanation": "Mildred Davis, who plays his girlfriend, married him the same year.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-x-001",
+      "difficulty": "expert",
+      "prompt": "Which French make of car does Lieutenant Columbo drive in the TV series Columbo?",
+      "answer": "Peugeot",
+      "aliases": [
+        "Peugeot 403"
+      ],
+      "distractors": [
+        "Citroën",
+        "Renault",
+        "Simca"
+      ],
+      "fillIn": true,
+      "explanation": "The battered car is a 403 convertible.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-002",
+      "difficulty": "expert",
+      "prompt": "What is the name of the politician who becomes Denmark's prime minister in the TV drama Borgen?",
+      "answer": "Birgitte Nyborg",
+      "aliases": [
+        "Nyborg"
+      ],
+      "distractors": [
+        "Katrine Fønsmark",
+        "Sarah Lund",
+        "Hanne Holm"
+      ],
+      "fillIn": true,
+      "explanation": "Sidse Babett Knudsen plays the part.",
+      "tags": [
+        "television",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-003",
+      "difficulty": "expert",
+      "prompt": "Which advertising copywriter wrote most of the lyrics on the Beach Boys' Pet Sounds with Brian Wilson?",
+      "answer": "Tony Asher",
+      "aliases": [
+        "Asher"
+      ],
+      "distractors": [
+        "Van Dyke Parks",
+        "Gary Usher",
+        "Roger Christian"
+      ],
+      "fillIn": false,
+      "explanation": "Their songs together include \"God Only Knows\" and \"Caroline, No\".",
+      "tags": [
+        "pop-music",
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-x-004",
+      "difficulty": "expert",
+      "prompt": "What was the name of Hank Williams's backing band?",
+      "answer": "The Drifting Cowboys",
+      "aliases": [],
+      "distractors": [
+        "The Buckaroos",
+        "The Strangers",
+        "The Texas Troubadours"
+      ],
+      "fillIn": true,
+      "explanation": "Steel guitarist Don Helms was one of its best-known members.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-x-005",
+      "difficulty": "expert",
+      "prompt": "Which member of the Furious Five is the lead voice on the 1982 rap single \"The Message\"?",
+      "answer": "Melle Mel",
+      "aliases": [
+        "Grandmaster Melle Mel",
+        "Melvin Glover"
+      ],
+      "distractors": [
+        "Scorpio",
+        "Kidd Creole",
+        "Rahiem"
+      ],
+      "fillIn": true,
+      "explanation": "He recorded it with Ed \"Duke Bootee\" Fletcher, who co-wrote the song.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the brick-throwing mouse in George Herriman's comic strip Krazy Kat?",
+      "answer": "Ignatz",
+      "aliases": [
+        "Ignatz Mouse"
+      ],
+      "distractors": [
+        "Mortimer",
+        "Pixie",
+        "Herman"
+      ],
+      "fillIn": true,
+      "explanation": "Krazy takes each flying brick as a sign of love.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-x-007",
+      "difficulty": "expert",
+      "prompt": "In Vertigo (1958), at which old San Francisco hotel does Madeleine rent a room?",
+      "answer": "McKittrick Hotel",
+      "aliases": [
+        "McKittrick"
+      ],
+      "distractors": [
+        "Empire Hotel",
+        "Fairmont Hotel",
+        "Mark Hopkins Hotel"
+      ],
+      "fillIn": true,
+      "explanation": "The mansion used for the exterior, at Gough and Eddy Streets, was later demolished.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-x-008",
+      "difficulty": "expert",
+      "prompt": "What is the name of the sleepwalker in the silent film The Cabinet of Dr. Caligari (1920)?",
+      "answer": "Cesare",
+      "aliases": [],
+      "distractors": [
+        "Francis",
+        "Alan",
+        "Orlok"
+      ],
+      "fillIn": true,
+      "explanation": "Conrad Veidt, who plays him, was later Major Strasser in Casablanca.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-009",
+      "difficulty": "expert",
+      "prompt": "Which actress played the title role in Dreyer's silent film The Passion of Joan of Arc (1928)?",
+      "answer": "Renée Falconetti",
+      "aliases": [
+        "Falconetti",
+        "Maria Falconetti",
+        "Renée Jeanne Falconetti"
+      ],
+      "distractors": [
+        "Lillian Gish",
+        "Brigitte Helm",
+        "Louise Brooks"
+      ],
+      "fillIn": true,
+      "explanation": "She was mainly a stage actress, and also produced light stage comedies.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-010",
+      "difficulty": "expert",
+      "prompt": "Who directed L'Atalante (1934), a French film about newlyweds on a river barge?",
+      "answer": "Jean Vigo",
+      "aliases": [
+        "Vigo"
+      ],
+      "distractors": [
+        "René Clair",
+        "Marcel Carné",
+        "Julien Duvivier"
+      ],
+      "fillIn": true,
+      "explanation": "He died of tuberculosis at 29, soon after the film came out.",
+      "tags": [
+        "classic-film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-011",
+      "difficulty": "expert",
+      "prompt": "Alec Guinness plays several members of which aristocratic family in Kind Hearts and Coronets (1949)?",
+      "answer": "D'Ascoyne",
+      "aliases": [
+        "Ascoyne"
+      ],
+      "distractors": [
+        "Mazzini",
+        "Holland",
+        "Marchmain"
+      ],
+      "fillIn": false,
+      "explanation": "Dennis Price plays the distant relative who sets out to inherit the dukedom.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-x-012",
+      "difficulty": "expert",
+      "prompt": "Which actor directed the film The Night of the Hunter (1955)?",
+      "answer": "Charles Laughton",
+      "aliases": [
+        "Laughton"
+      ],
+      "distractors": [
+        "Robert Mitchum",
+        "John Huston",
+        "Ray Milland"
+      ],
+      "fillIn": false,
+      "explanation": "It is his only credit as a film director.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-x-013",
+      "difficulty": "expert",
+      "prompt": "Who directed Dekalog, the 1980s Polish TV series of ten films inspired by the Ten Commandments?",
+      "answer": "Krzysztof Kieślowski",
+      "aliases": [
+        "Kieslowski"
+      ],
+      "distractors": [
+        "Andrzej Wajda",
+        "Agnieszka Holland",
+        "Krzysztof Zanussi"
+      ],
+      "fillIn": false,
+      "explanation": "He wrote it with Krzysztof Piesiewicz.",
+      "tags": [
+        "television",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-014",
+      "difficulty": "expert",
+      "prompt": "Which novel by the Strugatsky brothers is the basis for Tarkovsky's film Stalker (1979)?",
+      "answer": "Roadside Picnic",
+      "aliases": [],
+      "distractors": [
+        "Hard to Be a God",
+        "Definitely Maybe",
+        "Monday Begins on Saturday"
+      ],
+      "fillIn": true,
+      "explanation": "The brothers also wrote the film's screenplay.",
+      "tags": [
+        "film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-015",
+      "difficulty": "expert",
+      "prompt": "What is the name of General Ripper's air force base in Dr. Strangelove (1964)?",
+      "answer": "Burpelson",
+      "aliases": [
+        "Burpelson Air Force Base",
+        "Burpelson AFB"
+      ],
+      "distractors": [
+        "Edwards",
+        "Offutt",
+        "Lackland"
+      ],
+      "fillIn": true,
+      "explanation": "Sterling Hayden plays the general who sends his bombers to attack the Soviet Union.",
+      "tags": [
+        "film"
+      ]
+    },
+    {
+      "id": "ent-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Senegalese director made the film Touki Bouki (1973)?",
+      "answer": "Djibril Diop Mambéty",
+      "aliases": [
+        "Mambéty"
+      ],
+      "distractors": [
+        "Ousmane Sembène",
+        "Safi Faye",
+        "Moussa Sène Absa"
+      ],
+      "fillIn": false,
+      "explanation": "Its young couple dreams of leaving Dakar for Paris.",
+      "tags": [
+        "film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-017",
+      "difficulty": "expert",
+      "prompt": "Who wrote and directed the 2019 French film Portrait of a Lady on Fire?",
+      "answer": "Céline Sciamma",
+      "aliases": [
+        "Sciamma"
+      ],
+      "distractors": [
+        "Claire Denis",
+        "Agnès Varda",
+        "Mia Hansen-Løve"
+      ],
+      "fillIn": true,
+      "explanation": "She won the award for Best Screenplay at Cannes for it.",
+      "tags": [
+        "film",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-018",
+      "difficulty": "expert",
+      "prompt": "Which dancer plays the ballerina Vicky Page in The Red Shoes (1948)?",
+      "answer": "Moira Shearer",
+      "aliases": [
+        "Shearer"
+      ],
+      "distractors": [
+        "Margot Fonteyn",
+        "Ludmilla Tchérina",
+        "Beryl Grey"
+      ],
+      "fillIn": true,
+      "explanation": "She was a member of the Sadler's Wells Ballet.",
+      "tags": [
+        "classic-film"
+      ]
+    },
+    {
+      "id": "ent-x-019",
+      "difficulty": "expert",
+      "prompt": "Who wrote the 1953 BBC television serial The Quatermass Experiment?",
+      "answer": "Nigel Kneale",
+      "aliases": [
+        "Kneale"
+      ],
+      "distractors": [
+        "Terry Nation",
+        "Rudolph Cartier",
+        "John Wyndham"
+      ],
+      "fillIn": true,
+      "explanation": "It was broadcast live, and only the first two of its six episodes were recorded.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-020",
+      "difficulty": "expert",
+      "prompt": "Which clown honked a horn instead of speaking on the American children's show Howdy Doody?",
+      "answer": "Clarabell",
+      "aliases": [
+        "Clarabell the Clown",
+        "Clarabelle"
+      ],
+      "distractors": [
+        "Bozo",
+        "Pinky Lee",
+        "Emmett Kelly"
+      ],
+      "fillIn": false,
+      "explanation": "He finally spoke in the last episode in 1960, saying \"Goodbye, kids.\"",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-021",
+      "difficulty": "expert",
+      "prompt": "Who was the regular moderator of the American panel show What's My Line? on CBS from 1950 to 1967?",
+      "answer": "John Charles Daly",
+      "aliases": [
+        "John Daly",
+        "Daly"
+      ],
+      "distractors": [
+        "Garry Moore",
+        "Bud Collyer",
+        "Bill Cullen"
+      ],
+      "fillIn": true,
+      "explanation": "He was also a journalist and headed the news division at ABC.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-022",
+      "difficulty": "expert",
+      "prompt": "The 1988 finale of St. Elsewhere suggests the hospital existed only inside which object?",
+      "answer": "A snow globe",
+      "aliases": [
+        "Snowglobe",
+        "Snow dome"
+      ],
+      "distractors": [
+        "A dollhouse",
+        "A music box",
+        "A ship in a bottle"
+      ],
+      "fillIn": true,
+      "explanation": "Tommy Westphall, the son of one of the doctors, is seen holding it.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-023",
+      "difficulty": "expert",
+      "prompt": "Who played Cathy Gale, John Steed's partner in the 1960s British series The Avengers?",
+      "answer": "Honor Blackman",
+      "aliases": [
+        "Blackman"
+      ],
+      "distractors": [
+        "Diana Rigg",
+        "Linda Thorson",
+        "Joanna Lumley"
+      ],
+      "fillIn": true,
+      "explanation": "She left the series and played Pussy Galore in Goldfinger (1964).",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-024",
+      "difficulty": "expert",
+      "prompt": "Who wrote and narrated the original English-language version of The Magic Roundabout on BBC television?",
+      "answer": "Eric Thompson",
+      "aliases": [],
+      "distractors": [
+        "Oliver Postgate",
+        "Bernard Cribbins",
+        "Nigel Planer"
+      ],
+      "fillIn": true,
+      "explanation": "He made up new stories to fit the French films, and was the father of Emma Thompson.",
+      "tags": [
+        "television"
+      ]
+    },
+    {
+      "id": "ent-x-025",
+      "difficulty": "expert",
+      "prompt": "Who wrote \"Way Down in the Hole\", the theme song of the TV series The Wire?",
+      "answer": "Tom Waits",
+      "aliases": [
+        "Waits"
+      ],
+      "distractors": [
+        "Steve Earle",
+        "Randy Newman",
+        "Leonard Cohen"
+      ],
+      "fillIn": false,
+      "explanation": "A different recording of the song opens each of the five seasons.",
+      "tags": [
+        "television",
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-x-026",
+      "difficulty": "expert",
+      "prompt": "In which country was the 1999 telenovela Yo soy Betty, la fea made?",
+      "answer": "Colombia",
+      "aliases": [],
+      "distractors": [
+        "Mexico",
+        "Venezuela",
+        "Argentina"
+      ],
+      "fillIn": false,
+      "explanation": "The American series Ugly Betty was based on it.",
+      "tags": [
+        "television",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-027",
+      "difficulty": "expert",
+      "prompt": "On which fictional street did the couple live in the American radio comedy Fibber McGee and Molly?",
+      "answer": "Wistful Vista",
+      "aliases": [
+        "79 Wistful Vista"
+      ],
+      "distractors": [
+        "Allen's Alley",
+        "Mockingbird Lane",
+        "Gasoline Alley"
+      ],
+      "fillIn": false,
+      "explanation": "A running joke was the avalanche of junk from the hall closet.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-x-028",
+      "difficulty": "expert",
+      "prompt": "In which fictional Welsh village is Dylan Thomas's radio play Under Milk Wood set?",
+      "answer": "Llareggub",
+      "aliases": [
+        "Llaregyb"
+      ],
+      "distractors": [
+        "Cwmderi",
+        "Portwenn",
+        "Pontypandy"
+      ],
+      "fillIn": false,
+      "explanation": "Richard Burton was First Voice in the original BBC broadcast in January 1954.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-x-029",
+      "difficulty": "expert",
+      "prompt": "Who starred as the invalid on the telephone in the 1943 radio play Sorry, Wrong Number?",
+      "answer": "Agnes Moorehead",
+      "aliases": [
+        "Moorehead"
+      ],
+      "distractors": [
+        "Barbara Stanwyck",
+        "Mercedes McCambridge",
+        "Lurene Tuttle"
+      ],
+      "fillIn": true,
+      "explanation": "Lucille Fletcher wrote the play for the series Suspense.",
+      "tags": [
+        "radio"
+      ]
+    },
+    {
+      "id": "ent-x-030",
+      "difficulty": "expert",
+      "prompt": "In which Texas city did the bluesman Robert Johnson make his first recordings, in November 1936?",
+      "answer": "San Antonio",
+      "aliases": [],
+      "distractors": [
+        "Dallas",
+        "Houston",
+        "Fort Worth"
+      ],
+      "fillIn": true,
+      "explanation": "The sessions took place in a room at the Gunter Hotel.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-x-031",
+      "difficulty": "expert",
+      "prompt": "Which producer ran the 1927 Bristol Sessions that first recorded the Carter Family and Jimmie Rodgers?",
+      "answer": "Ralph Peer",
+      "aliases": [
+        "Peer"
+      ],
+      "distractors": [
+        "Art Satherley",
+        "John Hammond",
+        "Sam Phillips"
+      ],
+      "fillIn": false,
+      "explanation": "He made the recordings for the Victor Talking Machine Company.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-x-032",
+      "difficulty": "expert",
+      "prompt": "Which New York schoolteacher wrote \"Strange Fruit\", recorded by Billie Holiday in 1939?",
+      "answer": "Abel Meeropol",
+      "aliases": [
+        "Meeropol",
+        "Lewis Allan"
+      ],
+      "distractors": [
+        "Andy Razaf",
+        "Harold Arlen",
+        "Earl Robinson"
+      ],
+      "fillIn": true,
+      "explanation": "He published the song under the pen name Lewis Allan.",
+      "tags": [
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-x-033",
+      "difficulty": "expert",
+      "prompt": "Which bass player in Motown's house band, the Funk Brothers, plays on \"My Girl\" by the Temptations?",
+      "answer": "James Jamerson",
+      "aliases": [
+        "Jamerson"
+      ],
+      "distractors": [
+        "Donald \"Duck\" Dunn",
+        "Chuck Rainey",
+        "Jerry Jemmott"
+      ],
+      "fillIn": true,
+      "explanation": "He often played using only the index finger of his right hand, nicknamed \"The Hook\".",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-x-034",
+      "difficulty": "expert",
+      "prompt": "What sent out the radio signals pictured on the cover of Joy Division's album Unknown Pleasures (1979)?",
+      "answer": "A pulsar",
+      "aliases": [
+        "Neutron star"
+      ],
+      "distractors": [
+        "A black hole",
+        "The Sun",
+        "Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "The band found the image in The Cambridge Encyclopaedia of Astronomy.",
+      "tags": [
+        "rock"
+      ]
+    },
+    {
+      "id": "ent-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the title of Nick Drake's third and last studio album, released in 1972?",
+      "answer": "Pink Moon",
+      "aliases": [],
+      "distractors": [
+        "Bryter Layter",
+        "Five Leaves Left",
+        "Solid Air"
+      ],
+      "fillIn": true,
+      "explanation": "It features only Drake's voice and guitar, with a little piano on the title track.",
+      "tags": [
+        "country-and-folk"
+      ]
+    },
+    {
+      "id": "ent-x-036",
+      "difficulty": "expert",
+      "prompt": "Which designer worked with Brett Wickens on the floppy-disk sleeve of New Order's 1983 single \"Blue Monday\"?",
+      "answer": "Peter Saville",
+      "aliases": [
+        "Saville"
+      ],
+      "distractors": [
+        "Vaughan Oliver",
+        "Storm Thorgerson",
+        "Jamie Reid"
+      ],
+      "fillIn": true,
+      "explanation": "The band's name and the title appear on the sleeve only as a code of colored blocks.",
+      "tags": [
+        "rock",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-x-037",
+      "difficulty": "expert",
+      "prompt": "Who sings on Tago Mago, the 1971 album by the German band Can?",
+      "answer": "Damo Suzuki",
+      "aliases": [
+        "Suzuki"
+      ],
+      "distractors": [
+        "Malcolm Mooney",
+        "Klaus Dinger",
+        "Michael Rother"
+      ],
+      "fillIn": true,
+      "explanation": "Members of the band first came across him singing in the street in Munich.",
+      "tags": [
+        "rock",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-038",
+      "difficulty": "expert",
+      "prompt": "Which hip-hop producer released the instrumental album Donuts in February 2006?",
+      "answer": "J Dilla",
+      "aliases": [
+        "Jay Dee",
+        "Dilla",
+        "James Yancey"
+      ],
+      "distractors": [
+        "Madlib",
+        "Pete Rock",
+        "DJ Premier"
+      ],
+      "fillIn": true,
+      "explanation": "The album came out on his 32nd birthday, three days before he died.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-x-039",
+      "difficulty": "expert",
+      "prompt": "Which group recorded \"Amen, Brother\" (1969), the source of the much-sampled \"Amen break\"?",
+      "answer": "The Winstons",
+      "aliases": [],
+      "distractors": [
+        "The Meters",
+        "Incredible Bongo Band",
+        "The Honey Drippers"
+      ],
+      "fillIn": true,
+      "explanation": "Gregory Coleman played the drum break.",
+      "tags": [
+        "soul-and-hip-hop"
+      ]
+    },
+    {
+      "id": "ent-x-040",
+      "difficulty": "expert",
+      "prompt": "Which island country was the singer Cesária Évora from?",
+      "answer": "Cape Verde",
+      "aliases": [
+        "Cabo Verde"
+      ],
+      "distractors": [
+        "São Tomé and Príncipe",
+        "Mauritius",
+        "Madagascar"
+      ],
+      "fillIn": true,
+      "explanation": "She was famous for singing morna, and for performing barefoot.",
+      "tags": [
+        "world",
+        "pop-music"
+      ]
+    },
+    {
+      "id": "ent-x-041",
+      "difficulty": "expert",
+      "prompt": "Which work of 1728 by John Gay is the source of The Threepenny Opera?",
+      "answer": "The Beggar's Opera",
+      "aliases": [
+        "Beggars Opera"
+      ],
+      "distractors": [
+        "Polly",
+        "The Duenna",
+        "The Rake's Progress"
+      ],
+      "fillIn": true,
+      "explanation": "Bertolt Brecht and Kurt Weill's version opened in Berlin in 1928.",
+      "tags": [
+        "stage",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-042",
+      "difficulty": "expert",
+      "prompt": "Who conceived and directed the original 1975 Broadway production of A Chorus Line, co-choreographing it with Bob Avian?",
+      "answer": "Michael Bennett",
+      "aliases": [
+        "Bennett"
+      ],
+      "distractors": [
+        "Bob Fosse",
+        "Jerome Robbins",
+        "Gower Champion"
+      ],
+      "fillIn": true,
+      "explanation": "The show grew out of taped conversations with Broadway dancers.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-x-043",
+      "difficulty": "expert",
+      "prompt": "Who owns the saloon in Eugene O'Neill's play The Iceman Cometh?",
+      "answer": "Harry Hope",
+      "aliases": [
+        "Hope"
+      ],
+      "distractors": [
+        "Larry Slade",
+        "Theodore Hickman",
+        "Rocky Pioggi"
+      ],
+      "fillIn": true,
+      "explanation": "The regulars are waiting for the salesman Hickey to come for Harry's birthday.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-x-044",
+      "difficulty": "expert",
+      "prompt": "Who introduced the song \"I'm Still Here\" in Stephen Sondheim's Follies on Broadway in 1971?",
+      "answer": "Yvonne De Carlo",
+      "aliases": [
+        "De Carlo"
+      ],
+      "distractors": [
+        "Alexis Smith",
+        "Dorothy Collins",
+        "Elaine Stritch"
+      ],
+      "fillIn": true,
+      "explanation": "She had played Lily in the TV series The Munsters.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-x-045",
+      "difficulty": "expert",
+      "prompt": "Who wrote Top Girls, a 1982 play that begins with a dinner party of women from history and legend?",
+      "answer": "Caryl Churchill",
+      "aliases": [
+        "Churchill"
+      ],
+      "distractors": [
+        "Sarah Kane",
+        "Pam Gems",
+        "Timberlake Wertenbaker"
+      ],
+      "fillIn": true,
+      "explanation": "Its first production was at the Royal Court Theatre in London.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-x-046",
+      "difficulty": "expert",
+      "prompt": "Who sang \"Ol' Man River\" as Joe in the original 1927 Broadway production of Show Boat?",
+      "answer": "Jules Bledsoe",
+      "aliases": [
+        "Bledsoe"
+      ],
+      "distractors": [
+        "Paul Robeson",
+        "Todd Duncan",
+        "William Warfield"
+      ],
+      "fillIn": true,
+      "explanation": "The role of Joe had been written with Paul Robeson in mind, and he later played it in London.",
+      "tags": [
+        "stage"
+      ]
+    },
+    {
+      "id": "ent-x-047",
+      "difficulty": "expert",
+      "prompt": "Which company developed the Zork trilogy of text adventures for home computers in the early 1980s?",
+      "answer": "Infocom",
+      "aliases": [],
+      "distractors": [
+        "Sierra On-Line",
+        "Brøderbund",
+        "Adventure International"
+      ],
+      "fillIn": true,
+      "explanation": "Its founders included members of the MIT group that had written the original game.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-x-048",
+      "difficulty": "expert",
+      "prompt": "Who created the 1984 space trading game Elite together with David Braben?",
+      "answer": "Ian Bell",
+      "aliases": [],
+      "distractors": [
+        "Geoff Crammond",
+        "Matthew Smith",
+        "Jez San"
+      ],
+      "fillIn": false,
+      "explanation": "The game was first published by Acornsoft for the BBC Micro.",
+      "tags": [
+        "comics-and-games"
+      ]
+    },
+    {
+      "id": "ent-x-049",
+      "difficulty": "expert",
+      "prompt": "Which German animator made the silhouette film The Adventures of Prince Achmed (1926)?",
+      "answer": "Lotte Reiniger",
+      "aliases": [
+        "Reiniger"
+      ],
+      "distractors": [
+        "Oskar Fischinger",
+        "Hans Richter",
+        "Walter Ruttmann"
+      ],
+      "fillIn": true,
+      "explanation": "She made her figures from cut-out cardboard and thin sheets of lead.",
+      "tags": [
+        "comics-and-games",
+        "world"
+      ]
+    },
+    {
+      "id": "ent-x-050",
+      "difficulty": "expert",
+      "prompt": "On which DEC computer did MIT programmers write the 1962 game Spacewar!?",
+      "answer": "PDP-1",
+      "aliases": [],
+      "distractors": [
+        "PDP-8",
+        "PDP-11",
+        "VAX-11"
+      ],
+      "fillIn": false,
+      "explanation": "Steve Russell was the main programmer of the game.",
+      "tags": [
+        "comics-and-games"
+      ]
+    }
+  ]
+}

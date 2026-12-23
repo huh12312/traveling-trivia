@@ -1,0 +1,3981 @@
+{
+  "id": "marvel",
+  "name": "Marvel Movies",
+  "category": "movies",
+  "description": "Heroes, villains and Infinity Stones from the films of the Marvel Cinematic Universe.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mcu-e-001",
+      "difficulty": "easy",
+      "prompt": "In Iron Man, what is the name of the glowing power source in the middle of Tony Stark's chest?",
+      "answer": "Arc reactor",
+      "aliases": [
+        "The arc reactor",
+        "Miniature arc reactor"
+      ],
+      "distractors": [
+        "Repulsor",
+        "Power Stone",
+        "Pacemaker"
+      ],
+      "fillIn": true,
+      "explanation": "A miniature version built in captivity powers his first suit of armor and keeps shrapnel away from his heart.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-e-002",
+      "difficulty": "easy",
+      "prompt": "In Iron Man, what is the name of the computer assistant that runs Tony Stark's house and suit?",
+      "answer": "J.A.R.V.I.S.",
+      "aliases": [
+        "Jarvis",
+        "Just a Rather Very Intelligent System"
+      ],
+      "distractors": [
+        "F.R.I.D.A.Y.",
+        "Karen",
+        "Ultron"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Bettany provides the voice, years before he appears on screen as Vision.",
+      "tags": [
+        "allies",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-e-003",
+      "difficulty": "easy",
+      "prompt": "Who is Tony Stark's loyal personal assistant in Iron Man?",
+      "answer": "Pepper Potts",
+      "aliases": [
+        "Pepper",
+        "Virginia Potts",
+        "Virginia \"Pepper\" Potts",
+        "Miss Potts"
+      ],
+      "distractors": [
+        "Maria Hill",
+        "Christine Everhart",
+        "Jane Foster"
+      ],
+      "fillIn": true,
+      "explanation": "Gwyneth Paltrow plays her, and in Iron Man 2 Tony makes her head of his company.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-004",
+      "difficulty": "easy",
+      "prompt": "In the 2011 film Thor, what is the name of the hammer that only the worthy can lift?",
+      "answer": "Mjolnir",
+      "aliases": [
+        "Mjölnir",
+        "Mjollnir",
+        "Mjolner"
+      ],
+      "distractors": [
+        "Gungnir",
+        "Stormbreaker",
+        "Hofund"
+      ],
+      "fillIn": true,
+      "explanation": "Odin casts it down to Earth, where it lands in the desert of New Mexico.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-e-005",
+      "difficulty": "easy",
+      "prompt": "In the 2011 film Thor, which realm is Thor banished from?",
+      "answer": "Asgard",
+      "aliases": [],
+      "distractors": [
+        "Jotunheim",
+        "Vanaheim",
+        "Svartalfheim"
+      ],
+      "fillIn": true,
+      "explanation": "His father strips him of his powers and sends him to Earth to learn humility.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-e-006",
+      "difficulty": "easy",
+      "prompt": "Which rare metal is Captain America's round shield made of in Captain America: The First Avenger?",
+      "answer": "Vibranium",
+      "aliases": [],
+      "distractors": [
+        "Adamantium",
+        "Titanium",
+        "Uru"
+      ],
+      "fillIn": true,
+      "explanation": "Howard Stark says it is stronger than steel, a third of the weight and completely vibration absorbent.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-e-007",
+      "difficulty": "easy",
+      "prompt": "Who is Steve Rogers's best friend, a sergeant in the US Army, in Captain America: The First Avenger?",
+      "answer": "Bucky Barnes",
+      "aliases": [
+        "Bucky",
+        "James Barnes",
+        "James Buchanan Barnes",
+        "James \"Bucky\" Barnes",
+        "Sergeant Barnes"
+      ],
+      "distractors": [
+        "Sam Wilson",
+        "Phil Coulson",
+        "Howard Stark"
+      ],
+      "fillIn": true,
+      "explanation": "He falls from a train in the Alps during a mission to capture Arnim Zola.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-008",
+      "difficulty": "easy",
+      "prompt": "Which crimson-faced villain leads Hydra in Captain America: The First Avenger?",
+      "answer": "Red Skull",
+      "aliases": [
+        "The Red Skull",
+        "Johann Schmidt",
+        "Schmidt"
+      ],
+      "distractors": [
+        "Arnim Zola",
+        "Crossbones",
+        "Baron Zemo"
+      ],
+      "fillIn": true,
+      "explanation": "Hugo Weaving plays him; an early version of the super-soldier serum changed his face.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-009",
+      "difficulty": "easy",
+      "prompt": "What old-fashioned weapon does Hawkeye use in The Avengers (2012)?",
+      "answer": "Bow and arrow",
+      "aliases": [
+        "Bow",
+        "Bow and arrows",
+        "Bow & arrow",
+        "Bows and arrows",
+        "Arrows",
+        "Longbow"
+      ],
+      "distractors": [
+        "Sword",
+        "Slingshot",
+        "Spear"
+      ],
+      "fillIn": true,
+      "explanation": "He can choose from a range of trick arrowheads, including explosive ones.",
+      "tags": [
+        "objects",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-e-010",
+      "difficulty": "easy",
+      "prompt": "Which city do the alien Chitauri invade at the climax of The Avengers (2012)?",
+      "answer": "New York City",
+      "aliases": [
+        "New York",
+        "NYC",
+        "Manhattan",
+        "New York, New York"
+      ],
+      "distractors": [
+        "Washington, D.C.",
+        "Chicago",
+        "San Francisco"
+      ],
+      "fillIn": true,
+      "explanation": "A portal opens in the sky above Stark Tower to let the invaders through.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-e-011",
+      "difficulty": "easy",
+      "prompt": "Which eyepatch-wearing director of S.H.I.E.L.D. brings the heroes together in The Avengers (2012)?",
+      "answer": "Nick Fury",
+      "aliases": [
+        "Fury",
+        "Nicholas Fury",
+        "Director Fury",
+        "Nicholas J. Fury"
+      ],
+      "distractors": [
+        "Phil Coulson",
+        "Alexander Pierce",
+        "Everett Ross"
+      ],
+      "fillIn": true,
+      "explanation": "Samuel L. Jackson first played him in the post-credits scene of Iron Man.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-012",
+      "difficulty": "easy",
+      "prompt": "What food do the tired heroes eat in silence in the post-credits scene of The Avengers (2012)?",
+      "answer": "Shawarma",
+      "aliases": [
+        "Shwarma",
+        "Schawarma",
+        "Shawerma"
+      ],
+      "distractors": [
+        "Pizza",
+        "Hot dogs",
+        "Tacos"
+      ],
+      "fillIn": true,
+      "explanation": "Tony suggests trying it just after he falls back to the ground from the portal.",
+      "tags": [
+        "post-credits"
+      ]
+    },
+    {
+      "id": "mcu-e-013",
+      "difficulty": "easy",
+      "prompt": "Which member of the team says the same three words, one of them his own name, almost every time he speaks in Guardians of the Galaxy (2014)?",
+      "answer": "Groot",
+      "aliases": [
+        "Baby Groot"
+      ],
+      "distractors": [
+        "Drax",
+        "Yondu",
+        "Gamora"
+      ],
+      "fillIn": true,
+      "explanation": "Vin Diesel provides the voice, while Rocket acts as the translator.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-014",
+      "difficulty": "easy",
+      "prompt": "Which animal does Rocket, the gun-loving bounty hunter, look like in Guardians of the Galaxy (2014)?",
+      "answer": "Raccoon",
+      "aliases": [
+        "Racoon",
+        "A raccoon",
+        "Trash panda"
+      ],
+      "distractors": [
+        "Fox",
+        "Badger",
+        "Weasel"
+      ],
+      "fillIn": true,
+      "explanation": "Bradley Cooper voices him, and he claims not to know what the animal is.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-015",
+      "difficulty": "easy",
+      "prompt": "What is Star-Lord's real name in Guardians of the Galaxy (2014)?",
+      "answer": "Peter Quill",
+      "aliases": [
+        "Quill",
+        "Peter Jason Quill"
+      ],
+      "distractors": [
+        "Scott Lang",
+        "Stephen Strange",
+        "Clint Barton"
+      ],
+      "fillIn": true,
+      "explanation": "Chris Pratt plays him; he was taken from Earth by the Ravagers in 1988.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-016",
+      "difficulty": "easy",
+      "prompt": "What portable device does Star-Lord use to listen to his mixtape in Guardians of the Galaxy (2014)?",
+      "answer": "Walkman",
+      "aliases": [
+        "Sony Walkman",
+        "Cassette player",
+        "Tape player",
+        "Portable cassette player",
+        "Tape deck",
+        "Personal stereo"
+      ],
+      "distractors": [
+        "iPod",
+        "Discman",
+        "Boombox"
+      ],
+      "fillIn": true,
+      "explanation": "The tape inside is Awesome Mix Vol. 1, a gift from his mother.",
+      "tags": [
+        "soundtrack",
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-e-017",
+      "difficulty": "easy",
+      "prompt": "Which African nation, home of the world's most advanced technology, is the main setting of the 2018 film Black Panther?",
+      "answer": "Wakanda",
+      "aliases": [],
+      "distractors": [
+        "Zamunda",
+        "Genosha",
+        "Sokovia"
+      ],
+      "fillIn": true,
+      "explanation": "The country hides its wealth and poses as a poor nation of farmers.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-e-018",
+      "difficulty": "easy",
+      "prompt": "Who is crowned king early in the 2018 film Black Panther?",
+      "answer": "T'Challa",
+      "aliases": [],
+      "distractors": [
+        "T'Chaka",
+        "N'Jobu",
+        "M'Baku"
+      ],
+      "fillIn": false,
+      "explanation": "Chadwick Boseman plays him; the character first appears in Captain America: Civil War.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-019",
+      "difficulty": "easy",
+      "prompt": "What is the name of the king's brilliant younger sister, who designs his suits, in Black Panther (2018)?",
+      "answer": "Shuri",
+      "aliases": [
+        "Princess Shuri"
+      ],
+      "distractors": [
+        "Okoye",
+        "Nakia",
+        "Ramonda"
+      ],
+      "fillIn": true,
+      "explanation": "Letitia Wright plays her, and her laboratory sits inside a vibranium mine.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-020",
+      "difficulty": "easy",
+      "prompt": "Which former U.S. Navy SEAL challenges his cousin for the throne in Black Panther (2018)?",
+      "answer": "Killmonger",
+      "aliases": [
+        "Erik Killmonger",
+        "Erik Stevens",
+        "N'Jadaka",
+        "Erik \"Killmonger\" Stevens",
+        "Eric Killmonger"
+      ],
+      "distractors": [
+        "Ulysses Klaue",
+        "M'Baku",
+        "W'Kabi"
+      ],
+      "fillIn": true,
+      "explanation": "Michael B. Jordan plays him, a man abandoned in Oakland as a boy.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-021",
+      "difficulty": "easy",
+      "prompt": "Which school friend finds out that Peter Parker is a superhero in Spider-Man: Homecoming?",
+      "answer": "Ned Leeds",
+      "aliases": [
+        "Ned"
+      ],
+      "distractors": [
+        "Flash Thompson",
+        "Harry Osborn",
+        "Liz Toomes"
+      ],
+      "fillIn": true,
+      "explanation": "He drops a Lego Death Star in shock when he sees Peter on the bedroom ceiling.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-022",
+      "difficulty": "easy",
+      "prompt": "Which villain attacks from the air with a pair of mechanical wings in Spider-Man: Homecoming?",
+      "answer": "Vulture",
+      "aliases": [
+        "The Vulture",
+        "Adrian Toomes",
+        "Toomes"
+      ],
+      "distractors": [
+        "Shocker",
+        "Mysterio",
+        "Green Goblin"
+      ],
+      "fillIn": true,
+      "explanation": "Michael Keaton plays him, a salvage boss who steals alien technology.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-023",
+      "difficulty": "easy",
+      "prompt": "In which New York City borough does Peter Parker live in Spider-Man: Homecoming?",
+      "answer": "Queens",
+      "aliases": [],
+      "distractors": [
+        "Brooklyn",
+        "The Bronx",
+        "Staten Island"
+      ],
+      "fillIn": true,
+      "explanation": "He shares an apartment there with his Aunt May, played by Marisa Tomei.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-e-024",
+      "difficulty": "easy",
+      "prompt": "How many Infinity Stones does Thanos set out to collect in Avengers: Infinity War?",
+      "answer": "Six",
+      "aliases": [
+        "Six stones"
+      ],
+      "distractors": [
+        "Five",
+        "Seven",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "They are Space, Reality, Power, Soul, Time and Mind.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-e-025",
+      "difficulty": "easy",
+      "prompt": "What gesture does Thanos make to wipe out half of all life in Avengers: Infinity War?",
+      "answer": "He snaps his fingers",
+      "aliases": [
+        "Snap",
+        "Finger snap",
+        "Snaps his fingers"
+      ],
+      "distractors": [
+        "He claps his hands",
+        "He clenches his fist",
+        "He points at the sky"
+      ],
+      "fillIn": false,
+      "explanation": "He does it in Wakanda after taking the last stone he needs from Vision.",
+      "tags": [
+        "plot",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-e-026",
+      "difficulty": "easy",
+      "prompt": "What do the heroes use in Avengers: Endgame to fetch the Infinity Stones after Thanos destroys them?",
+      "answer": "Time travel",
+      "aliases": [
+        "A time machine",
+        "Time machine",
+        "Travelling through time",
+        "Traveling through time",
+        "Time heist"
+      ],
+      "distractors": [
+        "Cloning",
+        "Invisibility",
+        "Teleportation"
+      ],
+      "fillIn": true,
+      "explanation": "They jump through the Quantum Realm to 2012, 2013, 2014 and 1970.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-e-027",
+      "difficulty": "easy",
+      "prompt": "Which number completes Morgan's bedtime line to her dad in Avengers: Endgame, \"I love you...\"?",
+      "answer": "3000",
+      "aliases": [
+        "3,000",
+        "Three thousand",
+        "3000 times"
+      ],
+      "distractors": [
+        "1000",
+        "5000",
+        "10,000"
+      ],
+      "fillIn": false,
+      "explanation": "Tony repeats the words at the end of the recorded message his family and friends hear after his death.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-e-028",
+      "difficulty": "easy",
+      "prompt": "Who is Thor's fearsome elder sister in Thor: Ragnarok?",
+      "answer": "Hela",
+      "aliases": [],
+      "distractors": [
+        "Sif",
+        "Frigga",
+        "Valkyrie"
+      ],
+      "fillIn": false,
+      "explanation": "Cate Blanchett plays her, the goddess of death and Odin's firstborn.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-029",
+      "difficulty": "easy",
+      "prompt": "What piece of clothing helps the hero fly and seems to have a mind of its own in Doctor Strange (2016)?",
+      "answer": "A cloak",
+      "aliases": [
+        "Cape",
+        "Cloak of Levitation",
+        "The Cloak of Levitation",
+        "Red cloak",
+        "Levitation cloak"
+      ],
+      "distractors": [
+        "A hat",
+        "A pair of boots",
+        "A pair of gloves"
+      ],
+      "fillIn": true,
+      "explanation": "It is a relic that chooses its own wearer.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-e-030",
+      "difficulty": "easy",
+      "prompt": "What is Stephen Strange's job at the start of Doctor Strange (2016)?",
+      "answer": "Surgeon",
+      "aliases": [
+        "Neurosurgeon",
+        "Brain surgeon",
+        "Neuro surgeon"
+      ],
+      "distractors": [
+        "Lawyer",
+        "Dentist",
+        "Stage magician"
+      ],
+      "fillIn": true,
+      "explanation": "A car crash badly damages his hands and ends his career in the operating room.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-031",
+      "difficulty": "easy",
+      "prompt": "What is the name of the orange cat in Captain Marvel?",
+      "answer": "Goose",
+      "aliases": [],
+      "distractors": [
+        "Maverick",
+        "Iceman",
+        "Merlin"
+      ],
+      "fillIn": true,
+      "explanation": "The name is a nod to Top Gun, in which Goose is Maverick's flying partner.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-032",
+      "difficulty": "easy",
+      "prompt": "What special ability does Wanda's twin brother Pietro have in Avengers: Age of Ultron?",
+      "answer": "Super speed",
+      "aliases": [
+        "Speed",
+        "Superspeed",
+        "Superhuman speed",
+        "Running fast",
+        "Super fast running",
+        "Enhanced speed"
+      ],
+      "distractors": [
+        "Mind reading",
+        "Super strength",
+        "Invisibility"
+      ],
+      "fillIn": true,
+      "explanation": "Hydra experiments with Loki's scepter gave both of the twins their powers.",
+      "tags": [
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-e-033",
+      "difficulty": "easy",
+      "prompt": "What weapons does Ivan Vanko swing at Tony Stark on the Monaco racetrack in Iron Man 2?",
+      "answer": "Electric whips",
+      "aliases": [
+        "Whips",
+        "Whip",
+        "Energy whips",
+        "Electrified whips",
+        "Electric whip",
+        "Laser whips"
+      ],
+      "distractors": [
+        "Ice axes",
+        "Flaming swords",
+        "Spiked hammers"
+      ],
+      "fillIn": false,
+      "explanation": "Mickey Rourke plays Vanko, who builds his own version of Stark technology.",
+      "tags": [
+        "objects",
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-034",
+      "difficulty": "easy",
+      "prompt": "What is the hero name of Sam Wilson, who flies with a winged jetpack, in Captain America: The Winter Soldier?",
+      "answer": "Falcon",
+      "aliases": [
+        "The Falcon"
+      ],
+      "distractors": [
+        "Hawkeye",
+        "War Machine",
+        "Vulture"
+      ],
+      "fillIn": true,
+      "explanation": "He first meets Steve Rogers while the two are out running in Washington, D.C.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-035",
+      "difficulty": "easy",
+      "prompt": "Which \"living planet\" turns out to be Peter Quill's father in Guardians of the Galaxy Vol. 2?",
+      "answer": "Ego",
+      "aliases": [
+        "Ego the Living Planet",
+        "Ego the Planet"
+      ],
+      "distractors": [
+        "Yondu",
+        "Stakar",
+        "Taserface"
+      ],
+      "fillIn": true,
+      "explanation": "Kurt Russell plays him, a Celestial who has fathered children on many worlds.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-036",
+      "difficulty": "easy",
+      "prompt": "Who posed as Natasha Romanoff's younger sister in Ohio and also trained in the Red Room, in Black Widow (2021)?",
+      "answer": "Yelena Belova",
+      "aliases": [
+        "Yelena",
+        "Elena Belova"
+      ],
+      "distractors": [
+        "Melina Vostokoff",
+        "Antonia Dreykov",
+        "Maria Hill"
+      ],
+      "fillIn": true,
+      "explanation": "Florence Pugh plays her, and the two reunite years later to take on the Red Room.",
+      "tags": [
+        "heroes",
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-037",
+      "difficulty": "easy",
+      "prompt": "Counting visitors from other universes, how many Spider-Men fight side by side in Spider-Man: No Way Home?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "Tobey Maguire and Andrew Garfield return to join Tom Holland.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-038",
+      "difficulty": "easy",
+      "prompt": "Which villain attacks Peter Parker with four mechanical arms on a bridge in Spider-Man: No Way Home?",
+      "answer": "Doctor Octopus",
+      "aliases": [
+        "Doc Ock",
+        "Otto Octavius",
+        "Dr. Octopus",
+        "Dr. Otto Octavius",
+        "Doctor Otto Octavius",
+        "Octavius",
+        "Doc Oc"
+      ],
+      "distractors": [
+        "Green Goblin",
+        "Electro",
+        "Sandman"
+      ],
+      "fillIn": true,
+      "explanation": "Alfred Molina plays him, as he did in Spider-Man 2 in 2004.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-039",
+      "difficulty": "easy",
+      "prompt": "Which former Avenger hunts America Chavez for her powers in Doctor Strange in the Multiverse of Madness?",
+      "answer": "Wanda Maximoff",
+      "aliases": [
+        "Wanda",
+        "Scarlet Witch",
+        "The Scarlet Witch"
+      ],
+      "distractors": [
+        "Clint Barton",
+        "Bruce Banner",
+        "Sam Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "She wants to reach a universe where she can live with her two sons.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-e-040",
+      "difficulty": "easy",
+      "prompt": "Which scientist wields Thor's old hammer and becomes the Mighty Thor in Thor: Love and Thunder?",
+      "answer": "Jane Foster",
+      "aliases": [
+        "Jane",
+        "Dr. Jane Foster",
+        "Doctor Jane Foster"
+      ],
+      "distractors": [
+        "Darcy Lewis",
+        "Helen Cho",
+        "Betty Ross"
+      ],
+      "fillIn": true,
+      "explanation": "Natalie Portman plays her; the hammer's magic gives her strength during an illness.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-041",
+      "difficulty": "easy",
+      "prompt": "Which very noisy animals pull Thor's flying longship in Thor: Love and Thunder?",
+      "answer": "Goats",
+      "aliases": [
+        "Goat",
+        "Two goats",
+        "Screaming goats"
+      ],
+      "distractors": [
+        "Horses",
+        "Wolves",
+        "Rams"
+      ],
+      "fillIn": true,
+      "explanation": "They are named Toothgnasher and Toothgrinder, and they rarely stop screaming.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-042",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Lylla, the childhood friend of Rocket, in Guardians of the Galaxy Vol. 3?",
+      "answer": "Otter",
+      "aliases": [
+        "An otter"
+      ],
+      "distractors": [
+        "Rabbit",
+        "Walrus",
+        "Squirrel"
+      ],
+      "fillIn": true,
+      "explanation": "She has mechanical arms, and Linda Cardellini provides her voice.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-e-043",
+      "difficulty": "easy",
+      "prompt": "Which actor returns as Wolverine in the 2024 film Deadpool & Wolverine?",
+      "answer": "Hugh Jackman",
+      "aliases": [
+        "Jackman"
+      ],
+      "distractors": [
+        "Chris Hemsworth",
+        "Ryan Reynolds",
+        "Chris Evans"
+      ],
+      "fillIn": true,
+      "explanation": "He first played the character in X-Men in 2000.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-e-044",
+      "difficulty": "easy",
+      "prompt": "What is Deadpool's everyday name in the 2024 film Deadpool & Wolverine?",
+      "answer": "Wade Wilson",
+      "aliases": [
+        "Wade",
+        "Wade Winston Wilson"
+      ],
+      "distractors": [
+        "Peter Wisdom",
+        "James Howlett",
+        "Remy LeBeau"
+      ],
+      "fillIn": true,
+      "explanation": "At the start of the film he has given up being a hero and sells used cars.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-e-045",
+      "difficulty": "easy",
+      "prompt": "What color is the Hulk that President Ross turns into in Captain America: Brave New World?",
+      "answer": "Red",
+      "aliases": [
+        "Bright red",
+        "Red Hulk",
+        "Crimson"
+      ],
+      "distractors": [
+        "Gray",
+        "Blue",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "He wrecks part of the White House before Sam Wilson reaches him by recalling walks among the cherry blossoms.",
+      "tags": [
+        "powers",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-e-046",
+      "difficulty": "easy",
+      "prompt": "Who is Tony Stark's driver and bodyguard in Iron Man, played by the film's director?",
+      "answer": "Happy Hogan",
+      "aliases": [
+        "Happy",
+        "Harold Hogan",
+        "Harold \"Happy\" Hogan"
+      ],
+      "distractors": [
+        "Phil Coulson",
+        "James Rhodes",
+        "Obadiah Stane"
+      ],
+      "fillIn": true,
+      "explanation": "Jon Favreau directed Iron Man and also plays him.",
+      "tags": [
+        "allies",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the superhero name of Ben Grimm, the team member made of orange rock, in The Fantastic Four: First Steps?",
+      "answer": "The Thing",
+      "aliases": [],
+      "distractors": [
+        "Mister Fantastic",
+        "Human Torch",
+        "Galactus"
+      ],
+      "fillIn": true,
+      "explanation": "Ebon Moss-Bachrach plays him, Reed Richards's best friend and the team's pilot.",
+      "tags": [
+        "heroes",
+        "teams"
+      ]
+    },
+    {
+      "id": "mcu-e-048",
+      "difficulty": "easy",
+      "prompt": "What power, besides making force fields, does Sue Storm have in The Fantastic Four: First Steps?",
+      "answer": "Invisibility",
+      "aliases": [
+        "Turning invisible",
+        "Becoming invisible",
+        "Being invisible",
+        "She can turn invisible",
+        "Invisible"
+      ],
+      "distractors": [
+        "Stretching",
+        "Bursting into flame",
+        "Mind reading"
+      ],
+      "fillIn": true,
+      "explanation": "Vanessa Kirby plays her; in the film she also leads the peacemaking Future Foundation.",
+      "tags": [
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-e-049",
+      "difficulty": "easy",
+      "prompt": "What happens when Carol Danvers, Monica Rambeau and Kamala Khan use their powers at the same time in The Marvels?",
+      "answer": "They swap places",
+      "aliases": [],
+      "distractors": [
+        "They fall asleep",
+        "They turn invisible",
+        "They travel back in time"
+      ],
+      "fillIn": false,
+      "explanation": "Their light-based powers have become tangled together.",
+      "tags": [
+        "powers",
+        "teams"
+      ]
+    },
+    {
+      "id": "mcu-e-050",
+      "difficulty": "easy",
+      "prompt": "Which villain, exiled to the Quantum Realm, is the main enemy in Ant-Man and the Wasp: Quantumania?",
+      "answer": "Kang the Conqueror",
+      "aliases": [
+        "Kang",
+        "The Conqueror"
+      ],
+      "distractors": [
+        "M.O.D.O.K.",
+        "Ronan the Accuser",
+        "Lord Krylar"
+      ],
+      "fillIn": true,
+      "explanation": "Jonathan Majors plays him, a traveler who can move between universes.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-001",
+      "difficulty": "medium",
+      "prompt": "Which fellow captive helps Tony Stark build his first suit of armor in Iron Man?",
+      "answer": "Ho Yinsen",
+      "aliases": [
+        "Yinsen",
+        "Dr. Yinsen",
+        "Doctor Yinsen",
+        "Professor Yinsen",
+        "Dr. Ho Yinsen"
+      ],
+      "distractors": [
+        "Abu Bakaar",
+        "Raza",
+        "Erik Selvig"
+      ],
+      "fillIn": true,
+      "explanation": "He is also the doctor who saves Tony's life with an electromagnet.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-002",
+      "difficulty": "medium",
+      "prompt": "Which business partner of Tony Stark turns out to be the main villain of Iron Man?",
+      "answer": "Obadiah Stane",
+      "aliases": [
+        "Stane",
+        "Obadiah",
+        "Iron Monger"
+      ],
+      "distractors": [
+        "Justin Hammer",
+        "Aldrich Killian",
+        "Ivan Vanko"
+      ],
+      "fillIn": true,
+      "explanation": "Jeff Bridges plays him; he builds a much larger suit of his own.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-003",
+      "difficulty": "medium",
+      "prompt": "What is James Rhodes's War Machine armor renamed in Iron Man 3?",
+      "answer": "Iron Patriot",
+      "aliases": [
+        "The Iron Patriot"
+      ],
+      "distractors": [
+        "Iron Legion",
+        "Iron Monger",
+        "Rescue"
+      ],
+      "fillIn": true,
+      "explanation": "It gets a red, white and blue paint job and is later hijacked by the villains.",
+      "tags": [
+        "objects",
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-m-004",
+      "difficulty": "medium",
+      "prompt": "Which washed-up British actor is hired to play the Mandarin in Iron Man 3?",
+      "answer": "Trevor Slattery",
+      "aliases": [
+        "Trevor",
+        "Slattery"
+      ],
+      "distractors": [
+        "Eric Savin",
+        "Quentin Beck",
+        "Aldrich Killian"
+      ],
+      "fillIn": true,
+      "explanation": "Ben Kingsley plays him, and he returns in Shang-Chi and the Legend of the Ten Rings.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-005",
+      "difficulty": "medium",
+      "prompt": "Which monstrous villain fights the Hulk in Harlem at the climax of The Incredible Hulk (2008)?",
+      "answer": "Abomination",
+      "aliases": [
+        "The Abomination",
+        "Emil Blonsky",
+        "Blonsky"
+      ],
+      "distractors": [
+        "The Leader",
+        "Red Skull",
+        "Whiplash"
+      ],
+      "fillIn": true,
+      "explanation": "He starts out as a soldier played by Tim Roth and asks for more and more power.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-006",
+      "difficulty": "medium",
+      "prompt": "Which astrophysicist, Jane Foster's mentor, does Loki control with the scepter in The Avengers (2012)?",
+      "answer": "Erik Selvig",
+      "aliases": [
+        "Selvig",
+        "Dr. Selvig",
+        "Dr. Erik Selvig",
+        "Doctor Selvig",
+        "Eric Selvig"
+      ],
+      "distractors": [
+        "Arnim Zola",
+        "Hank Pym",
+        "Abraham Erskine"
+      ],
+      "fillIn": true,
+      "explanation": "Stellan Skarsgård plays him; he helps to build the machine that opens the portal.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the name of the rainbow bridge in the 2011 film Thor?",
+      "answer": "Bifrost",
+      "aliases": [
+        "Bifröst",
+        "The Bifrost Bridge",
+        "Bifrost Bridge"
+      ],
+      "distractors": [
+        "Yggdrasil",
+        "Valhalla",
+        "Himinbjorg"
+      ],
+      "fillIn": true,
+      "explanation": "Thor smashes it with his hammer to stop Loki from destroying Jotunheim.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-008",
+      "difficulty": "medium",
+      "prompt": "Which all-seeing gatekeeper, played by Idris Elba, first appears in the 2011 film Thor?",
+      "answer": "Heimdall",
+      "aliases": [
+        "Heimdal"
+      ],
+      "distractors": [
+        "Volstagg",
+        "Fandral",
+        "Hogun"
+      ],
+      "fillIn": true,
+      "explanation": "He can see and hear across the Nine Realms, and he guards the way in and out of Asgard.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-009",
+      "difficulty": "medium",
+      "prompt": "Which British agent trains Steve Rogers and falls for him in Captain America: The First Avenger?",
+      "answer": "Peggy Carter",
+      "aliases": [
+        "Peggy",
+        "Agent Carter",
+        "Margaret Carter",
+        "Agent Peggy Carter"
+      ],
+      "distractors": [
+        "Maria Hill",
+        "Betty Ross",
+        "Sharon Carter"
+      ],
+      "fillIn": true,
+      "explanation": "Hayley Atwell plays her; she and Steve make a date for a dance that he misses.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-010",
+      "difficulty": "medium",
+      "prompt": "What name is given to the glowing blue cube that Red Skull steals in Captain America: The First Avenger?",
+      "answer": "The Tesseract",
+      "aliases": [],
+      "distractors": [
+        "The Aether",
+        "The Orb",
+        "The Casket"
+      ],
+      "fillIn": true,
+      "explanation": "It holds the Space Stone, though that is revealed only in later films.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-m-011",
+      "difficulty": "medium",
+      "prompt": "Which Infinity Stone is found inside Loki's scepter in Avengers: Age of Ultron?",
+      "answer": "Mind Stone",
+      "aliases": [
+        "Mind",
+        "The Mind Gem"
+      ],
+      "distractors": [
+        "Soul Stone",
+        "Power Stone",
+        "Reality Stone"
+      ],
+      "fillIn": true,
+      "explanation": "It ends up in the forehead of the newly created Vision.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-m-012",
+      "difficulty": "medium",
+      "prompt": "Which secret organization has been hiding inside S.H.I.E.L.D. in Captain America: The Winter Soldier?",
+      "answer": "Hydra",
+      "aliases": [
+        "H.Y.D.R.A."
+      ],
+      "distractors": [
+        "A.I.M.",
+        "Leviathan",
+        "The Ten Rings"
+      ],
+      "fillIn": true,
+      "explanation": "Arnim Zola's computerized mind explains how it grew there for decades.",
+      "tags": [
+        "teams",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-013",
+      "difficulty": "medium",
+      "prompt": "Which hammer-wielding Kree fanatic is the main villain of Guardians of the Galaxy (2014)?",
+      "answer": "Ronan the Accuser",
+      "aliases": [
+        "Ronan",
+        "The Accuser"
+      ],
+      "distractors": [
+        "Korath",
+        "Yondu",
+        "Dar-Benn"
+      ],
+      "fillIn": true,
+      "explanation": "Lee Pace plays him, and he returns in Captain Marvel.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-014",
+      "difficulty": "medium",
+      "prompt": "What is the name of Gamora's blue-skinned adoptive sister in Guardians of the Galaxy (2014)?",
+      "answer": "Nebula",
+      "aliases": [],
+      "distractors": [
+        "Mantis",
+        "Ayesha",
+        "Proxima Midnight"
+      ],
+      "fillIn": true,
+      "explanation": "Karen Gillan plays her; Thanos replaced parts of her body whenever she lost a fight.",
+      "tags": [
+        "villains",
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-015",
+      "difficulty": "medium",
+      "prompt": "Which outpost is built inside the giant severed head of a Celestial in Guardians of the Galaxy (2014)?",
+      "answer": "Knowhere",
+      "aliases": [
+        "Nowhere"
+      ],
+      "distractors": [
+        "Xandar",
+        "Contraxia",
+        "Morag"
+      ],
+      "fillIn": true,
+      "explanation": "The Collector keeps his museum there, and miners once dug the head for its rare tissue.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-m-016",
+      "difficulty": "medium",
+      "prompt": "What does Star-Lord challenge Ronan to at the end of Guardians of the Galaxy (2014)?",
+      "answer": "A dance-off",
+      "aliases": [
+        "Dance battle",
+        "Dancing",
+        "A dance",
+        "Dance contest",
+        "Dance competition"
+      ],
+      "distractors": [
+        "A staring contest",
+        "A singing contest",
+        "An arm-wrestling match"
+      ],
+      "fillIn": true,
+      "explanation": "It distracts Ronan just long enough for Rocket and Drax to break his weapon.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-017",
+      "difficulty": "medium",
+      "prompt": "How does Yondu control his deadly flying arrow in Guardians of the Galaxy (2014)?",
+      "answer": "By whistling",
+      "aliases": [
+        "Whistling",
+        "He whistles",
+        "Whistle",
+        "Whistles",
+        "With a whistle"
+      ],
+      "distractors": [
+        "By clapping",
+        "With a joystick",
+        "By humming"
+      ],
+      "fillIn": true,
+      "explanation": "Michael Rooker plays the Ravager captain, and the arrow is made of yaka metal.",
+      "tags": [
+        "powers",
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-m-018",
+      "difficulty": "medium",
+      "prompt": "Which Eastern European country's capital is lifted into the sky in Avengers: Age of Ultron?",
+      "answer": "Sokovia",
+      "aliases": [],
+      "distractors": [
+        "Latveria",
+        "Transia",
+        "Symkaria"
+      ],
+      "fillIn": true,
+      "explanation": "Ultron plans to drop the city like a meteor and wipe out humanity.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-019",
+      "difficulty": "medium",
+      "prompt": "Whose secret family farmhouse do the heroes use as a hideout in Avengers: Age of Ultron?",
+      "answer": "Hawkeye",
+      "aliases": [
+        "Clint Barton",
+        "Clint",
+        "Barton",
+        "Hawkeye's"
+      ],
+      "distractors": [
+        "Nick Fury",
+        "War Machine",
+        "Bruce Banner"
+      ],
+      "fillIn": true,
+      "explanation": "Linda Cardellini plays his wife, Laura, who is expecting their third child.",
+      "tags": [
+        "heroes",
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the name of Scott Lang's fast-talking best friend in Ant-Man (2015)?",
+      "answer": "Luis",
+      "aliases": [
+        "Louis"
+      ],
+      "distractors": [
+        "Kurt",
+        "Dave",
+        "Hank"
+      ],
+      "fillIn": true,
+      "explanation": "Michael Peña plays him, a former cellmate who tells long and winding stories.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-021",
+      "difficulty": "medium",
+      "prompt": "Which grieving Sokovian colonel sets the heroes against each other in Captain America: Civil War?",
+      "answer": "Helmut Zemo",
+      "aliases": [
+        "Zemo",
+        "Baron Zemo",
+        "Colonel Zemo",
+        "Colonel Helmut Zemo"
+      ],
+      "distractors": [
+        "Brock Rumlow",
+        "Vasily Karpov",
+        "Wolfgang von Strucker"
+      ],
+      "fillIn": true,
+      "explanation": "Daniel Brühl plays him; his family died in the events of Avengers: Age of Ultron.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-022",
+      "difficulty": "medium",
+      "prompt": "What surprising new trick does Scott Lang use in the airport battle in Captain America: Civil War?",
+      "answer": "He grows to giant size",
+      "aliases": [],
+      "distractors": [
+        "He turns invisible",
+        "He controls metal",
+        "He splits into copies"
+      ],
+      "fillIn": false,
+      "explanation": "Spider-Man brings him down by wrapping his legs in webbing.",
+      "tags": [
+        "powers",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-023",
+      "difficulty": "medium",
+      "prompt": "How does the hero of Doctor Strange (2016) wear down Dormammu until he agrees to a bargain?",
+      "answer": "He traps him in a time loop",
+      "aliases": [],
+      "distractors": [
+        "He steals his cloak",
+        "He shrinks him",
+        "He puts him to sleep"
+      ],
+      "fillIn": false,
+      "explanation": "Dormammu kills him over and over, but each time the same moment starts again.",
+      "tags": [
+        "plot",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Infinity Stone is kept in the Eye of Agamotto in Doctor Strange (2016)?",
+      "answer": "Time Stone",
+      "aliases": [
+        "Time",
+        "The Time Gem"
+      ],
+      "distractors": [
+        "Mind Stone",
+        "Space Stone",
+        "Soul Stone"
+      ],
+      "fillIn": true,
+      "explanation": "Wong reveals at the end of the film that the relic holds one.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-m-025",
+      "difficulty": "medium",
+      "prompt": "Which junk-covered planet does the Grandmaster rule in Thor: Ragnarok?",
+      "answer": "Sakaar",
+      "aliases": [],
+      "distractors": [
+        "Contraxia",
+        "Xandar",
+        "Nidavellir"
+      ],
+      "fillIn": true,
+      "explanation": "Wormholes dump lost things there, and gladiators fight in its arena.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-m-026",
+      "difficulty": "medium",
+      "prompt": "Which part of his body does Thor lose in the final battle of Thor: Ragnarok?",
+      "answer": "His right eye",
+      "aliases": [
+        "Eye",
+        "An eye",
+        "Right eye",
+        "One eye",
+        "One of his eyes"
+      ],
+      "distractors": [
+        "His left hand",
+        "His right ear",
+        "His left foot"
+      ],
+      "fillIn": false,
+      "explanation": "In Avengers: Infinity War, Rocket gives him a mechanical replacement.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-027",
+      "difficulty": "medium",
+      "prompt": "What is the name of the all-female royal guard in Black Panther (2018)?",
+      "answer": "Dora Milaje",
+      "aliases": [
+        "The Dora Milaje",
+        "Dora Milaj"
+      ],
+      "distractors": [
+        "Jabari",
+        "War Dogs",
+        "Valkyries"
+      ],
+      "fillIn": true,
+      "explanation": "Okoye, played by Danai Gurira, is their general.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "mcu-m-028",
+      "difficulty": "medium",
+      "prompt": "What type of plant gives its powers to the king in Black Panther (2018)?",
+      "answer": "Heart-shaped herb",
+      "aliases": [
+        "Herb",
+        "The heart-shaped herb",
+        "Heart shaped herb",
+        "A herb"
+      ],
+      "distractors": [
+        "Star-shaped mushroom",
+        "Moon-shaped berry",
+        "Silver fern"
+      ],
+      "fillIn": false,
+      "explanation": "Killmonger orders the garden where it grows to be burned.",
+      "tags": [
+        "objects",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-m-029",
+      "difficulty": "medium",
+      "prompt": "On which planet does Thanos sacrifice Gamora in Avengers: Infinity War?",
+      "answer": "Vormir",
+      "aliases": [],
+      "distractors": [
+        "Morag",
+        "Nidavellir",
+        "Sakaar"
+      ],
+      "fillIn": true,
+      "explanation": "The Soul Stone can be won only by giving up someone you love.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the name of the axe that Thor has made for him in Avengers: Infinity War?",
+      "answer": "Stormbreaker",
+      "aliases": [],
+      "distractors": [
+        "Hofund",
+        "Gungnir",
+        "Jarnbjorn"
+      ],
+      "fillIn": true,
+      "explanation": "Its handle is one of Groot's arms.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-m-031",
+      "difficulty": "medium",
+      "prompt": "Which shape-shifting aliens are hiding on Earth in Captain Marvel?",
+      "answer": "Skrulls",
+      "aliases": [
+        "Skrull",
+        "The Skrulls"
+      ],
+      "distractors": [
+        "Kree",
+        "Chitauri",
+        "Sakaarans"
+      ],
+      "fillIn": true,
+      "explanation": "Their leader, played by Ben Mendelsohn, turns out to be looking for a home for his people.",
+      "tags": [
+        "teams",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-m-032",
+      "difficulty": "medium",
+      "prompt": "Through the roof of which video rental store does Carol Danvers crash in Captain Marvel?",
+      "answer": "Blockbuster",
+      "aliases": [
+        "Blockbuster Video"
+      ],
+      "distractors": [
+        "Hollywood Video",
+        "Family Video",
+        "Movie Gallery"
+      ],
+      "fillIn": true,
+      "explanation": "She falls from the sky into the store, in a story set in 1995.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-m-033",
+      "difficulty": "medium",
+      "prompt": "Which animal frees Scott Lang from the Quantum Realm by walking across the controls in Avengers: Endgame?",
+      "answer": "A rat",
+      "aliases": [
+        "Rat"
+      ],
+      "distractors": [
+        "A dog",
+        "A squirrel",
+        "A pigeon"
+      ],
+      "fillIn": true,
+      "explanation": "He has been gone for five years, although only five hours have passed for him.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-034",
+      "difficulty": "medium",
+      "prompt": "Which online video game is Korg found playing at Thor's home in Avengers: Endgame?",
+      "answer": "Fortnite",
+      "aliases": [],
+      "distractors": [
+        "Minecraft",
+        "Overwatch",
+        "Apex Legends"
+      ],
+      "fillIn": true,
+      "explanation": "Thor threatens another player who has been rude to Korg.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-035",
+      "difficulty": "medium",
+      "prompt": "Which villain poses as a hero from another Earth in Spider-Man: Far From Home?",
+      "answer": "Mysterio",
+      "aliases": [
+        "Quentin Beck",
+        "Beck"
+      ],
+      "distractors": [
+        "Chameleon",
+        "Vulture",
+        "Electro"
+      ],
+      "fillIn": true,
+      "explanation": "Jake Gyllenhaal plays him; his giant monsters are illusions made with drones.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-036",
+      "difficulty": "medium",
+      "prompt": "What job do Shang-Chi and Katy have in San Francisco in Shang-Chi and the Legend of the Ten Rings?",
+      "answer": "Parking valets",
+      "aliases": [
+        "Valet",
+        "Valets",
+        "Valet parkers",
+        "Valet parking",
+        "Parking attendants",
+        "Hotel valets",
+        "Car valets",
+        "Parking cars"
+      ],
+      "distractors": [
+        "Bus drivers",
+        "Pizza couriers",
+        "Bike messengers"
+      ],
+      "fillIn": false,
+      "explanation": "They park cars for guests at a hotel.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the name of Shang-Chi's thousand-year-old father in Shang-Chi and the Legend of the Ten Rings?",
+      "answer": "Wenwu",
+      "aliases": [
+        "Xu Wenwu",
+        "Wen Wu"
+      ],
+      "distractors": [
+        "Razor Fist",
+        "Death Dealer",
+        "Ying Nan"
+      ],
+      "fillIn": true,
+      "explanation": "Tony Leung plays him, the leader of a secret army of warriors.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-038",
+      "difficulty": "medium",
+      "prompt": "What is the hero name of Alexei Shostakov, the Soviet super-soldier in Black Widow (2021)?",
+      "answer": "Red Guardian",
+      "aliases": [
+        "The Red Guardian"
+      ],
+      "distractors": [
+        "Crimson Dynamo",
+        "Winter Soldier",
+        "Taskmaster"
+      ],
+      "fillIn": true,
+      "explanation": "David Harbour plays him, a father figure who can barely fit into his old costume.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-m-039",
+      "difficulty": "medium",
+      "prompt": "Which gigantic cosmic beings created the heroes of Eternals (2021)?",
+      "answer": "The Celestials",
+      "aliases": [
+        "Celestial",
+        "Celestials"
+      ],
+      "distractors": [
+        "The Deviants",
+        "The Watchers",
+        "The Kree"
+      ],
+      "fillIn": true,
+      "explanation": "The Celestials plant the seeds of new members of their kind inside planets, including Earth.",
+      "tags": [
+        "teams",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-m-040",
+      "difficulty": "medium",
+      "prompt": "At which famous landmark does the final battle of Spider-Man: No Way Home take place?",
+      "answer": "Statue of Liberty",
+      "aliases": [
+        "The Statue of Liberty",
+        "Liberty Island",
+        "Lady Liberty"
+      ],
+      "distractors": [
+        "Empire State Building",
+        "Brooklyn Bridge",
+        "Chrysler Building"
+      ],
+      "fillIn": true,
+      "explanation": "It is covered in scaffolding while a huge copy of Captain America's shield is added.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-m-041",
+      "difficulty": "medium",
+      "prompt": "Which villain is responsible for the death of Aunt May in Spider-Man: No Way Home?",
+      "answer": "Green Goblin",
+      "aliases": [
+        "The Green Goblin",
+        "Norman Osborn",
+        "Osborn"
+      ],
+      "distractors": [
+        "Electro",
+        "Lizard",
+        "Sandman"
+      ],
+      "fillIn": true,
+      "explanation": "Willem Dafoe returns to a role he first played in Spider-Man in 2002.",
+      "tags": [
+        "villains",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-m-042",
+      "difficulty": "medium",
+      "prompt": "What is the name of the council of heroes on Earth-838 in Doctor Strange in the Multiverse of Madness?",
+      "answer": "The Illuminati",
+      "aliases": [
+        "Illuminati"
+      ],
+      "distractors": [
+        "The Defenders",
+        "The Eternals",
+        "The Thunderbolts"
+      ],
+      "fillIn": true,
+      "explanation": "Its members include Captain Carter, Black Bolt and Charles Xavier.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "mcu-m-043",
+      "difficulty": "medium",
+      "prompt": "What is the name of Namor's underwater kingdom in Black Panther: Wakanda Forever?",
+      "answer": "Talokan",
+      "aliases": [
+        "Talocan"
+      ],
+      "distractors": [
+        "Atlantis",
+        "Lemuria",
+        "Ta Lo"
+      ],
+      "fillIn": false,
+      "explanation": "Namor fears that the hunt for vibranium will lead outsiders to it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-m-044",
+      "difficulty": "medium",
+      "prompt": "Where on his body does Namor have the wings that let him fly in Black Panther: Wakanda Forever?",
+      "answer": "On his ankles",
+      "aliases": [
+        "Ankles",
+        "Ankle",
+        "His ankles",
+        "Feet",
+        "His feet"
+      ],
+      "distractors": [
+        "On his back",
+        "On his wrists",
+        "On his helmet"
+      ],
+      "fillIn": true,
+      "explanation": "Shuri clips one of them during their final duel.",
+      "tags": [
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-m-045",
+      "difficulty": "medium",
+      "prompt": "Which villain, obsessed with creating a perfect species, experiments on animals in Guardians of the Galaxy Vol. 3?",
+      "answer": "The High Evolutionary",
+      "aliases": [
+        "High Evolutionary"
+      ],
+      "distractors": [
+        "The Grandmaster",
+        "The Collector",
+        "Kang the Conqueror"
+      ],
+      "fillIn": true,
+      "explanation": "Chukwudi Iwuji plays him, a scientist who built a copy of Earth.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-046",
+      "difficulty": "medium",
+      "prompt": "Which Jersey City teenager and superhero fan joins Carol Danvers in The Marvels?",
+      "answer": "Kamala Khan",
+      "aliases": [
+        "Kamala",
+        "Ms. Marvel",
+        "Ms Marvel",
+        "Miss Marvel"
+      ],
+      "distractors": [
+        "America Chavez",
+        "Kate Bishop",
+        "Riri Williams"
+      ],
+      "fillIn": true,
+      "explanation": "Iman Vellani plays her, and a bangle from her family unlocked her powers.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-m-047",
+      "difficulty": "medium",
+      "prompt": "What superhero name does a secret program give to Bob Reynolds in Thunderbolts*?",
+      "answer": "Sentry",
+      "aliases": [
+        "The Sentry"
+      ],
+      "distractors": [
+        "Taskmaster",
+        "U.S. Agent",
+        "Hyperion"
+      ],
+      "fillIn": true,
+      "explanation": "Lewis Pullman plays him, a man whose dark side takes the form of the Void.",
+      "tags": [
+        "heroes",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-m-048",
+      "difficulty": "medium",
+      "prompt": "What is the name of the family's helpful household robot in The Fantastic Four: First Steps?",
+      "answer": "H.E.R.B.I.E.",
+      "aliases": [
+        "Herbie"
+      ],
+      "distractors": [
+        "Dum-E",
+        "J.O.C.A.S.T.A.",
+        "F.R.I.D.A.Y."
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for Humanoid Experimental Robot B-Type Integrated Electronics.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-m-049",
+      "difficulty": "medium",
+      "prompt": "Which gleaming herald announces that Earth will be devoured in The Fantastic Four: First Steps?",
+      "answer": "Silver Surfer",
+      "aliases": [
+        "The Silver Surfer",
+        "Shalla-Bal",
+        "Shalla Bal"
+      ],
+      "distractors": [
+        "Mole Man",
+        "Supergiant",
+        "Firelord"
+      ],
+      "fillIn": true,
+      "explanation": "Julia Garner plays her; she became a herald to save her own world.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-m-050",
+      "difficulty": "medium",
+      "prompt": "Which organization, known by its initials, takes Wade Wilson out of his timeline in Deadpool & Wolverine?",
+      "answer": "Time Variance Authority",
+      "aliases": [
+        "TVA",
+        "The TVA",
+        "The Time Variance Authority"
+      ],
+      "distractors": [
+        "Department of Damage Control",
+        "Strategic Scientific Reserve",
+        "Advanced Idea Mechanics"
+      ],
+      "fillIn": true,
+      "explanation": "One of its officials, Mr. Paradox, wants to speed up the end of Wade's universe.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "mcu-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the name of the boy in Tennessee who helps Tony Stark repair his suit in Iron Man 3?",
+      "answer": "Harley Keener",
+      "aliases": [
+        "Harley"
+      ],
+      "distractors": [
+        "Ned Leeds",
+        "Cooper Barton",
+        "Eugene Thompson"
+      ],
+      "fillIn": true,
+      "explanation": "Tony breaks into his family's garage, and thanks him later with a workshop full of gear.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-002",
+      "difficulty": "hard",
+      "prompt": "What pun-based name does Scott Lang give his favorite flying ant in Ant-Man (2015)?",
+      "answer": "Ant-thony",
+      "aliases": [
+        "Anthony",
+        "Antony",
+        "Antthony"
+      ],
+      "distractors": [
+        "Ant-onio",
+        "Ant-drew",
+        "Ant-oinette"
+      ],
+      "fillIn": false,
+      "explanation": "He rides it into action until Darren Cross shoots it down.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-003",
+      "difficulty": "hard",
+      "prompt": "Which company boss steals Hank Pym's shrinking idea and wears the Yellowjacket suit in Ant-Man (2015)?",
+      "answer": "Darren Cross",
+      "aliases": [
+        "Cross"
+      ],
+      "distractors": [
+        "Aldrich Killian",
+        "Justin Hammer",
+        "Sonny Burch"
+      ],
+      "fillIn": true,
+      "explanation": "Corey Stoll plays him, a former protégé of Hank Pym.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-004",
+      "difficulty": "hard",
+      "prompt": "What is the name of the AI in the glasses that Tony Stark leaves to Peter in Spider-Man: Far From Home?",
+      "answer": "E.D.I.T.H.",
+      "aliases": [
+        "Edith"
+      ],
+      "distractors": [
+        "F.R.I.D.A.Y.",
+        "Karen",
+        "J.A.R.V.I.S."
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for \"Even Dead, I'm the Hero\".",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-h-005",
+      "difficulty": "hard",
+      "prompt": "Which villain can pass through solid objects in Ant-Man and the Wasp (2018)?",
+      "answer": "Ghost",
+      "aliases": [
+        "Ava Starr",
+        "Ava",
+        "The Ghost"
+      ],
+      "distractors": [
+        "Crossbones",
+        "Shocker",
+        "Yellowjacket"
+      ],
+      "fillIn": true,
+      "explanation": "Hannah John-Kamen plays her; a quantum accident left her body unstable.",
+      "tags": [
+        "villains",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-h-006",
+      "difficulty": "hard",
+      "prompt": "What is the name of the giant dwarf who forges Thor's new weapon in Avengers: Infinity War?",
+      "answer": "Eitri",
+      "aliases": [],
+      "distractors": [
+        "Brokkr",
+        "Andvari",
+        "Dvalin"
+      ],
+      "fillIn": true,
+      "explanation": "Peter Dinklage plays him, the only one of his people whom Thanos left alive.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-007",
+      "difficulty": "hard",
+      "prompt": "What is the name of the red, liquid-like weapon that enters Jane Foster's body in Thor: The Dark World?",
+      "answer": "The Aether",
+      "aliases": [
+        "Aether",
+        "Ether"
+      ],
+      "distractors": [
+        "The Tesseract",
+        "The Extremis",
+        "The Orb"
+      ],
+      "fillIn": true,
+      "explanation": "The mid-credits scene reveals that it is an Infinity Stone.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-h-008",
+      "difficulty": "hard",
+      "prompt": "Who leads the Dark Elves in Thor: The Dark World?",
+      "answer": "Malekith",
+      "aliases": [
+        "Malekith the Accursed"
+      ],
+      "distractors": [
+        "Laufey",
+        "Surtur",
+        "Algrim"
+      ],
+      "fillIn": true,
+      "explanation": "Christopher Eccleston plays him.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-009",
+      "difficulty": "hard",
+      "prompt": "What kind of pet bird does Ivan Vanko dote on in Iron Man 2?",
+      "answer": "Cockatoo",
+      "aliases": [
+        "A cockatoo",
+        "White cockatoo"
+      ],
+      "distractors": [
+        "Raven",
+        "Canary",
+        "Pigeon"
+      ],
+      "fillIn": true,
+      "explanation": "He demands to have it back when he starts working for Justin Hammer.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-010",
+      "difficulty": "hard",
+      "prompt": "Which metal in his chest device is slowly poisoning Tony Stark in Iron Man 2?",
+      "answer": "Palladium",
+      "aliases": [],
+      "distractors": [
+        "Polonium",
+        "Plutonium",
+        "Iridium"
+      ],
+      "fillIn": true,
+      "explanation": "He replaces it with a new element hidden in a design left by his father.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-h-011",
+      "difficulty": "hard",
+      "prompt": "Which German scientist creates the super-soldier serum given to Steve Rogers in Captain America: The First Avenger?",
+      "answer": "Abraham Erskine",
+      "aliases": [
+        "Erskine",
+        "Dr. Erskine",
+        "Dr. Abraham Erskine",
+        "Doctor Erskine"
+      ],
+      "distractors": [
+        "Arnim Zola",
+        "Wolfgang von Strucker",
+        "Heinz Kruger"
+      ],
+      "fillIn": true,
+      "explanation": "Stanley Tucci plays him; a Hydra spy shoots him right after the experiment succeeds.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-012",
+      "difficulty": "hard",
+      "prompt": "In which German city does Loki order a crowd to kneel in The Avengers (2012)?",
+      "answer": "Stuttgart",
+      "aliases": [],
+      "distractors": [
+        "Munich",
+        "Hamburg",
+        "Cologne"
+      ],
+      "fillIn": true,
+      "explanation": "An elderly man refuses to kneel, and Captain America arrives just in time to protect him.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-013",
+      "difficulty": "hard",
+      "prompt": "What is the name of the project to launch three armed helicarriers in Captain America: The Winter Soldier?",
+      "answer": "Project Insight",
+      "aliases": [
+        "Insight",
+        "Operation Insight"
+      ],
+      "distractors": [
+        "Project Rebirth",
+        "Project Pegasus",
+        "Project Wideawake"
+      ],
+      "fillIn": true,
+      "explanation": "Steve and his friends stop it by swapping the computer chips that aim the ships' guns.",
+      "tags": [
+        "plot",
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-h-014",
+      "difficulty": "hard",
+      "prompt": "What is the name of the space prison where the team first joins forces in Guardians of the Galaxy (2014)?",
+      "answer": "The Kyln",
+      "aliases": [
+        "Kyln"
+      ],
+      "distractors": [
+        "The Raft",
+        "The Vault",
+        "The Fridge"
+      ],
+      "fillIn": true,
+      "explanation": "They escape by switching off the artificial gravity.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-015",
+      "difficulty": "hard",
+      "prompt": "Which planet is home to the Nova Corps in Guardians of the Galaxy (2014)?",
+      "answer": "Xandar",
+      "aliases": [],
+      "distractors": [
+        "Hala",
+        "Morag",
+        "Berhert"
+      ],
+      "fillIn": true,
+      "explanation": "Its pilots link their ships together to form a net and hold back an enemy warship.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-016",
+      "difficulty": "hard",
+      "prompt": "What code name is used for the orbiting system that delivers the Hulkbuster armor in Avengers: Age of Ultron?",
+      "answer": "Veronica",
+      "aliases": [],
+      "distractors": [
+        "Betty",
+        "Natasha",
+        "Friday"
+      ],
+      "fillIn": false,
+      "explanation": "Tony and Bruce Banner designed it together in case the Hulk ever lost control.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-h-017",
+      "difficulty": "hard",
+      "prompt": "Which arms dealer loses an arm to Ultron in Avengers: Age of Ultron?",
+      "answer": "Ulysses Klaue",
+      "aliases": [
+        "Klaue",
+        "Ulysses Klaw",
+        "Klaw"
+      ],
+      "distractors": [
+        "Justin Hammer",
+        "Aldrich Killian",
+        "Batroc"
+      ],
+      "fillIn": true,
+      "explanation": "Andy Serkis plays him, and he returns with a hidden weapon in Black Panther.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-018",
+      "difficulty": "hard",
+      "prompt": "In which Nigerian city does the opening Avengers mission of Captain America: Civil War go wrong?",
+      "answer": "Lagos",
+      "aliases": [],
+      "distractors": [
+        "Abuja",
+        "Kano",
+        "Ibadan"
+      ],
+      "fillIn": true,
+      "explanation": "Wanda lifts an exploding Crossbones away from the street, but the blast hits a building.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-h-019",
+      "difficulty": "hard",
+      "prompt": "At the airport of which German city do the two teams fight in Captain America: Civil War?",
+      "answer": "Leipzig",
+      "aliases": [
+        "Leipzig/Halle",
+        "Leipzig-Halle",
+        "Halle"
+      ],
+      "distractors": [
+        "Berlin",
+        "Frankfurt",
+        "Düsseldorf"
+      ],
+      "fillIn": true,
+      "explanation": "Leipzig/Halle Airport is a real place, and the production filmed there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-020",
+      "difficulty": "hard",
+      "prompt": "What name does Peter Parker give the AI in his high-tech suit in Spider-Man: Homecoming?",
+      "answer": "Karen",
+      "aliases": [],
+      "distractors": [
+        "Edith",
+        "Friday",
+        "Gwen"
+      ],
+      "fillIn": false,
+      "explanation": "Jennifer Connelly provides the voice of the suit's AI.",
+      "tags": [
+        "allies",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-h-021",
+      "difficulty": "hard",
+      "prompt": "At which American landmark does Peter save his classmates from a falling elevator in Spider-Man: Homecoming?",
+      "answer": "Washington Monument",
+      "aliases": [
+        "The Washington Monument"
+      ],
+      "distractors": [
+        "Lincoln Memorial",
+        "Space Needle",
+        "Empire State Building"
+      ],
+      "fillIn": true,
+      "explanation": "The academic decathlon team is visiting when a piece of alien technology explodes.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-022",
+      "difficulty": "hard",
+      "prompt": "Which Asgardian warrior becomes executioner for Thor's sister before turning against her in Thor: Ragnarok?",
+      "answer": "Skurge",
+      "aliases": [
+        "The Executioner",
+        "Scourge"
+      ],
+      "distractors": [
+        "Fandral",
+        "Volstagg",
+        "Hogun"
+      ],
+      "fillIn": true,
+      "explanation": "Karl Urban plays him; he makes his last stand with two rifles from Texas.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-023",
+      "difficulty": "hard",
+      "prompt": "In which South Korean city does a car chase after an arms dealer take place in Black Panther (2018)?",
+      "answer": "Busan",
+      "aliases": [
+        "Pusan"
+      ],
+      "distractors": [
+        "Seoul",
+        "Incheon",
+        "Daegu"
+      ],
+      "fillIn": true,
+      "explanation": "Shuri drives one of the cars by remote control from her lab in Wakanda.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-024",
+      "difficulty": "hard",
+      "prompt": "Which CIA agent is badly wounded and healed by Shuri in Black Panther (2018)?",
+      "answer": "Everett Ross",
+      "aliases": [
+        "Everett K. Ross",
+        "Ross",
+        "Agent Ross"
+      ],
+      "distractors": [
+        "Jimmy Woo",
+        "Phil Coulson",
+        "Jasper Sitwell"
+      ],
+      "fillIn": true,
+      "explanation": "Martin Freeman plays him, first seen in Captain America: Civil War.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-025",
+      "difficulty": "hard",
+      "prompt": "What is the name of Thanos's ruined home world in Avengers: Infinity War?",
+      "answer": "Titan",
+      "aliases": [],
+      "distractors": [
+        "Hala",
+        "Vormir",
+        "Nidavellir"
+      ],
+      "fillIn": true,
+      "explanation": "He tells the heroes that his people rejected his plan to deal with overcrowding.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-026",
+      "difficulty": "hard",
+      "prompt": "What species does Goose turn out to be in Captain Marvel?",
+      "answer": "Flerken",
+      "aliases": [
+        "A Flerken",
+        "Flerkin",
+        "Flurken"
+      ],
+      "distractors": [
+        "Skrull",
+        "Orloni",
+        "Klyntar"
+      ],
+      "fillIn": true,
+      "explanation": "Tentacles burst from its mouth, and it swallows several Kree soldiers whole.",
+      "tags": [
+        "powers",
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-027",
+      "difficulty": "hard",
+      "prompt": "The post-credits scene of Spider-Man: Far From Home reveals that which Skrull has been posing as Nick Fury?",
+      "answer": "Talos",
+      "aliases": [],
+      "distractors": [
+        "Soren",
+        "Gravik",
+        "G'iah"
+      ],
+      "fillIn": false,
+      "explanation": "His wife Soren has taken the place of Maria Hill, while the real Fury is in space.",
+      "tags": [
+        "post-credits"
+      ]
+    },
+    {
+      "id": "mcu-h-028",
+      "difficulty": "hard",
+      "prompt": "What name do European newscasters give to Peter's black-suited alter ego in Spider-Man: Far From Home?",
+      "answer": "Night Monkey",
+      "aliases": [
+        "The Night Monkey"
+      ],
+      "distractors": [
+        "Nomad",
+        "Prowler",
+        "Nightcrawler"
+      ],
+      "fillIn": true,
+      "explanation": "Ned makes it up on the spot to protect his friend's secret.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-h-029",
+      "difficulty": "hard",
+      "prompt": "Which university scientist is Bruce Banner's lost love in The Incredible Hulk (2008)?",
+      "answer": "Betty Ross",
+      "aliases": [
+        "Betty",
+        "Dr. Betty Ross",
+        "Elizabeth Ross",
+        "Dr. Elizabeth Ross"
+      ],
+      "distractors": [
+        "Maya Hansen",
+        "Jane Foster",
+        "Christine Palmer"
+      ],
+      "fillIn": true,
+      "explanation": "Liv Tyler plays her, the daughter of the general who is hunting him.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-030",
+      "difficulty": "hard",
+      "prompt": "In which city does Natasha find Clint Barton living as a masked avenger in Avengers: Endgame?",
+      "answer": "Tokyo",
+      "aliases": [],
+      "distractors": [
+        "Hong Kong",
+        "Shanghai",
+        "Osaka"
+      ],
+      "fillIn": true,
+      "explanation": "He has been hunting criminals ever since his family vanished.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-h-031",
+      "difficulty": "hard",
+      "prompt": "Which Redbone song does Peter Quill dance to in the opening titles of Guardians of the Galaxy (2014)?",
+      "answer": "Come and Get Your Love",
+      "aliases": [
+        "Come & Get Your Love",
+        "Come Get Your Love"
+      ],
+      "distractors": [
+        "Hooked on a Feeling",
+        "Spirit in the Sky",
+        "Go All the Way"
+      ],
+      "fillIn": true,
+      "explanation": "He uses a small scurrying creature as a microphone.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-h-032",
+      "difficulty": "hard",
+      "prompt": "Which ELO song plays while Baby Groot dances through the opening battle of Guardians of the Galaxy Vol. 2?",
+      "answer": "Mr. Blue Sky",
+      "aliases": [
+        "Mr Blue Sky",
+        "Mister Blue Sky"
+      ],
+      "distractors": [
+        "Livin' Thing",
+        "Evil Woman",
+        "Don't Bring Me Down"
+      ],
+      "fillIn": true,
+      "explanation": "Behind him, the rest of the team struggles with a huge tentacled monster called the Abilisk.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-h-033",
+      "difficulty": "hard",
+      "prompt": "Which Led Zeppelin song plays during two of Thor's big battles in Thor: Ragnarok?",
+      "answer": "Immigrant Song",
+      "aliases": [
+        "The Immigrant Song"
+      ],
+      "distractors": [
+        "Kashmir",
+        "Whole Lotta Love",
+        "Black Dog"
+      ],
+      "fillIn": true,
+      "explanation": "The 1970 song is heard in the opening fight and again in the final one.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-h-034",
+      "difficulty": "hard",
+      "prompt": "Which 1990s dance hit by Eiffel 65 opens Iron Man 3?",
+      "answer": "Blue (Da Ba Dee)",
+      "aliases": [
+        "Blue",
+        "Blue Da Ba Dee",
+        "I'm Blue"
+      ],
+      "distractors": [
+        "Move Your Body",
+        "Mambo No. 5",
+        "What Is Love"
+      ],
+      "fillIn": true,
+      "explanation": "It leads into a flashback to a New Year's Eve party in Switzerland.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-h-035",
+      "difficulty": "hard",
+      "prompt": "Which golden high priestess leads the Sovereign in Guardians of the Galaxy Vol. 2?",
+      "answer": "Ayesha",
+      "aliases": [],
+      "distractors": [
+        "Mantis",
+        "Aleta",
+        "Nebula"
+      ],
+      "fillIn": true,
+      "explanation": "Elizabeth Debicki plays her; in a mid-credits scene she creates a being named Adam.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the name of the hidden magical village where Shang-Chi's mother grew up in Shang-Chi and the Legend of the Ten Rings?",
+      "answer": "Ta Lo",
+      "aliases": [],
+      "distractors": [
+        "K'un-Lun",
+        "Kamar-Taj",
+        "Talokan"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in another dimension and is reached through a moving bamboo forest.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-037",
+      "difficulty": "hard",
+      "prompt": "What is the name of Gorr's god-killing weapon in Thor: Love and Thunder?",
+      "answer": "The Necrosword",
+      "aliases": [
+        "Necrosword"
+      ],
+      "distractors": [
+        "The Darkhold",
+        "The Ebony Blade",
+        "Dragonfang"
+      ],
+      "fillIn": true,
+      "explanation": "Christian Bale plays Gorr, whose life is slowly drained by the sword.",
+      "tags": [
+        "objects",
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-038",
+      "difficulty": "hard",
+      "prompt": "Which brilliant MIT student builds a vibranium detector in Black Panther: Wakanda Forever?",
+      "answer": "Riri Williams",
+      "aliases": [
+        "Riri",
+        "Ironheart"
+      ],
+      "distractors": [
+        "Michelle Jones",
+        "Kate Bishop",
+        "Cassie Lang"
+      ],
+      "fillIn": true,
+      "explanation": "Dominique Thorne plays her, and she goes on to build her own flying suit.",
+      "tags": [
+        "heroes"
+      ]
+    },
+    {
+      "id": "mcu-h-039",
+      "difficulty": "hard",
+      "prompt": "What do Reed Richards and Sue Storm name their baby son in The Fantastic Four: First Steps?",
+      "answer": "Franklin",
+      "aliases": [
+        "Franklin Richards"
+      ],
+      "distractors": [
+        "Benjamin",
+        "Jonathan",
+        "Nathaniel"
+      ],
+      "fillIn": true,
+      "explanation": "Galactus offers to spare the Earth in exchange for the child.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-040",
+      "difficulty": "hard",
+      "prompt": "Which newly discovered metal is found on Celestial Island in Captain America: Brave New World?",
+      "answer": "Adamantium",
+      "aliases": [],
+      "distractors": [
+        "Vibranium",
+        "Uru",
+        "Beskar"
+      ],
+      "fillIn": true,
+      "explanation": "The island is the giant stone figure left in the Indian Ocean by the events of Eternals.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-h-041",
+      "difficulty": "hard",
+      "prompt": "An acoustic version of which Radiohead song opens Guardians of the Galaxy Vol. 3?",
+      "answer": "Creep",
+      "aliases": [],
+      "distractors": [
+        "Karma Police",
+        "High and Dry",
+        "No Surprises"
+      ],
+      "fillIn": true,
+      "explanation": "Rocket listens to it as he walks through the streets of Knowhere.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-h-042",
+      "difficulty": "hard",
+      "prompt": "Which *NSYNC song does Deadpool dance to while fighting TVA soldiers at the start of Deadpool & Wolverine?",
+      "answer": "Bye Bye Bye",
+      "aliases": [],
+      "distractors": [
+        "It's Gonna Be Me",
+        "Tearin' Up My Heart",
+        "Pop"
+      ],
+      "fillIn": true,
+      "explanation": "The song came out in 2000, the same year as the first X-Men film.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-h-043",
+      "difficulty": "hard",
+      "prompt": "Which masked villain can copy the fighting style of any opponent in Black Widow (2021)?",
+      "answer": "Taskmaster",
+      "aliases": [
+        "The Taskmaster",
+        "Antonia Dreykov",
+        "Antonia"
+      ],
+      "distractors": [
+        "Crossbones",
+        "Red Guardian",
+        "Ghost"
+      ],
+      "fillIn": true,
+      "explanation": "The person behind the mask is Antonia, the daughter of General Dreykov.",
+      "tags": [
+        "villains",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-h-044",
+      "difficulty": "hard",
+      "prompt": "What is the name of the cursed book of spells that corrupts Wanda in Doctor Strange in the Multiverse of Madness?",
+      "answer": "The Darkhold",
+      "aliases": [
+        "Darkhold",
+        "The Book of the Damned"
+      ],
+      "distractors": [
+        "The Book of Vishanti",
+        "The Book of Cagliostro",
+        "The Necronomicon"
+      ],
+      "fillIn": true,
+      "explanation": "She destroys every copy of it across the multiverse at the end of the film.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-h-045",
+      "difficulty": "hard",
+      "prompt": "On which ocean planet do the people talk by singing in The Marvels?",
+      "answer": "Aladna",
+      "aliases": [],
+      "distractors": [
+        "Hala",
+        "Xandar",
+        "Sakaar"
+      ],
+      "fillIn": true,
+      "explanation": "Carol Danvers is officially married to its prince, Yan.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-h-046",
+      "difficulty": "hard",
+      "prompt": "Which scientist, transformed by gamma radiation, manipulates President Ross in Captain America: Brave New World?",
+      "answer": "Samuel Sterns",
+      "aliases": [
+        "Sterns",
+        "Dr. Samuel Sterns",
+        "Dr. Sterns"
+      ],
+      "distractors": [
+        "Arnim Zola",
+        "Erik Selvig",
+        "Bruce Banner"
+      ],
+      "fillIn": false,
+      "explanation": "Tim Blake Nelson plays him, as he did in The Incredible Hulk in 2008.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-047",
+      "difficulty": "hard",
+      "prompt": "Which bald telepath, the twin of Charles Xavier, rules the Void in Deadpool & Wolverine?",
+      "answer": "Cassandra Nova",
+      "aliases": [
+        "Cassandra",
+        "Cassandra Nova Xavier"
+      ],
+      "distractors": [
+        "Emma Frost",
+        "Jean Grey",
+        "Moira MacTaggert"
+      ],
+      "fillIn": true,
+      "explanation": "Emma Corrin plays her, and her base is inside the remains of a giant Ant-Man.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-048",
+      "difficulty": "hard",
+      "prompt": "Which CIA director, facing impeachment, sends her own operatives to be destroyed in Thunderbolts*?",
+      "answer": "Valentina Allegra de Fontaine",
+      "aliases": [
+        "Valentina",
+        "Val",
+        "de Fontaine",
+        "Contessa Valentina Allegra de Fontaine"
+      ],
+      "distractors": [
+        "Maria Hill",
+        "Sharon Carter",
+        "Ruth Bat-Seraph"
+      ],
+      "fillIn": true,
+      "explanation": "Julia Louis-Dreyfus plays her.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-h-049",
+      "difficulty": "hard",
+      "prompt": "Which lawyer catches a brick thrown through Aunt May's window in Spider-Man: No Way Home?",
+      "answer": "Matt Murdock",
+      "aliases": [
+        "Murdock",
+        "Daredevil",
+        "Matthew Murdock"
+      ],
+      "distractors": [
+        "Foggy Nelson",
+        "Jennifer Walters",
+        "Wilson Fisk"
+      ],
+      "fillIn": true,
+      "explanation": "Charlie Cox plays him, a role he first took on in the television series Daredevil.",
+      "tags": [
+        "cast-and-crew",
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-h-050",
+      "difficulty": "hard",
+      "prompt": "What is the floating killer with a giant face and tiny limbs called in Ant-Man and the Wasp: Quantumania?",
+      "answer": "M.O.D.O.K.",
+      "aliases": [
+        "Modok"
+      ],
+      "distractors": [
+        "Dormammu",
+        "Krylar",
+        "Goliath"
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for Mechanized Organism Designed Only for Killing.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-001",
+      "difficulty": "expert",
+      "prompt": "On the campus of which university does the army attack the Hulk in The Incredible Hulk (2008)?",
+      "answer": "Culver University",
+      "aliases": [
+        "Culver"
+      ],
+      "distractors": [
+        "Empire State University",
+        "Bard College",
+        "Stanford University"
+      ],
+      "fillIn": true,
+      "explanation": "The soldiers use sonic cannons against him, but he smashes them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-002",
+      "difficulty": "expert",
+      "prompt": "What code name is used by the unseen scientist who trades online messages with Bruce Banner in The Incredible Hulk (2008)?",
+      "answer": "Mr. Blue",
+      "aliases": [
+        "Mister Blue"
+      ],
+      "distractors": [
+        "Mr. Green",
+        "Mr. Gray",
+        "Mr. White"
+      ],
+      "fillIn": true,
+      "explanation": "He is helping Bruce to look for a cure, and the two finally meet in New York.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-x-003",
+      "difficulty": "expert",
+      "prompt": "What is the name of the village that Tony Stark flies to defend in his red and gold armor in Iron Man?",
+      "answer": "Gulmira",
+      "aliases": [],
+      "distractors": [
+        "Jericho",
+        "Kunar",
+        "Bagram"
+      ],
+      "fillIn": true,
+      "explanation": "It is the home of the doctor who saved him, and the attackers are using weapons made by his own company.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-004",
+      "difficulty": "expert",
+      "prompt": "Which pushy US senator demands that Tony Stark hand over his armor in Iron Man 2?",
+      "answer": "Senator Stern",
+      "aliases": [
+        "Stern"
+      ],
+      "distractors": [
+        "Senator Ward",
+        "Senator Kelly",
+        "Senator Brandt"
+      ],
+      "fillIn": false,
+      "explanation": "Garry Shandling plays him; Captain America: The Winter Soldier reveals his Hydra ties.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-005",
+      "difficulty": "expert",
+      "prompt": "What is the name of the small New Mexico town where much of the 2011 film Thor takes place?",
+      "answer": "Puente Antiguo",
+      "aliases": [
+        "Puenta Antiguo"
+      ],
+      "distractors": [
+        "Los Alamos",
+        "Roswell",
+        "Truth or Consequences"
+      ],
+      "fillIn": true,
+      "explanation": "Loki sends the Destroyer there, and it wrecks most of the main street.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-006",
+      "difficulty": "expert",
+      "prompt": "In which Norwegian town does Red Skull find the Tesseract in Captain America: The First Avenger?",
+      "answer": "Tønsberg",
+      "aliases": [
+        "Tonsberg",
+        "Toensberg"
+      ],
+      "distractors": [
+        "Bergen",
+        "Lillehammer",
+        "Narvik"
+      ],
+      "fillIn": true,
+      "explanation": "The same town returns as the site of New Asgard in Avengers: Endgame.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-007",
+      "difficulty": "expert",
+      "prompt": "Which Disney songwriter composed the music of \"Star Spangled Man\" for Captain America: The First Avenger?",
+      "answer": "Alan Menken",
+      "aliases": [
+        "Menken"
+      ],
+      "distractors": [
+        "Randy Newman",
+        "Richard Sherman",
+        "Robert Lopez"
+      ],
+      "fillIn": true,
+      "explanation": "David Zippel wrote the words; the two had worked together on Disney's Hercules.",
+      "tags": [
+        "soundtrack",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-008",
+      "difficulty": "expert",
+      "prompt": "In Iron Man 2, what is the first name of Ivan Vanko's father, who once worked with Howard Stark?",
+      "answer": "Anton",
+      "aliases": [
+        "Anton Vanko"
+      ],
+      "distractors": [
+        "Boris",
+        "Yuri",
+        "Dmitri"
+      ],
+      "fillIn": false,
+      "explanation": "Anton and Howard once designed the same power source, until Howard had him deported for trying to sell it.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-009",
+      "difficulty": "expert",
+      "prompt": "What is the name of the secret project where scientist Mar-Vell worked with the US Air Force in Captain Marvel?",
+      "answer": "Project P.E.G.A.S.U.S.",
+      "aliases": [
+        "Pegasus",
+        "Project Pegasus"
+      ],
+      "distractors": [
+        "Project Rebirth",
+        "Project Insight",
+        "Project Goliath"
+      ],
+      "fillIn": true,
+      "explanation": "Carol Danvers and Nick Fury visit its base to read the files on the missing pilot.",
+      "tags": [
+        "objects",
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-010",
+      "difficulty": "expert",
+      "prompt": "Which city does Natasha compare with the battle in The Avengers (2012), though her partner remembers it differently?",
+      "answer": "Budapest",
+      "aliases": [],
+      "distractors": [
+        "Bucharest",
+        "Prague",
+        "Kyiv"
+      ],
+      "fillIn": false,
+      "explanation": "Black Widow later explains the mission that the two of them shared there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-011",
+      "difficulty": "expert",
+      "prompt": "In which Swiss city does the flashback to New Year's Eve 1999 take place in Iron Man 3?",
+      "answer": "Bern",
+      "aliases": [
+        "Berne"
+      ],
+      "distractors": [
+        "Zurich",
+        "Geneva",
+        "Basel"
+      ],
+      "fillIn": true,
+      "explanation": "Tony snubs a young scientist at the party, and it comes back to haunt him.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-x-012",
+      "difficulty": "expert",
+      "prompt": "What is the name of the dark home world of the Dark Elves in Thor: The Dark World?",
+      "answer": "Svartalfheim",
+      "aliases": [
+        "Svartálfheim"
+      ],
+      "distractors": [
+        "Niflheim",
+        "Muspelheim",
+        "Nidavellir"
+      ],
+      "fillIn": true,
+      "explanation": "Thor and Loki stage a fake betrayal there to trick their enemy.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the name of the hijacked ship that Steve and Natasha board at the start of Captain America: The Winter Soldier?",
+      "answer": "Lemurian Star",
+      "aliases": [
+        "The Lemurian Star"
+      ],
+      "distractors": [
+        "Sea Wolf",
+        "Royal Talon",
+        "Valkyrie"
+      ],
+      "fillIn": true,
+      "explanation": "Natasha secretly copies its files while Steve frees the hostages.",
+      "tags": [
+        "places",
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-x-014",
+      "difficulty": "expert",
+      "prompt": "Which Marvin Gaye soundtrack album does Sam recommend to Steve in Captain America: The Winter Soldier?",
+      "answer": "Trouble Man",
+      "aliases": [],
+      "distractors": [
+        "What's Going On",
+        "Let's Get It On",
+        "Here, My Dear"
+      ],
+      "fillIn": true,
+      "explanation": "Steve adds it to a notebook list of things he missed while he was frozen.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-x-015",
+      "difficulty": "expert",
+      "prompt": "Which French mercenary, skilled in kickboxing, fights Steve Rogers at sea in Captain America: The Winter Soldier?",
+      "answer": "Georges Batroc",
+      "aliases": [
+        "Batroc",
+        "Batroc the Leaper",
+        "George Batroc"
+      ],
+      "distractors": [
+        "Brock Rumlow",
+        "Jasper Sitwell",
+        "Vasily Karpov"
+      ],
+      "fillIn": true,
+      "explanation": "Mixed martial arts champion Georges St-Pierre plays him.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-016",
+      "difficulty": "expert",
+      "prompt": "Which feathered comic-book character turns up in the post-credits scene of Guardians of the Galaxy (2014)?",
+      "answer": "Howard the Duck",
+      "aliases": [],
+      "distractors": [
+        "Donald Duck",
+        "Redwing",
+        "Duckman"
+      ],
+      "fillIn": true,
+      "explanation": "He is in the ruins of the Collector's museum, and he had his own film in 1986.",
+      "tags": [
+        "post-credits"
+      ]
+    },
+    {
+      "id": "mcu-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Peter Quill's mother in Guardians of the Galaxy (2014)?",
+      "answer": "Meredith",
+      "aliases": [
+        "Meredith Quill"
+      ],
+      "distractors": [
+        "Laura",
+        "Maria",
+        "Janet"
+      ],
+      "fillIn": true,
+      "explanation": "She leaves him one last present, which he finally unwraps at the end of the film.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-x-018",
+      "difficulty": "expert",
+      "prompt": "Which Disney animated film's song about having no strings is quoted by Ultron in Avengers: Age of Ultron?",
+      "answer": "Pinocchio",
+      "aliases": [],
+      "distractors": [
+        "Dumbo",
+        "Peter Pan",
+        "Bambi"
+      ],
+      "fillIn": true,
+      "explanation": "A slowed-down version of the song was also used in the film's first trailer.",
+      "tags": [
+        "soundtrack",
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-019",
+      "difficulty": "expert",
+      "prompt": "Which British director developed Ant-Man (2015) for years, but left before filming and kept a writing credit?",
+      "answer": "Edgar Wright",
+      "aliases": [
+        "Wright"
+      ],
+      "distractors": [
+        "Joe Cornish",
+        "Matthew Vaughn",
+        "Guy Ritchie"
+      ],
+      "fillIn": true,
+      "explanation": "Peyton Reed took over as director in June 2014.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-020",
+      "difficulty": "expert",
+      "prompt": "On what date in 1991 were Howard and Maria Stark killed, according to Captain America: Civil War?",
+      "answer": "December 16",
+      "aliases": [],
+      "distractors": [
+        "October 31",
+        "July 4",
+        "November 22"
+      ],
+      "fillIn": false,
+      "explanation": "It is the date of the mission seen in the security camera footage that Zemo plays for Tony.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-x-021",
+      "difficulty": "expert",
+      "prompt": "In which European capital is Bucky living in hiding when Steve finds him in Captain America: Civil War?",
+      "answer": "Bucharest",
+      "aliases": [],
+      "distractors": [
+        "Budapest",
+        "Sofia",
+        "Belgrade"
+      ],
+      "fillIn": false,
+      "explanation": "He is at a fruit stall when he sees that his face is in a newspaper.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Aldous Huxley book is Stan Lee reading on a bus in Doctor Strange (2016)?",
+      "answer": "The Doors of Perception",
+      "aliases": [
+        "Doors of Perception"
+      ],
+      "distractors": [
+        "Brave New World",
+        "Island",
+        "Point Counter Point"
+      ],
+      "fillIn": false,
+      "explanation": "He is too absorbed to notice the fight as Strange and Mordo slam into the side of the bus.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-023",
+      "difficulty": "expert",
+      "prompt": "On which Greenwich Village street does the New York Sanctum stand in the Doctor Strange films?",
+      "answer": "Bleecker Street",
+      "aliases": [
+        "Bleecker",
+        "177A Bleecker Street",
+        "177A Bleecker St"
+      ],
+      "distractors": [
+        "Christopher Street",
+        "MacDougal Street",
+        "Houston Street"
+      ],
+      "fillIn": true,
+      "explanation": "The full address is 177A Bleecker Street, and Thor visits Strange there in Thor: Ragnarok.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Cat Stevens song plays during Yondu's funeral in Guardians of the Galaxy Vol. 2?",
+      "answer": "Father and Son",
+      "aliases": [
+        "Father & Son"
+      ],
+      "distractors": [
+        "Wild World",
+        "Moonshadow",
+        "Peace Train"
+      ],
+      "fillIn": true,
+      "explanation": "Quill hears it on the Zune music player that Yondu had found for him.",
+      "tags": [
+        "soundtrack"
+      ]
+    },
+    {
+      "id": "mcu-x-025",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Queens sandwich shop that Peter Parker visits in Spider-Man: Homecoming?",
+      "answer": "Delmar's",
+      "aliases": [
+        "Delmar's Deli-Grocery",
+        "Delmar's Deli",
+        "Mr. Delmar's"
+      ],
+      "distractors": [
+        "Murray's",
+        "Katz's",
+        "Russo's"
+      ],
+      "fillIn": true,
+      "explanation": "It is badly damaged when Peter tries to stop a robbery at the bank across the road.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-026",
+      "difficulty": "expert",
+      "prompt": "Which film star makes a surprise appearance as an actor playing Loki on stage in Thor: Ragnarok?",
+      "answer": "Matt Damon",
+      "aliases": [
+        "Damon"
+      ],
+      "distractors": [
+        "Brad Pitt",
+        "Ben Affleck",
+        "Mark Wahlberg"
+      ],
+      "fillIn": true,
+      "explanation": "Luke Hemsworth plays the stage Thor and Sam Neill the stage Odin.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-027",
+      "difficulty": "expert",
+      "prompt": "In which city are Wanda and Vision hiding when Thanos's followers attack them in Avengers: Infinity War?",
+      "answer": "Edinburgh",
+      "aliases": [
+        "Edinburgh, Scotland",
+        "Edinborough"
+      ],
+      "distractors": [
+        "Dublin",
+        "Glasgow",
+        "Prague"
+      ],
+      "fillIn": true,
+      "explanation": "Steve Rogers comes to their rescue at Waverley railway station.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-028",
+      "difficulty": "expert",
+      "prompt": "Which actor took over the role of Red Skull from Hugo Weaving in Avengers: Infinity War?",
+      "answer": "Ross Marquand",
+      "aliases": [
+        "Marquand"
+      ],
+      "distractors": [
+        "Toby Jones",
+        "Damion Poitier",
+        "Terry Notary"
+      ],
+      "fillIn": true,
+      "explanation": "He is also known for playing Aaron in The Walking Dead.",
+      "tags": [
+        "cast-and-crew",
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-029",
+      "difficulty": "expert",
+      "prompt": "What human name does the undercover Kree scientist use on Earth in Captain Marvel?",
+      "answer": "Wendy Lawson",
+      "aliases": [
+        "Lawson",
+        "Dr. Wendy Lawson",
+        "Dr. Lawson",
+        "Doctor Lawson"
+      ],
+      "distractors": [
+        "Maria Rambeau",
+        "Carol Danvers",
+        "Minn-Erva"
+      ],
+      "fillIn": true,
+      "explanation": "Annette Bening plays her and also appears as the face of the Supreme Intelligence.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-x-030",
+      "difficulty": "expert",
+      "prompt": "Stan Lee is reading the script of which 1995 Kevin Smith film on a train in Captain Marvel?",
+      "answer": "Mallrats",
+      "aliases": [],
+      "distractors": [
+        "Clerks",
+        "Chasing Amy",
+        "Dogma"
+      ],
+      "fillIn": true,
+      "explanation": "He had a cameo as himself in that film, so he is practicing his lines.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-031",
+      "difficulty": "expert",
+      "prompt": "James D'Arcy appears in the 1970 scenes of Avengers: Endgame as which character from the series Agent Carter?",
+      "answer": "Edwin Jarvis",
+      "aliases": [
+        "Jarvis",
+        "Mr. Jarvis"
+      ],
+      "distractors": [
+        "Daniel Sousa",
+        "Jack Thompson",
+        "Jason Wilkes"
+      ],
+      "fillIn": true,
+      "explanation": "He is Howard Stark's butler and is seen waiting beside the car.",
+      "tags": [
+        "cast-and-crew",
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-x-032",
+      "difficulty": "expert",
+      "prompt": "Who played Thanos in the mid-credits scene of The Avengers (2012), before Josh Brolin took the role?",
+      "answer": "Damion Poitier",
+      "aliases": [
+        "Poitier"
+      ],
+      "distractors": [
+        "Ross Marquand",
+        "Alexis Denisof",
+        "Terry Notary"
+      ],
+      "fillIn": true,
+      "explanation": "He has a small role as a different character in Captain America: Civil War.",
+      "tags": [
+        "post-credits",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-033",
+      "difficulty": "expert",
+      "prompt": "In which country does Peter wake up in a jail cell after being hit by a train in Spider-Man: Far From Home?",
+      "answer": "The Netherlands",
+      "aliases": [
+        "Holland",
+        "Netherlands"
+      ],
+      "distractors": [
+        "Belgium",
+        "Denmark",
+        "Austria"
+      ],
+      "fillIn": true,
+      "explanation": "He borrows a phone to call for help, and a jet soon arrives to fly him to London.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the Collector's full name in Guardians of the Galaxy (2014)?",
+      "answer": "Taneleer Tivan",
+      "aliases": [
+        "Tivan"
+      ],
+      "distractors": [
+        "En Dwi Gast",
+        "Stakar Ogord",
+        "Irani Rael"
+      ],
+      "fillIn": false,
+      "explanation": "Benicio del Toro plays him, and he first appears during the credits of Thor: The Dark World.",
+      "tags": [
+        "post-credits"
+      ]
+    },
+    {
+      "id": "mcu-x-035",
+      "difficulty": "expert",
+      "prompt": "Which actor returns as newsman J. Jonah Jameson in the mid-credits scene of Spider-Man: Far From Home?",
+      "answer": "J. K. Simmons",
+      "aliases": [
+        "JK Simmons",
+        "Simmons",
+        "J.K. Simmons",
+        "Jonathan Kimble Simmons"
+      ],
+      "distractors": [
+        "Bryan Cranston",
+        "Bruce Campbell",
+        "Dylan Baker"
+      ],
+      "fillIn": true,
+      "explanation": "He first played a version of the part in Spider-Man in 2002.",
+      "tags": [
+        "post-credits",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-036",
+      "difficulty": "expert",
+      "prompt": "What name does Trevor Slattery give his faceless, furry, winged companion in Shang-Chi and the Legend of the Ten Rings?",
+      "answer": "Morris",
+      "aliases": [],
+      "distractors": [
+        "Boris",
+        "Horace",
+        "Norris"
+      ],
+      "fillIn": false,
+      "explanation": "The creature is based on the hundun, a being from Chinese mythology.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Celestial speaks to Ajak and later to Sersi in Eternals (2021)?",
+      "answer": "Arishem",
+      "aliases": [
+        "Arishem the Judge"
+      ],
+      "distractors": [
+        "Tiamut",
+        "Eson",
+        "Jemiah"
+      ],
+      "fillIn": false,
+      "explanation": "He reveals that the Eternals were made to help new Celestials to be born.",
+      "tags": [
+        "teams",
+        "powers"
+      ]
+    },
+    {
+      "id": "mcu-x-038",
+      "difficulty": "expert",
+      "prompt": "Whose voice is heard speaking to Dane Whitman in the post-credits scene of Eternals (2021)?",
+      "answer": "Mahershala Ali",
+      "aliases": [
+        "Ali",
+        "Blade"
+      ],
+      "distractors": [
+        "Idris Elba",
+        "Wesley Snipes",
+        "Stephen Dorff"
+      ],
+      "fillIn": true,
+      "explanation": "Director Chloé Zhao confirmed that the unseen speaker was the vampire hunter Blade.",
+      "tags": [
+        "post-credits",
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-039",
+      "difficulty": "expert",
+      "prompt": "What is the name of the golden meeting place of the gods in Thor: Love and Thunder?",
+      "answer": "Omnipotence City",
+      "aliases": [],
+      "distractors": [
+        "Valhalla",
+        "Olympus",
+        "Eternity"
+      ],
+      "fillIn": false,
+      "explanation": "Zeus, played by Russell Crowe, refuses to help Thor there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-040",
+      "difficulty": "expert",
+      "prompt": "Which son of Zeus is sent after Thor in the mid-credits scene of Thor: Love and Thunder?",
+      "answer": "Hercules",
+      "aliases": [
+        "Heracles"
+      ],
+      "distractors": [
+        "Ares",
+        "Apollo",
+        "Hermes"
+      ],
+      "fillIn": true,
+      "explanation": "Brett Goldstein plays him in a brief surprise appearance.",
+      "tags": [
+        "post-credits"
+      ]
+    },
+    {
+      "id": "mcu-x-041",
+      "difficulty": "expert",
+      "prompt": "In which country does Shuri visit Nakia, far from Wakanda, in Black Panther: Wakanda Forever?",
+      "answer": "Haiti",
+      "aliases": [],
+      "distractors": [
+        "Jamaica",
+        "Kenya",
+        "Ghana"
+      ],
+      "fillIn": true,
+      "explanation": "In the mid-credits scene there, Shuri meets T'Challa's young son.",
+      "tags": [
+        "post-credits",
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-042",
+      "difficulty": "expert",
+      "prompt": "Which comedy star plays Lord Krylar in Ant-Man and the Wasp: Quantumania?",
+      "answer": "Bill Murray",
+      "aliases": [
+        "Murray"
+      ],
+      "distractors": [
+        "Steve Martin",
+        "Dan Aykroyd",
+        "Chevy Chase"
+      ],
+      "fillIn": true,
+      "explanation": "Krylar is an old acquaintance of Janet van Dyne from her years in the Quantum Realm.",
+      "tags": [
+        "cast-and-crew"
+      ]
+    },
+    {
+      "id": "mcu-x-043",
+      "difficulty": "expert",
+      "prompt": "What is the name of the walrus caged beside young Rocket in Guardians of the Galaxy Vol. 3?",
+      "answer": "Teefs",
+      "aliases": [],
+      "distractors": [
+        "Floor",
+        "Lylla",
+        "Blurp"
+      ],
+      "fillIn": true,
+      "explanation": "Asim Chaudhry provides the voice of the walrus, a fellow member of Rocket's Batch 89.",
+      "tags": [
+        "allies"
+      ]
+    },
+    {
+      "id": "mcu-x-044",
+      "difficulty": "expert",
+      "prompt": "Which blue-furred mutant does Monica meet in the mid-credits scene of The Marvels?",
+      "answer": "Beast",
+      "aliases": [
+        "Hank McCoy",
+        "Dr. Hank McCoy",
+        "Henry McCoy",
+        "The Beast"
+      ],
+      "distractors": [
+        "Nightcrawler",
+        "Mystique",
+        "Sasquatch"
+      ],
+      "fillIn": true,
+      "explanation": "Kelsey Grammer returned to a role he first played in X-Men: The Last Stand.",
+      "tags": [
+        "post-credits"
+      ]
+    },
+    {
+      "id": "mcu-x-045",
+      "difficulty": "expert",
+      "prompt": "In what model of car do the two heroes have a long fight in Deadpool & Wolverine?",
+      "answer": "Honda Odyssey",
+      "aliases": [
+        "Odyssey",
+        "A Honda Odyssey"
+      ],
+      "distractors": [
+        "Toyota Sienna",
+        "Chrysler Pacifica",
+        "Kia Carnival"
+      ],
+      "fillIn": true,
+      "explanation": "The two battle it out inside the borrowed minivan while stranded in the Void.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "mcu-x-046",
+      "difficulty": "expert",
+      "prompt": "What is the code name of Seth Voelker, leader of the Serpent mercenaries, in Captain America: Brave New World?",
+      "answer": "Sidewinder",
+      "aliases": [],
+      "distractors": [
+        "Copperhead",
+        "King Cobra",
+        "Diamondback"
+      ],
+      "fillIn": true,
+      "explanation": "Giancarlo Esposito plays him.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "mcu-x-047",
+      "difficulty": "expert",
+      "prompt": "What is the name of the secretive company linked to the CIA director in Thunderbolts*?",
+      "answer": "O.X.E. Group",
+      "aliases": [
+        "OXE",
+        "O.X.E.",
+        "OXE Group",
+        "The O.X.E. Group"
+      ],
+      "distractors": [
+        "Roxxon",
+        "Oscorp",
+        "Cross Technologies"
+      ],
+      "fillIn": false,
+      "explanation": "Its human experiments, known as the Sentry project, were meant to create a superhero under her control.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "mcu-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the name of the underground kingdom ruled by Mole Man in The Fantastic Four: First Steps?",
+      "answer": "Subterranea",
+      "aliases": [],
+      "distractors": [
+        "Attilan",
+        "Agartha",
+        "Monster Isle"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Walter Hauser plays him, and he shelters New York's people when Galactus arrives.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "mcu-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Celestial growing inside the Earth in Eternals (2021)?",
+      "answer": "Tiamut",
+      "aliases": [
+        "Tiamut the Communicator"
+      ],
+      "distractors": [
+        "Arishem",
+        "Eson",
+        "Ego"
+      ],
+      "fillIn": false,
+      "explanation": "Sersi turns it to marble as it starts to break through the surface.",
+      "tags": [
+        "powers",
+        "plot"
+      ]
+    },
+    {
+      "id": "mcu-x-050",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Kree leader who wields one of the two bangles in The Marvels?",
+      "answer": "Dar-Benn",
+      "aliases": [
+        "Dar Benn",
+        "Darben"
+      ],
+      "distractors": [
+        "Minn-Erva",
+        "Att-Lass",
+        "Yon-Rogg"
+      ],
+      "fillIn": true,
+      "explanation": "Zawe Ashton plays her; she wants to restore the sun, air and water of Hala.",
+      "tags": [
+        "villains"
+      ]
+    }
+  ]
+}

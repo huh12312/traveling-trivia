@@ -1,0 +1,3729 @@
+{
+  "id": "geography",
+  "name": "Geography",
+  "category": "knowledge",
+  "description": "Capitals, coastlines, flags, peaks and place names from every corner of the world.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "geo-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Egypt?",
+      "answer": "Cairo",
+      "aliases": [],
+      "distractors": [
+        "Alexandria",
+        "Luxor",
+        "Giza"
+      ],
+      "fillIn": true,
+      "explanation": "The city lies on the Nile, just upstream of where the river fans out into its delta.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-002",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Canada?",
+      "answer": "Ottawa",
+      "aliases": [],
+      "distractors": [
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "fillIn": true,
+      "explanation": "It sits in the province of Ontario, across a river from Gatineau in Quebec.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Australia?",
+      "answer": "Canberra",
+      "aliases": [],
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "fillIn": true,
+      "explanation": "It was purpose-built as a capital, on a site between the rival cities of Sydney and Melbourne.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Thailand?",
+      "answer": "Bangkok",
+      "aliases": [],
+      "distractors": [
+        "Phuket",
+        "Chiang Mai",
+        "Pattaya"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the Chao Phraya River, not far from the Gulf of Thailand.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-005",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Kenya?",
+      "answer": "Nairobi",
+      "aliases": [],
+      "distractors": [
+        "Mombasa",
+        "Kisumu",
+        "Nakuru"
+      ],
+      "fillIn": true,
+      "explanation": "A national park with wild lions and rhinos lies right on the city's edge.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Argentina?",
+      "answer": "Buenos Aires",
+      "aliases": [],
+      "distractors": [
+        "Córdoba",
+        "Rosario",
+        "Mendoza"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the wide estuary called the Río de la Plata.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Greece?",
+      "answer": "Athens",
+      "aliases": [],
+      "distractors": [
+        "Thessaloniki",
+        "Sparta",
+        "Corinth"
+      ],
+      "fillIn": true,
+      "explanation": "The Parthenon looks over the city from the hill called the Acropolis.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-008",
+      "difficulty": "easy",
+      "prompt": "What is the capital of Cuba?",
+      "answer": "Havana",
+      "aliases": [
+        "La Habana"
+      ],
+      "distractors": [
+        "Santiago de Cuba",
+        "Varadero",
+        "Trinidad"
+      ],
+      "fillIn": true,
+      "explanation": "Its old town and fortifications are a UNESCO World Heritage Site.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the capital of South Korea?",
+      "answer": "Seoul",
+      "aliases": [],
+      "distractors": [
+        "Busan",
+        "Incheon",
+        "Daegu"
+      ],
+      "fillIn": true,
+      "explanation": "The Han River flows through the middle of the city.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-010",
+      "difficulty": "easy",
+      "prompt": "Which city completely surrounds Vatican City?",
+      "answer": "Rome",
+      "aliases": [
+        "Roma"
+      ],
+      "distractors": [
+        "Milan",
+        "Naples",
+        "Florence"
+      ],
+      "fillIn": true,
+      "explanation": "Vatican City is the smallest country in the world by area.",
+      "tags": [
+        "cities",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-011",
+      "difficulty": "easy",
+      "prompt": "Which city, once called Constantinople, lies in both Europe and Asia?",
+      "answer": "Istanbul",
+      "aliases": [],
+      "distractors": [
+        "Izmir",
+        "Athens",
+        "Sofia"
+      ],
+      "fillIn": true,
+      "explanation": "The Bosporus strait divides its European side from its Asian side.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-012",
+      "difficulty": "easy",
+      "prompt": "The Christ the Redeemer statue looks out over which city?",
+      "answer": "Rio de Janeiro",
+      "aliases": [
+        "Rio"
+      ],
+      "distractors": [
+        "São Paulo",
+        "Salvador",
+        "Lisbon"
+      ],
+      "fillIn": true,
+      "explanation": "The statue stands on Corcovado mountain.",
+      "tags": [
+        "landmarks",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-013",
+      "difficulty": "easy",
+      "prompt": "The Burj Khalifa skyscraper towers over which city?",
+      "answer": "Dubai",
+      "aliases": [],
+      "distractors": [
+        "Abu Dhabi",
+        "Doha",
+        "Riyadh"
+      ],
+      "fillIn": true,
+      "explanation": "The building opened in January 2010.",
+      "tags": [
+        "landmarks",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-014",
+      "difficulty": "easy",
+      "prompt": "The Golden Gate Bridge stands at the entrance to which U.S. city's bay?",
+      "answer": "San Francisco",
+      "aliases": [],
+      "distractors": [
+        "Los Angeles",
+        "San Diego",
+        "Seattle"
+      ],
+      "fillIn": true,
+      "explanation": "The bridge links the city with Marin County to the north.",
+      "tags": [
+        "landmarks",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-015",
+      "difficulty": "easy",
+      "prompt": "In which country is the Inca citadel of Machu Picchu?",
+      "answer": "Peru",
+      "aliases": [],
+      "distractors": [
+        "Ecuador",
+        "Colombia",
+        "Mexico"
+      ],
+      "fillIn": true,
+      "explanation": "The ruins stand on a ridge above the Urubamba River.",
+      "tags": [
+        "landmarks",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-016",
+      "difficulty": "easy",
+      "prompt": "In which country would you find Loch Ness?",
+      "answer": "Scotland",
+      "aliases": [
+        "United Kingdom",
+        "UK"
+      ],
+      "distractors": [
+        "Ireland",
+        "Wales",
+        "Norway"
+      ],
+      "fillIn": true,
+      "explanation": "The long, deep lake lies in the Great Glen, southwest of Inverness.",
+      "tags": [
+        "rivers-lakes",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-017",
+      "difficulty": "easy",
+      "prompt": "Which European country is famous for being shaped like a boot?",
+      "answer": "Italy",
+      "aliases": [],
+      "distractors": [
+        "Portugal",
+        "Greece",
+        "Croatia"
+      ],
+      "fillIn": true,
+      "explanation": "The island of Sicily lies just off the boot's toe.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-018",
+      "difficulty": "easy",
+      "prompt": "Which country lies directly south of the United States mainland?",
+      "answer": "Mexico",
+      "aliases": [],
+      "distractors": [
+        "Guatemala",
+        "Cuba",
+        "Colombia"
+      ],
+      "fillIn": true,
+      "explanation": "The Rio Grande forms a long stretch of the border between the two.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-019",
+      "difficulty": "easy",
+      "prompt": "Which long, narrow country runs down the Pacific coast of South America to Cape Horn?",
+      "answer": "Chile",
+      "aliases": [],
+      "distractors": [
+        "Peru",
+        "Argentina",
+        "Ecuador"
+      ],
+      "fillIn": true,
+      "explanation": "It is thousands of kilometres long but on average less than 200 kilometres wide.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-020",
+      "difficulty": "easy",
+      "prompt": "Which country contains the largest share of the Amazon rainforest?",
+      "answer": "Brazil",
+      "aliases": [],
+      "distractors": [
+        "Peru",
+        "Colombia",
+        "Bolivia"
+      ],
+      "fillIn": true,
+      "explanation": "Well over half of the forest lies within its borders.",
+      "tags": [
+        "countries",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-021",
+      "difficulty": "easy",
+      "prompt": "Which river flows past St. Louis, Memphis and New Orleans?",
+      "answer": "Mississippi River",
+      "aliases": [
+        "Mississippi"
+      ],
+      "distractors": [
+        "Missouri River",
+        "Ohio River",
+        "Hudson River"
+      ],
+      "fillIn": true,
+      "explanation": "It empties into the sea through a large, bird's-foot-shaped delta.",
+      "tags": [
+        "rivers-lakes",
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-e-022",
+      "difficulty": "easy",
+      "prompt": "Which Scandinavian country has a long western coast cut by deep fjords, including the Geirangerfjord?",
+      "answer": "Norway",
+      "aliases": [],
+      "distractors": [
+        "Sweden",
+        "Denmark",
+        "Finland"
+      ],
+      "fillIn": true,
+      "explanation": "Its fjords were carved by glaciers and later flooded by the sea.",
+      "tags": [
+        "countries",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-023",
+      "difficulty": "easy",
+      "prompt": "Auckland, Wellington and Christchurch are cities in which country?",
+      "answer": "New Zealand",
+      "aliases": [],
+      "distractors": [
+        "Australia",
+        "South Africa",
+        "Canada"
+      ],
+      "fillIn": true,
+      "explanation": "The first two are on the North Island and the third is on the South Island.",
+      "tags": [
+        "countries",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-024",
+      "difficulty": "easy",
+      "prompt": "Which island country lies just off the southeastern tip of India?",
+      "answer": "Sri Lanka",
+      "aliases": [],
+      "distractors": [
+        "Maldives",
+        "Madagascar",
+        "Singapore"
+      ],
+      "fillIn": true,
+      "explanation": "The shallow Palk Strait separates the two countries.",
+      "tags": [
+        "islands",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-025",
+      "difficulty": "easy",
+      "prompt": "In which country is Mount Kilimanjaro?",
+      "answer": "Tanzania",
+      "aliases": [],
+      "distractors": [
+        "Kenya",
+        "Uganda",
+        "Ethiopia"
+      ],
+      "fillIn": true,
+      "explanation": "It is a dormant volcano and the highest mountain in Africa.",
+      "tags": [
+        "landforms",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-e-026",
+      "difficulty": "easy",
+      "prompt": "Which country's flag shows a single red circle on a white background?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "Bangladesh",
+        "South Korea",
+        "China"
+      ],
+      "fillIn": true,
+      "explanation": "The disc represents the sun.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-e-027",
+      "difficulty": "easy",
+      "prompt": "What kind of leaf appears in the centre of the Canadian flag?",
+      "answer": "Maple",
+      "aliases": [
+        "Maple leaf"
+      ],
+      "distractors": [
+        "Oak",
+        "Birch",
+        "Elm"
+      ],
+      "fillIn": true,
+      "explanation": "The design was adopted in 1965.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-e-028",
+      "difficulty": "easy",
+      "prompt": "Which country's flag shows a yellow Nordic cross on a blue background?",
+      "answer": "Sweden",
+      "aliases": [],
+      "distractors": [
+        "Finland",
+        "Denmark",
+        "Iceland"
+      ],
+      "fillIn": true,
+      "explanation": "Nordic crosses are set off-centre, closer to the flagpole side.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-e-029",
+      "difficulty": "easy",
+      "prompt": "What is the highest mountain in the world, measured above sea level?",
+      "answer": "Mount Everest",
+      "aliases": [
+        "Everest",
+        "Sagarmatha",
+        "Chomolungma"
+      ],
+      "distractors": [
+        "K2",
+        "Kangchenjunga",
+        "Mont Blanc"
+      ],
+      "fillIn": true,
+      "explanation": "Its first confirmed ascent was in 1953.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-030",
+      "difficulty": "easy",
+      "prompt": "Which mountain range runs the length of western South America?",
+      "answer": "Andes",
+      "aliases": [
+        "Andes Mountains",
+        "The Andes"
+      ],
+      "distractors": [
+        "Rockies",
+        "Alps",
+        "Himalayas"
+      ],
+      "fillIn": true,
+      "explanation": "It is the longest mountain range on land.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-031",
+      "difficulty": "easy",
+      "prompt": "The Matterhorn and Mont Blanc belong to which mountain range?",
+      "answer": "Alps",
+      "aliases": [
+        "The Alps"
+      ],
+      "distractors": [
+        "Pyrenees",
+        "Carpathians",
+        "Apennines"
+      ],
+      "fillIn": true,
+      "explanation": "Mont Blanc is the highest peak in the range.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-032",
+      "difficulty": "easy",
+      "prompt": "What is the largest hot desert in the world?",
+      "answer": "Sahara",
+      "aliases": [
+        "Sahara Desert"
+      ],
+      "distractors": [
+        "Gobi",
+        "Kalahari",
+        "Mojave"
+      ],
+      "fillIn": true,
+      "explanation": "It stretches across North Africa from the Atlantic to the Red Sea.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-033",
+      "difficulty": "easy",
+      "prompt": "In which U.S. state is New Orleans?",
+      "answer": "Louisiana",
+      "aliases": [],
+      "distractors": [
+        "Mississippi",
+        "Alabama",
+        "Florida"
+      ],
+      "fillIn": true,
+      "explanation": "The state is divided into parishes instead of counties.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-034",
+      "difficulty": "easy",
+      "prompt": "What is the belt of volcanoes and earthquake zones around the Pacific Ocean called?",
+      "answer": "Ring of Fire",
+      "aliases": [
+        "Pacific Ring of Fire",
+        "Circum-Pacific Belt"
+      ],
+      "distractors": [
+        "Mid-Atlantic Ridge",
+        "Tornado Alley",
+        "Great Rift Valley"
+      ],
+      "fillIn": false,
+      "explanation": "It follows the edges of several tectonic plates.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-035",
+      "difficulty": "easy",
+      "prompt": "Which ocean lies between Africa and Australia?",
+      "answer": "Indian Ocean",
+      "aliases": [
+        "Indian"
+      ],
+      "distractors": [
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Arctic Ocean"
+      ],
+      "fillIn": true,
+      "explanation": "The Seychelles and the Maldives are both in this ocean.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-e-036",
+      "difficulty": "easy",
+      "prompt": "Which very salty lake, where swimmers float with ease, has the lowest shoreline on Earth?",
+      "answer": "Dead Sea",
+      "aliases": [],
+      "distractors": [
+        "Black Sea",
+        "Red Sea",
+        "Caspian Sea"
+      ],
+      "fillIn": false,
+      "explanation": "Its surface is more than 400 metres below sea level.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-e-037",
+      "difficulty": "easy",
+      "prompt": "Which canal lets ships cross Central America instead of sailing around Cape Horn?",
+      "answer": "Panama Canal",
+      "aliases": [
+        "Panama"
+      ],
+      "distractors": [
+        "Suez Canal",
+        "Kiel Canal",
+        "Erie Canal"
+      ],
+      "fillIn": true,
+      "explanation": "It opened in 1914 and uses locks to lift ships over the land.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-e-038",
+      "difficulty": "easy",
+      "prompt": "Which canal links the Mediterranean Sea with the Red Sea?",
+      "answer": "Suez Canal",
+      "aliases": [
+        "Suez"
+      ],
+      "distractors": [
+        "Panama Canal",
+        "Corinth Canal",
+        "Kiel Canal"
+      ],
+      "fillIn": true,
+      "explanation": "It opened in 1869 and has no locks.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-e-039",
+      "difficulty": "easy",
+      "prompt": "Which body of water separates southern England from northern France?",
+      "answer": "English Channel",
+      "aliases": [
+        "The Channel",
+        "La Manche"
+      ],
+      "distractors": [
+        "Irish Sea",
+        "Bay of Biscay",
+        "Baltic Sea"
+      ],
+      "fillIn": true,
+      "explanation": "At its narrowest point, the Strait of Dover, it is only about 33 kilometres wide.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-e-040",
+      "difficulty": "easy",
+      "prompt": "Into which sea does the River Nile flow?",
+      "answer": "Mediterranean Sea",
+      "aliases": [
+        "Mediterranean",
+        "The Med"
+      ],
+      "distractors": [
+        "Red Sea",
+        "Black Sea",
+        "Arabian Sea"
+      ],
+      "fillIn": true,
+      "explanation": "The river splits into branches and forms a broad delta before it reaches the coast.",
+      "tags": [
+        "rivers-lakes",
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-e-041",
+      "difficulty": "easy",
+      "prompt": "Which river flows through London?",
+      "answer": "Thames",
+      "aliases": [
+        "River Thames",
+        "Thames River"
+      ],
+      "distractors": [
+        "Severn",
+        "Mersey",
+        "Tyne"
+      ],
+      "fillIn": true,
+      "explanation": "Tower Bridge crosses it just beside the Tower of London.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-e-042",
+      "difficulty": "easy",
+      "prompt": "Which river carved the Grand Canyon?",
+      "answer": "Colorado River",
+      "aliases": [
+        "Colorado"
+      ],
+      "distractors": [
+        "Rio Grande",
+        "Missouri River",
+        "Snake River"
+      ],
+      "fillIn": true,
+      "explanation": "The canyon is more than a mile deep in places.",
+      "tags": [
+        "rivers-lakes",
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-e-043",
+      "difficulty": "easy",
+      "prompt": "Which famous waterfalls lie on the border between Ontario and New York State?",
+      "answer": "Niagara Falls",
+      "aliases": [
+        "Niagara"
+      ],
+      "distractors": [
+        "Angel Falls",
+        "Iguazu Falls",
+        "Yosemite Falls"
+      ],
+      "fillIn": true,
+      "explanation": "They are made up of three falls, the widest of which is Horseshoe Falls.",
+      "tags": [
+        "rivers-lakes",
+        "landmarks"
+      ]
+    },
+    {
+      "id": "geo-e-044",
+      "difficulty": "easy",
+      "prompt": "Which imaginary line circles the Earth halfway between the North and South Poles?",
+      "answer": "Equator",
+      "aliases": [],
+      "distractors": [
+        "Prime Meridian",
+        "Arctic Circle",
+        "Tropic of Capricorn"
+      ],
+      "fillIn": false,
+      "explanation": "Its latitude is zero degrees.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-e-045",
+      "difficulty": "easy",
+      "prompt": "Which U.S. state is made up entirely of islands?",
+      "answer": "Hawaii",
+      "aliases": [],
+      "distractors": [
+        "Alaska",
+        "Florida",
+        "Rhode Island"
+      ],
+      "fillIn": true,
+      "explanation": "Its islands were built by volcanoes in the middle of the Pacific.",
+      "tags": [
+        "us-states",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-e-046",
+      "difficulty": "easy",
+      "prompt": "What is the largest U.S. state by area?",
+      "answer": "Alaska",
+      "aliases": [],
+      "distractors": [
+        "Texas",
+        "California",
+        "Montana"
+      ],
+      "fillIn": true,
+      "explanation": "It is more than twice the size of Texas.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the smallest U.S. state by area?",
+      "answer": "Rhode Island",
+      "aliases": [],
+      "distractors": [
+        "Delaware",
+        "Connecticut",
+        "New Jersey"
+      ],
+      "fillIn": true,
+      "explanation": "Despite the name, most of the state is on the mainland.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-e-048",
+      "difficulty": "easy",
+      "prompt": "The Everglades wetlands are in which U.S. state?",
+      "answer": "Florida",
+      "aliases": [],
+      "distractors": [
+        "Louisiana",
+        "Georgia",
+        "Texas"
+      ],
+      "fillIn": true,
+      "explanation": "Alligators and crocodiles live side by side there.",
+      "tags": [
+        "us-states",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-e-049",
+      "difficulty": "easy",
+      "prompt": "In which U.S. state is Las Vegas?",
+      "answer": "Nevada",
+      "aliases": [],
+      "distractors": [
+        "Arizona",
+        "California",
+        "New Mexico"
+      ],
+      "fillIn": true,
+      "explanation": "The city lies in the Mojave Desert, a short drive from the Hoover Dam.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-e-050",
+      "difficulty": "easy",
+      "prompt": "What is the capital of the U.S. state of Texas?",
+      "answer": "Austin",
+      "aliases": [],
+      "distractors": [
+        "Houston",
+        "Dallas",
+        "San Antonio"
+      ],
+      "fillIn": true,
+      "explanation": "The city is named after Stephen F. Austin, an early leader of American settlers in the area.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-001",
+      "difficulty": "medium",
+      "prompt": "In which city does the Taj Mahal stand?",
+      "answer": "Agra",
+      "aliases": [],
+      "distractors": [
+        "Jaipur",
+        "Delhi",
+        "Varanasi"
+      ],
+      "fillIn": false,
+      "explanation": "It was built beside the Yamuna River as a tomb for Mumtaz Mahal, wife of Shah Jahan.",
+      "tags": [
+        "landmarks",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-002",
+      "difficulty": "medium",
+      "prompt": "The rock-cut city of Petra is in which country?",
+      "answer": "Jordan",
+      "aliases": [],
+      "distractors": [
+        "Syria",
+        "Egypt",
+        "Saudi Arabia"
+      ],
+      "fillIn": true,
+      "explanation": "It was the capital of the Nabataeans, who carved its great facades into sandstone cliffs.",
+      "tags": [
+        "landmarks",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-003",
+      "difficulty": "medium",
+      "prompt": "The temple complex of Angkor Wat is in which country?",
+      "answer": "Cambodia",
+      "aliases": [],
+      "distractors": [
+        "Vietnam",
+        "Laos",
+        "Thailand"
+      ],
+      "fillIn": true,
+      "explanation": "The temple's towers appear on the national flag.",
+      "tags": [
+        "landmarks",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-004",
+      "difficulty": "medium",
+      "prompt": "The Giant's Causeway, with its thousands of basalt columns, is in which part of the United Kingdom?",
+      "answer": "Northern Ireland",
+      "aliases": [
+        "County Antrim"
+      ],
+      "distractors": [
+        "Scotland",
+        "Wales",
+        "England"
+      ],
+      "fillIn": true,
+      "explanation": "The columns formed as thick lava cooled and cracked.",
+      "tags": [
+        "landmarks",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-m-005",
+      "difficulty": "medium",
+      "prompt": "Which waterfalls on the border of Argentina and Brazil include a chasm called the Devil's Throat?",
+      "answer": "Iguazu Falls",
+      "aliases": [
+        "Iguazu",
+        "Iguaçu Falls",
+        "Iguassu Falls"
+      ],
+      "distractors": [
+        "Angel Falls",
+        "Victoria Falls",
+        "Kaieteur Falls"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from Guarani words meaning 'big water'.",
+      "tags": [
+        "landmarks",
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-006",
+      "difficulty": "medium",
+      "prompt": "The giant stone statues called moai stand on which remote Pacific island?",
+      "answer": "Easter Island",
+      "aliases": [
+        "Rapa Nui",
+        "Isla de Pascua"
+      ],
+      "distractors": [
+        "Pitcairn Island",
+        "Tahiti",
+        "Norfolk Island"
+      ],
+      "fillIn": true,
+      "explanation": "The island belongs to Chile, though it is more than 3,500 kilometres from the mainland.",
+      "tags": [
+        "islands",
+        "landmarks"
+      ]
+    },
+    {
+      "id": "geo-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the capital of Vietnam?",
+      "answer": "Hanoi",
+      "aliases": [],
+      "distractors": [
+        "Ho Chi Minh City",
+        "Da Nang",
+        "Hue"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the Red River in the north of the country.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the capital of Morocco?",
+      "answer": "Rabat",
+      "aliases": [],
+      "distractors": [
+        "Casablanca",
+        "Marrakesh",
+        "Fez"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the Atlantic coast, across a river mouth from the city of Salé.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the capital of Turkey?",
+      "answer": "Ankara",
+      "aliases": [],
+      "distractors": [
+        "Bursa",
+        "Antalya",
+        "Izmir"
+      ],
+      "fillIn": true,
+      "explanation": "It became the seat of government in 1923.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the capital of Pakistan?",
+      "answer": "Islamabad",
+      "aliases": [],
+      "distractors": [
+        "Karachi",
+        "Lahore",
+        "Peshawar"
+      ],
+      "fillIn": true,
+      "explanation": "It was built in the 1960s as a planned city.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-011",
+      "difficulty": "medium",
+      "prompt": "Which planned city became the capital of Nigeria in 1991?",
+      "answer": "Abuja",
+      "aliases": [],
+      "distractors": [
+        "Lagos",
+        "Kano",
+        "Ibadan"
+      ],
+      "fillIn": true,
+      "explanation": "It lies near the centre of the country, unlike the coastal city it replaced.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-012",
+      "difficulty": "medium",
+      "prompt": "Mammoth Cave, the longest known cave system in the world, is in which U.S. state?",
+      "answer": "Kentucky",
+      "aliases": [],
+      "distractors": [
+        "Tennessee",
+        "Missouri",
+        "Virginia"
+      ],
+      "fillIn": true,
+      "explanation": "The cave is protected as a national park and lies mostly in limestone.",
+      "tags": [
+        "us-states",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-m-013",
+      "difficulty": "medium",
+      "prompt": "What is the capital of the Philippines?",
+      "answer": "Manila",
+      "aliases": [],
+      "distractors": [
+        "Cebu City",
+        "Davao City",
+        "Quezon City"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the island of Luzon, beside a large bay of the same name.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-014",
+      "difficulty": "medium",
+      "prompt": "Which country is completely surrounded by South Africa?",
+      "answer": "Lesotho",
+      "aliases": [],
+      "distractors": [
+        "Botswana",
+        "Eswatini",
+        "Zimbabwe"
+      ],
+      "fillIn": true,
+      "explanation": "The whole country lies more than 1,000 metres above sea level.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-015",
+      "difficulty": "medium",
+      "prompt": "Which vast country uses one official time zone although it spans about five geographic ones?",
+      "answer": "China",
+      "aliases": [],
+      "distractors": [
+        "Russia",
+        "Australia",
+        "Brazil"
+      ],
+      "fillIn": true,
+      "explanation": "In its far west, the winter sun can rise as late as around 10 a.m. by the clock.",
+      "tags": [
+        "maps",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-016",
+      "difficulty": "medium",
+      "prompt": "Which country has the only national flag that is not a rectangle or a square?",
+      "answer": "Nepal",
+      "aliases": [],
+      "distractors": [
+        "Bhutan",
+        "Switzerland",
+        "Mongolia"
+      ],
+      "fillIn": true,
+      "explanation": "It is shaped like two stacked pennants, showing a moon and a sun.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-m-017",
+      "difficulty": "medium",
+      "prompt": "Which country's flag has a green cedar tree in the centre?",
+      "answer": "Lebanon",
+      "aliases": [],
+      "distractors": [
+        "Cyprus",
+        "Syria",
+        "Belize"
+      ],
+      "fillIn": true,
+      "explanation": "The tree stands between two red stripes on a white band.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-m-018",
+      "difficulty": "medium",
+      "prompt": "Which country's flag is a square with a white cross on red?",
+      "answer": "Switzerland",
+      "aliases": [],
+      "distractors": [
+        "Denmark",
+        "Austria",
+        "Georgia"
+      ],
+      "fillIn": true,
+      "explanation": "The Red Cross emblem reverses these two colours.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Caribbean country's flag has a gold diagonal cross with green and black triangles?",
+      "answer": "Jamaica",
+      "aliases": [],
+      "distractors": [
+        "Barbados",
+        "Bahamas",
+        "Trinidad and Tobago"
+      ],
+      "fillIn": true,
+      "explanation": "It was first raised at independence in 1962.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-m-020",
+      "difficulty": "medium",
+      "prompt": "Which river flows past Vienna, Budapest and Belgrade?",
+      "answer": "Danube",
+      "aliases": [
+        "Donau"
+      ],
+      "distractors": [
+        "Rhine",
+        "Elbe",
+        "Vistula"
+      ],
+      "fillIn": true,
+      "explanation": "It rises in Germany's Black Forest and empties into the Black Sea.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-021",
+      "difficulty": "medium",
+      "prompt": "On which river does Baghdad stand?",
+      "answer": "Tigris",
+      "aliases": [],
+      "distractors": [
+        "Euphrates",
+        "Jordan",
+        "Indus"
+      ],
+      "fillIn": true,
+      "explanation": "The region between it and its twin river was called Mesopotamia, 'land between rivers'.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-022",
+      "difficulty": "medium",
+      "prompt": "What is the longest river in Europe?",
+      "answer": "Volga",
+      "aliases": [],
+      "distractors": [
+        "Danube",
+        "Rhine",
+        "Dnieper"
+      ],
+      "fillIn": false,
+      "explanation": "It runs entirely through Russia and empties into the Caspian Sea.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-023",
+      "difficulty": "medium",
+      "prompt": "Which Siberian lake is the deepest in the world?",
+      "answer": "Lake Baikal",
+      "aliases": [
+        "Baikal"
+      ],
+      "distractors": [
+        "Lake Ladoga",
+        "Lake Onega",
+        "Lake Balkhash"
+      ],
+      "fillIn": true,
+      "explanation": "It holds about a fifth of the world's unfrozen fresh surface water.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-024",
+      "difficulty": "medium",
+      "prompt": "What is the largest lake in Africa by surface area?",
+      "answer": "Lake Victoria",
+      "aliases": [
+        "Victoria",
+        "Victoria Nyanza"
+      ],
+      "distractors": [
+        "Lake Tanganyika",
+        "Lake Chad",
+        "Lake Turkana"
+      ],
+      "fillIn": true,
+      "explanation": "The White Nile flows out of it on its northern side.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-025",
+      "difficulty": "medium",
+      "prompt": "Which Central Asian lake shrank drastically after rivers were diverted for irrigation from the 1960s?",
+      "answer": "Aral Sea",
+      "aliases": [
+        "Aral",
+        "Lake Aral"
+      ],
+      "distractors": [
+        "Caspian Sea",
+        "Lake Balkhash",
+        "Issyk-Kul"
+      ],
+      "fillIn": true,
+      "explanation": "Rusting ships were left stranded on the old lake bed.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-026",
+      "difficulty": "medium",
+      "prompt": "The Uros people live on floating reed islands in which high-altitude South American lake?",
+      "answer": "Lake Titicaca",
+      "aliases": [
+        "Titicaca"
+      ],
+      "distractors": [
+        "Lake Maracaibo",
+        "Lake Poopó",
+        "Lake Junín"
+      ],
+      "fillIn": false,
+      "explanation": "The Uros build the islands from layers of totora reeds.",
+      "tags": [
+        "rivers-lakes",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-m-027",
+      "difficulty": "medium",
+      "prompt": "Venice stands near the northern end of which sea?",
+      "answer": "Adriatic Sea",
+      "aliases": [
+        "Adriatic"
+      ],
+      "distractors": [
+        "Aegean Sea",
+        "Tyrrhenian Sea",
+        "Ligurian Sea"
+      ],
+      "fillIn": true,
+      "explanation": "Dubrovnik and Split are on its eastern coast.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-m-028",
+      "difficulty": "medium",
+      "prompt": "The Old Faithful geyser is in which U.S. state?",
+      "answer": "Wyoming",
+      "aliases": [],
+      "distractors": [
+        "Montana",
+        "Idaho",
+        "Utah"
+      ],
+      "fillIn": true,
+      "explanation": "It is in Yellowstone, which became a national park in 1872.",
+      "tags": [
+        "us-states",
+        "landmarks"
+      ]
+    },
+    {
+      "id": "geo-m-029",
+      "difficulty": "medium",
+      "prompt": "Which strait separates Spain from Morocco?",
+      "answer": "Strait of Gibraltar",
+      "aliases": [
+        "Gibraltar",
+        "Straits of Gibraltar",
+        "Gibraltar Strait"
+      ],
+      "distractors": [
+        "Strait of Messina",
+        "Strait of Bonifacio",
+        "Strait of Sicily"
+      ],
+      "fillIn": true,
+      "explanation": "Its narrowest point is only about 14 kilometres wide.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-m-030",
+      "difficulty": "medium",
+      "prompt": "Which strait separates the mainland of Asia from North America?",
+      "answer": "Bering Strait",
+      "aliases": [
+        "Bering",
+        "Bering Straits"
+      ],
+      "distractors": [
+        "Davis Strait",
+        "Hudson Strait",
+        "Denmark Strait"
+      ],
+      "fillIn": true,
+      "explanation": "Lower sea levels in the last ice age exposed a land bridge there.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-m-031",
+      "difficulty": "medium",
+      "prompt": "What is the deepest ocean trench in the world?",
+      "answer": "Mariana Trench",
+      "aliases": [
+        "Marianas Trench",
+        "Mariana",
+        "Marianas"
+      ],
+      "distractors": [
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Tonga Trench"
+      ],
+      "fillIn": true,
+      "explanation": "It is in the western Pacific, east of the islands that share its name.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-m-032",
+      "difficulty": "medium",
+      "prompt": "Haiti and the Dominican Republic share which island?",
+      "answer": "Hispaniola",
+      "aliases": [],
+      "distractors": [
+        "Puerto Rico",
+        "Guadeloupe",
+        "Martinique"
+      ],
+      "fillIn": true,
+      "explanation": "Christopher Columbus landed there on his first voyage, in 1492.",
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-m-033",
+      "difficulty": "medium",
+      "prompt": "Which island is divided among Indonesia, Malaysia and Brunei?",
+      "answer": "Borneo",
+      "aliases": [
+        "Kalimantan"
+      ],
+      "distractors": [
+        "Sumatra",
+        "Sulawesi",
+        "New Guinea"
+      ],
+      "fillIn": true,
+      "explanation": "It is the third-largest island in the world.",
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-m-034",
+      "difficulty": "medium",
+      "prompt": "The Galápagos Islands belong to which country?",
+      "answer": "Ecuador",
+      "aliases": [],
+      "distractors": [
+        "Chile",
+        "Peru",
+        "Colombia"
+      ],
+      "fillIn": true,
+      "explanation": "The islands lie about 1,000 kilometres off its coast.",
+      "tags": [
+        "islands",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-035",
+      "difficulty": "medium",
+      "prompt": "Which island country lies off the southeast coast of Africa and is home to wild lemurs?",
+      "answer": "Madagascar",
+      "aliases": [],
+      "distractors": [
+        "Mauritius",
+        "Comoros",
+        "Seychelles"
+      ],
+      "fillIn": true,
+      "explanation": "It is the fourth-largest island in the world.",
+      "tags": [
+        "islands",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the term for a ring-shaped coral reef or chain of islets around a lagoon?",
+      "answer": "Atoll",
+      "aliases": [],
+      "distractors": [
+        "Fjord",
+        "Isthmus",
+        "Mesa"
+      ],
+      "fillIn": true,
+      "explanation": "Many formed around volcanic islands that slowly sank.",
+      "tags": [
+        "landforms",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-m-037",
+      "difficulty": "medium",
+      "prompt": "Which mountain range is a traditional boundary between Europe and Asia?",
+      "answer": "Ural Mountains",
+      "aliases": [
+        "Urals"
+      ],
+      "distractors": [
+        "Altai Mountains",
+        "Carpathian Mountains",
+        "Zagros Mountains"
+      ],
+      "fillIn": true,
+      "explanation": "The range runs north to south through western Russia.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-m-038",
+      "difficulty": "medium",
+      "prompt": "Crater Lake, the deepest lake in the United States, is in which state?",
+      "answer": "Oregon",
+      "aliases": [],
+      "distractors": [
+        "Washington",
+        "Idaho",
+        "California"
+      ],
+      "fillIn": true,
+      "explanation": "It fills the caldera left when Mount Mazama collapsed about 7,700 years ago.",
+      "tags": [
+        "us-states",
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-m-039",
+      "difficulty": "medium",
+      "prompt": "Which cold desert covers parts of southern Mongolia and northern China?",
+      "answer": "Gobi Desert",
+      "aliases": [
+        "Gobi"
+      ],
+      "distractors": [
+        "Thar Desert",
+        "Negev Desert",
+        "Karakum Desert"
+      ],
+      "fillIn": true,
+      "explanation": "Fossil dinosaur eggs were found there in the 1920s.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-m-040",
+      "difficulty": "medium",
+      "prompt": "Which desert in northern Chile is among the driest places on Earth?",
+      "answer": "Atacama Desert",
+      "aliases": [
+        "Atacama"
+      ],
+      "distractors": [
+        "Sonoran Desert",
+        "Namib Desert",
+        "Patagonian Desert"
+      ],
+      "fillIn": true,
+      "explanation": "Its dry, clear air has made it a favoured site for large telescopes.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-m-041",
+      "difficulty": "medium",
+      "prompt": "What is the name of the treeless Arctic biome with permanently frozen subsoil?",
+      "answer": "Tundra",
+      "aliases": [],
+      "distractors": [
+        "Taiga",
+        "Steppe",
+        "Savanna"
+      ],
+      "fillIn": true,
+      "explanation": "The word reached English through Russian.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-m-042",
+      "difficulty": "medium",
+      "prompt": "Which map projection, published in 1569, makes Greenland look about as large as Africa?",
+      "answer": "Mercator projection",
+      "aliases": [
+        "Mercator"
+      ],
+      "distractors": [
+        "Robinson projection",
+        "Peters projection",
+        "Winkel tripel projection"
+      ],
+      "fillIn": true,
+      "explanation": "Africa is really about 14 times larger, but the projection keeps compass bearings straight.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-m-043",
+      "difficulty": "medium",
+      "prompt": "Which line, roughly following 180° longitude, marks where the calendar date changes?",
+      "answer": "International Date Line",
+      "aliases": [
+        "Date Line",
+        "Dateline"
+      ],
+      "distractors": [
+        "Prime Meridian",
+        "Tropic of Cancer",
+        "Arctic Circle"
+      ],
+      "fillIn": true,
+      "explanation": "It bends in places so that island groups are not split between two dates.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-m-044",
+      "difficulty": "medium",
+      "prompt": "Which country's name is Spanish for 'rich coast'?",
+      "answer": "Costa Rica",
+      "aliases": [],
+      "distractors": [
+        "Puerto Rico",
+        "Honduras",
+        "El Salvador"
+      ],
+      "fillIn": true,
+      "explanation": "Its 1949 constitution abolished the army.",
+      "tags": [
+        "place-names",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-045",
+      "difficulty": "medium",
+      "prompt": "Which landlocked country is named after an independence leader called Simón?",
+      "answer": "Bolivia",
+      "aliases": [],
+      "distractors": [
+        "Paraguay",
+        "Colombia",
+        "Ecuador"
+      ],
+      "fillIn": true,
+      "explanation": "Simón Bolívar led several South American lands to independence from Spain.",
+      "tags": [
+        "place-names",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-m-046",
+      "difficulty": "medium",
+      "prompt": "Argentina takes its name from the Latin word for which metal?",
+      "answer": "Silver",
+      "aliases": [],
+      "distractors": [
+        "Gold",
+        "Copper",
+        "Tin"
+      ],
+      "fillIn": true,
+      "explanation": "The Latin word is argentum, which also gives the metal its chemical symbol, Ag.",
+      "tags": [
+        "place-names"
+      ]
+    },
+    {
+      "id": "geo-m-047",
+      "difficulty": "medium",
+      "prompt": "What is the state capital of California?",
+      "answer": "Sacramento",
+      "aliases": [],
+      "distractors": [
+        "Los Angeles",
+        "San Francisco",
+        "San Jose"
+      ],
+      "fillIn": true,
+      "explanation": "The city grew rapidly after gold was found nearby in 1848.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-m-048",
+      "difficulty": "medium",
+      "prompt": "Which is the only U.S. state that borders exactly one other state?",
+      "answer": "Maine",
+      "aliases": [],
+      "distractors": [
+        "Rhode Island",
+        "Florida",
+        "Washington"
+      ],
+      "fillIn": true,
+      "explanation": "Its only state neighbour is New Hampshire; the rest of its land border is with Canada.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-m-049",
+      "difficulty": "medium",
+      "prompt": "Arizona, Colorado and New Mexico meet at a single point with which fourth U.S. state?",
+      "answer": "Utah",
+      "aliases": [],
+      "distractors": [
+        "Nevada",
+        "Wyoming",
+        "Texas"
+      ],
+      "fillIn": true,
+      "explanation": "The spot is called Four Corners and is marked by a monument.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-m-050",
+      "difficulty": "medium",
+      "prompt": "Which of the Great Lakes lies entirely within the United States?",
+      "answer": "Lake Michigan",
+      "aliases": [
+        "Michigan"
+      ],
+      "distractors": [
+        "Lake Superior",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "fillIn": true,
+      "explanation": "The other four are shared with Canada.",
+      "tags": [
+        "rivers-lakes",
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the capital of Burkina Faso?",
+      "answer": "Ouagadougou",
+      "aliases": [],
+      "distractors": [
+        "Bobo-Dioulasso",
+        "Niamey",
+        "Bamako"
+      ],
+      "fillIn": false,
+      "explanation": "The city's name is often shortened to Ouaga.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the capital of Slovenia?",
+      "answer": "Ljubljana",
+      "aliases": [],
+      "distractors": [
+        "Maribor",
+        "Zagreb",
+        "Bratislava"
+      ],
+      "fillIn": true,
+      "explanation": "A dragon is the city's symbol, and dragon statues guard one of its bridges.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-003",
+      "difficulty": "hard",
+      "prompt": "What is the capital of Mongolia?",
+      "answer": "Ulaanbaatar",
+      "aliases": [
+        "Ulan Bator",
+        "Ulan Baatar"
+      ],
+      "distractors": [
+        "Astana",
+        "Ulan-Ude",
+        "Bishkek"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means 'red hero'.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-004",
+      "difficulty": "hard",
+      "prompt": "What is the capital of Paraguay?",
+      "answer": "Asunción",
+      "aliases": [],
+      "distractors": [
+        "Montevideo",
+        "Ciudad del Este",
+        "Encarnación"
+      ],
+      "fillIn": true,
+      "explanation": "It was founded by the Spanish in 1537.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-005",
+      "difficulty": "hard",
+      "prompt": "What is the capital of Botswana?",
+      "answer": "Gaborone",
+      "aliases": [],
+      "distractors": [
+        "Francistown",
+        "Windhoek",
+        "Harare"
+      ],
+      "fillIn": true,
+      "explanation": "It was built in the 1960s, close to the border with South Africa.",
+      "tags": [
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-006",
+      "difficulty": "hard",
+      "prompt": "What is the state capital of North Dakota?",
+      "answer": "Bismarck",
+      "aliases": [],
+      "distractors": [
+        "Fargo",
+        "Pierre",
+        "Grand Forks"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the Missouri River and was named after a German chancellor.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-007",
+      "difficulty": "hard",
+      "prompt": "In which city do the Blue Nile and the White Nile meet?",
+      "answer": "Khartoum",
+      "aliases": [],
+      "distractors": [
+        "Aswan",
+        "Addis Ababa",
+        "Juba"
+      ],
+      "fillIn": true,
+      "explanation": "The city of Omdurman stands on the opposite bank.",
+      "tags": [
+        "cities",
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-h-008",
+      "difficulty": "hard",
+      "prompt": "Which capital city faces Kinshasa across the Congo River?",
+      "answer": "Brazzaville",
+      "aliases": [],
+      "distractors": [
+        "Libreville",
+        "Bangui",
+        "Luanda"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the explorer Pierre Savorgnan de Brazza.",
+      "tags": [
+        "cities",
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the capital of Fiji?",
+      "answer": "Suva",
+      "aliases": [],
+      "distractors": [
+        "Nadi",
+        "Apia",
+        "Port Vila"
+      ],
+      "fillIn": true,
+      "explanation": "It is on Viti Levu, the largest of the country's islands.",
+      "tags": [
+        "cities",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-h-010",
+      "difficulty": "hard",
+      "prompt": "The Meroë pyramids, built by the kings and queens of Kush, stand in which country?",
+      "answer": "Sudan",
+      "aliases": [],
+      "distractors": [
+        "Egypt",
+        "Ethiopia",
+        "Libya"
+      ],
+      "fillIn": true,
+      "explanation": "They are smaller and steeper than the Great Pyramid of Giza.",
+      "tags": [
+        "landmarks",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-011",
+      "difficulty": "hard",
+      "prompt": "On which island is Borobudur, the world's largest Buddhist temple?",
+      "answer": "Java",
+      "aliases": [],
+      "distractors": [
+        "Bali",
+        "Sumatra",
+        "Lombok"
+      ],
+      "fillIn": true,
+      "explanation": "It was built around the 9th century and lies near the city of Yogyakarta.",
+      "tags": [
+        "landmarks",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-h-012",
+      "difficulty": "hard",
+      "prompt": "The Registan, a grand square framed by three madrasas, is in which Silk Road city?",
+      "answer": "Samarkand",
+      "aliases": [
+        "Samarqand"
+      ],
+      "distractors": [
+        "Bukhara",
+        "Khiva",
+        "Merv"
+      ],
+      "fillIn": true,
+      "explanation": "The city was the capital of the conqueror Timur.",
+      "tags": [
+        "landmarks",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-013",
+      "difficulty": "hard",
+      "prompt": "'Mosi-oa-Tunya', or 'the smoke that thunders', is a local name for which natural wonder?",
+      "answer": "Victoria Falls",
+      "aliases": [
+        "Victoria"
+      ],
+      "distractors": [
+        "Mount Nyiragongo",
+        "Ngorongoro Crater",
+        "Blyde River Canyon"
+      ],
+      "fillIn": false,
+      "explanation": "The spray can be seen from many kilometres away.",
+      "tags": [
+        "place-names",
+        "landmarks"
+      ]
+    },
+    {
+      "id": "geo-h-014",
+      "difficulty": "hard",
+      "prompt": "Which river was dammed to create Lake Kariba?",
+      "answer": "Zambezi",
+      "aliases": [
+        "Zambezi River",
+        "Zambesi"
+      ],
+      "distractors": [
+        "Limpopo",
+        "Orange River",
+        "Okavango"
+      ],
+      "fillIn": true,
+      "explanation": "It also forms part of the border between Zambia and Zimbabwe.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-h-015",
+      "difficulty": "hard",
+      "prompt": "Which African river ends in an inland delta in Botswana instead of reaching the sea?",
+      "answer": "Okavango",
+      "aliases": [
+        "Okavango River",
+        "Cubango"
+      ],
+      "distractors": [
+        "Limpopo",
+        "Orange River",
+        "Kunene"
+      ],
+      "fillIn": true,
+      "explanation": "The delta became a UNESCO World Heritage Site in 2014.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-h-016",
+      "difficulty": "hard",
+      "prompt": "Which river flows through Luang Prabang, Vientiane and Phnom Penh?",
+      "answer": "Mekong",
+      "aliases": [
+        "Mekong River",
+        "Lancang"
+      ],
+      "distractors": [
+        "Irrawaddy",
+        "Red River",
+        "Chao Phraya"
+      ],
+      "fillIn": true,
+      "explanation": "It rises on the Tibetan Plateau and reaches the sea in southern Vietnam.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the longest freshwater lake in the world?",
+      "answer": "Lake Tanganyika",
+      "aliases": [
+        "Tanganyika"
+      ],
+      "distractors": [
+        "Lake Malawi",
+        "Lake Baikal",
+        "Lake Superior"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in the East African Rift and is also the second-deepest lake in the world.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-h-018",
+      "difficulty": "hard",
+      "prompt": "Which lake lies between Vermont and New York and extends north into Quebec?",
+      "answer": "Lake Champlain",
+      "aliases": [
+        "Champlain"
+      ],
+      "distractors": [
+        "Lake George",
+        "Lake Placid",
+        "Lake Winnipesaukee"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the French explorer who reached it in 1609.",
+      "tags": [
+        "rivers-lakes",
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-h-019",
+      "difficulty": "hard",
+      "prompt": "Which strait separates Iran from Oman's Musandam Peninsula?",
+      "answer": "Strait of Hormuz",
+      "aliases": [
+        "Hormuz",
+        "Straits of Hormuz"
+      ],
+      "distractors": [
+        "Strait of Tiran",
+        "Strait of Malacca",
+        "Palk Strait"
+      ],
+      "fillIn": true,
+      "explanation": "It is the only sea route out of the Persian Gulf.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-020",
+      "difficulty": "hard",
+      "prompt": "Which strait runs between Sumatra and the Malay Peninsula?",
+      "answer": "Strait of Malacca",
+      "aliases": [
+        "Malacca",
+        "Malacca Strait",
+        "Straits of Malacca"
+      ],
+      "distractors": [
+        "Sunda Strait",
+        "Lombok Strait",
+        "Makassar Strait"
+      ],
+      "fillIn": true,
+      "explanation": "Singapore lies at its southeastern end.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-021",
+      "difficulty": "hard",
+      "prompt": "The marked geographic centre of the 48 contiguous U.S. states is in which state?",
+      "answer": "Kansas",
+      "aliases": [],
+      "distractors": [
+        "Nebraska",
+        "Missouri",
+        "Oklahoma"
+      ],
+      "fillIn": false,
+      "explanation": "A small stone monument not far from the northern state line commemorates the spot.",
+      "tags": [
+        "us-states",
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-h-022",
+      "difficulty": "hard",
+      "prompt": "Which strait links the Aegean Sea with the Sea of Marmara?",
+      "answer": "Dardanelles",
+      "aliases": [
+        "Hellespont",
+        "Strait of Gallipoli",
+        "Çanakkale Strait"
+      ],
+      "distractors": [
+        "Strait of Otranto",
+        "Kerch Strait",
+        "Strait of Messina"
+      ],
+      "fillIn": true,
+      "explanation": "In ancient times it was called the Hellespont.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-023",
+      "difficulty": "hard",
+      "prompt": "Which strait separates Tasmania from the Australian mainland?",
+      "answer": "Bass Strait",
+      "aliases": [
+        "Bass"
+      ],
+      "distractors": [
+        "Torres Strait",
+        "Cook Strait",
+        "Foveaux Strait"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after the surgeon and explorer George Bass.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-024",
+      "difficulty": "hard",
+      "prompt": "Which sea in the North Atlantic is bounded by ocean currents and has no coastline?",
+      "answer": "Sargasso Sea",
+      "aliases": [
+        "Sargasso"
+      ],
+      "distractors": [
+        "Labrador Sea",
+        "Irminger Sea",
+        "Celtic Sea"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the floating brown seaweed found there.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-025",
+      "difficulty": "hard",
+      "prompt": "Which cold current flows north along the west coast of South America?",
+      "answer": "Humboldt Current",
+      "aliases": [
+        "Peru Current",
+        "Humboldt"
+      ],
+      "distractors": [
+        "Benguela Current",
+        "Labrador Current",
+        "Canary Current"
+      ],
+      "fillIn": true,
+      "explanation": "It brings nutrients to the surface and feeds a rich fishery.",
+      "tags": [
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Arctic archipelago includes the island of Spitsbergen?",
+      "answer": "Svalbard",
+      "aliases": [],
+      "distractors": [
+        "Faroe Islands",
+        "Lofoten",
+        "Franz Josef Land"
+      ],
+      "fillIn": true,
+      "explanation": "Its main settlement is Longyearbyen.",
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-h-027",
+      "difficulty": "hard",
+      "prompt": "The dragon's blood tree is native to the Socotra islands, which belong to which country?",
+      "answer": "Yemen",
+      "aliases": [],
+      "distractors": [
+        "Somalia",
+        "Oman",
+        "Eritrea"
+      ],
+      "fillIn": true,
+      "explanation": "The islands lie in the Arabian Sea, closer to the Horn of Africa than to the Arabian mainland.",
+      "tags": [
+        "islands",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-028",
+      "difficulty": "hard",
+      "prompt": "Sapporo, the city that hosted the 1972 Winter Olympics, is on which Japanese island?",
+      "answer": "Hokkaido",
+      "aliases": [],
+      "distractors": [
+        "Honshu",
+        "Kyushu",
+        "Shikoku"
+      ],
+      "fillIn": true,
+      "explanation": "Sapporo is the seat of the Hokkaido prefectural government.",
+      "tags": [
+        "islands",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-029",
+      "difficulty": "hard",
+      "prompt": "Which island is the largest in Canada?",
+      "answer": "Baffin Island",
+      "aliases": [
+        "Baffin"
+      ],
+      "distractors": [
+        "Ellesmere Island",
+        "Victoria Island",
+        "Newfoundland"
+      ],
+      "fillIn": true,
+      "explanation": "It is part of the territory of Nunavut.",
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-h-030",
+      "difficulty": "hard",
+      "prompt": "Which island emerged from the sea off Iceland in an eruption that began in 1963?",
+      "answer": "Surtsey",
+      "aliases": [],
+      "distractors": [
+        "Heimaey",
+        "Jan Mayen",
+        "Grímsey"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Surtr, a fire giant in Norse mythology.",
+      "tags": [
+        "islands",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-031",
+      "difficulty": "hard",
+      "prompt": "Which volcano's summit is the point on Earth's surface farthest from the planet's centre?",
+      "answer": "Chimborazo",
+      "aliases": [
+        "Mount Chimborazo"
+      ],
+      "distractors": [
+        "Cotopaxi",
+        "Aconcagua",
+        "Mauna Loa"
+      ],
+      "fillIn": true,
+      "explanation": "Earth bulges at the middle, so this Ecuadorian peak beats higher mountains elsewhere.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-032",
+      "difficulty": "hard",
+      "prompt": "What is the highest mountain outside Asia, measured above sea level?",
+      "answer": "Aconcagua",
+      "aliases": [
+        "Mount Aconcagua",
+        "Cerro Aconcagua"
+      ],
+      "distractors": [
+        "Kilimanjaro",
+        "Ojos del Salado",
+        "Huascarán"
+      ],
+      "fillIn": true,
+      "explanation": "It is in Argentina's Mendoza province and was first climbed in 1897.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-033",
+      "difficulty": "hard",
+      "prompt": "What is the highest mountain in Antarctica?",
+      "answer": "Vinson Massif",
+      "aliases": [
+        "Mount Vinson",
+        "Vinson"
+      ],
+      "distractors": [
+        "Mount Erebus",
+        "Mount Tyree",
+        "Mount Sidley"
+      ],
+      "fillIn": true,
+      "explanation": "It is in the Ellsworth Mountains and was first climbed in 1966.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-034",
+      "difficulty": "hard",
+      "prompt": "What is the English name for the Rub' al Khali, a vast sand desert in southern Arabia?",
+      "answer": "Empty Quarter",
+      "aliases": [
+        "The Empty Quarter"
+      ],
+      "distractors": [
+        "Painted Desert",
+        "Great Sand Sea",
+        "Skeleton Coast"
+      ],
+      "fillIn": true,
+      "explanation": "It is the largest continuous sand desert in the world.",
+      "tags": [
+        "place-names",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-035",
+      "difficulty": "hard",
+      "prompt": "Which roadless stretch of jungle and swamp interrupts the Pan-American Highway?",
+      "answer": "Darién Gap",
+      "aliases": [
+        "Darien",
+        "Darién"
+      ],
+      "distractors": [
+        "Mosquito Coast",
+        "Petén Basin",
+        "Gran Chaco"
+      ],
+      "fillIn": true,
+      "explanation": "It lies where Central America joins South America.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-036",
+      "difficulty": "hard",
+      "prompt": "Lake Assal, the lowest point on land in Africa, is in which country?",
+      "answer": "Djibouti",
+      "aliases": [],
+      "distractors": [
+        "Eritrea",
+        "Somalia",
+        "Ethiopia"
+      ],
+      "fillIn": true,
+      "explanation": "The lake is far saltier than the ocean, and salt is gathered from its shore.",
+      "tags": [
+        "rivers-lakes",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-037",
+      "difficulty": "hard",
+      "prompt": "What was the name of the ancient southern supercontinent that included Africa, India and Antarctica?",
+      "answer": "Gondwana",
+      "aliases": [
+        "Gondwanaland"
+      ],
+      "distractors": [
+        "Laurasia",
+        "Laurentia",
+        "Baltica"
+      ],
+      "fillIn": true,
+      "explanation": "It also included South America and Australia.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-h-038",
+      "difficulty": "hard",
+      "prompt": "What is the sailors' name for the calm belt where the northern and southern trade winds meet?",
+      "answer": "Doldrums",
+      "aliases": [
+        "The Doldrums"
+      ],
+      "distractors": [
+        "Roaring Forties",
+        "Horse latitudes",
+        "Furious Fifties"
+      ],
+      "fillIn": true,
+      "explanation": "Sailing ships could be stuck there for days or weeks.",
+      "tags": [
+        "maps",
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the shortest path between two points on a globe called?",
+      "answer": "Great circle",
+      "aliases": [
+        "Great circle route",
+        "Geodesic",
+        "Orthodrome",
+        "Great circle arc"
+      ],
+      "distractors": [
+        "Meridian",
+        "Contour line",
+        "Isobar"
+      ],
+      "fillIn": true,
+      "explanation": "Long-haul flights often roughly follow these routes, which can look curved on flat maps.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the term for the point on Earth's surface directly opposite another point?",
+      "answer": "Antipode",
+      "aliases": [
+        "Antipodes",
+        "Antipodal point"
+      ],
+      "distractors": [
+        "Azimuth",
+        "Zenith",
+        "Solstice"
+      ],
+      "fillIn": true,
+      "explanation": "For most places on land, the opposite point is in the ocean.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-h-041",
+      "difficulty": "hard",
+      "prompt": "Which ancient Greek scholar estimated Earth's circumference by comparing shadows at Syene and Alexandria?",
+      "answer": "Eratosthenes",
+      "aliases": [],
+      "distractors": [
+        "Ptolemy",
+        "Hipparchus",
+        "Strabo"
+      ],
+      "fillIn": false,
+      "explanation": "He was the head of the Library of Alexandria.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-h-042",
+      "difficulty": "hard",
+      "prompt": "The coastal province of Cabinda is an exclave of which African country?",
+      "answer": "Angola",
+      "aliases": [],
+      "distractors": [
+        "Gabon",
+        "Cameroon",
+        "Namibia"
+      ],
+      "fillIn": true,
+      "explanation": "A strip of the Democratic Republic of the Congo, reaching the sea at the Congo River's mouth, separates it from the rest of Angola.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-043",
+      "difficulty": "hard",
+      "prompt": "Besides Liechtenstein, which country is surrounded only by landlocked countries?",
+      "answer": "Uzbekistan",
+      "aliases": [],
+      "distractors": [
+        "Kyrgyzstan",
+        "Turkmenistan",
+        "Tajikistan"
+      ],
+      "fillIn": true,
+      "explanation": "Anyone there must cross at least two borders to reach an ocean coast.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-044",
+      "difficulty": "hard",
+      "prompt": "Which Central American country has no coast on the Caribbean Sea?",
+      "answer": "El Salvador",
+      "aliases": [],
+      "distractors": [
+        "Belize",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "fillIn": true,
+      "explanation": "It has a coastline only on the Pacific side.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-045",
+      "difficulty": "hard",
+      "prompt": "Which South American country has Dutch as its official language?",
+      "answer": "Suriname",
+      "aliases": [
+        "Surinam"
+      ],
+      "distractors": [
+        "Guyana",
+        "Uruguay",
+        "Paraguay"
+      ],
+      "fillIn": true,
+      "explanation": "It became independent in 1975.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-h-046",
+      "difficulty": "hard",
+      "prompt": "Which country's flag shows a hoe, a book and a rifle with a bayonet?",
+      "answer": "Mozambique",
+      "aliases": [],
+      "distractors": [
+        "Zimbabwe",
+        "Angola",
+        "Kenya"
+      ],
+      "fillIn": true,
+      "explanation": "The emblem sits on a yellow star in a red triangle.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-h-047",
+      "difficulty": "hard",
+      "prompt": "Which country's flag shows a yellow bird of paradise and the Southern Cross?",
+      "answer": "Papua New Guinea",
+      "aliases": [
+        "PNG"
+      ],
+      "distractors": [
+        "Solomon Islands",
+        "Samoa",
+        "Tuvalu"
+      ],
+      "fillIn": true,
+      "explanation": "A schoolgirl, Susan Karike, came up with the winning design, adopted in 1971.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-h-048",
+      "difficulty": "hard",
+      "prompt": "What is the state capital of Nevada?",
+      "answer": "Carson City",
+      "aliases": [
+        "Carson"
+      ],
+      "distractors": [
+        "Reno",
+        "Henderson",
+        "Las Vegas"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the frontiersman Kit Carson.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-049",
+      "difficulty": "hard",
+      "prompt": "What is the state capital of Vermont?",
+      "answer": "Montpelier",
+      "aliases": [],
+      "distractors": [
+        "Burlington",
+        "Rutland",
+        "Concord"
+      ],
+      "fillIn": false,
+      "explanation": "It is the least populous state capital in the 2020 census.",
+      "tags": [
+        "us-states",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-h-050",
+      "difficulty": "hard",
+      "prompt": "Which line, surveyed in the 1760s, settled the border between Pennsylvania and Maryland?",
+      "answer": "Mason-Dixon Line",
+      "aliases": [
+        "Mason and Dixon Line",
+        "Mason-Dixon"
+      ],
+      "distractors": [
+        "Pinckney Line",
+        "Fall Line",
+        "Missouri Compromise Line"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the two English surveyors who marked it out.",
+      "tags": [
+        "maps",
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-x-001",
+      "difficulty": "expert",
+      "prompt": "Which country's flag shows a yellow frigatebird flying over a rising sun and ocean waves?",
+      "answer": "Kiribati",
+      "aliases": [],
+      "distractors": [
+        "Nauru",
+        "Tuvalu",
+        "Marshall Islands"
+      ],
+      "fillIn": true,
+      "explanation": "Its atolls are spread across a huge area of the central Pacific.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-x-002",
+      "difficulty": "expert",
+      "prompt": "Which country's flag has a vertical stripe with five traditional carpet patterns?",
+      "answer": "Turkmenistan",
+      "aliases": [],
+      "distractors": [
+        "Azerbaijan",
+        "Kazakhstan",
+        "Tajikistan"
+      ],
+      "fillIn": true,
+      "explanation": "The five patterns are associated with the country's five main tribes.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Caribbean country's flag shows a sisserou parrot in a red disc?",
+      "answer": "Dominica",
+      "aliases": [
+        "Commonwealth of Dominica"
+      ],
+      "distractors": [
+        "Grenada",
+        "Saint Lucia",
+        "Barbados"
+      ],
+      "fillIn": false,
+      "explanation": "The parrot, which is partly purple, lives nowhere else in the wild.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-x-004",
+      "difficulty": "expert",
+      "prompt": "Which country's national flag has a different emblem on each side?",
+      "answer": "Paraguay",
+      "aliases": [],
+      "distractors": [
+        "Uruguay",
+        "Bolivia",
+        "Ecuador"
+      ],
+      "fillIn": true,
+      "explanation": "One side shows the coat of arms and the other shows the seal of the treasury.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-x-005",
+      "difficulty": "expert",
+      "prompt": "Which country's flag has four equal horizontal stripes of red, blue, yellow and green?",
+      "answer": "Mauritius",
+      "aliases": [],
+      "distractors": [
+        "Seychelles",
+        "Gambia",
+        "Comoros"
+      ],
+      "fillIn": true,
+      "explanation": "The flag was adopted at independence in 1968.",
+      "tags": [
+        "flags"
+      ]
+    },
+    {
+      "id": "geo-x-006",
+      "difficulty": "expert",
+      "prompt": "Which is the seat of government of Palau, a village on the island of Babeldaob?",
+      "answer": "Ngerulmud",
+      "aliases": [],
+      "distractors": [
+        "Koror",
+        "Majuro",
+        "Palikir"
+      ],
+      "fillIn": false,
+      "explanation": "It replaced Koror in 2006.",
+      "tags": [
+        "cities",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-007",
+      "difficulty": "expert",
+      "prompt": "Which Central Asian capital was called Frunze during the Soviet era?",
+      "answer": "Bishkek",
+      "aliases": [],
+      "distractors": [
+        "Dushanbe",
+        "Ashgabat",
+        "Almaty"
+      ],
+      "fillIn": true,
+      "explanation": "Mikhail Frunze, a Bolshevik commander, was born there.",
+      "tags": [
+        "cities",
+        "place-names"
+      ]
+    },
+    {
+      "id": "geo-x-008",
+      "difficulty": "expert",
+      "prompt": "Which capital city's name comes from the word for Monday, the day of its weekly market?",
+      "answer": "Dushanbe",
+      "aliases": [],
+      "distractors": [
+        "Tashkent",
+        "Kabul",
+        "Ashgabat"
+      ],
+      "fillIn": true,
+      "explanation": "From 1929 to 1961 the city was called Stalinabad.",
+      "tags": [
+        "place-names",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-x-009",
+      "difficulty": "expert",
+      "prompt": "Which African capital was called Fort-Lamy until 1973?",
+      "answer": "N'Djamena",
+      "aliases": [
+        "Ndjamena"
+      ],
+      "distractors": [
+        "Bamako",
+        "Niamey",
+        "Bangui"
+      ],
+      "fillIn": false,
+      "explanation": "It stands where the Logone and Chari rivers meet.",
+      "tags": [
+        "cities",
+        "place-names"
+      ]
+    },
+    {
+      "id": "geo-x-010",
+      "difficulty": "expert",
+      "prompt": "Which African capital was called Lourenço Marques until 1976?",
+      "answer": "Maputo",
+      "aliases": [],
+      "distractors": [
+        "Luanda",
+        "Bissau",
+        "Praia"
+      ],
+      "fillIn": true,
+      "explanation": "The old name honoured a 16th-century Portuguese trader and explorer.",
+      "tags": [
+        "place-names",
+        "cities"
+      ]
+    },
+    {
+      "id": "geo-x-011",
+      "difficulty": "expert",
+      "prompt": "Which island country's name means 'eight standing together'?",
+      "answer": "Tuvalu",
+      "aliases": [],
+      "distractors": [
+        "Vanuatu",
+        "Nauru",
+        "Palau"
+      ],
+      "fillIn": true,
+      "explanation": "The name refers to its eight traditionally inhabited islands; a ninth was settled later.",
+      "tags": [
+        "place-names",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-012",
+      "difficulty": "expert",
+      "prompt": "Which West African country was called Dahomey until 1975?",
+      "answer": "Benin",
+      "aliases": [],
+      "distractors": [
+        "Togo",
+        "Ghana",
+        "Ivory Coast"
+      ],
+      "fillIn": true,
+      "explanation": "The older name came from a kingdom whose capital was Abomey.",
+      "tags": [
+        "place-names",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-x-013",
+      "difficulty": "expert",
+      "prompt": "Which Pacific island country was formerly known as the New Hebrides?",
+      "answer": "Vanuatu",
+      "aliases": [],
+      "distractors": [
+        "Solomon Islands",
+        "Tonga",
+        "Samoa"
+      ],
+      "fillIn": true,
+      "explanation": "Two European powers governed it jointly until independence in 1980.",
+      "tags": [
+        "place-names",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-014",
+      "difficulty": "expert",
+      "prompt": "Which country's name comes from a Portuguese word for prawns or shrimps?",
+      "answer": "Cameroon",
+      "aliases": [
+        "Cameroun"
+      ],
+      "distractors": [
+        "Gabon",
+        "Angola",
+        "Guinea-Bissau"
+      ],
+      "fillIn": true,
+      "explanation": "Portuguese sailors saw many of the animals in the Wouri River.",
+      "tags": [
+        "place-names",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-x-015",
+      "difficulty": "expert",
+      "prompt": "The Baarle-Hertog enclaves are pieces of Belgium lying inside which country?",
+      "answer": "Netherlands",
+      "aliases": [
+        "Holland",
+        "The Netherlands"
+      ],
+      "distractors": [
+        "Luxembourg",
+        "France",
+        "Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The border there runs through streets and even some buildings.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-x-016",
+      "difficulty": "expert",
+      "prompt": "Llívia is a small Spanish town entirely surrounded by which country's territory?",
+      "answer": "France",
+      "aliases": [],
+      "distractors": [
+        "Andorra",
+        "Portugal",
+        "Italy"
+      ],
+      "fillIn": true,
+      "explanation": "A 1659 treaty handed over villages in the area, but Llívia counted as a town.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-x-017",
+      "difficulty": "expert",
+      "prompt": "The exclave of Nakhchivan belongs to which country?",
+      "answer": "Azerbaijan",
+      "aliases": [],
+      "distractors": [
+        "Armenia",
+        "Turkey",
+        "Iran"
+      ],
+      "fillIn": true,
+      "explanation": "It is cut off from the rest of the country by a strip of Armenian territory.",
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-x-018",
+      "difficulty": "expert",
+      "prompt": "Oecusse is a coastal exclave of which country?",
+      "answer": "Timor-Leste",
+      "aliases": [
+        "East Timor"
+      ],
+      "distractors": [
+        "Indonesia",
+        "Brunei",
+        "Papua New Guinea"
+      ],
+      "fillIn": true,
+      "explanation": "Indonesian territory surrounds it on the landward side.",
+      "tags": [
+        "countries",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-019",
+      "difficulty": "expert",
+      "prompt": "A 2022 agreement dividing Hans Island gave Canada a land border with which kingdom?",
+      "answer": "Denmark",
+      "aliases": [
+        "Kingdom of Denmark"
+      ],
+      "distractors": [
+        "Norway",
+        "Sweden",
+        "United Kingdom"
+      ],
+      "fillIn": true,
+      "explanation": "The barren rock lies in the Nares Strait, between Ellesmere Island and Greenland.",
+      "tags": [
+        "countries",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-020",
+      "difficulty": "expert",
+      "prompt": "Which narrow strip of Afghanistan reaches east to the Chinese border?",
+      "answer": "Wakhan Corridor",
+      "aliases": [
+        "Wakhan"
+      ],
+      "distractors": [
+        "Khyber Pass",
+        "Fergana Valley",
+        "Panjshir Valley"
+      ],
+      "fillIn": true,
+      "explanation": "It was left as a buffer between the Russian and British empires.",
+      "tags": [
+        "countries",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-x-021",
+      "difficulty": "expert",
+      "prompt": "Which panhandle of Namibia was named after a German chancellor?",
+      "answer": "Caprivi Strip",
+      "aliases": [
+        "Caprivi",
+        "Caprivi Zipfel"
+      ],
+      "distractors": [
+        "Skeleton Coast",
+        "Damaraland",
+        "Etosha"
+      ],
+      "fillIn": true,
+      "explanation": "Germany gained it in an 1890 treaty with Britain, hoping for a river route to the east coast.",
+      "tags": [
+        "place-names",
+        "countries"
+      ]
+    },
+    {
+      "id": "geo-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Pacific island country has no official capital?",
+      "answer": "Nauru",
+      "aliases": [],
+      "distractors": [
+        "Tuvalu",
+        "Samoa",
+        "Tonga"
+      ],
+      "fillIn": true,
+      "explanation": "Its government offices are in the district of Yaren.",
+      "tags": [
+        "countries",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-023",
+      "difficulty": "expert",
+      "prompt": "What is a line on a map joining places with equal rainfall called?",
+      "answer": "Isohyet",
+      "aliases": [
+        "Isohyetal line"
+      ],
+      "distractors": [
+        "Isotherm",
+        "Isobar",
+        "Isobath"
+      ],
+      "fillIn": true,
+      "explanation": "The word combines Greek roots for 'equal' and 'rain'.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-024",
+      "difficulty": "expert",
+      "prompt": "What is a course that crosses every meridian at the same angle called?",
+      "answer": "Rhumb line",
+      "aliases": [
+        "Loxodrome",
+        "Rhumb"
+      ],
+      "distractors": [
+        "Great circle",
+        "Agonic line",
+        "Graticule"
+      ],
+      "fillIn": true,
+      "explanation": "Unless it runs due north, south, east or west, it spirals towards a pole.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-025",
+      "difficulty": "expert",
+      "prompt": "On which map projection is the shortest route between any two points always a straight line?",
+      "answer": "Gnomonic",
+      "aliases": [
+        "Gnomonic projection",
+        "Central projection"
+      ],
+      "distractors": [
+        "Stereographic",
+        "Orthographic",
+        "Mollweide"
+      ],
+      "fillIn": true,
+      "explanation": "It cannot show a whole hemisphere on one map.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-026",
+      "difficulty": "expert",
+      "prompt": "What nickname is given to the point where 0° latitude meets 0° longitude?",
+      "answer": "Null Island",
+      "aliases": [],
+      "distractors": [
+        "Point Nemo",
+        "Challenger Deep",
+        "Point Barrow"
+      ],
+      "fillIn": true,
+      "explanation": "There is no land there, only open water in the Gulf of Guinea.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-027",
+      "difficulty": "expert",
+      "prompt": "Which projection, centred on the North Pole, is used for the world map in the United Nations emblem?",
+      "answer": "Azimuthal equidistant",
+      "aliases": [],
+      "distractors": [
+        "Mercator",
+        "Gall-Peters",
+        "Sinusoidal"
+      ],
+      "fillIn": false,
+      "explanation": "Distances measured from the centre of this projection are true to scale.",
+      "tags": [
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-028",
+      "difficulty": "expert",
+      "prompt": "Which 16th-century mapmaker produced the 1507 world map that first used the name 'America'?",
+      "answer": "Martin Waldseemüller",
+      "aliases": [
+        "Waldseemüller"
+      ],
+      "distractors": [
+        "Gerardus Mercator",
+        "Abraham Ortelius",
+        "Sebastian Münster"
+      ],
+      "fillIn": false,
+      "explanation": "The Library of Congress bought the only known surviving copy.",
+      "tags": [
+        "maps",
+        "place-names"
+      ]
+    },
+    {
+      "id": "geo-x-029",
+      "difficulty": "expert",
+      "prompt": "What is the name for the oceanic point farthest from any land?",
+      "answer": "Point Nemo",
+      "aliases": [
+        "Oceanic pole of inaccessibility"
+      ],
+      "distractors": [
+        "Null Island",
+        "Challenger Deep",
+        "Point Barrow"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in the South Pacific, and retired spacecraft are often brought down near it.",
+      "tags": [
+        "seas-straits",
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-030",
+      "difficulty": "expert",
+      "prompt": "What is a smooth, teardrop-shaped hill moulded under a moving glacier called?",
+      "answer": "Drumlin",
+      "aliases": [],
+      "distractors": [
+        "Esker",
+        "Cirque",
+        "Arête"
+      ],
+      "fillIn": true,
+      "explanation": "They often occur in groups known as swarms or fields.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-x-031",
+      "difficulty": "expert",
+      "prompt": "What is a long, winding ridge of sand and gravel left by a stream beneath a glacier called?",
+      "answer": "Esker",
+      "aliases": [
+        "Eskar",
+        "Asar"
+      ],
+      "distractors": [
+        "Drumlin",
+        "Moraine",
+        "Karst"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from Irish.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-x-032",
+      "difficulty": "expert",
+      "prompt": "What is the dry, dusty wind that blows over West Africa from the northeast in winter?",
+      "answer": "Harmattan",
+      "aliases": [],
+      "distractors": [
+        "Mistral",
+        "Sirocco",
+        "Khamsin"
+      ],
+      "fillIn": true,
+      "explanation": "It can carry enough dust to dim the sun and disrupt flights.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-x-033",
+      "difficulty": "expert",
+      "prompt": "Which boundary between Asian and Australasian wildlife passes between Bali and Lombok?",
+      "answer": "Wallace Line",
+      "aliases": [
+        "Wallace's Line",
+        "Wallace"
+      ],
+      "distractors": [
+        "Weber Line",
+        "Brandt Line",
+        "Radcliffe Line"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the naturalist who described the divide in the 19th century.",
+      "tags": [
+        "maps",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-034",
+      "difficulty": "expert",
+      "prompt": "Which strait's Arabic name is usually translated as 'gate of tears' or 'gate of grief'?",
+      "answer": "Bab-el-Mandeb",
+      "aliases": [
+        "Bab al-Mandab",
+        "Mandeb Strait"
+      ],
+      "distractors": [
+        "Strait of Tiran",
+        "Strait of Hormuz",
+        "Strait of Gibraltar"
+      ],
+      "fillIn": false,
+      "explanation": "It joins the Red Sea to the Gulf of Aden.",
+      "tags": [
+        "seas-straits",
+        "place-names"
+      ]
+    },
+    {
+      "id": "geo-x-035",
+      "difficulty": "expert",
+      "prompt": "Which is the westernmost of the Aleutian Islands belonging to the United States?",
+      "answer": "Attu",
+      "aliases": [],
+      "distractors": [
+        "Kiska",
+        "Adak",
+        "Unalaska"
+      ],
+      "fillIn": false,
+      "explanation": "American and Japanese troops fought a battle there in May 1943.",
+      "tags": [
+        "us-states",
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the highest mountain in Texas?",
+      "answer": "Guadalupe Peak",
+      "aliases": [],
+      "distractors": [
+        "Emory Peak",
+        "Wheeler Peak",
+        "Mount Livermore"
+      ],
+      "fillIn": false,
+      "explanation": "It is part of an ancient fossil reef exposed near the New Mexico border.",
+      "tags": [
+        "us-states",
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-x-037",
+      "difficulty": "expert",
+      "prompt": "Which cape is the southernmost point of the African continent?",
+      "answer": "Cape Agulhas",
+      "aliases": [
+        "Agulhas",
+        "Cabo das Agulhas"
+      ],
+      "distractors": [
+        "Cape of Good Hope",
+        "Cape Point",
+        "Cape Hangklip"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is Portuguese for 'needles'.",
+      "tags": [
+        "landforms",
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-x-038",
+      "difficulty": "expert",
+      "prompt": "Which cape is the easternmost point of the Asian mainland?",
+      "answer": "Cape Dezhnev",
+      "aliases": [
+        "Dezhnev",
+        "Dezhnyov",
+        "East Cape"
+      ],
+      "distractors": [
+        "Cape Chelyuskin",
+        "Cape Lopatka",
+        "Cape Navarin"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after a Cossack who sailed around it in 1648.",
+      "tags": [
+        "landforms",
+        "seas-straits"
+      ]
+    },
+    {
+      "id": "geo-x-039",
+      "difficulty": "expert",
+      "prompt": "Which narrow neck of land in Thailand has long been proposed as the site of a ship canal?",
+      "answer": "Isthmus of Kra",
+      "aliases": [
+        "Kra Isthmus",
+        "Kra"
+      ],
+      "distractors": [
+        "Isthmus of Tehuantepec",
+        "Isthmus of Corinth",
+        "Isthmus of Perekop"
+      ],
+      "fillIn": false,
+      "explanation": "At its narrowest the isthmus is only about 44 kilometres wide.",
+      "tags": [
+        "landforms"
+      ]
+    },
+    {
+      "id": "geo-x-040",
+      "difficulty": "expert",
+      "prompt": "Which two islands, only about four kilometres apart, are nicknamed Tomorrow and Yesterday?",
+      "answer": "Diomede Islands",
+      "aliases": [
+        "Diomedes",
+        "Big Diomede and Little Diomede",
+        "Big and Little Diomede"
+      ],
+      "distractors": [
+        "Aleutian Islands",
+        "Pribilof Islands",
+        "Kuril Islands"
+      ],
+      "fillIn": true,
+      "explanation": "The larger is Russian, the smaller is American, and their dates differ.",
+      "tags": [
+        "islands",
+        "maps"
+      ]
+    },
+    {
+      "id": "geo-x-041",
+      "difficulty": "expert",
+      "prompt": "Which Canadian Arctic island is the largest uninhabited island in the world?",
+      "answer": "Devon Island",
+      "aliases": [
+        "Devon"
+      ],
+      "distractors": [
+        "Baffin Island",
+        "Southampton Island",
+        "Victoria Island"
+      ],
+      "fillIn": true,
+      "explanation": "Scientists have used its Haughton impact crater to rehearse for Mars missions.",
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-042",
+      "difficulty": "expert",
+      "prompt": "Edinburgh of the Seven Seas is the main settlement of which remote South Atlantic island?",
+      "answer": "Tristan da Cunha",
+      "aliases": [
+        "Tristan"
+      ],
+      "distractors": [
+        "Saint Helena",
+        "Ascension Island",
+        "Gough Island"
+      ],
+      "fillIn": false,
+      "explanation": "All the islanders were evacuated after a volcanic eruption in 1961.",
+      "tags": [
+        "islands"
+      ]
+    },
+    {
+      "id": "geo-x-043",
+      "difficulty": "expert",
+      "prompt": "What is the largest known subglacial lake in Antarctica?",
+      "answer": "Lake Vostok",
+      "aliases": [
+        "Vostok"
+      ],
+      "distractors": [
+        "Lake Vanda",
+        "Lake Bonney",
+        "Lake Whillans"
+      ],
+      "fillIn": true,
+      "explanation": "It lies beneath more than three kilometres of ice, under a Russian research station.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-x-044",
+      "difficulty": "expert",
+      "prompt": "Which freshwater lake is the largest in Central America?",
+      "answer": "Lake Nicaragua",
+      "aliases": [
+        "Cocibolca",
+        "Lago Cocibolca",
+        "Lake Cocibolca",
+        "Nicaragua"
+      ],
+      "distractors": [
+        "Lake Managua",
+        "Lake Atitlán",
+        "Gatun Lake"
+      ],
+      "fillIn": true,
+      "explanation": "The twin volcanoes of Ometepe Island rise from its waters.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-x-045",
+      "difficulty": "expert",
+      "prompt": "Pitch Lake, the world's largest natural deposit of asphalt, is on which island?",
+      "answer": "Trinidad",
+      "aliases": [],
+      "distractors": [
+        "Tobago",
+        "Curaçao",
+        "Aruba"
+      ],
+      "fillIn": true,
+      "explanation": "It lies at La Brea, and asphalt from it has been used to pave roads abroad.",
+      "tags": [
+        "islands",
+        "landmarks"
+      ]
+    },
+    {
+      "id": "geo-x-046",
+      "difficulty": "expert",
+      "prompt": "Which mostly dry salt lake contains the lowest natural point in Australia?",
+      "answer": "Lake Eyre",
+      "aliases": [
+        "Kati Thanda",
+        "Kati Thanda-Lake Eyre"
+      ],
+      "distractors": [
+        "Lake Torrens",
+        "Lake Gairdner",
+        "Lake Argyle"
+      ],
+      "fillIn": false,
+      "explanation": "Its official name is Kati Thanda-Lake Eyre.",
+      "tags": [
+        "rivers-lakes"
+      ]
+    },
+    {
+      "id": "geo-x-047",
+      "difficulty": "expert",
+      "prompt": "Which U.S. state is the only one that is triply landlocked?",
+      "answer": "Nebraska",
+      "aliases": [],
+      "distractors": [
+        "Kansas",
+        "Iowa",
+        "South Dakota"
+      ],
+      "fillIn": true,
+      "explanation": "From there you must cross at least three state or national borders to reach an ocean, gulf or bay coast.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-x-048",
+      "difficulty": "expert",
+      "prompt": "The Northwest Angle, the northernmost part of the contiguous United States, is in which state?",
+      "answer": "Minnesota",
+      "aliases": [],
+      "distractors": [
+        "North Dakota",
+        "Montana",
+        "Maine"
+      ],
+      "fillIn": true,
+      "explanation": "By land it can be reached from the rest of the state only by passing through Canada.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-x-049",
+      "difficulty": "expert",
+      "prompt": "Which state gave up the Toledo Strip in 1836 and gained most of its Upper Peninsula in return?",
+      "answer": "Michigan",
+      "aliases": [],
+      "distractors": [
+        "Ohio",
+        "Indiana",
+        "Wisconsin"
+      ],
+      "fillIn": true,
+      "explanation": "The bloodless quarrel over the strip is known as the Toledo War.",
+      "tags": [
+        "us-states"
+      ]
+    },
+    {
+      "id": "geo-x-050",
+      "difficulty": "expert",
+      "prompt": "Which swamp in southern Georgia is the main source of the Suwannee River?",
+      "answer": "Okefenokee Swamp",
+      "aliases": [
+        "Okefenokee"
+      ],
+      "distractors": [
+        "Great Dismal Swamp",
+        "Atchafalaya Basin",
+        "Congaree Swamp"
+      ],
+      "fillIn": false,
+      "explanation": "The St. Marys River also begins there.",
+      "tags": [
+        "us-states",
+        "rivers-lakes"
+      ]
+    }
+  ]
+}

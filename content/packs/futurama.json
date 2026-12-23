@@ -1,0 +1,4039 @@
+{
+  "id": "futurama",
+  "name": "Futurama",
+  "category": "animation",
+  "description": "Delivery mishaps, robots, aliens and heads in jars from the world of the year 3000.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fut-e-001",
+      "difficulty": "easy",
+      "prompt": "What job does Fry have in 1999, before he is accidentally frozen in \"Space Pilot 3000\"?",
+      "answer": "Pizza delivery boy",
+      "aliases": [
+        "Pizza delivery man",
+        "Pizza delivery guy",
+        "Pizza boy",
+        "Delivery boy",
+        "Pizza delivery"
+      ],
+      "distractors": [
+        "Taxi driver",
+        "Bike messenger",
+        "Movie usher"
+      ],
+      "fillIn": true,
+      "explanation": "A prank order sends him to the building where he falls into a freezing tube.",
+      "tags": [
+        "planet-express",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-e-002",
+      "difficulty": "easy",
+      "prompt": "What was the robot Bender built to bend?",
+      "answer": "Girders",
+      "aliases": [
+        "Girder",
+        "Metal girders",
+        "Steel girders",
+        "Beams"
+      ],
+      "distractors": [
+        "Spoons",
+        "Coins",
+        "Paper clips"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Bending Unit, and bending girders is what he was programmed to do.",
+      "tags": [
+        "robots",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-003",
+      "difficulty": "easy",
+      "prompt": "What is Leela's job aboard the Planet Express delivery ship?",
+      "answer": "Captain",
+      "aliases": [
+        "Pilot",
+        "Ship's captain"
+      ],
+      "distractors": [
+        "Cook",
+        "Engineer",
+        "Janitor"
+      ],
+      "fillIn": true,
+      "explanation": "Before joining the company she handed out career chips to newly thawed people.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-004",
+      "difficulty": "easy",
+      "prompt": "What job does Zoidberg hold at Planet Express, despite knowing little about humans?",
+      "answer": "Doctor",
+      "aliases": [
+        "Physician",
+        "Staff doctor",
+        "Company doctor",
+        "Medic"
+      ],
+      "distractors": [
+        "Lawyer",
+        "Chef",
+        "Accountant"
+      ],
+      "fillIn": true,
+      "explanation": "He is the staff doctor, although human anatomy baffles him.",
+      "tags": [
+        "planet-express",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-e-005",
+      "difficulty": "easy",
+      "prompt": "Which sea creature does Doctor Zoidberg most resemble?",
+      "answer": "A lobster",
+      "aliases": [
+        "Lobsters"
+      ],
+      "distractors": [
+        "A seahorse",
+        "A starfish",
+        "A jellyfish"
+      ],
+      "fillIn": true,
+      "explanation": "He has claws, a hard shell and tentacles hanging over his mouth.",
+      "tags": [
+        "aliens",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-006",
+      "difficulty": "easy",
+      "prompt": "Which green soda is Fry hopelessly addicted to?",
+      "answer": "Slurm",
+      "aliases": [],
+      "distractors": [
+        "Nuka-Cola",
+        "Buzz Cola",
+        "Duff"
+      ],
+      "fillIn": true,
+      "explanation": "It is made on the planet Wormulon by a race of giant worms.",
+      "tags": [
+        "gags",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-007",
+      "difficulty": "easy",
+      "prompt": "Which word completes Professor Farnsworth's usual greeting, \"Good news...\"?",
+      "answer": "Everyone",
+      "aliases": [
+        "Everybody"
+      ],
+      "distractors": [
+        "Children",
+        "Friends",
+        "Earthlings"
+      ],
+      "fillIn": true,
+      "explanation": "The news usually turns out to be a dangerous delivery.",
+      "tags": [
+        "gags",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-008",
+      "difficulty": "easy",
+      "prompt": "In which city is the Planet Express headquarters?",
+      "answer": "New New York",
+      "aliases": [
+        "New New York City"
+      ],
+      "distractors": [
+        "Neo Tokyo",
+        "Mega-City One",
+        "Springfield"
+      ],
+      "fillIn": true,
+      "explanation": "It was built on top of the ruins of the old city, which lie underground.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the name of Leela's small, three-eyed pet with a huge appetite?",
+      "answer": "Nibbler",
+      "aliases": [
+        "Lord Nibbler"
+      ],
+      "distractors": [
+        "Gizmo",
+        "Stitch",
+        "Scrat"
+      ],
+      "fillIn": true,
+      "explanation": "Leela rescued him from the doomed planet Vergon 6.",
+      "tags": [
+        "aliens",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-e-010",
+      "difficulty": "easy",
+      "prompt": "Which vain starship captain never stops trying to impress Leela?",
+      "answer": "Zapp Brannigan",
+      "aliases": [
+        "Zapp",
+        "Captain Brannigan",
+        "Brannigan",
+        "Captain Zapp Brannigan"
+      ],
+      "distractors": [
+        "Buck Rogers",
+        "Buzz Lightyear",
+        "James T. Kirk"
+      ],
+      "fillIn": true,
+      "explanation": "Billy West provides his voice.",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-e-011",
+      "difficulty": "easy",
+      "prompt": "Which weary green alien is Zapp Brannigan's put-upon lieutenant?",
+      "answer": "Kif Kroker",
+      "aliases": [
+        "Kif",
+        "Lieutenant Kroker",
+        "Kroker",
+        "Lieutenant Kif Kroker"
+      ],
+      "distractors": [
+        "Morbo",
+        "Yivo",
+        "Elzar"
+      ],
+      "fillIn": true,
+      "explanation": "He sighs a great deal while carrying out his commander's orders.",
+      "tags": [
+        "aliens",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-e-012",
+      "difficulty": "easy",
+      "prompt": "On which planet did Amy Wong grow up?",
+      "answer": "Mars",
+      "aliases": [],
+      "distractors": [
+        "Venus",
+        "Neptune",
+        "Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "Her wealthy parents, Leo and Inez, own a vast ranch there.",
+      "tags": [
+        "places",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-013",
+      "difficulty": "easy",
+      "prompt": "Which country is Hermes Conrad from?",
+      "answer": "Jamaica",
+      "aliases": [],
+      "distractors": [
+        "Cuba",
+        "Trinidad and Tobago",
+        "Haiti"
+      ],
+      "fillIn": true,
+      "explanation": "In the revival episode \"Planet Espresso\" he inherits a coffee farm there.",
+      "tags": [
+        "planet-express",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-014",
+      "difficulty": "easy",
+      "prompt": "What is Hermes Conrad's profession at Planet Express?",
+      "answer": "Bureaucrat",
+      "aliases": [
+        "Accountant"
+      ],
+      "distractors": [
+        "Chef",
+        "Navigator",
+        "Mechanic"
+      ],
+      "fillIn": true,
+      "explanation": "He belongs to the Central Bureaucracy, which assigns him a numbered grade.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-015",
+      "difficulty": "easy",
+      "prompt": "What is the name of Fry's loyal 20th-century dog in \"Jurassic Bark\"?",
+      "answer": "Seymour",
+      "aliases": [
+        "Seymour Asses"
+      ],
+      "distractors": [
+        "Santa's Little Helper",
+        "Brian",
+        "Astro"
+      ],
+      "fillIn": true,
+      "explanation": "Fry finds his fossilized remains in a museum a thousand years later.",
+      "tags": [
+        "episodes",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-e-016",
+      "difficulty": "easy",
+      "prompt": "Which former US president, kept alive as a head in a jar, is elected President of Earth?",
+      "answer": "Richard Nixon",
+      "aliases": [
+        "Nixon",
+        "Richard M. Nixon",
+        "Richard Nixon's head"
+      ],
+      "distractors": [
+        "Bill Clinton",
+        "George Washington",
+        "Gerald Ford"
+      ],
+      "fillIn": true,
+      "explanation": "He wins the election in \"A Head in the Polls\".",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-e-017",
+      "difficulty": "easy",
+      "prompt": "How are celebrities from the distant past kept alive in the year 3000?",
+      "answer": "As heads in jars",
+      "aliases": [],
+      "distractors": [
+        "As holograms",
+        "As robot copies",
+        "As brains in robots"
+      ],
+      "fillIn": false,
+      "explanation": "Many of them are on display at the Head Museum.",
+      "tags": [
+        "gags",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-e-018",
+      "difficulty": "easy",
+      "prompt": "Which holiday visitor has become a murderous robot who judges almost everyone to be naughty?",
+      "answer": "Santa Claus",
+      "aliases": [
+        "Santa",
+        "Robot Santa",
+        "Father Christmas",
+        "Robot Santa Claus"
+      ],
+      "distractors": [
+        "The Easter Bunny",
+        "The Tooth Fairy",
+        "Jack Frost"
+      ],
+      "fillIn": true,
+      "explanation": "A programming error set his standards of behavior far too high.",
+      "tags": [
+        "side-characters",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-e-019",
+      "difficulty": "easy",
+      "prompt": "What do people in the year 3000 call the winter holiday that Fry knew as Christmas?",
+      "answer": "Xmas",
+      "aliases": [
+        "X-mas"
+      ],
+      "distractors": [
+        "Yuletide",
+        "Festivus",
+        "Robanukah"
+      ],
+      "fillIn": true,
+      "explanation": "Fry learns about the change, and its dangers, in \"Xmas Story\".",
+      "tags": [
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-020",
+      "difficulty": "easy",
+      "prompt": "What name is used by the scheming tycoon who sells herself to the public as a sweet old lady?",
+      "answer": "Mom",
+      "aliases": [
+        "Carol Miller"
+      ],
+      "distractors": [
+        "Nana",
+        "Auntie",
+        "Granny"
+      ],
+      "fillIn": false,
+      "explanation": "She owns the company that manufactures most of Earth's robots.",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-e-021",
+      "difficulty": "easy",
+      "prompt": "Who is the ruler of the planet Omicron Persei 8?",
+      "answer": "Lrrr",
+      "aliases": [
+        "Lur",
+        "Lrr",
+        "Lurr"
+      ],
+      "distractors": [
+        "Morbo",
+        "Nudar",
+        "Kang"
+      ],
+      "fillIn": true,
+      "explanation": "He attacks Earth in \"When Aliens Attack\" over an interrupted TV show.",
+      "tags": [
+        "side-characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-e-022",
+      "difficulty": "easy",
+      "prompt": "Which staring amphibian with swirling eyes puts everyone who looks at it into a trance?",
+      "answer": "Hypnotoad",
+      "aliases": [
+        "The Hypnotoad"
+      ],
+      "distractors": [
+        "Slippy Toad",
+        "Michigan J. Frog",
+        "Crazy Frog"
+      ],
+      "fillIn": true,
+      "explanation": "It later gets a TV show of its own, \"Everybody Loves Hypnotoad\".",
+      "tags": [
+        "aliens",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-023",
+      "difficulty": "easy",
+      "prompt": "What must Bender drink regularly to keep his fuel cells charged?",
+      "answer": "Alcohol",
+      "aliases": [
+        "Beer",
+        "Booze",
+        "Liquor"
+      ],
+      "distractors": [
+        "Milk",
+        "Seawater",
+        "Coffee"
+      ],
+      "fillIn": true,
+      "explanation": "When he goes without it, he develops a \"five o'clock rust\".",
+      "tags": [
+        "robots",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-024",
+      "difficulty": "easy",
+      "prompt": "How is Fry related to Professor Farnsworth?",
+      "answer": "He is his distant uncle",
+      "aliases": [],
+      "distractors": [
+        "He is his grandson",
+        "He is his cousin",
+        "He is his brother"
+      ],
+      "fillIn": false,
+      "explanation": "The Professor descends from Fry's family, so his \"uncle\" is far younger than he is.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-025",
+      "difficulty": "easy",
+      "prompt": "Leela grew up believing she was an alien. What does she really turn out to be?",
+      "answer": "A mutant",
+      "aliases": [
+        "Mutant",
+        "Sewer mutant",
+        "A sewer mutant",
+        "Mutant human"
+      ],
+      "distractors": [
+        "A robot",
+        "A clone",
+        "A time traveler"
+      ],
+      "fillIn": true,
+      "explanation": "She learns the truth in \"Leela's Homeworld\", when she meets her parents.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-026",
+      "difficulty": "easy",
+      "prompt": "Where beneath the city do Earth's mutants live?",
+      "answer": "The sewers",
+      "aliases": [
+        "Sewer",
+        "In the sewers",
+        "The sewer"
+      ],
+      "distractors": [
+        "The subway",
+        "The catacombs",
+        "The bank vaults"
+      ],
+      "fillIn": true,
+      "explanation": "For much of the series, the law bars them from living on the surface.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-027",
+      "difficulty": "easy",
+      "prompt": "What color is Leela's hair?",
+      "answer": "Purple",
+      "aliases": [
+        "Violet"
+      ],
+      "distractors": [
+        "Pink",
+        "Green",
+        "Blue"
+      ],
+      "fillIn": true,
+      "explanation": "She normally wears it in one long ponytail.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-028",
+      "difficulty": "easy",
+      "prompt": "What color is Fry's trademark jacket?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Purple",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "He wears it over a white T-shirt with blue jeans.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-029",
+      "difficulty": "easy",
+      "prompt": "Which creator of The Simpsons also created Futurama?",
+      "answer": "Matt Groening",
+      "aliases": [
+        "Groening"
+      ],
+      "distractors": [
+        "Seth MacFarlane",
+        "Mike Judge",
+        "Trey Parker"
+      ],
+      "fillIn": true,
+      "explanation": "He developed the show with writer David X. Cohen.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-e-030",
+      "difficulty": "easy",
+      "prompt": "What do pedestrians in New New York travel through to whizz across the city?",
+      "answer": "Tubes",
+      "aliases": [
+        "Tube",
+        "Pneumatic tubes",
+        "Glass tubes",
+        "Transport tubes"
+      ],
+      "distractors": [
+        "Wormholes",
+        "Rope bridges",
+        "Water slides"
+      ],
+      "fillIn": true,
+      "explanation": "Fry has an uncomfortable first ride in \"Space Pilot 3000\".",
+      "tags": [
+        "inventions",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-031",
+      "difficulty": "easy",
+      "prompt": "On which holiday does Fry fall into the freezer in 1999?",
+      "answer": "New Year's Eve",
+      "aliases": [
+        "December 31",
+        "Dec 31",
+        "December 31st"
+      ],
+      "distractors": [
+        "Halloween",
+        "Thanksgiving",
+        "Independence Day"
+      ],
+      "fillIn": true,
+      "explanation": "He topples backward into the tube just as the crowds outside welcome the year 2000.",
+      "tags": [
+        "episodes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-032",
+      "difficulty": "easy",
+      "prompt": "For how long is Fry frozen in the first episode, \"Space Pilot 3000\"?",
+      "answer": "1,000 years",
+      "aliases": [
+        "1000 years",
+        "One thousand years",
+        "A thousand years",
+        "A millennium",
+        "1000",
+        "Thousand years"
+      ],
+      "distractors": [
+        "100 years",
+        "500 years",
+        "10,000 years"
+      ],
+      "fillIn": false,
+      "explanation": "Whole civilizations rise and fall outside the window while he sleeps.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-e-033",
+      "difficulty": "easy",
+      "prompt": "What is Scruffy's job at Planet Express?",
+      "answer": "Janitor",
+      "aliases": [
+        "Custodian",
+        "Caretaker",
+        "Cleaner"
+      ],
+      "distractors": [
+        "Barber",
+        "Security guard",
+        "Cook"
+      ],
+      "fillIn": true,
+      "explanation": "He is a gruff man who treats most things, including his job, with great apathy.",
+      "tags": [
+        "side-characters",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-034",
+      "difficulty": "easy",
+      "prompt": "Which item of clothing is noticeably missing from Zapp Brannigan's uniform?",
+      "answer": "Trousers",
+      "aliases": [
+        "Pants",
+        "Slacks"
+      ],
+      "distractors": [
+        "Boots",
+        "A shirt",
+        "A belt"
+      ],
+      "fillIn": true,
+      "explanation": "He favors a short velour tunic worn with boots.",
+      "tags": [
+        "side-characters",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-035",
+      "difficulty": "easy",
+      "prompt": "What does Zoidberg squirt when he is startled?",
+      "answer": "Ink",
+      "aliases": [],
+      "distractors": [
+        "Slime",
+        "Milk",
+        "Glue"
+      ],
+      "fillIn": true,
+      "explanation": "It is one of several sea-creature traits he displays.",
+      "tags": [
+        "aliens",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-036",
+      "difficulty": "easy",
+      "prompt": "What is the main color of the Planet Express ship?",
+      "answer": "Green",
+      "aliases": [],
+      "distractors": [
+        "Silver",
+        "Orange",
+        "Purple"
+      ],
+      "fillIn": true,
+      "explanation": "It is painted red for a while in \"The Route of All Evil\".",
+      "tags": [
+        "planet-express",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-e-037",
+      "difficulty": "easy",
+      "prompt": "What is Fry's first name?",
+      "answer": "Philip",
+      "aliases": [
+        "Phillip",
+        "Phil"
+      ],
+      "distractors": [
+        "Hubert",
+        "Walter",
+        "Dwight"
+      ],
+      "fillIn": true,
+      "explanation": "His middle initial is J.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-038",
+      "difficulty": "easy",
+      "prompt": "Which member of the Planet Express crew falls in love with Kif?",
+      "answer": "Amy Wong",
+      "aliases": [
+        "Amy",
+        "Doctor Wong"
+      ],
+      "distractors": [
+        "Linda",
+        "Morgan Proctor",
+        "LaBarbara"
+      ],
+      "fillIn": true,
+      "explanation": "The two get married in The Beast with a Billion Backs.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-e-039",
+      "difficulty": "easy",
+      "prompt": "Which villain rules over Robot Hell?",
+      "answer": "The Robot Devil",
+      "aliases": [
+        "Beelzebot",
+        "Robot Satan"
+      ],
+      "distractors": [
+        "The Donbot",
+        "Hedonismbot",
+        "The Robot Elders"
+      ],
+      "fillIn": true,
+      "explanation": "He shows off on a golden fiddle in \"Hell Is Other Robots\".",
+      "tags": [
+        "side-characters",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-e-040",
+      "difficulty": "easy",
+      "prompt": "Which of the Professor's inventions lets users sniff distant objects in space?",
+      "answer": "Smell-O-Scope",
+      "aliases": [
+        "Smelloscope",
+        "The Smell-O-Scope"
+      ],
+      "distractors": [
+        "What-If Machine",
+        "Parabox",
+        "Time Button"
+      ],
+      "fillIn": true,
+      "explanation": "It detects a gigantic ball of garbage heading for Earth in \"A Big Piece of Garbage\".",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-e-041",
+      "difficulty": "easy",
+      "prompt": "Actors from which classic sci-fi series play themselves in \"Where No Fan Has Gone Before\"?",
+      "answer": "Star Trek",
+      "aliases": [
+        "Star Trek The Original Series"
+      ],
+      "distractors": [
+        "Doctor Who",
+        "Lost in Space",
+        "Battlestar Galactica"
+      ],
+      "fillIn": true,
+      "explanation": "They are held on a forbidden planet by an obsessive energy being.",
+      "tags": [
+        "episodes",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-e-042",
+      "difficulty": "easy",
+      "prompt": "Which body parts does the giant alien attach to people's necks in the film The Beast with a Billion Backs?",
+      "answer": "Tentacles",
+      "aliases": [
+        "Tentacle",
+        "Its tentacles"
+      ],
+      "distractors": [
+        "Antennae",
+        "Claws",
+        "Roots"
+      ],
+      "fillIn": true,
+      "explanation": "Fry becomes the pope of a religion devoted to them.",
+      "tags": [
+        "films",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-e-043",
+      "difficulty": "easy",
+      "prompt": "The film Bender's Game sends up fantasy stories and which famous tabletop role-playing game?",
+      "answer": "Dungeons & Dragons",
+      "aliases": [
+        "D&D",
+        "Dungeons and Dragons",
+        "DnD",
+        "D and D"
+      ],
+      "distractors": [
+        "Monopoly",
+        "Risk",
+        "Settlers of Catan"
+      ],
+      "fillIn": true,
+      "explanation": "A tribute to the game's co-creator Gary Gygax follows the credits.",
+      "tags": [
+        "films",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-044",
+      "difficulty": "easy",
+      "prompt": "Which streaming service brought Futurama back with new episodes in 2023?",
+      "answer": "Hulu",
+      "aliases": [],
+      "distractors": [
+        "Netflix",
+        "Peacock",
+        "Paramount+"
+      ],
+      "fillIn": true,
+      "explanation": "The first of them was called \"The Impossible Stream\".",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-e-045",
+      "difficulty": "easy",
+      "prompt": "What does Bender turn into at night in \"The Honking\"?",
+      "answer": "A car",
+      "aliases": [
+        "Car",
+        "Werecar",
+        "A were-car",
+        "Automobile"
+      ],
+      "distractors": [
+        "A wolf",
+        "A bat",
+        "A toaster"
+      ],
+      "fillIn": true,
+      "explanation": "A robot fortune-teller machine explains that he was cursed when a were-car ran him over.",
+      "tags": [
+        "robots",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-e-046",
+      "difficulty": "easy",
+      "prompt": "Where do Fry, Leela and Bender make their first delivery, in \"The Series Has Landed\"?",
+      "answer": "The Moon",
+      "aliases": [
+        "Moon",
+        "Luna Park",
+        "Earth's Moon"
+      ],
+      "distractors": [
+        "The Sun",
+        "Pluto",
+        "Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "By the year 3000 it is home to an amusement park.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-e-047",
+      "difficulty": "easy",
+      "prompt": "\"A Flight to Remember\" puts the crew on a doomed space cruise ship sharing its name with which real liner?",
+      "answer": "Titanic",
+      "aliases": [
+        "RMS Titanic",
+        "The Titanic"
+      ],
+      "distractors": [
+        "Lusitania",
+        "Queen Mary",
+        "Britannic"
+      ],
+      "fillIn": true,
+      "explanation": "Zapp Brannigan is its honorary captain for the maiden voyage.",
+      "tags": [
+        "episodes",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-048",
+      "difficulty": "easy",
+      "prompt": "Blernsball is the future's livelier version of which real sport?",
+      "answer": "Baseball",
+      "aliases": [],
+      "distractors": [
+        "Cricket",
+        "Tennis",
+        "Golf"
+      ],
+      "fillIn": true,
+      "explanation": "In the future, ordinary baseball is remembered as being too boring.",
+      "tags": [
+        "gags",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-e-049",
+      "difficulty": "easy",
+      "prompt": "Which drink does Fry buy 100 cups of in \"Three Hundred Big Boys\"?",
+      "answer": "Coffee",
+      "aliases": [],
+      "distractors": [
+        "Tea",
+        "Hot chocolate",
+        "Lemonade"
+      ],
+      "fillIn": true,
+      "explanation": "The hundredth cup sends him into a serene, super-fast state.",
+      "tags": [
+        "episodes",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-e-050",
+      "difficulty": "easy",
+      "prompt": "Which birds does Bender live among in \"The Birdbot of Ice-Catraz\"?",
+      "answer": "Penguins",
+      "aliases": [
+        "Penguin"
+      ],
+      "distractors": [
+        "Owls",
+        "Ostriches",
+        "Puffins"
+      ],
+      "fillIn": true,
+      "explanation": "They live on a preserve on Pluto.",
+      "tags": [
+        "episodes",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-m-001",
+      "difficulty": "medium",
+      "prompt": "Which very heavy substance does Nibbler produce that can be used as starship fuel?",
+      "answer": "Dark matter",
+      "aliases": [],
+      "distractors": [
+        "Antimatter",
+        "Plutonium",
+        "Uranium"
+      ],
+      "fillIn": true,
+      "explanation": "A single tiny pellet of it weighs far more than it looks.",
+      "tags": [
+        "aliens",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the name of Professor Farnsworth's young clone?",
+      "answer": "Cubert",
+      "aliases": [
+        "Cubert Farnsworth",
+        "Cubert J. Farnsworth"
+      ],
+      "distractors": [
+        "Dwight",
+        "Igner",
+        "Axl"
+      ],
+      "fillIn": true,
+      "explanation": "The Professor introduces him in \"A Clone of My Own\".",
+      "tags": [
+        "planet-express",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-003",
+      "difficulty": "medium",
+      "prompt": "Which bending robot looks just like Bender, apart from a small metal beard?",
+      "answer": "Flexo",
+      "aliases": [],
+      "distractors": [
+        "Roberto",
+        "Robot 1-X",
+        "Billionairebot"
+      ],
+      "fillIn": true,
+      "explanation": "They meet in \"The Lesser of Two Evils\".",
+      "tags": [
+        "robots",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-004",
+      "difficulty": "medium",
+      "prompt": "Who co-anchors the TV news with the alien Morbo?",
+      "answer": "Linda",
+      "aliases": [
+        "Linda van Schoonhoven",
+        "Linda Schoonhoven"
+      ],
+      "distractors": [
+        "Michelle",
+        "Petunia",
+        "Mildred"
+      ],
+      "fillIn": true,
+      "explanation": "She usually laughs off his threats to destroy humanity.",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-005",
+      "difficulty": "medium",
+      "prompt": "Which hammy robot actor stars in the soap opera All My Circuits?",
+      "answer": "Calculon",
+      "aliases": [],
+      "distractors": [
+        "Hedonismbot",
+        "Elzar",
+        "Clamps"
+      ],
+      "fillIn": true,
+      "explanation": "\"The Honking\" reveals that his long career hides a dark secret.",
+      "tags": [
+        "robots",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-006",
+      "difficulty": "medium",
+      "prompt": "In which US state is the entrance to Robot Hell?",
+      "answer": "New Jersey",
+      "aliases": [
+        "NJ"
+      ],
+      "distractors": [
+        "Nevada",
+        "Florida",
+        "Texas"
+      ],
+      "fillIn": true,
+      "explanation": "Fry and Leela find it inside an abandoned amusement park in Atlantic City.",
+      "tags": [
+        "places",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the name of Fry's brother?",
+      "answer": "Yancy",
+      "aliases": [
+        "Yancy Fry",
+        "Yancy Fry Jr."
+      ],
+      "distractors": [
+        "Enos",
+        "Walt",
+        "Larry"
+      ],
+      "fillIn": true,
+      "explanation": "The name is a family tradition, and their father has it too.",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-008",
+      "difficulty": "medium",
+      "prompt": "Which birds have replaced rats as New New York's common household pests?",
+      "answer": "Owls",
+      "aliases": [
+        "Owl"
+      ],
+      "distractors": [
+        "Parrots",
+        "Penguins",
+        "Flamingos"
+      ],
+      "fillIn": true,
+      "explanation": "They turn up after Fry leaves food lying around in \"I, Roommate\".",
+      "tags": [
+        "gags",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-009",
+      "difficulty": "medium",
+      "prompt": "In \"The Luck of the Fryrish\", how many leaves does Fry's lucky clover have?",
+      "answer": "Seven",
+      "aliases": [
+        "7 leaves",
+        "Seven leaves"
+      ],
+      "distractors": [
+        "Four",
+        "Five",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "Fry hid the clover inside a record album in his childhood home.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-m-010",
+      "difficulty": "medium",
+      "prompt": "What does Professor Farnsworth call his glove with one extra-long finger?",
+      "answer": "Finglonger",
+      "aliases": [
+        "Fing-Longer",
+        "Finger longer"
+      ],
+      "distractors": [
+        "Smell-O-Scope",
+        "What-If Machine",
+        "Holophonor"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it to press a distant button in \"Anthology of Interest I\".",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-m-011",
+      "difficulty": "medium",
+      "prompt": "Which 1999 TV show do the Omicronians demand to see the end of in \"When Aliens Attack\"?",
+      "answer": "Single Female Lawyer",
+      "aliases": [],
+      "distractors": [
+        "All My Circuits",
+        "The Scary Door",
+        "Ally McBeal"
+      ],
+      "fillIn": true,
+      "explanation": "Fry had knocked the show off the air a thousand years earlier by spilling a drink.",
+      "tags": [
+        "episodes",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-012",
+      "difficulty": "medium",
+      "prompt": "Which addictive snack turns out to be baby Omicronians?",
+      "answer": "Popplers",
+      "aliases": [
+        "Poppler"
+      ],
+      "distractors": [
+        "Bachelor Chow",
+        "Soylent Cola",
+        "Glagnar's Human Rinds"
+      ],
+      "fillIn": true,
+      "explanation": "Leela is the one who discovers that they can talk.",
+      "tags": [
+        "aliens",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-m-013",
+      "difficulty": "medium",
+      "prompt": "Which futuristic instrument, played like a clarinet, creates holograms as well as music?",
+      "answer": "Holophonor",
+      "aliases": [
+        "Holophoner",
+        "The Holophonor"
+      ],
+      "distractors": [
+        "Theremin",
+        "Keytar",
+        "Hydraulophone"
+      ],
+      "fillIn": true,
+      "explanation": "Fry charms Leela by playing one in \"Parasites Lost\".",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-m-014",
+      "difficulty": "medium",
+      "prompt": "Which small fish, extinct by the year 3000, does Zoidberg go crazy for in \"A Fishful of Dollars\"?",
+      "answer": "Anchovies",
+      "aliases": [
+        "Anchovy"
+      ],
+      "distractors": [
+        "Sardines",
+        "Herring",
+        "Guppies"
+      ],
+      "fillIn": true,
+      "explanation": "His species fished them to extinction soon after arriving on Earth.",
+      "tags": [
+        "episodes",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-015",
+      "difficulty": "medium",
+      "prompt": "In which unusual sport was Hermes once an Olympic-level competitor?",
+      "answer": "Limbo",
+      "aliases": [
+        "Limboing",
+        "Limbo dancing"
+      ],
+      "distractors": [
+        "Fencing",
+        "Judo",
+        "Archery"
+      ],
+      "fillIn": true,
+      "explanation": "He gave it up after a young fan was hurt trying to copy him.",
+      "tags": [
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-m-016",
+      "difficulty": "medium",
+      "prompt": "Which actor provides the voice of Bender?",
+      "answer": "John DiMaggio",
+      "aliases": [
+        "DiMaggio",
+        "John Di Maggio"
+      ],
+      "distractors": [
+        "Billy West",
+        "Maurice LaMarche",
+        "David Herman"
+      ],
+      "fillIn": true,
+      "explanation": "Among his other roles is the slovenly worker Sal.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-m-017",
+      "difficulty": "medium",
+      "prompt": "Which actress provides the voice of Leela?",
+      "answer": "Katey Sagal",
+      "aliases": [
+        "Sagal"
+      ],
+      "distractors": [
+        "Lauren Tom",
+        "Tress MacNeille",
+        "Nancy Cartwright"
+      ],
+      "fillIn": true,
+      "explanation": "She had earlier starred in the sitcom Married... with Children.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the name of Futurama's running parody of The Twilight Zone?",
+      "answer": "The Scary Door",
+      "aliases": [
+        "Scary Door"
+      ],
+      "distractors": [
+        "Single Female Lawyer",
+        "Everybody Loves Hypnotoad",
+        "All My Circuits"
+      ],
+      "fillIn": true,
+      "explanation": "Its segments poke fun at twist endings.",
+      "tags": [
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-m-019",
+      "difficulty": "medium",
+      "prompt": "What comic name is given to the institution where Leela was raised?",
+      "answer": "Orphanarium",
+      "aliases": [
+        "Cookieville Orphanarium",
+        "Cookieville Minimum-Security Orphanarium"
+      ],
+      "distractors": [
+        "Near-Death Star",
+        "Head Museum",
+        "Past-O-Rama"
+      ],
+      "fillIn": false,
+      "explanation": "In \"Leela's Homeworld\", it names her orphan of the year.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-020",
+      "difficulty": "medium",
+      "prompt": "Which four-armed TV chef keeps shouting \"Bam!\"?",
+      "answer": "Elzar",
+      "aliases": [
+        "Chef Elzar"
+      ],
+      "distractors": [
+        "Calculon",
+        "Morbo",
+        "Glurmo"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Neptunian who runs a restaurant called Elzar's Fine Cuisine.",
+      "tags": [
+        "side-characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-021",
+      "difficulty": "medium",
+      "prompt": "Which golden robot lounges permanently on a couch and eats grapes?",
+      "answer": "Hedonismbot",
+      "aliases": [
+        "Hedonism Bot"
+      ],
+      "distractors": [
+        "Donbot",
+        "Tinny Tim",
+        "Preacherbot"
+      ],
+      "fillIn": true,
+      "explanation": "In \"The Devil's Hands Are Idle Playthings\", he commissions an opera from Fry.",
+      "tags": [
+        "robots",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-022",
+      "difficulty": "medium",
+      "prompt": "Which party-loving worm is the mascot of Fry's favorite soda?",
+      "answer": "Slurms MacKenzie",
+      "aliases": [
+        "Slurms McKenzie",
+        "Slurms"
+      ],
+      "distractors": [
+        "Glurmo",
+        "Spuds MacKenzie",
+        "Duffman"
+      ],
+      "fillIn": true,
+      "explanation": "He is worn out by endless partying and sacrifices himself to save the crew.",
+      "tags": [
+        "side-characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-023",
+      "difficulty": "medium",
+      "prompt": "In \"Roswell That Ends Well\", Fry accidentally becomes his own what?",
+      "answer": "Grandfather",
+      "aliases": [
+        "Granddad",
+        "Grandpa",
+        "Grandad"
+      ],
+      "distractors": [
+        "Brother",
+        "Uncle",
+        "Father"
+      ],
+      "fillIn": true,
+      "explanation": "The trip to 1947 begins with metal in a microwave oven.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-m-024",
+      "difficulty": "medium",
+      "prompt": "Which large flying insects do Amy's parents raise like cattle?",
+      "answer": "Buggalo",
+      "aliases": [
+        "Buggalos",
+        "Buggaloes"
+      ],
+      "distractors": [
+        "Popplers",
+        "Space bees",
+        "Humplings"
+      ],
+      "fillIn": true,
+      "explanation": "The whole herd is stolen in \"Where the Buggalo Roam\".",
+      "tags": [
+        "aliens",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-025",
+      "difficulty": "medium",
+      "prompt": "Which scientist is Professor Farnsworth's bitter rival?",
+      "answer": "Ogden Wernstrom",
+      "aliases": [
+        "Wernstrom",
+        "Doctor Wernstrom",
+        "Professor Wernstrom"
+      ],
+      "distractors": [
+        "Leo Wong",
+        "Adlai Atkins",
+        "Harold Zoid"
+      ],
+      "fillIn": true,
+      "explanation": "He was once the Professor's student.",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-026",
+      "difficulty": "medium",
+      "prompt": "Who is the boss of the Robot Mafia?",
+      "answer": "The Donbot",
+      "aliases": [
+        "Donbot"
+      ],
+      "distractors": [
+        "Joey Mousepad",
+        "Roberto",
+        "Calculon"
+      ],
+      "fillIn": true,
+      "explanation": "Bender joins his gang in \"Bender Gets Made\".",
+      "tags": [
+        "side-characters",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-m-027",
+      "difficulty": "medium",
+      "prompt": "Which hot-tempered Robot Mafia henchman is always eager to use his pincers on people?",
+      "answer": "Clamps",
+      "aliases": [
+        "Francis X. Clampazzo",
+        "Francis Clampazzo"
+      ],
+      "distractors": [
+        "Joey Mousepad",
+        "Roberto",
+        "Flexo"
+      ],
+      "fillIn": true,
+      "explanation": "He takes a job at Planet Express in \"The Silence of the Clamps\".",
+      "tags": [
+        "side-characters",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-m-028",
+      "difficulty": "medium",
+      "prompt": "In the film Bender's Big Score, how do the nudist aliens trick their way into owning Earth?",
+      "answer": "With internet scams",
+      "aliases": [],
+      "distractors": [
+        "With a rigged election",
+        "With hypnosis",
+        "With a poker game"
+      ],
+      "fillIn": false,
+      "explanation": "The Professor is among those who hand over personal information.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-029",
+      "difficulty": "medium",
+      "prompt": "In the film Bender's Big Score, which Head Museum worker nearly marries Leela?",
+      "answer": "Lars Fillmore",
+      "aliases": [
+        "Lars"
+      ],
+      "distractors": [
+        "Adlai Atkins",
+        "Chaz",
+        "Sean"
+      ],
+      "fillIn": true,
+      "explanation": "He turns out to be a version of someone she already knows.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the name of the planet-sized alien in the film The Beast with a Billion Backs?",
+      "answer": "Yivo",
+      "aliases": [],
+      "distractors": [
+        "Nudar",
+        "Melllvar",
+        "Gorgak"
+      ],
+      "fillIn": true,
+      "explanation": "Yivo has no gender and falls in love with the entire universe.",
+      "tags": [
+        "films",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-031",
+      "difficulty": "medium",
+      "prompt": "Which power does Fry gain in the film Into the Wild Green Yonder?",
+      "answer": "Mind reading",
+      "aliases": [
+        "Telepathy",
+        "Reading minds",
+        "Mind-reading",
+        "Read minds",
+        "Reads minds",
+        "Hearing thoughts"
+      ],
+      "distractors": [
+        "Invisibility",
+        "Super strength",
+        "X-ray vision"
+      ],
+      "fillIn": true,
+      "explanation": "He wears a tinfoil hat to keep other people's thoughts out.",
+      "tags": [
+        "films",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-m-032",
+      "difficulty": "medium",
+      "prompt": "In \"The Late Philip J. Fry\", in which direction does the Professor's time machine only travel?",
+      "answer": "Forward",
+      "aliases": [
+        "Forwards",
+        "The future",
+        "Into the future",
+        "To the future"
+      ],
+      "distractors": [
+        "Backward",
+        "Sideways",
+        "Downward"
+      ],
+      "fillIn": true,
+      "explanation": "The travelers keep going until the universe ends and begins again.",
+      "tags": [
+        "episodes",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-m-033",
+      "difficulty": "medium",
+      "prompt": "What do crew members swap with one another in \"The Prisoner of Benda\"?",
+      "answer": "Bodies",
+      "aliases": [
+        "Minds",
+        "Brains",
+        "Their bodies",
+        "Their minds"
+      ],
+      "distractors": [
+        "Jobs",
+        "Names",
+        "Voices"
+      ],
+      "fillIn": true,
+      "explanation": "The snag is that no two people can use the machine to swap directly back.",
+      "tags": [
+        "episodes",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-m-034",
+      "difficulty": "medium",
+      "prompt": "Which must-have gadget is implanted in people's heads in \"Attack of the Killer App\"?",
+      "answer": "eyePhone",
+      "aliases": [],
+      "distractors": [
+        "Career chip",
+        "Finglonger",
+        "Holophonor"
+      ],
+      "fillIn": false,
+      "explanation": "It is sold by Mom's company.",
+      "tags": [
+        "inventions",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-m-035",
+      "difficulty": "medium",
+      "prompt": "What dangerous creatures does the crew collect honey from in \"The Sting\"?",
+      "answer": "Space bees",
+      "aliases": [
+        "Bees",
+        "Giant bees",
+        "Giant space bees",
+        "Space honeybees"
+      ],
+      "distractors": [
+        "Space ants",
+        "Space wasps",
+        "Space beetles"
+      ],
+      "fillIn": true,
+      "explanation": "One stinger strikes both Fry and Leela, and much of what follows is a dream.",
+      "tags": [
+        "episodes",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-036",
+      "difficulty": "medium",
+      "prompt": "In \"Crimes of the Hot\", what is dropped into the ocean to fight global warming?",
+      "answer": "A giant ice cube",
+      "aliases": [
+        "Ice cube",
+        "Giant ice cube",
+        "Ice",
+        "Ice cubes",
+        "Giant block of ice"
+      ],
+      "distractors": [
+        "A giant fan",
+        "A giant snow globe",
+        "A giant plug"
+      ],
+      "fillIn": true,
+      "explanation": "The trick stops working when the source of the ice runs dry.",
+      "tags": [
+        "episodes",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-m-037",
+      "difficulty": "medium",
+      "prompt": "Which basketball team challenges Earth in \"Time Keeps on Slippin'\"?",
+      "answer": "Harlem Globetrotters",
+      "aliases": [
+        "Globetrotters",
+        "The Globetrotters"
+      ],
+      "distractors": [
+        "New York Knicks",
+        "Chicago Bulls",
+        "Washington Generals"
+      ],
+      "fillIn": true,
+      "explanation": "Here they come from their own planet, the Globetrotter Homeworld.",
+      "tags": [
+        "episodes",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-m-038",
+      "difficulty": "medium",
+      "prompt": "What is the surname of the mayor of New New York?",
+      "answer": "Poopenmeyer",
+      "aliases": [
+        "Mayor Poopenmeyer",
+        "Randall Poopenmeyer",
+        "C. Randall Poopenmeyer",
+        "Poopenmayer"
+      ],
+      "distractors": [
+        "Quimby",
+        "Wernstrom",
+        "Doubledeal"
+      ],
+      "fillIn": true,
+      "explanation": "He asks the Professor for help with a giant ball of garbage in \"A Big Piece of Garbage\".",
+      "tags": [
+        "side-characters",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-039",
+      "difficulty": "medium",
+      "prompt": "Which fast-food chain sells the strange snack that the crew brings back from a remote planet?",
+      "answer": "Fishy Joe's",
+      "aliases": [
+        "Fishy Joes",
+        "Fishy Joe"
+      ],
+      "distractors": [
+        "Krusty Burger",
+        "Big Belly Burger",
+        "Good Burger"
+      ],
+      "fillIn": true,
+      "explanation": "Its owner also buys the pizza franchise in \"A Leela of Her Own\".",
+      "tags": [
+        "places",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-m-040",
+      "difficulty": "medium",
+      "prompt": "What is the name of the girlfriend who leaves Fry on the night he is frozen?",
+      "answer": "Michelle",
+      "aliases": [
+        "Michelle Jenkins"
+      ],
+      "distractors": [
+        "Morgan",
+        "Mildred",
+        "Colleen"
+      ],
+      "fillIn": true,
+      "explanation": "She turns up again in the far future in \"The Cryonic Woman\".",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-041",
+      "difficulty": "medium",
+      "prompt": "What is the name of the pizzeria where Fry worked in the 20th century?",
+      "answer": "Panucci's Pizza",
+      "aliases": [
+        "Panucci's",
+        "Panuccis"
+      ],
+      "distractors": [
+        "Luigi's",
+        "Fishy Joe's",
+        "Pizza Planet"
+      ],
+      "fillIn": true,
+      "explanation": "Its ruins are dug up by archaeologists in \"Jurassic Bark\".",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-042",
+      "difficulty": "medium",
+      "prompt": "What is the name of the starship commanded by Zapp Brannigan?",
+      "answer": "Nimbus",
+      "aliases": [
+        "The Nimbus"
+      ],
+      "distractors": [
+        "Nostromo",
+        "Excelsior",
+        "Serenity"
+      ],
+      "fillIn": true,
+      "explanation": "It serves the Democratic Order of Planets.",
+      "tags": [
+        "places",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-043",
+      "difficulty": "medium",
+      "prompt": "The Democratic Order of Planets is usually known by which short name?",
+      "answer": "DOOP",
+      "aliases": [
+        "D.O.O.P.",
+        "The DOOP"
+      ],
+      "distractors": [
+        "UNIT",
+        "NERV",
+        "COBRA"
+      ],
+      "fillIn": false,
+      "explanation": "Its new headquarters is destroyed at the opening ceremony in \"Brannigan, Begin Again\".",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-044",
+      "difficulty": "medium",
+      "prompt": "In which country was Bender built?",
+      "answer": "Mexico",
+      "aliases": [],
+      "distractors": [
+        "Brazil",
+        "Japan",
+        "Italy"
+      ],
+      "fillIn": true,
+      "explanation": "The factory was in Tijuana.",
+      "tags": [
+        "robots",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-m-045",
+      "difficulty": "medium",
+      "prompt": "Which former US vice president is introduced as the first Emperor of the Moon in \"Crimes of the Hot\"?",
+      "answer": "Al Gore",
+      "aliases": [
+        "Gore",
+        "Albert Gore"
+      ],
+      "distractors": [
+        "Dan Quayle",
+        "Walter Mondale",
+        "Dick Cheney"
+      ],
+      "fillIn": true,
+      "explanation": "His daughter Kristin was a writer on the show.",
+      "tags": [
+        "side-characters",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-m-046",
+      "difficulty": "medium",
+      "prompt": "Fry dates a robot copy of which actress in \"I Dated a Robot\"?",
+      "answer": "Lucy Liu",
+      "aliases": [
+        "Liu"
+      ],
+      "distractors": [
+        "Cameron Diaz",
+        "Pamela Anderson",
+        "Drew Barrymore"
+      ],
+      "fillIn": true,
+      "explanation": "She voiced both herself and the copies.",
+      "tags": [
+        "episodes",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-m-047",
+      "difficulty": "medium",
+      "prompt": "Which musician does Bender tour with in \"Bendin' in the Wind\"?",
+      "answer": "Beck",
+      "aliases": [
+        "Beck Hansen"
+      ],
+      "distractors": [
+        "Moby",
+        "Sting",
+        "Bono"
+      ],
+      "fillIn": true,
+      "explanation": "Bender, left unable to move, joins Beck's tour as a washboard player.",
+      "tags": [
+        "episodes",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-048",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Guenter, Fry's brainy roommate in \"Mars University\"?",
+      "answer": "A monkey",
+      "aliases": [
+        "Monkey"
+      ],
+      "distractors": [
+        "A dolphin",
+        "A pig",
+        "A parrot"
+      ],
+      "fillIn": true,
+      "explanation": "He owes his intelligence to a hat invented by the Professor.",
+      "tags": [
+        "episodes",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-m-049",
+      "difficulty": "medium",
+      "prompt": "What does Fry set out to watch in \"The Impossible Stream\"?",
+      "answer": "Every TV show ever made",
+      "aliases": [],
+      "distractors": [
+        "Every film ever made",
+        "Every blernsball game",
+        "Every news broadcast"
+      ],
+      "fillIn": false,
+      "explanation": "The Professor warns that binge-watching on this scale could drive him permanently insane.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-m-050",
+      "difficulty": "medium",
+      "prompt": "Which illness, long extinct, does Fry bring back in \"Cold Warriors\"?",
+      "answer": "The common cold",
+      "aliases": [
+        "Cold",
+        "A cold",
+        "Head cold"
+      ],
+      "distractors": [
+        "Chickenpox",
+        "Measles",
+        "Mumps"
+      ],
+      "fillIn": true,
+      "explanation": "A flashback shows a young Fry entering a space experiment contest.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the name of Doctor Zoidberg's home planet?",
+      "answer": "Decapod 10",
+      "aliases": [
+        "Decapod Ten",
+        "Decapod"
+      ],
+      "distractors": [
+        "Amphibios 9",
+        "Omicron Persei 8",
+        "Chapek 9"
+      ],
+      "fillIn": true,
+      "explanation": "Fry goes there with him in \"Why Must I Be a Crustacean in Love?\"",
+      "tags": [
+        "places",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-h-002",
+      "difficulty": "hard",
+      "prompt": "On which swampy planet does Kif give birth in \"Kif Gets Knocked Up a Notch\"?",
+      "answer": "Amphibios 9",
+      "aliases": [
+        "Amphibios",
+        "Amphibios Nine"
+      ],
+      "distractors": [
+        "Decapod 10",
+        "Vergon 6",
+        "Eternium"
+      ],
+      "fillIn": true,
+      "explanation": "It is the planet where he himself was born.",
+      "tags": [
+        "places",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-h-003",
+      "difficulty": "hard",
+      "prompt": "Which planet, in \"Fear of a Bot Planet\", is populated by robots who hate humans?",
+      "answer": "Chapek 9",
+      "aliases": [
+        "Chapek",
+        "Chapek Nine"
+      ],
+      "distractors": [
+        "Vergon 6",
+        "Osiris 4",
+        "Spheron 1"
+      ],
+      "fillIn": true,
+      "explanation": "Fry and Leela have to dress up as robots to rescue Bender.",
+      "tags": [
+        "places",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-h-004",
+      "difficulty": "hard",
+      "prompt": "Which ultra-helpful new model makes Bender feel out of date in \"Obsoletely Fabulous\"?",
+      "answer": "Robot 1-X",
+      "aliases": [
+        "1-X"
+      ],
+      "distractors": [
+        "Flexo",
+        "Hair Robot",
+        "Fatbot"
+      ],
+      "fillIn": false,
+      "explanation": "Bender backs out halfway through the upgrade meant to make him compatible with it, and heads out to sea.",
+      "tags": [
+        "robots",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-005",
+      "difficulty": "hard",
+      "prompt": "What is the traditional fight to the death on Doctor Zoidberg's home planet called?",
+      "answer": "Claw-Plach",
+      "aliases": [
+        "Clawplach",
+        "Claw Plach"
+      ],
+      "distractors": [
+        "Kal-if-fee",
+        "Mok'bara",
+        "Blernsball"
+      ],
+      "fillIn": false,
+      "explanation": "Zoidberg challenges Fry to one after falling for Edna, an old classmate.",
+      "tags": [
+        "aliens",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-h-006",
+      "difficulty": "hard",
+      "prompt": "Which faded silent hologram star is Doctor Zoidberg's uncle in \"That's Lobstertainment!\"?",
+      "answer": "Harold Zoid",
+      "aliases": [
+        "Uncle Harold",
+        "Zoid"
+      ],
+      "distractors": [
+        "Calculon",
+        "Moivin",
+        "Bob Barker"
+      ],
+      "fillIn": true,
+      "explanation": "Hank Azaria provides his voice.",
+      "tags": [
+        "aliens",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-007",
+      "difficulty": "hard",
+      "prompt": "What is the name of the delivery business run by Dwight and Cubert in \"The Route of All Evil\"?",
+      "answer": "Awesome Express",
+      "aliases": [],
+      "distractors": [
+        "Galaxy Express",
+        "Polar Express",
+        "Orient Express"
+      ],
+      "fillIn": true,
+      "explanation": "It starts out as a paper route and ends up taking over their fathers' company.",
+      "tags": [
+        "episodes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-h-008",
+      "difficulty": "hard",
+      "prompt": "What superhero name does Fry use in \"Less Than Hero\"?",
+      "answer": "Captain Yesterday",
+      "aliases": [],
+      "distractors": [
+        "Clobberella",
+        "Super King",
+        "The Zookeeper"
+      ],
+      "fillIn": true,
+      "explanation": "His powers come from a miracle cream meant for sore muscles.",
+      "tags": [
+        "episodes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-h-009",
+      "difficulty": "hard",
+      "prompt": "What are the tiny people who worship Bender as a god in \"Godfellas\" called?",
+      "answer": "Shrimpkins",
+      "aliases": [
+        "Shrimpkin"
+      ],
+      "distractors": [
+        "Humplings",
+        "Nibblonians",
+        "Grunka-Lunkas"
+      ],
+      "fillIn": true,
+      "explanation": "They arrive on an asteroid that hits Bender as he drifts through space.",
+      "tags": [
+        "aliens",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-010",
+      "difficulty": "hard",
+      "prompt": "Which religion does Bender join in \"Hell Is Other Robots\"?",
+      "answer": "Robotology",
+      "aliases": [
+        "The Temple of Robotology",
+        "Temple of Robotology"
+      ],
+      "distractors": [
+        "Voodoo",
+        "Oprahism",
+        "Zoroastrianism"
+      ],
+      "fillIn": true,
+      "explanation": "Breaking his promise to the faith sends him to Robot Hell.",
+      "tags": [
+        "robots",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-011",
+      "difficulty": "hard",
+      "prompt": "Which muscular athlete is the ex-husband of Dwight's mother, LaBarbara?",
+      "answer": "Barbados Slim",
+      "aliases": [
+        "Slim"
+      ],
+      "distractors": [
+        "Bubblegum Tate",
+        "Sweet Clyde",
+        "Harold Zoid"
+      ],
+      "fillIn": true,
+      "explanation": "LaBarbara goes back to him for a while in Bender's Big Score.",
+      "tags": [
+        "side-characters",
+        "films"
+      ]
+    },
+    {
+      "id": "fut-h-012",
+      "difficulty": "hard",
+      "prompt": "Which real US city turns out to be the lost underwater city in \"The Deep South\"?",
+      "answer": "Atlanta",
+      "aliases": [],
+      "distractors": [
+        "Miami",
+        "Savannah",
+        "New Orleans"
+      ],
+      "fillIn": true,
+      "explanation": "Its people became merfolk and kept their Southern accents.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-013",
+      "difficulty": "hard",
+      "prompt": "What is the name of the mermaid Fry falls in love with in \"The Deep South\"?",
+      "answer": "Umbriel",
+      "aliases": [],
+      "distractors": [
+        "Ariel",
+        "Coral",
+        "Marina"
+      ],
+      "fillIn": true,
+      "explanation": "Parker Posey provides her voice.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-014",
+      "difficulty": "hard",
+      "prompt": "Which energy being holds the actors captive in \"Where No Fan Has Gone Before\"?",
+      "answer": "Melllvar",
+      "aliases": [
+        "Melvar",
+        "Mellvar"
+      ],
+      "distractors": [
+        "Trelane",
+        "Gorgak",
+        "Nudar"
+      ],
+      "fillIn": true,
+      "explanation": "He became an obsessive fan after watching discarded tapes again and again.",
+      "tags": [
+        "side-characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-h-015",
+      "difficulty": "hard",
+      "prompt": "Which flying enemies in \"The Day the Earth Stood Stupid\" make everyone but Fry dim-witted?",
+      "answer": "The Brainspawn",
+      "aliases": [
+        "Brainspawn",
+        "Brain spawn",
+        "Flying brains",
+        "Giant brains",
+        "Brains",
+        "Space brains"
+      ],
+      "distractors": [
+        "The Omicronians",
+        "The Cygnoids",
+        "The Amazonians"
+      ],
+      "fillIn": true,
+      "explanation": "Fry is immune because he lacks a particular brain wave.",
+      "tags": [
+        "side-characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-h-016",
+      "difficulty": "hard",
+      "prompt": "Which real comedian does Fry thaw out in \"The Cryonic Woman\"?",
+      "answer": "Pauly Shore",
+      "aliases": [
+        "Shore"
+      ],
+      "distractors": [
+        "Adam Sandler",
+        "Jim Carrey",
+        "Chris Rock"
+      ],
+      "fillIn": true,
+      "explanation": "He was meant to be thawed out in Hollywood.",
+      "tags": [
+        "episodes",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-017",
+      "difficulty": "hard",
+      "prompt": "Which spiky space station holds 160-year-olds in \"A Clone of My Own\"?",
+      "answer": "Near-Death Star",
+      "aliases": [
+        "The Near-Death Star"
+      ],
+      "distractors": [
+        "Death Star",
+        "Babylon 5",
+        "Deep Space Nine"
+      ],
+      "fillIn": false,
+      "explanation": "The crew sneaks in with Fry dressed as the Professor and Cubert hidden on his back.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-018",
+      "difficulty": "hard",
+      "prompt": "Which neat official briefly runs the Planet Express office and has a secret romance with Fry?",
+      "answer": "Morgan Proctor",
+      "aliases": [
+        "Morgan",
+        "Proctor"
+      ],
+      "distractors": [
+        "Michelle",
+        "Colleen",
+        "Petunia"
+      ],
+      "fillIn": true,
+      "explanation": "The story is told in \"How Hermes Requisitioned His Groove Back\".",
+      "tags": [
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Simpsons actor was meant to voice Zapp Brannigan but died before the part could be recorded?",
+      "answer": "Phil Hartman",
+      "aliases": [
+        "Hartman",
+        "Philip Hartman"
+      ],
+      "distractors": [
+        "Harry Shearer",
+        "Hank Azaria",
+        "Dan Castellaneta"
+      ],
+      "fillIn": true,
+      "explanation": "The part went to Billy West.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "fut-h-020",
+      "difficulty": "hard",
+      "prompt": "On which planet is Robot Santa's fortress in \"A Tale of Two Santas\"?",
+      "answer": "Neptune",
+      "aliases": [],
+      "distractors": [
+        "Uranus",
+        "Pluto",
+        "Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "Fry, Leela and Bender are sent there to deliver children's letters.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-021",
+      "difficulty": "hard",
+      "prompt": "Under what name does Bender play a knight in the film Bender's Game?",
+      "answer": "Titanius Anglesmith",
+      "aliases": [
+        "Titanius",
+        "Sir Titanius Anglesmith"
+      ],
+      "distractors": [
+        "Waltazar",
+        "Cubonius",
+        "Greyfarn"
+      ],
+      "fillIn": true,
+      "explanation": "He loses himself in the role and is sent to a robot asylum.",
+      "tags": [
+        "films",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-h-022",
+      "difficulty": "hard",
+      "prompt": "Which kind of sea animal does Fry's duplicate look after in the film Bender's Big Score?",
+      "answer": "A narwhal",
+      "aliases": [
+        "Narwhal"
+      ],
+      "distractors": [
+        "A dolphin",
+        "A walrus",
+        "A manatee"
+      ],
+      "fillIn": true,
+      "explanation": "He gets the orphaned animal to start eating, which lands him a job at the aquarium.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-023",
+      "difficulty": "hard",
+      "prompt": "Which secret society does Bender want to join in the film The Beast with a Billion Backs?",
+      "answer": "League of Robots",
+      "aliases": [
+        "The League of Robots"
+      ],
+      "distractors": [
+        "Robot Mafia",
+        "Legion of Mad Fellows",
+        "Execubots"
+      ],
+      "fillIn": true,
+      "explanation": "He admires it for supposedly defending robots from humans, and later becomes its president.",
+      "tags": [
+        "films",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-h-024",
+      "difficulty": "hard",
+      "prompt": "In the fantasy world of the film Bender's Game, Leela turns into which mythical creature?",
+      "answer": "A centaur",
+      "aliases": [
+        "Centaur",
+        "Centauress"
+      ],
+      "distractors": [
+        "A mermaid",
+        "A harpy",
+        "A minotaur"
+      ],
+      "fillIn": true,
+      "explanation": "In that realm she is known as Leegola.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "fut-h-025",
+      "difficulty": "hard",
+      "prompt": "What enormous attraction does Leo Wong plan to build in the film Into the Wild Green Yonder?",
+      "answer": "A miniature golf course",
+      "aliases": [
+        "Miniature golf course",
+        "Mini golf course",
+        "Golf course",
+        "Minigolf course",
+        "Mini golf"
+      ],
+      "distractors": [
+        "A roller coaster",
+        "A water park",
+        "A racetrack"
+      ],
+      "fillIn": true,
+      "explanation": "Building it would mean destroying 12 percent of the galaxy.",
+      "tags": [
+        "films",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-h-026",
+      "difficulty": "hard",
+      "prompt": "Which sport do two rival professors play to settle a dispute in The Beast with a Billion Backs?",
+      "answer": "Deathball",
+      "aliases": [],
+      "distractors": [
+        "Blernsball",
+        "Rollerball",
+        "Butterfly Derby"
+      ],
+      "fillIn": true,
+      "explanation": "The winner earns the right to lead an expedition to the space anomaly.",
+      "tags": [
+        "films",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-h-027",
+      "difficulty": "hard",
+      "prompt": "Who is Fry's girlfriend in the film The Beast with a Billion Backs?",
+      "answer": "Colleen",
+      "aliases": [
+        "Colleen O'Hallahan"
+      ],
+      "distractors": [
+        "Michelle",
+        "Morgan",
+        "Umbriel"
+      ],
+      "fillIn": true,
+      "explanation": "He is dismayed to learn that she already has several other boyfriends.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-028",
+      "difficulty": "hard",
+      "prompt": "What is Leela made to wear to control her temper in the film Bender's Game?",
+      "answer": "A shock collar",
+      "aliases": [
+        "Shock collar",
+        "Electric collar",
+        "Collar",
+        "Electric shock collar"
+      ],
+      "distractors": [
+        "A muzzle",
+        "An eye patch",
+        "A straitjacket"
+      ],
+      "fillIn": true,
+      "explanation": "It is her punishment for wrecking the ship in a demolition derby.",
+      "tags": [
+        "films",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-h-029",
+      "difficulty": "hard",
+      "prompt": "What are the eco-activists led by Frida Waterfall called in the film Into the Wild Green Yonder?",
+      "answer": "The Feministas",
+      "aliases": [
+        "Feministas",
+        "Eco-Feministas"
+      ],
+      "distractors": [
+        "The Humplings",
+        "The Encyclopods",
+        "The Amazonians"
+      ],
+      "fillIn": true,
+      "explanation": "Zapp Brannigan hires Bender to help track them down.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-030",
+      "difficulty": "hard",
+      "prompt": "Who leads the trio of alien scammers in the film Bender's Big Score?",
+      "answer": "Nudar",
+      "aliases": [],
+      "distractors": [
+        "Yivo",
+        "Lrrr",
+        "Morbo"
+      ],
+      "fillIn": true,
+      "explanation": "His two partners are named Fleb and Schlump.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-031",
+      "difficulty": "hard",
+      "prompt": "Which character name does Fry have in the fantasy world of the film Bender's Game?",
+      "answer": "Frydo",
+      "aliases": [],
+      "distractors": [
+        "Larius",
+        "Greyfarn",
+        "Cubonius"
+      ],
+      "fillIn": true,
+      "explanation": "He becomes obsessed with the powerful Die he carries.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "fut-h-032",
+      "difficulty": "hard",
+      "prompt": "Which real physicist joins the scientists discussing the space rift in The Beast with a Billion Backs?",
+      "answer": "Stephen Hawking",
+      "aliases": [
+        "Hawking",
+        "Steven Hawking"
+      ],
+      "distractors": [
+        "Neil deGrasse Tyson",
+        "Brian Greene",
+        "Michio Kaku"
+      ],
+      "fillIn": true,
+      "explanation": "He had already voiced himself in \"Anthology of Interest I\".",
+      "tags": [
+        "films",
+        "maths-science"
+      ]
+    },
+    {
+      "id": "fut-h-033",
+      "difficulty": "hard",
+      "prompt": "What pocket device in \"Meanwhile\" sends the whole universe back ten seconds?",
+      "answer": "Time Button",
+      "aliases": [
+        "The Time Button"
+      ],
+      "distractors": [
+        "What-If Machine",
+        "Parabox",
+        "Smell-O-Scope"
+      ],
+      "fillIn": true,
+      "explanation": "Fry uses it while planning to propose to Leela.",
+      "tags": [
+        "inventions",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-034",
+      "difficulty": "hard",
+      "prompt": "Which colleague does \"Lethal Inspection\" reveal to be the inspector who approved Bender?",
+      "answer": "Hermes Conrad",
+      "aliases": [
+        "Hermes"
+      ],
+      "distractors": [
+        "Scruffy",
+        "Professor Farnsworth",
+        "Zoidberg"
+      ],
+      "fillIn": true,
+      "explanation": "Bender knew him only as Inspector 5.",
+      "tags": [
+        "planet-express",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-035",
+      "difficulty": "hard",
+      "prompt": "What is the name of the singing boil on Leela in \"Attack of the Killer App\"?",
+      "answer": "Susan",
+      "aliases": [
+        "Susan Boil"
+      ],
+      "distractors": [
+        "Lynn",
+        "Mandy",
+        "Edna"
+      ],
+      "fillIn": true,
+      "explanation": "Craig Ferguson provides its voice.",
+      "tags": [
+        "gags",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-036",
+      "difficulty": "hard",
+      "prompt": "Whose head helps to stage a fake alien invasion in \"Lrrreconcilable Ndndifferences\"?",
+      "answer": "Orson Welles",
+      "aliases": [
+        "Welles",
+        "Orson Welles's head"
+      ],
+      "distractors": [
+        "Alfred Hitchcock",
+        "Rod Serling",
+        "Vincent Price"
+      ],
+      "fillIn": true,
+      "explanation": "The plan is modeled on his 1938 radio broadcast of The War of the Worlds.",
+      "tags": [
+        "episodes",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-h-037",
+      "difficulty": "hard",
+      "prompt": "What kind of four-dimensional creature does Leela hunt in \"Möbius Dick\"?",
+      "answer": "A whale",
+      "aliases": [
+        "Whale",
+        "Space whale"
+      ],
+      "distractors": [
+        "A squid",
+        "A shark",
+        "A dragon"
+      ],
+      "fillIn": true,
+      "explanation": "The Professor's first crew had vanished 50 years earlier.",
+      "tags": [
+        "aliens",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-038",
+      "difficulty": "hard",
+      "prompt": "Which animals plan to steal Earth's rotation in \"That Darn Katz!\"?",
+      "answer": "Cats",
+      "aliases": [
+        "Cat",
+        "Alien cats"
+      ],
+      "distractors": [
+        "Owls",
+        "Dogs",
+        "Rabbits"
+      ],
+      "fillIn": true,
+      "explanation": "Their ancestors came from space and were worshipped in ancient Egypt.",
+      "tags": [
+        "side-characters",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-h-039",
+      "difficulty": "hard",
+      "prompt": "According to \"The Prisoner of Benda\", at most how many extra people are needed to undo any set of body swaps?",
+      "answer": "Two",
+      "aliases": [
+        "2 people"
+      ],
+      "distractors": [
+        "One",
+        "Three",
+        "Four"
+      ],
+      "fillIn": false,
+      "explanation": "Two mathematically gifted basketball players work out the solution.",
+      "tags": [
+        "maths-science",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-040",
+      "difficulty": "hard",
+      "prompt": "Which relative of Leela's has a romance with Zapp Brannigan in \"Zapp Dingbat\"?",
+      "answer": "Her mother",
+      "aliases": [
+        "Mother",
+        "Mom",
+        "Mum",
+        "Munda",
+        "Turanga Munda"
+      ],
+      "distractors": [
+        "Her grandmother",
+        "Her aunt",
+        "Her cousin"
+      ],
+      "fillIn": true,
+      "explanation": "It begins after Munda and Morris split up.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-041",
+      "difficulty": "hard",
+      "prompt": "On top of which skyscraper does Fry plan to propose in \"Meanwhile\"?",
+      "answer": "Vampire State Building",
+      "aliases": [
+        "The Vampire State Building"
+      ],
+      "distractors": [
+        "Empire State Building",
+        "Chrysler Building",
+        "Robot Arms Apartments"
+      ],
+      "fillIn": false,
+      "explanation": "He wants to use the Professor's gadget to make the sunset last longer.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Professor's younger brother in \"Near-Death Wish\"?",
+      "answer": "Floyd",
+      "aliases": [
+        "Floyd Farnsworth"
+      ],
+      "distractors": [
+        "Lloyd",
+        "Ned",
+        "Philo"
+      ],
+      "fillIn": false,
+      "explanation": "His elderly parents mistake the Professor for this younger son.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-043",
+      "difficulty": "hard",
+      "prompt": "Which sport do Amy and Leela take up in \"The Butterjunk Effect\"?",
+      "answer": "Butterfly Derby",
+      "aliases": [],
+      "distractors": [
+        "Deathball",
+        "Limbo",
+        "Clockball"
+      ],
+      "fillIn": false,
+      "explanation": "They become hooked on a performance-boosting nectar.",
+      "tags": [
+        "gags",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-044",
+      "difficulty": "hard",
+      "prompt": "Which kind of contest does Bender try to win in \"Stench and Stenchibility\"?",
+      "answer": "Tap dancing",
+      "aliases": [
+        "Tap-dancing",
+        "Tap dance",
+        "Tap dancing contest",
+        "Dancing",
+        "Dance"
+      ],
+      "distractors": [
+        "Ice skating",
+        "Cooking",
+        "Chess"
+      ],
+      "fillIn": true,
+      "explanation": "In the same episode Zoidberg courts a flower seller who has no sense of smell.",
+      "tags": [
+        "episodes",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-h-045",
+      "difficulty": "hard",
+      "prompt": "Which new job does Fry take in \"Law and Oracle\"?",
+      "answer": "Police officer",
+      "aliases": [
+        "Cop",
+        "Policeman",
+        "Police",
+        "Officer"
+      ],
+      "distractors": [
+        "Firefighter",
+        "Lawyer",
+        "Astronaut"
+      ],
+      "fillIn": true,
+      "explanation": "He is partnered with the robot officer URL and promoted to the Future Crimes Division.",
+      "tags": [
+        "episodes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-h-046",
+      "difficulty": "hard",
+      "prompt": "After a fire breaks out at Bender's award ceremony in \"The Inhuman Torch\", what job do he, Fry and Leela take on?",
+      "answer": "Firefighter",
+      "aliases": [
+        "Fireman",
+        "Fire fighter"
+      ],
+      "distractors": [
+        "Lifeguard",
+        "Police officer",
+        "Surgeon"
+      ],
+      "fillIn": true,
+      "explanation": "Their crewmates come to suspect Bender of starting the fires himself.",
+      "tags": [
+        "robots",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-047",
+      "difficulty": "hard",
+      "prompt": "What are Bender and the crew hoping to mine in \"How the West Was 1010001\"?",
+      "answer": "Bitcoin",
+      "aliases": [
+        "Bitcoins",
+        "Cryptocurrency",
+        "Crypto"
+      ],
+      "distractors": [
+        "Gold",
+        "Dark matter",
+        "Titanium"
+      ],
+      "fillIn": true,
+      "explanation": "The rush takes them out west to a frontier settlement.",
+      "tags": [
+        "episodes",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-h-048",
+      "difficulty": "hard",
+      "prompt": "In \"Related to Items You've Viewed\", which giant online retailer does Bender go to work for?",
+      "answer": "Momazon",
+      "aliases": [],
+      "distractors": [
+        "Romanticorp",
+        "Slurm Corp",
+        "Fishy Joe's"
+      ],
+      "fillIn": true,
+      "explanation": "He takes a job in its warehouse on the Moon.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-h-049",
+      "difficulty": "hard",
+      "prompt": "The shrunken crew explores a desert world inside what object in \"Parasites Regained\"?",
+      "answer": "A litter box",
+      "aliases": [
+        "Litter box",
+        "Litterbox",
+        "Cat litter box"
+      ],
+      "distractors": [
+        "A fish tank",
+        "A birdcage",
+        "A dog kennel"
+      ],
+      "fillIn": true,
+      "explanation": "Nibbler has caught parasitic worms from it that are eating his intelligence.",
+      "tags": [
+        "episodes",
+        "places"
+      ]
+    },
+    {
+      "id": "fut-h-050",
+      "difficulty": "hard",
+      "prompt": "Which virus spreads in the revival episode \"Rage Against the Vaccine\"?",
+      "answer": "Explovid-23",
+      "aliases": [],
+      "distractors": [
+        "Boneitis",
+        "Hypermalaria",
+        "Squidification"
+      ],
+      "fillIn": false,
+      "explanation": "It both causes rage and is spread by it.",
+      "tags": [
+        "episodes",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-x-001",
+      "difficulty": "expert",
+      "prompt": "From which terminal disease does the frozen 1980s businessman suffer in \"Future Stock\"?",
+      "answer": "Boneitis",
+      "aliases": [
+        "Bone-itis"
+      ],
+      "distractors": [
+        "Hypermalaria",
+        "Squidification",
+        "Explovid-23"
+      ],
+      "fillIn": true,
+      "explanation": "He is so busy with business deals that he forgets to have it cured.",
+      "tags": [
+        "episodes",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-x-002",
+      "difficulty": "expert",
+      "prompt": "Which surgeon, once a fellow orphan, gives Leela a second eye in \"The Cyber House Rules\"?",
+      "answer": "Adlai Atkins",
+      "aliases": [
+        "Adlai",
+        "Atkins",
+        "Doctor Atkins",
+        "Doctor Adlai Atkins"
+      ],
+      "distractors": [
+        "Chaz",
+        "Sean",
+        "Lars Fillmore"
+      ],
+      "fillIn": true,
+      "explanation": "Tom Kenny provides his voice.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-003",
+      "difficulty": "expert",
+      "prompt": "What bill for a pizza and a large soda reveals Fry's bank PIN in \"A Fishful of Dollars\"?",
+      "answer": "$10.77",
+      "aliases": [],
+      "distractors": [
+        "$9.95",
+        "$12.34",
+        "$17.29"
+      ],
+      "fillIn": false,
+      "explanation": "Mom's sons trick him by building a fake version of his old workplace.",
+      "tags": [
+        "episodes",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Amphibiosan word describes Amy's role as true parent of Kif's offspring?",
+      "answer": "Smizmar",
+      "aliases": [],
+      "distractors": [
+        "Imzadi",
+        "Par'Mach",
+        "Ashayam"
+      ],
+      "fillIn": true,
+      "explanation": "Kif explains that the smizmar matters more than whoever's DNA was passed on.",
+      "tags": [
+        "aliens",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-x-005",
+      "difficulty": "expert",
+      "prompt": "What is the name of Nibbler's home planet?",
+      "answer": "Eternium",
+      "aliases": [],
+      "distractors": [
+        "Vergon 6",
+        "Trisol",
+        "Wormulon"
+      ],
+      "fillIn": true,
+      "explanation": "The Nibblonians take Fry there in \"The Why of Fry\".",
+      "tags": [
+        "places",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the title of the opera Fry writes in \"The Devil's Hands Are Idle Playthings\"?",
+      "answer": "Leela: Orphan of the Stars",
+      "aliases": [
+        "Orphan of the Stars"
+      ],
+      "distractors": [
+        "The Magic Flute",
+        "The Flying Dutchman",
+        "Fry's Greatest Holophonor Hits"
+      ],
+      "fillIn": false,
+      "explanation": "Leela is its heroine, and Fry will not let her hear it until it is finished.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-007",
+      "difficulty": "expert",
+      "prompt": "What nickname does Bender choose for himself in the Robot Mafia in \"Bender Gets Made\"?",
+      "answer": "Blotto",
+      "aliases": [],
+      "distractors": [
+        "Clamps",
+        "Rusty",
+        "Scarface"
+      ],
+      "fillIn": true,
+      "explanation": "One advantage is that he can keep his monogrammed slippers.",
+      "tags": [
+        "robots",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-008",
+      "difficulty": "expert",
+      "prompt": "Near which city is Bender's Uncle Vladimir's castle in \"The Honking\"?",
+      "answer": "Thermostadt",
+      "aliases": [],
+      "distractors": [
+        "Wormulon",
+        "Tijuana",
+        "Weehawken"
+      ],
+      "fillIn": true,
+      "explanation": "It is the capital of the Robo-Hungarian Empire.",
+      "tags": [
+        "places",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-x-009",
+      "difficulty": "expert",
+      "prompt": "Which secret military car project created the first were-car in \"The Honking\"?",
+      "answer": "Project Satan",
+      "aliases": [],
+      "distractors": [
+        "Project Mayhem",
+        "Project Phoenix",
+        "Project X"
+      ],
+      "fillIn": true,
+      "explanation": "The car was built from the most evil parts of the world's most evil cars.",
+      "tags": [
+        "inventions",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-x-010",
+      "difficulty": "expert",
+      "prompt": "Which monster do the sewer mutants fear in \"I Second That Emotion\"?",
+      "answer": "El Chupanibre",
+      "aliases": [
+        "Chupanibre",
+        "Chupanibra"
+      ],
+      "distractors": [
+        "Mothman",
+        "Melllvar",
+        "The Jersey Devil"
+      ],
+      "fillIn": true,
+      "explanation": "Leela at first believes her own pet is the creature.",
+      "tags": [
+        "aliens",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Arcturan Kung Fu master trains Bender's opponent in \"Raging Bender\"?",
+      "answer": "Master Fnog",
+      "aliases": [
+        "Fnog",
+        "Phnog",
+        "Master Phnog"
+      ],
+      "distractors": [
+        "Master Shifu",
+        "Master Roshi",
+        "Master Splinter"
+      ],
+      "fillIn": true,
+      "explanation": "He had crushed Leela's hopes of competing when she was younger.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-012",
+      "difficulty": "expert",
+      "prompt": "Which college blernsball star tells Leela she is embarrassing women in \"A Leela of Her Own\"?",
+      "answer": "Jackie Anderson",
+      "aliases": [
+        "Anderson"
+      ],
+      "distractors": [
+        "Frida Waterfall",
+        "Morgan Proctor",
+        "Petunia"
+      ],
+      "fillIn": true,
+      "explanation": "She later comes up to bat against Leela in a big-league game.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-013",
+      "difficulty": "expert",
+      "prompt": "Which liquid emperor does Fry accidentally drink in \"My Three Suns\"?",
+      "answer": "Bont",
+      "aliases": [
+        "Emperor Bont",
+        "Bont the Viscous"
+      ],
+      "distractors": [
+        "Zorn",
+        "Ungo",
+        "Throm"
+      ],
+      "fillIn": false,
+      "explanation": "Fry takes his throne, but the emperor is still alive in his stomach.",
+      "tags": [
+        "aliens",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-014",
+      "difficulty": "expert",
+      "prompt": "What toy-like vehicle do the Nibblonians give Fry for his mission in \"The Why of Fry\"?",
+      "answer": "Scooty-Puff Jr.",
+      "aliases": [
+        "Scooty-Puff Junior",
+        "Scooty Puff",
+        "Scooty-Puff"
+      ],
+      "distractors": [
+        "Hybrataxi",
+        "Party board",
+        "Segway"
+      ],
+      "fillIn": false,
+      "explanation": "It falls apart during the mission, leaving him stranded.",
+      "tags": [
+        "inventions",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-015",
+      "difficulty": "expert",
+      "prompt": "Which rapper voices Kwanzaabot?",
+      "answer": "Coolio",
+      "aliases": [],
+      "distractors": [
+        "Snoop Dogg",
+        "Ice-T",
+        "Busta Rhymes"
+      ],
+      "fillIn": true,
+      "explanation": "He first played the part in \"A Tale of Two Santas\".",
+      "tags": [
+        "behind-the-scenes",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-x-016",
+      "difficulty": "expert",
+      "prompt": "Which film star voices the Planet Express ship after it gets a new personality in \"Love and Rocket\"?",
+      "answer": "Sigourney Weaver",
+      "aliases": [
+        "Weaver"
+      ],
+      "distractors": [
+        "Jamie Lee Curtis",
+        "Geena Davis",
+        "Linda Hamilton"
+      ],
+      "fillIn": true,
+      "explanation": "The ship falls for Bender in a plot that parodies 2001: A Space Odyssey.",
+      "tags": [
+        "behind-the-scenes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-x-017",
+      "difficulty": "expert",
+      "prompt": "Bender's serial number, 2716057, and Flexo's, 3370318, can each be written as the sum of two what?",
+      "answer": "Cubes",
+      "aliases": [
+        "Cube numbers",
+        "Perfect cubes",
+        "Cubed numbers"
+      ],
+      "distractors": [
+        "Factorials",
+        "Squares",
+        "Prime squares"
+      ],
+      "fillIn": false,
+      "explanation": "For Bender's number, one is negative: it equals 952 cubed plus the cube of -951.",
+      "tags": [
+        "maths-science",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-x-018",
+      "difficulty": "expert",
+      "prompt": "What kind of mathematical container holds a brand of beer seen in \"The Route of All Evil\"?",
+      "answer": "A Klein bottle",
+      "aliases": [
+        "Klein bottle"
+      ],
+      "distractors": [
+        "A Möbius strip",
+        "A Menger sponge",
+        "A tesseract"
+      ],
+      "fillIn": true,
+      "explanation": "The drink is called Klein's; another brand on the shelf is St. Pauli's Exclusion Principle.",
+      "tags": [
+        "maths-science",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-x-019",
+      "difficulty": "expert",
+      "prompt": "Of which mineral is Fry's fossilized dog made in \"Jurassic Bark\"?",
+      "answer": "Dolomite",
+      "aliases": [],
+      "distractors": [
+        "Limestone",
+        "Granite",
+        "Basalt"
+      ],
+      "fillIn": true,
+      "explanation": "This gives the fossil a chance of surviving a dip in the Professor's lava pit.",
+      "tags": [
+        "maths-science",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-020",
+      "difficulty": "expert",
+      "prompt": "Which planet does Earth go to war with in \"War Is the H-Word\"?",
+      "answer": "Spheron 1",
+      "aliases": [
+        "Spheron I",
+        "Spheron",
+        "Spheron One"
+      ],
+      "distractors": [
+        "Osiris 4",
+        "Trisol",
+        "Vergon 6"
+      ],
+      "fillIn": true,
+      "explanation": "Its inhabitants are bouncing balls.",
+      "tags": [
+        "places",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-x-021",
+      "difficulty": "expert",
+      "prompt": "Whose Miracle Cream gives Fry and Leela superpowers in \"Less Than Hero\"?",
+      "answer": "Doctor Flimflam's",
+      "aliases": [
+        "Flimflam",
+        "Dr. Flimflam",
+        "Dr. Flimflam's",
+        "Doctor Flimflam",
+        "Flimflam's"
+      ],
+      "distractors": [
+        "Doctor Perceptron's",
+        "Doctor Cahill's",
+        "Doctor Wernstrom's"
+      ],
+      "fillIn": true,
+      "explanation": "Zoidberg prescribes it after they put together a flat-pack supercollider.",
+      "tags": [
+        "inventions",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-x-022",
+      "difficulty": "expert",
+      "prompt": "What is the name of the orphaned animal Fry's duplicate cares for in the film Bender's Big Score?",
+      "answer": "Leelu",
+      "aliases": [],
+      "distractors": [
+        "Mushu",
+        "Umbriel",
+        "Betsy"
+      ],
+      "fillIn": false,
+      "explanation": "Fry's duplicate gets a job at an aquarium looking after the orphan.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-x-023",
+      "difficulty": "expert",
+      "prompt": "Which character does Amy become in the fantasy realm of the film Bender's Game?",
+      "answer": "Gynecaladriel",
+      "aliases": [],
+      "distractors": [
+        "Leegola",
+        "Greyfarn",
+        "Momon"
+      ],
+      "fillIn": false,
+      "explanation": "She joins the quest as it nears the Cave of Hopelessness.",
+      "tags": [
+        "films",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-x-024",
+      "difficulty": "expert",
+      "prompt": "Which ancient beings preserve the DNA of other species in the film Into the Wild Green Yonder?",
+      "answer": "Encyclopods",
+      "aliases": [
+        "Encyclopod",
+        "The Encyclopods"
+      ],
+      "distractors": [
+        "Nibblonians",
+        "Dark Ones",
+        "Brainspawn"
+      ],
+      "fillIn": true,
+      "explanation": "The endangered star in the film turns out to be an egg of theirs.",
+      "tags": [
+        "films",
+        "aliens"
+      ]
+    },
+    {
+      "id": "fut-x-025",
+      "difficulty": "expert",
+      "prompt": "What is the secret order of telepaths called in the film Into the Wild Green Yonder?",
+      "answer": "Legion of Mad Fellows",
+      "aliases": [
+        "The Legion of Mad Fellows",
+        "Mad Fellows"
+      ],
+      "distractors": [
+        "League of Robots",
+        "New Justice Team",
+        "Robot Mafia"
+      ],
+      "fillIn": false,
+      "explanation": "Its members wear tinfoil hats and are led by a man known as Number 9.",
+      "tags": [
+        "films",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-x-026",
+      "difficulty": "expert",
+      "prompt": "Which comedian voices the giant alien in the film The Beast with a Billion Backs?",
+      "answer": "David Cross",
+      "aliases": [
+        "Cross"
+      ],
+      "distractors": [
+        "Bob Odenkirk",
+        "Andy Richter",
+        "Patton Oswalt"
+      ],
+      "fillIn": true,
+      "explanation": "Brittany Murphy voices Fry's girlfriend in the same film.",
+      "tags": [
+        "behind-the-scenes",
+        "films"
+      ]
+    },
+    {
+      "id": "fut-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Star Wars actor voices the Chanukah Zombie in the film Bender's Big Score?",
+      "answer": "Mark Hamill",
+      "aliases": [
+        "Hamill"
+      ],
+      "distractors": [
+        "Anthony Daniels",
+        "Billy Dee Williams",
+        "Peter Mayhew"
+      ],
+      "fillIn": true,
+      "explanation": "The character flies a craft modeled on a TIE fighter.",
+      "tags": [
+        "behind-the-scenes",
+        "films"
+      ]
+    },
+    {
+      "id": "fut-x-028",
+      "difficulty": "expert",
+      "prompt": "In Bender's Game, bringing Mom's crystal together with which other crystal would make dark matter useless?",
+      "answer": "Anti-backwards crystal",
+      "aliases": [
+        "Antibackwards crystal",
+        "Anti-backwards",
+        "The anti-backwards crystal"
+      ],
+      "distractors": [
+        "Quantum Gemerald",
+        "Dilithium crystal",
+        "Kyber crystal"
+      ],
+      "fillIn": false,
+      "explanation": "Farnsworth swallows it to keep it out of Mom's hands.",
+      "tags": [
+        "films",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-x-029",
+      "difficulty": "expert",
+      "prompt": "Which gangster's wife has a romance with Bender in the film Into the Wild Green Yonder?",
+      "answer": "Fanny",
+      "aliases": [],
+      "distractors": [
+        "Bella",
+        "Angleyne",
+        "Lulubelle"
+      ],
+      "fillIn": true,
+      "explanation": "Her jealous husband has them both taken out to the Martian desert.",
+      "tags": [
+        "films",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-x-030",
+      "difficulty": "expert",
+      "prompt": "What rare kind of star is under threat in the film Into the Wild Green Yonder?",
+      "answer": "A violet dwarf",
+      "aliases": [
+        "Violet dwarf",
+        "Violet dwarf star",
+        "A violet dwarf star"
+      ],
+      "distractors": [
+        "A green giant",
+        "A blue straggler",
+        "A brown dwarf"
+      ],
+      "fillIn": true,
+      "explanation": "Leo Wong wants to implode it as part of his building project.",
+      "tags": [
+        "films",
+        "maths-science"
+      ]
+    },
+    {
+      "id": "fut-x-031",
+      "difficulty": "expert",
+      "prompt": "In The Beast with a Billion Backs, what substance, harmed only by itself, makes up the giant alien's appendages?",
+      "answer": "Electromatter",
+      "aliases": [
+        "Electro-matter"
+      ],
+      "distractors": [
+        "Dark matter",
+        "Diamondium",
+        "Dolomite"
+      ],
+      "fillIn": true,
+      "explanation": "Bender finds that Fry's letter is written on it.",
+      "tags": [
+        "films",
+        "maths-science"
+      ]
+    },
+    {
+      "id": "fut-x-032",
+      "difficulty": "expert",
+      "prompt": "Which cartoon creator sings the opening song of the film Into the Wild Green Yonder?",
+      "answer": "Seth MacFarlane",
+      "aliases": [
+        "MacFarlane",
+        "Seth McFarlane"
+      ],
+      "distractors": [
+        "Trey Parker",
+        "Mike Judge",
+        "Matt Stone"
+      ],
+      "fillIn": true,
+      "explanation": "Snoop Dogg and Penn Jillette also have guest roles in the film.",
+      "tags": [
+        "behind-the-scenes",
+        "films"
+      ]
+    },
+    {
+      "id": "fut-x-033",
+      "difficulty": "expert",
+      "prompt": "Which huge street-going vessel sank under New York in 2912, according to \"The Mutants Are Revolting\"?",
+      "answer": "Land Titanic",
+      "aliases": [
+        "The Land Titanic"
+      ],
+      "distractors": [
+        "Lusitania",
+        "Hindenburg",
+        "Queen Mary"
+      ],
+      "fillIn": false,
+      "explanation": "It hit a mailbox on Fifth Avenue during its maiden voyage.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-034",
+      "difficulty": "expert",
+      "prompt": "Which powdered gem goes into the head-preserving fluid in \"All the Presidents' Heads\"?",
+      "answer": "Opal",
+      "aliases": [],
+      "distractors": [
+        "Ruby",
+        "Topaz",
+        "Jade"
+      ],
+      "fillIn": true,
+      "explanation": "Swallowing the fluid sends people back in time for a while.",
+      "tags": [
+        "inventions",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the name of the crime-predicting oracle in \"Law and Oracle\"?",
+      "answer": "Pickles",
+      "aliases": [],
+      "distractors": [
+        "Agatha",
+        "Blotto",
+        "Digby"
+      ],
+      "fillIn": true,
+      "explanation": "The nickname comes from looking as if it floats in a jar.",
+      "tags": [
+        "inventions",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the name of the children's show Leela creates in \"Yo Leela Leela\"?",
+      "answer": "Rumbledy-Hump",
+      "aliases": [
+        "Rumbledy Hump"
+      ],
+      "distractors": [
+        "Fraggle Rock",
+        "Teletubbies",
+        "Sesame Street"
+      ],
+      "fillIn": false,
+      "explanation": "Its colorful characters are called the Humplings.",
+      "tags": [
+        "episodes",
+        "gags"
+      ]
+    },
+    {
+      "id": "fut-x-037",
+      "difficulty": "expert",
+      "prompt": "Which genetic disease does Leela have in \"Leela and the Genestalk\"?",
+      "answer": "Squidification",
+      "aliases": [],
+      "distractors": [
+        "Explovid-23",
+        "Boneitis",
+        "Hypermalaria"
+      ],
+      "fillIn": true,
+      "explanation": "It sometimes affects mutants and makes them grow tentacles.",
+      "tags": [
+        "episodes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-x-038",
+      "difficulty": "expert",
+      "prompt": "In \"The Tip of the Zoidberg\", which incurable disease does Farnsworth fear he caught on a yeti hunt?",
+      "answer": "Hypermalaria",
+      "aliases": [
+        "Hyper-malaria",
+        "Hyper malaria"
+      ],
+      "distractors": [
+        "Boneitis",
+        "Explovid-23",
+        "Squidification"
+      ],
+      "fillIn": true,
+      "explanation": "His symptoms really come from a yeti scratch he got on a hunt for Mom: he is turning into a yeti.",
+      "tags": [
+        "episodes",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-x-039",
+      "difficulty": "expert",
+      "prompt": "Which ancestor of the Professor turns out to be a traitor in \"All the Presidents' Heads\"?",
+      "answer": "David Farnsworth",
+      "aliases": [
+        "David"
+      ],
+      "distractors": [
+        "Philo Farnsworth",
+        "Dean Farnsworth",
+        "Ned Farnsworth"
+      ],
+      "fillIn": true,
+      "explanation": "The crew travels back to the American Revolution to stop him.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-040",
+      "difficulty": "expert",
+      "prompt": "Which mathematicians' paradox gives its name to the duplicating machine in \"Benderama\"?",
+      "answer": "Banach-Tarski",
+      "aliases": [
+        "Banach-Tarski paradox",
+        "Banach Tarski"
+      ],
+      "distractors": [
+        "Russell-Zermelo",
+        "Burali-Forti",
+        "Cantor-Bernstein"
+      ],
+      "fillIn": false,
+      "explanation": "The Dupla-Shrinker makes two smaller copies of anything put into it.",
+      "tags": [
+        "maths-science",
+        "inventions"
+      ]
+    },
+    {
+      "id": "fut-x-041",
+      "difficulty": "expert",
+      "prompt": "Which senator runs against President Nixon in \"Decision 3012\"?",
+      "answer": "Chris Travers",
+      "aliases": [
+        "Travers",
+        "Senator Travers",
+        "Chris Z. Travers"
+      ],
+      "distractors": [
+        "Jack Johnson",
+        "John Jackson",
+        "Chaz"
+      ],
+      "fillIn": true,
+      "explanation": "Leela joins his campaign, and he turns out to come from the future.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-042",
+      "difficulty": "expert",
+      "prompt": "Which robot folk singer, Bender's hero, does he meet in \"Forty Percent Leadbelly\"?",
+      "answer": "Silicon Red",
+      "aliases": [],
+      "distractors": [
+        "Tinny Tim",
+        "Hedonismbot",
+        "Fatbot"
+      ],
+      "fillIn": true,
+      "explanation": "Bender tries to make an exact copy of his famous guitar.",
+      "tags": [
+        "robots",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Nibblonian turns out to be behind the mysterious tones in \"Game of Tones\"?",
+      "answer": "Digby",
+      "aliases": [],
+      "distractors": [
+        "Ken",
+        "Fiona",
+        "Newt"
+      ],
+      "fillIn": true,
+      "explanation": "He is searching for a lost vehicle and means no harm.",
+      "tags": [
+        "aliens",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Futurama writer, who holds a mathematics PhD, proved a theorem for \"The Prisoner of Benda\"?",
+      "answer": "Ken Keeler",
+      "aliases": [
+        "Keeler"
+      ],
+      "distractors": [
+        "David X. Cohen",
+        "Eric Horsted",
+        "Patric Verrone"
+      ],
+      "fillIn": true,
+      "explanation": "It concerns undoing swaps of minds between bodies.",
+      "tags": [
+        "behind-the-scenes",
+        "maths-science"
+      ]
+    },
+    {
+      "id": "fut-x-045",
+      "difficulty": "expert",
+      "prompt": "Which flower seller with no sense of smell does Zoidberg court in \"Stench and Stenchibility\"?",
+      "answer": "Marianne",
+      "aliases": [],
+      "distractors": [
+        "Tanya",
+        "Petunia",
+        "Marilyn"
+      ],
+      "fillIn": true,
+      "explanation": "Emilia Clarke provides her voice.",
+      "tags": [
+        "side-characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "fut-x-046",
+      "difficulty": "expert",
+      "prompt": "What precious material is the comet made of in the black-and-white segment of \"Reincarnation\"?",
+      "answer": "Diamondium",
+      "aliases": [
+        "Pure diamondium"
+      ],
+      "distractors": [
+        "Dolomite",
+        "Electromatter",
+        "Unobtainium"
+      ],
+      "fillIn": true,
+      "explanation": "Fry wants a piece of it for an engagement ring.",
+      "tags": [
+        "episodes",
+        "maths-science"
+      ]
+    },
+    {
+      "id": "fut-x-047",
+      "difficulty": "expert",
+      "prompt": "Kif's three surviving children in \"Children of a Lesser Bog\" are Axl, Mandy and who?",
+      "answer": "Newt",
+      "aliases": [],
+      "distractors": [
+        "Todd",
+        "Finn",
+        "Gil"
+      ],
+      "fillIn": true,
+      "explanation": "The smallest of the three, he hatched in a cold, deep part of the bog.",
+      "tags": [
+        "aliens",
+        "side-characters"
+      ]
+    },
+    {
+      "id": "fut-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the name of Mom's voice-controlled home assistant in \"Related to Items You've Viewed\"?",
+      "answer": "Invasa",
+      "aliases": [],
+      "distractors": [
+        "Alexa",
+        "Siri",
+        "Cortana"
+      ],
+      "fillIn": true,
+      "explanation": "Fry and Leela have one in the apartment they share.",
+      "tags": [
+        "inventions",
+        "robots"
+      ]
+    },
+    {
+      "id": "fut-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the name of the forgettable worker who fills in for Fry in the revival episode \"The Temp\"?",
+      "answer": "Frank",
+      "aliases": [],
+      "distractors": [
+        "Chaz",
+        "Seth",
+        "Larry"
+      ],
+      "fillIn": true,
+      "explanation": "The crew had forgotten that he ever worked with them.",
+      "tags": [
+        "side-characters",
+        "planet-express"
+      ]
+    },
+    {
+      "id": "fut-x-050",
+      "difficulty": "expert",
+      "prompt": "Which frontier town attracts miners in the revival episode \"How the West Was 1010001\"?",
+      "answer": "Doge City",
+      "aliases": [],
+      "distractors": [
+        "Tombstone",
+        "Deadwood",
+        "Carson City"
+      ],
+      "fillIn": false,
+      "explanation": "Its name is a pun on a Kansas cowtown and an internet meme.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    }
+  ]
+}

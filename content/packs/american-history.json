@@ -1,0 +1,3991 @@
+{
+  "id": "american-history",
+  "name": "American History",
+  "category": "knowledge",
+  "description": "Colonies, founders, frontiers, inventions, civil rights and the race to the Moon.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ush-e-001",
+      "difficulty": "easy",
+      "prompt": "Which document, adopted on July 4, 1776, announced that the American colonies were breaking away from Britain?",
+      "answer": "Declaration of Independence",
+      "aliases": [
+        "US Declaration of Independence"
+      ],
+      "distractors": [
+        "Articles of Confederation",
+        "Mayflower Compact",
+        "Federalist Papers"
+      ],
+      "fillIn": true,
+      "explanation": "The Continental Congress had voted for the break itself two days earlier, on July 2.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-e-002",
+      "difficulty": "easy",
+      "prompt": "On which ship did the Pilgrims sail to Plymouth in 1620?",
+      "answer": "Mayflower",
+      "aliases": [],
+      "distractors": [
+        "Godspeed",
+        "Arbella",
+        "Susan Constant"
+      ],
+      "fillIn": true,
+      "explanation": "The ship left Plymouth, England, in September and reached Cape Cod in November.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-e-003",
+      "difficulty": "easy",
+      "prompt": "What did protesters dump into Boston Harbor in December 1773?",
+      "answer": "Tea",
+      "aliases": [
+        "Chests of tea",
+        "East India Company tea"
+      ],
+      "distractors": [
+        "Sugar",
+        "Tobacco",
+        "Rum"
+      ],
+      "fillIn": true,
+      "explanation": "They destroyed 342 chests belonging to the East India Company.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-e-004",
+      "difficulty": "easy",
+      "prompt": "Which president issued the Emancipation Proclamation on January 1, 1863?",
+      "answer": "Abraham Lincoln",
+      "aliases": [
+        "Lincoln",
+        "Abe Lincoln"
+      ],
+      "distractors": [
+        "Andrew Johnson",
+        "James Buchanan",
+        "Franklin Pierce"
+      ],
+      "fillIn": true,
+      "explanation": "It declared enslaved people free in the areas that were in rebellion.",
+      "tags": [
+        "politics",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-e-005",
+      "difficulty": "easy",
+      "prompt": "In which city was the Declaration of Independence adopted in 1776?",
+      "answer": "Philadelphia",
+      "aliases": [
+        "Philly"
+      ],
+      "distractors": [
+        "Boston",
+        "New York",
+        "Baltimore"
+      ],
+      "fillIn": true,
+      "explanation": "Delegates met in the Pennsylvania State House, which is now called Independence Hall.",
+      "tags": [
+        "founding",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-006",
+      "difficulty": "easy",
+      "prompt": "Who was arrested in Montgomery, Alabama, in December 1955 for refusing to give up her bus seat?",
+      "answer": "Rosa Parks",
+      "aliases": [
+        "Parks"
+      ],
+      "distractors": [
+        "Coretta Scott King",
+        "Ella Baker",
+        "Fannie Lou Hamer"
+      ],
+      "fillIn": true,
+      "explanation": "Her arrest sparked a boycott of the city's buses that lasted more than a year.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-e-007",
+      "difficulty": "easy",
+      "prompt": "Who gave the \"I Have a Dream\" speech in Washington, D.C., in August 1963?",
+      "answer": "Martin Luther King Jr.",
+      "aliases": [
+        "Martin Luther King",
+        "MLK",
+        "Dr. King",
+        "Dr. Martin Luther King Jr."
+      ],
+      "distractors": [
+        "Malcolm X",
+        "John Lewis",
+        "Ralph Abernathy"
+      ],
+      "fillIn": true,
+      "explanation": "He was addressing a crowd of about 250,000 people at the March on Washington.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-e-008",
+      "difficulty": "easy",
+      "prompt": "Who became the first person to walk on the Moon in July 1969?",
+      "answer": "Neil Armstrong",
+      "aliases": [
+        "Armstrong"
+      ],
+      "distractors": [
+        "Buzz Aldrin",
+        "Michael Collins",
+        "Alan Shepard"
+      ],
+      "fillIn": true,
+      "explanation": "He stepped onto the surface about 19 minutes before his crewmate joined him.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-e-009",
+      "difficulty": "easy",
+      "prompt": "Which naval base in Hawaii did Japan attack on December 7, 1941?",
+      "answer": "Pearl Harbor",
+      "aliases": [],
+      "distractors": [
+        "Midway",
+        "Guam",
+        "Wake Island"
+      ],
+      "fillIn": true,
+      "explanation": "The United States declared war on Japan the next day.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-010",
+      "difficulty": "easy",
+      "prompt": "Which president was assassinated in Dallas, Texas, in November 1963?",
+      "answer": "John F. Kennedy",
+      "aliases": [
+        "JFK",
+        "Kennedy",
+        "John Kennedy"
+      ],
+      "distractors": [
+        "Lyndon B. Johnson",
+        "Dwight D. Eisenhower",
+        "William McKinley"
+      ],
+      "fillIn": true,
+      "explanation": "He was riding in an open-top motorcade through Dealey Plaza.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-e-011",
+      "difficulty": "easy",
+      "prompt": "Which country gave the Statue of Liberty to the United States?",
+      "answer": "France",
+      "aliases": [],
+      "distractors": [
+        "Britain",
+        "Italy",
+        "Spain"
+      ],
+      "fillIn": true,
+      "explanation": "The statue was dedicated in New York Harbor in October 1886.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-e-012",
+      "difficulty": "easy",
+      "prompt": "Which island in New York Harbor was a major federal immigration station from 1892 to 1954?",
+      "answer": "Ellis Island",
+      "aliases": [
+        "Ellis"
+      ],
+      "distractors": [
+        "Governors Island",
+        "Roosevelt Island",
+        "Coney Island"
+      ],
+      "fillIn": true,
+      "explanation": "Around 12 million immigrants were processed there.",
+      "tags": [
+        "labor-and-immigration",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-013",
+      "difficulty": "easy",
+      "prompt": "What was discovered at Sutter's Mill, California, in January 1848?",
+      "answer": "Gold",
+      "aliases": [
+        "Gold flakes"
+      ],
+      "distractors": [
+        "Silver",
+        "Oil",
+        "Copper"
+      ],
+      "fillIn": true,
+      "explanation": "James W. Marshall found it while helping to build a sawmill for John Sutter.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-e-014",
+      "difficulty": "easy",
+      "prompt": "Who shared command of the Corps of Discovery with Meriwether Lewis?",
+      "answer": "William Clark",
+      "aliases": [
+        "Clark"
+      ],
+      "distractors": [
+        "Zebulon Pike",
+        "Daniel Boone",
+        "Kit Carson"
+      ],
+      "fillIn": true,
+      "explanation": "The expedition set out in 1804 and reached the Pacific Ocean in November 1805.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-e-015",
+      "difficulty": "easy",
+      "prompt": "Which Shoshone woman traveled to the Pacific with the Corps of Discovery, helping as an interpreter?",
+      "answer": "Sacagawea",
+      "aliases": [
+        "Sacajawea",
+        "Sakakawea"
+      ],
+      "distractors": [
+        "Pocahontas",
+        "Sarah Winnemucca",
+        "Nancy Ward"
+      ],
+      "fillIn": true,
+      "explanation": "She made the journey with her infant son, Jean Baptiste.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-e-016",
+      "difficulty": "easy",
+      "prompt": "Which constitutional amendment abolished slavery in 1865, except as punishment for a crime?",
+      "answer": "Thirteenth Amendment",
+      "aliases": [
+        "13th Amendment"
+      ],
+      "distractors": [
+        "Tenth Amendment",
+        "Fifteenth Amendment",
+        "Nineteenth Amendment"
+      ],
+      "fillIn": false,
+      "explanation": "It was ratified in December 1865, eight months after the main Confederate army surrendered.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-e-017",
+      "difficulty": "easy",
+      "prompt": "How many colonies joined together to declare independence from Britain in 1776?",
+      "answer": "Thirteen",
+      "aliases": [],
+      "distractors": [
+        "Ten",
+        "Twelve",
+        "Fifteen"
+      ],
+      "fillIn": true,
+      "explanation": "They ran along the Atlantic coast from New Hampshire down to Georgia.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-e-018",
+      "difficulty": "easy",
+      "prompt": "Who escaped slavery in Maryland and then led dozens of others north on the Underground Railroad?",
+      "answer": "Harriet Tubman",
+      "aliases": [
+        "Tubman"
+      ],
+      "distractors": [
+        "Sojourner Truth",
+        "Harriet Jacobs",
+        "Ida B. Wells"
+      ],
+      "fillIn": true,
+      "explanation": "She also served the Union Army as a scout, spy and nurse.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-e-019",
+      "difficulty": "easy",
+      "prompt": "What are the first ten amendments to the U.S. Constitution called?",
+      "answer": "Bill of Rights",
+      "aliases": [
+        "US Bill of Rights"
+      ],
+      "distractors": [
+        "Mayflower Compact",
+        "Articles of Confederation",
+        "Federalist Papers"
+      ],
+      "fillIn": true,
+      "explanation": "James Madison drafted the proposals, and ten were ratified by December 1791.",
+      "tags": [
+        "law",
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-e-020",
+      "difficulty": "easy",
+      "prompt": "Which general commanded the Confederate Army of Northern Virginia from 1862 to 1865?",
+      "answer": "Robert E. Lee",
+      "aliases": [
+        "Lee",
+        "General Lee",
+        "Robert Lee"
+      ],
+      "distractors": [
+        "Stonewall Jackson",
+        "James Longstreet",
+        "Joseph E. Johnston"
+      ],
+      "fillIn": true,
+      "explanation": "He had turned down an offer of a senior Union command in 1861.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-e-021",
+      "difficulty": "easy",
+      "prompt": "Which Union general accepted the main Confederate army's surrender at Appomattox Court House in 1865?",
+      "answer": "Ulysses S. Grant",
+      "aliases": [
+        "Grant",
+        "Ulysses Grant",
+        "General Grant"
+      ],
+      "distractors": [
+        "William T. Sherman",
+        "George McClellan",
+        "George Meade"
+      ],
+      "fillIn": true,
+      "explanation": "He was elected president three years later, in 1868.",
+      "tags": [
+        "wars",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-e-022",
+      "difficulty": "easy",
+      "prompt": "Near which North Carolina town did the Wright brothers make their powered airplane flights in 1903?",
+      "answer": "Kitty Hawk",
+      "aliases": [
+        "Kill Devil Hills"
+      ],
+      "distractors": [
+        "Cape Hatteras",
+        "Wilmington",
+        "Roanoke"
+      ],
+      "fillIn": true,
+      "explanation": "The longest of the four flights that day lasted 59 seconds.",
+      "tags": [
+        "science-and-industry",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-023",
+      "difficulty": "easy",
+      "prompt": "In which year did the Wall Street stock market crash that came before the Great Depression?",
+      "answer": "1929",
+      "aliases": [],
+      "distractors": [
+        "1919",
+        "1933",
+        "1939"
+      ],
+      "fillIn": false,
+      "explanation": "The worst days that October became known as Black Monday and Black Tuesday.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-e-024",
+      "difficulty": "easy",
+      "prompt": "Which president launched the New Deal in 1933?",
+      "answer": "Franklin D. Roosevelt",
+      "aliases": [
+        "FDR",
+        "Franklin Roosevelt",
+        "Franklin Delano Roosevelt",
+        "Roosevelt"
+      ],
+      "distractors": [
+        "Herbert Hoover",
+        "Harry S. Truman",
+        "Calvin Coolidge"
+      ],
+      "fillIn": true,
+      "explanation": "Its programs included the Civilian Conservation Corps and Social Security.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-e-025",
+      "difficulty": "easy",
+      "prompt": "Which Scottish-born inventor received a U.S. patent for the telephone in March 1876?",
+      "answer": "Alexander Graham Bell",
+      "aliases": [
+        "Alexander Bell",
+        "Bell",
+        "Graham Bell"
+      ],
+      "distractors": [
+        "Thomas Edison",
+        "Elisha Gray",
+        "Guglielmo Marconi"
+      ],
+      "fillIn": true,
+      "explanation": "He also spent much of his life teaching deaf students.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-e-026",
+      "difficulty": "easy",
+      "prompt": "Which affordable car did the Ford Motor Company introduce in 1908?",
+      "answer": "Model T",
+      "aliases": [
+        "Ford Model T",
+        "Tin Lizzie"
+      ],
+      "distractors": [
+        "Model A",
+        "Thunderbird",
+        "Edsel"
+      ],
+      "fillIn": false,
+      "explanation": "Moving assembly lines later cut the time needed to build one from about 12 hours to 93 minutes.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-e-027",
+      "difficulty": "easy",
+      "prompt": "Which scandal led President Richard Nixon to resign in 1974?",
+      "answer": "Watergate",
+      "aliases": [
+        "Watergate scandal",
+        "Watergate affair"
+      ],
+      "distractors": [
+        "Teapot Dome",
+        "Iran-Contra",
+        "Whitewater"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the Washington office complex where burglars broke into Democratic offices.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-e-028",
+      "difficulty": "easy",
+      "prompt": "Which 1803 land deal with France roughly doubled the size of the United States?",
+      "answer": "Louisiana Purchase",
+      "aliases": [
+        "Purchase of Louisiana",
+        "Louisiana",
+        "Louisiana Territory"
+      ],
+      "distractors": [
+        "Gadsden Purchase",
+        "Missouri Compromise",
+        "Adams-Onís Treaty"
+      ],
+      "fillIn": true,
+      "explanation": "The price was 15 million dollars for about 828,000 square miles.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-e-029",
+      "difficulty": "easy",
+      "prompt": "What name is given to the nationwide ban on making and selling alcohol from 1920 to 1933?",
+      "answer": "Prohibition",
+      "aliases": [
+        "Prohibition era",
+        "Prohibition in the United States"
+      ],
+      "distractors": [
+        "Reconstruction",
+        "Temperance",
+        "Abstinence"
+      ],
+      "fillIn": true,
+      "explanation": "Illegal bars known as speakeasies sprang up while it was in force.",
+      "tags": [
+        "culture",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-e-030",
+      "difficulty": "easy",
+      "prompt": "Which daughter of the Native leader Powhatan married the English colonist John Rolfe in 1614?",
+      "answer": "Pocahontas",
+      "aliases": [
+        "Matoaka",
+        "Rebecca Rolfe",
+        "Amonute"
+      ],
+      "distractors": [
+        "Sacagawea",
+        "Weetamoo",
+        "Nancy Ward"
+      ],
+      "fillIn": true,
+      "explanation": "She later traveled to England, where she died in 1617.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-e-031",
+      "difficulty": "easy",
+      "prompt": "Which Virginia settlement, founded in 1607, was the first lasting English colony in North America?",
+      "answer": "Jamestown",
+      "aliases": [
+        "James Fort",
+        "James Towne"
+      ],
+      "distractors": [
+        "Williamsburg",
+        "Plymouth",
+        "Roanoke"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after King James I.",
+      "tags": [
+        "colonial-era",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-032",
+      "difficulty": "easy",
+      "prompt": "Which three-day battle was fought in Pennsylvania in July 1863?",
+      "answer": "Gettysburg",
+      "aliases": [
+        "Battle of Gettysburg"
+      ],
+      "distractors": [
+        "Antietam",
+        "Shiloh",
+        "Vicksburg"
+      ],
+      "fillIn": true,
+      "explanation": "It ended the second Confederate invasion of the North.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-033",
+      "difficulty": "easy",
+      "prompt": "In which Washington theater did John Wilkes Booth shoot the president in April 1865?",
+      "answer": "Ford's Theatre",
+      "aliases": [
+        "Fords Theater",
+        "Ford's"
+      ],
+      "distractors": [
+        "National Theatre",
+        "Bijou Theatre",
+        "Apollo Theater"
+      ],
+      "fillIn": true,
+      "explanation": "The play that night was a comedy called Our American Cousin.",
+      "tags": [
+        "places",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-e-034",
+      "difficulty": "easy",
+      "prompt": "Which city's western sectors were supplied by American and British aircraft during a 1948-49 blockade?",
+      "answer": "Berlin",
+      "aliases": [
+        "West Berlin"
+      ],
+      "distractors": [
+        "Vienna",
+        "Budapest",
+        "Warsaw"
+      ],
+      "fillIn": true,
+      "explanation": "The Soviet Union had cut off road, rail and canal access to the western sectors.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-035",
+      "difficulty": "easy",
+      "prompt": "Which future state did the United States buy from Russia in 1867?",
+      "answer": "Alaska",
+      "aliases": [
+        "Russian America"
+      ],
+      "distractors": [
+        "Oregon",
+        "Hawaii",
+        "Montana"
+      ],
+      "fillIn": true,
+      "explanation": "Secretary of State William Seward agreed a price of 7.2 million dollars.",
+      "tags": [
+        "westward-expansion",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-036",
+      "difficulty": "easy",
+      "prompt": "What is the title of the national anthem, whose words Francis Scott Key wrote in 1814?",
+      "answer": "The Star-Spangled Banner",
+      "aliases": [
+        "Star Spangled Banner",
+        "Defence of Fort McHenry"
+      ],
+      "distractors": [
+        "America the Beautiful",
+        "Yankee Doodle",
+        "Hail, Columbia"
+      ],
+      "fillIn": true,
+      "explanation": "Key had watched the British bombardment of Fort McHenry in Baltimore.",
+      "tags": [
+        "culture",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-e-037",
+      "difficulty": "easy",
+      "prompt": "Which Native nation was forced from its southeastern homelands along the Trail of Tears in 1838-39?",
+      "answer": "Cherokee",
+      "aliases": [
+        "Cherokees",
+        "Cherokee Nation",
+        "Tsalagi"
+      ],
+      "distractors": [
+        "Apache",
+        "Mohawk",
+        "Lakota"
+      ],
+      "fillIn": true,
+      "explanation": "Thousands died on the way to Indian Territory, in what is now Oklahoma.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-e-038",
+      "difficulty": "easy",
+      "prompt": "Which Founding Father published Poor Richard's Almanack?",
+      "answer": "Benjamin Franklin",
+      "aliases": [
+        "Ben Franklin",
+        "Franklin"
+      ],
+      "distractors": [
+        "Samuel Adams",
+        "John Hancock",
+        "Patrick Henry"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote it under the name Richard Saunders.",
+      "tags": [
+        "colonial-era",
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-e-039",
+      "difficulty": "easy",
+      "prompt": "Which former mission in San Antonio, Texas, fell to the Mexican army in March 1836?",
+      "answer": "The Alamo",
+      "aliases": [
+        "Alamo Mission",
+        "Battle of the Alamo",
+        "Mission San Antonio de Valero"
+      ],
+      "distractors": [
+        "San Jacinto",
+        "Goliad",
+        "Presidio La Bahía"
+      ],
+      "fillIn": true,
+      "explanation": "Davy Crockett and Jim Bowie were among the defenders who died.",
+      "tags": [
+        "westward-expansion",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-040",
+      "difficulty": "easy",
+      "prompt": "In which decade did Americans dance the Charleston, listen to jazz and nickname the times \"roaring\"?",
+      "answer": "The 1920s",
+      "aliases": [
+        "Twenties",
+        "Roaring Twenties"
+      ],
+      "distractors": [
+        "The 1890s",
+        "The 1900s",
+        "The 1940s"
+      ],
+      "fillIn": false,
+      "explanation": "Women known as flappers became a symbol of the decade.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-e-041",
+      "difficulty": "easy",
+      "prompt": "What right did the Nineteenth Amendment secure for American women in 1920?",
+      "answer": "The right to vote",
+      "aliases": [
+        "Voting",
+        "Vote",
+        "Suffrage",
+        "Voting rights",
+        "Women's suffrage"
+      ],
+      "distractors": [
+        "The right to own property",
+        "The right to equal pay",
+        "The right to serve on juries"
+      ],
+      "fillIn": true,
+      "explanation": "It bars the denial of this right on account of sex.",
+      "tags": [
+        "civil-rights",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-e-042",
+      "difficulty": "easy",
+      "prompt": "Which British band drew a huge American TV audience on The Ed Sullivan Show in February 1964?",
+      "answer": "The Beatles",
+      "aliases": [
+        "Beatles"
+      ],
+      "distractors": [
+        "The Rolling Stones",
+        "The Who",
+        "The Kinks"
+      ],
+      "fillIn": true,
+      "explanation": "About 73 million people watched the broadcast.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the popular name for June 6, 1944, when Allied troops landed in Normandy?",
+      "answer": "D-Day",
+      "aliases": [
+        "DDay",
+        "Normandy landings"
+      ],
+      "distractors": [
+        "Victory Day",
+        "Armistice Day",
+        "Flag Day"
+      ],
+      "fillIn": true,
+      "explanation": "It was the largest seaborne invasion in history.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-e-044",
+      "difficulty": "easy",
+      "prompt": "Who was the main author of the Declaration of Independence?",
+      "answer": "Thomas Jefferson",
+      "aliases": [
+        "Jefferson"
+      ],
+      "distractors": [
+        "James Madison",
+        "Patrick Henry",
+        "George Mason"
+      ],
+      "fillIn": true,
+      "explanation": "He later served as the third president and died on July 4, 1826.",
+      "tags": [
+        "founding",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-e-045",
+      "difficulty": "easy",
+      "prompt": "On which island did the Soviet Union place nuclear missiles in 1962, causing a 13-day crisis?",
+      "answer": "Cuba",
+      "aliases": [],
+      "distractors": [
+        "Puerto Rico",
+        "Jamaica",
+        "Haiti"
+      ],
+      "fillIn": true,
+      "explanation": "The missiles were withdrawn after a deal between Washington and Moscow.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-046",
+      "difficulty": "easy",
+      "prompt": "Which South Dakota monument shows four presidents carved into a granite mountain?",
+      "answer": "Mount Rushmore",
+      "aliases": [
+        "Rushmore",
+        "Mount Rushmore National Memorial",
+        "Mt. Rushmore"
+      ],
+      "distractors": [
+        "Stone Mountain",
+        "Pikes Peak",
+        "Devils Tower"
+      ],
+      "fillIn": true,
+      "explanation": "Gutzon Borglum led the project from 1927 until his death in 1941.",
+      "tags": [
+        "culture",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-e-047",
+      "difficulty": "easy",
+      "prompt": "Which character became a symbol of American women working in factories during World War II?",
+      "answer": "Rosie the Riveter",
+      "aliases": [
+        "Rosie"
+      ],
+      "distractors": [
+        "Betty Crocker",
+        "Aunt Sam",
+        "Lady Liberty"
+      ],
+      "fillIn": true,
+      "explanation": "Her name was popularized by a song released in the early 1940s.",
+      "tags": [
+        "wars",
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-e-048",
+      "difficulty": "easy",
+      "prompt": "In which year did the American Civil War begin?",
+      "answer": "1861",
+      "aliases": [],
+      "distractors": [
+        "1848",
+        "1855",
+        "1870"
+      ],
+      "fillIn": false,
+      "explanation": "Seven southern states had already announced they were leaving the Union by the time fighting started.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-e-049",
+      "difficulty": "easy",
+      "prompt": "Which constitutional amendment protects freedom of speech, religion and the press?",
+      "answer": "First Amendment",
+      "aliases": [
+        "1st Amendment"
+      ],
+      "distractors": [
+        "Second Amendment",
+        "Fourth Amendment",
+        "Tenth Amendment"
+      ],
+      "fillIn": false,
+      "explanation": "It also protects the rights to assemble peaceably and to petition the government.",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "ush-e-050",
+      "difficulty": "easy",
+      "prompt": "Who joined the Brooklyn Dodgers in 1947 and broke major league baseball's color line?",
+      "answer": "Jackie Robinson",
+      "aliases": [
+        "Robinson"
+      ],
+      "distractors": [
+        "Satchel Paige",
+        "Willie Mays",
+        "Hank Aaron"
+      ],
+      "fillIn": true,
+      "explanation": "He was named Rookie of the Year at the end of that season.",
+      "tags": [
+        "culture",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-001",
+      "difficulty": "medium",
+      "prompt": "Which pamphlet by Thomas Paine, published in January 1776, argued for independence from Britain?",
+      "answer": "Common Sense",
+      "aliases": [],
+      "distractors": [
+        "Rights of Man",
+        "The Age of Reason",
+        "Agrarian Justice"
+      ],
+      "fillIn": true,
+      "explanation": "Paine had arrived from England just over a year earlier, and the first edition was anonymous.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-m-002",
+      "difficulty": "medium",
+      "prompt": "At which Virginia estate, which he designed himself, did the third president live?",
+      "answer": "Monticello",
+      "aliases": [],
+      "distractors": [
+        "Mount Vernon",
+        "Montpelier",
+        "Ash Lawn"
+      ],
+      "fillIn": true,
+      "explanation": "It is near Charlottesville, and enslaved people worked its plantation.",
+      "tags": [
+        "places",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-003",
+      "difficulty": "medium",
+      "prompt": "Which American victory in New York in October 1777 helped bring France into the war against Britain?",
+      "answer": "Saratoga",
+      "aliases": [
+        "Battle of Saratoga",
+        "Battles of Saratoga"
+      ],
+      "distractors": [
+        "Trenton",
+        "Bunker Hill",
+        "Brandywine"
+      ],
+      "fillIn": true,
+      "explanation": "British general John Burgoyne surrendered his army there.",
+      "tags": [
+        "wars",
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-m-004",
+      "difficulty": "medium",
+      "prompt": "At which Virginia town did Lord Cornwallis's army surrender in October 1781?",
+      "answer": "Yorktown",
+      "aliases": [
+        "Siege of Yorktown",
+        "Battle of Yorktown"
+      ],
+      "distractors": [
+        "Richmond",
+        "Williamsburg",
+        "Norfolk"
+      ],
+      "fillIn": true,
+      "explanation": "A French fleet had cut off escape by sea through Chesapeake Bay.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-005",
+      "difficulty": "medium",
+      "prompt": "Who was the first secretary of the treasury, serving from 1789 to 1795?",
+      "answer": "Alexander Hamilton",
+      "aliases": [
+        "Hamilton"
+      ],
+      "distractors": [
+        "Albert Gallatin",
+        "Robert Morris",
+        "Henry Knox"
+      ],
+      "fillIn": true,
+      "explanation": "He was born on the Caribbean island of Nevis.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-m-006",
+      "difficulty": "medium",
+      "prompt": "Which sitting vice president killed a political rival in an 1804 duel at Weehawken, New Jersey?",
+      "answer": "Aaron Burr",
+      "aliases": [
+        "Burr"
+      ],
+      "distractors": [
+        "George Clinton",
+        "Elbridge Gerry",
+        "John C. Calhoun"
+      ],
+      "fillIn": false,
+      "explanation": "He was tried for treason in 1807 over a separate affair and acquitted.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-007",
+      "difficulty": "medium",
+      "prompt": "In which New York village was a landmark women's rights convention held in July 1848?",
+      "answer": "Seneca Falls",
+      "aliases": [],
+      "distractors": [
+        "Cooperstown",
+        "Saratoga Springs",
+        "Sleepy Hollow"
+      ],
+      "fillIn": true,
+      "explanation": "Elizabeth Cady Stanton read out its Declaration of Sentiments.",
+      "tags": [
+        "civil-rights",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-008",
+      "difficulty": "medium",
+      "prompt": "Which antislavery novel by Harriet Beecher Stowe was published as a book in 1852?",
+      "answer": "Uncle Tom's Cabin",
+      "aliases": [
+        "Uncle Toms Cabin",
+        "Life Among the Lowly"
+      ],
+      "distractors": [
+        "Little Women",
+        "The Scarlet Letter",
+        "Clotel"
+      ],
+      "fillIn": true,
+      "explanation": "It had first appeared in installments in the newspaper The National Era.",
+      "tags": [
+        "culture",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-009",
+      "difficulty": "medium",
+      "prompt": "Which fort in Charleston Harbor was bombarded in April 1861, opening the Civil War?",
+      "answer": "Fort Sumter",
+      "aliases": [
+        "Sumter"
+      ],
+      "distractors": [
+        "Fort Wagner",
+        "Fort Pulaski",
+        "Fort Fisher"
+      ],
+      "fillIn": true,
+      "explanation": "Major Robert Anderson surrendered it after a bombardment that began on April 12, 1861.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-010",
+      "difficulty": "medium",
+      "prompt": "Which enslaved man lost his lawsuit for freedom in an 1857 Supreme Court ruling?",
+      "answer": "Dred Scott",
+      "aliases": [
+        "Scott"
+      ],
+      "distractors": [
+        "Solomon Northup",
+        "Nat Turner",
+        "Anthony Burns"
+      ],
+      "fillIn": true,
+      "explanation": "The court held that Black people could not be U.S. citizens.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-011",
+      "difficulty": "medium",
+      "prompt": "Which 1896 Supreme Court case upheld \"separate but equal\" segregation?",
+      "answer": "Plessy v. Ferguson",
+      "aliases": [
+        "Plessy vs Ferguson",
+        "Plessy"
+      ],
+      "distractors": [
+        "Brown v. Board of Education",
+        "Korematsu v. United States",
+        "Marbury v. Madison"
+      ],
+      "fillIn": true,
+      "explanation": "It arose from a protest against segregated railroad cars in Louisiana.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-012",
+      "difficulty": "medium",
+      "prompt": "Which 1954 Supreme Court case ruled that segregated public schools were unconstitutional?",
+      "answer": "Brown v. Board of Education",
+      "aliases": [
+        "Brown v. Board",
+        "Brown vs Board of Education",
+        "Brown v. Board of Education of Topeka"
+      ],
+      "distractors": [
+        "Plessy v. Ferguson",
+        "Gideon v. Wainwright",
+        "Miranda v. Arizona"
+      ],
+      "fillIn": true,
+      "explanation": "The decision was unanimous, and the case took its name from a family in Topeka, Kansas.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-013",
+      "difficulty": "medium",
+      "prompt": "In which present-day state did the first transcontinental railroad's two lines meet in May 1869?",
+      "answer": "Utah",
+      "aliases": [],
+      "distractors": [
+        "Nevada",
+        "Colorado",
+        "Wyoming"
+      ],
+      "fillIn": true,
+      "explanation": "A ceremonial golden spike was driven at Promontory Summit.",
+      "tags": [
+        "westward-expansion",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-014",
+      "difficulty": "medium",
+      "prompt": "In which June 1876 battle were George Custer and his immediate command wiped out?",
+      "answer": "Little Bighorn",
+      "aliases": [
+        "Battle of the Little Bighorn",
+        "Greasy Grass",
+        "Battle of the Greasy Grass",
+        "Custer's Last Stand"
+      ],
+      "distractors": [
+        "Beecher Island",
+        "Fallen Timbers",
+        "Sand Creek"
+      ],
+      "fillIn": true,
+      "explanation": "Lakota, Northern Cheyenne and Arapaho warriors defeated the 7th Cavalry.",
+      "tags": [
+        "westward-expansion",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-m-015",
+      "difficulty": "medium",
+      "prompt": "Who led the Tuskegee Institute in Alabama from 1881 until his death in 1915?",
+      "answer": "Booker T. Washington",
+      "aliases": [
+        "Booker Washington",
+        "Booker Taliaferro Washington"
+      ],
+      "distractors": [
+        "W. E. B. Du Bois",
+        "George Washington Carver",
+        "Frederick Douglass"
+      ],
+      "fillIn": true,
+      "explanation": "Born into slavery, he told his life story in Up from Slavery.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-016",
+      "difficulty": "medium",
+      "prompt": "Which Scottish-born industrialist sold his steel company in 1901 and paid for thousands of libraries?",
+      "answer": "Andrew Carnegie",
+      "aliases": [
+        "Carnegie"
+      ],
+      "distractors": [
+        "J. P. Morgan",
+        "Jay Gould",
+        "Cornelius Vanderbilt"
+      ],
+      "fillIn": true,
+      "explanation": "He came to Pennsylvania as a boy and began work in a cotton mill.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-m-017",
+      "difficulty": "medium",
+      "prompt": "Which oil tycoon co-founded Standard Oil in 1870?",
+      "answer": "John D. Rockefeller",
+      "aliases": [
+        "Rockefeller",
+        "John Rockefeller"
+      ],
+      "distractors": [
+        "Andrew Mellon",
+        "J. Paul Getty",
+        "Jay Gould"
+      ],
+      "fillIn": true,
+      "explanation": "The Supreme Court ordered the company broken up in 1911.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-m-018",
+      "difficulty": "medium",
+      "prompt": "Who wrote The Jungle, the 1906 novel about Chicago's meatpacking industry?",
+      "answer": "Upton Sinclair",
+      "aliases": [
+        "Sinclair"
+      ],
+      "distractors": [
+        "Theodore Dreiser",
+        "Jack London",
+        "Stephen Crane"
+      ],
+      "fillIn": true,
+      "explanation": "Public reaction to it helped bring about the Pure Food and Drug Act that year.",
+      "tags": [
+        "culture",
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-m-019",
+      "difficulty": "medium",
+      "prompt": "Which New York garment factory burned in 1911, killing 146 workers?",
+      "answer": "Triangle Shirtwaist Factory",
+      "aliases": [
+        "Triangle Shirtwaist",
+        "Triangle",
+        "Triangle Waist Company"
+      ],
+      "distractors": [
+        "Lowell Mills",
+        "Boott Mills",
+        "Singer Company"
+      ],
+      "fillIn": true,
+      "explanation": "Many could not escape because exit doors were locked.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Harlem Renaissance author wrote the 1937 novel Their Eyes Were Watching God?",
+      "answer": "Zora Neale Hurston",
+      "aliases": [
+        "Zora Hurston",
+        "Hurston"
+      ],
+      "distractors": [
+        "Nella Larsen",
+        "Gwendolyn Brooks",
+        "Dorothy West"
+      ],
+      "fillIn": true,
+      "explanation": "She was also an anthropologist who collected folklore in the South.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-m-021",
+      "difficulty": "medium",
+      "prompt": "Who flew the Spirit of St. Louis solo and nonstop from New York to Paris in May 1927?",
+      "answer": "Charles Lindbergh",
+      "aliases": [
+        "Lindbergh",
+        "Charles A. Lindbergh",
+        "Lucky Lindy"
+      ],
+      "distractors": [
+        "Howard Hughes",
+        "Wiley Post",
+        "Richard Byrd"
+      ],
+      "fillIn": true,
+      "explanation": "The flight took about 33 and a half hours.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-m-022",
+      "difficulty": "medium",
+      "prompt": "What name was given to the drought-hit Great Plains region ravaged by storms of dirt in the 1930s?",
+      "answer": "Dust Bowl",
+      "aliases": [
+        "The Dirty Thirties"
+      ],
+      "distractors": [
+        "Rust Belt",
+        "Badlands",
+        "Corn Belt"
+      ],
+      "fillIn": true,
+      "explanation": "Drought and farming that had stripped away the native grasses left the soil exposed.",
+      "tags": [
+        "labor-and-immigration",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-023",
+      "difficulty": "medium",
+      "prompt": "What was the code name of the U.S. program that built the first atomic bombs?",
+      "answer": "Manhattan Project",
+      "aliases": [
+        "Manhattan Engineer District",
+        "Manhattan District"
+      ],
+      "distractors": [
+        "Operation Paperclip",
+        "Project Mercury",
+        "Operation Overlord"
+      ],
+      "fillIn": true,
+      "explanation": "Its first test explosion took place in New Mexico in July 1945.",
+      "tags": [
+        "science-and-industry",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Native American language was used by Marine code talkers in the Pacific during World War II?",
+      "answer": "Navajo",
+      "aliases": [
+        "Diné",
+        "Dine bizaad",
+        "Navaho"
+      ],
+      "distractors": [
+        "Cherokee",
+        "Seminole",
+        "Shoshone"
+      ],
+      "fillIn": true,
+      "explanation": "The code was developed from 1942 and was never broken by the Japanese.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-m-025",
+      "difficulty": "medium",
+      "prompt": "Which ethnic group was sent to inland camps after Executive Order 9066 was signed in 1942?",
+      "answer": "Japanese Americans",
+      "aliases": [
+        "Japanese",
+        "Japanese American",
+        "People of Japanese descent"
+      ],
+      "distractors": [
+        "Chinese Americans",
+        "Korean Americans",
+        "Filipino Americans"
+      ],
+      "fillIn": true,
+      "explanation": "Congress passed a formal apology and compensation for survivors in 1988.",
+      "tags": [
+        "civil-rights",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the common name for the U.S. aid program that helped rebuild Western Europe from 1948?",
+      "answer": "Marshall Plan",
+      "aliases": [
+        "European Recovery Program",
+        "European Recovery Plan",
+        "ERP"
+      ],
+      "distractors": [
+        "Lend-Lease",
+        "Point Four Program",
+        "Great Society"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after the secretary of state who proposed it in a speech at Harvard in 1947.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-027",
+      "difficulty": "medium",
+      "prompt": "Which line of latitude was chosen in 1945 to divide Korea into two occupation zones?",
+      "answer": "38th parallel north",
+      "aliases": [
+        "38th parallel",
+        "38th"
+      ],
+      "distractors": [
+        "17th parallel north",
+        "36th parallel north",
+        "49th parallel north"
+      ],
+      "fillIn": false,
+      "explanation": "Two American officers proposed it, and the Soviet Union accepted.",
+      "tags": [
+        "wars",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-028",
+      "difficulty": "medium",
+      "prompt": "Which general did President Harry Truman remove from command in April 1951?",
+      "answer": "Douglas MacArthur",
+      "aliases": [
+        "MacArthur",
+        "General MacArthur"
+      ],
+      "distractors": [
+        "George Patton",
+        "Omar Bradley",
+        "Matthew Ridgway"
+      ],
+      "fillIn": true,
+      "explanation": "He had publicly disagreed with the administration's policy on the Korean War.",
+      "tags": [
+        "wars",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-029",
+      "difficulty": "medium",
+      "prompt": "Which Wisconsin senator became known in the early 1950s for claiming Communists had infiltrated the government?",
+      "answer": "Joseph McCarthy",
+      "aliases": [
+        "McCarthy",
+        "Joe McCarthy"
+      ],
+      "distractors": [
+        "Robert La Follette",
+        "William Proxmire",
+        "Richard Nixon"
+      ],
+      "fillIn": true,
+      "explanation": "The Senate voted to condemn his conduct in December 1954.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-030",
+      "difficulty": "medium",
+      "prompt": "Which satellite launched by the Soviet Union in October 1957 alarmed Americans and spurred the space race?",
+      "answer": "Sputnik",
+      "aliases": [
+        "Sputnik 1"
+      ],
+      "distractors": [
+        "Vostok",
+        "Explorer",
+        "Soyuz"
+      ],
+      "fillIn": true,
+      "explanation": "Within a year, Congress had passed the act that created NASA.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-m-031",
+      "difficulty": "medium",
+      "prompt": "Which physicist became the first American woman in space in 1983?",
+      "answer": "Sally Ride",
+      "aliases": [
+        "Ride"
+      ],
+      "distractors": [
+        "Judith Resnik",
+        "Mae Jemison",
+        "Kathryn Sullivan"
+      ],
+      "fillIn": true,
+      "explanation": "She flew aboard the space shuttle Challenger.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-m-032",
+      "difficulty": "medium",
+      "prompt": "Which astronaut became the first American to orbit the Earth in February 1962?",
+      "answer": "John Glenn",
+      "aliases": [
+        "Glenn"
+      ],
+      "distractors": [
+        "Alan Shepard",
+        "Gus Grissom",
+        "Scott Carpenter"
+      ],
+      "fillIn": true,
+      "explanation": "He circled the planet three times in a capsule named Friendship 7.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-m-033",
+      "difficulty": "medium",
+      "prompt": "In which Arkansas city did nine Black students enter Central High School under federal guard in 1957?",
+      "answer": "Little Rock",
+      "aliases": [],
+      "distractors": [
+        "Fayetteville",
+        "Birmingham",
+        "Selma"
+      ],
+      "fillIn": true,
+      "explanation": "President Eisenhower sent in troops of the 101st Airborne Division.",
+      "tags": [
+        "civil-rights",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-034",
+      "difficulty": "medium",
+      "prompt": "Who became the first Black justice of the U.S. Supreme Court in 1967?",
+      "answer": "Thurgood Marshall",
+      "aliases": [
+        "Marshall"
+      ],
+      "distractors": [
+        "Clarence Thomas",
+        "William Hastie",
+        "Edward Brooke"
+      ],
+      "fillIn": true,
+      "explanation": "As a lawyer he had argued the 1954 school segregation case before the same court.",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "ush-m-035",
+      "difficulty": "medium",
+      "prompt": "Which Arizona-born labor leader co-founded, with Dolores Huerta, the union that became the United Farm Workers?",
+      "answer": "Cesar Chavez",
+      "aliases": [
+        "Chavez",
+        "Cesar Estrada Chavez"
+      ],
+      "distractors": [
+        "Reies Tijerina",
+        "Corky Gonzales",
+        "A. Philip Randolph"
+      ],
+      "fillIn": true,
+      "explanation": "He became nationally known during a long strike and boycott over California grapes.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-m-036",
+      "difficulty": "medium",
+      "prompt": "Who became president in August 1974 without having been elected president or vice president?",
+      "answer": "Gerald Ford",
+      "aliases": [
+        "Ford",
+        "Gerald R. Ford"
+      ],
+      "distractors": [
+        "Nelson Rockefeller",
+        "Spiro Agnew",
+        "Jimmy Carter"
+      ],
+      "fillIn": true,
+      "explanation": "He had been appointed vice president in 1973 after Spiro Agnew resigned.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-037",
+      "difficulty": "medium",
+      "prompt": "For how many days were 52 Americans held hostage in Iran from November 1979?",
+      "answer": "444",
+      "aliases": [],
+      "distractors": [
+        "100",
+        "365",
+        "638"
+      ],
+      "fillIn": false,
+      "explanation": "They were released on January 20, 1981, the day Ronald Reagan became president.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-m-038",
+      "difficulty": "medium",
+      "prompt": "Which canal, completed in 1825, linked the Hudson River to the Great Lakes?",
+      "answer": "Erie Canal",
+      "aliases": [
+        "Erie"
+      ],
+      "distractors": [
+        "Panama Canal",
+        "Illinois and Michigan Canal",
+        "Delaware and Hudson Canal"
+      ],
+      "fillIn": true,
+      "explanation": "Governor DeWitt Clinton championed the project, which critics called his \"ditch\".",
+      "tags": [
+        "science-and-industry",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-039",
+      "difficulty": "medium",
+      "prompt": "Which New England town, then a village and port, gave its name to the witch trials of 1692-93?",
+      "answer": "Salem",
+      "aliases": [
+        "Salem, Massachusetts",
+        "Salem Village",
+        "Salem Town"
+      ],
+      "distractors": [
+        "Concord",
+        "Lexington",
+        "Deerfield"
+      ],
+      "fillIn": true,
+      "explanation": "Nineteen people were hanged, and Giles Corey was pressed to death.",
+      "tags": [
+        "colonial-era",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-040",
+      "difficulty": "medium",
+      "prompt": "To which religious group did Pennsylvania's founder William Penn belong?",
+      "answer": "Quakers",
+      "aliases": [
+        "Quaker",
+        "Society of Friends",
+        "Religious Society of Friends",
+        "Friends"
+      ],
+      "distractors": [
+        "Puritans",
+        "Baptists",
+        "Mennonites"
+      ],
+      "fillIn": true,
+      "explanation": "He received his charter from King Charles II in 1681, partly to settle a debt.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-m-041",
+      "difficulty": "medium",
+      "prompt": "How many acres of public land could a settler claim under the Homestead Act of 1862?",
+      "answer": "160",
+      "aliases": [
+        "160 acres"
+      ],
+      "distractors": [
+        "40",
+        "80",
+        "640"
+      ],
+      "fillIn": false,
+      "explanation": "Settlers had to live on the land and farm it for five years to earn full ownership.",
+      "tags": [
+        "westward-expansion",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-m-042",
+      "difficulty": "medium",
+      "prompt": "Which First Lady fled the White House before the British burned it in August 1814?",
+      "answer": "Dolley Madison",
+      "aliases": [
+        "Dolly Madison",
+        "Dolley Payne Madison"
+      ],
+      "distractors": [
+        "Abigail Adams",
+        "Martha Washington",
+        "Elizabeth Monroe"
+      ],
+      "fillIn": true,
+      "explanation": "She had a full-length portrait of George Washington taken away for safekeeping.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-m-043",
+      "difficulty": "medium",
+      "prompt": "A potato famine in the 1840s drove huge numbers of immigrants to America from which country?",
+      "answer": "Ireland",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "Poland",
+        "Greece"
+      ],
+      "fillIn": true,
+      "explanation": "More than a million people left that country during and just after the famine years.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-m-044",
+      "difficulty": "medium",
+      "prompt": "In which year did Alaska and Hawaii both become states?",
+      "answer": "1959",
+      "aliases": [],
+      "distractors": [
+        "1945",
+        "1952",
+        "1967"
+      ],
+      "fillIn": false,
+      "explanation": "Alaska was admitted in January and Hawaii in August.",
+      "tags": [
+        "politics",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-m-045",
+      "difficulty": "medium",
+      "prompt": "Which amendment ended national Prohibition when it was ratified in December 1933?",
+      "answer": "Twenty-first Amendment",
+      "aliases": [
+        "21st Amendment"
+      ],
+      "distractors": [
+        "Eighteenth Amendment",
+        "Twentieth Amendment",
+        "Twenty-second Amendment"
+      ],
+      "fillIn": false,
+      "explanation": "It was ratified by special state conventions rather than by state legislatures.",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "ush-m-046",
+      "difficulty": "medium",
+      "prompt": "Which 1965 law struck at the literacy tests that had kept many Black Americans from the polls?",
+      "answer": "Voting Rights Act",
+      "aliases": [
+        "Voting Rights Act of 1965"
+      ],
+      "distractors": [
+        "Civil Rights Act",
+        "Fair Housing Act",
+        "Equal Pay Act"
+      ],
+      "fillIn": false,
+      "explanation": "President Lyndon B. Johnson signed it five months after the Selma marches.",
+      "tags": [
+        "civil-rights",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-m-047",
+      "difficulty": "medium",
+      "prompt": "Whose 1963 book The Feminine Mystique challenged the idea that homemaking should fulfill all women?",
+      "answer": "Betty Friedan",
+      "aliases": [
+        "Friedan"
+      ],
+      "distractors": [
+        "Gloria Steinem",
+        "Kate Millett",
+        "Bella Abzug"
+      ],
+      "fillIn": false,
+      "explanation": "She became the first president of the National Organization for Women in 1966.",
+      "tags": [
+        "culture",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-m-048",
+      "difficulty": "medium",
+      "prompt": "Which actor and director led the 1938 radio broadcast of The War of the Worlds?",
+      "answer": "Orson Welles",
+      "aliases": [
+        "George Orson Welles"
+      ],
+      "distractors": [
+        "Vincent Price",
+        "Boris Karloff",
+        "Alfred Hitchcock"
+      ],
+      "fillIn": true,
+      "explanation": "It aired the night before Halloween as part of The Mercury Theatre on the Air.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-m-049",
+      "difficulty": "medium",
+      "prompt": "Which marine biologist's 1962 book Silent Spring warned about the harm done by pesticides?",
+      "answer": "Rachel Carson",
+      "aliases": [
+        "Carson"
+      ],
+      "distractors": [
+        "Jane Goodall",
+        "Barbara McClintock",
+        "Marjory Stoneman Douglas"
+      ],
+      "fillIn": true,
+      "explanation": "The insecticide DDT was a major focus of the book.",
+      "tags": [
+        "science-and-industry",
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-m-050",
+      "difficulty": "medium",
+      "prompt": "What name is given to the 20th-century movement of about six million Black Americans out of the rural South?",
+      "answer": "Great Migration",
+      "aliases": [
+        "The Great Northward Migration",
+        "Black Migration"
+      ],
+      "distractors": [
+        "Great Awakening",
+        "Middle Passage",
+        "Trail of Tears"
+      ],
+      "fillIn": true,
+      "explanation": "Chicago, Detroit and New York were among the cities where many families settled.",
+      "tags": [
+        "civil-rights",
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-h-001",
+      "difficulty": "hard",
+      "prompt": "What word was found carved at the abandoned Roanoke colony in 1590?",
+      "answer": "Croatoan",
+      "aliases": [
+        "Croatan"
+      ],
+      "distractors": [
+        "Hatteras",
+        "Secotan",
+        "Wingina"
+      ],
+      "fillIn": true,
+      "explanation": "It was also the name of a nearby island, now part of the Outer Banks.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-h-002",
+      "difficulty": "hard",
+      "prompt": "Which minister, banished from Massachusetts, founded Providence in 1636?",
+      "answer": "Roger Williams",
+      "aliases": [
+        "Williams"
+      ],
+      "distractors": [
+        "Thomas Hooker",
+        "John Cotton",
+        "Cotton Mather"
+      ],
+      "fillIn": true,
+      "explanation": "He argued for religious liberty and for buying land fairly from Native people.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-h-003",
+      "difficulty": "hard",
+      "prompt": "Which spiritual adviser was put on trial and banished from Massachusetts Bay in the 1630s?",
+      "answer": "Anne Hutchinson",
+      "aliases": [
+        "Hutchinson",
+        "Anne Marbury Hutchinson"
+      ],
+      "distractors": [
+        "Mary Dyer",
+        "Anne Bradstreet",
+        "Margaret Winthrop"
+      ],
+      "fillIn": true,
+      "explanation": "She had held meetings in her Boston home to discuss sermons.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-h-004",
+      "difficulty": "hard",
+      "prompt": "Which director-general surrendered New Netherland to an English fleet in 1664?",
+      "answer": "Peter Stuyvesant",
+      "aliases": [
+        "Petrus Stuyvesant",
+        "Stuyvesant"
+      ],
+      "distractors": [
+        "Peter Minuit",
+        "Willem Kieft",
+        "Wouter van Twiller"
+      ],
+      "fillIn": true,
+      "explanation": "He had lost his right leg years earlier and used a wooden one.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-h-005",
+      "difficulty": "hard",
+      "prompt": "Which British general and social reformer led the first settlers to Georgia in 1733?",
+      "answer": "James Oglethorpe",
+      "aliases": [
+        "Oglethorpe",
+        "James Edward Oglethorpe"
+      ],
+      "distractors": [
+        "George Calvert",
+        "William Berkeley",
+        "Edward Braddock"
+      ],
+      "fillIn": true,
+      "explanation": "The colony's trustees at first banned slavery there.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-h-006",
+      "difficulty": "hard",
+      "prompt": "Which Virginia planter led a 1676 rebellion that burned Jamestown?",
+      "answer": "Nathaniel Bacon",
+      "aliases": [
+        "Bacon"
+      ],
+      "distractors": [
+        "William Claiborne",
+        "John Smith",
+        "Robert Beverley"
+      ],
+      "fillIn": true,
+      "explanation": "The uprising collapsed after he died of disease that October.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-h-007",
+      "difficulty": "hard",
+      "prompt": "Which New York printer was acquitted of seditious libel in a famous 1735 trial?",
+      "answer": "John Peter Zenger",
+      "aliases": [
+        "Zenger",
+        "Peter Zenger"
+      ],
+      "distractors": [
+        "William Bradford",
+        "Isaiah Thomas",
+        "James Franklin"
+      ],
+      "fillIn": true,
+      "explanation": "His newspaper had attacked the colony's royal governor, William Cosby.",
+      "tags": [
+        "colonial-era",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-h-008",
+      "difficulty": "hard",
+      "prompt": "Which sailor of African and Native American descent was killed in the 1770 Boston Massacre?",
+      "answer": "Crispus Attucks",
+      "aliases": [
+        "Attucks"
+      ],
+      "distractors": [
+        "Peter Salem",
+        "Salem Poor",
+        "James Armistead Lafayette"
+      ],
+      "fillIn": true,
+      "explanation": "Four other men also died from the shots fired by British soldiers.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-h-009",
+      "difficulty": "hard",
+      "prompt": "Which Prussian-born officer drilled George Washington's army at Valley Forge in 1778?",
+      "answer": "Baron von Steuben",
+      "aliases": [
+        "Von Steuben",
+        "Steuben",
+        "Friedrich Wilhelm von Steuben",
+        "Baron Steuben"
+      ],
+      "distractors": [
+        "Johann de Kalb",
+        "Casimir Pulaski",
+        "Tadeusz Kosciuszko"
+      ],
+      "fillIn": true,
+      "explanation": "His drill manual became known as the \"Blue Book\".",
+      "tags": [
+        "founding",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-h-010",
+      "difficulty": "hard",
+      "prompt": "Under what shared pen name were The Federalist Papers published?",
+      "answer": "Publius",
+      "aliases": [],
+      "distractors": [
+        "Brutus",
+        "Cato",
+        "Junius"
+      ],
+      "fillIn": true,
+      "explanation": "The authors were Alexander Hamilton, James Madison and John Jay.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-h-011",
+      "difficulty": "hard",
+      "prompt": "In which 1803 case did the Supreme Court first strike down part of an act of Congress?",
+      "answer": "Marbury v. Madison",
+      "aliases": [
+        "Marbury vs Madison",
+        "Marbury"
+      ],
+      "distractors": [
+        "Fletcher v. Peck",
+        "Gibbons v. Ogden",
+        "Dartmouth College v. Woodward"
+      ],
+      "fillIn": true,
+      "explanation": "Chief Justice John Marshall wrote the opinion.",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "ush-h-012",
+      "difficulty": "hard",
+      "prompt": "Which Shawnee leader built a confederacy of Native nations and died at the Battle of the Thames in 1813?",
+      "answer": "Tecumseh",
+      "aliases": [],
+      "distractors": [
+        "Black Hawk",
+        "Pontiac",
+        "Little Turtle"
+      ],
+      "fillIn": true,
+      "explanation": "His brother Tenskwatawa was a religious leader known as the Prophet.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-h-013",
+      "difficulty": "hard",
+      "prompt": "Who led the August 1831 uprising of enslaved people in Southampton County, Virginia?",
+      "answer": "Nat Turner",
+      "aliases": [
+        "Turner",
+        "Nathaniel Turner"
+      ],
+      "distractors": [
+        "Gabriel Prosser",
+        "Charles Deslondes",
+        "Toussaint Louverture"
+      ],
+      "fillIn": true,
+      "explanation": "He avoided capture for more than two months before being tried and hanged.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-h-014",
+      "difficulty": "hard",
+      "prompt": "Aboard which Spanish schooner did captive Africans seize control off Cuba in 1839?",
+      "answer": "Amistad",
+      "aliases": [
+        "La Amistad"
+      ],
+      "distractors": [
+        "Creole",
+        "Clotilda",
+        "Wanderer"
+      ],
+      "fillIn": true,
+      "explanation": "In 1841 the Supreme Court ruled that they had been illegally enslaved and were free.",
+      "tags": [
+        "civil-rights",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-h-015",
+      "difficulty": "hard",
+      "prompt": "Which treaty ended the Mexican-American War in 1848?",
+      "answer": "Treaty of Guadalupe Hidalgo",
+      "aliases": [
+        "Guadalupe Hidalgo"
+      ],
+      "distractors": [
+        "Treaty of Velasco",
+        "Treaty of Ghent",
+        "Treaty of Cahuenga"
+      ],
+      "fillIn": true,
+      "explanation": "Mexico gave up claims to Texas and ceded land including California.",
+      "tags": [
+        "wars",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-h-016",
+      "difficulty": "hard",
+      "prompt": "Which deal with Mexico, agreed in 1853, added land in southern Arizona and New Mexico?",
+      "answer": "Gadsden Purchase",
+      "aliases": [
+        "Gadsden Treaty",
+        "Gadsden",
+        "Treaty of Mesilla"
+      ],
+      "distractors": [
+        "Florida Purchase",
+        "Ostend Manifesto",
+        "Webster-Ashburton Treaty"
+      ],
+      "fillIn": true,
+      "explanation": "The United States wanted the land for a southern railroad route.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-h-017",
+      "difficulty": "hard",
+      "prompt": "Which 1854 law let settlers in two new territories decide whether to allow slavery?",
+      "answer": "Kansas-Nebraska Act",
+      "aliases": [],
+      "distractors": [
+        "Compromise of 1850",
+        "Wilmot Proviso",
+        "Northwest Ordinance"
+      ],
+      "fillIn": false,
+      "explanation": "It repealed the Missouri Compromise and led to violent clashes between rival settlers.",
+      "tags": [
+        "law",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-h-018",
+      "difficulty": "hard",
+      "prompt": "At which town did the abolitionist John Brown raid a federal armory in October 1859?",
+      "answer": "Harpers Ferry",
+      "aliases": [
+        "Harper's Ferry"
+      ],
+      "distractors": [
+        "Pottawatomie",
+        "Lynchburg",
+        "Fredericksburg"
+      ],
+      "fillIn": true,
+      "explanation": "The marines who ended the raid were commanded by Robert E. Lee.",
+      "tags": [
+        "civil-rights",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-h-019",
+      "difficulty": "hard",
+      "prompt": "What was the name of the antislavery newspaper Frederick Douglass began publishing in Rochester in 1847?",
+      "answer": "The North Star",
+      "aliases": [],
+      "distractors": [
+        "The Liberator",
+        "Freedom's Journal",
+        "The Crisis"
+      ],
+      "fillIn": true,
+      "explanation": "He later merged it with another paper and named it after himself.",
+      "tags": [
+        "civil-rights",
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Maryland battle on September 17, 1862, was the bloodiest single day of the Civil War?",
+      "answer": "Antietam",
+      "aliases": [
+        "Battle of Antietam",
+        "Sharpsburg",
+        "Battle of Sharpsburg"
+      ],
+      "distractors": [
+        "Monocacy",
+        "South Mountain",
+        "Fredericksburg"
+      ],
+      "fillIn": true,
+      "explanation": "Almost 23,000 soldiers were killed, wounded or missing.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-h-021",
+      "difficulty": "hard",
+      "prompt": "Which colonel died leading the Black soldiers of the 54th Massachusetts against Fort Wagner in 1863?",
+      "answer": "Robert Gould Shaw",
+      "aliases": [
+        "Shaw",
+        "Robert Shaw"
+      ],
+      "distractors": [
+        "Thomas Wentworth Higginson",
+        "Joshua Chamberlain",
+        "Elmer Ellsworth"
+      ],
+      "fillIn": true,
+      "explanation": "The regiment's Sergeant William Carney later received the Medal of Honor.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-h-022",
+      "difficulty": "hard",
+      "prompt": "Which Mississippi Republican became the first Black U.S. senator in 1870?",
+      "answer": "Hiram Revels",
+      "aliases": [
+        "Revels",
+        "Hiram Rhodes Revels"
+      ],
+      "distractors": [
+        "Blanche Bruce",
+        "Robert Smalls",
+        "Joseph Rainey"
+      ],
+      "fillIn": true,
+      "explanation": "He filled a seat that had been vacant since the state left the Union.",
+      "tags": [
+        "civil-rights",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Democrat won the popular vote in 1876 but lost the presidency by one electoral vote?",
+      "answer": "Samuel Tilden",
+      "aliases": [
+        "Samuel J. Tilden",
+        "Tilden"
+      ],
+      "distractors": [
+        "Winfield Scott Hancock",
+        "Horatio Seymour",
+        "Thomas Hendricks"
+      ],
+      "fillIn": true,
+      "explanation": "A special commission awarded all the disputed votes to Rutherford B. Hayes.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-024",
+      "difficulty": "hard",
+      "prompt": "Andrew Johnson's attempt to remove which secretary of war led to his impeachment in 1868?",
+      "answer": "Edwin Stanton",
+      "aliases": [
+        "Stanton",
+        "Edwin M. Stanton"
+      ],
+      "distractors": [
+        "William Seward",
+        "Gideon Welles",
+        "Simon Cameron"
+      ],
+      "fillIn": true,
+      "explanation": "Congress said the removal broke the Tenure of Office Act.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-025",
+      "difficulty": "hard",
+      "prompt": "Who shot President James Garfield at a Washington railroad station in 1881?",
+      "answer": "Charles Guiteau",
+      "aliases": [
+        "Guiteau",
+        "Charles J. Guiteau"
+      ],
+      "distractors": [
+        "Leon Czolgosz",
+        "Lewis Powell",
+        "John Schrank"
+      ],
+      "fillIn": true,
+      "explanation": "Garfield died of his injuries and infection more than two months later.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-026",
+      "difficulty": "hard",
+      "prompt": "In which city was President William McKinley shot in September 1901?",
+      "answer": "Buffalo",
+      "aliases": [
+        "Buffalo, New York"
+      ],
+      "distractors": [
+        "Cleveland",
+        "St. Louis",
+        "Chicago"
+      ],
+      "fillIn": true,
+      "explanation": "He was greeting the public at the Pan-American Exposition.",
+      "tags": [
+        "politics",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-h-027",
+      "difficulty": "hard",
+      "prompt": "Which 1882 law barred laborers from one Asian country from entering the United States?",
+      "answer": "Chinese Exclusion Act",
+      "aliases": [
+        "Exclusion Act",
+        "Chinese Exclusion Act of 1882"
+      ],
+      "distractors": [
+        "Page Act",
+        "Johnson-Reed Act",
+        "Geary Act"
+      ],
+      "fillIn": true,
+      "explanation": "It was not repealed until 1943.",
+      "tags": [
+        "labor-and-immigration",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-h-028",
+      "difficulty": "hard",
+      "prompt": "Whose photographs of New York tenements appeared in the 1890 book How the Other Half Lives?",
+      "answer": "Jacob Riis",
+      "aliases": [
+        "Riis",
+        "Jacob A. Riis"
+      ],
+      "distractors": [
+        "Lewis Hine",
+        "Mathew Brady",
+        "Alfred Stieglitz"
+      ],
+      "fillIn": true,
+      "explanation": "He was an immigrant from Denmark who worked as a police reporter.",
+      "tags": [
+        "labor-and-immigration",
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-h-029",
+      "difficulty": "hard",
+      "prompt": "Who founded the Hull House settlement in Chicago in 1889 with Ellen Gates Starr?",
+      "answer": "Jane Addams",
+      "aliases": [
+        "Addams",
+        "Laura Jane Addams"
+      ],
+      "distractors": [
+        "Florence Kelley",
+        "Lillian Wald",
+        "Dorothea Dix"
+      ],
+      "fillIn": false,
+      "explanation": "She shared the Nobel Peace Prize in 1931.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-h-030",
+      "difficulty": "hard",
+      "prompt": "Which journalist, born in Mississippi, investigated lynching in the 1892 pamphlet Southern Horrors?",
+      "answer": "Ida B. Wells",
+      "aliases": [
+        "Ida Wells",
+        "Ida B. Wells-Barnett",
+        "Ida Bell Wells",
+        "Wells"
+      ],
+      "distractors": [
+        "Mary Church Terrell",
+        "Anna Julia Cooper",
+        "Nellie Bly"
+      ],
+      "fillIn": false,
+      "explanation": "A mob destroyed her newspaper office in Memphis that same year.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-h-031",
+      "difficulty": "hard",
+      "prompt": "Which union leader was jailed over the 1894 Pullman Strike and later ran for president as a Socialist?",
+      "answer": "Eugene V. Debs",
+      "aliases": [
+        "Debs",
+        "Eugene Debs",
+        "Eugene Victor Debs"
+      ],
+      "distractors": [
+        "Samuel Gompers",
+        "Terence Powderly",
+        "Bill Haywood"
+      ],
+      "fillIn": true,
+      "explanation": "He ran his 1920 campaign from a federal prison.",
+      "tags": [
+        "labor-and-immigration",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-032",
+      "difficulty": "hard",
+      "prompt": "Which Nez Perce leader surrendered in Montana Territory in October 1877 after a long retreat toward Canada?",
+      "answer": "Chief Joseph",
+      "aliases": [
+        "Joseph",
+        "Young Joseph",
+        "Hinmatoowyalahtqit"
+      ],
+      "distractors": [
+        "Looking Glass",
+        "Red Cloud",
+        "Crazy Horse"
+      ],
+      "fillIn": true,
+      "explanation": "His band had been ordered to leave its Wallowa Valley homeland in Oregon.",
+      "tags": [
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-h-033",
+      "difficulty": "hard",
+      "prompt": "At which South Dakota creek did the U.S. Army kill hundreds of Lakota people in December 1890?",
+      "answer": "Wounded Knee",
+      "aliases": [
+        "Wounded Knee Creek"
+      ],
+      "distractors": [
+        "Sand Creek",
+        "Rosebud Creek",
+        "Rapid Creek"
+      ],
+      "fillIn": true,
+      "explanation": "The 7th Cavalry had been trying to disarm the group, which was led by Spotted Elk.",
+      "tags": [
+        "westward-expansion",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-h-034",
+      "difficulty": "hard",
+      "prompt": "Who gave the \"Cross of Gold\" speech at the 1896 Democratic convention?",
+      "answer": "William Jennings Bryan",
+      "aliases": [
+        "Bryan",
+        "William J. Bryan"
+      ],
+      "distractors": [
+        "Grover Cleveland",
+        "Adlai Stevenson",
+        "Robert La Follette"
+      ],
+      "fillIn": true,
+      "explanation": "He won the party's nomination for president three times.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-035",
+      "difficulty": "hard",
+      "prompt": "Which journalist published a critical history of the Standard Oil Company in 1904?",
+      "answer": "Ida Tarbell",
+      "aliases": [
+        "Tarbell",
+        "Ida M. Tarbell"
+      ],
+      "distractors": [
+        "Lincoln Steffens",
+        "Ray Stannard Baker",
+        "Nellie Bly"
+      ],
+      "fillIn": true,
+      "explanation": "It first ran as a series in McClure's Magazine.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-h-036",
+      "difficulty": "hard",
+      "prompt": "What animal nickname was given to Theodore Roosevelt's Progressive Party in 1912?",
+      "answer": "Bull Moose Party",
+      "aliases": [
+        "Bull Moose",
+        "Moose",
+        "Bull Moosers"
+      ],
+      "distractors": [
+        "Grizzly Bear Party",
+        "Buffalo Party",
+        "Bald Eagle Party"
+      ],
+      "fillIn": true,
+      "explanation": "He finished second in the election, ahead of President William Howard Taft.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-037",
+      "difficulty": "hard",
+      "prompt": "Which Montana politician became the first woman elected to Congress in 1916?",
+      "answer": "Jeannette Rankin",
+      "aliases": [
+        "Rankin",
+        "Jeanette Rankin"
+      ],
+      "distractors": [
+        "Hattie Caraway",
+        "Rebecca Felton",
+        "Nellie Tayloe Ross"
+      ],
+      "fillIn": true,
+      "explanation": "She voted against declaring war in both 1917 and 1941.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-038",
+      "difficulty": "hard",
+      "prompt": "Which 1920s scandal over oil leases sent Interior Secretary Albert Fall to prison?",
+      "answer": "Teapot Dome",
+      "aliases": [
+        "Teapot Dome scandal"
+      ],
+      "distractors": [
+        "Crédit Mobilier",
+        "Whiskey Ring",
+        "Star Route scandal"
+      ],
+      "fillIn": true,
+      "explanation": "It took its name from an oil reserve in Wyoming.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-039",
+      "difficulty": "hard",
+      "prompt": "What were the World War I veterans who camped in Washington in 1932 seeking early payment called?",
+      "answer": "Bonus Army",
+      "aliases": [
+        "Bonus Marchers",
+        "Bonus Expeditionary Force",
+        "Bonus March"
+      ],
+      "distractors": [
+        "Rough Riders",
+        "Buffalo Soldiers",
+        "Coxey's Army"
+      ],
+      "fillIn": true,
+      "explanation": "Army troops cleared the marchers' camp that July after President Herbert Hoover ordered them in.",
+      "tags": [
+        "labor-and-immigration",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-040",
+      "difficulty": "hard",
+      "prompt": "Who became the first woman in a U.S. president's Cabinet, as secretary of labor from 1933?",
+      "answer": "Frances Perkins",
+      "aliases": [
+        "Perkins",
+        "Francis Perkins"
+      ],
+      "distractors": [
+        "Oveta Culp Hobby",
+        "Mary McLeod Bethune",
+        "Eleanor Roosevelt"
+      ],
+      "fillIn": true,
+      "explanation": "She had witnessed the deadly 1911 garment factory fire in New York.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-041",
+      "difficulty": "hard",
+      "prompt": "Which contralto sang at the Lincoln Memorial in 1939 after being refused the use of Constitution Hall?",
+      "answer": "Marian Anderson",
+      "aliases": [
+        "Anderson"
+      ],
+      "distractors": [
+        "Leontyne Price",
+        "Bessie Smith",
+        "Mahalia Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "An audience of about 75,000 people heard the Easter Sunday concert.",
+      "tags": [
+        "culture",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-h-042",
+      "difficulty": "hard",
+      "prompt": "Which NASA mathematician checked the computer's figures for the first American orbital flight in 1962?",
+      "answer": "Katherine Johnson",
+      "aliases": [
+        "Johnson",
+        "Katherine G. Johnson",
+        "Katherine Coleman Johnson"
+      ],
+      "distractors": [
+        "Dorothy Vaughan",
+        "Mary Jackson",
+        "Margaret Hamilton"
+      ],
+      "fillIn": true,
+      "explanation": "She was awarded the Presidential Medal of Freedom in 2015.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-h-043",
+      "difficulty": "hard",
+      "prompt": "Which analyst leaked the Pentagon Papers to The New York Times in 1971?",
+      "answer": "Daniel Ellsberg",
+      "aliases": [
+        "Ellsberg"
+      ],
+      "distractors": [
+        "Mark Felt",
+        "Seymour Hersh",
+        "Neil Sheehan"
+      ],
+      "fillIn": true,
+      "explanation": "Espionage charges against him were dismissed in 1973 because of government misconduct.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-044",
+      "difficulty": "hard",
+      "prompt": "Which entrepreneur, born Sarah Breedlove, built a hair-care business for Black women in the early 1900s?",
+      "answer": "Madam C. J. Walker",
+      "aliases": [
+        "CJ Walker",
+        "Madam Walker",
+        "Madame CJ Walker"
+      ],
+      "distractors": [
+        "Annie Turnbo Malone",
+        "Maggie Lena Walker",
+        "Elizabeth Arden"
+      ],
+      "fillIn": true,
+      "explanation": "She was born in Louisiana in 1867 to parents who had been enslaved.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-h-045",
+      "difficulty": "hard",
+      "prompt": "Which city is home to KDKA, the radio station known for broadcasting the 1920 presidential election returns?",
+      "answer": "Pittsburgh",
+      "aliases": [
+        "Pittsburg"
+      ],
+      "distractors": [
+        "Detroit",
+        "Cincinnati",
+        "Cleveland"
+      ],
+      "fillIn": true,
+      "explanation": "The station was run by the Westinghouse company.",
+      "tags": [
+        "culture",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-h-046",
+      "difficulty": "hard",
+      "prompt": "In what year did a law first make all Native Americans born in the United States citizens?",
+      "answer": "1924",
+      "aliases": [],
+      "distractors": [
+        "1868",
+        "1887",
+        "1965"
+      ],
+      "fillIn": false,
+      "explanation": "President Calvin Coolidge signed the Indian Citizenship Act that June.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-h-047",
+      "difficulty": "hard",
+      "prompt": "In what year did the Supreme Court strike down bans on interracial marriage in Loving v. Virginia?",
+      "answer": "1967",
+      "aliases": [],
+      "distractors": [
+        "1948",
+        "1954",
+        "1973"
+      ],
+      "fillIn": false,
+      "explanation": "The ruling was unanimous and overturned the couple's Virginia convictions.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-h-048",
+      "difficulty": "hard",
+      "prompt": "How many days after his inauguration did President William Henry Harrison die in 1841?",
+      "answer": "31",
+      "aliases": [
+        "31 days"
+      ],
+      "distractors": [
+        "9",
+        "100",
+        "199"
+      ],
+      "fillIn": false,
+      "explanation": "He had given an inaugural address that lasted more than an hour and a half.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-049",
+      "difficulty": "hard",
+      "prompt": "What did the Seventeenth Amendment, ratified in 1913, change about the U.S. Senate?",
+      "answer": "Voters elect senators directly",
+      "aliases": [],
+      "distractors": [
+        "Each state gets two senators",
+        "Terms were cut to six years",
+        "The minimum age was raised to 30"
+      ],
+      "fillIn": false,
+      "explanation": "Before then, state legislatures chose senators.",
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-h-050",
+      "difficulty": "hard",
+      "prompt": "By what short name is the 1944 Servicemen's Readjustment Act better known?",
+      "answer": "GI Bill",
+      "aliases": [
+        "GI Bill of Rights"
+      ],
+      "distractors": [
+        "Lend-Lease",
+        "Selective Service",
+        "Fair Deal"
+      ],
+      "fillIn": false,
+      "explanation": "It helped pay for veterans' college and training and backed home loans.",
+      "tags": [
+        "law",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-x-001",
+      "difficulty": "expert",
+      "prompt": "Who was the captain of the Mayflower on the Pilgrims' 1620 voyage?",
+      "answer": "Christopher Jones",
+      "aliases": [
+        "Christopher Jones Jr.",
+        "Jones"
+      ],
+      "distractors": [
+        "Christopher Newport",
+        "Bartholomew Gosnold",
+        "John Smith"
+      ],
+      "fillIn": true,
+      "explanation": "He was also a part-owner of the ship and died in England in 1622.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-x-002",
+      "difficulty": "expert",
+      "prompt": "By what English name was Metacom, the Wampanoag leader in a 1675-76 war, known?",
+      "answer": "King Philip",
+      "aliases": [
+        "Philip"
+      ],
+      "distractors": [
+        "King Samuel",
+        "King Hendrick",
+        "Captain Jack"
+      ],
+      "fillIn": true,
+      "explanation": "He was a son of Massasoit, who had made peace with the Plymouth colonists.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-x-003",
+      "difficulty": "expert",
+      "prompt": "Which German-born merchant seized control of New York's government in 1689 and was executed in 1691?",
+      "answer": "Jacob Leisler",
+      "aliases": [
+        "Leisler"
+      ],
+      "distractors": [
+        "Nicholas Bayard",
+        "Francis Nicholson",
+        "Edmund Andros"
+      ],
+      "fillIn": true,
+      "explanation": "Parliament reversed his conviction for treason in 1695.",
+      "tags": [
+        "colonial-era"
+      ]
+    },
+    {
+      "id": "ush-x-004",
+      "difficulty": "expert",
+      "prompt": "In which colony did the 1739 Stono Rebellion of enslaved people take place?",
+      "answer": "South Carolina",
+      "aliases": [],
+      "distractors": [
+        "Georgia",
+        "Maryland",
+        "New York"
+      ],
+      "fillIn": true,
+      "explanation": "Many of the rebels hoped to reach Spanish Florida, where freedom was promised.",
+      "tags": [
+        "colonial-era",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-005",
+      "difficulty": "expert",
+      "prompt": "Who wrote Letters from a Farmer in Pennsylvania, attacking British taxes in 1767-68?",
+      "answer": "John Dickinson",
+      "aliases": [
+        "Dickinson"
+      ],
+      "distractors": [
+        "James Otis",
+        "Joseph Galloway",
+        "James Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "He refused to sign the Declaration of Independence, yet later served at the Constitutional Convention.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-x-006",
+      "difficulty": "expert",
+      "prompt": "Which Connecticut delegate signed the Continental Association, Declaration, Articles and Constitution?",
+      "answer": "Roger Sherman",
+      "aliases": [
+        "Sherman"
+      ],
+      "distractors": [
+        "Oliver Ellsworth",
+        "Samuel Huntington",
+        "William Samuel Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "He is the only person to have signed all four of those founding documents.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-x-007",
+      "difficulty": "expert",
+      "prompt": "How many delegates signed the U.S. Constitution on September 17, 1787?",
+      "answer": "39",
+      "aliases": [],
+      "distractors": [
+        "13",
+        "56",
+        "74"
+      ],
+      "fillIn": false,
+      "explanation": "George Mason, Edmund Randolph and Elbridge Gerry were present but declined to sign.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-x-008",
+      "difficulty": "expert",
+      "prompt": "Which clerk was paid to handwrite the final parchment copy of the U.S. Constitution in 1787?",
+      "answer": "Jacob Shallus",
+      "aliases": [
+        "Shallus"
+      ],
+      "distractors": [
+        "Timothy Matlack",
+        "Charles Thomson",
+        "William Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "He worked for the Pennsylvania legislature and earned 30 dollars for the job.",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-x-009",
+      "difficulty": "expert",
+      "prompt": "Which Supreme Court justice was impeached by the House in 1804 and acquitted by the Senate in 1805?",
+      "answer": "Samuel Chase",
+      "aliases": [
+        "Chase"
+      ],
+      "distractors": [
+        "James Wilson",
+        "William Cushing",
+        "Bushrod Washington"
+      ],
+      "fillIn": true,
+      "explanation": "He had signed the Declaration of Independence for Maryland.",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "ush-x-010",
+      "difficulty": "expert",
+      "prompt": "Which general won the 1794 Battle of Fallen Timbers in the Northwest Territory?",
+      "answer": "Anthony Wayne",
+      "aliases": [
+        "Wayne",
+        "Mad Anthony Wayne"
+      ],
+      "distractors": [
+        "Josiah Harmar",
+        "Arthur St. Clair",
+        "George Rogers Clark"
+      ],
+      "fillIn": true,
+      "explanation": "The Treaty of Greenville followed in 1795 and opened much of Ohio to settlers.",
+      "tags": [
+        "wars",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-x-011",
+      "difficulty": "expert",
+      "prompt": "Who received the first U.S. patent in 1790, for a method of making potash?",
+      "answer": "Samuel Hopkins",
+      "aliases": [
+        "Hopkins"
+      ],
+      "distractors": [
+        "Oliver Evans",
+        "John Fitch",
+        "Eli Terry"
+      ],
+      "fillIn": true,
+      "explanation": "The document was signed by George Washington.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-x-012",
+      "difficulty": "expert",
+      "prompt": "Whose American Cookery, a cookbook of American dishes, was printed in Hartford in 1796?",
+      "answer": "Amelia Simmons",
+      "aliases": [
+        "Simmons"
+      ],
+      "distractors": [
+        "Hannah Glasse",
+        "Lydia Maria Child",
+        "Fannie Farmer"
+      ],
+      "fillIn": true,
+      "explanation": "The title page described her as \"an American orphan\".",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-x-013",
+      "difficulty": "expert",
+      "prompt": "Members of which party met at the Hartford Convention of 1814-15 to air New England's grievances?",
+      "answer": "Federalist Party",
+      "aliases": [
+        "Federalists",
+        "Federalist"
+      ],
+      "distractors": [
+        "Whig Party",
+        "Free Soil Party",
+        "Anti-Masonic Party"
+      ],
+      "fillIn": true,
+      "explanation": "News of peace and of victory at New Orleans soon made the meeting look disloyal.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-014",
+      "difficulty": "expert",
+      "prompt": "Which free Black carpenter was executed in Charleston in 1822, accused of planning a slave revolt?",
+      "answer": "Denmark Vesey",
+      "aliases": [
+        "Vesey",
+        "Telemaque"
+      ],
+      "distractors": [
+        "Gabriel Prosser",
+        "Robert Smalls",
+        "Charles Deslondes"
+      ],
+      "fillIn": true,
+      "explanation": "He had bought his freedom after winning a lottery prize.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Boston activist published an 1829 Appeal urging Black Americans to resist slavery?",
+      "answer": "David Walker",
+      "aliases": [
+        "Walker"
+      ],
+      "distractors": [
+        "Henry Highland Garnet",
+        "William Lloyd Garrison",
+        "Martin Delany"
+      ],
+      "fillIn": true,
+      "explanation": "He ran a used clothing shop, and copies were smuggled into southern ports.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-016",
+      "difficulty": "expert",
+      "prompt": "Which missionary's 1832 Supreme Court victory held that Georgia law had no force on Cherokee land?",
+      "answer": "Samuel Worcester",
+      "aliases": [
+        "Worcester",
+        "Samuel Austin Worcester"
+      ],
+      "distractors": [
+        "Marcus Whitman",
+        "Jeremiah Evarts",
+        "David Brainerd"
+      ],
+      "fillIn": true,
+      "explanation": "He had been sentenced to four years in prison for living there without a state license.",
+      "tags": [
+        "law",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Pennsylvania congressman proposed banning slavery in any land won from Mexico in 1846?",
+      "answer": "David Wilmot",
+      "aliases": [
+        "Wilmot"
+      ],
+      "distractors": [
+        "Thaddeus Stevens",
+        "James Buchanan",
+        "Simon Cameron"
+      ],
+      "fillIn": true,
+      "explanation": "His proviso passed the House but never got through the Senate.",
+      "tags": [
+        "politics",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-x-018",
+      "difficulty": "expert",
+      "prompt": "Which South Carolina congressman beat Senator Charles Sumner with a cane in May 1856?",
+      "answer": "Preston Brooks",
+      "aliases": [
+        "Brooks",
+        "Preston S. Brooks"
+      ],
+      "distractors": [
+        "Laurence Keitt",
+        "Robert Barnwell Rhett",
+        "James Henry Hammond"
+      ],
+      "fillIn": true,
+      "explanation": "He resigned his seat and was promptly returned to it by voters.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-019",
+      "difficulty": "expert",
+      "prompt": "Which Union navy captain caused a crisis with Britain by stopping the mail steamer Trent in 1861?",
+      "answer": "Charles Wilkes",
+      "aliases": [
+        "Wilkes"
+      ],
+      "distractors": [
+        "David Farragut",
+        "John Rodgers",
+        "Samuel Du Pont"
+      ],
+      "fillIn": true,
+      "explanation": "He seized two Confederate envoys, James Mason and John Slidell.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Union warship sank the Confederate raider Alabama off Cherbourg, France, in June 1864?",
+      "answer": "USS Kearsarge",
+      "aliases": [
+        "Kearsarge"
+      ],
+      "distractors": [
+        "USS Monitor",
+        "USS Hartford",
+        "USS Housatonic"
+      ],
+      "fillIn": true,
+      "explanation": "The French artist Édouard Manet produced two paintings of the fight.",
+      "tags": [
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Vermont congressman gave his name to the 1862 act that funded land-grant colleges?",
+      "answer": "Justin Morrill",
+      "aliases": [
+        "Morrill",
+        "Justin Smith Morrill"
+      ],
+      "distractors": [
+        "George Edmunds",
+        "Jacob Collamer",
+        "Solomon Foot"
+      ],
+      "fillIn": true,
+      "explanation": "President Buchanan had vetoed an earlier version of the bill.",
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Union general headed the Freedmen's Bureau from 1865?",
+      "answer": "Oliver O. Howard",
+      "aliases": [
+        "Howard",
+        "Oliver Otis Howard",
+        "O. O. Howard"
+      ],
+      "distractors": [
+        "Clinton Fisk",
+        "Samuel Armstrong",
+        "Rufus Saxton"
+      ],
+      "fillIn": true,
+      "explanation": "A university in Washington, D.C., is named after him.",
+      "tags": [
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-023",
+      "difficulty": "expert",
+      "prompt": "What name was given to the Black southerners who moved to Kansas in large numbers in 1879?",
+      "answer": "Exodusters",
+      "aliases": [
+        "Exoduster"
+      ],
+      "distractors": [
+        "Jayhawkers",
+        "Sooners",
+        "Carpetbaggers"
+      ],
+      "fillIn": true,
+      "explanation": "The name refers to the biblical Exodus.",
+      "tags": [
+        "westward-expansion",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Ponca chief won an 1879 ruling that a Native American was a person under the law?",
+      "answer": "Standing Bear",
+      "aliases": [],
+      "distractors": [
+        "Spotted Tail",
+        "White Eagle",
+        "Big Snake"
+      ],
+      "fillIn": true,
+      "explanation": "He had been arrested after traveling back to Nebraska to bury his son.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Ohio senator gave his name to the 1883 law that set up merit exams for federal jobs?",
+      "answer": "George Pendleton",
+      "aliases": [
+        "Pendleton",
+        "George H. Pendleton",
+        "George Hunt Pendleton"
+      ],
+      "distractors": [
+        "John Sherman",
+        "Benjamin Wade",
+        "Mark Hanna"
+      ],
+      "fillIn": true,
+      "explanation": "Congress acted after a disappointed office-seeker had killed President Garfield.",
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Massachusetts senator gave his name to the 1887 act that split reservations into individual plots?",
+      "answer": "Henry Dawes",
+      "aliases": [
+        "Dawes",
+        "Henry L. Dawes",
+        "Henry Laurens Dawes"
+      ],
+      "distractors": [
+        "George Hoar",
+        "Henry Cabot Lodge",
+        "Henry Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "Native landholdings shrank by about two-thirds between 1887 and 1934.",
+      "tags": [
+        "law",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-x-027",
+      "difficulty": "expert",
+      "prompt": "Who managed Andrew Carnegie's company during the 1892 Homestead Strike?",
+      "answer": "Henry Clay Frick",
+      "aliases": [
+        "Frick",
+        "Henry Frick"
+      ],
+      "distractors": [
+        "Charles Schwab",
+        "Elbert Gary",
+        "George Pullman"
+      ],
+      "fillIn": true,
+      "explanation": "He survived being shot in his office by the anarchist Alexander Berkman.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Iowan and former Union officer was the Populist candidate for president in 1892?",
+      "answer": "James B. Weaver",
+      "aliases": [
+        "Weaver",
+        "James Weaver",
+        "James Baird Weaver"
+      ],
+      "distractors": [
+        "Thomas Watson",
+        "Ignatius Donnelly",
+        "John Bidwell"
+      ],
+      "fillIn": true,
+      "explanation": "He won more than a million votes and carried several western states.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-029",
+      "difficulty": "expert",
+      "prompt": "Which historian set out the \"frontier thesis\" in Chicago in 1893?",
+      "answer": "Frederick Jackson Turner",
+      "aliases": [
+        "Turner",
+        "Frederick J. Turner"
+      ],
+      "distractors": [
+        "Charles Beard",
+        "Henry Adams",
+        "George Bancroft"
+      ],
+      "fillIn": true,
+      "explanation": "He argued that the moving western frontier had shaped American democracy.",
+      "tags": [
+        "culture",
+        "westward-expansion"
+      ]
+    },
+    {
+      "id": "ush-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Ohio businessman led a march of unemployed workers to Washington, D.C., in 1894?",
+      "answer": "Jacob Coxey",
+      "aliases": [
+        "Coxey",
+        "Jacob S. Coxey"
+      ],
+      "distractors": [
+        "Daniel De Leon",
+        "Tom Johnson",
+        "John Mitchell"
+      ],
+      "fillIn": true,
+      "explanation": "He was arrested at the Capitol for walking on the grass.",
+      "tags": [
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-x-031",
+      "difficulty": "expert",
+      "prompt": "Which San Francisco-born man won an 1898 Supreme Court ruling that his birth there made him a citizen?",
+      "answer": "Wong Kim Ark",
+      "aliases": [],
+      "distractors": [
+        "Yick Wo",
+        "Chae Chan Ping",
+        "Fong Yue Ting"
+      ],
+      "fillIn": true,
+      "explanation": "He had been refused re-entry after a visit to China.",
+      "tags": [
+        "law",
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-x-032",
+      "difficulty": "expert",
+      "prompt": "Workers in which trade were at the center of the 1905 Supreme Court case Lochner v. New York?",
+      "answer": "Baking",
+      "aliases": [
+        "Bakers",
+        "Baker",
+        "Bakery workers",
+        "Bakery",
+        "Bakeries"
+      ],
+      "distractors": [
+        "Coal mining",
+        "Tailoring",
+        "Printing"
+      ],
+      "fillIn": true,
+      "explanation": "The court struck down a state law limiting them to 60 hours of work a week.",
+      "tags": [
+        "law",
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-x-033",
+      "difficulty": "expert",
+      "prompt": "Which Massachusetts city was the scene of the 1912 \"Bread and Roses\" textile strike?",
+      "answer": "Lawrence",
+      "aliases": [
+        "Lawrence, Massachusetts"
+      ],
+      "distractors": [
+        "Fall River",
+        "New Bedford",
+        "Haverhill"
+      ],
+      "fillIn": true,
+      "explanation": "Strikers sent many of their children to stay with supporters in New York.",
+      "tags": [
+        "labor-and-immigration",
+        "places"
+      ]
+    },
+    {
+      "id": "ush-x-034",
+      "difficulty": "expert",
+      "prompt": "What was the number of the U.S. infantry regiment nicknamed the Harlem Hellfighters?",
+      "answer": "369th",
+      "aliases": [
+        "369",
+        "369th Infantry"
+      ],
+      "distractors": [
+        "54th",
+        "92nd",
+        "442nd"
+      ],
+      "fillIn": false,
+      "explanation": "It fought under French command in World War I.",
+      "tags": [
+        "wars",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-035",
+      "difficulty": "expert",
+      "prompt": "What name did James Weldon Johnson give to the wave of racist violence in American cities in 1919?",
+      "answer": "Red Summer",
+      "aliases": [
+        "The Red Summer"
+      ],
+      "distractors": [
+        "Black Friday",
+        "Bloody Sunday",
+        "Long Hot Summer"
+      ],
+      "fillIn": true,
+      "explanation": "Chicago and Washington, D.C., were among the cities affected.",
+      "tags": [
+        "civil-rights",
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-x-036",
+      "difficulty": "expert",
+      "prompt": "Which 24-year-old legislator cast a decisive vote as Tennessee ratified the Nineteenth Amendment?",
+      "answer": "Harry Burn",
+      "aliases": [
+        "Burn",
+        "Harry T. Burn",
+        "Harry Thomas Burn"
+      ],
+      "distractors": [
+        "Luke Lea",
+        "Seth Walker",
+        "Joe Hanover"
+      ],
+      "fillIn": false,
+      "explanation": "He was carrying a letter from his mother urging him to support it.",
+      "tags": [
+        "politics",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-037",
+      "difficulty": "expert",
+      "prompt": "What did the Brooklyn business sell in the 1935 Supreme Court case over the National Industrial Recovery Act?",
+      "answer": "Chickens",
+      "aliases": [
+        "Chicken",
+        "Poultry",
+        "Live poultry"
+      ],
+      "distractors": [
+        "Milk",
+        "Coal",
+        "Shoes"
+      ],
+      "fillIn": true,
+      "explanation": "The Schechter brothers had been convicted of breaking an industry code, and the court ruled in their favor.",
+      "tags": [
+        "law",
+        "labor-and-immigration"
+      ]
+    },
+    {
+      "id": "ush-x-038",
+      "difficulty": "expert",
+      "prompt": "At which California naval magazine did an explosion kill 320 people, most of them Black sailors, in 1944?",
+      "answer": "Port Chicago",
+      "aliases": [
+        "Port Chicago Naval Magazine"
+      ],
+      "distractors": [
+        "Mare Island",
+        "Camp Pendleton",
+        "Seal Beach"
+      ],
+      "fillIn": true,
+      "explanation": "Fifty men who refused to go back to loading munitions were convicted of mutiny.",
+      "tags": [
+        "wars",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-039",
+      "difficulty": "expert",
+      "prompt": "Which family's 1940s lawsuit against Westminster and other districts helped end school segregation in California?",
+      "answer": "Mendez",
+      "aliases": [
+        "Mendez family",
+        "The Mendezes"
+      ],
+      "distractors": [
+        "Alvarez",
+        "Ramirez",
+        "Castaneda"
+      ],
+      "fillIn": true,
+      "explanation": "The case challenged separate schools for Mexican American children in Orange County.",
+      "tags": [
+        "law",
+        "civil-rights"
+      ]
+    },
+    {
+      "id": "ush-x-040",
+      "difficulty": "expert",
+      "prompt": "What was the number of the 1948 executive order that led to desegregation of the U.S. armed forces?",
+      "answer": "9981",
+      "aliases": [
+        "Executive Order 9981"
+      ],
+      "distractors": [
+        "8802",
+        "9066",
+        "10730"
+      ],
+      "fillIn": false,
+      "explanation": "President Truman issued it on July 26, 1948.",
+      "tags": [
+        "civil-rights",
+        "wars"
+      ]
+    },
+    {
+      "id": "ush-x-041",
+      "difficulty": "expert",
+      "prompt": "Which U.S. Army counsel publicly questioned Senator Joseph McCarthy's sense of decency in June 1954?",
+      "answer": "Joseph Welch",
+      "aliases": [
+        "Welch",
+        "Joseph N. Welch",
+        "Joseph Nye Welch"
+      ],
+      "distractors": [
+        "Roy Cohn",
+        "Edward Murrow",
+        "Ray Jenkins"
+      ],
+      "fillIn": true,
+      "explanation": "He later played a judge in the 1959 film Anatomy of a Murder.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-042",
+      "difficulty": "expert",
+      "prompt": "Which chairman of the FCC called American television a \"vast wasteland\" in 1961?",
+      "answer": "Newton Minow",
+      "aliases": [
+        "Minow",
+        "Newton N. Minow"
+      ],
+      "distractors": [
+        "Dean Burch",
+        "Fred Friendly",
+        "Frank Stanton"
+      ],
+      "fillIn": true,
+      "explanation": "He was addressing the National Association of Broadcasters.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Hawaii Democrat became the first woman of color elected to the U.S. House, in 1964?",
+      "answer": "Patsy Mink",
+      "aliases": [
+        "Mink",
+        "Patsy Takemoto Mink",
+        "Patsy T. Mink"
+      ],
+      "distractors": [
+        "Barbara Jordan",
+        "Pat Saiki",
+        "Shirley Chisholm"
+      ],
+      "fillIn": true,
+      "explanation": "She became a key supporter of Title IX, the 1972 law on equality in education.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-044",
+      "difficulty": "expert",
+      "prompt": "Who owned the dairy farm in Bethel, New York, that hosted the Woodstock festival in 1969?",
+      "answer": "Max Yasgur",
+      "aliases": [
+        "Yasgur",
+        "Max B. Yasgur"
+      ],
+      "distractors": [
+        "Michael Lang",
+        "Artie Kornfeld",
+        "Wavy Gravy"
+      ],
+      "fillIn": true,
+      "explanation": "The festival had been turned away from a site in the town of Wallkill.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ush-x-045",
+      "difficulty": "expert",
+      "prompt": "What was the name of the Apollo 11 command module that orbited the Moon during the first landing?",
+      "answer": "Columbia",
+      "aliases": [],
+      "distractors": [
+        "Endeavour",
+        "Odyssey",
+        "Casper"
+      ],
+      "fillIn": true,
+      "explanation": "The lunar module was called Eagle.",
+      "tags": [
+        "science-and-industry"
+      ]
+    },
+    {
+      "id": "ush-x-046",
+      "difficulty": "expert",
+      "prompt": "Which special prosecutor was dismissed in the \"Saturday Night Massacre\" of October 1973?",
+      "answer": "Archibald Cox",
+      "aliases": [
+        "Cox"
+      ],
+      "distractors": [
+        "Leon Jaworski",
+        "Elliot Richardson",
+        "Robert Bork"
+      ],
+      "fillIn": true,
+      "explanation": "The attorney general and his deputy both left office rather than carry out the order.",
+      "tags": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "ush-x-047",
+      "difficulty": "expert",
+      "prompt": "Which amendment did James Madison propose in 1789, only for it to be ratified in 1992?",
+      "answer": "Twenty-seventh Amendment",
+      "aliases": [
+        "27th Amendment"
+      ],
+      "distractors": [
+        "Twenty-third Amendment",
+        "Twenty-fifth Amendment",
+        "Twenty-sixth Amendment"
+      ],
+      "fillIn": false,
+      "explanation": "It delays any change to the pay of members of Congress until after the next House election.",
+      "tags": [
+        "law",
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-x-048",
+      "difficulty": "expert",
+      "prompt": "How many justices did the Judiciary Act of 1789 provide for on the first Supreme Court?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Nine"
+      ],
+      "fillIn": false,
+      "explanation": "They were one chief justice and five associate justices.",
+      "tags": [
+        "law",
+        "founding"
+      ]
+    },
+    {
+      "id": "ush-x-049",
+      "difficulty": "expert",
+      "prompt": "By how many votes did the Senate fall short of convicting Andrew Johnson at his 1868 trial?",
+      "answer": "One",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Seven"
+      ],
+      "fillIn": false,
+      "explanation": "The vote was 35 guilty to 19 not guilty, short of the two-thirds needed to convict.",
+      "tags": [
+        "politics"
+      ]
+    },
+    {
+      "id": "ush-x-050",
+      "difficulty": "expert",
+      "prompt": "In which year did Rhode Island become the last of the thirteen original states to ratify the Constitution?",
+      "answer": "1790",
+      "aliases": [],
+      "distractors": [
+        "1787",
+        "1788",
+        "1791"
+      ],
+      "fillIn": false,
+      "explanation": "Its convention approved the document by just two votes, 34 to 32.",
+      "tags": [
+        "founding",
+        "law"
+      ]
+    }
+  ]
+}

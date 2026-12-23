@@ -1,0 +1,3913 @@
+{
+  "id": "corporate-america",
+  "name": "Corporate America",
+  "category": "business",
+  "description": "Tycoons, brands, mascots, mergers and famous flops from American business history.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "corp-e-001",
+      "difficulty": "easy",
+      "prompt": "Which fast-food chain introduced a clown mascot named Ronald in the 1960s?",
+      "answer": "McDonald's",
+      "aliases": [
+        "Mickey D's"
+      ],
+      "distractors": [
+        "Burger King",
+        "Wendy's",
+        "Jack in the Box"
+      ],
+      "fillIn": true,
+      "explanation": "Willard Scott, later a TV weatherman, was the first to play the clown, in Washington, D.C., in 1963.",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-002",
+      "difficulty": "easy",
+      "prompt": "Which sportswear company launched the slogan \"Just Do It\" in 1988?",
+      "answer": "Nike",
+      "aliases": [],
+      "distractors": [
+        "Reebok",
+        "Converse",
+        "Under Armour"
+      ],
+      "fillIn": true,
+      "explanation": "The company is named after the Greek goddess of victory.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-003",
+      "difficulty": "easy",
+      "prompt": "Which software company did Bill Gates and Paul Allen found in 1975?",
+      "answer": "Microsoft",
+      "aliases": [],
+      "distractors": [
+        "Oracle",
+        "Adobe",
+        "Lotus"
+      ],
+      "fillIn": true,
+      "explanation": "The two childhood friends started the business in Albuquerque, New Mexico.",
+      "tags": [
+        "technology",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-004",
+      "difficulty": "easy",
+      "prompt": "Which chicken chain was built on the recipe and white-suited image of Colonel Sanders?",
+      "answer": "KFC",
+      "aliases": [
+        "Kentucky Fried Chicken"
+      ],
+      "distractors": [
+        "Popeyes",
+        "Church's Chicken",
+        "Bojangles"
+      ],
+      "fillIn": true,
+      "explanation": "The colonel title was honorary, granted by the state of Kentucky.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-005",
+      "difficulty": "easy",
+      "prompt": "Which carmaker introduced the Model T in 1908?",
+      "answer": "Ford",
+      "aliases": [
+        "Ford Motor Company"
+      ],
+      "distractors": [
+        "Buick",
+        "Dodge",
+        "Cadillac"
+      ],
+      "fillIn": true,
+      "explanation": "The car was nicknamed the Tin Lizzie, and more than 15 million were built by 1927.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-e-006",
+      "difficulty": "easy",
+      "prompt": "What do the letters CEO stand for?",
+      "answer": "Chief executive officer",
+      "aliases": [],
+      "distractors": [
+        "Corporate executive officer",
+        "Chief earnings officer",
+        "Company elected officer"
+      ],
+      "fillIn": false,
+      "explanation": "The CEO is usually chosen by, and answers to, a company's board of directors.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-e-007",
+      "difficulty": "easy",
+      "prompt": "What do the letters IPO stand for when a company first sells its shares on a stock exchange?",
+      "answer": "Initial public offering",
+      "aliases": [],
+      "distractors": [
+        "Internal price option",
+        "Investor purchase order",
+        "Insured portfolio offer"
+      ],
+      "fillIn": false,
+      "explanation": "It is also known as \"going public\".",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-e-008",
+      "difficulty": "easy",
+      "prompt": "Which coffee chain opened its first store in Seattle in 1971?",
+      "answer": "Starbucks",
+      "aliases": [],
+      "distractors": [
+        "Peet's Coffee",
+        "Dunkin' Donuts",
+        "Caribou Coffee"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the first mate in the novel Moby-Dick.",
+      "tags": [
+        "food-and-drink",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-e-009",
+      "difficulty": "easy",
+      "prompt": "Which online retailer did Jeff Bezos launch in 1995 as a bookstore?",
+      "answer": "Amazon",
+      "aliases": [
+        "Amazon.com"
+      ],
+      "distractors": [
+        "eBay",
+        "Overstock",
+        "Zappos"
+      ],
+      "fillIn": true,
+      "explanation": "Bezos started the business from his home in Bellevue, Washington.",
+      "tags": [
+        "retail",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-e-010",
+      "difficulty": "easy",
+      "prompt": "What kind of bird is the mascot of the insurance company Aflac?",
+      "answer": "A duck",
+      "aliases": [],
+      "distractors": [
+        "A goose",
+        "A parrot",
+        "A penguin"
+      ],
+      "fillIn": true,
+      "explanation": "In the commercials it quacks the company's name while people fail to notice it.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-011",
+      "difficulty": "easy",
+      "prompt": "What animal beats a bass drum in the famous Energizer battery commercials?",
+      "answer": "A bunny",
+      "aliases": [
+        "Rabbit"
+      ],
+      "distractors": [
+        "A bear",
+        "A monkey",
+        "A kangaroo"
+      ],
+      "fillIn": true,
+      "explanation": "The pink bunny wears sunglasses and flip-flops and \"keeps going and going\".",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-012",
+      "difficulty": "easy",
+      "prompt": "Which cereal has Tony the Tiger as its mascot?",
+      "answer": "Frosted Flakes",
+      "aliases": [
+        "Sugar Frosted Flakes",
+        "Frosties"
+      ],
+      "distractors": [
+        "Corn Pops",
+        "Froot Loops",
+        "Lucky Charms"
+      ],
+      "fillIn": true,
+      "explanation": "Tony made his debut in the early 1950s, and his catchword is \"Gr-r-reat!\"",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-013",
+      "difficulty": "easy",
+      "prompt": "Which baking brand has a giggling Doughboy who gets poked in the stomach?",
+      "answer": "Pillsbury",
+      "aliases": [],
+      "distractors": [
+        "Duncan Hines",
+        "Bisquick",
+        "Gold Medal"
+      ],
+      "fillIn": true,
+      "explanation": "The Doughboy, whose name is Poppin' Fresh, first appeared in 1965.",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-014",
+      "difficulty": "easy",
+      "prompt": "Which snack brand's mascot wears a top hat and monocle and is named Mr. Peanut?",
+      "answer": "Planters",
+      "aliases": [],
+      "distractors": [
+        "Jif",
+        "Skippy",
+        "Cracker Jack"
+      ],
+      "fillIn": true,
+      "explanation": "The character grew out of a schoolboy's drawing entered in a 1916 contest.",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-015",
+      "difficulty": "easy",
+      "prompt": "Which theme park did Walt Disney open in Anaheim, California, in 1955?",
+      "answer": "Disneyland",
+      "aliases": [
+        "Disneyland Park"
+      ],
+      "distractors": [
+        "Magic Kingdom",
+        "Knott's Berry Farm",
+        "Epcot"
+      ],
+      "fillIn": true,
+      "explanation": "The opening on July 17, 1955, was broadcast live on ABC television.",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "corp-e-016",
+      "difficulty": "easy",
+      "prompt": "Who opened the first Walmart store in Rogers, Arkansas, in 1962?",
+      "answer": "Sam Walton",
+      "aliases": [
+        "Walton"
+      ],
+      "distractors": [
+        "James Cash Penney",
+        "Sol Price",
+        "George Dayton"
+      ],
+      "fillIn": true,
+      "explanation": "He had already been running Ben Franklin variety stores in small towns.",
+      "tags": [
+        "founders",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-e-017",
+      "difficulty": "easy",
+      "prompt": "In which industry did John D. Rockefeller make his fortune in the late 1800s?",
+      "answer": "Oil",
+      "aliases": [
+        "Petroleum",
+        "Oil refining"
+      ],
+      "distractors": [
+        "Steel",
+        "Railroads",
+        "Tobacco"
+      ],
+      "fillIn": true,
+      "explanation": "He entered the refining business in Cleveland, Ohio, in the 1860s.",
+      "tags": [
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-e-018",
+      "difficulty": "easy",
+      "prompt": "Which metal made Andrew Carnegie one of the richest men of the Gilded Age?",
+      "answer": "Steel",
+      "aliases": [],
+      "distractors": [
+        "Copper",
+        "Silver",
+        "Aluminum"
+      ],
+      "fillIn": true,
+      "explanation": "Carnegie later gave most of his fortune away, funding more than 2,500 libraries.",
+      "tags": [
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-e-019",
+      "difficulty": "easy",
+      "prompt": "What clothing item did Levi Strauss and Jacob Davis patent with copper rivets in 1873?",
+      "answer": "Blue jeans",
+      "aliases": [
+        "Jeans",
+        "Denim jeans",
+        "Riveted pants",
+        "Pants",
+        "Overalls",
+        "Waist overalls"
+      ],
+      "distractors": [
+        "Work boots",
+        "Suspenders",
+        "Raincoats"
+      ],
+      "fillIn": false,
+      "explanation": "Davis, a tailor in Reno, Nevada, had the idea of using rivets to stop pockets tearing.",
+      "tags": [
+        "brands",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-020",
+      "difficulty": "easy",
+      "prompt": "Which soft drink did Atlanta pharmacist John Pemberton create in 1886?",
+      "answer": "Coca-Cola",
+      "aliases": [
+        "Coke"
+      ],
+      "distractors": [
+        "Dr Pepper",
+        "Pepsi",
+        "7 Up"
+      ],
+      "fillIn": true,
+      "explanation": "His bookkeeper, Frank Robinson, suggested the name and wrote out the script logo.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-021",
+      "difficulty": "easy",
+      "prompt": "What red-and-white design is the logo of the store chain Target?",
+      "answer": "A bullseye",
+      "aliases": [
+        "Bull's eye",
+        "Target",
+        "Concentric circles"
+      ],
+      "distractors": [
+        "A shopping cart",
+        "A star",
+        "An arrow"
+      ],
+      "fillIn": false,
+      "explanation": "The 1962 original had several rings; it was simplified to one ring and a dot in 1968.",
+      "tags": [
+        "brands",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-e-022",
+      "difficulty": "easy",
+      "prompt": "What is the name for a small office workspace enclosed by partitions rather than full walls?",
+      "answer": "Cubicle",
+      "aliases": [
+        "Cube",
+        "Office cubicle"
+      ],
+      "distractors": [
+        "Corner office",
+        "Boardroom",
+        "Mailroom"
+      ],
+      "fillIn": true,
+      "explanation": "The comic strip Dilbert is famous for poking fun at life in one.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-e-023",
+      "difficulty": "easy",
+      "prompt": "Which office custom lets workers skip formal clothes on the last day of the usual work week?",
+      "answer": "Casual Friday",
+      "aliases": [
+        "Dress-down Friday",
+        "Casual Fridays"
+      ],
+      "distractors": [
+        "Black Friday",
+        "Good Friday",
+        "Hump Day"
+      ],
+      "fillIn": false,
+      "explanation": "The idea is often traced to Hawaii, where \"Aloha Friday\" encouraged aloha shirts at work.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-e-024",
+      "difficulty": "easy",
+      "prompt": "Which candy was advertised with a promise that it melts in your mouth, not in your hands?",
+      "answer": "M&M's",
+      "aliases": [
+        "M and M's"
+      ],
+      "distractors": [
+        "Skittles",
+        "Hershey's Kisses",
+        "Junior Mints"
+      ],
+      "fillIn": true,
+      "explanation": "They went on sale in 1941 and were included in American soldiers' rations.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-025",
+      "difficulty": "easy",
+      "prompt": "Which breakfast cereal is advertised by Snap, Crackle and Pop?",
+      "answer": "Rice Krispies",
+      "aliases": [
+        "Kellogg's Rice Krispies"
+      ],
+      "distractors": [
+        "Corn Flakes",
+        "Cheerios",
+        "Cocoa Puffs"
+      ],
+      "fillIn": true,
+      "explanation": "The names imitate the noise the cereal makes when milk is poured on it.",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-026",
+      "difficulty": "easy",
+      "prompt": "Which chocolate company shares its name with the Pennsylvania town that its founder Milton built?",
+      "answer": "Hershey",
+      "aliases": [
+        "Hershey's",
+        "The Hershey Company"
+      ],
+      "distractors": [
+        "Whitman's",
+        "Ghirardelli",
+        "Russell Stover"
+      ],
+      "fillIn": true,
+      "explanation": "Milton had earlier made his money in caramels, selling that business for $1 million in 1900.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-027",
+      "difficulty": "easy",
+      "prompt": "Which video rental chain with a blue-and-yellow ticket logo filed for bankruptcy in 2010?",
+      "answer": "Blockbuster",
+      "aliases": [
+        "Blockbuster Video"
+      ],
+      "distractors": [
+        "Hollywood Video",
+        "Family Video",
+        "Movie Gallery"
+      ],
+      "fillIn": true,
+      "explanation": "Its first store opened in Dallas, Texas, in 1985.",
+      "tags": [
+        "retail",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-e-028",
+      "difficulty": "easy",
+      "prompt": "Which company, founded in 1997, first became known for mailing DVDs in red envelopes?",
+      "answer": "Netflix",
+      "aliases": [],
+      "distractors": [
+        "Redbox",
+        "Hulu",
+        "TiVo"
+      ],
+      "fillIn": true,
+      "explanation": "It was founded in Scotts Valley, California, by Reed Hastings and Marc Randolph.",
+      "tags": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-e-029",
+      "difficulty": "easy",
+      "prompt": "Which search engine company did Stanford students Larry Page and Sergey Brin found in 1998?",
+      "answer": "Google",
+      "aliases": [],
+      "distractors": [
+        "Yahoo",
+        "AltaVista",
+        "Lycos"
+      ],
+      "fillIn": true,
+      "explanation": "The name is a play on the word for the number one followed by 100 zeros.",
+      "tags": [
+        "technology",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-030",
+      "difficulty": "easy",
+      "prompt": "Which social network did Mark Zuckerberg launch from his Harvard dorm room in 2004?",
+      "answer": "Facebook",
+      "aliases": [
+        "TheFacebook"
+      ],
+      "distractors": [
+        "MySpace",
+        "Friendster",
+        "LinkedIn"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a site for Harvard students before opening to other colleges.",
+      "tags": [
+        "technology",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-031",
+      "difficulty": "easy",
+      "prompt": "What shape is hidden between the letters E and x in the FedEx logo introduced in 1994?",
+      "answer": "An arrow",
+      "aliases": [],
+      "distractors": [
+        "A star",
+        "An airplane",
+        "A heart"
+      ],
+      "fillIn": true,
+      "explanation": "The logo was created by designer Lindon Leader at the firm Landor Associates.",
+      "tags": [
+        "brands",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-e-032",
+      "difficulty": "easy",
+      "prompt": "What color are the trucks and uniforms that the delivery company UPS is famous for?",
+      "answer": "Brown",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Yellow",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "The company began as a Seattle messenger service in 1907.",
+      "tags": [
+        "brands",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-e-033",
+      "difficulty": "easy",
+      "prompt": "What shape were the hamburger patties that Wendy's served when it opened in 1969?",
+      "answer": "Square",
+      "aliases": [
+        "Squares"
+      ],
+      "distractors": [
+        "Round",
+        "Hexagonal",
+        "Triangular"
+      ],
+      "fillIn": true,
+      "explanation": "The corners stick out past the bun, so customers can see the meat.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-034",
+      "difficulty": "easy",
+      "prompt": "Which hamburger chain is known as the home of the Whopper?",
+      "answer": "Burger King",
+      "aliases": [],
+      "distractors": [
+        "Hardee's",
+        "Carl's Jr.",
+        "White Castle"
+      ],
+      "fillIn": true,
+      "explanation": "The Whopper was introduced in 1957 at a price of 37 cents.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-035",
+      "difficulty": "easy",
+      "prompt": "Which fashion doll did Mattel introduce at a New York toy fair in 1959?",
+      "answer": "Barbie",
+      "aliases": [],
+      "distractors": [
+        "Raggedy Ann",
+        "Chatty Cathy",
+        "Betsy Wetsy"
+      ],
+      "fillIn": true,
+      "explanation": "She made her debut in a black-and-white striped swimsuit.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-036",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle is Harley-Davidson, founded in Milwaukee in 1903, famous for making?",
+      "answer": "Motorcycles",
+      "aliases": [
+        "Motorbikes",
+        "Motorcycle",
+        "Bikes"
+      ],
+      "distractors": [
+        "Tractors",
+        "Fire engines",
+        "School buses"
+      ],
+      "fillIn": true,
+      "explanation": "Its founders were William Harley and the Davidson brothers.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-e-037",
+      "difficulty": "easy",
+      "prompt": "Which tissue brand, launched in 1924, became an everyday American word for any facial tissue?",
+      "answer": "Kleenex",
+      "aliases": [],
+      "distractors": [
+        "Charmin",
+        "Puffs",
+        "Scott"
+      ],
+      "fillIn": true,
+      "explanation": "It was first marketed as a way to remove cold cream, not for blowing noses.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-038",
+      "difficulty": "easy",
+      "prompt": "What two-word nickname did the huge, wide-body Boeing 747 earn after its 1969 first flight?",
+      "answer": "Jumbo Jet",
+      "aliases": [
+        "Jumbo"
+      ],
+      "distractors": [
+        "Spruce Goose",
+        "Flying Tiger",
+        "Super Chief"
+      ],
+      "fillIn": true,
+      "explanation": "Another nickname was \"Queen of the Skies\".",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-e-039",
+      "difficulty": "easy",
+      "prompt": "In an office, what do the letters HR stand for?",
+      "answer": "Human resources",
+      "aliases": [],
+      "distractors": [
+        "Hiring records",
+        "Head receptionist",
+        "House rules"
+      ],
+      "fillIn": true,
+      "explanation": "The department handles matters such as hiring, benefits and workplace policies.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-e-040",
+      "difficulty": "easy",
+      "prompt": "Which Manhattan street's name is used as shorthand for the American financial industry?",
+      "answer": "Wall Street",
+      "aliases": [
+        "Wall St"
+      ],
+      "distractors": [
+        "Broadway",
+        "Madison Avenue",
+        "Park Avenue"
+      ],
+      "fillIn": true,
+      "explanation": "A barrier built by Dutch colonists in the 1600s once stood along its path.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-e-041",
+      "difficulty": "easy",
+      "prompt": "What bronze animal did sculptor Arturo Di Modica leave on a New York street without permission in 1989?",
+      "answer": "A bull",
+      "aliases": [
+        "Charging Bull",
+        "Wall Street bull"
+      ],
+      "distractors": [
+        "A bear",
+        "A lion",
+        "An eagle"
+      ],
+      "fillIn": true,
+      "explanation": "He set it down outside the New York Stock Exchange in December 1989, and it was soon moved to nearby Bowling Green.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-e-042",
+      "difficulty": "easy",
+      "prompt": "Which Midwestern city is known as the Motor City?",
+      "answer": "Detroit",
+      "aliases": [
+        "Detroit, Michigan"
+      ],
+      "distractors": [
+        "Cleveland",
+        "Chicago",
+        "Indianapolis"
+      ],
+      "fillIn": true,
+      "explanation": "The city's name also became shorthand for the American auto industry.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-e-043",
+      "difficulty": "easy",
+      "prompt": "Which kitchen staple is sold by the Morton brand, whose logo is a girl with an umbrella?",
+      "answer": "Salt",
+      "aliases": [
+        "Table salt"
+      ],
+      "distractors": [
+        "Flour",
+        "Sugar",
+        "Pepper"
+      ],
+      "fillIn": true,
+      "explanation": "The slogan \"When It Rains It Pours\" boasted that it would not clump in damp weather.",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-044",
+      "difficulty": "easy",
+      "prompt": "Which ice cream company did two childhood friends open in a former Vermont gas station in 1978?",
+      "answer": "Ben & Jerry's",
+      "aliases": [
+        "Ben and Jerry's",
+        "Ben and Jerry"
+      ],
+      "distractors": [
+        "Baskin-Robbins",
+        "Breyers",
+        "Dairy Queen"
+      ],
+      "fillIn": true,
+      "explanation": "The founders learned the trade through a $5 correspondence course from Penn State.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-045",
+      "difficulty": "easy",
+      "prompt": "Which 24-hour cable news network did Ted Turner launch in 1980?",
+      "answer": "CNN",
+      "aliases": [
+        "Cable News Network"
+      ],
+      "distractors": [
+        "Fox News",
+        "MSNBC",
+        "C-SPAN"
+      ],
+      "fillIn": true,
+      "explanation": "It went on the air from Atlanta on June 1, 1980.",
+      "tags": [
+        "media",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-e-046",
+      "difficulty": "easy",
+      "prompt": "Which drink was promoted by the 1990s ads in which celebrities wore a white \"mustache\"?",
+      "answer": "Milk",
+      "aliases": [],
+      "distractors": [
+        "Orange juice",
+        "Coffee",
+        "Root beer"
+      ],
+      "fillIn": true,
+      "explanation": "A separate California campaign from 1993 asked whether you had \"got\" any.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-e-047",
+      "difficulty": "easy",
+      "prompt": "What color are the aprons that made Home Depot workers easy to spot from the chain's early days?",
+      "answer": "Orange",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Red",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "The chain's first two stores opened in Atlanta in 1979.",
+      "tags": [
+        "retail",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-e-048",
+      "difficulty": "easy",
+      "prompt": "Which department store's Thanksgiving Day parade in New York was first held in 1924?",
+      "answer": "Macy's",
+      "aliases": [],
+      "distractors": [
+        "Bloomingdale's",
+        "Gimbels",
+        "Saks Fifth Avenue"
+      ],
+      "fillIn": true,
+      "explanation": "Live animals from the Central Park Zoo marched in the first parade.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-e-049",
+      "difficulty": "easy",
+      "prompt": "Which device did Steve Jobs unveil on stage in January 2007, calling it a phone, an iPod and more?",
+      "answer": "iPhone",
+      "aliases": [
+        "Apple iPhone"
+      ],
+      "distractors": [
+        "iPad",
+        "iMac",
+        "Apple Watch"
+      ],
+      "fillIn": true,
+      "explanation": "It went on sale in the United States on June 29, 2007.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-e-050",
+      "difficulty": "easy",
+      "prompt": "What animal is Geoffrey, the longtime mascot of the store chain Toys \"R\" Us?",
+      "answer": "A giraffe",
+      "aliases": [],
+      "distractors": [
+        "A zebra",
+        "An elephant",
+        "A kangaroo"
+      ],
+      "fillIn": true,
+      "explanation": "Before he was called Geoffrey, the character was known as Dr. G. Raffe.",
+      "tags": [
+        "brands",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-m-001",
+      "difficulty": "medium",
+      "prompt": "What name was popularly given to the reformulated cola whose April 1985 launch set off protests?",
+      "answer": "New Coke",
+      "aliases": [
+        "New Coca-Cola"
+      ],
+      "distractors": [
+        "Crystal Pepsi",
+        "Tab",
+        "Pepsi Free"
+      ],
+      "fillIn": true,
+      "explanation": "The old formula was back on shelves within three months as \"Coca-Cola Classic\".",
+      "tags": [
+        "flops-and-scandals",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-m-002",
+      "difficulty": "medium",
+      "prompt": "Which Houston energy company filed for bankruptcy in December 2001 after an accounting fraud?",
+      "answer": "Enron",
+      "aliases": [
+        "Enron Corporation"
+      ],
+      "distractors": [
+        "Dynegy",
+        "Halliburton",
+        "Tenneco"
+      ],
+      "fillIn": true,
+      "explanation": "It had been formed in 1985 by a merger of two natural gas pipeline companies.",
+      "tags": [
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-m-003",
+      "difficulty": "medium",
+      "prompt": "Which car brand, launched for the 1958 model year, became a byword for a marketing flop?",
+      "answer": "Edsel",
+      "aliases": [
+        "Ford Edsel"
+      ],
+      "distractors": [
+        "Saturn",
+        "Pontiac",
+        "Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after Henry Ford's son and was dropped in November 1959.",
+      "tags": [
+        "flops-and-scandals",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-m-004",
+      "difficulty": "medium",
+      "prompt": "Which 1890 law was the first federal act to outlaw monopolistic business practices?",
+      "answer": "Sherman Antitrust Act",
+      "aliases": [
+        "Sherman Act",
+        "Sherman Anti-Trust Act"
+      ],
+      "distractors": [
+        "Clayton Antitrust Act",
+        "Wagner Act",
+        "Glass-Steagall Act"
+      ],
+      "fillIn": false,
+      "explanation": "It was named after its main author, a U.S. senator from Ohio.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-m-005",
+      "difficulty": "medium",
+      "prompt": "Which company founded by John D. Rockefeller was broken up by the Supreme Court in 1911?",
+      "answer": "Standard Oil",
+      "aliases": [
+        "Standard Oil Company",
+        "Standard Oil of New Jersey"
+      ],
+      "distractors": [
+        "Gulf Oil",
+        "Texaco",
+        "Sinclair Oil"
+      ],
+      "fillIn": true,
+      "explanation": "Its pieces included the forerunners of Exxon, Mobil and Chevron.",
+      "tags": [
+        "deals-and-law",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-m-006",
+      "difficulty": "medium",
+      "prompt": "What steel giant did J. P. Morgan and his partners create in 1901 by buying out Andrew Carnegie?",
+      "answer": "U.S. Steel",
+      "aliases": [
+        "United States Steel",
+        "US Steel",
+        "United States Steel Corporation"
+      ],
+      "distractors": [
+        "Bethlehem Steel",
+        "Republic Steel",
+        "Inland Steel"
+      ],
+      "fillIn": true,
+      "explanation": "It was capitalized at $1.4 billion, making it the first billion-dollar corporation.",
+      "tags": [
+        "titans",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-m-007",
+      "difficulty": "medium",
+      "prompt": "Which retailer grew from a watch-selling sideline started in 1886 by a Minnesota railroad agent?",
+      "answer": "Sears",
+      "aliases": [
+        "Sears, Roebuck",
+        "Sears, Roebuck and Company",
+        "Sears Roebuck & Co."
+      ],
+      "distractors": [
+        "Macy's",
+        "Woolworth's",
+        "J.C. Penney"
+      ],
+      "fillIn": true,
+      "explanation": "Its mail-order catalog even sold kits for building whole houses between 1908 and 1940.",
+      "tags": [
+        "retail",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-m-008",
+      "difficulty": "medium",
+      "prompt": "Which milkshake-mixer salesman turned the McDonald brothers' restaurant idea into a national chain?",
+      "answer": "Ray Kroc",
+      "aliases": [
+        "Kroc"
+      ],
+      "distractors": [
+        "Glen Bell",
+        "Harland Sanders",
+        "Carl Karcher"
+      ],
+      "fillIn": true,
+      "explanation": "He opened his first one in Des Plaines, Illinois, in 1955 and bought the brothers out in 1961.",
+      "tags": [
+        "founders",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-m-009",
+      "difficulty": "medium",
+      "prompt": "Who founded a hamburger chain in Columbus, Ohio, in 1969 and later starred in its commercials?",
+      "answer": "Dave Thomas",
+      "aliases": [],
+      "distractors": [
+        "Carl Karcher",
+        "Tom Monaghan",
+        "Ray Kroc"
+      ],
+      "fillIn": true,
+      "explanation": "He named the restaurant after his daughter Melinda, whose nickname was Wendy.",
+      "tags": [
+        "founders",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the name of Nike's curved check-mark logo?",
+      "answer": "Swoosh",
+      "aliases": [
+        "The Nike Swoosh"
+      ],
+      "distractors": [
+        "Stripe",
+        "Jumpman",
+        "Vector"
+      ],
+      "fillIn": true,
+      "explanation": "It first appeared on the company's shoes in the early 1970s.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-011",
+      "difficulty": "medium",
+      "prompt": "Which company did two Stanford graduates start in a Palo Alto garage in 1939?",
+      "answer": "Hewlett-Packard",
+      "aliases": [
+        "HP"
+      ],
+      "distractors": [
+        "Intel",
+        "Xerox",
+        "Texas Instruments"
+      ],
+      "fillIn": true,
+      "explanation": "A coin toss is said to have decided whose name came first.",
+      "tags": [
+        "technology",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-m-012",
+      "difficulty": "medium",
+      "prompt": "Which computer company has long been nicknamed \"Big Blue\"?",
+      "answer": "IBM",
+      "aliases": [
+        "International Business Machines"
+      ],
+      "distractors": [
+        "Dell",
+        "Unisys",
+        "Honeywell"
+      ],
+      "fillIn": true,
+      "explanation": "It introduced its System/360 family of mainframe computers in 1964.",
+      "tags": [
+        "technology",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-013",
+      "difficulty": "medium",
+      "prompt": "Which company's 914 machine, introduced in 1959, made office photocopying simple?",
+      "answer": "Xerox",
+      "aliases": [
+        "Haloid Xerox"
+      ],
+      "distractors": [
+        "Canon",
+        "Pitney Bowes",
+        "Remington Rand"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first successful plain-paper copier and could take originals of up to 9 by 14 inches.",
+      "tags": [
+        "technology",
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-m-014",
+      "difficulty": "medium",
+      "prompt": "Which Rochester, New York, company told early camera owners, \"You press the button, we do the rest\"?",
+      "answer": "Kodak",
+      "aliases": [
+        "Eastman Kodak"
+      ],
+      "distractors": [
+        "Bell & Howell",
+        "Bausch & Lomb",
+        "Ansco"
+      ],
+      "fillIn": true,
+      "explanation": "George Eastman introduced the camera in 1888, preloaded with film for 100 pictures.",
+      "tags": [
+        "brands",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-m-015",
+      "difficulty": "medium",
+      "prompt": "Which company, led by Edwin Land and given its name in 1937, became famous for its instant cameras?",
+      "answer": "Polaroid",
+      "aliases": [],
+      "distractors": [
+        "Minolta",
+        "Leica",
+        "Zenith"
+      ],
+      "fillIn": true,
+      "explanation": "Land demonstrated instant photography in 1947, and the first camera went on sale in 1948.",
+      "tags": [
+        "technology",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-m-016",
+      "difficulty": "medium",
+      "prompt": "Which former General Motors executive founded the company that built a stainless-steel sports car in 1981?",
+      "answer": "John DeLorean",
+      "aliases": [
+        "DeLorean",
+        "John Z. DeLorean"
+      ],
+      "distractors": [
+        "Preston Tucker",
+        "Roger Smith",
+        "Malcolm Bricklin"
+      ],
+      "fillIn": true,
+      "explanation": "The gull-wing DMC-12 was assembled at a factory near Belfast, Northern Ireland.",
+      "tags": [
+        "founders",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-m-017",
+      "difficulty": "medium",
+      "prompt": "Which auto executive was fired by Ford in 1978, then led a rival carmaker's turnaround?",
+      "answer": "Lee Iacocca",
+      "aliases": [
+        "Iacocca"
+      ],
+      "distractors": [
+        "Robert McNamara",
+        "Alfred P. Sloan",
+        "Roger Penske"
+      ],
+      "fillIn": true,
+      "explanation": "He helped win federal loan guarantees in 1979 and introduced the minivan in the 1980s.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-m-018",
+      "difficulty": "medium",
+      "prompt": "Which U.S. airline with a blue globe logo stopped flying in December 1991?",
+      "answer": "Pan Am",
+      "aliases": [
+        "Pan American World Airways",
+        "Pan American",
+        "Pan American Airways"
+      ],
+      "distractors": [
+        "Braniff",
+        "Eastern Air Lines",
+        "TWA"
+      ],
+      "fillIn": true,
+      "explanation": "It began in 1927 with a mail route between Key West, Florida, and Havana, Cuba.",
+      "tags": [
+        "transport",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-m-019",
+      "difficulty": "medium",
+      "prompt": "Which airline, sketched out by Rollin King and Herb Kelleher, began flying within Texas in 1971?",
+      "answer": "Southwest Airlines",
+      "aliases": [
+        "Southwest"
+      ],
+      "distractors": [
+        "Continental Airlines",
+        "Allegiant Air",
+        "Delta Air Lines"
+      ],
+      "fillIn": true,
+      "explanation": "Its first routes linked Dallas with Houston and San Antonio.",
+      "tags": [
+        "transport",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-m-020",
+      "difficulty": "medium",
+      "prompt": "In which Tennessee city did Federal Express begin its overnight delivery flights in April 1973?",
+      "answer": "Memphis",
+      "aliases": [
+        "Memphis, Tennessee"
+      ],
+      "distractors": [
+        "Nashville",
+        "Knoxville",
+        "Chattanooga"
+      ],
+      "fillIn": true,
+      "explanation": "On its first night the company delivered 186 packages to 25 U.S. cities.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-m-021",
+      "difficulty": "medium",
+      "prompt": "What colorful bird did NBC introduce as a symbol in 1956 to promote color television?",
+      "answer": "A peacock",
+      "aliases": [],
+      "distractors": [
+        "A parrot",
+        "A toucan",
+        "A pheasant"
+      ],
+      "fillIn": true,
+      "explanation": "NBC was owned at the time by RCA, which made color TV sets.",
+      "tags": [
+        "media",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-022",
+      "difficulty": "medium",
+      "prompt": "What is the term for a rich payout promised to an executive who loses the job in a takeover?",
+      "answer": "Golden parachute",
+      "aliases": [],
+      "distractors": [
+        "Golden handcuffs",
+        "Stock split",
+        "Signing bonus"
+      ],
+      "fillIn": true,
+      "explanation": "A smaller version for ordinary staff is sometimes described as \"tin\".",
+      "tags": [
+        "office-life",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-m-023",
+      "difficulty": "medium",
+      "prompt": "In American business, what do the letters LLC stand for?",
+      "answer": "Limited liability company",
+      "aliases": [],
+      "distractors": [
+        "Licensed local corporation",
+        "Legally listed company",
+        "Lawful lending contract"
+      ],
+      "fillIn": false,
+      "explanation": "Wyoming passed the first state law allowing this kind of business in 1977.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-m-024",
+      "difficulty": "medium",
+      "prompt": "What dangerous-sounding name is given to a shareholder-rights plan used to fight off a hostile takeover?",
+      "answer": "Poison pill",
+      "aliases": [],
+      "distractors": [
+        "White knight",
+        "Greenmail",
+        "Crown jewel"
+      ],
+      "fillIn": true,
+      "explanation": "Lawyer Martin Lipton is credited with inventing the tactic in 1982.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-m-025",
+      "difficulty": "medium",
+      "prompt": "What do dealmakers call a friendly buyer who rescues a company from a hostile takeover?",
+      "answer": "White knight",
+      "aliases": [],
+      "distractors": [
+        "Golden parachute",
+        "Silent partner",
+        "Angel investor"
+      ],
+      "fillIn": true,
+      "explanation": "The unwelcome bidder is sometimes called a black knight.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-m-026",
+      "difficulty": "medium",
+      "prompt": "Who wrote the 1936 bestseller How to Win Friends and Influence People?",
+      "answer": "Dale Carnegie",
+      "aliases": [],
+      "distractors": [
+        "Napoleon Hill",
+        "Norman Vincent Peale",
+        "Stephen Covey"
+      ],
+      "fillIn": false,
+      "explanation": "The book grew out of the public speaking and human relations courses he taught.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-m-027",
+      "difficulty": "medium",
+      "prompt": "In Spencer Johnson's 1998 business fable, what food is missing after someone has moved it?",
+      "answer": "Cheese",
+      "aliases": [],
+      "distractors": [
+        "Bread",
+        "Honey",
+        "Corn"
+      ],
+      "fillIn": true,
+      "explanation": "The characters are two mice, Sniff and Scurry, and two little people, Hem and Haw.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-m-028",
+      "difficulty": "medium",
+      "prompt": "What breed is the dog with a red ring around its eye that became Target's mascot?",
+      "answer": "Bull terrier",
+      "aliases": [
+        "English bull terrier",
+        "Miniature bull terrier"
+      ],
+      "distractors": [
+        "Dalmatian",
+        "Jack Russell terrier",
+        "Beagle"
+      ],
+      "fillIn": true,
+      "explanation": "The dog, called Bullseye, first appeared in the chain's advertising in 1999.",
+      "tags": [
+        "brands",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-m-029",
+      "difficulty": "medium",
+      "prompt": "Which fictional homemaker's name was invented in 1921 to sign replies to customers' baking questions?",
+      "answer": "Betty Crocker",
+      "aliases": [],
+      "distractors": [
+        "Aunt Jemima",
+        "Sara Lee",
+        "Mrs. Butterworth"
+      ],
+      "fillIn": true,
+      "explanation": "She was created by the Washburn-Crosby milling company, a forerunner of General Mills.",
+      "tags": [
+        "brands",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-m-030",
+      "difficulty": "medium",
+      "prompt": "Which food company's name is a shortened form of \"National Biscuit Company\"?",
+      "answer": "Nabisco",
+      "aliases": [],
+      "distractors": [
+        "Keebler",
+        "Sunshine",
+        "Pepperidge Farm"
+      ],
+      "fillIn": true,
+      "explanation": "National Biscuit was formed by a merger in 1898 and promoted Uneeda Biscuits.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-031",
+      "difficulty": "medium",
+      "prompt": "Which sandwich cookie introduced in 1912 was a rival to the older Hydrox?",
+      "answer": "Oreo",
+      "aliases": [
+        "Oreo cookie"
+      ],
+      "distractors": [
+        "Fig Newton",
+        "Nutter Butter",
+        "Chips Ahoy!"
+      ],
+      "fillIn": true,
+      "explanation": "The first ones were made at a factory in New York City's Chelsea neighborhood.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-032",
+      "difficulty": "medium",
+      "prompt": "Which Minnesota company introduced Post-it Notes across the United States in 1980?",
+      "answer": "3M",
+      "aliases": [
+        "Minnesota Mining and Manufacturing"
+      ],
+      "distractors": [
+        "Avery Dennison",
+        "Staples",
+        "General Mills"
+      ],
+      "fillIn": true,
+      "explanation": "Scientist Spencer Silver created the weak adhesive in 1968 while trying to make a strong one.",
+      "tags": [
+        "office-life",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Michigan city became famous as the home of the Kellogg and Post cereal companies?",
+      "answer": "Battle Creek",
+      "aliases": [
+        "Battle Creek, Michigan"
+      ],
+      "distractors": [
+        "Grand Rapids",
+        "Kalamazoo",
+        "Flint"
+      ],
+      "fillIn": true,
+      "explanation": "John Harvey Kellogg ran a well-known sanitarium there.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-m-034",
+      "difficulty": "medium",
+      "prompt": "Which brand of plastic food containers became famous for being sold at home parties?",
+      "answer": "Tupperware",
+      "aliases": [],
+      "distractors": [
+        "Rubbermaid",
+        "Pyrex",
+        "Corelle"
+      ],
+      "fillIn": true,
+      "explanation": "Saleswoman Brownie Wise led the home-party strategy in the 1950s.",
+      "tags": [
+        "brands",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-m-035",
+      "difficulty": "medium",
+      "prompt": "What color are the Cadillacs that Mary Kay Cosmetics famously awarded to its top sellers?",
+      "answer": "Pink",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Gold",
+        "Lavender"
+      ],
+      "fillIn": true,
+      "explanation": "Mary Kay Ash had founded the company in Dallas in 1963.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-036",
+      "difficulty": "medium",
+      "prompt": "Which hotelier bought his first hotel, the Mobley, in Cisco, Texas, in 1919?",
+      "answer": "Conrad Hilton",
+      "aliases": [
+        "Hilton",
+        "Conrad N. Hilton"
+      ],
+      "distractors": [
+        "J. Willard Marriott",
+        "Kemmons Wilson",
+        "Ellsworth Statler"
+      ],
+      "fillIn": true,
+      "explanation": "The first hotel to carry his name opened in Dallas in 1925.",
+      "tags": [
+        "founders",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-m-037",
+      "difficulty": "medium",
+      "prompt": "To which city did Boeing move its corporate headquarters from Seattle in 2001?",
+      "answer": "Chicago",
+      "aliases": [
+        "Chicago, Illinois"
+      ],
+      "distractors": [
+        "Dallas",
+        "Denver",
+        "Atlanta"
+      ],
+      "fillIn": true,
+      "explanation": "Dallas and Denver were the other finalists.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-m-038",
+      "difficulty": "medium",
+      "prompt": "Which internet company agreed in January 2000 to merge with Time Warner?",
+      "answer": "AOL",
+      "aliases": [
+        "America Online"
+      ],
+      "distractors": [
+        "Yahoo",
+        "Netscape",
+        "EarthLink"
+      ],
+      "fillIn": true,
+      "explanation": "The combined company took a loss of nearly $99 billion for 2002, and the two split in 2009.",
+      "tags": [
+        "deals-and-law",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-m-039",
+      "difficulty": "medium",
+      "prompt": "Which telephone giant was broken up into regional companies on January 1, 1984?",
+      "answer": "AT&T",
+      "aliases": [
+        "ATT",
+        "Bell System",
+        "Ma Bell",
+        "American Telephone and Telegraph",
+        "Bell"
+      ],
+      "distractors": [
+        "GTE",
+        "MCI",
+        "Sprint"
+      ],
+      "fillIn": true,
+      "explanation": "The seven new regional companies were nicknamed the \"Baby Bells\".",
+      "tags": [
+        "deals-and-law",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-m-040",
+      "difficulty": "medium",
+      "prompt": "What kind of medical test did the failed startup Theranos falsely claim to have revolutionized?",
+      "answer": "Blood tests",
+      "aliases": [
+        "Blood testing",
+        "Blood test",
+        "Blood"
+      ],
+      "distractors": [
+        "Eye exams",
+        "X-rays",
+        "Allergy tests"
+      ],
+      "fillIn": true,
+      "explanation": "Founder Elizabeth Holmes was convicted of defrauding investors in January 2022.",
+      "tags": [
+        "flops-and-scandals",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-m-041",
+      "difficulty": "medium",
+      "prompt": "Which dot-com retailer with a sock-puppet mascot announced it was closing in November 2000?",
+      "answer": "Pets.com",
+      "aliases": [
+        "Pets dot com"
+      ],
+      "distractors": [
+        "Webvan",
+        "eToys",
+        "Kozmo.com"
+      ],
+      "fillIn": true,
+      "explanation": "It had gone public on the Nasdaq in February of that same year.",
+      "tags": [
+        "flops-and-scandals",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-m-042",
+      "difficulty": "medium",
+      "prompt": "Which automaker created the Saturn brand in the 1980s to compete with Japanese small cars?",
+      "answer": "General Motors",
+      "aliases": [
+        "GM"
+      ],
+      "distractors": [
+        "Chrysler",
+        "Ford",
+        "American Motors"
+      ],
+      "fillIn": true,
+      "explanation": "The cars were built in Spring Hill, Tennessee.",
+      "tags": [
+        "transport",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-043",
+      "difficulty": "medium",
+      "prompt": "Which word completes the slogan Avis adopted in 1962 as the No. 2 car rental firm: \"We try...\"?",
+      "answer": "Harder",
+      "aliases": [],
+      "distractors": [
+        "Everything",
+        "Faster",
+        "Again"
+      ],
+      "fillIn": true,
+      "explanation": "The ads made a selling point of trailing Hertz.",
+      "tags": [
+        "brands",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-m-044",
+      "difficulty": "medium",
+      "prompt": "Which chipmaker put stickers with its name and the word \"Inside\" on computers from 1991?",
+      "answer": "Intel",
+      "aliases": [
+        "Intel Corporation"
+      ],
+      "distractors": [
+        "AMD",
+        "Motorola",
+        "Cyrix"
+      ],
+      "fillIn": true,
+      "explanation": "It was founded in 1968 by Robert Noyce and Gordon Moore.",
+      "tags": [
+        "technology",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-045",
+      "difficulty": "medium",
+      "prompt": "Which newspaper baron built a vast hilltop castle at San Simeon, California?",
+      "answer": "William Randolph Hearst",
+      "aliases": [
+        "Hearst",
+        "W.R. Hearst"
+      ],
+      "distractors": [
+        "Joseph Pulitzer",
+        "Henry Luce",
+        "Robert McCormick"
+      ],
+      "fillIn": true,
+      "explanation": "Architect Julia Morgan designed the estate and worked on it for almost three decades.",
+      "tags": [
+        "media",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-m-046",
+      "difficulty": "medium",
+      "prompt": "Which sports network went on the air from Bristol, Connecticut, in September 1979?",
+      "answer": "ESPN",
+      "aliases": [],
+      "distractors": [
+        "Fox Sports",
+        "TNT",
+        "The Golf Channel"
+      ],
+      "fillIn": true,
+      "explanation": "Its first program was an edition of SportsCenter.",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "corp-m-047",
+      "difficulty": "medium",
+      "prompt": "Which company sent its last telegram in January 2006?",
+      "answer": "Western Union",
+      "aliases": [],
+      "distractors": [
+        "Wells Fargo",
+        "Bell Atlantic",
+        "American Express"
+      ],
+      "fillIn": true,
+      "explanation": "It completed the first transcontinental telegraph line in 1861.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-m-048",
+      "difficulty": "medium",
+      "prompt": "Which pain reliever was pulled from U.S. stores in 1982 after someone tampered with capsules?",
+      "answer": "Tylenol",
+      "aliases": [
+        "Extra Strength Tylenol"
+      ],
+      "distractors": [
+        "Bayer",
+        "Excedrin",
+        "Advil"
+      ],
+      "fillIn": true,
+      "explanation": "Its maker, Johnson & Johnson, brought it back in tamper-resistant packaging.",
+      "tags": [
+        "flops-and-scandals",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-m-049",
+      "difficulty": "medium",
+      "prompt": "Which store chain made the \"blue light special\" famous?",
+      "answer": "Kmart",
+      "aliases": [],
+      "distractors": [
+        "Sam's Club",
+        "Zayre",
+        "Woolco"
+      ],
+      "fillIn": true,
+      "explanation": "The sudden in-store sales, announced with a flashing light, date from 1965.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-m-050",
+      "difficulty": "medium",
+      "prompt": "Which clear cola did Pepsi launch nationally in 1992 and drop soon afterward?",
+      "answer": "Crystal Pepsi",
+      "aliases": [],
+      "distractors": [
+        "Tab Clear",
+        "Pepsi Blue",
+        "Pepsi AM"
+      ],
+      "fillIn": true,
+      "explanation": "It was caffeine-free and sold with the idea that clear meant pure.",
+      "tags": [
+        "flops-and-scandals",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-h-001",
+      "difficulty": "hard",
+      "prompt": "Which accounting firm's 2002 obstruction conviction was overturned by the Supreme Court in 2005?",
+      "answer": "Arthur Andersen",
+      "aliases": [
+        "Andersen",
+        "Arthur Andersen LLP"
+      ],
+      "distractors": [
+        "Ernst & Young",
+        "Deloitte & Touche",
+        "Coopers & Lybrand"
+      ],
+      "fillIn": true,
+      "explanation": "Its Houston office had shredded documents about a major client's audits.",
+      "tags": [
+        "flops-and-scandals",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-h-002",
+      "difficulty": "hard",
+      "prompt": "Which railroad holding company did the Supreme Court order dissolved in 1904?",
+      "answer": "Northern Securities",
+      "aliases": [
+        "Northern Securities Company"
+      ],
+      "distractors": [
+        "Southern Pacific",
+        "Alleghany Corporation",
+        "Pennsylvania Company"
+      ],
+      "fillIn": true,
+      "explanation": "The case helped give President Theodore Roosevelt his reputation as a \"trust buster\".",
+      "tags": [
+        "deals-and-law",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-003",
+      "difficulty": "hard",
+      "prompt": "Which Motorola engineer made the first public call on a handheld cellular phone, in New York in 1973?",
+      "answer": "Martin Cooper",
+      "aliases": [
+        "Marty Cooper",
+        "Cooper"
+      ],
+      "distractors": [
+        "Joel Engel",
+        "Robert Noyce",
+        "Jack Kilby"
+      ],
+      "fillIn": true,
+      "explanation": "He phoned Joel Engel, his rival at Bell Labs, from a Manhattan sidewalk.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-h-004",
+      "difficulty": "hard",
+      "prompt": "Which retailer opened a store called the Golden Rule in Kemmerer, Wyoming, in 1902 and built a national chain from it?",
+      "answer": "J. C. Penney",
+      "aliases": [
+        "James Cash Penney",
+        "JC Penney",
+        "J.C. Penney",
+        "James Penney",
+        "Penney"
+      ],
+      "distractors": [
+        "Sebastian Kresge",
+        "Marshall Field",
+        "Rowland Macy"
+      ],
+      "fillIn": true,
+      "explanation": "His middle name really was Cash.",
+      "tags": [
+        "retail",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-h-005",
+      "difficulty": "hard",
+      "prompt": "Which sleeping-car magnate built a company town for his workers near Chicago in the 1880s?",
+      "answer": "George Pullman",
+      "aliases": [
+        "Pullman"
+      ],
+      "distractors": [
+        "George Westinghouse",
+        "Marshall Field",
+        "Philip Armour"
+      ],
+      "fillIn": true,
+      "explanation": "Wage cuts without matching rent cuts led to a famous strike there in 1894.",
+      "tags": [
+        "titans",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-006",
+      "difficulty": "hard",
+      "prompt": "Who founded General Motors in 1908, lost control of it twice, and died nearly broke?",
+      "answer": "William C. Durant",
+      "aliases": [
+        "Billy Durant",
+        "William Durant",
+        "Durant",
+        "William Crapo Durant"
+      ],
+      "distractors": [
+        "Ransom Olds",
+        "Henry Leland",
+        "Walter Chrysler"
+      ],
+      "fillIn": true,
+      "explanation": "Between his two spells in charge he cofounded Chevrolet with a Swiss-born racing driver.",
+      "tags": [
+        "founders",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-007",
+      "difficulty": "hard",
+      "prompt": "Which longtime General Motors leader wrote the 1964 memoir \"My Years with General Motors\"?",
+      "answer": "Alfred P. Sloan",
+      "aliases": [
+        "Alfred Sloan",
+        "Sloan",
+        "Alfred P. Sloan Jr."
+      ],
+      "distractors": [
+        "Charles Wilson",
+        "Harley Earl",
+        "John Raskob"
+      ],
+      "fillIn": true,
+      "explanation": "He became the company's president in 1923.",
+      "tags": [
+        "transport",
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-h-008",
+      "difficulty": "hard",
+      "prompt": "Which entrepreneur's carmaking venture built only 51 cars, counting the prototype, in 1947-48?",
+      "answer": "Preston Tucker",
+      "aliases": [
+        "Tucker"
+      ],
+      "distractors": [
+        "Henry J. Kaiser",
+        "Powel Crosley",
+        "John DeLorean"
+      ],
+      "fillIn": false,
+      "explanation": "He was acquitted of fraud in 1950, and Francis Ford Coppola made a film about him in 1988.",
+      "tags": [
+        "flops-and-scandals",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-009",
+      "difficulty": "hard",
+      "prompt": "Which engineer wrote the 1911 book \"The Principles of Scientific Management\"?",
+      "answer": "Frederick Winslow Taylor",
+      "aliases": [
+        "Frederick Taylor",
+        "Frederick W. Taylor",
+        "Taylor"
+      ],
+      "distractors": [
+        "Frank Gilbreth",
+        "Henry Gantt",
+        "Peter Drucker"
+      ],
+      "fillIn": true,
+      "explanation": "His time studies broke jobs into small steps measured with a stopwatch.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-h-010",
+      "difficulty": "hard",
+      "prompt": "Which 1982 bestseller by Tom Peters and Robert Waterman studied well-run American companies?",
+      "answer": "In Search of Excellence",
+      "aliases": [],
+      "distractors": [
+        "Built to Last",
+        "The One Minute Manager",
+        "Good to Great"
+      ],
+      "fillIn": false,
+      "explanation": "Both authors had worked as management consultants.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-h-011",
+      "difficulty": "hard",
+      "prompt": "Which 1997 business book by Clayton Christensen popularized the idea of disruptive innovation?",
+      "answer": "The Innovator's Dilemma",
+      "aliases": [
+        "Innovator's Dilemma"
+      ],
+      "distractors": [
+        "Crossing the Chasm",
+        "Blue Ocean Strategy",
+        "The Tipping Point"
+      ],
+      "fillIn": false,
+      "explanation": "One of its main case studies is the computer disk drive industry.",
+      "tags": [
+        "office-life",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-h-012",
+      "difficulty": "hard",
+      "prompt": "Which Michigan furniture maker's \"Action Office\" system led to the modern cubicle?",
+      "answer": "Herman Miller",
+      "aliases": [],
+      "distractors": [
+        "Steelcase",
+        "Haworth",
+        "Knoll"
+      ],
+      "fillIn": true,
+      "explanation": "Its designer, Robert Propst, later criticized the way companies used his idea.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-h-013",
+      "difficulty": "hard",
+      "prompt": "Which company's 1988 leveraged buyout is the subject of the book \"Barbarians at the Gate\"?",
+      "answer": "RJR Nabisco",
+      "aliases": [
+        "R.J.R. Nabisco"
+      ],
+      "distractors": [
+        "Beatrice Foods",
+        "Philip Morris",
+        "Kraft"
+      ],
+      "fillIn": true,
+      "explanation": "The buyout firm Kohlberg Kravis Roberts won the bidding at about $25 billion.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-h-014",
+      "difficulty": "hard",
+      "prompt": "Who cofounded Time magazine in 1923 and later started Fortune and Life?",
+      "answer": "Henry Luce",
+      "aliases": [
+        "Luce",
+        "Henry R. Luce"
+      ],
+      "distractors": [
+        "DeWitt Wallace",
+        "William Randolph Hearst",
+        "Malcolm Forbes"
+      ],
+      "fillIn": true,
+      "explanation": "Fortune first appeared in February 1930, just months after the stock market crash.",
+      "tags": [
+        "media",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-h-015",
+      "difficulty": "hard",
+      "prompt": "Which Chicago firm issued its first mail-order catalog for farmers, a single sheet, in 1872?",
+      "answer": "Montgomery Ward",
+      "aliases": [
+        "Montgomery Ward & Co.",
+        "Wards"
+      ],
+      "distractors": [
+        "Carson Pirie Scott",
+        "Spiegel",
+        "Marshall Field's"
+      ],
+      "fillIn": true,
+      "explanation": "One of its copywriters created Rudolph the Red-Nosed Reindeer for a 1939 giveaway booklet.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-h-016",
+      "difficulty": "hard",
+      "prompt": "Whose five-and-dime fortune paid for a New York tower that was the world's tallest building in 1913?",
+      "answer": "Frank W. Woolworth",
+      "aliases": [
+        "F. W. Woolworth",
+        "Woolworth",
+        "Frank Winfield Woolworth",
+        "Frank Woolworth"
+      ],
+      "distractors": [
+        "S. S. Kresge",
+        "Walter Chrysler",
+        "J. C. Penney"
+      ],
+      "fillIn": true,
+      "explanation": "The Gothic-style skyscraper cost $13.5 million.",
+      "tags": [
+        "retail",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-017",
+      "difficulty": "hard",
+      "prompt": "Which grocery chain opened its first self-service store in Memphis in 1916?",
+      "answer": "Piggly Wiggly",
+      "aliases": [],
+      "distractors": [
+        "Kroger",
+        "Safeway",
+        "Winn-Dixie"
+      ],
+      "fillIn": true,
+      "explanation": "Founder Clarence Saunders patented his \"self-serving store\" design in 1917.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-h-018",
+      "difficulty": "hard",
+      "prompt": "Which grocery chain's initials stand for \"Great Atlantic & Pacific Tea Company\"?",
+      "answer": "A&P",
+      "aliases": [
+        "AP",
+        "The Great Atlantic & Pacific Tea Company",
+        "Great Atlantic and Pacific Tea Company",
+        "Great Atlantic Pacific Tea Company",
+        "The Great Atlantic Pacific Tea Company"
+      ],
+      "distractors": [
+        "IGA",
+        "Stop & Shop",
+        "Food Lion"
+      ],
+      "fillIn": false,
+      "explanation": "It traced its roots to a New York tea business of the 1850s.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-h-019",
+      "difficulty": "hard",
+      "prompt": "Which telecom company, run from Mississippi, filed for bankruptcy in July 2002 after an accounting fraud?",
+      "answer": "WorldCom",
+      "aliases": [
+        "MCI WorldCom",
+        "MCI"
+      ],
+      "distractors": [
+        "Global Crossing",
+        "Adelphia",
+        "Qwest"
+      ],
+      "fillIn": true,
+      "explanation": "Internal auditor Cynthia Cooper and her team uncovered improperly recorded expenses.",
+      "tags": [
+        "flops-and-scandals",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Chevrolet is the subject of the first chapter of Ralph Nader's \"Unsafe at Any Speed\"?",
+      "answer": "Corvair",
+      "aliases": [
+        "Chevrolet Corvair"
+      ],
+      "distractors": [
+        "Corvette",
+        "Impala",
+        "Vega"
+      ],
+      "fillIn": false,
+      "explanation": "The compact car had its engine in the rear, unlike most American cars of its day.",
+      "tags": [
+        "transport",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-h-021",
+      "difficulty": "hard",
+      "prompt": "Which chip company did the \"traitorous eight\" found in 1957 after quitting William Shockley's lab?",
+      "answer": "Fairchild Semiconductor",
+      "aliases": [
+        "Fairchild"
+      ],
+      "distractors": [
+        "National Semiconductor",
+        "Texas Instruments",
+        "Advanced Micro Devices"
+      ],
+      "fillIn": true,
+      "explanation": "Two of the eight, Robert Noyce and Gordon Moore, later left to start Intel.",
+      "tags": [
+        "technology",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-h-022",
+      "difficulty": "hard",
+      "prompt": "Which Massachusetts minicomputer maker did Compaq buy in 1998?",
+      "answer": "Digital Equipment Corporation",
+      "aliases": [
+        "DEC",
+        "Digital",
+        "Digital Equipment"
+      ],
+      "distractors": [
+        "Wang Laboratories",
+        "Data General",
+        "Prime Computer"
+      ],
+      "fillIn": false,
+      "explanation": "Ken Olsen and Harlan Anderson had founded it in 1957 in an old woolen mill in Maynard.",
+      "tags": [
+        "technology",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-h-023",
+      "difficulty": "hard",
+      "prompt": "Which web browser company's August 1995 stock debut helped set off the dot-com boom?",
+      "answer": "Netscape",
+      "aliases": [
+        "Netscape Communications"
+      ],
+      "distractors": [
+        "Mosaic",
+        "Yahoo",
+        "Opera"
+      ],
+      "fillIn": true,
+      "explanation": "Its cofounders were Jim Clark and Marc Andreessen, who was 24 at the time of the stock offering.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-h-024",
+      "difficulty": "hard",
+      "prompt": "Which roadside restaurant chain was known for its orange roofs and 28 ice cream flavors?",
+      "answer": "Howard Johnson's",
+      "aliases": [
+        "Howard Johnson",
+        "HoJo",
+        "HoJo's"
+      ],
+      "distractors": [
+        "Friendly's",
+        "Stuckey's",
+        "Bob Evans"
+      ],
+      "fillIn": true,
+      "explanation": "The business began in Quincy, Massachusetts, in 1925.",
+      "tags": [
+        "food-and-drink",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-h-025",
+      "difficulty": "hard",
+      "prompt": "Which hotel chain did Kemmons Wilson start in Memphis in 1952 after a disappointing family road trip?",
+      "answer": "Holiday Inn",
+      "aliases": [],
+      "distractors": [
+        "Best Western",
+        "Ramada",
+        "Motel 6"
+      ],
+      "fillIn": true,
+      "explanation": "The name came from a 1942 Bing Crosby film.",
+      "tags": [
+        "founders",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-026",
+      "difficulty": "hard",
+      "prompt": "In which Kansas city were both White Castle (1921) and Pizza Hut (1958) founded?",
+      "answer": "Wichita",
+      "aliases": [
+        "Wichita, Kansas"
+      ],
+      "distractors": [
+        "Topeka",
+        "Dodge City",
+        "Salina"
+      ],
+      "fillIn": true,
+      "explanation": "Two college-student brothers, Dan and Frank Carney, opened Pizza Hut there.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-h-027",
+      "difficulty": "hard",
+      "prompt": "Which airline did Howard Hughes begin buying into in 1939 and go on to control?",
+      "answer": "TWA",
+      "aliases": [
+        "Trans World Airlines",
+        "Transcontinental & Western Air"
+      ],
+      "distractors": [
+        "Pan Am",
+        "Northwest",
+        "Western Airlines"
+      ],
+      "fillIn": true,
+      "explanation": "He sold his shares in 1966 for more than $500 million.",
+      "tags": [
+        "transport",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Texas-based airline of brightly painted jets and Pucci uniforms collapsed in May 1982?",
+      "answer": "Braniff",
+      "aliases": [
+        "Braniff International",
+        "Braniff International Airways",
+        "Braniff Airways"
+      ],
+      "distractors": [
+        "Southwest",
+        "Continental",
+        "Frontier"
+      ],
+      "fillIn": true,
+      "explanation": "Its 1965 makeover campaign was called \"The End of the Plain Plane\".",
+      "tags": [
+        "transport",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-h-029",
+      "difficulty": "hard",
+      "prompt": "Which company introduced nylon to the public in 1938?",
+      "answer": "DuPont",
+      "aliases": [
+        "E.I. du Pont de Nemours",
+        "Du Pont"
+      ],
+      "distractors": [
+        "Dow Chemical",
+        "Monsanto",
+        "Union Carbide"
+      ],
+      "fillIn": true,
+      "explanation": "Its chemist Wallace Carothers led the research, and nylon stockings went on sale nationwide in 1940.",
+      "tags": [
+        "technology",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-h-030",
+      "difficulty": "hard",
+      "prompt": "Which soap was long advertised as \"99 and 44/100 percent pure\"?",
+      "answer": "Ivory",
+      "aliases": [
+        "Ivory soap"
+      ],
+      "distractors": [
+        "Dial",
+        "Palmolive",
+        "Lifebuoy"
+      ],
+      "fillIn": true,
+      "explanation": "Procter & Gamble introduced it in 1879 and also promoted the fact that it floats.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-h-031",
+      "difficulty": "hard",
+      "prompt": "What was the name of the dog shown listening to a phonograph in RCA Victor's famous trademark?",
+      "answer": "Nipper",
+      "aliases": [],
+      "distractors": [
+        "Buster",
+        "Skipper",
+        "Toby"
+      ],
+      "fillIn": false,
+      "explanation": "The picture, painted by Francis Barraud, was titled \"His Master's Voice\".",
+      "tags": [
+        "brands",
+        "media"
+      ]
+    },
+    {
+      "id": "corp-h-032",
+      "difficulty": "hard",
+      "prompt": "Which RCA executive launched NBC in 1926 and later pushed the company into television?",
+      "answer": "David Sarnoff",
+      "aliases": [
+        "Sarnoff",
+        "General Sarnoff"
+      ],
+      "distractors": [
+        "William S. Paley",
+        "Allen DuMont",
+        "Leonard Goldenson"
+      ],
+      "fillIn": true,
+      "explanation": "Born in what is now Belarus, he joined the Marconi wireless company as a teenager.",
+      "tags": [
+        "media",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-033",
+      "difficulty": "hard",
+      "prompt": "Which drink brand did Quaker Oats buy for $1.7 billion in 1994 and sell for $300 million in 1997?",
+      "answer": "Snapple",
+      "aliases": [],
+      "distractors": [
+        "Gatorade",
+        "AriZona",
+        "Clearly Canadian"
+      ],
+      "fillIn": true,
+      "explanation": "The buyer was Triarc, which sold the brand on just three years later.",
+      "tags": [
+        "flops-and-scandals",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-h-034",
+      "difficulty": "hard",
+      "prompt": "Which \"principle\", named after its author, says workers get promoted until they reach a job they do badly?",
+      "answer": "The Peter Principle",
+      "aliases": [
+        "Peter's Principle"
+      ],
+      "distractors": [
+        "The Pareto Principle",
+        "The Dilbert Principle",
+        "The Drucker Principle"
+      ],
+      "fillIn": true,
+      "explanation": "Laurence J. Peter and Raymond Hull set it out in a satirical 1969 book.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-h-035",
+      "difficulty": "hard",
+      "prompt": "Which aircraft company's secret design division became known as the Skunk Works?",
+      "answer": "Lockheed",
+      "aliases": [
+        "Lockheed Martin"
+      ],
+      "distractors": [
+        "Northrop",
+        "Grumman",
+        "Convair"
+      ],
+      "fillIn": true,
+      "explanation": "The name was borrowed from a smelly factory in the comic strip Li'l Abner.",
+      "tags": [
+        "transport",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-h-036",
+      "difficulty": "hard",
+      "prompt": "Which aircraft maker, the builder of the DC-10, merged into Boeing in 1997?",
+      "answer": "McDonnell Douglas",
+      "aliases": [],
+      "distractors": [
+        "Lockheed",
+        "General Dynamics",
+        "Martin Marietta"
+      ],
+      "fillIn": true,
+      "explanation": "It was itself the product of a 1967 merger.",
+      "tags": [
+        "deals-and-law",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-037",
+      "difficulty": "hard",
+      "prompt": "What name did the parent company of Philip Morris adopt in January 2003?",
+      "answer": "Altria",
+      "aliases": [
+        "Altria Group"
+      ],
+      "distractors": [
+        "Reynolds American",
+        "Lorillard",
+        "Mondelez"
+      ],
+      "fillIn": true,
+      "explanation": "At the time the group also held a majority stake in Kraft Foods.",
+      "tags": [
+        "deals-and-law",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-h-038",
+      "difficulty": "hard",
+      "prompt": "What name did the consulting firm Andersen Consulting take on January 1, 2001?",
+      "answer": "Accenture",
+      "aliases": [],
+      "distractors": [
+        "BearingPoint",
+        "Capgemini",
+        "Monday"
+      ],
+      "fillIn": true,
+      "explanation": "An employee in Oslo coined the name from the words \"accent on the future\".",
+      "tags": [
+        "brands",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-h-039",
+      "difficulty": "hard",
+      "prompt": "What was Nike's name before it was renamed in 1971?",
+      "answer": "Blue Ribbon Sports",
+      "aliases": [],
+      "distractors": [
+        "Brooks Sports",
+        "Onitsuka Tiger",
+        "Waffle Racing"
+      ],
+      "fillIn": true,
+      "explanation": "It started out selling Japanese running shoes imported from Onitsuka.",
+      "tags": [
+        "brands",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-h-040",
+      "difficulty": "hard",
+      "prompt": "Which soft drink was first sold as \"Brad's Drink\" by a North Carolina pharmacist in 1893?",
+      "answer": "Pepsi",
+      "aliases": [
+        "Pepsi-Cola"
+      ],
+      "distractors": [
+        "Cheerwine",
+        "RC Cola",
+        "Mountain Dew"
+      ],
+      "fillIn": true,
+      "explanation": "Caleb Bradham mixed it at his drugstore in New Bern and renamed it in 1898.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Chicago ad man's agency created the Marlboro Man, Tony the Tiger and the Pillsbury Doughboy?",
+      "answer": "Leo Burnett",
+      "aliases": [
+        "Burnett"
+      ],
+      "distractors": [
+        "David Ogilvy",
+        "Bill Bernbach",
+        "Albert Lasker"
+      ],
+      "fillIn": true,
+      "explanation": "He opened his agency in 1935, in the middle of the Great Depression, with just three clients.",
+      "tags": [
+        "brands",
+        "media"
+      ]
+    },
+    {
+      "id": "corp-h-042",
+      "difficulty": "hard",
+      "prompt": "Which Indiana city, founded in 1906, was named after the chairman of U.S. Steel?",
+      "answer": "Gary",
+      "aliases": [
+        "Gary, Indiana"
+      ],
+      "distractors": [
+        "Hammond",
+        "South Bend",
+        "Muncie"
+      ],
+      "fillIn": false,
+      "explanation": "The company laid it out beside Lake Michigan to house workers at its new mill.",
+      "tags": [
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-043",
+      "difficulty": "hard",
+      "prompt": "What was the name of the failed rubber-growing town Henry Ford set up in Brazil in 1928?",
+      "answer": "Fordlandia",
+      "aliases": [],
+      "distractors": [
+        "Americana",
+        "Blumenau",
+        "Petrópolis"
+      ],
+      "fillIn": false,
+      "explanation": "Leaf blight ruined the trees, and Ford's company sold its Brazilian holdings back to Brazil in 1945.",
+      "tags": [
+        "flops-and-scandals",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-044",
+      "difficulty": "hard",
+      "prompt": "Which railroad was at the heart of the Crédit Mobilier scandal exposed in 1872?",
+      "answer": "Union Pacific",
+      "aliases": [
+        "Union Pacific Railroad"
+      ],
+      "distractors": [
+        "Northern Pacific",
+        "Santa Fe",
+        "Baltimore & Ohio"
+      ],
+      "fillIn": true,
+      "explanation": "Congressmen had been allowed to buy construction company shares at bargain prices.",
+      "tags": [
+        "flops-and-scandals",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-045",
+      "difficulty": "hard",
+      "prompt": "Which railroad, formed by a 1968 merger of old rivals, went bankrupt in June 1970?",
+      "answer": "Penn Central",
+      "aliases": [
+        "Penn Central Transportation Company"
+      ],
+      "distractors": [
+        "Conrail",
+        "Rock Island",
+        "Milwaukee Road"
+      ],
+      "fillIn": true,
+      "explanation": "Its collapse helped lead to the creation of Amtrak and Conrail.",
+      "tags": [
+        "flops-and-scandals",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-h-046",
+      "difficulty": "hard",
+      "prompt": "Where in Pennsylvania did Edwin Drake drill his pioneering oil well in 1859?",
+      "answer": "Titusville",
+      "aliases": [
+        "Titusville, Pennsylvania"
+      ],
+      "distractors": [
+        "Oil City",
+        "Bradford",
+        "Scranton"
+      ],
+      "fillIn": true,
+      "explanation": "The well struck oil at a depth of about 69 feet.",
+      "tags": [
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-h-047",
+      "difficulty": "hard",
+      "prompt": "Who launched Postum and Grape-Nuts in the 1890s after being a patient at a Michigan health sanitarium?",
+      "answer": "C. W. Post",
+      "aliases": [
+        "Charles William Post",
+        "Post",
+        "Charles W. Post"
+      ],
+      "distractors": [
+        "W. K. Kellogg",
+        "Henry Crowell",
+        "Sylvester Graham"
+      ],
+      "fillIn": true,
+      "explanation": "Postum, sold from 1895, was a grain-based substitute for coffee.",
+      "tags": [
+        "founders",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-h-048",
+      "difficulty": "hard",
+      "prompt": "Which traveling salesman's restaurant guides made his name famous enough to put on cake mix?",
+      "answer": "Duncan Hines",
+      "aliases": [],
+      "distractors": [
+        "Orville Redenbacher",
+        "Chef Boyardee",
+        "Howard Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "His first guide, \"Adventures in Good Eating\", began with a list for friends in the 1930s.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-h-049",
+      "difficulty": "hard",
+      "prompt": "Which founder of Atari also created the Chuck E. Cheese pizza chain?",
+      "answer": "Nolan Bushnell",
+      "aliases": [
+        "Bushnell"
+      ],
+      "distractors": [
+        "Ralph Baer",
+        "Trip Hawkins",
+        "Al Alcorn"
+      ],
+      "fillIn": true,
+      "explanation": "The first Pizza Time Theatre opened in San Jose, California, in 1977.",
+      "tags": [
+        "founders",
+        "technology"
+      ]
+    },
+    {
+      "id": "corp-h-050",
+      "difficulty": "hard",
+      "prompt": "Which Mattel cofounder created the Barbie doll and named it after her daughter?",
+      "answer": "Ruth Handler",
+      "aliases": [],
+      "distractors": [
+        "Lillian Vernon",
+        "Beatrice Alexander",
+        "Olive Ann Beech"
+      ],
+      "fillIn": true,
+      "explanation": "She started the company in 1945 with her husband Elliot and Harold \"Matt\" Matson.",
+      "tags": [
+        "founders",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-001",
+      "difficulty": "expert",
+      "prompt": "Which management thinker's 1946 book \"Concept of the Corporation\" was based on a study inside General Motors?",
+      "answer": "Peter Drucker",
+      "aliases": [
+        "Drucker",
+        "Peter F. Drucker"
+      ],
+      "distractors": [
+        "Chester Barnard",
+        "Alfred Chandler",
+        "Elton Mayo"
+      ],
+      "fillIn": true,
+      "explanation": "He had been invited to study the carmaker from the inside in 1943.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-x-002",
+      "difficulty": "expert",
+      "prompt": "Which Fortune magazine writer published \"The Organization Man\" in 1956?",
+      "answer": "William H. Whyte",
+      "aliases": [
+        "William Whyte",
+        "Whyte",
+        "William Hollingsworth Whyte"
+      ],
+      "distractors": [
+        "C. Wright Mills",
+        "Vance Packard",
+        "David Riesman"
+      ],
+      "fillIn": true,
+      "explanation": "He later filmed how people use small public spaces in New York City.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-x-003",
+      "difficulty": "expert",
+      "prompt": "Which MIT professor described \"Theory X\" and \"Theory Y\" in \"The Human Side of Enterprise\" (1960)?",
+      "answer": "Douglas McGregor",
+      "aliases": [
+        "McGregor"
+      ],
+      "distractors": [
+        "Abraham Maslow",
+        "Frederick Herzberg",
+        "Rensis Likert"
+      ],
+      "fillIn": false,
+      "explanation": "Theory X assumes people dislike work; Theory Y assumes they can direct themselves.",
+      "tags": [
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-x-004",
+      "difficulty": "expert",
+      "prompt": "Which management consultancy did a University of Chicago accounting professor found in 1926?",
+      "answer": "McKinsey & Company",
+      "aliases": [
+        "McKinsey"
+      ],
+      "distractors": [
+        "Booz Allen Hamilton",
+        "Bain & Company",
+        "A. T. Kearney"
+      ],
+      "fillIn": true,
+      "explanation": "Founder James O. McKinsey died in 1937 while running the Marshall Field company.",
+      "tags": [
+        "office-life",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-005",
+      "difficulty": "expert",
+      "prompt": "Which executive, nicknamed \"Chainsaw Al\", was fired by Sunbeam in 1998?",
+      "answer": "Al Dunlap",
+      "aliases": [
+        "Albert Dunlap",
+        "Albert J. Dunlap",
+        "Dunlap"
+      ],
+      "distractors": [
+        "Frank Lorenzo",
+        "Bernard Ebbers",
+        "Harold Geneen"
+      ],
+      "fillIn": true,
+      "explanation": "In a 2002 settlement with the SEC he was barred from serving as an officer or director of a public company.",
+      "tags": [
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-x-006",
+      "difficulty": "expert",
+      "prompt": "Which cable company, founded in Coudersport, Pennsylvania, went bankrupt in June 2002?",
+      "answer": "Adelphia",
+      "aliases": [
+        "Adelphia Communications"
+      ],
+      "distractors": [
+        "Cablevision",
+        "TeleCommunications Inc.",
+        "Charter"
+      ],
+      "fillIn": true,
+      "explanation": "Founder John Rigas was convicted of fraud in 2004.",
+      "tags": [
+        "flops-and-scandals",
+        "media"
+      ]
+    },
+    {
+      "id": "corp-x-007",
+      "difficulty": "expert",
+      "prompt": "Which product was supposedly stored in the tanks at the center of a 1963 fraud that hit American Express?",
+      "answer": "Salad oil",
+      "aliases": [
+        "Soybean oil",
+        "Vegetable oil"
+      ],
+      "distractors": [
+        "Crude oil",
+        "Whiskey",
+        "Orange juice"
+      ],
+      "fillIn": false,
+      "explanation": "Tanks in Bayonne, New Jersey, had hidden compartments, and oil was shifted between tanks so it could be counted more than once.",
+      "tags": [
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-x-008",
+      "difficulty": "expert",
+      "prompt": "Which drug company was run in the 1930s by \"F. Donald Coster\", in fact a swindler named Philip Musica?",
+      "answer": "McKesson & Robbins",
+      "aliases": [
+        "McKesson"
+      ],
+      "distractors": [
+        "Rexall",
+        "Parke-Davis",
+        "Bristol-Myers"
+      ],
+      "fillIn": false,
+      "explanation": "The 1938 scandal led auditors to start checking inventories in person.",
+      "tags": [
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-x-009",
+      "difficulty": "expert",
+      "prompt": "Which online grocer, started by a Borders bookstore founder, went bankrupt in July 2001?",
+      "answer": "Webvan",
+      "aliases": [],
+      "distractors": [
+        "Peapod",
+        "HomeGrocer",
+        "Streamline"
+      ],
+      "fillIn": true,
+      "explanation": "Founder Louis Borders had launched its delivery service in the San Francisco Bay Area in 1999.",
+      "tags": [
+        "flops-and-scandals",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-x-010",
+      "difficulty": "expert",
+      "prompt": "Who, with Stanford, Huntington and Hopkins, made up the Central Pacific Railroad's \"Big Four\"?",
+      "answer": "Charles Crocker",
+      "aliases": [
+        "Crocker"
+      ],
+      "distractors": [
+        "Theodore Judah",
+        "Thomas Durant",
+        "Henry Villard"
+      ],
+      "fillIn": true,
+      "explanation": "He supervised construction of the line, which relied heavily on Chinese laborers.",
+      "tags": [
+        "titans",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-x-011",
+      "difficulty": "expert",
+      "prompt": "Which railroad did Cornelius Vanderbilt fail to win in a stock battle against Gould, Fisk and Drew in 1868?",
+      "answer": "Erie Railroad",
+      "aliases": [
+        "Erie",
+        "Erie Railway"
+      ],
+      "distractors": [
+        "New York Central",
+        "Reading Railroad",
+        "Lackawanna Railroad"
+      ],
+      "fillIn": true,
+      "explanation": "His rivals printed new shares and fled across the Hudson River to Jersey City.",
+      "tags": [
+        "titans",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-x-012",
+      "difficulty": "expert",
+      "prompt": "Which railroad builder, creator of the Great Northern line, was nicknamed the \"Empire Builder\"?",
+      "answer": "James J. Hill",
+      "aliases": [
+        "James Hill",
+        "James Jerome Hill"
+      ],
+      "distractors": [
+        "E. H. Harriman",
+        "Jay Cooke",
+        "Tom Scott"
+      ],
+      "fillIn": true,
+      "explanation": "His line from St. Paul reached the Pacific coast at Puget Sound in 1893.",
+      "tags": [
+        "titans",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-x-013",
+      "difficulty": "expert",
+      "prompt": "Which Chicago utilities magnate fled to Europe in 1932 when his holding companies collapsed?",
+      "answer": "Samuel Insull",
+      "aliases": [
+        "Insull"
+      ],
+      "distractors": [
+        "Charles Yerkes",
+        "Potter Palmer",
+        "Cyrus Eaton"
+      ],
+      "fillIn": true,
+      "explanation": "He had once been Thomas Edison's secretary, and he was acquitted at all of his trials.",
+      "tags": [
+        "titans",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-x-014",
+      "difficulty": "expert",
+      "prompt": "Which company was created in 1902 by merging the McCormick and Deering harvester companies?",
+      "answer": "International Harvester",
+      "aliases": [],
+      "distractors": [
+        "Allis-Chalmers",
+        "Massey-Harris",
+        "J. I. Case"
+      ],
+      "fillIn": true,
+      "explanation": "Three smaller farm equipment makers were part of the same merger, arranged by the Morgan bank.",
+      "tags": [
+        "deals-and-law",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Chicago meatpacker hired engineer Andrew Chase to design a practical refrigerated rail car?",
+      "answer": "Gustavus Swift",
+      "aliases": [
+        "Swift",
+        "Gustavus Franklin Swift"
+      ],
+      "distractors": [
+        "Philip Armour",
+        "Nelson Morris",
+        "Oscar Mayer"
+      ],
+      "fillIn": true,
+      "explanation": "The cars let him ship dressed beef east instead of live cattle.",
+      "tags": [
+        "titans",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-x-016",
+      "difficulty": "expert",
+      "prompt": "Which student designer was paid $35 for creating Nike's logo in 1971?",
+      "answer": "Carolyn Davidson",
+      "aliases": [],
+      "distractors": [
+        "Susan Kare",
+        "April Greiman",
+        "Paula Scher"
+      ],
+      "fillIn": true,
+      "explanation": "She was studying at Portland State University, and the company later gave her stock.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-017",
+      "difficulty": "expert",
+      "prompt": "Which designer created the striped IBM logo, the 1961 UPS shield and the 1962 ABC circle?",
+      "answer": "Paul Rand",
+      "aliases": [],
+      "distractors": [
+        "Saul Bass",
+        "Milton Glaser",
+        "Raymond Loewy"
+      ],
+      "fillIn": true,
+      "explanation": "In 1986 he also designed the logo for Steve Jobs's company NeXT.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-018",
+      "difficulty": "expert",
+      "prompt": "Which film title designer created the globe logo AT&T adopted around its 1984 breakup?",
+      "answer": "Saul Bass",
+      "aliases": [],
+      "distractors": [
+        "Paul Rand",
+        "Lester Beall",
+        "Massimo Vignelli"
+      ],
+      "fillIn": false,
+      "explanation": "He had also designed the earlier Bell System logo of 1969.",
+      "tags": [
+        "brands",
+        "media"
+      ]
+    },
+    {
+      "id": "corp-x-019",
+      "difficulty": "expert",
+      "prompt": "Which copywriter at the N. W. Ayer agency wrote \"A Diamond Is Forever\" for De Beers in 1947?",
+      "answer": "Frances Gerety",
+      "aliases": [],
+      "distractors": [
+        "Mary Wells Lawrence",
+        "Shirley Polykoff",
+        "Helen Lansdowne Resor"
+      ],
+      "fillIn": true,
+      "explanation": "Advertising Age later named it the best advertising slogan of the 20th century.",
+      "tags": [
+        "brands",
+        "media"
+      ]
+    },
+    {
+      "id": "corp-x-020",
+      "difficulty": "expert",
+      "prompt": "Which copywriter asked \"Does she... or doesn't she?\" in 1950s ads for Clairol hair color?",
+      "answer": "Shirley Polykoff",
+      "aliases": [],
+      "distractors": [
+        "Mary Wells Lawrence",
+        "Frances Gerety",
+        "Bernice Fitz-Gibbon"
+      ],
+      "fillIn": true,
+      "explanation": "She worked at the agency Foote, Cone & Belding.",
+      "tags": [
+        "brands",
+        "media"
+      ]
+    },
+    {
+      "id": "corp-x-021",
+      "difficulty": "expert",
+      "prompt": "Which ad agency created Volkswagen's \"Think Small\" campaign in the United States in 1959?",
+      "answer": "Doyle Dane Bernbach",
+      "aliases": [
+        "DDB"
+      ],
+      "distractors": [
+        "Young & Rubicam",
+        "J. Walter Thompson",
+        "Ogilvy & Mather"
+      ],
+      "fillIn": false,
+      "explanation": "Art director Helmut Krone and copywriter Julian Koenig worked on the ads.",
+      "tags": [
+        "media",
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-x-022",
+      "difficulty": "expert",
+      "prompt": "Which short-lived American TV network of 1946 to 1956 was named after a TV set manufacturer?",
+      "answer": "DuMont",
+      "aliases": [
+        "DuMont Television Network",
+        "Du Mont"
+      ],
+      "distractors": [
+        "Mutual",
+        "Philco",
+        "Zenith"
+      ],
+      "fillIn": false,
+      "explanation": "It gave Jackie Gleason's \"The Honeymooners\" its start as a sketch.",
+      "tags": [
+        "media",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-x-023",
+      "difficulty": "expert",
+      "prompt": "What name did RCA give to the videodisc player it launched in 1981 and abandoned in 1984?",
+      "answer": "SelectaVision",
+      "aliases": [
+        "RCA SelectaVision"
+      ],
+      "distractors": [
+        "LaserVision",
+        "Cartrivision",
+        "DiscoVision"
+      ],
+      "fillIn": true,
+      "explanation": "The discs were read by a stylus in grooves, a little like vinyl records.",
+      "tags": [
+        "technology",
+        "flops-and-scandals"
+      ]
+    },
+    {
+      "id": "corp-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Yale graduate cofounded Time magazine in 1923 and died six years later, aged just 31?",
+      "answer": "Briton Hadden",
+      "aliases": [
+        "Hadden",
+        "Brit Hadden"
+      ],
+      "distractors": [
+        "Harold Ross",
+        "Roy Larsen",
+        "Condé Nast"
+      ],
+      "fillIn": true,
+      "explanation": "He shaped the magazine's early style, with its reversed sentences and invented words.",
+      "tags": [
+        "media",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-025",
+      "difficulty": "expert",
+      "prompt": "What was the surname of the married couple who founded Reader's Digest in 1922?",
+      "answer": "Wallace",
+      "aliases": [
+        "DeWitt and Lila Wallace",
+        "The Wallaces",
+        "Lila and DeWitt Wallace"
+      ],
+      "distractors": [
+        "Annenberg",
+        "Meredith",
+        "Cowles"
+      ],
+      "fillIn": true,
+      "explanation": "DeWitt and Lila began the magazine in New York's Greenwich Village.",
+      "tags": [
+        "media",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-026",
+      "difficulty": "expert",
+      "prompt": "Which company published the first issue of USA Today in 1982?",
+      "answer": "Gannett",
+      "aliases": [],
+      "distractors": [
+        "Knight Ridder",
+        "Tribune Company",
+        "Scripps-Howard"
+      ],
+      "fillIn": true,
+      "explanation": "Its chief, Al Neuharth, championed the colorful national paper.",
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "corp-x-027",
+      "difficulty": "expert",
+      "prompt": "Which lawyer turned dealmaker bought the international arm of Beatrice Foods for $985 million in 1987?",
+      "answer": "Reginald Lewis",
+      "aliases": [
+        "Reginald F. Lewis"
+      ],
+      "distractors": [
+        "Robert L. Johnson",
+        "Percy Sutton",
+        "Vernon Jordan"
+      ],
+      "fillIn": true,
+      "explanation": "His firm, TLC, created the first Black-owned American company with over $1 billion in annual sales.",
+      "tags": [
+        "deals-and-law",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-028",
+      "difficulty": "expert",
+      "prompt": "Which founder led Pan Am from its early days in 1927 until he stepped down in 1968?",
+      "answer": "Juan Trippe",
+      "aliases": [
+        "Trippe"
+      ],
+      "distractors": [
+        "Eddie Rickenbacker",
+        "C. R. Smith",
+        "Jack Frye"
+      ],
+      "fillIn": true,
+      "explanation": "His order for 25 Boeing 747s in 1966 launched that airliner.",
+      "tags": [
+        "transport",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-029",
+      "difficulty": "expert",
+      "prompt": "Which no-frills airline, founded in 1981 at Newark, was absorbed by Continental in 1987?",
+      "answer": "People Express",
+      "aliases": [
+        "PeopleExpress"
+      ],
+      "distractors": [
+        "Laker Airways",
+        "New York Air",
+        "Midway Airlines"
+      ],
+      "fillIn": true,
+      "explanation": "Passengers paid their fares in cash on board and were charged extra for checked bags.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "corp-x-030",
+      "difficulty": "expert",
+      "prompt": "Which entrepreneur ran the Santa Fe Railway's eating houses, staffed by waitresses in black and white?",
+      "answer": "Fred Harvey",
+      "aliases": [
+        "Harvey",
+        "Frederick Henry Harvey"
+      ],
+      "distractors": [
+        "George Mortimer Pullman",
+        "Ellsworth Statler",
+        "Conrad Hilton"
+      ],
+      "fillIn": true,
+      "explanation": "The waitresses were known as \"Harvey Girls\", also the title of a 1946 Judy Garland film.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-031",
+      "difficulty": "expert",
+      "prompt": "Which company ran coin-operated Automat restaurants in Philadelphia and New York?",
+      "answer": "Horn & Hardart",
+      "aliases": [
+        "Horn and Hardart"
+      ],
+      "distractors": [
+        "Childs",
+        "Schrafft's",
+        "Bickford's"
+      ],
+      "fillIn": true,
+      "explanation": "The first Automat in the United States opened on Philadelphia's Chestnut Street in 1902.",
+      "tags": [
+        "food-and-drink",
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-x-032",
+      "difficulty": "expert",
+      "prompt": "Which candy did Cleveland chocolate maker Clarence Crane create in 1912 as a summer treat?",
+      "answer": "Life Savers",
+      "aliases": [],
+      "distractors": [
+        "Necco Wafers",
+        "Tootsie Rolls",
+        "Mary Janes"
+      ],
+      "fillIn": true,
+      "explanation": "He sold the rights to Edward Noble for $2,900; his son was the poet Hart Crane.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-033",
+      "difficulty": "expert",
+      "prompt": "In which Nebraska city did Edwin Perkins invent Kool-Aid in 1927?",
+      "answer": "Hastings",
+      "aliases": [
+        "Hastings, Nebraska"
+      ],
+      "distractors": [
+        "Omaha",
+        "Lincoln",
+        "Kearney"
+      ],
+      "fillIn": true,
+      "explanation": "He made it by turning a liquid concentrate called Fruit Smack into a powder.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-034",
+      "difficulty": "expert",
+      "prompt": "Which corn chip did Charles Elmer Doolin start selling in San Antonio in 1932?",
+      "answer": "Fritos",
+      "aliases": [
+        "Frito"
+      ],
+      "distractors": [
+        "Doritos",
+        "Bugles",
+        "Tostitos"
+      ],
+      "fillIn": false,
+      "explanation": "He bought the recipe after answering a newspaper ad, and his company merged with H. W. Lay's in 1961.",
+      "tags": [
+        "food-and-drink",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-035",
+      "difficulty": "expert",
+      "prompt": "Which dessert did Pearle Wait of Le Roy, New York, trademark in 1897?",
+      "answer": "Jell-O",
+      "aliases": [
+        "Jello"
+      ],
+      "distractors": [
+        "Junket",
+        "Royal Gelatin",
+        "Twinkies"
+      ],
+      "fillIn": true,
+      "explanation": "Wait sold the business two years later for $450; his wife May had chosen the name.",
+      "tags": [
+        "food-and-drink",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-036",
+      "difficulty": "expert",
+      "prompt": "Which druggist took over Coca-Cola from its inventor and set up The Coca-Cola Company in 1892?",
+      "answer": "Asa Candler",
+      "aliases": [
+        "Asa Griggs Candler",
+        "Candler"
+      ],
+      "distractors": [
+        "Robert Woodruff",
+        "Ernest Woodruff",
+        "Joseph Biedenharn"
+      ],
+      "fillIn": true,
+      "explanation": "He later served as mayor of Atlanta.",
+      "tags": [
+        "titans",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "corp-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Iowa town was the longtime headquarters of the appliance maker Maytag?",
+      "answer": "Newton",
+      "aliases": [
+        "Newton, Iowa"
+      ],
+      "distractors": [
+        "Ames",
+        "Waterloo",
+        "Ottumwa"
+      ],
+      "fillIn": false,
+      "explanation": "Whirlpool bought Maytag in 2006 and closed operations there the following year.",
+      "tags": [
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-038",
+      "difficulty": "expert",
+      "prompt": "Which membership warehouse chain, started by Sol Price in San Diego in 1976, merged with Costco in 1993?",
+      "answer": "Price Club",
+      "aliases": [],
+      "distractors": [
+        "BJ's Wholesale Club",
+        "Sam's Club",
+        "Pace"
+      ],
+      "fillIn": true,
+      "explanation": "Its first store was in a converted airplane hangar and at first served only business customers.",
+      "tags": [
+        "retail",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-x-039",
+      "difficulty": "expert",
+      "prompt": "Which dime-store founder's company opened the first Kmart in Garden City, Michigan, in 1962?",
+      "answer": "S. S. Kresge",
+      "aliases": [
+        "Kresge",
+        "Sebastian Kresge",
+        "Sebastian Spering Kresge"
+      ],
+      "distractors": [
+        "W. T. Grant",
+        "S. H. Kress",
+        "J. J. Newberry"
+      ],
+      "fillIn": false,
+      "explanation": "The company took the name Kmart Corporation in 1977.",
+      "tags": [
+        "retail",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Minneapolis department store company opened the first Target store in 1962?",
+      "answer": "Dayton's",
+      "aliases": [
+        "Dayton",
+        "The Dayton Company",
+        "Dayton Company"
+      ],
+      "distractors": [
+        "Donaldson's",
+        "Hudson's",
+        "Powers"
+      ],
+      "fillIn": false,
+      "explanation": "That first store was in Roseville, Minnesota.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-x-041",
+      "difficulty": "expert",
+      "prompt": "Which Philadelphia merchant opened his Grand Depot in an old railroad station in 1876?",
+      "answer": "John Wanamaker",
+      "aliases": [
+        "Wanamaker"
+      ],
+      "distractors": [
+        "Justus Strawbridge",
+        "Adam Gimbel",
+        "Rowland Macy"
+      ],
+      "fillIn": true,
+      "explanation": "He later served as U.S. Postmaster General under Benjamin Harrison.",
+      "tags": [
+        "retail",
+        "founders"
+      ]
+    },
+    {
+      "id": "corp-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Boston store's \"Automatic Bargain Basement\" cut prices the longer goods went unsold?",
+      "answer": "Filene's",
+      "aliases": [
+        "Filene's Basement",
+        "William Filene's Sons"
+      ],
+      "distractors": [
+        "Jordan Marsh",
+        "Gilchrist's",
+        "R. H. Stearns"
+      ],
+      "fillIn": false,
+      "explanation": "It opened under the main store in 1909.",
+      "tags": [
+        "retail"
+      ]
+    },
+    {
+      "id": "corp-x-043",
+      "difficulty": "expert",
+      "prompt": "Who took charge of the Washington Post Company in 1963 and guided it through Watergate?",
+      "answer": "Katharine Graham",
+      "aliases": [
+        "Katherine Graham",
+        "Kay Graham",
+        "Graham"
+      ],
+      "distractors": [
+        "Helen Gurley Brown",
+        "Dorothy Schiff",
+        "Oveta Culp Hobby"
+      ],
+      "fillIn": true,
+      "explanation": "Her memoir, \"Personal History\", won a Pulitzer Prize in 1998.",
+      "tags": [
+        "media",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-x-044",
+      "difficulty": "expert",
+      "prompt": "Which IBM leader made \"THINK\" the company's motto, having first used it at National Cash Register?",
+      "answer": "Thomas J. Watson",
+      "aliases": [
+        "Thomas Watson",
+        "Thomas J. Watson Sr.",
+        "Watson"
+      ],
+      "distractors": [
+        "John H. Patterson",
+        "Herman Hollerith",
+        "Charles Flint"
+      ],
+      "fillIn": false,
+      "explanation": "He joined in 1914, when the firm was called the Computing-Tabulating-Recording Company.",
+      "tags": [
+        "technology",
+        "office-life"
+      ]
+    },
+    {
+      "id": "corp-x-045",
+      "difficulty": "expert",
+      "prompt": "What did Larry Page and Sergey Brin call the search engine that preceded Google?",
+      "answer": "BackRub",
+      "aliases": [
+        "Back Rub"
+      ],
+      "distractors": [
+        "Inktomi",
+        "WebCrawler",
+        "Excite"
+      ],
+      "fillIn": true,
+      "explanation": "The name referred to the way it analyzed \"back links\" between web pages.",
+      "tags": [
+        "technology",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-046",
+      "difficulty": "expert",
+      "prompt": "What magic-inspired name did Jeff Bezos first give his company in 1994?",
+      "answer": "Cadabra",
+      "aliases": [
+        "Cadabra, Inc."
+      ],
+      "distractors": [
+        "Presto",
+        "Houdini",
+        "Alakazam"
+      ],
+      "fillIn": true,
+      "explanation": "He changed it after a lawyer misheard it as \"cadaver\".",
+      "tags": [
+        "technology",
+        "brands"
+      ]
+    },
+    {
+      "id": "corp-x-047",
+      "difficulty": "expert",
+      "prompt": "Whose December 1900 dinner speech on the future of steel inspired J. P. Morgan to buy out Andrew Carnegie?",
+      "answer": "Charles M. Schwab",
+      "aliases": [
+        "Charles Schwab",
+        "Schwab"
+      ],
+      "distractors": [
+        "Elbert Gary",
+        "Henry Phipps",
+        "Henry Clay Frick"
+      ],
+      "fillIn": false,
+      "explanation": "He was president of Carnegie Steel and became the first president of U.S. Steel.",
+      "tags": [
+        "titans",
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-x-048",
+      "difficulty": "expert",
+      "prompt": "Which oil company won a $10.53 billion jury verdict against Texaco in 1985 over a failed merger?",
+      "answer": "Pennzoil",
+      "aliases": [],
+      "distractors": [
+        "Getty Oil",
+        "Gulf Oil",
+        "Conoco"
+      ],
+      "fillIn": true,
+      "explanation": "The dispute was over Getty Oil, and Texaco filed for bankruptcy in 1987.",
+      "tags": [
+        "deals-and-law"
+      ]
+    },
+    {
+      "id": "corp-x-049",
+      "difficulty": "expert",
+      "prompt": "Which founder of National Cash Register was convicted of antitrust violations in 1913?",
+      "answer": "John H. Patterson",
+      "aliases": [
+        "John Patterson",
+        "Patterson",
+        "John Henry Patterson"
+      ],
+      "distractors": [
+        "George Eastman",
+        "James Buchanan Duke",
+        "Frank Seiberling"
+      ],
+      "fillIn": true,
+      "explanation": "He won praise for leading relief work in the Dayton flood that year, and the verdict was overturned on appeal.",
+      "tags": [
+        "deals-and-law",
+        "titans"
+      ]
+    },
+    {
+      "id": "corp-x-050",
+      "difficulty": "expert",
+      "prompt": "Which tobacco trust did the Supreme Court order broken up in May 1911, soon after Standard Oil?",
+      "answer": "American Tobacco Company",
+      "aliases": [
+        "American Tobacco"
+      ],
+      "distractors": [
+        "Lorillard",
+        "R. J. Reynolds",
+        "Brown & Williamson"
+      ],
+      "fillIn": true,
+      "explanation": "It was led by James Buchanan Duke, whose family is the namesake of Duke University.",
+      "tags": [
+        "deals-and-law",
+        "titans"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3938 @@
+{
+  "id": "artificial-intelligence",
+  "name": "Artificial Intelligence",
+  "category": "knowledge",
+  "description": "Thinking machines from Turing and chess computers to chatbots, robots and movie AIs.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ai-e-001",
+      "difficulty": "easy",
+      "prompt": "Which OpenAI chatbot was released to the public in November 2022?",
+      "answer": "ChatGPT",
+      "aliases": [
+        "Chat GPT"
+      ],
+      "distractors": [
+        "DALL-E",
+        "Whisper",
+        "Codex"
+      ],
+      "fillIn": true,
+      "explanation": "It was launched as a free research preview built on a model from the GPT-3.5 series.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-e-002",
+      "difficulty": "easy",
+      "prompt": "Which IBM computer beat a reigning world chess champion in a six-game match in 1997?",
+      "answer": "Deep Blue",
+      "aliases": [
+        "IBM Deep Blue"
+      ],
+      "distractors": [
+        "Watson",
+        "Deep Thought",
+        "Stockfish"
+      ],
+      "fillIn": true,
+      "explanation": "It won the New York rematch by 3½ points to 2½, a year after losing the first match.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-e-003",
+      "difficulty": "easy",
+      "prompt": "On which American quiz show did the computer Watson beat two former champions in 2011?",
+      "answer": "Jeopardy!",
+      "aliases": [],
+      "distractors": [
+        "Wheel of Fortune",
+        "The Price Is Right",
+        "Family Feud"
+      ],
+      "fillIn": true,
+      "explanation": "Watson was not connected to the internet during the games.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-e-004",
+      "difficulty": "easy",
+      "prompt": "Which ancient board game did a Google DeepMind program master to beat South Korean star Lee Sedol in 2016?",
+      "answer": "Go",
+      "aliases": [
+        "Baduk",
+        "Weiqi",
+        "Igo"
+      ],
+      "distractors": [
+        "Chess",
+        "Backgammon",
+        "Mancala"
+      ],
+      "fillIn": true,
+      "explanation": "The program won the five-game match in Seoul by four games to one.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-e-005",
+      "difficulty": "easy",
+      "prompt": "Which red-eyed computer turns against its astronaut crew in the 1968 film 2001: A Space Odyssey?",
+      "answer": "HAL 9000",
+      "aliases": [
+        "HAL"
+      ],
+      "distractors": [
+        "Skynet",
+        "WOPR",
+        "MU-TH-UR"
+      ],
+      "fillIn": true,
+      "explanation": "It controls the systems of the spacecraft Discovery One.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the name of the AI defense network that turns on humanity in the Terminator films?",
+      "answer": "Skynet",
+      "aliases": [],
+      "distractors": [
+        "VIKI",
+        "WOPR",
+        "Red Queen"
+      ],
+      "fillIn": true,
+      "explanation": "In the story, it triggers a nuclear war known as Judgment Day.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-007",
+      "difficulty": "easy",
+      "prompt": "Which test asks whether a machine's conversation can pass for a human's?",
+      "answer": "The Turing test",
+      "aliases": [
+        "Imitation game",
+        "Turing"
+      ],
+      "distractors": [
+        "The Rorschach test",
+        "The Bechdel test",
+        "The litmus test"
+      ],
+      "fillIn": true,
+      "explanation": "It grew out of a 1950 paper that opened by asking whether machines can think.",
+      "tags": [
+        "concepts",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-e-008",
+      "difficulty": "easy",
+      "prompt": "Which voice assistant did Apple introduce with the iPhone 4S in 2011?",
+      "answer": "Siri",
+      "aliases": [],
+      "distractors": [
+        "Alexa",
+        "Cortana",
+        "Bixby"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a separate iPhone app made by a company that Apple bought in 2010.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-009",
+      "difficulty": "easy",
+      "prompt": "Which name wakes up the voice assistant that Amazon launched with its Echo speaker in 2014?",
+      "answer": "Alexa",
+      "aliases": [],
+      "distractors": [
+        "Siri",
+        "Cortana",
+        "Bixby"
+      ],
+      "fillIn": true,
+      "explanation": "Amazon also let owners switch to other wake words, such as Echo or Computer.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-010",
+      "difficulty": "easy",
+      "prompt": "How many Laws of Robotics did Isaac Asimov set out in his 1942 story Runaround?",
+      "answer": "Three",
+      "aliases": [
+        "3 laws"
+      ],
+      "distractors": [
+        "Two",
+        "Five",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "The first says a robot may not harm a human being.",
+      "tags": [
+        "books",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the name of the pale-skinned android officer in Star Trek: The Next Generation?",
+      "answer": "Data",
+      "aliases": [
+        "Lieutenant Commander Data",
+        "Commander Data",
+        "Mr. Data"
+      ],
+      "distractors": [
+        "Spock",
+        "Worf",
+        "Odo"
+      ],
+      "fillIn": true,
+      "explanation": "Brent Spiner played the character, whose brain is described as positronic.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-012",
+      "difficulty": "easy",
+      "prompt": "What is it called when a chatbot confidently states something that is made up?",
+      "answer": "Hallucination",
+      "aliases": [
+        "Hallucinating",
+        "Hallucinations",
+        "Confabulation",
+        "Hallucinate"
+      ],
+      "distractors": [
+        "Buffering",
+        "Phishing",
+        "Overclocking"
+      ],
+      "fillIn": true,
+      "explanation": "The false statement can sound just as fluent as a true one.",
+      "tags": [
+        "concepts",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the common name for a realistic fake video of a real person made with AI?",
+      "answer": "Deepfake",
+      "aliases": [
+        "Deep fake video"
+      ],
+      "distractors": [
+        "Hologram",
+        "Screenshot",
+        "Emoji"
+      ],
+      "fillIn": true,
+      "explanation": "The word blends \"deep learning\" with \"fake\".",
+      "tags": [
+        "ethics",
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-e-014",
+      "difficulty": "easy",
+      "prompt": "What do you call the text you type to tell a chatbot or image generator what you want?",
+      "answer": "A prompt",
+      "aliases": [
+        "Prompting",
+        "Text prompt"
+      ],
+      "distractors": [
+        "A cookie",
+        "A patch",
+        "A plug-in"
+      ],
+      "fillIn": true,
+      "explanation": "Writing these carefully to get better results is a kind of engineering named after them.",
+      "tags": [
+        "concepts",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-015",
+      "difficulty": "easy",
+      "prompt": "Which branch of AI has computers learn patterns from examples instead of following hand-written rules?",
+      "answer": "Machine learning",
+      "aliases": [
+        "ML"
+      ],
+      "distractors": [
+        "Cloud computing",
+        "Virtual reality",
+        "Word processing"
+      ],
+      "fillIn": true,
+      "explanation": "Photo tagging and handwriting reading are familiar uses of it.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-016",
+      "difficulty": "easy",
+      "prompt": "Which organ of the body loosely inspired artificial neural networks?",
+      "answer": "The brain",
+      "aliases": [
+        "Human brain",
+        "Brains"
+      ],
+      "distractors": [
+        "The heart",
+        "The liver",
+        "The stomach"
+      ],
+      "fillIn": true,
+      "explanation": "The networks are made of simple connected units called artificial neurons.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-017",
+      "difficulty": "easy",
+      "prompt": "What is the usual name for the examples a machine-learning system learns from?",
+      "answer": "Training data",
+      "aliases": [
+        "Training set",
+        "Training examples",
+        "Training dataset"
+      ],
+      "distractors": [
+        "Source code",
+        "Firmware",
+        "Screen savers"
+      ],
+      "fillIn": true,
+      "explanation": "Separate test examples are kept aside to check what the system has really learned.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-018",
+      "difficulty": "easy",
+      "prompt": "What is the word for an AI system treating groups unfairly because its examples were skewed?",
+      "answer": "Bias",
+      "aliases": [
+        "Algorithmic bias",
+        "AI bias",
+        "Biased"
+      ],
+      "distractors": [
+        "Lag",
+        "Spam",
+        "Malware"
+      ],
+      "fillIn": true,
+      "explanation": "Auditors look for it by comparing a system's error rates across groups.",
+      "tags": [
+        "ethics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-019",
+      "difficulty": "easy",
+      "prompt": "Which robot vacuum cleaner did iRobot launch in 2002?",
+      "answer": "Roomba",
+      "aliases": [],
+      "distractors": [
+        "Aibo",
+        "Furby",
+        "ASIMO"
+      ],
+      "fillIn": true,
+      "explanation": "The disc-shaped cleaner senses obstacles and changes direction.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-020",
+      "difficulty": "easy",
+      "prompt": "Which kind of website puzzle asks you to prove that you are not a robot?",
+      "answer": "A CAPTCHA",
+      "aliases": [
+        "reCAPTCHA",
+        "Captcha test"
+      ],
+      "distractors": [
+        "A firewall",
+        "A cookie banner",
+        "A QR code"
+      ],
+      "fillIn": true,
+      "explanation": "The name is a contrived acronym that includes the words \"computers and humans apart\".",
+      "tags": [
+        "vision-art",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-021",
+      "difficulty": "easy",
+      "prompt": "Which German cipher machine did Alan Turing help to break during the Second World War?",
+      "answer": "Enigma",
+      "aliases": [
+        "Enigma machine"
+      ],
+      "distractors": [
+        "Purple",
+        "SIGABA",
+        "Typex"
+      ],
+      "fillIn": true,
+      "explanation": "He worked on it at Bletchley Park in England.",
+      "tags": [
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-e-022",
+      "difficulty": "easy",
+      "prompt": "Which actor played Alan Turing in the 2014 film The Imitation Game?",
+      "answer": "Benedict Cumberbatch",
+      "aliases": [
+        "Cumberbatch"
+      ],
+      "distractors": [
+        "Eddie Redmayne",
+        "Tom Hiddleston",
+        "Colin Firth"
+      ],
+      "fillIn": true,
+      "explanation": "Keira Knightley co-starred as fellow codebreaker Joan Clarke.",
+      "tags": [
+        "screen",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-e-023",
+      "difficulty": "easy",
+      "prompt": "Which director made the 2001 film A.I. Artificial Intelligence, about a robot boy who wants to be loved?",
+      "answer": "Steven Spielberg",
+      "aliases": [
+        "Spielberg"
+      ],
+      "distractors": [
+        "George Lucas",
+        "James Cameron",
+        "Ridley Scott"
+      ],
+      "fillIn": true,
+      "explanation": "Stanley Kubrick had spent years developing the project before he died.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-024",
+      "difficulty": "easy",
+      "prompt": "Which golden Star Wars droid says he is fluent in over six million forms of communication?",
+      "answer": "C-3PO",
+      "aliases": [
+        "Threepio",
+        "See-Threepio",
+        "3PO"
+      ],
+      "distractors": [
+        "R2-D2",
+        "BB-8",
+        "K-2SO"
+      ],
+      "fillIn": true,
+      "explanation": "Anthony Daniels played him, starting with the original 1977 film.",
+      "tags": [
+        "screen",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-025",
+      "difficulty": "easy",
+      "prompt": "Which small droid in the original 1977 Star Wars film speaks only in beeps and whistles?",
+      "answer": "R2-D2",
+      "aliases": [
+        "R2D2",
+        "Artoo",
+        "Artoo-Detoo",
+        "R2"
+      ],
+      "distractors": [
+        "IG-88",
+        "K-2SO",
+        "BB-8"
+      ],
+      "fillIn": true,
+      "explanation": "Kenny Baker worked the droid from inside in the original films.",
+      "tags": [
+        "screen",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-026",
+      "difficulty": "easy",
+      "prompt": "Which AI is the villain named in the title of the second Avengers film, from 2015?",
+      "answer": "Ultron",
+      "aliases": [],
+      "distractors": [
+        "Thanos",
+        "Loki",
+        "Vision"
+      ],
+      "fillIn": true,
+      "explanation": "James Spader voiced the character and performed its motion capture.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-027",
+      "difficulty": "easy",
+      "prompt": "In which 1999 film does Keanu Reeves learn that machines keep humanity inside a simulated world?",
+      "answer": "The Matrix",
+      "aliases": [
+        "Matrix"
+      ],
+      "distractors": [
+        "Tron",
+        "Dark City",
+        "eXistenZ"
+      ],
+      "fillIn": true,
+      "explanation": "In the story, intelligent machines use the simulation to keep people unaware of the real world.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-028",
+      "difficulty": "easy",
+      "prompt": "Which helpful paper clip popped up in Microsoft Office 97 to offer advice?",
+      "answer": "Clippy",
+      "aliases": [
+        "Clippit"
+      ],
+      "distractors": [
+        "Cortana",
+        "Rover",
+        "Jeeves"
+      ],
+      "fillIn": true,
+      "explanation": "Its official name was Clippit.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-029",
+      "difficulty": "easy",
+      "prompt": "Which field covers the design, building and use of robots?",
+      "answer": "Robotics",
+      "aliases": [],
+      "distractors": [
+        "Robocalling",
+        "Ergonomics",
+        "Genetics"
+      ],
+      "fillIn": true,
+      "explanation": "The Oxford English Dictionary credits Isaac Asimov with the first use of the word in print.",
+      "tags": [
+        "robots",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-030",
+      "difficulty": "easy",
+      "prompt": "What is the word for a step-by-step procedure that a computer follows to solve a problem?",
+      "answer": "Algorithm",
+      "aliases": [
+        "Algorithms"
+      ],
+      "distractors": [
+        "Pixel",
+        "Browser",
+        "Hashtag"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from the name of the Persian mathematician al-Khwarizmi.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-031",
+      "difficulty": "easy",
+      "prompt": "What does the first L in LLM, the technology behind chatbots of the 2020s, stand for?",
+      "answer": "Large",
+      "aliases": [],
+      "distractors": [
+        "Logical",
+        "Linear",
+        "Live"
+      ],
+      "fillIn": true,
+      "explanation": "The three letters stand for \"large language model\".",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-032",
+      "difficulty": "easy",
+      "prompt": "What does the G in GPT stand for?",
+      "answer": "Generative",
+      "aliases": [],
+      "distractors": [
+        "General",
+        "Global",
+        "Graphical"
+      ],
+      "fillIn": false,
+      "explanation": "The full phrase is \"generative pre-trained transformer\".",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-033",
+      "difficulty": "easy",
+      "prompt": "What is the word for using machines to do work with little or no human help?",
+      "answer": "Automation",
+      "aliases": [
+        "Automated",
+        "Mechanization"
+      ],
+      "distractors": [
+        "Navigation",
+        "Animation",
+        "Illumination"
+      ],
+      "fillIn": false,
+      "explanation": "Car plants use robot arms for jobs such as welding and painting.",
+      "tags": [
+        "robots",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-034",
+      "difficulty": "easy",
+      "prompt": "Which company developed the four-legged robot Spot and the humanoid robot Atlas?",
+      "answer": "Boston Dynamics",
+      "aliases": [],
+      "distractors": [
+        "Honda",
+        "Sony",
+        "iRobot"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a spin-off from the Massachusetts Institute of Technology.",
+      "tags": [
+        "robots",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-e-035",
+      "difficulty": "easy",
+      "prompt": "What do we call AI systems that suggest what to watch, read or buy next?",
+      "answer": "Recommender systems",
+      "aliases": [
+        "Recommendation system",
+        "Recommendation engine",
+        "Recommendation algorithm",
+        "Recommendations",
+        "Recommender"
+      ],
+      "distractors": [
+        "Operating systems",
+        "Navigation systems",
+        "Payment systems"
+      ],
+      "fillIn": false,
+      "explanation": "They often rely on what people with similar tastes have chosen.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-036",
+      "difficulty": "easy",
+      "prompt": "Which body part were AI image generators of the early 2020s notorious for drawing wrongly?",
+      "answer": "Hands",
+      "aliases": [
+        "Fingers",
+        "Hand"
+      ],
+      "distractors": [
+        "Noses",
+        "Knees",
+        "Elbows"
+      ],
+      "fillIn": true,
+      "explanation": "People often spotted fake pictures by counting the fingers.",
+      "tags": [
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-e-037",
+      "difficulty": "easy",
+      "prompt": "Which technology lets a phone unlock when its owner looks at it?",
+      "answer": "Facial recognition",
+      "aliases": [
+        "Face recognition",
+        "Face ID",
+        "Face scanning",
+        "Face unlock"
+      ],
+      "distractors": [
+        "Speech synthesis",
+        "Satellite navigation",
+        "Night vision"
+      ],
+      "fillIn": true,
+      "explanation": "Apple brought its Face ID version to the iPhone X in 2017.",
+      "tags": [
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-e-038",
+      "difficulty": "easy",
+      "prompt": "Which 2022 horror film features an AI doll that becomes violently protective of a girl named Cady?",
+      "answer": "M3GAN",
+      "aliases": [
+        "Megan"
+      ],
+      "distractors": [
+        "Child's Play",
+        "Annabelle",
+        "Ex Machina"
+      ],
+      "fillIn": true,
+      "explanation": "The doll is the work of a roboticist at a toy company, who is Cady's aunt.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-e-039",
+      "difficulty": "easy",
+      "prompt": "What short name does the stranded robot go by in the 2024 film The Wild Robot?",
+      "answer": "Roz",
+      "aliases": [
+        "Rozzum"
+      ],
+      "distractors": [
+        "Eve",
+        "Ava",
+        "Gerty"
+      ],
+      "fillIn": true,
+      "explanation": "She raises an orphaned gosling on an island without people.",
+      "tags": [
+        "screen",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-040",
+      "difficulty": "easy",
+      "prompt": "Which carmaker gave the name Autopilot to its driver-assistance system in the 2010s?",
+      "answer": "Tesla",
+      "aliases": [
+        "Tesla Motors"
+      ],
+      "distractors": [
+        "Volvo",
+        "Toyota",
+        "Ford"
+      ],
+      "fillIn": true,
+      "explanation": "Despite the name, drivers were told to stay attentive and ready to take over.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-041",
+      "difficulty": "easy",
+      "prompt": "What kind of unwanted email did early machine-learning filters learn to catch?",
+      "answer": "Spam",
+      "aliases": [
+        "Junk",
+        "Junk mail",
+        "Spam email",
+        "Junk email"
+      ],
+      "distractors": [
+        "Invoices",
+        "Newsletters",
+        "Postcards"
+      ],
+      "fillIn": true,
+      "explanation": "A common early method scored how likely each word was to appear in junk mail.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-042",
+      "difficulty": "easy",
+      "prompt": "Which Google service, launched in 2006, turns text from one language into another?",
+      "answer": "Google Translate",
+      "aliases": [
+        "Translate"
+      ],
+      "distractors": [
+        "Google Lens",
+        "Google Scholar",
+        "Google Trends"
+      ],
+      "fillIn": true,
+      "explanation": "It switched its main method to neural networks in 2016.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-e-043",
+      "difficulty": "easy",
+      "prompt": "Which 2021 OpenAI image generator has a name that blends a surrealist painter with a Pixar robot?",
+      "answer": "DALL-E",
+      "aliases": [],
+      "distractors": [
+        "Midjourney",
+        "Stable Diffusion",
+        "DeepDream"
+      ],
+      "fillIn": true,
+      "explanation": "One of its early showpieces was an armchair in the shape of an avocado.",
+      "tags": [
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-e-044",
+      "difficulty": "easy",
+      "prompt": "Which technology turns spoken words into written text?",
+      "answer": "Speech recognition",
+      "aliases": [
+        "Speech to text",
+        "Voice recognition",
+        "Transcription",
+        "Dictation",
+        "Voice to text",
+        "Automatic speech recognition"
+      ],
+      "distractors": [
+        "Speech synthesis",
+        "Noise cancelling",
+        "Machine translation"
+      ],
+      "fillIn": true,
+      "explanation": "Voice assistants use it as the first step in working out what someone has asked.",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-e-045",
+      "difficulty": "easy",
+      "prompt": "Which game are the programs Stockfish and Deep Fritz built to play?",
+      "answer": "Chess",
+      "aliases": [],
+      "distractors": [
+        "Checkers",
+        "Poker",
+        "Scrabble"
+      ],
+      "fillIn": true,
+      "explanation": "Computer players of this game are usually called engines.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "ai-e-046",
+      "difficulty": "easy",
+      "prompt": "What is the name of the robot maid in the cartoon The Jetsons?",
+      "answer": "Rosie",
+      "aliases": [
+        "Rosey",
+        "Rosie the Robot"
+      ],
+      "distractors": [
+        "Bender",
+        "WALL-E",
+        "Marvin"
+      ],
+      "fillIn": true,
+      "explanation": "The futuristic family comedy was first broadcast in 1962.",
+      "tags": [
+        "screen",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-047",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle did the company Waymo, which grew out of a Google project, set out to develop?",
+      "answer": "Self-driving cars",
+      "aliases": [
+        "Driverless cars",
+        "Autonomous cars",
+        "Robotaxis",
+        "Self-driving taxis",
+        "Autonomous vehicles",
+        "Driverless taxis",
+        "Robotaxi"
+      ],
+      "distractors": [
+        "Passenger drones",
+        "Cargo ships",
+        "Electric scooters"
+      ],
+      "fillIn": false,
+      "explanation": "The company grew out of a project that Google started in 2009.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-048",
+      "difficulty": "easy",
+      "prompt": "What kind of mark, visible or hidden, can be added to AI-made images to show their origin?",
+      "answer": "A watermark",
+      "aliases": [
+        "Digital watermark",
+        "Watermarking"
+      ],
+      "distractors": [
+        "A bookmark",
+        "A trademark",
+        "A postmark"
+      ],
+      "fillIn": false,
+      "explanation": "The name comes from faint designs pressed into paper.",
+      "tags": [
+        "ethics",
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-e-049",
+      "difficulty": "easy",
+      "prompt": "What is the everyday name for an aircraft that flies with no pilot on board?",
+      "answer": "A drone",
+      "aliases": [
+        "UAV",
+        "Unmanned aerial vehicle",
+        "Quadcopter"
+      ],
+      "distractors": [
+        "A glider",
+        "A seaplane",
+        "An airship"
+      ],
+      "fillIn": true,
+      "explanation": "Some are flown by remote control and others can follow a route by themselves.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-e-050",
+      "difficulty": "easy",
+      "prompt": "Which name is shared by a clever Halo character and Microsoft's 2014 voice assistant?",
+      "answer": "Cortana",
+      "aliases": [],
+      "distractors": [
+        "Alexa",
+        "Samantha",
+        "Sarah"
+      ],
+      "fillIn": true,
+      "explanation": "Jen Taylor voiced the character in the games and the assistant in the United States.",
+      "tags": [
+        "games",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-001",
+      "difficulty": "medium",
+      "prompt": "What was the name of Google's chatbot, opened to users in March 2023, before it became Gemini?",
+      "answer": "Bard",
+      "aliases": [
+        "Google Bard"
+      ],
+      "distractors": [
+        "Copilot",
+        "Claude",
+        "LaMDA"
+      ],
+      "fillIn": true,
+      "explanation": "The name change came in February 2024.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-002",
+      "difficulty": "medium",
+      "prompt": "Which company released the first version of the AI assistant Claude in March 2023?",
+      "answer": "Anthropic",
+      "aliases": [],
+      "distractors": [
+        "OpenAI",
+        "Meta",
+        "Mistral AI"
+      ],
+      "fillIn": true,
+      "explanation": "The company was founded in 2021 by former members of OpenAI.",
+      "tags": [
+        "labs",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-003",
+      "difficulty": "medium",
+      "prompt": "What are the small chunks of text that a language model reads and writes called?",
+      "answer": "Tokens",
+      "aliases": [
+        "Token"
+      ],
+      "distractors": [
+        "Cookies",
+        "Pixels",
+        "Packets"
+      ],
+      "fillIn": true,
+      "explanation": "A single long word may be split into several of them.",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-004",
+      "difficulty": "medium",
+      "prompt": "Which phrase describes an AI whose inner workings are hidden or too hard to interpret?",
+      "answer": "Black box",
+      "aliases": [],
+      "distractors": [
+        "Sandbox",
+        "Dark horse",
+        "Blind spot"
+      ],
+      "fillIn": true,
+      "explanation": "Work on opening them up is often called explainable AI.",
+      "tags": [
+        "ethics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-005",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Sony's robot pet Aibo, first sold in 1999?",
+      "answer": "A dog",
+      "aliases": [
+        "Puppy"
+      ],
+      "distractors": [
+        "A cat",
+        "A seal",
+        "An owl"
+      ],
+      "fillIn": true,
+      "explanation": "Sony stopped making them in 2006 and brought out a new version in 2018.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-m-006",
+      "difficulty": "medium",
+      "prompt": "Which sarcastic AI runs the test chambers in the 2007 video game Portal?",
+      "answer": "GLaDOS",
+      "aliases": [],
+      "distractors": [
+        "SHODAN",
+        "Cortana",
+        "HAL 9000"
+      ],
+      "fillIn": true,
+      "explanation": "She promises the player cake as a reward.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "ai-m-007",
+      "difficulty": "medium",
+      "prompt": "Which gloomy robot travels with Arthur Dent in The Hitchhiker's Guide to the Galaxy?",
+      "answer": "Marvin",
+      "aliases": [
+        "Marvin the Paranoid Android",
+        "Paranoid Android"
+      ],
+      "distractors": [
+        "Bender",
+        "Robby",
+        "Gort"
+      ],
+      "fillIn": true,
+      "explanation": "He complains of having a brain the size of a planet and nothing worthwhile to do with it.",
+      "tags": [
+        "books",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-m-008",
+      "difficulty": "medium",
+      "prompt": "Which country announced in 2017 that it had granted citizenship to the robot Sophia?",
+      "answer": "Saudi Arabia",
+      "aliases": [
+        "KSA",
+        "Kingdom of Saudi Arabia"
+      ],
+      "distractors": [
+        "Japan",
+        "South Korea",
+        "Singapore"
+      ],
+      "fillIn": true,
+      "explanation": "Sophia was built by the Hong Kong company Hanson Robotics.",
+      "tags": [
+        "robots",
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-m-009",
+      "difficulty": "medium",
+      "prompt": "Which language gave the world the word \"robot\", through a 1920 play?",
+      "answer": "Czech",
+      "aliases": [],
+      "distractors": [
+        "German",
+        "Russian",
+        "Hungarian"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from \"robota\", a word for forced labor.",
+      "tags": [
+        "books",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the name of the humanoid robot tested by a young programmer in the 2014 film Ex Machina?",
+      "answer": "Ava",
+      "aliases": [],
+      "distractors": [
+        "Kyoko",
+        "Samantha",
+        "Rachael"
+      ],
+      "fillIn": false,
+      "explanation": "Alicia Vikander played the part.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-m-011",
+      "difficulty": "medium",
+      "prompt": "Which simple game teaches the military computer that nobody can win in the 1983 film WarGames?",
+      "answer": "Tic-tac-toe",
+      "aliases": [
+        "Noughts and crosses",
+        "Xs and Os",
+        "Naughts and crosses"
+      ],
+      "distractors": [
+        "Checkers",
+        "Hangman",
+        "Battleship"
+      ],
+      "fillIn": true,
+      "explanation": "The computer goes on to apply the lesson to nuclear war.",
+      "tags": [
+        "screen",
+        "games"
+      ]
+    },
+    {
+      "id": "ai-m-012",
+      "difficulty": "medium",
+      "prompt": "Which field of AI is about getting computers to interpret images and video?",
+      "answer": "Computer vision",
+      "aliases": [
+        "Machine vision",
+        "Image recognition"
+      ],
+      "distractors": [
+        "Speech synthesis",
+        "Data entry",
+        "Cryptography"
+      ],
+      "fillIn": true,
+      "explanation": "Self-driving cars and medical scanners both make use of it.",
+      "tags": [
+        "vision-art",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-013",
+      "difficulty": "medium",
+      "prompt": "In which type of machine learning does a program improve by trial and error, earning rewards?",
+      "answer": "Reinforcement learning",
+      "aliases": [
+        "RL"
+      ],
+      "distractors": [
+        "Supervised learning",
+        "Transfer learning",
+        "Unsupervised learning"
+      ],
+      "fillIn": true,
+      "explanation": "Researchers have used it to teach programs to play video games.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-014",
+      "difficulty": "medium",
+      "prompt": "Which type of machine learning trains on examples that already carry the right answers?",
+      "answer": "Supervised learning",
+      "aliases": [
+        "Supervised"
+      ],
+      "distractors": [
+        "Reinforcement learning",
+        "Transfer learning",
+        "Evolutionary learning"
+      ],
+      "fillIn": true,
+      "explanation": "A set of photos labeled \"cat\" or \"dog\" is a typical example.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-015",
+      "difficulty": "medium",
+      "prompt": "What is it called when a model memorizes its training examples but does badly on new ones?",
+      "answer": "Overfitting",
+      "aliases": [
+        "Overfit"
+      ],
+      "distractors": [
+        "Rendering",
+        "Caching",
+        "Compiling"
+      ],
+      "fillIn": true,
+      "explanation": "It is a bit like a student who learns old exam answers by heart.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-016",
+      "difficulty": "medium",
+      "prompt": "Which college hosted the 1956 summer workshop often seen as the birth of AI as a field?",
+      "answer": "Dartmouth College",
+      "aliases": [
+        "Dartmouth"
+      ],
+      "distractors": [
+        "Harvard College",
+        "Amherst College",
+        "Oberlin College"
+      ],
+      "fillIn": true,
+      "explanation": "The college is in Hanover, New Hampshire.",
+      "tags": [
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-017",
+      "difficulty": "medium",
+      "prompt": "Which 1960s chatbot was famous for imitating a psychotherapist?",
+      "answer": "ELIZA",
+      "aliases": [],
+      "distractors": [
+        "PARRY",
+        "SmarterChild",
+        "Cleverbot"
+      ],
+      "fillIn": true,
+      "explanation": "It often turned the user's own statements back into questions.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-018",
+      "difficulty": "medium",
+      "prompt": "Which season names a period when funding and interest in AI dried up?",
+      "answer": "Winter",
+      "aliases": [
+        "AI winter"
+      ],
+      "distractors": [
+        "Spring",
+        "Summer",
+        "Autumn"
+      ],
+      "fillIn": true,
+      "explanation": "The phrase came up at a 1984 meeting of AI researchers.",
+      "tags": [
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-019",
+      "difficulty": "medium",
+      "prompt": "Which former champion played Watson in 2011 and later became a host of Jeopardy!?",
+      "answer": "Ken Jennings",
+      "aliases": [
+        "Jennings"
+      ],
+      "distractors": [
+        "Brad Rutter",
+        "James Holzhauer",
+        "Alex Trebek"
+      ],
+      "fillIn": true,
+      "explanation": "He had won 74 games in a row in 2004.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "ai-m-020",
+      "difficulty": "medium",
+      "prompt": "What were programs that copied specialists' decisions with if-then rules called in the 1980s?",
+      "answer": "Expert systems",
+      "aliases": [
+        "Expert system",
+        "Rule-based systems"
+      ],
+      "distractors": [
+        "Search engines",
+        "Operating systems",
+        "Spreadsheets"
+      ],
+      "fillIn": true,
+      "explanation": "They usually paired a store of knowledge with an \"inference engine\".",
+      "tags": [
+        "concepts",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-021",
+      "difficulty": "medium",
+      "prompt": "What is the eerie feeling caused by robots that look almost, but not quite, human?",
+      "answer": "Uncanny valley",
+      "aliases": [],
+      "distractors": [
+        "Stage fright",
+        "Phantom limb",
+        "Cabin fever"
+      ],
+      "fillIn": true,
+      "explanation": "Japanese roboticist Masahiro Mori described it in 1970.",
+      "tags": [
+        "robots",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-022",
+      "difficulty": "medium",
+      "prompt": "Which type of chip, first made popular by video games, became the workhorse of deep learning?",
+      "answer": "GPU",
+      "aliases": [
+        "Graphics processing unit",
+        "Graphics card",
+        "Graphics chip",
+        "Graphics processor"
+      ],
+      "distractors": [
+        "Sound card",
+        "BIOS chip",
+        "Modem"
+      ],
+      "fillIn": false,
+      "explanation": "It can carry out a huge number of simple calculations at the same time.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-023",
+      "difficulty": "medium",
+      "prompt": "Which term is used for a future moment when machine intelligence races beyond human control?",
+      "answer": "The singularity",
+      "aliases": [
+        "Technological singularity"
+      ],
+      "distractors": [
+        "The event horizon",
+        "The big crunch",
+        "The blue shift"
+      ],
+      "fillIn": true,
+      "explanation": "Ray Kurzweil put the word in the title of a 2005 book.",
+      "tags": [
+        "concepts",
+        "books"
+      ]
+    },
+    {
+      "id": "ai-m-024",
+      "difficulty": "medium",
+      "prompt": "Which ethics puzzle about a runaway vehicle is often applied to self-driving cars?",
+      "answer": "The trolley problem",
+      "aliases": [
+        "Trolley dilemma",
+        "Tram problem"
+      ],
+      "distractors": [
+        "The prisoner's dilemma",
+        "The ship of Theseus",
+        "The barber paradox"
+      ],
+      "fillIn": true,
+      "explanation": "British philosopher Philippa Foot introduced it in 1967.",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-m-025",
+      "difficulty": "medium",
+      "prompt": "Which office item does an AI make without limit in a well-known Nick Bostrom thought experiment?",
+      "answer": "Paper clips",
+      "aliases": [
+        "Paperclip",
+        "Paper clip"
+      ],
+      "distractors": [
+        "Staplers",
+        "Pencils",
+        "Envelopes"
+      ],
+      "fillIn": true,
+      "explanation": "It shows how a harmless goal could go wrong if pursued without limits.",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-m-026",
+      "difficulty": "medium",
+      "prompt": "In which subject did Geoffrey Hinton share a Nobel Prize in 2024?",
+      "answer": "Physics",
+      "aliases": [],
+      "distractors": [
+        "Chemistry",
+        "Medicine",
+        "Economics"
+      ],
+      "fillIn": true,
+      "explanation": "He shared it with John Hopfield for work underlying machine learning with neural networks.",
+      "tags": [
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-m-027",
+      "difficulty": "medium",
+      "prompt": "What does DeepMind's AlphaFold predict the shapes of?",
+      "answer": "Proteins",
+      "aliases": [
+        "Protein",
+        "Protein structures"
+      ],
+      "distractors": [
+        "Snowflakes",
+        "Galaxies",
+        "Clouds"
+      ],
+      "fillIn": true,
+      "explanation": "Scientists use predicted structures to study diseases and look for drugs.",
+      "tags": [
+        "milestones",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-m-028",
+      "difficulty": "medium",
+      "prompt": "Which word completes the title of a landmark 2017 AI paper: \"... Is All You Need\"?",
+      "answer": "Attention",
+      "aliases": [],
+      "distractors": [
+        "Memory",
+        "Data",
+        "Logic"
+      ],
+      "fillIn": true,
+      "explanation": "The paper introduced the transformer design for neural networks.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-029",
+      "difficulty": "medium",
+      "prompt": "Which British mathematician's 1950 paper asked, \"Can machines think?\"",
+      "answer": "Alan Turing",
+      "aliases": [
+        "Turing"
+      ],
+      "distractors": [
+        "G. H. Hardy",
+        "Max Newman",
+        "Charles Babbage"
+      ],
+      "fillIn": false,
+      "explanation": "The paper was published in the journal Mind.",
+      "tags": [
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-m-030",
+      "difficulty": "medium",
+      "prompt": "Which song does HAL 9000 sing as it is shut down in 2001: A Space Odyssey?",
+      "answer": "Daisy Bell",
+      "aliases": [
+        "Daisy",
+        "Bicycle Built for Two",
+        "A Bicycle Built for Two"
+      ],
+      "distractors": [
+        "Greensleeves",
+        "Clementine",
+        "Auld Lang Syne"
+      ],
+      "fillIn": true,
+      "explanation": "A computer at Bell Labs had been made to sing the same song in the early 1960s.",
+      "tags": [
+        "screen",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-031",
+      "difficulty": "medium",
+      "prompt": "Who voices Samantha, the operating system in the 2013 film Her?",
+      "answer": "Scarlett Johansson",
+      "aliases": [
+        "Johansson"
+      ],
+      "distractors": [
+        "Amy Adams",
+        "Rooney Mara",
+        "Emma Stone"
+      ],
+      "fillIn": true,
+      "explanation": "Joaquin Phoenix plays the lonely writer who falls for her.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-m-032",
+      "difficulty": "medium",
+      "prompt": "Which Microsoft chatbot was pulled offline in 2016 after users taught it to post offensive tweets?",
+      "answer": "Tay",
+      "aliases": [],
+      "distractors": [
+        "Zo",
+        "Cortana",
+        "Clippy"
+      ],
+      "fillIn": false,
+      "explanation": "It had been online for less than a day.",
+      "tags": [
+        "ethics",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-033",
+      "difficulty": "medium",
+      "prompt": "In which US state did an image made with Midjourney win a state fair art prize in 2022?",
+      "answer": "Colorado",
+      "aliases": [
+        "CO"
+      ],
+      "distractors": [
+        "Iowa",
+        "Texas",
+        "Ohio"
+      ],
+      "fillIn": true,
+      "explanation": "Jason Allen's picture, Théâtre D'opéra Spatial, won in the digital arts category.",
+      "tags": [
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-m-034",
+      "difficulty": "medium",
+      "prompt": "What was the fake chess-playing machine unveiled in 1770 that hid a human player inside?",
+      "answer": "The Turk",
+      "aliases": [
+        "Mechanical Turk",
+        "Automaton Chess Player",
+        "The Mechanical Turk"
+      ],
+      "distractors": [
+        "The Golem",
+        "The Scribe",
+        "The Silver Swan"
+      ],
+      "fillIn": true,
+      "explanation": "Wolfgang von Kempelen built it to impress Empress Maria Theresa of Austria.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-035",
+      "difficulty": "medium",
+      "prompt": "Which sport do robots play in the yearly RoboCup, first held in 1997?",
+      "answer": "Soccer",
+      "aliases": [
+        "Football",
+        "Association football"
+      ],
+      "distractors": [
+        "Basketball",
+        "Tennis",
+        "Baseball"
+      ],
+      "fillIn": true,
+      "explanation": "Its founders' dream is for robots to beat the human World Cup champions by 2050.",
+      "tags": [
+        "robots",
+        "games"
+      ]
+    },
+    {
+      "id": "ai-m-036",
+      "difficulty": "medium",
+      "prompt": "Which carmaker built the walking humanoid robot ASIMO, unveiled in 2000?",
+      "answer": "Honda",
+      "aliases": [
+        "Honda Motor Company"
+      ],
+      "distractors": [
+        "Toyota",
+        "Nissan",
+        "Hyundai"
+      ],
+      "fillIn": false,
+      "explanation": "The white robot looked like a small astronaut wearing a backpack.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-m-037",
+      "difficulty": "medium",
+      "prompt": "Which 1927 silent film features a robot double of a woman named Maria?",
+      "answer": "Metropolis",
+      "aliases": [],
+      "distractors": [
+        "Nosferatu",
+        "Modern Times",
+        "Frankenstein"
+      ],
+      "fillIn": true,
+      "explanation": "Austrian-born director Fritz Lang made it in Germany.",
+      "tags": [
+        "screen",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-m-038",
+      "difficulty": "medium",
+      "prompt": "Which 1956 science-fiction film introduced Robby the Robot?",
+      "answer": "Forbidden Planet",
+      "aliases": [],
+      "distractors": [
+        "The Day the Earth Stood Still",
+        "This Island Earth",
+        "Westworld"
+      ],
+      "fillIn": true,
+      "explanation": "Robby can produce food, drink and other goods on request.",
+      "tags": [
+        "screen",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-m-039",
+      "difficulty": "medium",
+      "prompt": "What are the bioengineered human look-alikes called in the 1982 film Blade Runner?",
+      "answer": "Replicants",
+      "aliases": [
+        "Replicant"
+      ],
+      "distractors": [
+        "Cylons",
+        "Synths",
+        "Hosts"
+      ],
+      "fillIn": true,
+      "explanation": "Special police officers are assigned to hunt them down.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-m-040",
+      "difficulty": "medium",
+      "prompt": "What is the usual term for a hypothetical AI able to match people across nearly all mental tasks?",
+      "answer": "Artificial general intelligence",
+      "aliases": [
+        "AGI",
+        "General AI",
+        "General intelligence",
+        "Strong AI",
+        "Human-level AI"
+      ],
+      "distractors": [
+        "Expert system",
+        "Artificial life",
+        "Augmented reality"
+      ],
+      "fillIn": true,
+      "explanation": "It is contrasted with \"narrow\" AI, which is built for particular jobs.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-041",
+      "difficulty": "medium",
+      "prompt": "What is it called when software automatically copies large amounts of content from websites?",
+      "answer": "Web scraping",
+      "aliases": [
+        "Scraping",
+        "Data scraping",
+        "Crawling",
+        "Web crawling",
+        "Web harvesting"
+      ],
+      "distractors": [
+        "Phishing",
+        "Caching",
+        "Mirroring"
+      ],
+      "fillIn": true,
+      "explanation": "Text gathered in this way has been widely used to train language models.",
+      "tags": [
+        "ethics",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-042",
+      "difficulty": "medium",
+      "prompt": "Which place, famous for wartime codebreaking, hosted an AI Safety Summit in November 2023?",
+      "answer": "Bletchley Park",
+      "aliases": [
+        "Bletchley"
+      ],
+      "distractors": [
+        "Los Alamos",
+        "The Pentagon",
+        "Camp David"
+      ],
+      "fillIn": true,
+      "explanation": "Countries at the event signed a declaration on AI risks named after the venue.",
+      "tags": [
+        "ethics",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-m-043",
+      "difficulty": "medium",
+      "prompt": "Who passed a broad law called the AI Act in 2024, sorting AI uses by level of risk?",
+      "answer": "The European Union",
+      "aliases": [
+        "EU",
+        "European Parliament",
+        "Europe"
+      ],
+      "distractors": [
+        "The United Nations",
+        "The African Union",
+        "The World Bank"
+      ],
+      "fillIn": true,
+      "explanation": "The act entered into force in August 2024.",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-m-044",
+      "difficulty": "medium",
+      "prompt": "Which award, often called the Nobel Prize of computing, went to three deep-learning researchers for 2018?",
+      "answer": "The Turing Award",
+      "aliases": [
+        "Turing",
+        "ACM Turing Award",
+        "AM Turing Award"
+      ],
+      "distractors": [
+        "The Fields Medal",
+        "The Abel Prize",
+        "The Pulitzer Prize"
+      ],
+      "fillIn": true,
+      "explanation": "The three were Yoshua Bengio, Geoffrey Hinton and Yann LeCun.",
+      "tags": [
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-m-045",
+      "difficulty": "medium",
+      "prompt": "What is the usual term for making an AI's goals match human values and intentions?",
+      "answer": "Alignment",
+      "aliases": [
+        "AI alignment"
+      ],
+      "distractors": [
+        "Encryption",
+        "Compression",
+        "Calibration"
+      ],
+      "fillIn": true,
+      "explanation": "Norbert Wiener warned about the problem as early as 1960.",
+      "tags": [
+        "ethics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-046",
+      "difficulty": "medium",
+      "prompt": "What is it called when a trained model gets extra training on a narrower task?",
+      "answer": "Fine-tuning",
+      "aliases": [
+        "Finetune",
+        "Fine-tune"
+      ],
+      "distractors": [
+        "Defragmenting",
+        "Overclocking",
+        "Load balancing"
+      ],
+      "fillIn": true,
+      "explanation": "It usually needs far less data than training from scratch.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-m-047",
+      "difficulty": "medium",
+      "prompt": "Which family of games did DeepMind's program learn from screen pixels in research from 2013?",
+      "answer": "Atari games",
+      "aliases": [
+        "Atari 2600 games",
+        "Atari",
+        "Atari 2600"
+      ],
+      "distractors": [
+        "Card games",
+        "Pinball games",
+        "Text adventures"
+      ],
+      "fillIn": true,
+      "explanation": "The program was given the score and the controls, but not the rules.",
+      "tags": [
+        "games",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-m-048",
+      "difficulty": "medium",
+      "prompt": "In which city was DeepMind founded in 2010?",
+      "answer": "London",
+      "aliases": [],
+      "distractors": [
+        "Montreal",
+        "Zurich",
+        "Boston"
+      ],
+      "fillIn": true,
+      "explanation": "Google bought the company in 2014.",
+      "tags": [
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-m-049",
+      "difficulty": "medium",
+      "prompt": "Which GitHub coding assistant, first previewed in 2021, shares its name with a pilot's partner?",
+      "answer": "Copilot",
+      "aliases": [
+        "GitHub Copilot"
+      ],
+      "distractors": [
+        "Navigator",
+        "Wingman",
+        "Autopilot"
+      ],
+      "fillIn": true,
+      "explanation": "It was developed together with OpenAI and suggests lines of code as people type.",
+      "tags": [
+        "labs",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-m-050",
+      "difficulty": "medium",
+      "prompt": "Which US government agency ran the Grand Challenge races for driverless vehicles in the 2000s?",
+      "answer": "DARPA",
+      "aliases": [
+        "Defense Advanced Research Projects Agency"
+      ],
+      "distractors": [
+        "NASA",
+        "NOAA",
+        "FEMA"
+      ],
+      "fillIn": true,
+      "explanation": "Nobody finished the first race, held in the Mojave Desert in 2004.",
+      "tags": [
+        "robots",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-001",
+      "difficulty": "hard",
+      "prompt": "Which giant labeled photo collection, first presented by Fei-Fei Li's team in 2009, had a yearly contest from 2010 to 2017?",
+      "answer": "ImageNet",
+      "aliases": [],
+      "distractors": [
+        "MNIST",
+        "WordNet",
+        "COCO"
+      ],
+      "fillIn": true,
+      "explanation": "Its categories were organized using a database of English words called WordNet.",
+      "tags": [
+        "vision-art",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-002",
+      "difficulty": "hard",
+      "prompt": "Which neural network won a famous image-recognition contest in 2012 by a wide margin?",
+      "answer": "AlexNet",
+      "aliases": [
+        "Alex Net"
+      ],
+      "distractors": [
+        "LeNet",
+        "ResNet",
+        "GoogLeNet"
+      ],
+      "fillIn": false,
+      "explanation": "It was built by Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton in Toronto.",
+      "tags": [
+        "vision-art",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-003",
+      "difficulty": "hard",
+      "prompt": "Who invented the perceptron, an early trainable artificial neural network, in the late 1950s?",
+      "answer": "Frank Rosenblatt",
+      "aliases": [
+        "Rosenblatt"
+      ],
+      "distractors": [
+        "Marvin Minsky",
+        "Claude Shannon",
+        "Norbert Wiener"
+      ],
+      "fillIn": true,
+      "explanation": "He was a psychologist who worked at the Cornell Aeronautical Laboratory.",
+      "tags": [
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-h-004",
+      "difficulty": "hard",
+      "prompt": "Which MIT professor wrote the 1960s chatbot ELIZA?",
+      "answer": "Joseph Weizenbaum",
+      "aliases": [
+        "Weizenbaum"
+      ],
+      "distractors": [
+        "Terry Winograd",
+        "Seymour Papert",
+        "Kenneth Colby"
+      ],
+      "fillIn": true,
+      "explanation": "He later became a critic of handing human judgment over to computers.",
+      "tags": [
+        "pioneers",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-h-005",
+      "difficulty": "hard",
+      "prompt": "Who is credited with coining the term \"artificial intelligence\" in a 1955 workshop proposal?",
+      "answer": "John McCarthy",
+      "aliases": [
+        "McCarthy"
+      ],
+      "distractors": [
+        "Marvin Minsky",
+        "Herbert Simon",
+        "Claude Shannon"
+      ],
+      "fillIn": true,
+      "explanation": "His co-authors were Marvin Minsky, Nathaniel Rochester and Claude Shannon.",
+      "tags": [
+        "pioneers",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-006",
+      "difficulty": "hard",
+      "prompt": "Which programming language, first developed at MIT in 1958, became a favorite of AI researchers?",
+      "answer": "Lisp",
+      "aliases": [
+        "List processing",
+        "List processor"
+      ],
+      "distractors": [
+        "COBOL",
+        "Fortran",
+        "Prolog"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is short for \"list processor\".",
+      "tags": [
+        "pioneers",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-007",
+      "difficulty": "hard",
+      "prompt": "Which wheeled robot, built at Stanford Research Institute from 1966, could reason about its own actions?",
+      "answer": "Shakey",
+      "aliases": [
+        "Shakey the Robot"
+      ],
+      "distractors": [
+        "Unimate",
+        "Kismet",
+        "Genghis"
+      ],
+      "fillIn": true,
+      "explanation": "It got its name because it shook as it moved.",
+      "tags": [
+        "robots",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-008",
+      "difficulty": "hard",
+      "prompt": "What was the first industrial robot, which started work at a General Motors plant in 1961?",
+      "answer": "Unimate",
+      "aliases": [],
+      "distractors": [
+        "Shakey",
+        "WABOT-1",
+        "PUMA"
+      ],
+      "fillIn": true,
+      "explanation": "George Devol and Joseph Engelberger were the partners behind it.",
+      "tags": [
+        "robots",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-009",
+      "difficulty": "hard",
+      "prompt": "Which expressive robot head did Cynthia Breazeal build at MIT in the late 1990s?",
+      "answer": "Kismet",
+      "aliases": [],
+      "distractors": [
+        "Cog",
+        "Shakey",
+        "Sophia"
+      ],
+      "fillIn": true,
+      "explanation": "It moved its ears, eyebrows and lips to signal moods.",
+      "tags": [
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-h-010",
+      "difficulty": "hard",
+      "prompt": "Which board game did Arthur Samuel teach an IBM computer to play and to improve at in the 1950s?",
+      "answer": "Checkers",
+      "aliases": [
+        "Draughts",
+        "Chequers"
+      ],
+      "distractors": [
+        "Chess",
+        "Go",
+        "Backgammon"
+      ],
+      "fillIn": false,
+      "explanation": "Samuel helped to popularize the phrase \"machine learning\" in 1959.",
+      "tags": [
+        "games",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-h-011",
+      "difficulty": "hard",
+      "prompt": "What was the name of the Stanford car that won the 2005 DARPA Grand Challenge?",
+      "answer": "Stanley",
+      "aliases": [],
+      "distractors": [
+        "Boss",
+        "Sandstorm",
+        "Junior"
+      ],
+      "fillIn": true,
+      "explanation": "It was a modified Volkswagen Touareg.",
+      "tags": [
+        "robots",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-h-012",
+      "difficulty": "hard",
+      "prompt": "Which card game did the AI program Libratus play when it beat four top professionals in 2017?",
+      "answer": "Poker",
+      "aliases": [
+        "Texas hold 'em",
+        "No-limit Texas hold 'em",
+        "Heads-up no-limit Texas hold 'em",
+        "Texas holdem"
+      ],
+      "distractors": [
+        "Bridge",
+        "Blackjack",
+        "Hearts"
+      ],
+      "fillIn": true,
+      "explanation": "It was developed at Carnegie Mellon University.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "ai-h-013",
+      "difficulty": "hard",
+      "prompt": "AlphaZero learned chess, Go and which third game by playing against itself, in work revealed in 2017?",
+      "answer": "Shogi",
+      "aliases": [
+        "Japanese chess"
+      ],
+      "distractors": [
+        "Xiangqi",
+        "Checkers",
+        "Reversi"
+      ],
+      "fillIn": true,
+      "explanation": "It was told only the rules and used no human game records.",
+      "tags": [
+        "games",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-014",
+      "difficulty": "hard",
+      "prompt": "At which video game did DeepMind's AlphaStar reach Grandmaster level in 2019?",
+      "answer": "StarCraft II",
+      "aliases": [
+        "StarCraft",
+        "StarCraft 2"
+      ],
+      "distractors": [
+        "Dota 2",
+        "League of Legends",
+        "Quake III Arena"
+      ],
+      "fillIn": true,
+      "explanation": "Grandmaster is the top league on the game's competitive ladder.",
+      "tags": [
+        "games",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-015",
+      "difficulty": "hard",
+      "prompt": "Which puzzle did an OpenAI robot hand solve one-handed in a 2019 demonstration?",
+      "answer": "Rubik's Cube",
+      "aliases": [
+        "Rubiks"
+      ],
+      "distractors": [
+        "Tower of Hanoi",
+        "Tangram",
+        "Jenga"
+      ],
+      "fillIn": true,
+      "explanation": "The system practiced in simulation before it controlled the real hand.",
+      "tags": [
+        "robots",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-016",
+      "difficulty": "hard",
+      "prompt": "Which algorithm trains neural networks by passing error signals back through the layers?",
+      "answer": "Backpropagation",
+      "aliases": [
+        "Backprop",
+        "Back propagation of errors"
+      ],
+      "distractors": [
+        "Beam search",
+        "Bubble sort",
+        "Tokenization"
+      ],
+      "fillIn": true,
+      "explanation": "A 1986 paper by Rumelhart, Hinton and Williams helped to make it widely known.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-017",
+      "difficulty": "hard",
+      "prompt": "Which optimization method repeatedly steps downhill on the error surface to improve a model?",
+      "answer": "Gradient descent",
+      "aliases": [
+        "Stochastic gradient descent",
+        "SGD",
+        "Steepest descent"
+      ],
+      "distractors": [
+        "Simulated annealing",
+        "Binary search",
+        "Random forest"
+      ],
+      "fillIn": true,
+      "explanation": "The size of each step is set by the learning rate.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-018",
+      "difficulty": "hard",
+      "prompt": "What is one complete pass through the whole training set called?",
+      "answer": "An epoch",
+      "aliases": [],
+      "distractors": [
+        "A batch",
+        "A token",
+        "A layer"
+      ],
+      "fillIn": true,
+      "explanation": "Training often repeats this many times.",
+      "tags": [
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-019",
+      "difficulty": "hard",
+      "prompt": "Which kind of neural network slides small filters over an image to detect features?",
+      "answer": "Convolutional neural network",
+      "aliases": [
+        "CNN",
+        "ConvNet",
+        "Convolutional",
+        "Convolutional network"
+      ],
+      "distractors": [
+        "Recurrent neural network",
+        "Hopfield network",
+        "Bayesian network"
+      ],
+      "fillIn": true,
+      "explanation": "Yann LeCun's work on reading handwritten digits helped to establish it.",
+      "tags": [
+        "vision-art",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-020",
+      "difficulty": "hard",
+      "prompt": "In a GAN, what is the network that tries to tell real examples from generated ones called?",
+      "answer": "Discriminator",
+      "aliases": [],
+      "distractors": [
+        "Generator",
+        "Encoder",
+        "Transformer"
+      ],
+      "fillIn": false,
+      "explanation": "The two networks are trained in competition with each other.",
+      "tags": [
+        "vision-art",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-021",
+      "difficulty": "hard",
+      "prompt": "Who introduced generative adversarial networks (GANs) as lead author of a 2014 paper?",
+      "answer": "Ian Goodfellow",
+      "aliases": [
+        "Goodfellow"
+      ],
+      "distractors": [
+        "Yann LeCun",
+        "Alex Krizhevsky",
+        "Andrew Ng"
+      ],
+      "fillIn": true,
+      "explanation": "He was a doctoral student at the Université de Montréal at the time.",
+      "tags": [
+        "pioneers",
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-h-022",
+      "difficulty": "hard",
+      "prompt": "Which type of image generator learns to turn random noise into a picture step by step?",
+      "answer": "Diffusion model",
+      "aliases": [
+        "Diffusion",
+        "Latent diffusion",
+        "Latent diffusion model",
+        "Denoising diffusion model"
+      ],
+      "distractors": [
+        "Decision tree",
+        "Markov chain",
+        "Expert system"
+      ],
+      "fillIn": true,
+      "explanation": "It is trained by adding noise to pictures and learning to reverse the process.",
+      "tags": [
+        "vision-art",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-023",
+      "difficulty": "hard",
+      "prompt": "What does the H stand for in RLHF, a method used to train chatbots?",
+      "answer": "Human",
+      "aliases": [],
+      "distractors": [
+        "Heuristic",
+        "Hybrid",
+        "Hierarchical"
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for \"reinforcement learning from human feedback\".",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-024",
+      "difficulty": "hard",
+      "prompt": "In retrieval-augmented generation (RAG), what does a system do before it writes its answer?",
+      "answer": "Looks up relevant documents",
+      "aliases": [],
+      "distractors": [
+        "Deletes its old training data",
+        "Asks a human for approval",
+        "Translates the question to code"
+      ],
+      "fillIn": false,
+      "explanation": "Adding outside sources can help to ground the reply in facts.",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-025",
+      "difficulty": "hard",
+      "prompt": "Which setting controls how random a language model's choice of words is?",
+      "answer": "Temperature",
+      "aliases": [],
+      "distractors": [
+        "Bandwidth",
+        "Resolution",
+        "Latency"
+      ],
+      "fillIn": true,
+      "explanation": "A low value makes replies more predictable, and a high one more varied.",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-026",
+      "difficulty": "hard",
+      "prompt": "What do we call the lists of numbers that represent the meaning of words in a language model?",
+      "answer": "Embeddings",
+      "aliases": [
+        "Embedding",
+        "Word embeddings",
+        "Word vectors",
+        "Vectors",
+        "Vector"
+      ],
+      "distractors": [
+        "Checksums",
+        "Hashtags",
+        "Subroutines"
+      ],
+      "fillIn": true,
+      "explanation": "Words with related meanings end up close together in the number space.",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Google language model of 2018 shares its name with a Sesame Street character?",
+      "answer": "BERT",
+      "aliases": [],
+      "distractors": [
+        "ELMo",
+        "Grover",
+        "Big Bird"
+      ],
+      "fillIn": false,
+      "explanation": "The B stands for \"bidirectional\".",
+      "tags": [
+        "language",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-028",
+      "difficulty": "hard",
+      "prompt": "Which philosopher proposed the Chinese room argument in 1980?",
+      "answer": "John Searle",
+      "aliases": [
+        "Searle"
+      ],
+      "distractors": [
+        "Daniel Dennett",
+        "Hubert Dreyfus",
+        "David Chalmers"
+      ],
+      "fillIn": true,
+      "explanation": "It argues that following rules for symbols is not the same as understanding them.",
+      "tags": [
+        "pioneers",
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-h-029",
+      "difficulty": "hard",
+      "prompt": "Whose paradox says skills easy for a toddler are hard for robots, while hard reasoning is easy?",
+      "answer": "Hans Moravec",
+      "aliases": [
+        "Moravec",
+        "Moravec's paradox"
+      ],
+      "distractors": [
+        "Rodney Brooks",
+        "Alan Turing",
+        "Isaac Asimov"
+      ],
+      "fillIn": true,
+      "explanation": "He worked on robots at Carnegie Mellon University.",
+      "tags": [
+        "robots",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-030",
+      "difficulty": "hard",
+      "prompt": "What is the tendency to read human feelings into a computer's replies called, after an early chatbot?",
+      "answer": "The ELIZA effect",
+      "aliases": [
+        "ELIZA"
+      ],
+      "distractors": [
+        "The Hawthorne effect",
+        "The placebo effect",
+        "The Mozart effect"
+      ],
+      "fillIn": true,
+      "explanation": "The program's creator was startled by how readily people confided in it.",
+      "tags": [
+        "language",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-h-031",
+      "difficulty": "hard",
+      "prompt": "The chatbot Eugene Goostman, entered in Turing test contests, posed as a 13-year-old boy from which country?",
+      "answer": "Ukraine",
+      "aliases": [],
+      "distractors": [
+        "Poland",
+        "Canada",
+        "Brazil"
+      ],
+      "fillIn": true,
+      "explanation": "The character's age and background helped to excuse gaps in his English and knowledge.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-h-032",
+      "difficulty": "hard",
+      "prompt": "Which \"stochastic\" bird appears in the title of a 2021 paper on the dangers of large language models?",
+      "answer": "Parrots",
+      "aliases": [
+        "Parrot",
+        "Stochastic parrots"
+      ],
+      "distractors": [
+        "Magpies",
+        "Mockingbirds",
+        "Ravens"
+      ],
+      "fillIn": true,
+      "explanation": "The authors were Emily Bender, Timnit Gebru, Angelina McMillan-Major and Margaret Mitchell.",
+      "tags": [
+        "ethics",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-h-033",
+      "difficulty": "hard",
+      "prompt": "What is testing an AI by playing the attacker and trying to make it misbehave called?",
+      "answer": "Red teaming",
+      "aliases": [
+        "Red team"
+      ],
+      "distractors": [
+        "Hot swapping",
+        "Load balancing",
+        "Pair programming"
+      ],
+      "fillIn": true,
+      "explanation": "The term was borrowed from military and security exercises.",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-h-034",
+      "difficulty": "hard",
+      "prompt": "What is the slang term for tricking a chatbot into ignoring its safety rules?",
+      "answer": "Jailbreaking",
+      "aliases": [
+        "Jailbreak"
+      ],
+      "distractors": [
+        "Bricking",
+        "Doxing",
+        "Mining"
+      ],
+      "fillIn": true,
+      "explanation": "The word was used earlier for removing limits on phones.",
+      "tags": [
+        "ethics",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-h-035",
+      "difficulty": "hard",
+      "prompt": "Joy Buolamwini's 2018 Gender Shades study tested commercial AI systems that analyzed what?",
+      "answer": "Faces",
+      "aliases": [
+        "Face",
+        "Facial images",
+        "Human faces",
+        "Photos of faces"
+      ],
+      "distractors": [
+        "Voices",
+        "Résumés",
+        "Handwriting"
+      ],
+      "fillIn": true,
+      "explanation": "Error rates were highest for darker-skinned women.",
+      "tags": [
+        "ethics",
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-h-036",
+      "difficulty": "hard",
+      "prompt": "The US software COMPAS, examined by ProPublica in 2016, scored people on their risk of what?",
+      "answer": "Reoffending",
+      "aliases": [
+        "Recidivism",
+        "Committing another crime",
+        "Reoffense",
+        "Committing more crimes"
+      ],
+      "distractors": [
+        "Loan default",
+        "Car accidents",
+        "Heart disease"
+      ],
+      "fillIn": false,
+      "explanation": "The study set off a wide debate about what fairness means in algorithms.",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-h-037",
+      "difficulty": "hard",
+      "prompt": "Which company developed the machine-learning framework TensorFlow, released as open source in 2015?",
+      "answer": "Google",
+      "aliases": [
+        "Google Brain",
+        "Alphabet"
+      ],
+      "distractors": [
+        "Facebook",
+        "Microsoft",
+        "Amazon"
+      ],
+      "fillIn": true,
+      "explanation": "Its name refers to the arrays of numbers, called tensors, that it works on.",
+      "tags": [
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-038",
+      "difficulty": "hard",
+      "prompt": "What was Google's custom machine-learning chip, announced in 2016, called?",
+      "answer": "Tensor Processing Unit",
+      "aliases": [
+        "TPU"
+      ],
+      "distractors": [
+        "Neural Engine",
+        "Trainium",
+        "Inferentia"
+      ],
+      "fillIn": true,
+      "explanation": "Google had already been using the chips in its data centers.",
+      "tags": [
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-039",
+      "difficulty": "hard",
+      "prompt": "Which Nobel Prize did Demis Hassabis and John Jumper share with David Baker in 2024?",
+      "answer": "Chemistry",
+      "aliases": [
+        "Nobel Prize in Chemistry"
+      ],
+      "distractors": [
+        "Medicine",
+        "Physics",
+        "Peace"
+      ],
+      "fillIn": false,
+      "explanation": "Hassabis and Jumper were honored for work on predicting protein structures.",
+      "tags": [
+        "pioneers",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-040",
+      "difficulty": "hard",
+      "prompt": "Which Kazuo Ishiguro novel of 2021 is narrated by an \"Artificial Friend\"?",
+      "answer": "Klara and the Sun",
+      "aliases": [],
+      "distractors": [
+        "Never Let Me Go",
+        "The Buried Giant",
+        "Nocturnes"
+      ],
+      "fillIn": true,
+      "explanation": "The solar-powered narrator is chosen as a companion for a teenage girl named Josie.",
+      "tags": [
+        "books"
+      ]
+    },
+    {
+      "id": "ai-h-041",
+      "difficulty": "hard",
+      "prompt": "Which cyberpunk novel by William Gibson features an AI named Wintermute?",
+      "answer": "Neuromancer",
+      "aliases": [],
+      "distractors": [
+        "Snow Crash",
+        "Count Zero",
+        "Mona Lisa Overdrive"
+      ],
+      "fillIn": true,
+      "explanation": "It was published in 1984 and won the Hugo, Nebula and Philip K. Dick awards.",
+      "tags": [
+        "books"
+      ]
+    },
+    {
+      "id": "ai-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the villainous AI in the System Shock video games called?",
+      "answer": "SHODAN",
+      "aliases": [],
+      "distractors": [
+        "GLaDOS",
+        "Cortana",
+        "Durandal"
+      ],
+      "fillIn": true,
+      "explanation": "She controls the space station Citadel in the first game.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "ai-h-043",
+      "difficulty": "hard",
+      "prompt": "Isaac Asimov's fictional robots have brains of what kind, named after a subatomic particle?",
+      "answer": "Positronic",
+      "aliases": [
+        "Positronic brain",
+        "Positron"
+      ],
+      "distractors": [
+        "Neutronic",
+        "Photonic",
+        "Muonic"
+      ],
+      "fillIn": true,
+      "explanation": "The positron had been discovered only a few years before he began the stories.",
+      "tags": [
+        "books",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-h-044",
+      "difficulty": "hard",
+      "prompt": "By what human first name does the computer WOPR also go in the 1983 film WarGames?",
+      "answer": "Joshua",
+      "aliases": [],
+      "distractors": [
+        "David",
+        "Stephen",
+        "Jennifer"
+      ],
+      "fillIn": true,
+      "explanation": "Its creator had named the program after his son, who died young.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-h-045",
+      "difficulty": "hard",
+      "prompt": "Which empathy test is used to detect replicants in Blade Runner?",
+      "answer": "Voight-Kampff",
+      "aliases": [
+        "Voight Kampff test",
+        "Voigt-Kampff"
+      ],
+      "distractors": [
+        "Turing",
+        "Baseline",
+        "Kobayashi Maru"
+      ],
+      "fillIn": true,
+      "explanation": "The examiner asks emotional questions while a machine watches the subject's eye.",
+      "tags": [
+        "screen",
+        "books"
+      ]
+    },
+    {
+      "id": "ai-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the AI ship's computer in the 1979 film Alien called by its crew?",
+      "answer": "Mother",
+      "aliases": [
+        "MU-TH-UR",
+        "MU-TH-UR 6000"
+      ],
+      "distractors": [
+        "Nostromo",
+        "Ash",
+        "Bishop"
+      ],
+      "fillIn": true,
+      "explanation": "Captain Dallas consults it in a small room lined with lights.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-h-047",
+      "difficulty": "hard",
+      "prompt": "Which character in Star Trek: The Next Generation is Data's \"brother\" android?",
+      "answer": "Lore",
+      "aliases": [],
+      "distractors": [
+        "Lal",
+        "Hugh",
+        "Soong"
+      ],
+      "fillIn": false,
+      "explanation": "Brent Spiner played both of them.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-h-048",
+      "difficulty": "hard",
+      "prompt": "Which classic arcade game did DeepMind's system learn, finding the trick of tunneling behind the bricks?",
+      "answer": "Breakout",
+      "aliases": [
+        "Atari Breakout"
+      ],
+      "distractors": [
+        "Pong",
+        "Space Invaders",
+        "Asteroids"
+      ],
+      "fillIn": true,
+      "explanation": "Digging through the side wall lets the ball bounce along the top.",
+      "tags": [
+        "games",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-h-049",
+      "difficulty": "hard",
+      "prompt": "Who is the co-author, with Stuart Russell, of the textbook Artificial Intelligence: A Modern Approach?",
+      "answer": "Peter Norvig",
+      "aliases": [
+        "Norvig"
+      ],
+      "distractors": [
+        "Judea Pearl",
+        "Tom Mitchell",
+        "Nils Nilsson"
+      ],
+      "fillIn": true,
+      "explanation": "The first edition was published in 1995.",
+      "tags": [
+        "books",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-h-050",
+      "difficulty": "hard",
+      "prompt": "Who led the Bell Labs work on neural networks that read handwritten digits on bank checks?",
+      "answer": "Yann LeCun",
+      "aliases": [
+        "LeCun"
+      ],
+      "distractors": [
+        "Geoffrey Hinton",
+        "Andrew Ng",
+        "Jürgen Schmidhuber"
+      ],
+      "fillIn": true,
+      "explanation": "A version of the network, called LeNet-5, was described in a 1998 paper.",
+      "tags": [
+        "pioneers",
+        "vision-art"
+      ]
+    },
+    {
+      "id": "ai-x-001",
+      "difficulty": "expert",
+      "prompt": "Which 1956 program by Newell, Simon and Shaw proved theorems from Principia Mathematica?",
+      "answer": "Logic Theorist",
+      "aliases": [
+        "Logic Theory Machine",
+        "The Logic Theorist"
+      ],
+      "distractors": [
+        "General Problem Solver",
+        "Advice Taker",
+        "STUDENT"
+      ],
+      "fillIn": true,
+      "explanation": "It was presented at the Dartmouth summer workshop.",
+      "tags": [
+        "milestones",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-002",
+      "difficulty": "expert",
+      "prompt": "Warren McCulloch and which young logician published a mathematical model of neurons in 1943?",
+      "answer": "Walter Pitts",
+      "aliases": [
+        "Pitts"
+      ],
+      "distractors": [
+        "Norbert Wiener",
+        "Donald Hebb",
+        "Oliver Selfridge"
+      ],
+      "fillIn": true,
+      "explanation": "Their paper described neurons as simple on-off logic units.",
+      "tags": [
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Stanford expert system, begun in 1965, worked out the structure of molecules?",
+      "answer": "DENDRAL",
+      "aliases": [
+        "Heuristic Dendral"
+      ],
+      "distractors": [
+        "MYCIN",
+        "PROSPECTOR",
+        "XCON"
+      ],
+      "fillIn": true,
+      "explanation": "It interpreted data from mass spectrometers.",
+      "tags": [
+        "milestones",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-004",
+      "difficulty": "expert",
+      "prompt": "What did the 1970s Stanford expert system MYCIN help doctors to diagnose?",
+      "answer": "Bacterial infections",
+      "aliases": [
+        "Blood infections",
+        "Infections",
+        "Infectious diseases",
+        "Bacterial infection",
+        "Infection"
+      ],
+      "distractors": [
+        "Broken bones",
+        "Heart murmurs",
+        "Eye disease"
+      ],
+      "fillIn": true,
+      "explanation": "It suggested antibiotics, with doses adjusted for body weight.",
+      "tags": [
+        "milestones",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-x-005",
+      "difficulty": "expert",
+      "prompt": "Which 1972 chatbot simulated a person with paranoid schizophrenia?",
+      "answer": "PARRY",
+      "aliases": [],
+      "distractors": [
+        "Racter",
+        "Jabberwacky",
+        "SHRDLU"
+      ],
+      "fillIn": true,
+      "explanation": "Psychiatrist Kenneth Colby wrote it at Stanford.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-x-006",
+      "difficulty": "expert",
+      "prompt": "Which program by Terry Winograd took typed English orders to move objects in a simulated blocks world?",
+      "answer": "SHRDLU",
+      "aliases": [],
+      "distractors": [
+        "STUDENT",
+        "Eurisko",
+        "PARRY"
+      ],
+      "fillIn": true,
+      "explanation": "Its odd name comes from the order of keys on Linotype machines.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-007",
+      "difficulty": "expert",
+      "prompt": "Which long-running project did Douglas Lenat start in 1984 to give computers common sense?",
+      "answer": "Cyc",
+      "aliases": [],
+      "distractors": [
+        "WordNet",
+        "Eurisko",
+        "Soar"
+      ],
+      "fillIn": false,
+      "explanation": "Its name comes from the word \"encyclopedia\".",
+      "tags": [
+        "concepts",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-008",
+      "difficulty": "expert",
+      "prompt": "Whose critical 1973 report led to deep cuts in British funding for AI research?",
+      "answer": "James Lighthill",
+      "aliases": [
+        "Lighthill",
+        "Sir James Lighthill",
+        "Lighthill report"
+      ],
+      "distractors": [
+        "Christopher Strachey",
+        "Donald Michie",
+        "Fred Hoyle"
+      ],
+      "fillIn": true,
+      "explanation": "He was an applied mathematician known for work on fluid dynamics.",
+      "tags": [
+        "milestones",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-009",
+      "difficulty": "expert",
+      "prompt": "Which committee's 1966 report led to sharp cuts in US funding for machine translation?",
+      "answer": "ALPAC",
+      "aliases": [
+        "Automatic Language Processing Advisory Committee"
+      ],
+      "distractors": [
+        "DARPA",
+        "SIGART",
+        "NIST"
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for Automatic Language Processing Advisory Committee.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-010",
+      "difficulty": "expert",
+      "prompt": "Which country launched the Fifth Generation Computer project in 1982?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "South Korea",
+        "France",
+        "West Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The ten-year plan was built around logic programming and parallel computers.",
+      "tags": [
+        "milestones",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-011",
+      "difficulty": "expert",
+      "prompt": "What was the 1951 neural-network learning machine built by Marvin Minsky and Dean Edmonds called?",
+      "answer": "SNARC",
+      "aliases": [
+        "Stochastic Neural Analog Reinforcement Calculator"
+      ],
+      "distractors": [
+        "ENIAC",
+        "MENACE",
+        "ADALINE"
+      ],
+      "fillIn": true,
+      "explanation": "It imitated rats learning to find their way through a maze.",
+      "tags": [
+        "pioneers",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-012",
+      "difficulty": "expert",
+      "prompt": "Who co-wrote the 1969 book Perceptrons with Marvin Minsky?",
+      "answer": "Seymour Papert",
+      "aliases": [
+        "Papert"
+      ],
+      "distractors": [
+        "Frank Rosenblatt",
+        "Allen Newell",
+        "John Holland"
+      ],
+      "fillIn": true,
+      "explanation": "He was also a creator of the Logo programming language.",
+      "tags": [
+        "books",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-013",
+      "difficulty": "expert",
+      "prompt": "Which neural network, proposed by Kunihiko Fukushima around 1980, was a forerunner of modern image recognition?",
+      "answer": "Neocognitron",
+      "aliases": [],
+      "distractors": [
+        "Perceptron",
+        "NETtalk",
+        "LeNet"
+      ],
+      "fillIn": true,
+      "explanation": "Its layered design drew on studies of the visual cortex.",
+      "tags": [
+        "vision-art",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-014",
+      "difficulty": "expert",
+      "prompt": "Which computer maker used the expert system XCON, also called R1, to configure orders?",
+      "answer": "Digital Equipment Corporation",
+      "aliases": [
+        "DEC",
+        "Digital Equipment"
+      ],
+      "distractors": [
+        "Xerox",
+        "Honeywell",
+        "Hewlett-Packard"
+      ],
+      "fillIn": true,
+      "explanation": "It picked matching parts for the company's VAX computers.",
+      "tags": [
+        "milestones",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Tokyo university built the humanoid robot WABOT-1 in the early 1970s?",
+      "answer": "Waseda University",
+      "aliases": [
+        "Waseda"
+      ],
+      "distractors": [
+        "Keio University",
+        "Hosei University",
+        "Sophia University"
+      ],
+      "fillIn": true,
+      "explanation": "The project was led by Ichiro Kato.",
+      "tags": [
+        "robots",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-016",
+      "difficulty": "expert",
+      "prompt": "What kind of animal were W. Grey Walter's light-seeking robots of the late 1940s named after?",
+      "answer": "Tortoises",
+      "aliases": [
+        "Tortoise",
+        "Turtles",
+        "Turtle"
+      ],
+      "distractors": [
+        "Beetles",
+        "Mice",
+        "Moths"
+      ],
+      "fillIn": true,
+      "explanation": "Two of them were known as Elmer and Elsie.",
+      "tags": [
+        "robots",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-017",
+      "difficulty": "expert",
+      "prompt": "What was the name of Claude Shannon's 1950 maze-solving mechanical mouse?",
+      "answer": "Theseus",
+      "aliases": [],
+      "distractors": [
+        "Icarus",
+        "Daedalus",
+        "Minotaur"
+      ],
+      "fillIn": true,
+      "explanation": "Relays under the maze floor remembered the route.",
+      "tags": [
+        "robots",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-018",
+      "difficulty": "expert",
+      "prompt": "Which everyday items did Donald Michie use to build MENACE, a machine that learned tic-tac-toe?",
+      "answer": "Matchboxes",
+      "aliases": [
+        "Matchbox",
+        "Match boxes"
+      ],
+      "distractors": [
+        "Egg cartons",
+        "Playing cards",
+        "Teacups"
+      ],
+      "fillIn": true,
+      "explanation": "Colored beads inside them stood for possible moves.",
+      "tags": [
+        "games",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-019",
+      "difficulty": "expert",
+      "prompt": "Which 1980s neural network by Terry Sejnowski and Charles Rosenberg learned to read text aloud?",
+      "answer": "NETtalk",
+      "aliases": [
+        "Net talk"
+      ],
+      "distractors": [
+        "Racter",
+        "Audrey",
+        "DECtalk"
+      ],
+      "fillIn": false,
+      "explanation": "It learned by comparing its output with correct pronunciations.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Carnegie Mellon neural network steered a van along roads in the late 1980s?",
+      "answer": "ALVINN",
+      "aliases": [
+        "Autonomous Land Vehicle in a Neural Network"
+      ],
+      "distractors": [
+        "CMU Sandstorm",
+        "Stanley",
+        "NETtalk"
+      ],
+      "fillIn": true,
+      "explanation": "Dean Pomerleau developed it for the university's Navlab vehicles.",
+      "tags": [
+        "robots",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-021",
+      "difficulty": "expert",
+      "prompt": "At which game did the program BKG 9.8 beat world champion Luigi Villa in a 1979 match?",
+      "answer": "Backgammon",
+      "aliases": [],
+      "distractors": [
+        "Bridge",
+        "Othello",
+        "Checkers"
+      ],
+      "fillIn": true,
+      "explanation": "Hans Berliner of Carnegie Mellon University wrote the program.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Canadian program was declared Man-Machine World Champion at checkers in 1994?",
+      "answer": "Chinook",
+      "aliases": [],
+      "distractors": [
+        "Logistello",
+        "Kaissa",
+        "Deep Fritz"
+      ],
+      "fillIn": true,
+      "explanation": "Its opponent, Marion Tinsley, withdrew from the match because of ill health.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-023",
+      "difficulty": "expert",
+      "prompt": "Which Soviet program won the first World Computer Chess Championship in 1974?",
+      "answer": "Kaissa",
+      "aliases": [],
+      "distractors": [
+        "Belle",
+        "Pioneer",
+        "Mac Hack"
+      ],
+      "fillIn": true,
+      "explanation": "It shares its name with the goddess of chess.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "ai-x-024",
+      "difficulty": "expert",
+      "prompt": "What did Leonardo Torres Quevedo's automaton El Ajedrecista play in the 1910s?",
+      "answer": "A chess endgame",
+      "aliases": [],
+      "distractors": [
+        "A full game of checkers",
+        "A hand of dominoes",
+        "A round of Nim"
+      ],
+      "fillIn": false,
+      "explanation": "It could force checkmate with a king and rook against a lone king.",
+      "tags": [
+        "games",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-025",
+      "difficulty": "expert",
+      "prompt": "Which IBM researcher wrote the backgammon program TD-Gammon in the early 1990s?",
+      "answer": "Gerald Tesauro",
+      "aliases": [
+        "Tesauro",
+        "Gerry Tesauro"
+      ],
+      "distractors": [
+        "Murray Campbell",
+        "Arthur Samuel",
+        "Hans Berliner"
+      ],
+      "fillIn": true,
+      "explanation": "The program improved by playing huge numbers of games against itself.",
+      "tags": [
+        "games",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-026",
+      "difficulty": "expert",
+      "prompt": "Who is the Taiwanese-born engineer whose chess chip grew into Deep Thought and then Deep Blue?",
+      "answer": "Feng-hsiung Hsu",
+      "aliases": [
+        "Hsu",
+        "Feng Hsiung"
+      ],
+      "distractors": [
+        "Murray Campbell",
+        "Ken Thompson",
+        "Kai-Fu Lee"
+      ],
+      "fillIn": true,
+      "explanation": "He began the work as a graduate student at Carnegie Mellon University.",
+      "tags": [
+        "games",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-027",
+      "difficulty": "expert",
+      "prompt": "What was the name of Oliver Selfridge's 1959 pattern-recognition model, built from layers of 'demons'?",
+      "answer": "Pandemonium",
+      "aliases": [
+        "Pandemonium architecture"
+      ],
+      "distractors": [
+        "Perceptron",
+        "ADALINE",
+        "Advice Taker"
+      ],
+      "fillIn": true,
+      "explanation": "Groups of simple 'demons' worked in parallel, each passing its result up to the demons that made the decision.",
+      "tags": [
+        "concepts",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-028",
+      "difficulty": "expert",
+      "prompt": "Which computer program was credited as author of the 1980s book The Policeman's Beard Is Half Constructed?",
+      "answer": "Racter",
+      "aliases": [],
+      "distractors": [
+        "AARON",
+        "PARRY",
+        "Eurisko"
+      ],
+      "fillIn": true,
+      "explanation": "William Chamberlain and Thomas Etter wrote the program.",
+      "tags": [
+        "books",
+        "language"
+      ]
+    },
+    {
+      "id": "ai-x-029",
+      "difficulty": "expert",
+      "prompt": "Which artist created AARON, a program that drew and painted pictures, starting in the 1970s?",
+      "answer": "Harold Cohen",
+      "aliases": [
+        "Cohen"
+      ],
+      "distractors": [
+        "David Hockney",
+        "Nam June Paik",
+        "Sol LeWitt"
+      ],
+      "fillIn": true,
+      "explanation": "He was a British-born painter who taught at the University of California, San Diego.",
+      "tags": [
+        "vision-art",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-030",
+      "difficulty": "expert",
+      "prompt": "Which chatbot by Richard Wallace won the Loebner Prize in 2000, 2001 and 2004?",
+      "answer": "A.L.I.C.E.",
+      "aliases": [
+        "Artificial Linguistic Internet Computer Entity",
+        "Alicebot"
+      ],
+      "distractors": [
+        "Jabberwacky",
+        "Mitsuku",
+        "SmarterChild"
+      ],
+      "fillIn": true,
+      "explanation": "Its rules were written in a markup language called AIML.",
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "ai-x-031",
+      "difficulty": "expert",
+      "prompt": "Which British mathematician wrote of an \"intelligence explosion\" in 1965?",
+      "answer": "I. J. Good",
+      "aliases": [
+        "Good",
+        "Irving John Good",
+        "Jack Good",
+        "IJ Good"
+      ],
+      "distractors": [
+        "Max Newman",
+        "Roger Penrose",
+        "Stafford Beer"
+      ],
+      "fillIn": false,
+      "explanation": "He had worked with Alan Turing at Bletchley Park.",
+      "tags": [
+        "pioneers",
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-x-032",
+      "difficulty": "expert",
+      "prompt": "Which 1872 Samuel Butler novel imagines a land that banned machines for fear they would evolve?",
+      "answer": "Erewhon",
+      "aliases": [],
+      "distractors": [
+        "The Coming Race",
+        "Utopia",
+        "Looking Backward"
+      ],
+      "fillIn": true,
+      "explanation": "The title is an anagram of \"nowhere\".",
+      "tags": [
+        "books"
+      ]
+    },
+    {
+      "id": "ai-x-033",
+      "difficulty": "expert",
+      "prompt": "Which E. M. Forster story of 1909 shows people living underground, cared for by a vast device?",
+      "answer": "The Machine Stops",
+      "aliases": [],
+      "distractors": [
+        "The Celestial Omnibus",
+        "The Road from Colonus",
+        "Howards End"
+      ],
+      "fillIn": true,
+      "explanation": "They talk to one another mostly through screens.",
+      "tags": [
+        "books"
+      ]
+    },
+    {
+      "id": "ai-x-034",
+      "difficulty": "expert",
+      "prompt": "Which Čapek suggested the word \"robot\" to his brother, the playwright Karel?",
+      "answer": "Josef",
+      "aliases": [
+        "Josef Čapek",
+        "Joseph"
+      ],
+      "distractors": [
+        "Jan",
+        "Václav",
+        "Milan"
+      ],
+      "fillIn": true,
+      "explanation": "He was a painter as well as a writer.",
+      "tags": [
+        "books",
+        "robots"
+      ]
+    },
+    {
+      "id": "ai-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Isaac Asimov story of 1956 has people ask a computer if entropy can be reversed?",
+      "answer": "The Last Question",
+      "aliases": [],
+      "distractors": [
+        "Nightfall",
+        "The Bicentennial Man",
+        "Robbie"
+      ],
+      "fillIn": true,
+      "explanation": "The computers that hear it over the ages begin with one called Multivac.",
+      "tags": [
+        "books"
+      ]
+    },
+    {
+      "id": "ai-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the hateful supercomputer in Harlan Ellison's story I Have No Mouth, and I Must Scream?",
+      "answer": "AM",
+      "aliases": [],
+      "distractors": [
+        "HAL",
+        "EPICAC",
+        "Colossus"
+      ],
+      "fillIn": false,
+      "explanation": "The story was first published in 1967.",
+      "tags": [
+        "books"
+      ]
+    },
+    {
+      "id": "ai-x-037",
+      "difficulty": "expert",
+      "prompt": "In Colossus: The Forbin Project (1970), what is the Soviet supercomputer that joins Colossus?",
+      "answer": "Guardian",
+      "aliases": [
+        "The Guardian"
+      ],
+      "distractors": [
+        "Sentinel",
+        "Proteus",
+        "Red Star"
+      ],
+      "fillIn": true,
+      "explanation": "The two machines start to communicate and take control of their makers.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "ai-x-038",
+      "difficulty": "expert",
+      "prompt": "Which MIT expert was an adviser to Stanley Kubrick on 2001: A Space Odyssey?",
+      "answer": "Marvin Minsky",
+      "aliases": [
+        "Minsky"
+      ],
+      "distractors": [
+        "Noam Chomsky",
+        "Norbert Wiener",
+        "Rodney Brooks"
+      ],
+      "fillIn": true,
+      "explanation": "Arthur C. Clarke's novel mentions him in passages about how HAL was created.",
+      "tags": [
+        "screen",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-039",
+      "difficulty": "expert",
+      "prompt": "Who popularized the word 'cybernetics' by putting it in the title of a 1948 book?",
+      "answer": "Norbert Wiener",
+      "aliases": [
+        "Wiener"
+      ],
+      "distractors": [
+        "Claude Shannon",
+        "W. Ross Ashby",
+        "John von Neumann"
+      ],
+      "fillIn": true,
+      "explanation": "He took it from a Greek word for a steersman.",
+      "tags": [
+        "pioneers",
+        "books"
+      ]
+    },
+    {
+      "id": "ai-x-040",
+      "difficulty": "expert",
+      "prompt": "Which philosopher wrote the 1972 book What Computers Can't Do?",
+      "answer": "Hubert Dreyfus",
+      "aliases": [
+        "Dreyfus"
+      ],
+      "distractors": [
+        "John Searle",
+        "Daniel Dennett",
+        "Hilary Putnam"
+      ],
+      "fillIn": true,
+      "explanation": "It grew out of a critical paper he wrote for the RAND Corporation in 1965.",
+      "tags": [
+        "books",
+        "ethics"
+      ]
+    },
+    {
+      "id": "ai-x-041",
+      "difficulty": "expert",
+      "prompt": "Which foundation helped to pay for the 1956 Dartmouth summer workshop?",
+      "answer": "Rockefeller Foundation",
+      "aliases": [
+        "Rockefeller"
+      ],
+      "distractors": [
+        "Ford Foundation",
+        "Carnegie Corporation",
+        "Guggenheim Foundation"
+      ],
+      "fillIn": true,
+      "explanation": "The proposal asked for a two-month study by ten people.",
+      "tags": [
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-042",
+      "difficulty": "expert",
+      "prompt": "Which language was translated into English in the 1954 Georgetown-IBM demonstration?",
+      "answer": "Russian",
+      "aliases": [],
+      "distractors": [
+        "German",
+        "French",
+        "Chinese"
+      ],
+      "fillIn": true,
+      "explanation": "The system used just 250 words and six grammar rules.",
+      "tags": [
+        "language",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-043",
+      "difficulty": "expert",
+      "prompt": "Which computer scientist won the 2011 Turing Award for work on probability and causal reasoning?",
+      "answer": "Judea Pearl",
+      "aliases": [
+        "Pearl"
+      ],
+      "distractors": [
+        "Leslie Valiant",
+        "Michael Jordan",
+        "Vladimir Vapnik"
+      ],
+      "fillIn": true,
+      "explanation": "He developed Bayesian networks, which reason with uncertain information.",
+      "tags": [
+        "pioneers",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-x-044",
+      "difficulty": "expert",
+      "prompt": "Whose book Adaptation in Natural and Artificial Systems (1975) laid foundations for genetic algorithms?",
+      "answer": "John Holland",
+      "aliases": [
+        "Holland",
+        "John Henry Holland"
+      ],
+      "distractors": [
+        "John Koza",
+        "Lawrence Fogel",
+        "Tom Ray"
+      ],
+      "fillIn": true,
+      "explanation": "He taught at the University of Michigan.",
+      "tags": [
+        "books",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "ai-x-045",
+      "difficulty": "expert",
+      "prompt": "Which type of recurrent network did Sepp Hochreiter and Jürgen Schmidhuber publish in 1997?",
+      "answer": "Long short-term memory",
+      "aliases": [
+        "LSTM"
+      ],
+      "distractors": [
+        "Gated recurrent unit",
+        "Echo state network",
+        "Boltzmann machine"
+      ],
+      "fillIn": true,
+      "explanation": "It was designed to keep hold of information over long sequences.",
+      "tags": [
+        "concepts",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-046",
+      "difficulty": "expert",
+      "prompt": "What did the robots of Rodney Brooks's subsumption architecture do without?",
+      "answer": "A central model of the world",
+      "aliases": [],
+      "distractors": [
+        "Electric motors of any kind",
+        "Sensors to detect obstacles",
+        "Legs or wheels for moving"
+      ],
+      "fillIn": false,
+      "explanation": "He argued that \"the world is its own best model\".",
+      "tags": [
+        "robots",
+        "concepts"
+      ]
+    },
+    {
+      "id": "ai-x-047",
+      "difficulty": "expert",
+      "prompt": "Which maker of Lisp computers registered the first .com domain name, in 1985?",
+      "answer": "Symbolics",
+      "aliases": [
+        "Symbolics Inc"
+      ],
+      "distractors": [
+        "Thinking Machines",
+        "Lisp Machines Inc.",
+        "Xerox"
+      ],
+      "fillIn": true,
+      "explanation": "The company was a spin-off from the AI Lab at MIT.",
+      "tags": [
+        "labs",
+        "milestones"
+      ]
+    },
+    {
+      "id": "ai-x-048",
+      "difficulty": "expert",
+      "prompt": "Which 1950s Bell Labs machine could recognize spoken digits?",
+      "answer": "Audrey",
+      "aliases": [
+        "Automatic Digit Recognizer"
+      ],
+      "distractors": [
+        "Shoebox",
+        "Harpy",
+        "Voder"
+      ],
+      "fillIn": true,
+      "explanation": "It worked best when adjusted to a particular person's voice.",
+      "tags": [
+        "language",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-049",
+      "difficulty": "expert",
+      "prompt": "In which city did university researchers build the 1970s robot Freddy?",
+      "answer": "Edinburgh",
+      "aliases": [],
+      "distractors": [
+        "Manchester",
+        "Cambridge",
+        "Oxford"
+      ],
+      "fillIn": true,
+      "explanation": "Freddy could assemble a toy boat and a toy car from a jumbled heap of parts.",
+      "tags": [
+        "robots",
+        "labs"
+      ]
+    },
+    {
+      "id": "ai-x-050",
+      "difficulty": "expert",
+      "prompt": "What was the paper chess program by Alan Turing and David Champernowne called?",
+      "answer": "Turochamp",
+      "aliases": [],
+      "distractors": [
+        "Mac Hack",
+        "Machiavelli",
+        "Belle"
+      ],
+      "fillIn": false,
+      "explanation": "No computer of the time could run it, so Turing worked out its moves by hand.",
+      "tags": [
+        "games",
+        "pioneers"
+      ]
+    }
+  ]
+}

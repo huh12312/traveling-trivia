@@ -1,0 +1,3858 @@
+{
+  "id": "sports-and-leisure",
+  "name": "Sports & Leisure",
+  "category": "knowledge",
+  "description": "Rules, legends and Olympic moments, plus chess, cards, crafts and the great outdoors.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "spo-e-001",
+      "difficulty": "easy",
+      "prompt": "How many players does each team have on the field at the start of an association football (soccer) match?",
+      "answer": "11",
+      "aliases": [],
+      "distractors": [
+        "9",
+        "10",
+        "12"
+      ],
+      "fillIn": false,
+      "explanation": "One of the eleven must be the goalkeeper.",
+      "tags": [
+        "soccer",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-002",
+      "difficulty": "easy",
+      "prompt": "In golf, what is a score of one stroke under par on a hole called?",
+      "answer": "Birdie",
+      "aliases": [],
+      "distractors": [
+        "Eagle",
+        "Bogey",
+        "Albatross"
+      ],
+      "fillIn": true,
+      "explanation": "Two under par on a hole is an eagle, and one over par is a bogey.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-003",
+      "difficulty": "easy",
+      "prompt": "In tenpin bowling, what is it called when you knock down all ten pins with the first ball of a frame?",
+      "answer": "Strike",
+      "aliases": [],
+      "distractors": [
+        "Spare",
+        "Split",
+        "Gutter ball"
+      ],
+      "fillIn": true,
+      "explanation": "Clearing all ten pins with two balls in a frame is a spare.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-004",
+      "difficulty": "easy",
+      "prompt": "Which sport is played at the Wimbledon Championships in London?",
+      "answer": "Tennis",
+      "aliases": [
+        "Lawn tennis"
+      ],
+      "distractors": [
+        "Badminton",
+        "Squash",
+        "Croquet"
+      ],
+      "fillIn": true,
+      "explanation": "The tournament has been held since 1877 and is played on grass courts.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-005",
+      "difficulty": "easy",
+      "prompt": "In tennis scoring, which word is used for zero?",
+      "answer": "Love",
+      "aliases": [],
+      "distractors": [
+        "Nil",
+        "Blank",
+        "Duck"
+      ],
+      "fillIn": true,
+      "explanation": "A game in which the opponent wins no points is called a love game.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-006",
+      "difficulty": "easy",
+      "prompt": "In baseball, how many strikes put a batter out?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "fillIn": false,
+      "explanation": "A walk, by contrast, takes four balls.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the hard rubber disc used in ice hockey called?",
+      "answer": "Puck",
+      "aliases": [
+        "Hockey puck"
+      ],
+      "distractors": [
+        "Shuttlecock",
+        "Stone",
+        "Quoit"
+      ],
+      "fillIn": true,
+      "explanation": "Pucks are frozen before games to reduce bouncing.",
+      "tags": [
+        "team-sports",
+        "winter-sports"
+      ]
+    },
+    {
+      "id": "spo-e-008",
+      "difficulty": "easy",
+      "prompt": "In which racket sport do players hit a shuttlecock over a net?",
+      "answer": "Badminton",
+      "aliases": [],
+      "distractors": [
+        "Squash",
+        "Pickleball",
+        "Racquetball"
+      ],
+      "fillIn": true,
+      "explanation": "A shuttlecock can be made from feathers or synthetic material.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-009",
+      "difficulty": "easy",
+      "prompt": "How many interlocking rings are on the Olympic flag?",
+      "answer": "Five",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "fillIn": false,
+      "explanation": "The rings are blue, yellow, black, green and red on a white background.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-e-010",
+      "difficulty": "easy",
+      "prompt": "In what is now which country were the ancient Olympic Games held?",
+      "answer": "Greece",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "Turkey",
+        "Egypt"
+      ],
+      "fillIn": true,
+      "explanation": "They took place at Olympia, a sanctuary of the god Zeus.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-e-011",
+      "difficulty": "easy",
+      "prompt": "Which heavyweight boxing champion was born Cassius Clay?",
+      "answer": "Muhammad Ali",
+      "aliases": [
+        "Ali",
+        "Mohammed Ali"
+      ],
+      "distractors": [
+        "Joe Frazier",
+        "Mike Tyson",
+        "Sugar Ray Leonard"
+      ],
+      "fillIn": true,
+      "explanation": "He changed his name in 1964, soon after first becoming world champion.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-012",
+      "difficulty": "easy",
+      "prompt": "At the modern Olympic Games, which medal goes to the runner-up in an event?",
+      "answer": "Silver",
+      "aliases": [
+        "Silver medal"
+      ],
+      "distractors": [
+        "Bronze",
+        "Gold",
+        "Platinum"
+      ],
+      "fillIn": false,
+      "explanation": "At the 1896 Games winners received silver medals and runners-up copper or bronze.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-e-013",
+      "difficulty": "easy",
+      "prompt": "With which NBA team did Michael Jordan win six championships in the 1990s?",
+      "answer": "Chicago Bulls",
+      "aliases": [
+        "Bulls",
+        "Chicago"
+      ],
+      "distractors": [
+        "New York Knicks",
+        "Detroit Pistons",
+        "Los Angeles Lakers"
+      ],
+      "fillIn": true,
+      "explanation": "The titles came in two runs of three, in 1991 to 1993 and 1996 to 1998.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-014",
+      "difficulty": "easy",
+      "prompt": "In the NFL, how many points is a touchdown worth before any extra-point try?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Seven"
+      ],
+      "fillIn": false,
+      "explanation": "A field goal is worth three points and a safety two.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-015",
+      "difficulty": "easy",
+      "prompt": "Which chess piece moves in an L shape?",
+      "answer": "Knight",
+      "aliases": [
+        "Horse"
+      ],
+      "distractors": [
+        "Bishop",
+        "Rook",
+        "Pawn"
+      ],
+      "fillIn": true,
+      "explanation": "It is the only piece whose ordinary move can jump over other pieces.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-016",
+      "difficulty": "easy",
+      "prompt": "How many squares are there on a standard chessboard?",
+      "answer": "64",
+      "aliases": [
+        "Sixty-four"
+      ],
+      "distractors": [
+        "48",
+        "72",
+        "100"
+      ],
+      "fillIn": true,
+      "explanation": "They are arranged in eight rows of eight, alternating light and dark.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-017",
+      "difficulty": "easy",
+      "prompt": "How many cards are in a standard deck of playing cards, not counting jokers?",
+      "answer": "52",
+      "aliases": [
+        "Fifty-two"
+      ],
+      "distractors": [
+        "48",
+        "54",
+        "56"
+      ],
+      "fillIn": true,
+      "explanation": "There are four suits of thirteen cards each.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-018",
+      "difficulty": "easy",
+      "prompt": "In eight-ball pool, what color is the 8 ball?",
+      "answer": "Black",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Purple",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "Pocketing it legally after clearing your own group of balls wins the game.",
+      "tags": [
+        "individual-sports",
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-019",
+      "difficulty": "easy",
+      "prompt": "In basketball, what is it called when a player jumps and forces the ball down through the hoop with the hands?",
+      "answer": "Slam dunk",
+      "aliases": [
+        "Dunk",
+        "Dunking",
+        "Stuff"
+      ],
+      "distractors": [
+        "Layup",
+        "Jump shot",
+        "Hook shot"
+      ],
+      "fillIn": true,
+      "explanation": "U.S. college basketball banned the move from 1967 to 1976.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-020",
+      "difficulty": "easy",
+      "prompt": "Which competitive swimming stroke shares its name with an insect?",
+      "answer": "Butterfly",
+      "aliases": [
+        "Fly",
+        "Butterfly stroke"
+      ],
+      "distractors": [
+        "Breaststroke",
+        "Backstroke",
+        "Sidestroke"
+      ],
+      "fillIn": true,
+      "explanation": "It became a separate Olympic event in 1956.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-021",
+      "difficulty": "easy",
+      "prompt": "About how many miles long is a marathon?",
+      "answer": "26",
+      "aliases": [],
+      "distractors": [
+        "20",
+        "22",
+        "30"
+      ],
+      "fillIn": false,
+      "explanation": "The official distance is 42.195 kilometres.",
+      "tags": [
+        "individual-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-e-022",
+      "difficulty": "easy",
+      "prompt": "What color jersey does the overall leader of the Tour de France wear?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "In French it is called the maillot jaune.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-e-023",
+      "difficulty": "easy",
+      "prompt": "Which flag is waved to signal the end of a motor race?",
+      "answer": "Checkered flag",
+      "aliases": [
+        "Chequered flag",
+        "Checkered",
+        "Chequered",
+        "Black and white checkered flag"
+      ],
+      "distractors": [
+        "Blue flag",
+        "Green flag",
+        "Yellow flag"
+      ],
+      "fillIn": true,
+      "explanation": "It is a pattern of black and white squares.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-e-024",
+      "difficulty": "easy",
+      "prompt": "In boxing, what is it called when a downed fighter cannot get up before the referee counts to ten?",
+      "answer": "Knockout",
+      "aliases": [
+        "KO",
+        "K.O."
+      ],
+      "distractors": [
+        "Clinch",
+        "Split decision",
+        "Uppercut"
+      ],
+      "fillIn": true,
+      "explanation": "A stoppage by the referee without a full count is a technical knockout.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-025",
+      "difficulty": "easy",
+      "prompt": "Which country is the birthplace of sumo wrestling?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "China",
+        "Mongolia",
+        "Thailand"
+      ],
+      "fillIn": true,
+      "explanation": "The bout is fought in a ring called a dohyo.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-026",
+      "difficulty": "easy",
+      "prompt": "Which American sprinter and long jumper won four gold medals at the 1936 Berlin Olympics?",
+      "answer": "Jesse Owens",
+      "aliases": [
+        "Owens",
+        "James Cleveland Owens"
+      ],
+      "distractors": [
+        "Carl Lewis",
+        "Ralph Metcalfe",
+        "Jim Thorpe"
+      ],
+      "fillIn": true,
+      "explanation": "He won the 100 metres, 200 metres, long jump and 4 x 100 metres relay.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-e-027",
+      "difficulty": "easy",
+      "prompt": "In which winter sport do players sweep the ice in front of a sliding stone?",
+      "answer": "Curling",
+      "aliases": [],
+      "distractors": [
+        "Bandy",
+        "Bobsleigh",
+        "Speed skating"
+      ],
+      "fillIn": true,
+      "explanation": "The target at the end of the sheet is called the house.",
+      "tags": [
+        "winter-sports"
+      ]
+    },
+    {
+      "id": "spo-e-028",
+      "difficulty": "easy",
+      "prompt": "What brand name is widely used for the machine that resurfaces an ice rink?",
+      "answer": "Zamboni",
+      "aliases": [
+        "Zamboni machine"
+      ],
+      "distractors": [
+        "Caterpillar",
+        "Ski-Doo",
+        "Bobcat"
+      ],
+      "fillIn": true,
+      "explanation": "The first one was built by Frank Zamboni in 1949.",
+      "tags": [
+        "winter-sports"
+      ]
+    },
+    {
+      "id": "spo-e-029",
+      "difficulty": "easy",
+      "prompt": "Which baseball slugger was nicknamed \"the Bambino\" and \"the Sultan of Swat\"?",
+      "answer": "Babe Ruth",
+      "aliases": [
+        "Ruth",
+        "George Herman Ruth"
+      ],
+      "distractors": [
+        "Lou Gehrig",
+        "Ty Cobb",
+        "Mickey Mantle"
+      ],
+      "fillIn": true,
+      "explanation": "The Boston Red Sox sold him to the New York Yankees after the 1919 season.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-e-030",
+      "difficulty": "easy",
+      "prompt": "The Super Bowl is the championship game of which sport?",
+      "answer": "American football",
+      "aliases": [
+        "Football",
+        "Gridiron football",
+        "Gridiron",
+        "NFL football"
+      ],
+      "distractors": [
+        "Baseball",
+        "Basketball",
+        "Ice hockey"
+      ],
+      "fillIn": true,
+      "explanation": "The first one was played in January 1967.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-031",
+      "difficulty": "easy",
+      "prompt": "Which sport do the Harlem Globetrotters play?",
+      "answer": "Basketball",
+      "aliases": [
+        "Basket ball"
+      ],
+      "distractors": [
+        "Volleyball",
+        "Ice hockey",
+        "American football"
+      ],
+      "fillIn": true,
+      "explanation": "The touring exhibition team was founded in the 1920s and is known for comedy and trick shots.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-032",
+      "difficulty": "easy",
+      "prompt": "Which association football (soccer) player may handle the ball inside their own penalty area?",
+      "answer": "Goalkeeper",
+      "aliases": [
+        "Goalie",
+        "Keeper",
+        "Goaltender"
+      ],
+      "distractors": [
+        "Midfielder",
+        "Striker",
+        "Winger"
+      ],
+      "fillIn": true,
+      "explanation": "Goalkeepers must wear colors that set them apart from the other players.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-e-033",
+      "difficulty": "easy",
+      "prompt": "Which Brazilian footballer played in the teams that won the 1958, 1962 and 1970 FIFA World Cups?",
+      "answer": "Pelé",
+      "aliases": [
+        "Edson Arantes do Nascimento"
+      ],
+      "distractors": [
+        "Garrincha",
+        "Ronaldo",
+        "Zico"
+      ],
+      "fillIn": false,
+      "explanation": "He was 17 when he scored twice in the 1958 final.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-e-034",
+      "difficulty": "easy",
+      "prompt": "In which sport does a bowler try to knock the bails off a wicket?",
+      "answer": "Cricket",
+      "aliases": [],
+      "distractors": [
+        "Baseball",
+        "Rounders",
+        "Hurling"
+      ],
+      "fillIn": true,
+      "explanation": "A wicket is made of three stumps with two bails on top.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-035",
+      "difficulty": "easy",
+      "prompt": "In rugby union, what is the score made by grounding the ball in the opponents' in-goal area called?",
+      "answer": "Try",
+      "aliases": [
+        "A try"
+      ],
+      "distractors": [
+        "Touchdown",
+        "Conversion",
+        "Drop goal"
+      ],
+      "fillIn": true,
+      "explanation": "It has been worth five points in rugby union since 1992.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-e-036",
+      "difficulty": "easy",
+      "prompt": "In 1980, U.S. college players beat which country's hockey team in the \"Miracle on Ice\"?",
+      "answer": "Soviet Union",
+      "aliases": [
+        "USSR",
+        "Soviets",
+        "The Soviets"
+      ],
+      "distractors": [
+        "Canada",
+        "Sweden",
+        "Czechoslovakia"
+      ],
+      "fillIn": true,
+      "explanation": "The Americans went on to beat Finland and win the gold medal.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-e-037",
+      "difficulty": "easy",
+      "prompt": "In Monopoly, on which corner square do players begin the game?",
+      "answer": "Go",
+      "aliases": [],
+      "distractors": [
+        "Free Parking",
+        "Jail",
+        "Go to Jail"
+      ],
+      "fillIn": true,
+      "explanation": "Players traditionally collect 200 dollars each time they pass it.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-038",
+      "difficulty": "easy",
+      "prompt": "How many dots are there in total on a standard six-sided die?",
+      "answer": "21",
+      "aliases": [],
+      "distractors": [
+        "18",
+        "20",
+        "24"
+      ],
+      "fillIn": false,
+      "explanation": "On a standard die, opposite faces add up to seven.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-039",
+      "difficulty": "easy",
+      "prompt": "Which toy is a loose coil spring that can \"walk\" down a flight of stairs?",
+      "answer": "Slinky",
+      "aliases": [],
+      "distractors": [
+        "Yo-yo",
+        "Pogo stick",
+        "Jack-in-the-box"
+      ],
+      "fillIn": true,
+      "explanation": "Naval engineer Richard James developed it in the 1940s.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-e-040",
+      "difficulty": "easy",
+      "prompt": "Which brand name do many people use for any plastic flying disc thrown for fun?",
+      "answer": "Frisbee",
+      "aliases": [],
+      "distractors": [
+        "Hula hoop",
+        "Boomerang",
+        "Nerf ball"
+      ],
+      "fillIn": true,
+      "explanation": "The Wham-O company gave the disc this name in 1957.",
+      "tags": [
+        "hobbies",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-e-041",
+      "difficulty": "easy",
+      "prompt": "Which logic puzzle asks you to fill a 9 by 9 grid with the digits 1 to 9?",
+      "answer": "Sudoku",
+      "aliases": [
+        "Number Place"
+      ],
+      "distractors": [
+        "Kakuro",
+        "Minesweeper",
+        "Crossword"
+      ],
+      "fillIn": true,
+      "explanation": "Each digit appears once in every row, column and 3 by 3 box.",
+      "tags": [
+        "hobbies",
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-042",
+      "difficulty": "easy",
+      "prompt": "Which craft makes fabric by looping yarn with a single hooked tool?",
+      "answer": "Crochet",
+      "aliases": [
+        "Crocheting"
+      ],
+      "distractors": [
+        "Knitting",
+        "Weaving",
+        "Felting"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from a French word for a small hook.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-e-043",
+      "difficulty": "easy",
+      "prompt": "Which craft uses two long needles to loop yarn into scarves and sweaters?",
+      "answer": "Knitting",
+      "aliases": [
+        "Knit",
+        "Hand knitting"
+      ],
+      "distractors": [
+        "Quilting",
+        "Embroidery",
+        "Weaving"
+      ],
+      "fillIn": true,
+      "explanation": "Its two basic stitches are called knit and purl.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-e-044",
+      "difficulty": "easy",
+      "prompt": "What do campers hammer into the ground to hold down a tent?",
+      "answer": "Tent stakes",
+      "aliases": [
+        "Stakes",
+        "Pegs",
+        "Tent pegs",
+        "Stake",
+        "Peg",
+        "Tent stake",
+        "Tent peg"
+      ],
+      "distractors": [
+        "Tent poles",
+        "Guy lines",
+        "Flysheets"
+      ],
+      "fillIn": true,
+      "explanation": "They fix the tent, or the ropes attached to it, to the ground.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-e-045",
+      "difficulty": "easy",
+      "prompt": "Facing forward on a boat, which nautical word means the left-hand side?",
+      "answer": "Port",
+      "aliases": [
+        "Port side"
+      ],
+      "distractors": [
+        "Starboard",
+        "Stern",
+        "Bow"
+      ],
+      "fillIn": true,
+      "explanation": "At night a boat shows a red light on this side and a green one on the other.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-e-046",
+      "difficulty": "easy",
+      "prompt": "What do gardeners call plants that live for more than two years?",
+      "answer": "Perennials",
+      "aliases": [
+        "Perennial",
+        "Perennial plants"
+      ],
+      "distractors": [
+        "Annuals",
+        "Biennials",
+        "Seedlings"
+      ],
+      "fillIn": true,
+      "explanation": "Annuals, by contrast, complete their life cycle in one growing season.",
+      "tags": [
+        "hobbies",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-e-047",
+      "difficulty": "easy",
+      "prompt": "What do philatelists study and collect?",
+      "answer": "Postage stamps",
+      "aliases": [
+        "Stamps",
+        "Stamp"
+      ],
+      "distractors": [
+        "Coins",
+        "Postcards",
+        "Matchboxes"
+      ],
+      "fillIn": true,
+      "explanation": "The first adhesive postage stamp, the Penny Black, was issued in Britain in 1840.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-e-048",
+      "difficulty": "easy",
+      "prompt": "In poker, what is a hand of five cards all of the same suit, not in sequence, called?",
+      "answer": "Flush",
+      "aliases": [],
+      "distractors": [
+        "Straight",
+        "Full house",
+        "Two pair"
+      ],
+      "fillIn": true,
+      "explanation": "It beats a straight but loses to a full house.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-e-049",
+      "difficulty": "easy",
+      "prompt": "Which ballroom dance in triple time became famous in Vienna?",
+      "answer": "Waltz",
+      "aliases": [
+        "Viennese waltz",
+        "The waltz"
+      ],
+      "distractors": [
+        "Tango",
+        "Foxtrot",
+        "Quickstep"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from a German verb meaning to roll or revolve.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-e-050",
+      "difficulty": "easy",
+      "prompt": "Which pencil-and-paper game is known in Britain as noughts and crosses?",
+      "answer": "Tic-tac-toe",
+      "aliases": [
+        "Tick-tack-toe",
+        "Xs and Os"
+      ],
+      "distractors": [
+        "Hangman",
+        "Battleship",
+        "Dots and boxes"
+      ],
+      "fillIn": true,
+      "explanation": "Played perfectly by both sides, it always ends in a draw.",
+      "tags": [
+        "tabletop-games",
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-001",
+      "difficulty": "medium",
+      "prompt": "In which American city is the Kentucky Derby run?",
+      "answer": "Louisville",
+      "aliases": [],
+      "distractors": [
+        "Lexington",
+        "Nashville",
+        "Cincinnati"
+      ],
+      "fillIn": true,
+      "explanation": "The race has been held at Churchill Downs since 1875.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-m-002",
+      "difficulty": "medium",
+      "prompt": "Which city hosted the first modern Olympic Games, in 1896?",
+      "answer": "Athens",
+      "aliases": [],
+      "distractors": [
+        "Paris",
+        "London",
+        "Rome"
+      ],
+      "fillIn": true,
+      "explanation": "The main venue was the ancient Panathenaic Stadium.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-m-003",
+      "difficulty": "medium",
+      "prompt": "At the 1976 Montreal Games, who became the first gymnast to be awarded a perfect 10 at the Olympics?",
+      "answer": "Nadia Comăneci",
+      "aliases": [
+        "Comaneci",
+        "Nadia"
+      ],
+      "distractors": [
+        "Olga Korbut",
+        "Věra Čáslavská",
+        "Mary Lou Retton"
+      ],
+      "fillIn": true,
+      "explanation": "The scoreboard could show only three digits, so it read 1.00.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-004",
+      "difficulty": "medium",
+      "prompt": "Which winter sport combines cross-country skiing with rifle shooting?",
+      "answer": "Biathlon",
+      "aliases": [],
+      "distractors": [
+        "Nordic combined",
+        "Ski mountaineering",
+        "Skeleton"
+      ],
+      "fillIn": true,
+      "explanation": "Competitors are penalised for each target they miss.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Grand Slam tennis tournament is played at Roland Garros in Paris?",
+      "answer": "French Open",
+      "aliases": [],
+      "distractors": [
+        "Wimbledon",
+        "US Open",
+        "Australian Open"
+      ],
+      "fillIn": true,
+      "explanation": "The venue is named after a French aviator.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-006",
+      "difficulty": "medium",
+      "prompt": "At which golf tournament does the winner traditionally receive a green jacket?",
+      "answer": "The Masters",
+      "aliases": [
+        "Masters Tournament",
+        "Masters",
+        "US Masters",
+        "The Masters Tournament"
+      ],
+      "distractors": [
+        "PGA Championship",
+        "U.S. Open",
+        "The Open Championship"
+      ],
+      "fillIn": true,
+      "explanation": "It is played at Augusta National Golf Club in Georgia.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-007",
+      "difficulty": "medium",
+      "prompt": "In cricket, what is it called when a batter is dismissed without scoring a run?",
+      "answer": "Duck",
+      "aliases": [
+        "A duck"
+      ],
+      "distractors": [
+        "Maiden",
+        "Yorker",
+        "Googly"
+      ],
+      "fillIn": true,
+      "explanation": "Being dismissed by the first ball faced is a golden one.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-m-008",
+      "difficulty": "medium",
+      "prompt": "How many players does each side have on the field at the start of a rugby union match?",
+      "answer": "15",
+      "aliases": [],
+      "distractors": [
+        "11",
+        "13",
+        "14"
+      ],
+      "fillIn": false,
+      "explanation": "Rugby league, by contrast, is played thirteen a side.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-m-009",
+      "difficulty": "medium",
+      "prompt": "Which country hosted and won the first FIFA World Cup, in 1930?",
+      "answer": "Uruguay",
+      "aliases": [],
+      "distractors": [
+        "Brazil",
+        "Italy",
+        "Argentina"
+      ],
+      "fillIn": true,
+      "explanation": "The hosts beat Argentina 4-2 in the final in Montevideo.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-m-010",
+      "difficulty": "medium",
+      "prompt": "Which country won the FIFA World Cup in 1966?",
+      "answer": "England",
+      "aliases": [],
+      "distractors": [
+        "West Germany",
+        "Portugal",
+        "Brazil"
+      ],
+      "fillIn": true,
+      "explanation": "Geoff Hurst scored three times in the final at Wembley Stadium.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-m-011",
+      "difficulty": "medium",
+      "prompt": "Which Argentine scored the \"Hand of God\" goal against England at the 1986 FIFA World Cup?",
+      "answer": "Diego Maradona",
+      "aliases": [
+        "Maradona",
+        "Diego Armando Maradona"
+      ],
+      "distractors": [
+        "Jorge Valdano",
+        "Mario Kempes",
+        "Jorge Burruchaga"
+      ],
+      "fillIn": true,
+      "explanation": "Four minutes later he dribbled past much of the England team to score again.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-m-012",
+      "difficulty": "medium",
+      "prompt": "In association football (soccer), what is it called when one player scores three goals in a match?",
+      "answer": "Hat-trick",
+      "aliases": [
+        "Hattrick"
+      ],
+      "distractors": [
+        "Brace",
+        "Clean sheet",
+        "Nutmeg"
+      ],
+      "fillIn": true,
+      "explanation": "The term was first used in cricket, for taking three wickets with consecutive balls.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-m-013",
+      "difficulty": "medium",
+      "prompt": "Which man did Billie Jean King beat in the 1973 \"Battle of the Sexes\" tennis match?",
+      "answer": "Bobby Riggs",
+      "aliases": [
+        "Riggs",
+        "Robert Riggs"
+      ],
+      "distractors": [
+        "Jimmy Connors",
+        "Stan Smith",
+        "John Newcombe"
+      ],
+      "fillIn": true,
+      "explanation": "She won in straight sets at the Houston Astrodome.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-014",
+      "difficulty": "medium",
+      "prompt": "Whom did Muhammad Ali knock out in the 1974 \"Rumble in the Jungle\"?",
+      "answer": "George Foreman",
+      "aliases": [
+        "Foreman"
+      ],
+      "distractors": [
+        "Sonny Liston",
+        "Ken Norton",
+        "Leon Spinks"
+      ],
+      "fillIn": true,
+      "explanation": "The fight took place in Kinshasa, in what was then Zaire.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-015",
+      "difficulty": "medium",
+      "prompt": "Which Brazilian driver was Formula One world champion in 1988, 1990 and 1991?",
+      "answer": "Ayrton Senna",
+      "aliases": [
+        "Senna"
+      ],
+      "distractors": [
+        "Nelson Piquet",
+        "Emerson Fittipaldi",
+        "Rubens Barrichello"
+      ],
+      "fillIn": true,
+      "explanation": "He won all three titles driving for McLaren.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-m-016",
+      "difficulty": "medium",
+      "prompt": "How many events make up a decathlon in athletics?",
+      "answer": "10",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "8",
+        "12"
+      ],
+      "fillIn": false,
+      "explanation": "The events are spread over two days, and the last is the 1500 metres.",
+      "tags": [
+        "individual-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-m-017",
+      "difficulty": "medium",
+      "prompt": "Which backward high-jump technique carries the name of the American who won Olympic gold with it in 1968?",
+      "answer": "Fosbury flop",
+      "aliases": [
+        "Fosbury",
+        "The flop"
+      ],
+      "distractors": [
+        "Western roll",
+        "Straddle technique",
+        "Scissors jump"
+      ],
+      "fillIn": true,
+      "explanation": "Dick Fosbury cleared 2.24 metres in Mexico City.",
+      "tags": [
+        "individual-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-m-018",
+      "difficulty": "medium",
+      "prompt": "How many gold medals did swimmer Mark Spitz win at the 1972 Munich Olympics?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "5",
+        "6",
+        "9"
+      ],
+      "fillIn": false,
+      "explanation": "Every one of his wins came in a world-record time.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-019",
+      "difficulty": "medium",
+      "prompt": "Which player scored 100 points in a single NBA game in 1962?",
+      "answer": "Wilt Chamberlain",
+      "aliases": [
+        "Chamberlain",
+        "Wilt"
+      ],
+      "distractors": [
+        "Bill Russell",
+        "Elgin Baylor",
+        "Oscar Robertson"
+      ],
+      "fillIn": true,
+      "explanation": "He did it for the Philadelphia Warriors in a game played in Hershey, Pennsylvania.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-m-020",
+      "difficulty": "medium",
+      "prompt": "Who invented basketball in Springfield, Massachusetts, in 1891?",
+      "answer": "James Naismith",
+      "aliases": [
+        "Naismith",
+        "Dr. James Naismith",
+        "Dr. Naismith"
+      ],
+      "distractors": [
+        "William G. Morgan",
+        "Walter Camp",
+        "Abner Doubleday"
+      ],
+      "fillIn": true,
+      "explanation": "He used peach baskets as the first goals.",
+      "tags": [
+        "team-sports",
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-m-021",
+      "difficulty": "medium",
+      "prompt": "What is the championship trophy of the National Hockey League called?",
+      "answer": "Stanley Cup",
+      "aliases": [
+        "Lord Stanley's Cup"
+      ],
+      "distractors": [
+        "Vezina Trophy",
+        "Hart Trophy",
+        "Grey Cup"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Lord Stanley of Preston, a governor general of Canada.",
+      "tags": [
+        "team-sports",
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Canadian ice hockey star was nicknamed \"The Great One\"?",
+      "answer": "Wayne Gretzky",
+      "aliases": [
+        "Gretzky"
+      ],
+      "distractors": [
+        "Mario Lemieux",
+        "Bobby Orr",
+        "Gordie Howe"
+      ],
+      "fillIn": true,
+      "explanation": "He won four Stanley Cups with the Edmonton Oilers in the 1980s.",
+      "tags": [
+        "team-sports",
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-m-023",
+      "difficulty": "medium",
+      "prompt": "Which NFL team won the first Super Bowl, in January 1967?",
+      "answer": "Green Bay Packers",
+      "aliases": [
+        "Packers",
+        "Green Bay"
+      ],
+      "distractors": [
+        "Kansas City Chiefs",
+        "Dallas Cowboys",
+        "New York Jets"
+      ],
+      "fillIn": true,
+      "explanation": "Coached by Vince Lombardi, they beat the Kansas City Chiefs 35-10.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-m-024",
+      "difficulty": "medium",
+      "prompt": "In American football, what is it called when a quarterback is tackled behind the line of scrimmage before he can pass?",
+      "answer": "Sack",
+      "aliases": [
+        "Quarterback sack",
+        "Sacked"
+      ],
+      "distractors": [
+        "Blitz",
+        "Fumble",
+        "Interception"
+      ],
+      "fillIn": true,
+      "explanation": "The NFL began keeping it as an official individual statistic in 1982.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-m-025",
+      "difficulty": "medium",
+      "prompt": "Which baseball infielder normally plays between second and third base?",
+      "answer": "Shortstop",
+      "aliases": [
+        "Short stop"
+      ],
+      "distractors": [
+        "Third baseman",
+        "Center fielder",
+        "Catcher"
+      ],
+      "fillIn": true,
+      "explanation": "On a scorecard the position is number 6.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-m-026",
+      "difficulty": "medium",
+      "prompt": "Which New York Yankee had a 56-game hitting streak in 1941?",
+      "answer": "Joe DiMaggio",
+      "aliases": [
+        "DiMaggio",
+        "Joltin' Joe"
+      ],
+      "distractors": [
+        "Bill Dickey",
+        "Phil Rizzuto",
+        "Yogi Berra"
+      ],
+      "fillIn": true,
+      "explanation": "The streak ended in Cleveland on July 17.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-m-027",
+      "difficulty": "medium",
+      "prompt": "Fencing uses three weapons: the foil, the sabre and which other?",
+      "answer": "Épée",
+      "aliases": [],
+      "distractors": [
+        "Rapier",
+        "Cutlass",
+        "Broadsword"
+      ],
+      "fillIn": true,
+      "explanation": "It is the heaviest of the three, and the whole body is a valid target.",
+      "tags": [
+        "individual-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Japanese martial art was created by Jigoro Kano in 1882?",
+      "answer": "Judo",
+      "aliases": [],
+      "distractors": [
+        "Karate",
+        "Aikido",
+        "Kendo"
+      ],
+      "fillIn": true,
+      "explanation": "It joined the Olympic programme at the 1964 Tokyo Games.",
+      "tags": [
+        "individual-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-m-029",
+      "difficulty": "medium",
+      "prompt": "Who was the first person to run a mile in under four minutes, in Oxford in 1954?",
+      "answer": "Roger Bannister",
+      "aliases": [
+        "Bannister",
+        "Sir Roger Bannister"
+      ],
+      "distractors": [
+        "John Landy",
+        "Chris Chataway",
+        "Chris Brasher"
+      ],
+      "fillIn": true,
+      "explanation": "His time was 3 minutes 59.4 seconds.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-030",
+      "difficulty": "medium",
+      "prompt": "Which university is Oxford's opponent in the annual Boat Race on the River Thames?",
+      "answer": "Cambridge",
+      "aliases": [
+        "Cambridge University",
+        "University of Cambridge"
+      ],
+      "distractors": [
+        "Durham",
+        "Edinburgh",
+        "Harvard"
+      ],
+      "fillIn": true,
+      "explanation": "The men's race was first held in 1829.",
+      "tags": [
+        "racing",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-m-031",
+      "difficulty": "medium",
+      "prompt": "What color jersey does the overall leader wear in the Giro d'Italia cycle race?",
+      "answer": "Pink",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "fillIn": true,
+      "explanation": "It matches the paper of La Gazzetta dello Sport, the newspaper that started the race.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-m-032",
+      "difficulty": "medium",
+      "prompt": "Which Olympic swimming champion of the 1920s went on to play Tarzan in Hollywood films?",
+      "answer": "Johnny Weissmuller",
+      "aliases": [
+        "Weissmuller"
+      ],
+      "distractors": [
+        "Norman Ross",
+        "Duke Kahanamoku",
+        "Warren Kealoha"
+      ],
+      "fillIn": true,
+      "explanation": "He won five Olympic gold medals at the 1924 and 1928 Games.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-m-033",
+      "difficulty": "medium",
+      "prompt": "Which chess move shifts the king two squares and brings a rook to its other side?",
+      "answer": "Castling",
+      "aliases": [
+        "Castle",
+        "Castles",
+        "To castle"
+      ],
+      "distractors": [
+        "Promotion",
+        "Fork",
+        "Pin"
+      ],
+      "fillIn": true,
+      "explanation": "It is not allowed if either piece has already moved.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-034",
+      "difficulty": "medium",
+      "prompt": "In English-language Scrabble, which letter is worth 10 points, the same as the Q?",
+      "answer": "Z",
+      "aliases": [],
+      "distractors": [
+        "J",
+        "X",
+        "K"
+      ],
+      "fillIn": false,
+      "explanation": "There is only one of each of these two tiles in the English set.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-035",
+      "difficulty": "medium",
+      "prompt": "The street names on the classic American Monopoly board come from which seaside resort?",
+      "answer": "Atlantic City",
+      "aliases": [
+        "Atlantic City, New Jersey"
+      ],
+      "distractors": [
+        "Miami Beach",
+        "Coney Island",
+        "Cape May"
+      ],
+      "fillIn": true,
+      "explanation": "The Boardwalk and Park Place spaces are among those named after real places there.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-036",
+      "difficulty": "medium",
+      "prompt": "Which suspect in the board game Clue holds a military rank?",
+      "answer": "Colonel Mustard",
+      "aliases": [
+        "Mustard",
+        "Col. Mustard"
+      ],
+      "distractors": [
+        "Professor Plum",
+        "Mr. Green",
+        "Mrs. Peacock"
+      ],
+      "fillIn": true,
+      "explanation": "The game was devised in England by Anthony Pratt and is sold there as Cluedo.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-037",
+      "difficulty": "medium",
+      "prompt": "In the card game bridge, what is winning all thirteen tricks called?",
+      "answer": "Grand slam",
+      "aliases": [],
+      "distractors": [
+        "Small slam",
+        "Rubber",
+        "Overtrick"
+      ],
+      "fillIn": true,
+      "explanation": "Winning twelve of the thirteen is a small slam.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-038",
+      "difficulty": "medium",
+      "prompt": "Which card game keeps score by moving pegs along a wooden board?",
+      "answer": "Cribbage",
+      "aliases": [
+        "Crib"
+      ],
+      "distractors": [
+        "Canasta",
+        "Pinochle",
+        "Euchre"
+      ],
+      "fillIn": true,
+      "explanation": "Its creation is credited to the English poet Sir John Suckling.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Chinese tile game includes suits of bamboo, characters and dots, plus winds and dragons?",
+      "answer": "Mahjong",
+      "aliases": [
+        "Mah-jongg",
+        "Mah jong",
+        "Mah jongg"
+      ],
+      "distractors": [
+        "Dominoes",
+        "Xiangqi",
+        "Pai gow"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually played by four people.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-040",
+      "difficulty": "medium",
+      "prompt": "In which board game do players surround territory with black and white stones on a grid of lines?",
+      "answer": "Go",
+      "aliases": [
+        "Baduk",
+        "Weiqi"
+      ],
+      "distractors": [
+        "Reversi",
+        "Shogi",
+        "Backgammon"
+      ],
+      "fillIn": false,
+      "explanation": "The full-size board has 19 by 19 lines.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-m-041",
+      "difficulty": "medium",
+      "prompt": "In which country was the Rubik's Cube invented, in 1974?",
+      "answer": "Hungary",
+      "aliases": [],
+      "distractors": [
+        "Poland",
+        "Austria",
+        "Romania"
+      ],
+      "fillIn": true,
+      "explanation": "Its inventor, Ernő Rubik, taught architecture and design in Budapest.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-042",
+      "difficulty": "medium",
+      "prompt": "What is the oven used to fire pottery called?",
+      "answer": "Kiln",
+      "aliases": [
+        "Pottery kiln"
+      ],
+      "distractors": [
+        "Forge",
+        "Crucible",
+        "Loom"
+      ],
+      "fillIn": true,
+      "explanation": "The heat hardens clay permanently into ceramic.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-043",
+      "difficulty": "medium",
+      "prompt": "Which craft makes wall hangings and plant holders by knotting cord?",
+      "answer": "Macramé",
+      "aliases": [],
+      "distractors": [
+        "Quilting",
+        "Needlepoint",
+        "Basketry"
+      ],
+      "fillIn": true,
+      "explanation": "The square knot is one of its basic knots.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-044",
+      "difficulty": "medium",
+      "prompt": "What do numismatists study and collect?",
+      "answer": "Coins",
+      "aliases": [
+        "Coins and currency",
+        "Currency",
+        "Money",
+        "Coin"
+      ],
+      "distractors": [
+        "Buttons",
+        "Seashells",
+        "Clocks"
+      ],
+      "fillIn": true,
+      "explanation": "The field also covers tokens, paper money and medals.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-045",
+      "difficulty": "medium",
+      "prompt": "What is the Japanese art of growing miniature trees in containers called?",
+      "answer": "Bonsai",
+      "aliases": [],
+      "distractors": [
+        "Ikebana",
+        "Topiary",
+        "Kokedama"
+      ],
+      "fillIn": true,
+      "explanation": "It grew out of the older Chinese practice of penjing.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-046",
+      "difficulty": "medium",
+      "prompt": "What do climbers call the metal loop with a spring-loaded gate used to connect ropes and gear?",
+      "answer": "Carabiner",
+      "aliases": [
+        "Karabiner",
+        "Biner",
+        "Krab",
+        "Crab"
+      ],
+      "distractors": [
+        "Piton",
+        "Harness",
+        "Quickdraw"
+      ],
+      "fillIn": true,
+      "explanation": "The name is short for a German word meaning a spring hook for a carbine.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-m-047",
+      "difficulty": "medium",
+      "prompt": "In sailing, what is turning the bow of the boat through the wind called?",
+      "answer": "Tacking",
+      "aliases": [
+        "Tack",
+        "Coming about",
+        "Going about"
+      ],
+      "distractors": [
+        "Jibing",
+        "Reefing",
+        "Heeling"
+      ],
+      "fillIn": true,
+      "explanation": "Turning the stern through the wind instead is jibing, or gybing.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-m-048",
+      "difficulty": "medium",
+      "prompt": "In fishing, what is the small floating marker that dips when a fish bites called?",
+      "answer": "Bobber",
+      "aliases": [
+        "Float",
+        "Fishing float",
+        "Fishing bobber"
+      ],
+      "distractors": [
+        "Sinker",
+        "Swivel",
+        "Leader"
+      ],
+      "fillIn": true,
+      "explanation": "It also holds the bait at a chosen depth.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-m-049",
+      "difficulty": "medium",
+      "prompt": "Which dance developed in the 1880s along the Río de la Plata, between Argentina and Uruguay?",
+      "answer": "Tango",
+      "aliases": [
+        "The tango"
+      ],
+      "distractors": [
+        "Samba",
+        "Salsa",
+        "Flamenco"
+      ],
+      "fillIn": true,
+      "explanation": "UNESCO added it to its intangible cultural heritage lists in 2009.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-m-050",
+      "difficulty": "medium",
+      "prompt": "In which outdoor hobby do people use GPS to find hidden containers and sign a logbook?",
+      "answer": "Geocaching",
+      "aliases": [
+        "Geocache"
+      ],
+      "distractors": [
+        "Orienteering",
+        "Metal detecting",
+        "Trainspotting"
+      ],
+      "fillIn": true,
+      "explanation": "It began in May 2000, when GPS signals for civilians became more accurate.",
+      "tags": [
+        "outdoors",
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-h-001",
+      "difficulty": "hard",
+      "prompt": "Who won the men's long jump at the 1968 Mexico City Olympics with a leap of 8.90 metres?",
+      "answer": "Bob Beamon",
+      "aliases": [
+        "Beamon",
+        "Robert Beamon"
+      ],
+      "distractors": [
+        "Ralph Boston",
+        "Lynn Davies",
+        "Igor Ter-Ovanesyan"
+      ],
+      "fillIn": true,
+      "explanation": "He beat the previous world record by 55 centimetres.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-002",
+      "difficulty": "hard",
+      "prompt": "Which Ethiopian runner won the 1960 Olympic marathon in Rome barefoot?",
+      "answer": "Abebe Bikila",
+      "aliases": [
+        "Bikila",
+        "Abebe"
+      ],
+      "distractors": [
+        "Mamo Wolde",
+        "Miruts Yifter",
+        "Haile Gebrselassie"
+      ],
+      "fillIn": true,
+      "explanation": "He won again at Tokyo in 1964, that time wearing shoes.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-003",
+      "difficulty": "hard",
+      "prompt": "Which figure skating jump is the only common one that takes off while the skater is moving forward?",
+      "answer": "Axel",
+      "aliases": [
+        "Axel jump",
+        "Single Axel"
+      ],
+      "distractors": [
+        "Lutz",
+        "Salchow",
+        "Toe loop"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after its creator, the Norwegian skater Axel Paulsen.",
+      "tags": [
+        "winter-sports"
+      ]
+    },
+    {
+      "id": "spo-h-004",
+      "difficulty": "hard",
+      "prompt": "Which Dutch athlete won four gold medals on the track at the 1948 London Olympics?",
+      "answer": "Fanny Blankers-Koen",
+      "aliases": [
+        "Blankers-Koen",
+        "Francina Blankers-Koen",
+        "Fanny Blankers"
+      ],
+      "distractors": [
+        "Dafne Schippers",
+        "Ria Stalman",
+        "Ellen van Langen"
+      ],
+      "fillIn": true,
+      "explanation": "The press nicknamed her \"the flying housewife\".",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-005",
+      "difficulty": "hard",
+      "prompt": "Australia hosted the 1956 Summer Olympics, but in which European city were the equestrian events held?",
+      "answer": "Stockholm",
+      "aliases": [],
+      "distractors": [
+        "Helsinki",
+        "Paris",
+        "Amsterdam"
+      ],
+      "fillIn": true,
+      "explanation": "Australian quarantine rules prevented the horses from competing in Melbourne.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-h-006",
+      "difficulty": "hard",
+      "prompt": "In which event did Britain's Eddie \"the Eagle\" Edwards compete at the 1988 Calgary Olympics?",
+      "answer": "Ski jumping",
+      "aliases": [
+        "Ski jump"
+      ],
+      "distractors": [
+        "Bobsleigh",
+        "Luge",
+        "Downhill skiing"
+      ],
+      "fillIn": true,
+      "explanation": "He finished last on both the 70 m and 90 m hills.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-h-007",
+      "difficulty": "hard",
+      "prompt": "Which New York village hosted the Winter Olympics in both 1932 and 1980?",
+      "answer": "Lake Placid",
+      "aliases": [],
+      "distractors": [
+        "Saranac Lake",
+        "Cooperstown",
+        "Saratoga Springs"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in the Adirondack Mountains.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-h-008",
+      "difficulty": "hard",
+      "prompt": "To which piece of music did Torvill and Dean dance to Olympic gold at Sarajevo in 1984?",
+      "answer": "Boléro",
+      "aliases": [
+        "Ravel's Boléro"
+      ],
+      "distractors": [
+        "Carmen",
+        "Scheherazade",
+        "Swan Lake"
+      ],
+      "fillIn": true,
+      "explanation": "Maurice Ravel composed it in 1928.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-h-009",
+      "difficulty": "hard",
+      "prompt": "Which French resort hosted the 1924 event later recognised as the first Winter Olympics?",
+      "answer": "Chamonix",
+      "aliases": [
+        "Chamonix-Mont-Blanc"
+      ],
+      "distractors": [
+        "Grenoble",
+        "Albertville",
+        "Val d'Isère"
+      ],
+      "fillIn": true,
+      "explanation": "It was first called an International Winter Sports Week.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-h-010",
+      "difficulty": "hard",
+      "prompt": "Which country won the 1954 FIFA World Cup final, a match remembered as \"the Miracle of Bern\"?",
+      "answer": "West Germany",
+      "aliases": [
+        "Germany"
+      ],
+      "distractors": [
+        "Austria",
+        "Switzerland",
+        "Uruguay"
+      ],
+      "fillIn": false,
+      "explanation": "They came from two goals down to win 3-2.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-h-011",
+      "difficulty": "hard",
+      "prompt": "In indoor volleyball, which defensive specialist wears a shirt of a different color from the rest of the team?",
+      "answer": "Libero",
+      "aliases": [],
+      "distractors": [
+        "Setter",
+        "Middle blocker",
+        "Opposite hitter"
+      ],
+      "fillIn": true,
+      "explanation": "The position was introduced internationally in 1998.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-012",
+      "difficulty": "hard",
+      "prompt": "In snooker, how many points is potting the pink ball worth?",
+      "answer": "6",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "5",
+        "8"
+      ],
+      "fillIn": false,
+      "explanation": "Only the black, worth seven, scores more.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-013",
+      "difficulty": "hard",
+      "prompt": "Whose softly chipped penalty won the 1976 European Championship final for Czechoslovakia?",
+      "answer": "Antonín Panenka",
+      "aliases": [
+        "Panenka"
+      ],
+      "distractors": [
+        "Zdeněk Nehoda",
+        "Marián Masný",
+        "Ivo Viktor"
+      ],
+      "fillIn": true,
+      "explanation": "Penalties taken in that style now carry his name.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-h-014",
+      "difficulty": "hard",
+      "prompt": "Which Australian won all four major men's singles tennis titles in 1962 and again in 1969?",
+      "answer": "Rod Laver",
+      "aliases": [
+        "Laver",
+        "Rodney Laver"
+      ],
+      "distractors": [
+        "Ken Rosewall",
+        "Roy Emerson",
+        "Lew Hoad"
+      ],
+      "fillIn": true,
+      "explanation": "He was an amateur the first time and a professional the second.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-015",
+      "difficulty": "hard",
+      "prompt": "Who became the first Black player to win a Grand Slam singles title, at the 1956 French Championships?",
+      "answer": "Althea Gibson",
+      "aliases": [
+        "Gibson"
+      ],
+      "distractors": [
+        "Arthur Ashe",
+        "Evonne Goolagong",
+        "Zina Garrison"
+      ],
+      "fillIn": true,
+      "explanation": "She won both Wimbledon and the U.S. Nationals in 1957 and 1958.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-016",
+      "difficulty": "hard",
+      "prompt": "Which amateur golfer won the Open and Amateur championships of both Britain and the U.S. in 1930?",
+      "answer": "Bobby Jones",
+      "aliases": [
+        "Jones",
+        "Robert Tyre Jones",
+        "Bob Jones"
+      ],
+      "distractors": [
+        "Walter Hagen",
+        "Gene Sarazen",
+        "Chick Evans"
+      ],
+      "fillIn": true,
+      "explanation": "He later helped found the Augusta National Golf Club.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-017",
+      "difficulty": "hard",
+      "prompt": "Which cricketer finished with a Test batting average of 99.94 after being out for nought in his last innings in 1948?",
+      "answer": "Don Bradman",
+      "aliases": [
+        "Bradman",
+        "Donald Bradman",
+        "Sir Donald Bradman"
+      ],
+      "distractors": [
+        "Len Hutton",
+        "Wally Hammond",
+        "Keith Miller"
+      ],
+      "fillIn": true,
+      "explanation": "Four runs in that innings would have given him an average of 100.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-018",
+      "difficulty": "hard",
+      "prompt": "In cricket, what is a leg-spin bowler's ball that turns the opposite way to normal called?",
+      "answer": "Googly",
+      "aliases": [
+        "Wrong'un",
+        "Wrong 'un",
+        "Bosie"
+      ],
+      "distractors": [
+        "Yorker",
+        "Bouncer",
+        "Full toss"
+      ],
+      "fillIn": true,
+      "explanation": "Its invention is credited to the English bowler Bernard Bosanquet.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-019",
+      "difficulty": "hard",
+      "prompt": "Who captained South Africa when they won the 1995 Rugby World Cup on home soil?",
+      "answer": "Francois Pienaar",
+      "aliases": [
+        "Pienaar",
+        "Jacobus Francois Pienaar"
+      ],
+      "distractors": [
+        "Joel Stransky",
+        "Joost van der Westhuizen",
+        "Chester Williams"
+      ],
+      "fillIn": true,
+      "explanation": "Nelson Mandela presented the trophy wearing a Springbok jersey.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-020",
+      "difficulty": "hard",
+      "prompt": "In which Irish field sport do players strike a ball called a sliotar with a wooden stick?",
+      "answer": "Hurling",
+      "aliases": [],
+      "distractors": [
+        "Gaelic football",
+        "Shinty",
+        "Road bowling"
+      ],
+      "fillIn": false,
+      "explanation": "The stick is called a hurley, or camán in Irish.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-021",
+      "difficulty": "hard",
+      "prompt": "In which South Asian team sport does a lone \"raider\" cross into the other half to tag opponents and get back without being held?",
+      "answer": "Kabaddi",
+      "aliases": [
+        "Kabbadi"
+      ],
+      "distractors": [
+        "Kho kho",
+        "Gilli-danda",
+        "Polo"
+      ],
+      "fillIn": true,
+      "explanation": "It was a demonstration sport at the 1951 Asian Games in New Delhi.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-022",
+      "difficulty": "hard",
+      "prompt": "Which heavyweight boxing champion retired in 1956 with a record of 49 wins and no defeats?",
+      "answer": "Rocky Marciano",
+      "aliases": [
+        "Marciano",
+        "Rocco Marchegiano"
+      ],
+      "distractors": [
+        "Joe Louis",
+        "Jersey Joe Walcott",
+        "Floyd Patterson"
+      ],
+      "fillIn": true,
+      "explanation": "He took the title from Jersey Joe Walcott in 1952.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Argentine driver won five Formula One world championships between 1951 and 1957?",
+      "answer": "Juan Manuel Fangio",
+      "aliases": [
+        "Fangio"
+      ],
+      "distractors": [
+        "José Froilán González",
+        "Carlos Reutemann",
+        "Onofre Marimón"
+      ],
+      "fillIn": true,
+      "explanation": "He won his titles with Alfa Romeo, Mercedes, Ferrari and Maserati.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-h-024",
+      "difficulty": "hard",
+      "prompt": "Which racehorse completed the 1973 U.S. Triple Crown by winning the Belmont Stakes by 31 lengths?",
+      "answer": "Secretariat",
+      "aliases": [],
+      "distractors": [
+        "Seattle Slew",
+        "Affirmed",
+        "Citation"
+      ],
+      "fillIn": true,
+      "explanation": "He was ridden by Ron Turcotte.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-h-025",
+      "difficulty": "hard",
+      "prompt": "Which New York Yankees pitcher threw a perfect game in the 1956 World Series?",
+      "answer": "Don Larsen",
+      "aliases": [
+        "Larsen",
+        "Donald Larsen"
+      ],
+      "distractors": [
+        "Whitey Ford",
+        "Bob Turley",
+        "Johnny Kucks"
+      ],
+      "fillIn": true,
+      "explanation": "He did it against the Brooklyn Dodgers in Game 5.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-h-026",
+      "difficulty": "hard",
+      "prompt": "Which team won the 1958 NFL title in overtime in what is called \"the Greatest Game Ever Played\"?",
+      "answer": "Baltimore Colts",
+      "aliases": [
+        "Colts",
+        "Baltimore"
+      ],
+      "distractors": [
+        "New York Giants",
+        "Cleveland Browns",
+        "Detroit Lions"
+      ],
+      "fillIn": true,
+      "explanation": "Alan Ameche scored the winning touchdown at Yankee Stadium.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-h-027",
+      "difficulty": "hard",
+      "prompt": "Who won the first Olympic women's marathon, at Los Angeles in 1984?",
+      "answer": "Joan Benoit",
+      "aliases": [
+        "Benoit",
+        "Joan Benoit Samuelson",
+        "Joan Samuelson"
+      ],
+      "distractors": [
+        "Grete Waitz",
+        "Rosa Mota",
+        "Ingrid Kristiansen"
+      ],
+      "fillIn": true,
+      "explanation": "Grete Waitz of Norway finished second.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-028",
+      "difficulty": "hard",
+      "prompt": "Which injured Knicks center limped out to start Game 7 of the 1970 NBA Finals and scored his team's first two field goals?",
+      "answer": "Willis Reed",
+      "aliases": [
+        "Reed"
+      ],
+      "distractors": [
+        "Walt Frazier",
+        "Dave DeBusschere",
+        "Bill Bradley"
+      ],
+      "fillIn": true,
+      "explanation": "New York beat the Los Angeles Lakers 113-99 to win the title.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-h-029",
+      "difficulty": "hard",
+      "prompt": "Who scored Canada's series-winning goal against the Soviet Union in the 1972 Summit Series?",
+      "answer": "Paul Henderson",
+      "aliases": [
+        "Henderson"
+      ],
+      "distractors": [
+        "Phil Esposito",
+        "Bobby Clarke",
+        "Yvan Cournoyer"
+      ],
+      "fillIn": true,
+      "explanation": "It came with 34 seconds left in the eighth and final game, in Moscow.",
+      "tags": [
+        "team-sports",
+        "winter-sports"
+      ]
+    },
+    {
+      "id": "spo-h-030",
+      "difficulty": "hard",
+      "prompt": "Who scored the winning penalty kick for the United States in the 1999 Women's World Cup final?",
+      "answer": "Brandi Chastain",
+      "aliases": [
+        "Chastain"
+      ],
+      "distractors": [
+        "Mia Hamm",
+        "Kristine Lilly",
+        "Carla Overbeck"
+      ],
+      "fillIn": true,
+      "explanation": "The final against China at the Rose Bowl had finished without a goal.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-h-031",
+      "difficulty": "hard",
+      "prompt": "Which Belgian cyclist, nicknamed \"the Cannibal\", won his first Tour de France in 1969?",
+      "answer": "Eddy Merckx",
+      "aliases": [
+        "Merckx"
+      ],
+      "distractors": [
+        "Lucien Van Impe",
+        "Roger De Vlaeminck",
+        "Rik Van Looy"
+      ],
+      "fillIn": true,
+      "explanation": "He also won the points and mountains classifications in that race.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-h-032",
+      "difficulty": "hard",
+      "prompt": "Who became the first woman to swim across the English Channel, in 1926?",
+      "answer": "Gertrude Ederle",
+      "aliases": [
+        "Ederle",
+        "Trudy Ederle"
+      ],
+      "distractors": [
+        "Florence Chadwick",
+        "Annette Kellerman",
+        "Ethelda Bleibtrey"
+      ],
+      "fillIn": true,
+      "explanation": "She had won three medals at the 1924 Paris Olympics.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-h-033",
+      "difficulty": "hard",
+      "prompt": "In chess, what is the special capture of a pawn that has just advanced two squares called?",
+      "answer": "En passant",
+      "aliases": [],
+      "distractors": [
+        "Zwischenzug",
+        "Underpromotion",
+        "Fianchetto"
+      ],
+      "fillIn": true,
+      "explanation": "The capture must be made on the very next move or the right is lost.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-034",
+      "difficulty": "hard",
+      "prompt": "Who won the 1886 match regarded as the first official World Chess Championship?",
+      "answer": "Wilhelm Steinitz",
+      "aliases": [
+        "Steinitz",
+        "William Steinitz"
+      ],
+      "distractors": [
+        "Johannes Zukertort",
+        "Paul Morphy",
+        "Emanuel Lasker"
+      ],
+      "fillIn": true,
+      "explanation": "He held the title until Emanuel Lasker beat him in 1894.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-035",
+      "difficulty": "hard",
+      "prompt": "In which capital city did Bobby Fischer beat Boris Spassky for the world chess title in 1972?",
+      "answer": "Reykjavík",
+      "aliases": [],
+      "distractors": [
+        "Belgrade",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "fillIn": true,
+      "explanation": "Fischer won the match 12½-8½ to become the eleventh world champion.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the highest number printed on a standard backgammon doubling cube?",
+      "answer": "64",
+      "aliases": [],
+      "distractors": [
+        "32",
+        "48",
+        "128"
+      ],
+      "fillIn": false,
+      "explanation": "The faces show powers of two, starting at 2.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-037",
+      "difficulty": "hard",
+      "prompt": "Which German designer created the board game Catan, first published in 1995?",
+      "answer": "Klaus Teuber",
+      "aliases": [
+        "Teuber"
+      ],
+      "distractors": [
+        "Reiner Knizia",
+        "Wolfgang Kramer",
+        "Uwe Rosenberg"
+      ],
+      "fillIn": true,
+      "explanation": "The game won the Spiel des Jahres award that year.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-038",
+      "difficulty": "hard",
+      "prompt": "Which word game grew out of Lexiko, devised by American architect Alfred Butts in the 1930s?",
+      "answer": "Scrabble",
+      "aliases": [],
+      "distractors": [
+        "Boggle",
+        "Upwords",
+        "Bananagrams"
+      ],
+      "fillIn": true,
+      "explanation": "Butts worked out letter values by counting how often letters appeared in newspapers.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-039",
+      "difficulty": "hard",
+      "prompt": "Who patented the Landlord's Game in 1904, a forerunner of Monopoly?",
+      "answer": "Lizzie Magie",
+      "aliases": [
+        "Elizabeth Magie",
+        "Magie",
+        "Elizabeth Magie Phillips",
+        "Lizzie Magie Phillips"
+      ],
+      "distractors": [
+        "Charles Darrow",
+        "Milton Bradley",
+        "George Parker"
+      ],
+      "fillIn": true,
+      "explanation": "She designed it to illustrate the economic ideas of Henry George.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the family of games in which players sow seeds or stones around rows of pits and capture them?",
+      "answer": "Mancala",
+      "aliases": [
+        "Mankala"
+      ],
+      "distractors": [
+        "Pachisi",
+        "Senet",
+        "Nine men's morris"
+      ],
+      "fillIn": true,
+      "explanation": "Oware and bao are well-known African members of the family.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-h-041",
+      "difficulty": "hard",
+      "prompt": "In knitting, which stitch pattern do you get by knitting every row on straight needles?",
+      "answer": "Garter stitch",
+      "aliases": [
+        "Garter",
+        "Garter st"
+      ],
+      "distractors": [
+        "Stockinette stitch",
+        "Seed stitch",
+        "Rib stitch"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike stockinette, the fabric looks the same on both sides and lies flat.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the soft filling layer between the top and backing of a quilt called?",
+      "answer": "Batting",
+      "aliases": [
+        "Wadding"
+      ],
+      "distractors": [
+        "Binding",
+        "Sashing",
+        "Appliqué"
+      ],
+      "fillIn": false,
+      "explanation": "The three layers are held together by the quilting stitches.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-h-043",
+      "difficulty": "hard",
+      "prompt": "Which method of dyeing cloth with patterns of melted wax is closely linked with the island of Java?",
+      "answer": "Batik",
+      "aliases": [],
+      "distractors": [
+        "Ikat",
+        "Shibori",
+        "Tie-dye"
+      ],
+      "fillIn": true,
+      "explanation": "UNESCO recognised the Indonesian form as intangible heritage in 2009.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-h-044",
+      "difficulty": "hard",
+      "prompt": "What do sailors call reducing the area of a sail in strong wind?",
+      "answer": "Reefing",
+      "aliases": [
+        "Reef",
+        "Reefing the sail",
+        "Reefing down"
+      ],
+      "distractors": [
+        "Luffing",
+        "Jibing",
+        "Heeling"
+      ],
+      "fillIn": false,
+      "explanation": "It helps keep the boat stable and lowers the risk of damage.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-h-045",
+      "difficulty": "hard",
+      "prompt": "What do climbers call making a controlled descent down a fixed rope?",
+      "answer": "Rappelling",
+      "aliases": [
+        "Rappel",
+        "Abseiling",
+        "Abseil",
+        "Rapelling"
+      ],
+      "distractors": [
+        "Belaying",
+        "Bouldering",
+        "Smearing"
+      ],
+      "fillIn": true,
+      "explanation": "The technique is credited to Jean Charlet-Straton, a French mountain guide.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-h-046",
+      "difficulty": "hard",
+      "prompt": "Which knot makes a fixed loop at the end of a rope that will not slip under load and is easy to untie?",
+      "answer": "Bowline",
+      "aliases": [
+        "Bowline knot"
+      ],
+      "distractors": [
+        "Clove hitch",
+        "Sheet bend",
+        "Reef knot"
+      ],
+      "fillIn": true,
+      "explanation": "It is sometimes called the king of the knots.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-h-047",
+      "difficulty": "hard",
+      "prompt": "In gardening, what is joining a shoot of one plant to the rootstock of another called?",
+      "answer": "Grafting",
+      "aliases": [
+        "Graft"
+      ],
+      "distractors": [
+        "Pollarding",
+        "Coppicing",
+        "Pricking out"
+      ],
+      "fillIn": true,
+      "explanation": "The upper part is called the scion.",
+      "tags": [
+        "hobbies",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-h-048",
+      "difficulty": "hard",
+      "prompt": "Which French kitchen term means cutting vegetables into long, thin matchsticks?",
+      "answer": "Julienne",
+      "aliases": [
+        "Julienned",
+        "Julienning"
+      ],
+      "distractors": [
+        "Brunoise",
+        "Chiffonade",
+        "Mirepoix"
+      ],
+      "fillIn": true,
+      "explanation": "Turning those strips and dicing them gives tiny cubes known as brunoise.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-h-049",
+      "difficulty": "hard",
+      "prompt": "Which region of Spain is flamenco most closely associated with?",
+      "answer": "Andalusia",
+      "aliases": [
+        "Andalucía"
+      ],
+      "distractors": [
+        "Catalonia",
+        "Galicia",
+        "Asturias"
+      ],
+      "fillIn": true,
+      "explanation": "UNESCO added flamenco to its intangible cultural heritage lists in 2010.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-h-050",
+      "difficulty": "hard",
+      "prompt": "In which French game do players toss metal balls as close as they can to a small wooden ball, with their feet planted in a circle?",
+      "answer": "Pétanque",
+      "aliases": [
+        "Boules"
+      ],
+      "distractors": [
+        "Croquet",
+        "Skittles",
+        "Quoits"
+      ],
+      "fillIn": true,
+      "explanation": "The small target ball is known as a cochonnet, or jack.",
+      "tags": [
+        "outdoors",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-001",
+      "difficulty": "expert",
+      "prompt": "Who scored the only goal when the United States beat England at the 1950 FIFA World Cup?",
+      "answer": "Joe Gaetjens",
+      "aliases": [
+        "Gaetjens",
+        "Joseph Gaetjens"
+      ],
+      "distractors": [
+        "Walter Bahr",
+        "John Souza",
+        "Harry Keough"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Haiti and headed the goal in Belo Horizonte.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-x-002",
+      "difficulty": "expert",
+      "prompt": "Which University of Chicago halfback won the first Heisman Trophy, in 1935?",
+      "answer": "Jay Berwanger",
+      "aliases": [
+        "Berwanger",
+        "John Jacob Berwanger"
+      ],
+      "distractors": [
+        "Larry Kelley",
+        "Nile Kinnick",
+        "Davey O'Brien"
+      ],
+      "fillIn": true,
+      "explanation": "He was also the first player ever picked in an NFL draft, but never played in the league.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-x-003",
+      "difficulty": "expert",
+      "prompt": "In which track cycling event do riders follow a motorised pacer before sprinting to the finish?",
+      "answer": "Keirin",
+      "aliases": [],
+      "distractors": [
+        "Madison",
+        "Omnium",
+        "Team pursuit"
+      ],
+      "fillIn": true,
+      "explanation": "It began in Japan in 1948 and joined the Olympics in 2000.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Southeast Asian sport is played over a net with a rattan ball that may not be touched with the hands?",
+      "answer": "Sepak takraw",
+      "aliases": [
+        "Takraw",
+        "Kick volleyball"
+      ],
+      "distractors": [
+        "Kho kho",
+        "Silat",
+        "Arnis"
+      ],
+      "fillIn": true,
+      "explanation": "Its name joins a Malay word for kick with a Thai word for a woven ball.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-x-005",
+      "difficulty": "expert",
+      "prompt": "Which city's Summer Olympics were the last to award medals for art, in 1948?",
+      "answer": "London",
+      "aliases": [],
+      "distractors": [
+        "Helsinki",
+        "Rome",
+        "Melbourne"
+      ],
+      "fillIn": false,
+      "explanation": "Medals had been given for works inspired by sport since 1912.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-x-006",
+      "difficulty": "expert",
+      "prompt": "At which city's Summer Games was the five-ring Olympic flag first flown, in 1920?",
+      "answer": "Antwerp",
+      "aliases": [],
+      "distractors": [
+        "Brussels",
+        "Paris",
+        "Amsterdam"
+      ],
+      "fillIn": true,
+      "explanation": "The Olympic oath was also taken by an athlete for the first time there.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-x-007",
+      "difficulty": "expert",
+      "prompt": "Which British tennis player became the first woman to win an individual Olympic title, in Paris in 1900?",
+      "answer": "Charlotte Cooper",
+      "aliases": [
+        "Cooper",
+        "Charlotte Cooper Sterry",
+        "Chattie Cooper"
+      ],
+      "distractors": [
+        "Dorothea Lambert Chambers",
+        "Lottie Dod",
+        "Blanche Bingley"
+      ],
+      "fillIn": true,
+      "explanation": "She also won the Wimbledon singles title five times.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-008",
+      "difficulty": "expert",
+      "prompt": "Which American won Olympic gold in standing jumps in 1900, 1904 and 1908 after having polio as a child?",
+      "answer": "Ray Ewry",
+      "aliases": [
+        "Ewry",
+        "Raymond Ewry"
+      ],
+      "distractors": [
+        "Alvin Kraenzlein",
+        "Myer Prinstein",
+        "Archie Hahn"
+      ],
+      "fillIn": true,
+      "explanation": "His events were the standing high jump, long jump and triple jump.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-009",
+      "difficulty": "expert",
+      "prompt": "Which Japanese runner left the 1912 Olympic marathon unannounced and finished the course in 1967?",
+      "answer": "Shizo Kanakuri",
+      "aliases": [
+        "Kanakuri",
+        "Shizo Kanaguri",
+        "Kanaguri",
+        "Shiso Kanakuri"
+      ],
+      "distractors": [
+        "Kokichi Tsuburaya",
+        "Kenji Kimihara",
+        "Sohn Kee-chung"
+      ],
+      "fillIn": true,
+      "explanation": "He had been overcome by the heat and went home without telling officials.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-x-010",
+      "difficulty": "expert",
+      "prompt": "Who won the men's singles at the 1968 French Open, the first Grand Slam event open to professionals?",
+      "answer": "Ken Rosewall",
+      "aliases": [
+        "Rosewall"
+      ],
+      "distractors": [
+        "Rod Laver",
+        "Pancho Gonzales",
+        "Andrés Gimeno"
+      ],
+      "fillIn": true,
+      "explanation": "He beat fellow Australian Rod Laver in the final.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-011",
+      "difficulty": "expert",
+      "prompt": "Which 20-year-old amateur won golf's 1913 U.S. Open in a playoff against Harry Vardon and Ted Ray?",
+      "answer": "Francis Ouimet",
+      "aliases": [
+        "Ouimet"
+      ],
+      "distractors": [
+        "Jerome Travers",
+        "Walter Hagen",
+        "Johnny McDermott"
+      ],
+      "fillIn": true,
+      "explanation": "He had caddied at the host club in Brookline, Massachusetts.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-012",
+      "difficulty": "expert",
+      "prompt": "At which Scottish golf club was the first Open Championship played, in 1860?",
+      "answer": "Prestwick",
+      "aliases": [
+        "Prestwick Golf Club"
+      ],
+      "distractors": [
+        "St Andrews",
+        "Musselburgh",
+        "Carnoustie"
+      ],
+      "fillIn": true,
+      "explanation": "Willie Park Sr. won, playing three rounds of the twelve-hole course.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-013",
+      "difficulty": "expert",
+      "prompt": "Who scored Test cricket's first century, for Australia against England at Melbourne in 1877?",
+      "answer": "Charles Bannerman",
+      "aliases": [
+        "Bannerman"
+      ],
+      "distractors": [
+        "Dave Gregory",
+        "Billy Midwinter",
+        "Tom Horan"
+      ],
+      "fillIn": true,
+      "explanation": "He made 165 before an injured finger forced him to retire hurt.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-x-014",
+      "difficulty": "expert",
+      "prompt": "Which rugby union trophy, contested by England and Scotland, was made from melted-down silver rupees?",
+      "answer": "Calcutta Cup",
+      "aliases": [],
+      "distractors": [
+        "Millennium Trophy",
+        "Centenary Quaich",
+        "Cook Cup"
+      ],
+      "fillIn": true,
+      "explanation": "Its three handles are shaped like cobras, and an elephant stands on the lid.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-x-015",
+      "difficulty": "expert",
+      "prompt": "Which team hosted Major League Baseball's first night game, on May 24, 1935?",
+      "answer": "Cincinnati Reds",
+      "aliases": [
+        "Reds",
+        "Cincinnati"
+      ],
+      "distractors": [
+        "Brooklyn Dodgers",
+        "Chicago Cubs",
+        "St. Louis Cardinals"
+      ],
+      "fillIn": true,
+      "explanation": "President Franklin Roosevelt switched on the lights from the White House.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-x-016",
+      "difficulty": "expert",
+      "prompt": "Which New York Yankee became the first designated hitter to bat in a Major League Baseball game, in April 1973?",
+      "answer": "Ron Blomberg",
+      "aliases": [
+        "Blomberg"
+      ],
+      "distractors": [
+        "Thurman Munson",
+        "Graig Nettles",
+        "Bobby Murcer"
+      ],
+      "fillIn": true,
+      "explanation": "He walked with the bases loaded against Boston's Luis Tiant.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-x-017",
+      "difficulty": "expert",
+      "prompt": "Which team won the 1940 NFL Championship Game by a score of 73-0?",
+      "answer": "Chicago Bears",
+      "aliases": [
+        "Bears"
+      ],
+      "distractors": [
+        "Green Bay Packers",
+        "New York Giants",
+        "Philadelphia Eagles"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Washington, who had won their regular-season meeting 7-3.",
+      "tags": [
+        "us-sports"
+      ]
+    },
+    {
+      "id": "spo-x-018",
+      "difficulty": "expert",
+      "prompt": "Which city hosted the opening game of the league that became the NBA, on November 1, 1946?",
+      "answer": "Toronto",
+      "aliases": [],
+      "distractors": [
+        "Boston",
+        "Philadelphia",
+        "Chicago"
+      ],
+      "fillIn": false,
+      "explanation": "The New York Knickerbockers beat the hometown Huskies 68-66.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-x-019",
+      "difficulty": "expert",
+      "prompt": "Which NBA team did Danny Biasone own when he promoted the 24-second shot clock, adopted in 1954?",
+      "answer": "Syracuse Nationals",
+      "aliases": [
+        "Nationals",
+        "Syracuse",
+        "Syracuse Nats"
+      ],
+      "distractors": [
+        "Rochester Royals",
+        "Fort Wayne Pistons",
+        "Minneapolis Lakers"
+      ],
+      "fillIn": true,
+      "explanation": "The team later moved and became the Philadelphia 76ers.",
+      "tags": [
+        "us-sports",
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-x-020",
+      "difficulty": "expert",
+      "prompt": "Who beat John L. Sullivan in 1892 to become heavyweight boxing champion under the Queensberry rules?",
+      "answer": "James J. Corbett",
+      "aliases": [
+        "Jim Corbett",
+        "Corbett",
+        "Gentleman Jim",
+        "James Corbett",
+        "Gentleman Jim Corbett"
+      ],
+      "distractors": [
+        "Bob Fitzsimmons",
+        "James J. Jeffries",
+        "Jake Kilrain"
+      ],
+      "fillIn": true,
+      "explanation": "He knocked Sullivan out in the 21st round in New Orleans.",
+      "tags": [
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-021",
+      "difficulty": "expert",
+      "prompt": "Which future U.S. general placed fifth in the modern pentathlon at the 1912 Olympics?",
+      "answer": "George S. Patton",
+      "aliases": [
+        "Patton",
+        "George Patton",
+        "General Patton"
+      ],
+      "distractors": [
+        "Douglas MacArthur",
+        "Omar Bradley",
+        "Mark W. Clark"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first time the event was held at the Olympics.",
+      "tags": [
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-x-022",
+      "difficulty": "expert",
+      "prompt": "Which American speed skater won the first gold medal ever awarded at a Winter Olympics, in 1924?",
+      "answer": "Charles Jewtraw",
+      "aliases": [
+        "Jewtraw",
+        "Charlie Jewtraw"
+      ],
+      "distractors": [
+        "Irving Jaffee",
+        "Jack Shea",
+        "Eddie Eagan"
+      ],
+      "fillIn": true,
+      "explanation": "He won the 500 metres.",
+      "tags": [
+        "winter-sports",
+        "olympics"
+      ]
+    },
+    {
+      "id": "spo-x-023",
+      "difficulty": "expert",
+      "prompt": "Who won the first Tour de France, in 1903?",
+      "answer": "Maurice Garin",
+      "aliases": [
+        "Garin"
+      ],
+      "distractors": [
+        "Henri Cornet",
+        "Lucien Petit-Breton",
+        "Louis Trousselier"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Italy and had worked as a chimney sweep.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-024",
+      "difficulty": "expert",
+      "prompt": "Who won the first Formula One World Championship of Drivers, in 1950?",
+      "answer": "Giuseppe Farina",
+      "aliases": [
+        "Farina",
+        "Nino Farina",
+        "Giuseppe \"Nino\" Farina"
+      ],
+      "distractors": [
+        "Alberto Ascari",
+        "Luigi Fagioli",
+        "Piero Taruffi"
+      ],
+      "fillIn": true,
+      "explanation": "He drove for Alfa Romeo and clinched the title at the Italian Grand Prix.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-025",
+      "difficulty": "expert",
+      "prompt": "Who won the first Indianapolis 500, in 1911?",
+      "answer": "Ray Harroun",
+      "aliases": [
+        "Harroun"
+      ],
+      "distractors": [
+        "Ralph Mulford",
+        "Joe Dawson",
+        "Jules Goux"
+      ],
+      "fillIn": true,
+      "explanation": "He drove a Marmon Wasp fitted with a rear-view mirror instead of carrying a mechanic.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Italian became the first woman to score in the Formula One World Championship, at the 1975 Spanish Grand Prix?",
+      "answer": "Lella Lombardi",
+      "aliases": [
+        "Lombardi",
+        "Maria Grazia Lombardi"
+      ],
+      "distractors": [
+        "Maria Teresa de Filippis",
+        "Giovanna Amati",
+        "Michèle Mouton"
+      ],
+      "fillIn": true,
+      "explanation": "She earned half a point because the race was stopped early.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-027",
+      "difficulty": "expert",
+      "prompt": "What was volleyball first called when William G. Morgan devised it in 1895?",
+      "answer": "Mintonette",
+      "aliases": [],
+      "distractors": [
+        "Battledore",
+        "Netball",
+        "Fistball"
+      ],
+      "fillIn": true,
+      "explanation": "Morgan worked at the YMCA in Holyoke, Massachusetts.",
+      "tags": [
+        "team-sports"
+      ]
+    },
+    {
+      "id": "spo-x-028",
+      "difficulty": "expert",
+      "prompt": "In which Swiss resort is the Cresta Run, a natural ice track for headfirst sledding?",
+      "answer": "St. Moritz",
+      "aliases": [
+        "Saint Moritz",
+        "Sankt Moritz"
+      ],
+      "distractors": [
+        "Davos",
+        "Zermatt",
+        "Gstaad"
+      ],
+      "fillIn": true,
+      "explanation": "The skeleton events of the 1928 and 1948 Winter Olympics were held on it.",
+      "tags": [
+        "winter-sports",
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-029",
+      "difficulty": "expert",
+      "prompt": "Which horse, in 1919, became the first to win the three races of the U.S. Triple Crown?",
+      "answer": "Sir Barton",
+      "aliases": [],
+      "distractors": [
+        "Gallant Fox",
+        "Man o' War",
+        "War Admiral"
+      ],
+      "fillIn": true,
+      "explanation": "The Kentucky Derby was his first win in any race.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-030",
+      "difficulty": "expert",
+      "prompt": "Which high jumper became the first Black woman to win an Olympic gold medal, in 1948?",
+      "answer": "Alice Coachman",
+      "aliases": [
+        "Coachman",
+        "Alice Coachman Davis"
+      ],
+      "distractors": [
+        "Audrey Patterson",
+        "Mildred McDaniel",
+        "Wilma Rudolph"
+      ],
+      "fillIn": true,
+      "explanation": "King George VI presented her medal.",
+      "tags": [
+        "olympics",
+        "individual-sports"
+      ]
+    },
+    {
+      "id": "spo-x-031",
+      "difficulty": "expert",
+      "prompt": "Which team won the first FA Cup final, in 1872?",
+      "answer": "Wanderers",
+      "aliases": [
+        "Wanderers F.C.",
+        "The Wanderers"
+      ],
+      "distractors": [
+        "Royal Engineers",
+        "Old Etonians",
+        "Queen's Park"
+      ],
+      "fillIn": true,
+      "explanation": "Morton Betts scored the only goal at Kennington Oval.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-x-032",
+      "difficulty": "expert",
+      "prompt": "Which French player scored the first goal in FIFA World Cup history, against Mexico in 1930?",
+      "answer": "Lucien Laurent",
+      "aliases": [
+        "Laurent"
+      ],
+      "distractors": [
+        "André Maschinot",
+        "Marcel Langiller",
+        "Alexis Thépot"
+      ],
+      "fillIn": true,
+      "explanation": "He worked at a Peugeot car factory at the time.",
+      "tags": [
+        "soccer"
+      ]
+    },
+    {
+      "id": "spo-x-033",
+      "difficulty": "expert",
+      "prompt": "Which German word do chess players use when having to move is itself a disadvantage?",
+      "answer": "Zugzwang",
+      "aliases": [],
+      "distractors": [
+        "Zwischenzug",
+        "Zeitnot",
+        "Luft"
+      ],
+      "fillIn": true,
+      "explanation": "It is most common in the endgame, above all in king and pawn endings.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-034",
+      "difficulty": "expert",
+      "prompt": "Which German master won chess's \"Immortal Game\", played in 1851?",
+      "answer": "Adolf Anderssen",
+      "aliases": [
+        "Anderssen",
+        "Adolph Anderssen"
+      ],
+      "distractors": [
+        "Lionel Kieseritzky",
+        "Howard Staunton",
+        "Louis Paulsen"
+      ],
+      "fillIn": true,
+      "explanation": "He gave up both rooks, a bishop and his queen before giving checkmate.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-035",
+      "difficulty": "expert",
+      "prompt": "Which journalist created the \"word-cross\" puzzle printed in the New York World in December 1913?",
+      "answer": "Arthur Wynne",
+      "aliases": [
+        "Wynne"
+      ],
+      "distractors": [
+        "Sam Loyd",
+        "Margaret Farrar",
+        "Henry Dudeney"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Liverpool, England.",
+      "tags": [
+        "hobbies",
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-036",
+      "difficulty": "expert",
+      "prompt": "Traditional German playing cards have suits of hearts, bells, leaves and which other?",
+      "answer": "Acorns",
+      "aliases": [
+        "Acorn"
+      ],
+      "distractors": [
+        "Shields",
+        "Roses",
+        "Swords"
+      ],
+      "fillIn": true,
+      "explanation": "Swiss-German packs use shields and roses in place of leaves and hearts.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-037",
+      "difficulty": "expert",
+      "prompt": "Which playing card in the standard English pattern is nicknamed the \"suicide king\"?",
+      "answer": "King of hearts",
+      "aliases": [],
+      "distractors": [
+        "King of spades",
+        "King of clubs",
+        "King of diamonds"
+      ],
+      "fillIn": false,
+      "explanation": "His sword appears to be stuck into his own head.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-038",
+      "difficulty": "expert",
+      "prompt": "How many cards make up the Major Arcana of a standard 78-card tarot deck?",
+      "answer": "22",
+      "aliases": [],
+      "distractors": [
+        "14",
+        "40",
+        "56"
+      ],
+      "fillIn": false,
+      "explanation": "They include the Fool, the Magician and the World.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-039",
+      "difficulty": "expert",
+      "prompt": "Which ancient Egyptian board game was played on a grid of 30 squares?",
+      "answer": "Senet",
+      "aliases": [],
+      "distractors": [
+        "Mehen",
+        "Hounds and jackals",
+        "Aseb"
+      ],
+      "fillIn": true,
+      "explanation": "The squares are laid out in three rows of ten.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-040",
+      "difficulty": "expert",
+      "prompt": "In which chess-like Asian game can captured pieces be dropped back on the board by their captor?",
+      "answer": "Shogi",
+      "aliases": [
+        "Japanese chess"
+      ],
+      "distractors": [
+        "Xiangqi",
+        "Janggi",
+        "Makruk"
+      ],
+      "fillIn": true,
+      "explanation": "It is played on a board of 81 squares.",
+      "tags": [
+        "tabletop-games"
+      ]
+    },
+    {
+      "id": "spo-x-041",
+      "difficulty": "expert",
+      "prompt": "In which historical region of central Europe did the polka originate?",
+      "answer": "Bohemia",
+      "aliases": [],
+      "distractors": [
+        "Bavaria",
+        "Silesia",
+        "Tyrol"
+      ],
+      "fillIn": true,
+      "explanation": "It is a lively dance in 2/4 time.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Filipino immigrant founded a yo-yo manufacturing company in California in 1928?",
+      "answer": "Pedro Flores",
+      "aliases": [
+        "Flores"
+      ],
+      "distractors": [
+        "Donald Duncan",
+        "Louis Marx",
+        "A. C. Gilbert"
+      ],
+      "fillIn": true,
+      "explanation": "He later sold his business to the entrepreneur Donald Duncan.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Liverpool inventor patented the construction toy that became Meccano, in 1901?",
+      "answer": "Frank Hornby",
+      "aliases": [
+        "Hornby"
+      ],
+      "distractors": [
+        "Walter Lines",
+        "William Britain",
+        "A. C. Gilbert"
+      ],
+      "fillIn": true,
+      "explanation": "His company also launched Hornby model trains and Dinky Toys.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-x-044",
+      "difficulty": "expert",
+      "prompt": "Who wrote the fishing classic The Compleat Angler, first published in 1653?",
+      "answer": "Izaak Walton",
+      "aliases": [
+        "Walton",
+        "Isaac Walton"
+      ],
+      "distractors": [
+        "Juliana Berners",
+        "John Evelyn",
+        "Gervase Markham"
+      ],
+      "fillIn": true,
+      "explanation": "His friend Charles Cotton added a section on fly fishing in 1676.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-x-045",
+      "difficulty": "expert",
+      "prompt": "Which American made the first free ascent of the Nose on El Capitan, in 1993?",
+      "answer": "Lynn Hill",
+      "aliases": [
+        "Hill"
+      ],
+      "distractors": [
+        "Beth Rodden",
+        "Tommy Caldwell",
+        "Royal Robbins"
+      ],
+      "fillIn": false,
+      "explanation": "In 1994 she free climbed the route again in under 24 hours.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-x-046",
+      "difficulty": "expert",
+      "prompt": "Who completed the first solo non-stop voyage around the world, in April 1969?",
+      "answer": "Robin Knox-Johnston",
+      "aliases": [
+        "Knox-Johnston",
+        "Sir Robin Knox-Johnston",
+        "Robin Knox-Johnson"
+      ],
+      "distractors": [
+        "Francis Chichester",
+        "Bernard Moitessier",
+        "Donald Crowhurst"
+      ],
+      "fillIn": true,
+      "explanation": "He sailed the ketch Suhaili in the Sunday Times Golden Globe Race.",
+      "tags": [
+        "outdoors",
+        "racing"
+      ]
+    },
+    {
+      "id": "spo-x-047",
+      "difficulty": "expert",
+      "prompt": "Who led the party that made the first ascent of the Matterhorn, in 1865?",
+      "answer": "Edward Whymper",
+      "aliases": [
+        "Whymper"
+      ],
+      "distractors": [
+        "Jean-Antoine Carrel",
+        "Leslie Stephen",
+        "John Tyndall"
+      ],
+      "fillIn": true,
+      "explanation": "Four of the seven climbers were killed on the way down.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-x-048",
+      "difficulty": "expert",
+      "prompt": "Which form of lace is made from rings and chains of knots, using a small shuttle?",
+      "answer": "Tatting",
+      "aliases": [],
+      "distractors": [
+        "Hardanger",
+        "Needlepoint",
+        "Filet crochet"
+      ],
+      "fillIn": false,
+      "explanation": "It is known in French as frivolité.",
+      "tags": [
+        "hobbies"
+      ]
+    },
+    {
+      "id": "spo-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the technique of training a tree or shrub to grow flat against a wall or frame called?",
+      "answer": "Espalier",
+      "aliases": [
+        "Espaliering",
+        "Espaliered"
+      ],
+      "distractors": [
+        "Pollarding",
+        "Coppicing",
+        "Pleaching"
+      ],
+      "fillIn": true,
+      "explanation": "It is often used for apple and pear trees.",
+      "tags": [
+        "hobbies",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "spo-x-050",
+      "difficulty": "expert",
+      "prompt": "What was the face value of the 1918 U.S. \"Inverted Jenny\" stamp, printed with its airplane upside down?",
+      "answer": "24 cents",
+      "aliases": [],
+      "distractors": [
+        "5 cents",
+        "13 cents",
+        "50 cents"
+      ],
+      "fillIn": false,
+      "explanation": "Collector William Robey bought the only sheet of 100 known to have reached the public.",
+      "tags": [
+        "hobbies"
+      ]
+    }
+  ]
+}

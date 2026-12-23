@@ -1,0 +1,3748 @@
+{
+  "id": "science",
+  "name": "Science & Nature",
+  "category": "knowledge",
+  "description": "Atoms, animals, plants, planets and storms, and the people who worked out how they behave.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sci-e-001",
+      "difficulty": "easy",
+      "prompt": "What force pulls a dropped object toward the ground?",
+      "answer": "Gravity",
+      "aliases": [
+        "Gravitational force",
+        "Gravitation"
+      ],
+      "distractors": [
+        "Friction",
+        "Magnetism",
+        "Buoyancy"
+      ],
+      "fillIn": true,
+      "explanation": "The same force keeps the Moon in orbit around Earth.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-002",
+      "difficulty": "easy",
+      "prompt": "What force resists two surfaces sliding over each other?",
+      "answer": "Friction",
+      "aliases": [
+        "Frictional force"
+      ],
+      "distractors": [
+        "Buoyancy",
+        "Tension",
+        "Thrust"
+      ],
+      "fillIn": true,
+      "explanation": "It turns energy of motion into heat, which is why rubbing your hands together warms them.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-003",
+      "difficulty": "easy",
+      "prompt": "Which physicist published the general theory of relativity in 1915?",
+      "answer": "Albert Einstein",
+      "aliases": [
+        "Einstein"
+      ],
+      "distractors": [
+        "Niels Bohr",
+        "Max Planck",
+        "Isaac Newton"
+      ],
+      "fillIn": true,
+      "explanation": "His special theory of relativity had come ten years earlier, in 1905.",
+      "tags": [
+        "scientists",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-004",
+      "difficulty": "easy",
+      "prompt": "Which color appears along the outer edge of a primary rainbow?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Violet",
+        "Green",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "In a fainter secondary rainbow the order of the colors is reversed.",
+      "tags": [
+        "physics",
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-005",
+      "difficulty": "easy",
+      "prompt": "What transparent, often triangular, piece of glass splits white light into a spectrum?",
+      "answer": "Prism",
+      "aliases": [],
+      "distractors": [
+        "Mirror",
+        "Lampshade",
+        "Periscope"
+      ],
+      "fillIn": true,
+      "explanation": "Each color bends by a slightly different amount as it passes through the glass.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-006",
+      "difficulty": "easy",
+      "prompt": "The number 1.5 printed on a standard alkaline AA battery is measured in which unit?",
+      "answer": "Volts",
+      "aliases": [
+        "Volt"
+      ],
+      "distractors": [
+        "Watts",
+        "Amps",
+        "Ohms"
+      ],
+      "fillIn": false,
+      "explanation": "This unit measures electrical potential difference.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-e-007",
+      "difficulty": "easy",
+      "prompt": "What do you call a material that lets electric current flow through it easily?",
+      "answer": "Conductor",
+      "aliases": [
+        "Electrical conductor"
+      ],
+      "distractors": [
+        "Insulator",
+        "Resistor",
+        "Semiconductor"
+      ],
+      "fillIn": true,
+      "explanation": "Copper is widely used in household wiring because it is so good at this.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-008",
+      "difficulty": "easy",
+      "prompt": "What type of energy does an object have because it is moving?",
+      "answer": "Kinetic energy",
+      "aliases": [
+        "Kinetic"
+      ],
+      "distractors": [
+        "Potential energy",
+        "Chemical energy",
+        "Nuclear energy"
+      ],
+      "fillIn": true,
+      "explanation": "If an object's speed doubles, this energy becomes four times as great.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-009",
+      "difficulty": "easy",
+      "prompt": "Which of these can sound NOT travel through?",
+      "answer": "A vacuum",
+      "aliases": [],
+      "distractors": [
+        "Water",
+        "Steel",
+        "Air"
+      ],
+      "fillIn": false,
+      "explanation": "Sound is a vibration of matter, so it needs a solid, liquid or gas to carry it.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-e-010",
+      "difficulty": "easy",
+      "prompt": "What is the ratio of a circle's circumference to its diameter called?",
+      "answer": "Pi",
+      "aliases": [],
+      "distractors": [
+        "Phi",
+        "Sigma",
+        "Epsilon"
+      ],
+      "fillIn": false,
+      "explanation": "Its decimal digits begin 3.14159 and go on forever without settling into a repeating pattern.",
+      "tags": [
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the chemical name of ordinary table salt?",
+      "answer": "Sodium chloride",
+      "aliases": [
+        "NaCl"
+      ],
+      "distractors": [
+        "Sodium bicarbonate",
+        "Potassium nitrate",
+        "Calcium carbonate"
+      ],
+      "fillIn": true,
+      "explanation": "Its crystals are built from alternating positive and negative ions.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-e-012",
+      "difficulty": "easy",
+      "prompt": "Which gas makes up most of Earth's atmosphere?",
+      "answer": "Nitrogen",
+      "aliases": [],
+      "distractors": [
+        "Oxygen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "fillIn": true,
+      "explanation": "It accounts for about 78 percent of dry air by volume.",
+      "tags": [
+        "chemistry",
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-013",
+      "difficulty": "easy",
+      "prompt": "Which metal has the chemical symbol Fe?",
+      "answer": "Iron",
+      "aliases": [],
+      "distractors": [
+        "Lead",
+        "Tin",
+        "Zinc"
+      ],
+      "fillIn": true,
+      "explanation": "The symbol comes from the metal's Latin name, ferrum.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the pH of pure water at room temperature?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "1",
+        "5",
+        "14"
+      ],
+      "fillIn": true,
+      "explanation": "At that temperature, values below this are acidic and values above it are alkaline.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-e-015",
+      "difficulty": "easy",
+      "prompt": "Which gas forms the bubbles in a can of soda?",
+      "answer": "Carbon dioxide",
+      "aliases": [
+        "CO2"
+      ],
+      "distractors": [
+        "Oxygen",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "fillIn": true,
+      "explanation": "It is dissolved in the drink under pressure and escapes when the can is opened.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-e-016",
+      "difficulty": "easy",
+      "prompt": "Which nonflammable gas, lighter than air, is commonly used to fill party balloons?",
+      "answer": "Helium",
+      "aliases": [],
+      "distractors": [
+        "Hydrogen",
+        "Argon",
+        "Oxygen"
+      ],
+      "fillIn": true,
+      "explanation": "It is a noble gas, so it hardly reacts with anything.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-e-017",
+      "difficulty": "easy",
+      "prompt": "What are the negatively charged particles in an atom called?",
+      "answer": "Electrons",
+      "aliases": [
+        "Electron"
+      ],
+      "distractors": [
+        "Protons",
+        "Neutrons",
+        "Photons"
+      ],
+      "fillIn": true,
+      "explanation": "A proton has about 1,836 times as much mass as one of them.",
+      "tags": [
+        "physics",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-e-018",
+      "difficulty": "easy",
+      "prompt": "What process do green plants use to make sugars from sunlight, water and carbon dioxide?",
+      "answer": "Photosynthesis",
+      "aliases": [],
+      "distractors": [
+        "Fermentation",
+        "Germination",
+        "Transpiration"
+      ],
+      "fillIn": true,
+      "explanation": "The oxygen released in the process comes from the water molecules.",
+      "tags": [
+        "plants-and-fungi",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-e-019",
+      "difficulty": "easy",
+      "prompt": "How many chambers does a healthy human heart have?",
+      "answer": "4",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "3",
+        "6"
+      ],
+      "fillIn": true,
+      "explanation": "Two atria receive blood and two ventricles pump it out.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-e-020",
+      "difficulty": "easy",
+      "prompt": "Which pair of organs filters the blood and makes urine?",
+      "answer": "Kidneys",
+      "aliases": [
+        "Kidney"
+      ],
+      "distractors": [
+        "Lungs",
+        "Tonsils",
+        "Adrenal glands"
+      ],
+      "fillIn": true,
+      "explanation": "A person can live a healthy life with only one of them.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the longest bone in the human body?",
+      "answer": "Femur",
+      "aliases": [
+        "Thigh bone",
+        "Thighbone"
+      ],
+      "distractors": [
+        "Tibia",
+        "Humerus",
+        "Fibula"
+      ],
+      "fillIn": true,
+      "explanation": "It runs from the hip to the knee.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-e-022",
+      "difficulty": "easy",
+      "prompt": "Which blood cells carry oxygen around the body?",
+      "answer": "Red blood cells",
+      "aliases": [
+        "Red cells",
+        "Erythrocytes",
+        "Red blood corpuscles"
+      ],
+      "distractors": [
+        "White blood cells",
+        "Platelets",
+        "Plasma cells"
+      ],
+      "fillIn": true,
+      "explanation": "In humans, mature ones have no nucleus.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-e-023",
+      "difficulty": "easy",
+      "prompt": "Which vitamin does human skin make when it is exposed to sunlight?",
+      "answer": "Vitamin D",
+      "aliases": [],
+      "distractors": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "fillIn": false,
+      "explanation": "The body needs it to absorb calcium properly.",
+      "tags": [
+        "human-body",
+        "medicine"
+      ]
+    },
+    {
+      "id": "sci-e-024",
+      "difficulty": "easy",
+      "prompt": "What is the tailed, water-dwelling young of a frog called?",
+      "answer": "Tadpole",
+      "aliases": [
+        "Polliwog",
+        "Pollywog"
+      ],
+      "distractors": [
+        "Nymph",
+        "Caterpillar",
+        "Gosling"
+      ],
+      "fillIn": true,
+      "explanation": "It breathes with gills at first and grows legs as it changes into an adult.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-025",
+      "difficulty": "easy",
+      "prompt": "How many legs does a spider have?",
+      "answer": "8",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "10",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "Scorpions are fellow arachnids and also have four pairs of walking legs.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-026",
+      "difficulty": "easy",
+      "prompt": "Which are the only mammals capable of true powered flight?",
+      "answer": "Bats",
+      "aliases": [
+        "Bat"
+      ],
+      "distractors": [
+        "Flying squirrels",
+        "Colugos",
+        "Sugar gliders"
+      ],
+      "fillIn": true,
+      "explanation": "Their wings are skin stretched mainly between very long finger bones.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-027",
+      "difficulty": "easy",
+      "prompt": "What name is given to the twisted-ladder shape of a DNA molecule?",
+      "answer": "Double helix",
+      "aliases": [],
+      "distractors": [
+        "Triple helix",
+        "Beta sheet",
+        "Torus"
+      ],
+      "fillIn": true,
+      "explanation": "Its structure was described by James Watson and Francis Crick in 1953.",
+      "tags": [
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-e-028",
+      "difficulty": "easy",
+      "prompt": "Who wrote On the Origin of Species, published in 1859?",
+      "answer": "Charles Darwin",
+      "aliases": [
+        "Darwin"
+      ],
+      "distractors": [
+        "Alfred Russel Wallace",
+        "Thomas Henry Huxley",
+        "Gregor Mendel"
+      ],
+      "fillIn": true,
+      "explanation": "He had sailed around the world as a naturalist on HMS Beagle in the 1830s.",
+      "tags": [
+        "scientists",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-e-029",
+      "difficulty": "easy",
+      "prompt": "What is the hard outer covering of a tooth's crown called?",
+      "answer": "Enamel",
+      "aliases": [
+        "Tooth enamel",
+        "Dental enamel"
+      ],
+      "distractors": [
+        "Dentin",
+        "Pulp",
+        "Cementum"
+      ],
+      "fillIn": true,
+      "explanation": "It is the hardest substance in the human body.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-e-030",
+      "difficulty": "easy",
+      "prompt": "Which green pigment gives most leaves their color?",
+      "answer": "Chlorophyll",
+      "aliases": [],
+      "distractors": [
+        "Carotene",
+        "Melanin",
+        "Anthocyanin"
+      ],
+      "fillIn": true,
+      "explanation": "It absorbs mainly red and blue light and reflects more of the green.",
+      "tags": [
+        "plants-and-fungi",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-e-031",
+      "difficulty": "easy",
+      "prompt": "What is molten rock called once it has erupted onto Earth's surface?",
+      "answer": "Lava",
+      "aliases": [
+        "Molten lava"
+      ],
+      "distractors": [
+        "Magma",
+        "Basalt",
+        "Pumice"
+      ],
+      "fillIn": true,
+      "explanation": "Below the surface, molten rock goes by a different name.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-032",
+      "difficulty": "easy",
+      "prompt": "What is someone who studies and forecasts the weather called?",
+      "answer": "Meteorologist",
+      "aliases": [],
+      "distractors": [
+        "Geologist",
+        "Astrologer",
+        "Seismologist"
+      ],
+      "fillIn": false,
+      "explanation": "The job title comes from a Greek word for things high in the air.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-033",
+      "difficulty": "easy",
+      "prompt": "What is the thin, rocky outermost layer of Earth, lying above the mantle, called?",
+      "answer": "Crust",
+      "aliases": [
+        "Earth's crust"
+      ],
+      "distractors": [
+        "Inner core",
+        "Outer core",
+        "Stratosphere"
+      ],
+      "fillIn": true,
+      "explanation": "It is generally much thinner under the oceans than under the continents.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-034",
+      "difficulty": "easy",
+      "prompt": "Which main type of rock forms when magma or lava cools and hardens?",
+      "answer": "Igneous",
+      "aliases": [
+        "Igneous rock"
+      ],
+      "distractors": [
+        "Sedimentary",
+        "Metamorphic",
+        "Calcareous"
+      ],
+      "fillIn": true,
+      "explanation": "Granite and basalt are common examples.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-035",
+      "difficulty": "easy",
+      "prompt": "What Japanese-derived word describes the large waves an undersea earthquake can set off?",
+      "answer": "Tsunami",
+      "aliases": [
+        "Tidal wave"
+      ],
+      "distractors": [
+        "Typhoon",
+        "Rip current",
+        "Storm surge"
+      ],
+      "fillIn": true,
+      "explanation": "The word means \"harbor wave\".",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-036",
+      "difficulty": "easy",
+      "prompt": "What is the calm area at the center of a hurricane called?",
+      "answer": "The eye",
+      "aliases": [
+        "Eye of the storm",
+        "Eye of the hurricane"
+      ],
+      "distractors": [
+        "The eyewall",
+        "The rainband",
+        "The funnel"
+      ],
+      "fillIn": true,
+      "explanation": "It is surrounded by a ring of thunderstorms where the winds are strongest.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-e-037",
+      "difficulty": "easy",
+      "prompt": "Which planet orbits closest to the Sun?",
+      "answer": "Mercury",
+      "aliases": [],
+      "distractors": [
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "fillIn": true,
+      "explanation": "It takes only about 88 Earth days to complete an orbit.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-e-038",
+      "difficulty": "easy",
+      "prompt": "Which planet is known as the Red Planet?",
+      "answer": "Mars",
+      "aliases": [],
+      "distractors": [
+        "Venus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "Its color comes from iron-rich dust and rock on its surface.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-e-039",
+      "difficulty": "easy",
+      "prompt": "Which planet in the solar system is the largest, by both diameter and mass?",
+      "answer": "Jupiter",
+      "aliases": [],
+      "distractors": [
+        "Saturn",
+        "Neptune",
+        "Uranus"
+      ],
+      "fillIn": true,
+      "explanation": "It has more than twice the mass of all the other planets combined.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-e-040",
+      "difficulty": "easy",
+      "prompt": "Which planet is best known for its bright, broad rings?",
+      "answer": "Saturn",
+      "aliases": [],
+      "distractors": [
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "The rings are made mostly of pieces of water ice.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-e-041",
+      "difficulty": "easy",
+      "prompt": "Which world was reclassified from planet to dwarf planet in 2006?",
+      "answer": "Pluto",
+      "aliases": [],
+      "distractors": [
+        "Charon",
+        "Titan",
+        "Neptune"
+      ],
+      "fillIn": true,
+      "explanation": "Clyde Tombaugh had discovered it in 1930.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-e-042",
+      "difficulty": "easy",
+      "prompt": "Which living animal is the largest by body mass?",
+      "answer": "Blue whale",
+      "aliases": [],
+      "distractors": [
+        "African elephant",
+        "Sperm whale",
+        "Whale shark"
+      ],
+      "fillIn": true,
+      "explanation": "Despite its size, it feeds mainly on tiny shrimp-like krill.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-043",
+      "difficulty": "easy",
+      "prompt": "Which is the tallest living land animal?",
+      "answer": "Giraffe",
+      "aliases": [],
+      "distractors": [
+        "African elephant",
+        "Moose",
+        "Dromedary camel"
+      ],
+      "fillIn": true,
+      "explanation": "Its long neck has only seven vertebrae, the same number as in a human neck.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-044",
+      "difficulty": "easy",
+      "prompt": "Which land animal can run fastest over a short sprint?",
+      "answer": "Cheetah",
+      "aliases": [],
+      "distractors": [
+        "Pronghorn",
+        "Lion",
+        "Greyhound"
+      ],
+      "fillIn": true,
+      "explanation": "Its claws do not fully retract, which helps it grip the ground at speed.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-045",
+      "difficulty": "easy",
+      "prompt": "Which living bird is the largest by both height and weight?",
+      "answer": "Ostrich",
+      "aliases": [],
+      "distractors": [
+        "Emu",
+        "Wandering albatross",
+        "Andean condor"
+      ],
+      "fillIn": true,
+      "explanation": "It cannot fly, but it is a powerful runner native to Africa.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-e-046",
+      "difficulty": "easy",
+      "prompt": "What is the transformation of a caterpillar into a butterfly called?",
+      "answer": "Metamorphosis",
+      "aliases": [],
+      "distractors": [
+        "Hibernation",
+        "Migration",
+        "Germination"
+      ],
+      "fillIn": true,
+      "explanation": "It takes place inside a pupa, which in butterflies is called a chrysalis.",
+      "tags": [
+        "animals",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-e-047",
+      "difficulty": "easy",
+      "prompt": "Which underground part of a plant usually anchors it and takes in water from the soil?",
+      "answer": "Roots",
+      "aliases": [
+        "Root"
+      ],
+      "distractors": [
+        "Petals",
+        "Bark",
+        "Stamens"
+      ],
+      "fillIn": true,
+      "explanation": "Tiny hairs near their tips greatly increase the area for absorbing water.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-e-048",
+      "difficulty": "easy",
+      "prompt": "What word describes trees that shed all their leaves each year, usually in the fall?",
+      "answer": "Deciduous",
+      "aliases": [],
+      "distractors": [
+        "Evergreen",
+        "Coniferous",
+        "Tropical"
+      ],
+      "fillIn": true,
+      "explanation": "Oaks, maples and birches in cool climates are common examples.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-e-049",
+      "difficulty": "easy",
+      "prompt": "Mushrooms belong to which kingdom of living things?",
+      "answer": "Fungi",
+      "aliases": [
+        "Fungus"
+      ],
+      "distractors": [
+        "Plants",
+        "Animals",
+        "Bacteria"
+      ],
+      "fillIn": true,
+      "explanation": "They cannot photosynthesize, so they absorb food from the material they grow on or in.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-e-050",
+      "difficulty": "easy",
+      "prompt": "Who began a famous study of wild chimpanzees at Gombe, in what is now Tanzania, in 1960?",
+      "answer": "Jane Goodall",
+      "aliases": [
+        "Goodall"
+      ],
+      "distractors": [
+        "Dian Fossey",
+        "Biruté Galdikas",
+        "Mary Leakey"
+      ],
+      "fillIn": true,
+      "explanation": "She saw chimpanzees making and using simple tools to fish termites out of their mounds.",
+      "tags": [
+        "scientists",
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the SI unit of force?",
+      "answer": "Newton",
+      "aliases": [
+        "Newtons"
+      ],
+      "distractors": [
+        "Joule",
+        "Pascal",
+        "Watt"
+      ],
+      "fillIn": true,
+      "explanation": "One of these accelerates a mass of one kilogram by one meter per second squared.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the SI unit of frequency, equal to one cycle per second?",
+      "answer": "Hertz",
+      "aliases": [],
+      "distractors": [
+        "Decibel",
+        "Henry",
+        "Tesla"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the German physicist who first demonstrated radio waves in the 1880s.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-m-003",
+      "difficulty": "medium",
+      "prompt": "Which effect makes a siren's pitch seem to drop as the vehicle passes you?",
+      "answer": "Doppler effect",
+      "aliases": [
+        "Doppler",
+        "Doppler shift"
+      ],
+      "distractors": [
+        "Coriolis effect",
+        "Magnus effect",
+        "Placebo effect"
+      ],
+      "fillIn": true,
+      "explanation": "Sound waves bunch up ahead of a moving source and spread out behind it.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-m-004",
+      "difficulty": "medium",
+      "prompt": "What is the bending of light as it passes from one material into another called?",
+      "answer": "Refraction",
+      "aliases": [],
+      "distractors": [
+        "Reflection",
+        "Diffraction",
+        "Polarization"
+      ],
+      "fillIn": false,
+      "explanation": "It is why a straw standing in a glass of water looks broken at the surface.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-m-005",
+      "difficulty": "medium",
+      "prompt": "Which state of matter, an ionized gas, is found in stars and in lightning bolts?",
+      "answer": "Plasma",
+      "aliases": [],
+      "distractors": [
+        "Vapor",
+        "Aerosol",
+        "Liquid crystal"
+      ],
+      "fillIn": true,
+      "explanation": "Its freely moving charged particles let it conduct electricity.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-m-006",
+      "difficulty": "medium",
+      "prompt": "Einstein's 1921 Nobel Prize in Physics singled out his explanation of which effect?",
+      "answer": "Photoelectric effect",
+      "aliases": [],
+      "distractors": [
+        "Doppler effect",
+        "Compton effect",
+        "Zeeman effect"
+      ],
+      "fillIn": true,
+      "explanation": "In it, light striking a material knocks electrons loose.",
+      "tags": [
+        "physics",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-m-007",
+      "difficulty": "medium",
+      "prompt": "According to Ohm's law, voltage equals current multiplied by which quantity?",
+      "answer": "Resistance",
+      "aliases": [
+        "Electrical resistance"
+      ],
+      "distractors": [
+        "Power",
+        "Charge",
+        "Capacitance"
+      ],
+      "fillIn": true,
+      "explanation": "The law is often written as V = IR.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-m-008",
+      "difficulty": "medium",
+      "prompt": "Which nuclear process powers the Sun?",
+      "answer": "Fusion",
+      "aliases": [],
+      "distractors": [
+        "Fission",
+        "Alpha decay",
+        "Beta decay"
+      ],
+      "fillIn": false,
+      "explanation": "In the Sun's core, hydrogen is converted into helium.",
+      "tags": [
+        "physics",
+        "space"
+      ]
+    },
+    {
+      "id": "sci-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the upward push of a fluid that lets a ship float?",
+      "answer": "Buoyancy",
+      "aliases": [
+        "Buoyant force"
+      ],
+      "distractors": [
+        "Drag",
+        "Torque",
+        "Viscosity"
+      ],
+      "fillIn": true,
+      "explanation": "It equals the weight of the fluid that the object displaces.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-m-010",
+      "difficulty": "medium",
+      "prompt": "Who was the first person to win Nobel Prizes in two different sciences?",
+      "answer": "Marie Curie",
+      "aliases": [
+        "Curie",
+        "Marie Sklodowska-Curie",
+        "Madame Curie"
+      ],
+      "distractors": [
+        "Linus Pauling",
+        "Frederick Sanger",
+        "John Bardeen"
+      ],
+      "fillIn": true,
+      "explanation": "She shared the physics prize in 1903 and won the chemistry prize in 1911.",
+      "tags": [
+        "scientists",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-m-011",
+      "difficulty": "medium",
+      "prompt": "Which uncharged particles are found in the nucleus of most atoms?",
+      "answer": "Neutrons",
+      "aliases": [],
+      "distractors": [
+        "Electrons",
+        "Positrons",
+        "Neutrinos"
+      ],
+      "fillIn": false,
+      "explanation": "Isotopes of an element differ in how many of these they have.",
+      "tags": [
+        "physics",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-012",
+      "difficulty": "medium",
+      "prompt": "Which metallic element was once commonly called quicksilver?",
+      "answer": "Mercury",
+      "aliases": [],
+      "distractors": [
+        "Platinum",
+        "Tin",
+        "Gallium"
+      ],
+      "fillIn": true,
+      "explanation": "It is liquid at room temperature, and its symbol is Hg.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-013",
+      "difficulty": "medium",
+      "prompt": "What is the main component of natural gas?",
+      "answer": "Methane",
+      "aliases": [],
+      "distractors": [
+        "Ethane",
+        "Propane",
+        "Butane"
+      ],
+      "fillIn": false,
+      "explanation": "Its molecule has one carbon atom bonded to four hydrogen atoms.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-014",
+      "difficulty": "medium",
+      "prompt": "What is the everyday name for frozen, solid carbon dioxide?",
+      "answer": "Dry ice",
+      "aliases": [],
+      "distractors": [
+        "Black ice",
+        "Hot ice",
+        "Pack ice"
+      ],
+      "fillIn": true,
+      "explanation": "At normal pressure it turns straight into gas without melting.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-015",
+      "difficulty": "medium",
+      "prompt": "What type of chemical bond forms when atoms share pairs of electrons?",
+      "answer": "Covalent bond",
+      "aliases": [
+        "Covalent",
+        "Covalent bonding"
+      ],
+      "distractors": [
+        "Ionic bond",
+        "Metallic bond",
+        "Hydrogen bond"
+      ],
+      "fillIn": true,
+      "explanation": "The atoms in a water molecule are held together this way.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-016",
+      "difficulty": "medium",
+      "prompt": "What do chemists call a substance that speeds up a reaction without being used up?",
+      "answer": "Catalyst",
+      "aliases": [],
+      "distractors": [
+        "Solvent",
+        "Buffer",
+        "Precipitate"
+      ],
+      "fillIn": true,
+      "explanation": "It works by offering a route with a lower activation energy.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-017",
+      "difficulty": "medium",
+      "prompt": "Which acid gives vinegar its sour taste?",
+      "answer": "Acetic acid",
+      "aliases": [],
+      "distractors": [
+        "Citric acid",
+        "Lactic acid",
+        "Formic acid"
+      ],
+      "fillIn": false,
+      "explanation": "Bacteria produce it from the alcohol in liquids such as wine and cider.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-018",
+      "difficulty": "medium",
+      "prompt": "Which strong acid does the human stomach produce?",
+      "answer": "Hydrochloric acid",
+      "aliases": [
+        "Hydrochloric",
+        "HCl"
+      ],
+      "distractors": [
+        "Sulfuric acid",
+        "Nitric acid",
+        "Phosphoric acid"
+      ],
+      "fillIn": true,
+      "explanation": "It helps kill germs and gives the enzyme pepsin the acidic conditions it needs.",
+      "tags": [
+        "chemistry",
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Russian chemist published a periodic table in 1869 with gaps for unknown elements?",
+      "answer": "Dmitri Mendeleev",
+      "aliases": [
+        "Mendeleev",
+        "Mendeleyev",
+        "Dmitry Mendeleyev"
+      ],
+      "distractors": [
+        "Alexander Butlerov",
+        "Mikhail Lomonosov",
+        "Alexander Borodin"
+      ],
+      "fillIn": true,
+      "explanation": "Gallium, scandium and germanium were later found to match his predictions.",
+      "tags": [
+        "scientists",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-m-020",
+      "difficulty": "medium",
+      "prompt": "Which organ produces the hormone insulin?",
+      "answer": "Pancreas",
+      "aliases": [],
+      "distractors": [
+        "Liver",
+        "Spleen",
+        "Thyroid"
+      ],
+      "fillIn": true,
+      "explanation": "It also makes enzymes that help digest food in the small intestine.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-m-021",
+      "difficulty": "medium",
+      "prompt": "How many chromosomes does a typical human body cell contain?",
+      "answer": "46",
+      "aliases": [
+        "23 pairs"
+      ],
+      "distractors": [
+        "23",
+        "44",
+        "48"
+      ],
+      "fillIn": true,
+      "explanation": "Chimpanzees, gorillas and orangutans have 48.",
+      "tags": [
+        "biology",
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Scottish scientist discovered penicillin in 1928?",
+      "answer": "Alexander Fleming",
+      "aliases": [
+        "Fleming"
+      ],
+      "distractors": [
+        "Joseph Lister",
+        "James Young Simpson",
+        "John Macleod"
+      ],
+      "fillIn": true,
+      "explanation": "He noticed that a mold on a culture plate was killing the bacteria around it.",
+      "tags": [
+        "medicine",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-m-023",
+      "difficulty": "medium",
+      "prompt": "Which disease is caused by a severe lack of vitamin C?",
+      "answer": "Scurvy",
+      "aliases": [],
+      "distractors": [
+        "Rickets",
+        "Beriberi",
+        "Pellagra"
+      ],
+      "fillIn": true,
+      "explanation": "It was once common among sailors on long voyages without fresh food.",
+      "tags": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "sci-m-024",
+      "difficulty": "medium",
+      "prompt": "What is the longest side of a right triangle called?",
+      "answer": "Hypotenuse",
+      "aliases": [],
+      "distractors": [
+        "Altitude",
+        "Median",
+        "Tangent"
+      ],
+      "fillIn": true,
+      "explanation": "Its square equals the sum of the squares of the other two sides.",
+      "tags": [
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-m-025",
+      "difficulty": "medium",
+      "prompt": "What are mammals such as kangaroos and koalas, whose young often grow in a pouch, called?",
+      "answer": "Marsupials",
+      "aliases": [
+        "Marsupial"
+      ],
+      "distractors": [
+        "Monotremes",
+        "Rodents",
+        "Primates"
+      ],
+      "fillIn": true,
+      "explanation": "Their young are born at a very early stage of development.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-026",
+      "difficulty": "medium",
+      "prompt": "People with which blood type are known as universal donors of red blood cells?",
+      "answer": "O negative",
+      "aliases": [],
+      "distractors": [
+        "O positive",
+        "AB positive",
+        "AB negative"
+      ],
+      "fillIn": false,
+      "explanation": "Their red cells lack the A, B and RhD antigens.",
+      "tags": [
+        "medicine",
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-m-027",
+      "difficulty": "medium",
+      "prompt": "Which contagious disease did the World Health Organization declare eradicated in 1980?",
+      "answer": "Smallpox",
+      "aliases": [
+        "Variola"
+      ],
+      "distractors": [
+        "Polio",
+        "Measles",
+        "Tuberculosis"
+      ],
+      "fillIn": true,
+      "explanation": "Edward Jenner had introduced a vaccine against it in 1796.",
+      "tags": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "sci-m-028",
+      "difficulty": "medium",
+      "prompt": "Which instrument records the ground shaking caused by an earthquake?",
+      "answer": "Seismograph",
+      "aliases": [
+        "Seismometer"
+      ],
+      "distractors": [
+        "Barograph",
+        "Altimeter",
+        "Theodolite"
+      ],
+      "fillIn": true,
+      "explanation": "Comparing readings from several stations lets scientists locate the quake's epicenter.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-m-029",
+      "difficulty": "medium",
+      "prompt": "Which supercontinent held nearly all of Earth's land about 250 million years ago?",
+      "answer": "Pangaea",
+      "aliases": [
+        "Pangea"
+      ],
+      "distractors": [
+        "Gondwana",
+        "Laurasia",
+        "Rodinia"
+      ],
+      "fillIn": true,
+      "explanation": "Alfred Wegener argued that today's continents were once joined in a single landmass.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-m-030",
+      "difficulty": "medium",
+      "prompt": "What are thin, wispy, high-altitude clouds made of ice crystals called?",
+      "answer": "Cirrus",
+      "aliases": [
+        "Cirrus clouds"
+      ],
+      "distractors": [
+        "Cumulus",
+        "Stratus",
+        "Nimbostratus"
+      ],
+      "fillIn": true,
+      "explanation": "Their name comes from the Latin for a curl of hair.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-m-031",
+      "difficulty": "medium",
+      "prompt": "Which mineral has a hardness of 1 on the Mohs scale?",
+      "answer": "Talc",
+      "aliases": [],
+      "distractors": [
+        "Gypsum",
+        "Calcite",
+        "Fluorite"
+      ],
+      "fillIn": true,
+      "explanation": "It is so soft that a fingernail can scratch it.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-m-032",
+      "difficulty": "medium",
+      "prompt": "Which layer of the atmosphere contains most of the ozone layer?",
+      "answer": "Stratosphere",
+      "aliases": [],
+      "distractors": [
+        "Troposphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "fillIn": true,
+      "explanation": "Ozone there absorbs much of the Sun's harmful ultraviolet light.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-m-033",
+      "difficulty": "medium",
+      "prompt": "Which scientist's surname is on the enhanced scale used in the US to rate tornadoes?",
+      "answer": "Fujita",
+      "aliases": [
+        "Ted Fujita",
+        "Tetsuya Fujita"
+      ],
+      "distractors": [
+        "Richter",
+        "Beaufort",
+        "Saffir"
+      ],
+      "fillIn": true,
+      "explanation": "The scale runs from EF0 to EF5 and is based on the damage a tornado leaves behind.",
+      "tags": [
+        "earth-and-weather",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-m-034",
+      "difficulty": "medium",
+      "prompt": "Which Italian astronomer published his discovery of four moons of Jupiter in 1610?",
+      "answer": "Galileo Galilei",
+      "aliases": [
+        "Galileo"
+      ],
+      "distractors": [
+        "Giovanni Cassini",
+        "Giovanni Schiaparelli",
+        "Giuseppe Piazzi"
+      ],
+      "fillIn": true,
+      "explanation": "He announced them in a short book called Sidereus Nuncius.",
+      "tags": [
+        "scientists",
+        "space"
+      ]
+    },
+    {
+      "id": "sci-m-035",
+      "difficulty": "medium",
+      "prompt": "What was the first artificial satellite to orbit Earth, launched in 1957?",
+      "answer": "Sputnik 1",
+      "aliases": [
+        "Sputnik"
+      ],
+      "distractors": [
+        "Explorer 1",
+        "Vanguard 1",
+        "Telstar 1"
+      ],
+      "fillIn": true,
+      "explanation": "The Soviet Union launched it on October 4, and its radio beeps were picked up around the world.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-m-036",
+      "difficulty": "medium",
+      "prompt": "Which planet rotates tipped over on its side, with an axial tilt of about 98 degrees?",
+      "answer": "Uranus",
+      "aliases": [],
+      "distractors": [
+        "Neptune",
+        "Saturn",
+        "Mars"
+      ],
+      "fillIn": true,
+      "explanation": "Each of its poles gets about 42 years of continuous sunlight, then 42 years of darkness.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the boundary around a black hole beyond which light cannot escape?",
+      "answer": "Event horizon",
+      "aliases": [],
+      "distractors": [
+        "Photon sphere",
+        "Accretion disk",
+        "Roche limit"
+      ],
+      "fillIn": true,
+      "explanation": "For a black hole that does not spin, its radius is known as the Schwarzschild radius.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-m-038",
+      "difficulty": "medium",
+      "prompt": "Which planet has the hottest average surface temperature in the solar system?",
+      "answer": "Venus",
+      "aliases": [],
+      "distractors": [
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "Its thick carbon dioxide atmosphere traps heat through a runaway greenhouse effect.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-m-039",
+      "difficulty": "medium",
+      "prompt": "What are egg-laying mammals, such as the platypus and the echidnas, called?",
+      "answer": "Monotremes",
+      "aliases": [
+        "Monotreme"
+      ],
+      "distractors": [
+        "Marsupials",
+        "Placentals",
+        "Rodents"
+      ],
+      "fillIn": true,
+      "explanation": "They feed their young on milk but have no nipples.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-040",
+      "difficulty": "medium",
+      "prompt": "Which bird reaches the highest speeds of any animal, when diving after prey?",
+      "answer": "Peregrine falcon",
+      "aliases": [
+        "Peregrine"
+      ],
+      "distractors": [
+        "Golden eagle",
+        "White-throated needletail",
+        "Osprey"
+      ],
+      "fillIn": true,
+      "explanation": "Its dive, called a stoop, can exceed 200 miles per hour.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-041",
+      "difficulty": "medium",
+      "prompt": "What is the largest living species of fish, by both length and weight?",
+      "answer": "Whale shark",
+      "aliases": [],
+      "distractors": [
+        "Basking shark",
+        "Great white shark",
+        "Ocean sunfish"
+      ],
+      "fillIn": true,
+      "explanation": "It is a filter feeder that lives mostly on plankton and other small prey.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-042",
+      "difficulty": "medium",
+      "prompt": "How many hearts does an octopus have?",
+      "answer": "3",
+      "aliases": [],
+      "distractors": [
+        "1",
+        "2",
+        "8"
+      ],
+      "fillIn": true,
+      "explanation": "Two pump blood through the gills and one sends it around the rest of the body.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-043",
+      "difficulty": "medium",
+      "prompt": "What is the scientific study of birds called?",
+      "answer": "Ornithology",
+      "aliases": [],
+      "distractors": [
+        "Entomology",
+        "Herpetology",
+        "Ichthyology"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the Greek word for bird.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-044",
+      "difficulty": "medium",
+      "prompt": "What is the largest living species of lizard, by weight?",
+      "answer": "Komodo dragon",
+      "aliases": [
+        "Komodo monitor"
+      ],
+      "distractors": [
+        "Nile monitor",
+        "Green iguana",
+        "Gila monster"
+      ],
+      "fillIn": true,
+      "explanation": "It lives in the wild only on a few islands in Indonesia.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-045",
+      "difficulty": "medium",
+      "prompt": "Which butterfly flies from eastern North America to spend the winter in central Mexico?",
+      "answer": "Monarch",
+      "aliases": [
+        "Monarch butterfly"
+      ],
+      "distractors": [
+        "Painted lady",
+        "Viceroy",
+        "Red admiral"
+      ],
+      "fillIn": true,
+      "explanation": "Its caterpillars feed on milkweed, which makes them distasteful to many predators.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-m-046",
+      "difficulty": "medium",
+      "prompt": "What is the pollen-producing male organ of a flower called?",
+      "answer": "Stamen",
+      "aliases": [
+        "Stamens"
+      ],
+      "distractors": [
+        "Pistil",
+        "Sepal",
+        "Petal"
+      ],
+      "fillIn": true,
+      "explanation": "It usually consists of an anther held up on a stalk called a filament.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-m-047",
+      "difficulty": "medium",
+      "prompt": "Which plant tissue carries water up from the roots to the leaves?",
+      "answer": "Xylem",
+      "aliases": [],
+      "distractors": [
+        "Phloem",
+        "Cambium",
+        "Epidermis"
+      ],
+      "fillIn": true,
+      "explanation": "Wood is made up mostly of this tissue.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-m-048",
+      "difficulty": "medium",
+      "prompt": "Which tree species grows taller than any other?",
+      "answer": "Coast redwood",
+      "aliases": [
+        "Redwood",
+        "California redwood",
+        "Coastal redwood",
+        "Sequoia sempervirens"
+      ],
+      "distractors": [
+        "Giant sequoia",
+        "Douglas fir",
+        "Mountain ash"
+      ],
+      "fillIn": true,
+      "explanation": "It grows naturally along the coast of California and southwestern Oregon.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-m-049",
+      "difficulty": "medium",
+      "prompt": "Which organisms are partnerships between a fungus and an alga or cyanobacterium?",
+      "answer": "Lichens",
+      "aliases": [
+        "Lichen"
+      ],
+      "distractors": [
+        "Mosses",
+        "Liverworts",
+        "Slime molds"
+      ],
+      "fillIn": true,
+      "explanation": "Litmus, the acid-base indicator, is traditionally made from them.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-m-050",
+      "difficulty": "medium",
+      "prompt": "What is a close relationship between two species in which both benefit called?",
+      "answer": "Mutualism",
+      "aliases": [],
+      "distractors": [
+        "Predation",
+        "Competition",
+        "Amensalism"
+      ],
+      "fillIn": true,
+      "explanation": "Flowering plants and the insects that pollinate them are a familiar example.",
+      "tags": [
+        "plants-and-fungi",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the SI unit of magnetic flux?",
+      "answer": "Weber",
+      "aliases": [
+        "Webers"
+      ],
+      "distractors": [
+        "Tesla",
+        "Henry",
+        "Gauss"
+      ],
+      "fillIn": true,
+      "explanation": "One of these per square meter equals one tesla.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the SI unit of radioactivity, equal to one decay per second?",
+      "answer": "Becquerel",
+      "aliases": [
+        "Becquerels"
+      ],
+      "distractors": [
+        "Sievert",
+        "Gray",
+        "Curie"
+      ],
+      "fillIn": true,
+      "explanation": "It honors the French physicist who discovered radioactivity in uranium salts in 1896.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-h-003",
+      "difficulty": "hard",
+      "prompt": "Which particles carry the strong force between quarks?",
+      "answer": "Gluons",
+      "aliases": [],
+      "distractors": [
+        "Photons",
+        "W bosons",
+        "Z bosons"
+      ],
+      "fillIn": false,
+      "explanation": "They carry color charge themselves, so they also interact with one another.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-004",
+      "difficulty": "hard",
+      "prompt": "By the second law of thermodynamics, which quantity never decreases in an isolated system?",
+      "answer": "Entropy",
+      "aliases": [],
+      "distractors": [
+        "Enthalpy",
+        "Temperature",
+        "Pressure"
+      ],
+      "fillIn": true,
+      "explanation": "Ludwig Boltzmann linked it to the number of microscopic arrangements a system can have.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-005",
+      "difficulty": "hard",
+      "prompt": "Which quantum principle limits how precisely position and momentum can both be known?",
+      "answer": "Uncertainty principle",
+      "aliases": [
+        "Heisenberg uncertainty principle",
+        "Heisenberg's uncertainty principle",
+        "Uncertainty"
+      ],
+      "distractors": [
+        "Exclusion principle",
+        "Equivalence principle",
+        "Correspondence principle"
+      ],
+      "fillIn": true,
+      "explanation": "Werner Heisenberg introduced it in 1927.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-006",
+      "difficulty": "hard",
+      "prompt": "Which 1887 experiment in Ohio failed to detect Earth's motion through the supposed ether?",
+      "answer": "Michelson-Morley experiment",
+      "aliases": [
+        "Michelson-Morley"
+      ],
+      "distractors": [
+        "Franck-Hertz experiment",
+        "Davisson-Germer experiment",
+        "Stern-Gerlach experiment"
+      ],
+      "fillIn": true,
+      "explanation": "It compared the speed of light in perpendicular directions using an interferometer.",
+      "tags": [
+        "physics",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-h-007",
+      "difficulty": "hard",
+      "prompt": "What is the blue glow seen in the water around some nuclear reactor cores called?",
+      "answer": "Cherenkov radiation",
+      "aliases": [
+        "Cherenkov",
+        "Cerenkov radiation",
+        "Cherenkov light"
+      ],
+      "distractors": [
+        "Synchrotron radiation",
+        "Hawking radiation",
+        "Thermal radiation"
+      ],
+      "fillIn": true,
+      "explanation": "It appears when charged particles move through water faster than light does in water.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-008",
+      "difficulty": "hard",
+      "prompt": "Which family of particles, including electrons and quarks, has half-integer spin?",
+      "answer": "Fermions",
+      "aliases": [
+        "Fermion"
+      ],
+      "distractors": [
+        "Bosons",
+        "Mesons",
+        "Photons"
+      ],
+      "fillIn": true,
+      "explanation": "They obey the Pauli exclusion principle.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-009",
+      "difficulty": "hard",
+      "prompt": "Which property of the electron did Robert Millikan's oil-drop experiment measure?",
+      "answer": "Its charge",
+      "aliases": [
+        "Charge",
+        "Electric charge",
+        "Elementary charge"
+      ],
+      "distractors": [
+        "Its mass",
+        "Its spin",
+        "Its radius"
+      ],
+      "fillIn": true,
+      "explanation": "He balanced tiny charged droplets between metal plates using an electric field.",
+      "tags": [
+        "physics",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-h-010",
+      "difficulty": "hard",
+      "prompt": "Which SI prefix means one trillionth, or 10 to the power of minus 12?",
+      "answer": "Pico",
+      "aliases": [],
+      "distractors": [
+        "Nano",
+        "Femto",
+        "Atto"
+      ],
+      "fillIn": false,
+      "explanation": "A hydrogen atom is on the order of 100 picometers across.",
+      "tags": [
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-h-011",
+      "difficulty": "hard",
+      "prompt": "Which element has the highest electronegativity on the Pauling scale?",
+      "answer": "Fluorine",
+      "aliases": [],
+      "distractors": [
+        "Oxygen",
+        "Chlorine",
+        "Nitrogen"
+      ],
+      "fillIn": true,
+      "explanation": "It is assigned a value of 3.98 on the scale.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-012",
+      "difficulty": "hard",
+      "prompt": "Which mathematician's proof of Fermat's Last Theorem was published in 1995?",
+      "answer": "Andrew Wiles",
+      "aliases": [
+        "Wiles"
+      ],
+      "distractors": [
+        "Grigori Perelman",
+        "Gerd Faltings",
+        "John Milnor"
+      ],
+      "fillIn": true,
+      "explanation": "Richard Taylor helped him repair a gap found in the version announced in 1993.",
+      "tags": [
+        "units-and-math",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-h-013",
+      "difficulty": "hard",
+      "prompt": "Which compound does the Haber process make from nitrogen and hydrogen?",
+      "answer": "Ammonia",
+      "aliases": [],
+      "distractors": [
+        "Methanol",
+        "Hydrazine",
+        "Nitric acid"
+      ],
+      "fillIn": false,
+      "explanation": "Much of the output goes into making fertilizer.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-014",
+      "difficulty": "hard",
+      "prompt": "What are molecules that are non-superimposable mirror images of each other called?",
+      "answer": "Enantiomers",
+      "aliases": [
+        "Enantiomer",
+        "Optical isomers"
+      ],
+      "distractors": [
+        "Diastereomers",
+        "Tautomers",
+        "Conformers"
+      ],
+      "fillIn": true,
+      "explanation": "The two forms rotate plane-polarized light by equal amounts in opposite directions.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-015",
+      "difficulty": "hard",
+      "prompt": "Which halogen is a liquid at room temperature?",
+      "answer": "Bromine",
+      "aliases": [],
+      "distractors": [
+        "Chlorine",
+        "Iodine",
+        "Fluorine"
+      ],
+      "fillIn": false,
+      "explanation": "Its name comes from a Greek word for a stench.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-016",
+      "difficulty": "hard",
+      "prompt": "Which is the lightest element with no stable isotopes?",
+      "answer": "Technetium",
+      "aliases": [],
+      "distractors": [
+        "Promethium",
+        "Polonium",
+        "Francium"
+      ],
+      "fillIn": true,
+      "explanation": "It has atomic number 43, and one of its isotopes is widely used in medical imaging.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-017",
+      "difficulty": "hard",
+      "prompt": "Which metal has the highest melting point of all metals?",
+      "answer": "Tungsten",
+      "aliases": [
+        "Wolfram"
+      ],
+      "distractors": [
+        "Rhenium",
+        "Osmium",
+        "Tantalum"
+      ],
+      "fillIn": true,
+      "explanation": "It melts at about 3,422 degrees Celsius.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-018",
+      "difficulty": "hard",
+      "prompt": "Which equation, written k = A exp(-Ea/RT), links reaction rate and temperature?",
+      "answer": "Arrhenius equation",
+      "aliases": [
+        "Arrhenius"
+      ],
+      "distractors": [
+        "Nernst equation",
+        "Van der Waals equation",
+        "Clausius-Clapeyron equation"
+      ],
+      "fillIn": true,
+      "explanation": "In it, Ea stands for the activation energy and R for the gas constant.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-019",
+      "difficulty": "hard",
+      "prompt": "Which acid is well known for etching glass and must not be stored in glass bottles?",
+      "answer": "Hydrofluoric acid",
+      "aliases": [
+        "Hydrofluoric",
+        "HF"
+      ],
+      "distractors": [
+        "Hydrochloric acid",
+        "Sulfuric acid",
+        "Nitric acid"
+      ],
+      "fillIn": true,
+      "explanation": "It reacts with the silica in glass.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-020",
+      "difficulty": "hard",
+      "prompt": "In DNA, which base pairs with guanine?",
+      "answer": "Cytosine",
+      "aliases": [],
+      "distractors": [
+        "Adenine",
+        "Thymine",
+        "Uracil"
+      ],
+      "fillIn": false,
+      "explanation": "The two are joined by three hydrogen bonds.",
+      "tags": [
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-h-021",
+      "difficulty": "hard",
+      "prompt": "Which enzyme separates the two strands of DNA during replication?",
+      "answer": "Helicase",
+      "aliases": [
+        "DNA helicase"
+      ],
+      "distractors": [
+        "Ligase",
+        "Primase",
+        "DNA polymerase"
+      ],
+      "fillIn": true,
+      "explanation": "It uses energy from ATP to move along the DNA.",
+      "tags": [
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-h-022",
+      "difficulty": "hard",
+      "prompt": "Which memory-related brain structure is named after the seahorse because of its shape?",
+      "answer": "Hippocampus",
+      "aliases": [
+        "Hippocampi"
+      ],
+      "distractors": [
+        "Amygdala",
+        "Thalamus",
+        "Cerebellum"
+      ],
+      "fillIn": true,
+      "explanation": "It is important in forming new memories of events.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-h-023",
+      "difficulty": "hard",
+      "prompt": "Which type of cell division produces human eggs and sperm?",
+      "answer": "Meiosis",
+      "aliases": [],
+      "distractors": [
+        "Mitosis",
+        "Binary fission",
+        "Budding"
+      ],
+      "fillIn": false,
+      "explanation": "It halves the number of chromosomes, which fertilization then restores.",
+      "tags": [
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-h-024",
+      "difficulty": "hard",
+      "prompt": "Which cranial nerve runs from the brainstem all the way down to the abdomen?",
+      "answer": "Vagus nerve",
+      "aliases": [
+        "Vagus",
+        "Tenth cranial nerve"
+      ],
+      "distractors": [
+        "Trigeminal nerve",
+        "Facial nerve",
+        "Optic nerve"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the Latin for \"wandering\".",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-h-025",
+      "difficulty": "hard",
+      "prompt": "What is the term for keeping juvenile traits into adulthood, as the axolotl does?",
+      "answer": "Neoteny",
+      "aliases": [
+        "Paedomorphosis",
+        "Pedomorphosis"
+      ],
+      "distractors": [
+        "Parthenogenesis",
+        "Viviparity",
+        "Ecdysis"
+      ],
+      "fillIn": true,
+      "explanation": "Axolotls keep their feathery external gills and normally live in water all their lives.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-026",
+      "difficulty": "hard",
+      "prompt": "Which structure in the right atrium acts as the heart's natural pacemaker?",
+      "answer": "Sinoatrial node",
+      "aliases": [],
+      "distractors": [
+        "Atrioventricular node",
+        "Bundle of His",
+        "Mitral valve"
+      ],
+      "fillIn": false,
+      "explanation": "Its cells fire on their own, without needing a signal from the brain.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-h-027",
+      "difficulty": "hard",
+      "prompt": "Parkinson's disease involves the loss of neurons that make which neurotransmitter?",
+      "answer": "Dopamine",
+      "aliases": [],
+      "distractors": [
+        "Serotonin",
+        "Acetylcholine",
+        "Histamine"
+      ],
+      "fillIn": true,
+      "explanation": "The affected cells are in a part of the midbrain called the substantia nigra.",
+      "tags": [
+        "medicine",
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the boundary between Earth's crust and mantle called?",
+      "answer": "Mohorovičić discontinuity",
+      "aliases": [
+        "Moho",
+        "Moho discontinuity",
+        "Mohorovicic"
+      ],
+      "distractors": [
+        "Gutenberg discontinuity",
+        "Lehmann discontinuity",
+        "Transition zone"
+      ],
+      "fillIn": true,
+      "explanation": "A Croatian seismologist identified it from earthquake waves in 1909.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-h-029",
+      "difficulty": "hard",
+      "prompt": "Earth's largest known mass extinction came at the end of which geological period?",
+      "answer": "Permian",
+      "aliases": [
+        "Permian period"
+      ],
+      "distractors": [
+        "Cretaceous",
+        "Devonian",
+        "Ordovician"
+      ],
+      "fillIn": true,
+      "explanation": "It took place about 252 million years ago and is linked to huge eruptions in Siberia.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-h-030",
+      "difficulty": "hard",
+      "prompt": "Which effect of Earth's rotation deflects winds to the right in the Northern Hemisphere?",
+      "answer": "Coriolis effect",
+      "aliases": [
+        "Coriolis force",
+        "Coriolis"
+      ],
+      "distractors": [
+        "Doppler effect",
+        "Fujiwhara effect",
+        "Foehn effect"
+      ],
+      "fillIn": true,
+      "explanation": "In the Southern Hemisphere the deflection is to the left.",
+      "tags": [
+        "earth-and-weather",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-031",
+      "difficulty": "hard",
+      "prompt": "What is the local name of the warm, dry wind that blows down the eastern Rocky Mountains?",
+      "answer": "Chinook",
+      "aliases": [
+        "Chinook wind"
+      ],
+      "distractors": [
+        "Sirocco",
+        "Mistral",
+        "Haboob"
+      ],
+      "fillIn": true,
+      "explanation": "One of these winds raised the temperature in Spearfish, South Dakota, by 49 °F in two minutes in 1943.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-h-032",
+      "difficulty": "hard",
+      "prompt": "What is rain or snow that evaporates before it reaches the ground called?",
+      "answer": "Virga",
+      "aliases": [],
+      "distractors": [
+        "Graupel",
+        "Sleet",
+        "Rime"
+      ],
+      "fillIn": true,
+      "explanation": "It often looks like wispy streaks hanging beneath a cloud.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-h-033",
+      "difficulty": "hard",
+      "prompt": "Which geological epoch began about 11,700 years ago, after the last glacial period?",
+      "answer": "Holocene",
+      "aliases": [
+        "Holocene epoch"
+      ],
+      "distractors": [
+        "Pleistocene",
+        "Pliocene",
+        "Miocene"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from Greek words meaning \"entirely new\".",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-h-034",
+      "difficulty": "hard",
+      "prompt": "The Chandrasekhar limit is the maximum mass of which kind of stable star?",
+      "answer": "White dwarf",
+      "aliases": [
+        "White dwarfs",
+        "White dwarf star"
+      ],
+      "distractors": [
+        "Neutron star",
+        "Red giant",
+        "Brown dwarf"
+      ],
+      "fillIn": true,
+      "explanation": "The limit is about 1.4 times the mass of the Sun.",
+      "tags": [
+        "space",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-h-035",
+      "difficulty": "hard",
+      "prompt": "Which Martian volcano is the tallest known volcano in the solar system?",
+      "answer": "Olympus Mons",
+      "aliases": [],
+      "distractors": [
+        "Elysium Mons",
+        "Arsia Mons",
+        "Pavonis Mons"
+      ],
+      "fillIn": true,
+      "explanation": "It is a shield volcano, the same broad type as Mauna Loa in Hawaii.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-h-036",
+      "difficulty": "hard",
+      "prompt": "Which spacecraft made the first flyby of Pluto, in July 2015?",
+      "answer": "New Horizons",
+      "aliases": [],
+      "distractors": [
+        "Voyager 2",
+        "Dawn",
+        "Juno"
+      ],
+      "fillIn": true,
+      "explanation": "It carried some of the ashes of Pluto's discoverer, Clyde Tombaugh.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-h-037",
+      "difficulty": "hard",
+      "prompt": "Which astronomer first noticed the signal of a pulsar in 1967, while a graduate student?",
+      "answer": "Jocelyn Bell Burnell",
+      "aliases": [
+        "Jocelyn Bell",
+        "Bell Burnell",
+        "Bell"
+      ],
+      "distractors": [
+        "Vera Rubin",
+        "Cecilia Payne-Gaposchkin",
+        "Beatrice Tinsley"
+      ],
+      "fillIn": true,
+      "explanation": "The regular pulses were jokingly labeled LGM-1, for \"little green men\".",
+      "tags": [
+        "scientists",
+        "space"
+      ]
+    },
+    {
+      "id": "sci-h-038",
+      "difficulty": "hard",
+      "prompt": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+      "answer": "Io",
+      "aliases": [],
+      "distractors": [
+        "Europa",
+        "Ganymede",
+        "Callisto"
+      ],
+      "fillIn": true,
+      "explanation": "Tidal flexing caused by Jupiter's gravity heats its interior.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-h-039",
+      "difficulty": "hard",
+      "prompt": "Which figure-eight dance do honeybees use to tell nestmates where distant food is?",
+      "answer": "Waggle dance",
+      "aliases": [
+        "Waggle"
+      ],
+      "distractors": [
+        "Tremble dance",
+        "Round dance",
+        "Zigzag dance"
+      ],
+      "fillIn": true,
+      "explanation": "Karl von Frisch, who decoded it, shared the 1973 Nobel Prize in Physiology or Medicine.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-040",
+      "difficulty": "hard",
+      "prompt": "Which protein are rhinoceros horns, bird feathers and whale baleen mainly made of?",
+      "answer": "Keratin",
+      "aliases": [],
+      "distractors": [
+        "Chitin",
+        "Collagen",
+        "Elastin"
+      ],
+      "fillIn": true,
+      "explanation": "Human hair and fingernails are made of it too.",
+      "tags": [
+        "animals",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-h-041",
+      "difficulty": "hard",
+      "prompt": "Martha, who died at the Cincinnati Zoo in 1914, was the last known member of which bird species?",
+      "answer": "Passenger pigeon",
+      "aliases": [],
+      "distractors": [
+        "Carolina parakeet",
+        "Labrador duck",
+        "Great auk"
+      ],
+      "fillIn": true,
+      "explanation": "Huge flocks of the species had darkened North American skies in the early 1800s.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-042",
+      "difficulty": "hard",
+      "prompt": "Which fish, thought extinct for over 60 million years, was found alive off South Africa in 1938?",
+      "answer": "Coelacanth",
+      "aliases": [],
+      "distractors": [
+        "Sturgeon",
+        "Bowfin",
+        "Hagfish"
+      ],
+      "fillIn": true,
+      "explanation": "Museum curator Marjorie Courtenay-Latimer spotted it in a fishing boat's catch.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-043",
+      "difficulty": "hard",
+      "prompt": "Starfish, sea urchins and sea cucumbers belong to which phylum of animals?",
+      "answer": "Echinoderms",
+      "aliases": [
+        "Echinodermata",
+        "Echinoderm"
+      ],
+      "distractors": [
+        "Cnidarians",
+        "Mollusks",
+        "Arthropods"
+      ],
+      "fillIn": true,
+      "explanation": "The adults typically have five-part symmetry and move using water-filled tube feet.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-044",
+      "difficulty": "hard",
+      "prompt": "Which East African rodent lives in insect-like colonies with a single breeding queen?",
+      "answer": "Naked mole-rat",
+      "aliases": [
+        "Naked mole rat"
+      ],
+      "distractors": [
+        "Crested porcupine",
+        "Spring hare",
+        "Gambian pouched rat"
+      ],
+      "fillIn": true,
+      "explanation": "It lives in underground tunnels and can survive for decades in captivity.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-045",
+      "difficulty": "hard",
+      "prompt": "What are the tiny pores in leaves that let gases in and water vapor out called?",
+      "answer": "Stomata",
+      "aliases": [
+        "Stoma",
+        "Stomates"
+      ],
+      "distractors": [
+        "Lenticels",
+        "Trichomes",
+        "Root nodules"
+      ],
+      "fillIn": true,
+      "explanation": "Each one is opened and closed by a pair of guard cells.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the partnership between a fungus and the roots of a plant called?",
+      "answer": "Mycorrhiza",
+      "aliases": [
+        "Mycorrhizae",
+        "Mycorrhizas",
+        "Mycorrhizal association"
+      ],
+      "distractors": [
+        "Root nodule",
+        "Rhizome",
+        "Haustorium"
+      ],
+      "fillIn": true,
+      "explanation": "The fungus typically supplies water and minerals in exchange for sugars.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-h-047",
+      "difficulty": "hard",
+      "prompt": "Which gas acts as a plant hormone that triggers ripening in fruits such as bananas?",
+      "answer": "Ethylene",
+      "aliases": [
+        "Ethene"
+      ],
+      "distractors": [
+        "Methane",
+        "Ammonia",
+        "Nitric oxide"
+      ],
+      "fillIn": true,
+      "explanation": "Growers often pick bananas green and use this gas to ripen them near the point of sale.",
+      "tags": [
+        "plants-and-fungi",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-h-048",
+      "difficulty": "hard",
+      "prompt": "Which tough substance strengthens the cell walls of fungi?",
+      "answer": "Chitin",
+      "aliases": [],
+      "distractors": [
+        "Cellulose",
+        "Lignin",
+        "Peptidoglycan"
+      ],
+      "fillIn": false,
+      "explanation": "It is also a main component of insect exoskeletons.",
+      "tags": [
+        "plants-and-fungi",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-h-049",
+      "difficulty": "hard",
+      "prompt": "What do ecologists call a species whose impact is far larger than its abundance suggests?",
+      "answer": "Keystone species",
+      "aliases": [
+        "Keystone"
+      ],
+      "distractors": [
+        "Indicator species",
+        "Umbrella species",
+        "Pioneer species"
+      ],
+      "fillIn": true,
+      "explanation": "Robert Paine introduced the idea in the 1960s after studying predatory starfish on the Pacific coast.",
+      "tags": [
+        "plants-and-fungi",
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-h-050",
+      "difficulty": "hard",
+      "prompt": "Which Swedish botanist gave plants consistent two-part Latin names in a 1753 work?",
+      "answer": "Carl Linnaeus",
+      "aliases": [
+        "Linnaeus",
+        "Carl von Linné",
+        "Carolus Linnaeus",
+        "Linné"
+      ],
+      "distractors": [
+        "Daniel Solander",
+        "Carl Peter Thunberg",
+        "Peter Forsskål"
+      ],
+      "fillIn": true,
+      "explanation": "The book, Species Plantarum, is treated as the starting point for modern botanical names.",
+      "tags": [
+        "scientists",
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-x-001",
+      "difficulty": "expert",
+      "prompt": "Atoms of which element were sent through a magnetic field in the 1922 Stern-Gerlach experiment?",
+      "answer": "Silver",
+      "aliases": [],
+      "distractors": [
+        "Sodium",
+        "Cesium",
+        "Potassium"
+      ],
+      "fillIn": true,
+      "explanation": "The beam split in two, revealing that atomic angular momentum is quantized in direction.",
+      "tags": [
+        "physics",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-002",
+      "difficulty": "expert",
+      "prompt": "Which element's radioactive isotope did Chien-Shiung Wu use in her 1956 parity experiment?",
+      "answer": "Cobalt",
+      "aliases": [
+        "Cobalt-60"
+      ],
+      "distractors": [
+        "Nickel",
+        "Iridium",
+        "Thorium"
+      ],
+      "fillIn": true,
+      "explanation": "The result showed that the weak interaction does not treat mirror images alike.",
+      "tags": [
+        "physics",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-003",
+      "difficulty": "expert",
+      "prompt": "Which unit of area, equal to 10^-28 square meters, is used for nuclear cross sections?",
+      "answer": "Barn",
+      "aliases": [
+        "Barns"
+      ],
+      "distractors": [
+        "Shed",
+        "Outhouse",
+        "Fermi"
+      ],
+      "fillIn": true,
+      "explanation": "It is roughly the cross-sectional area of a uranium nucleus.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-x-004",
+      "difficulty": "expert",
+      "prompt": "How many periods of cesium-133 radiation define one second in the SI system?",
+      "answer": "9,192,631,770",
+      "aliases": [],
+      "distractors": [
+        "6,834,682,610",
+        "1,420,405,752",
+        "299,792,458"
+      ],
+      "fillIn": false,
+      "explanation": "This definition of the second was adopted in 1967.",
+      "tags": [
+        "units-and-math",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-005",
+      "difficulty": "expert",
+      "prompt": "Who discovered the positron in 1932 while studying cosmic rays in a cloud chamber?",
+      "answer": "Carl Anderson",
+      "aliases": [
+        "Carl D. Anderson",
+        "Carl David Anderson",
+        "Anderson"
+      ],
+      "distractors": [
+        "Paul Dirac",
+        "Patrick Blackett",
+        "Ernest Lawrence"
+      ],
+      "fillIn": true,
+      "explanation": "He shared the 1936 Nobel Prize in Physics with Victor Hess.",
+      "tags": [
+        "scientists",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the expulsion of a magnetic field from a material as it becomes superconducting called?",
+      "answer": "Meissner effect",
+      "aliases": [
+        "Meissner-Ochsenfeld effect",
+        "Meissner"
+      ],
+      "distractors": [
+        "Josephson effect",
+        "Hall effect",
+        "Faraday effect"
+      ],
+      "fillIn": true,
+      "explanation": "It was discovered in 1933 and can make a small magnet hover above a superconductor.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-007",
+      "difficulty": "expert",
+      "prompt": "At about what temperature does liquid helium-4 become a superfluid at its own vapor pressure?",
+      "answer": "2.17 K",
+      "aliases": [],
+      "distractors": [
+        "4.22 K",
+        "0.0025 K",
+        "9.25 K"
+      ],
+      "fillIn": false,
+      "explanation": "The change is called the lambda transition, after the shape of the heat capacity graph.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Dutch physicist discovered superconductivity in 1911?",
+      "answer": "Heike Kamerlingh Onnes",
+      "aliases": [
+        "Kamerlingh Onnes",
+        "Onnes"
+      ],
+      "distractors": [
+        "Pieter Zeeman",
+        "Johannes van der Waals",
+        "Hendrik Lorentz"
+      ],
+      "fillIn": true,
+      "explanation": "He had been the first to liquefy helium, in 1908, at his laboratory in Leiden.",
+      "tags": [
+        "scientists",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-009",
+      "difficulty": "expert",
+      "prompt": "By Noether's theorem, which quantity is conserved because physical laws do not change over time?",
+      "answer": "Energy",
+      "aliases": [
+        "Total energy"
+      ],
+      "distractors": [
+        "Momentum",
+        "Angular momentum",
+        "Electric charge"
+      ],
+      "fillIn": true,
+      "explanation": "Emmy Noether's theorem, published in 1918, ties each continuous symmetry to a conservation law.",
+      "tags": [
+        "physics",
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-x-010",
+      "difficulty": "expert",
+      "prompt": "The omega-minus baryon, discovered in 1964, consists of three quarks of which flavor?",
+      "answer": "Strange",
+      "aliases": [
+        "Strange quark",
+        "Strange quarks"
+      ],
+      "distractors": [
+        "Charm",
+        "Bottom",
+        "Down"
+      ],
+      "fillIn": true,
+      "explanation": "Murray Gell-Mann had predicted the particle before it was found at Brookhaven.",
+      "tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-011",
+      "difficulty": "expert",
+      "prompt": "Which chemist in Sweden isolated oxygen before Joseph Priestley but published his results later?",
+      "answer": "Carl Wilhelm Scheele",
+      "aliases": [
+        "Scheele",
+        "Karl Wilhelm Scheele",
+        "Carl Scheele"
+      ],
+      "distractors": [
+        "Jöns Jacob Berzelius",
+        "Torbern Bergman",
+        "Carl Gustaf Mosander"
+      ],
+      "fillIn": true,
+      "explanation": "His book describing the gas he called \"fire air\" did not appear until 1777.",
+      "tags": [
+        "scientists",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-012",
+      "difficulty": "expert",
+      "prompt": "Which element did Marguerite Perey discover in 1939?",
+      "answer": "Francium",
+      "aliases": [],
+      "distractors": [
+        "Astatine",
+        "Actinium",
+        "Protactinium"
+      ],
+      "fillIn": true,
+      "explanation": "She found it in the decay products of actinium and named it after her home country.",
+      "tags": [
+        "chemistry",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-013",
+      "difficulty": "expert",
+      "prompt": "Which noble gas was in the compound Neil Bartlett made in 1962, the first such gas shown to react?",
+      "answer": "Xenon",
+      "aliases": [],
+      "distractors": [
+        "Krypton",
+        "Radon",
+        "Argon"
+      ],
+      "fillIn": false,
+      "explanation": "He combined it with platinum hexafluoride while working at the University of British Columbia.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the reactant that joins with the diene in a Diels-Alder reaction called?",
+      "answer": "Dienophile",
+      "aliases": [],
+      "distractors": [
+        "Electrophile",
+        "Carbene",
+        "Ylide"
+      ],
+      "fillIn": true,
+      "explanation": "Otto Diels and Kurt Alder won the 1950 Nobel Prize in Chemistry for developing the reaction.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-015",
+      "difficulty": "expert",
+      "prompt": "An oxide of which metal is the usual catalyst in the contact process for making sulfuric acid?",
+      "answer": "Vanadium",
+      "aliases": [],
+      "distractors": [
+        "Iron",
+        "Nickel",
+        "Rhodium"
+      ],
+      "fillIn": true,
+      "explanation": "It speeds up the conversion of sulfur dioxide to sulfur trioxide.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-016",
+      "difficulty": "expert",
+      "prompt": "In Zeise's salt, an early organometallic compound, ethylene is bonded to which metal?",
+      "answer": "Platinum",
+      "aliases": [],
+      "distractors": [
+        "Palladium",
+        "Nickel",
+        "Ruthenium"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after William Christopher Zeise, a Danish chemist who reported it around 1830.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the exact sum of the infinite series 1 + 1/4 + 1/9 + 1/16 + ..., adding 1/n² each time?",
+      "answer": "π²/6",
+      "aliases": [],
+      "distractors": [
+        "π²/8",
+        "π/4",
+        "ln 2"
+      ],
+      "fillIn": false,
+      "explanation": "Leonhard Euler solved this puzzle, known as the Basel problem, in the 1730s.",
+      "tags": [
+        "units-and-math"
+      ]
+    },
+    {
+      "id": "sci-x-018",
+      "difficulty": "expert",
+      "prompt": "Which English physicist used X-ray spectra in 1913 to tie atomic number to nuclear charge?",
+      "answer": "Henry Moseley",
+      "aliases": [
+        "Moseley",
+        "Henry Gwyn Jeffreys Moseley"
+      ],
+      "distractors": [
+        "Lawrence Bragg",
+        "Charles Barkla",
+        "James Chadwick"
+      ],
+      "fillIn": true,
+      "explanation": "He was killed at Gallipoli in 1915, aged 27.",
+      "tags": [
+        "scientists",
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-019",
+      "difficulty": "expert",
+      "prompt": "Which organic compound did Friedrich Wöhler make from ammonium cyanate in 1828?",
+      "answer": "Urea",
+      "aliases": [],
+      "distractors": [
+        "Uric acid",
+        "Oxalic acid",
+        "Aniline"
+      ],
+      "fillIn": true,
+      "explanation": "It showed that a substance made by living things could be produced from inorganic materials.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-020",
+      "difficulty": "expert",
+      "prompt": "Which enzyme did Elizabeth Blackburn and Carol Greider discover, which lengthens chromosome ends?",
+      "answer": "Telomerase",
+      "aliases": [],
+      "distractors": [
+        "Helicase",
+        "Topoisomerase",
+        "DNA ligase"
+      ],
+      "fillIn": true,
+      "explanation": "They found it in Tetrahymena, a single-celled pond organism.",
+      "tags": [
+        "biology",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-021",
+      "difficulty": "expert",
+      "prompt": "How many somatic cell nuclei does an adult hermaphrodite Caenorhabditis elegans worm have?",
+      "answer": "959",
+      "aliases": [],
+      "distractors": [
+        "302",
+        "1,031",
+        "131"
+      ],
+      "fillIn": false,
+      "explanation": "John Sulston and colleagues traced the cell lineage behind every one of them.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-x-022",
+      "difficulty": "expert",
+      "prompt": "Which heavy isotope did Meselson and Stahl use to label DNA in their 1958 experiment?",
+      "answer": "Nitrogen-15",
+      "aliases": [],
+      "distractors": [
+        "Carbon-13",
+        "Phosphorus-32",
+        "Sulfur-35"
+      ],
+      "fillIn": false,
+      "explanation": "The experiment supported the idea that DNA replication is semiconservative.",
+      "tags": [
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-x-023",
+      "difficulty": "expert",
+      "prompt": "In the Cori cycle, muscles release which molecule for the liver to turn back into glucose?",
+      "answer": "Lactate",
+      "aliases": [],
+      "distractors": [
+        "Alanine",
+        "Citrate",
+        "Glycerol"
+      ],
+      "fillIn": false,
+      "explanation": "Carl and Gerty Cori shared in the 1947 Nobel Prize in Physiology or Medicine.",
+      "tags": [
+        "biology",
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-x-024",
+      "difficulty": "expert",
+      "prompt": "Which copper-based protein carries oxygen in the blood of horseshoe crabs?",
+      "answer": "Hemocyanin",
+      "aliases": [
+        "Haemocyanin"
+      ],
+      "distractors": [
+        "Hemerythrin",
+        "Myoglobin",
+        "Chlorocruorin"
+      ],
+      "fillIn": true,
+      "explanation": "It turns blue when it binds oxygen.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Australian doctor drank a culture of Helicobacter pylori in 1984 to test its effects?",
+      "answer": "Barry Marshall",
+      "aliases": [
+        "Marshall"
+      ],
+      "distractors": [
+        "Robin Warren",
+        "Macfarlane Burnet",
+        "Peter Doherty"
+      ],
+      "fillIn": true,
+      "explanation": "He developed gastritis, and later shared the 2005 Nobel Prize in Physiology or Medicine.",
+      "tags": [
+        "medicine",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-026",
+      "difficulty": "expert",
+      "prompt": "Which enzyme fixes carbon dioxide in the Calvin cycle?",
+      "answer": "Rubisco",
+      "aliases": [
+        "Ribulose bisphosphate carboxylase"
+      ],
+      "distractors": [
+        "Nitrogenase",
+        "Carbonic anhydrase",
+        "ATP synthase"
+      ],
+      "fillIn": true,
+      "explanation": "It attaches the gas to a five-carbon sugar known as RuBP.",
+      "tags": [
+        "plants-and-fungi",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-x-027",
+      "difficulty": "expert",
+      "prompt": "Which cells form the myelin sheaths in the human brain and spinal cord?",
+      "answer": "Oligodendrocytes",
+      "aliases": [
+        "Oligodendrocyte",
+        "Oligodendroglia"
+      ],
+      "distractors": [
+        "Schwann cells",
+        "Astrocytes",
+        "Microglia"
+      ],
+      "fillIn": true,
+      "explanation": "A single one of them can wrap segments of many different axons.",
+      "tags": [
+        "human-body",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-x-028",
+      "difficulty": "expert",
+      "prompt": "What is a tardigrade in its dried-out, curled-up dormant state called?",
+      "answer": "A tun",
+      "aliases": [],
+      "distractors": [
+        "A pupa",
+        "A spore",
+        "A planula"
+      ],
+      "fillIn": true,
+      "explanation": "The animal draws in its legs and contracts its body into a compact shape.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-x-029",
+      "difficulty": "expert",
+      "prompt": "Which cells in the pancreatic islets secrete glucagon?",
+      "answer": "Alpha cells",
+      "aliases": [
+        "Alpha",
+        "Alpha cell"
+      ],
+      "distractors": [
+        "Beta cells",
+        "Delta cells",
+        "Acinar cells"
+      ],
+      "fillIn": true,
+      "explanation": "The hormone raises blood sugar by prompting the liver to release glucose.",
+      "tags": [
+        "human-body"
+      ]
+    },
+    {
+      "id": "sci-x-030",
+      "difficulty": "expert",
+      "prompt": "In which plant did Barbara McClintock discover transposons, or \"jumping genes\"?",
+      "answer": "Maize",
+      "aliases": [
+        "Corn",
+        "Indian corn"
+      ],
+      "distractors": [
+        "Garden pea",
+        "Thale cress",
+        "Tobacco"
+      ],
+      "fillIn": true,
+      "explanation": "She received an unshared Nobel Prize in Physiology or Medicine for it in 1983.",
+      "tags": [
+        "plants-and-fungi",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-031",
+      "difficulty": "expert",
+      "prompt": "Which disease did Joseph Goldberger link to poor diet through his work in the US South from 1914?",
+      "answer": "Pellagra",
+      "aliases": [],
+      "distractors": [
+        "Beriberi",
+        "Hookworm disease",
+        "Rickets"
+      ],
+      "fillIn": true,
+      "explanation": "It was later found to be caused by a lack of niacin.",
+      "tags": [
+        "medicine",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-032",
+      "difficulty": "expert",
+      "prompt": "Which seismologist proposed in 1936 that Earth has an inner core?",
+      "answer": "Inge Lehmann",
+      "aliases": [
+        "Lehmann"
+      ],
+      "distractors": [
+        "Beno Gutenberg",
+        "Harold Jeffreys",
+        "Charles Richter"
+      ],
+      "fillIn": true,
+      "explanation": "She based the idea on waves from a 1929 earthquake in New Zealand.",
+      "tags": [
+        "earth-and-weather",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-033",
+      "difficulty": "expert",
+      "prompt": "The Swedish village of Ytterby gave its name to yttrium, ytterbium, erbium and which element?",
+      "answer": "Terbium",
+      "aliases": [],
+      "distractors": [
+        "Holmium",
+        "Thulium",
+        "Scandium"
+      ],
+      "fillIn": false,
+      "explanation": "Minerals from a quarry there led to the discovery of several rare earth elements.",
+      "tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "sci-x-034",
+      "difficulty": "expert",
+      "prompt": "Which mineral, formally named in 2014, makes up much of Earth's lower mantle?",
+      "answer": "Bridgmanite",
+      "aliases": [],
+      "distractors": [
+        "Ringwoodite",
+        "Wadsleyite",
+        "Olivine"
+      ],
+      "fillIn": true,
+      "explanation": "A natural sample for the official description came from a meteorite that fell in Australia in 1879.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-x-035",
+      "difficulty": "expert",
+      "prompt": "Who shares with Bernard Brunhes the name of a magnetic field reversal that happened a little under 800,000 years ago?",
+      "answer": "Motonori Matuyama",
+      "aliases": [
+        "Matuyama",
+        "Matsuyama",
+        "Motonori Matsuyama"
+      ],
+      "distractors": [
+        "Kiyoo Wadati",
+        "Fusakichi Omori",
+        "Akitsune Imamura"
+      ],
+      "fillIn": true,
+      "explanation": "Before that reversal, a compass needle would have pointed south.",
+      "tags": [
+        "earth-and-weather",
+        "scientists"
+      ]
+    },
+    {
+      "id": "sci-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the angular radius of the ring halo most often seen around the Sun or Moon, formed by ice crystals?",
+      "answer": "22 degrees",
+      "aliases": [
+        "22"
+      ],
+      "distractors": [
+        "46 degrees",
+        "42 degrees",
+        "9 degrees"
+      ],
+      "fillIn": false,
+      "explanation": "Light making this halo passes through hexagonal crystals as if through a 60-degree prism.",
+      "tags": [
+        "earth-and-weather",
+        "physics"
+      ]
+    },
+    {
+      "id": "sci-x-037",
+      "difficulty": "expert",
+      "prompt": "In which layer of the atmosphere do noctilucent clouds form?",
+      "answer": "Mesosphere",
+      "aliases": [],
+      "distractors": [
+        "Troposphere",
+        "Stratosphere",
+        "Exosphere"
+      ],
+      "fillIn": true,
+      "explanation": "They are made of ice crystals and are seen in twilight, mostly in summer at high latitudes.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-x-038",
+      "difficulty": "expert",
+      "prompt": "The global reference point for the base of the Cambrian is in which Canadian province?",
+      "answer": "Newfoundland and Labrador",
+      "aliases": [
+        "Newfoundland"
+      ],
+      "distractors": [
+        "Nova Scotia",
+        "British Columbia",
+        "Quebec"
+      ],
+      "fillIn": true,
+      "explanation": "The point was ratified in 1992 and lies at Fortune Head on the Burin Peninsula.",
+      "tags": [
+        "earth-and-weather"
+      ]
+    },
+    {
+      "id": "sci-x-039",
+      "difficulty": "expert",
+      "prompt": "Whose study of Cepheid variables in the Magellanic Clouds revealed the period-luminosity relation?",
+      "answer": "Henrietta Swan Leavitt",
+      "aliases": [
+        "Henrietta Leavitt",
+        "Leavitt"
+      ],
+      "distractors": [
+        "Annie Jump Cannon",
+        "Williamina Fleming",
+        "Antonia Maury"
+      ],
+      "fillIn": true,
+      "explanation": "She worked at the Harvard College Observatory and published the relation in 1912.",
+      "tags": [
+        "scientists",
+        "space"
+      ]
+    },
+    {
+      "id": "sci-x-040",
+      "difficulty": "expert",
+      "prompt": "On which asteroid did the NEAR Shoemaker spacecraft touch down in February 2001?",
+      "answer": "Eros",
+      "aliases": [],
+      "distractors": [
+        "Itokawa",
+        "Mathilde",
+        "Vesta"
+      ],
+      "fillIn": false,
+      "explanation": "The craft had orbited it for about a year and was not designed to land.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-x-041",
+      "difficulty": "expert",
+      "prompt": "What kind of object do the first confirmed exoplanets, announced in 1992, orbit?",
+      "answer": "A pulsar",
+      "aliases": [],
+      "distractors": [
+        "A white dwarf",
+        "A red dwarf",
+        "A brown dwarf"
+      ],
+      "fillIn": false,
+      "explanation": "Aleksander Wolszczan and Dale Frail found them using the Arecibo radio telescope.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-x-042",
+      "difficulty": "expert",
+      "prompt": "In which satellite galaxy of the Milky Way did supernova 1987A occur?",
+      "answer": "Large Magellanic Cloud",
+      "aliases": [
+        "LMC"
+      ],
+      "distractors": [
+        "Small Magellanic Cloud",
+        "Fornax Dwarf",
+        "Sagittarius Dwarf"
+      ],
+      "fillIn": true,
+      "explanation": "Detectors picked up a burst of neutrinos hours before its light was first seen.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-x-043",
+      "difficulty": "expert",
+      "prompt": "Which two-lobed Kuiper Belt object did a NASA probe fly past on January 1, 2019?",
+      "answer": "Arrokoth",
+      "aliases": [
+        "486958 Arrokoth",
+        "Ultima Thule",
+        "2014 MU69"
+      ],
+      "distractors": [
+        "Quaoar",
+        "Varuna",
+        "Sedna"
+      ],
+      "fillIn": true,
+      "explanation": "NASA said its official name means \"sky\" in the Powhatan/Algonquian language.",
+      "tags": [
+        "space"
+      ]
+    },
+    {
+      "id": "sci-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Antarctic fish have clear blood because the adults lack hemoglobin?",
+      "answer": "Icefish",
+      "aliases": [
+        "Crocodile icefish",
+        "White-blooded fish",
+        "Channichthyidae"
+      ],
+      "distractors": [
+        "Toothfish",
+        "Lanternfish",
+        "Silverfish"
+      ],
+      "fillIn": true,
+      "explanation": "Cold seawater holds enough dissolved oxygen for their blood plasma to carry what they need.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-x-045",
+      "difficulty": "expert",
+      "prompt": "Despite its name, the electric eel belongs to which group of fishes?",
+      "answer": "Knifefish",
+      "aliases": [
+        "Knifefishes",
+        "Gymnotiformes",
+        "South American knifefish"
+      ],
+      "distractors": [
+        "Lampreys",
+        "Moray eels",
+        "Lungfish"
+      ],
+      "fillIn": true,
+      "explanation": "It lives in fresh water in South America and must surface regularly to breathe air.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-x-046",
+      "difficulty": "expert",
+      "prompt": "How many sex chromosomes does each body cell of a platypus have?",
+      "answer": "10",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "4",
+        "6"
+      ],
+      "fillIn": true,
+      "explanation": "Males have five X and five Y chromosomes, which form a chain when sperm are made.",
+      "tags": [
+        "animals",
+        "biology"
+      ]
+    },
+    {
+      "id": "sci-x-047",
+      "difficulty": "expert",
+      "prompt": "Which New Zealand reptile is the only living member of the order Rhynchocephalia?",
+      "answer": "Tuatara",
+      "aliases": [],
+      "distractors": [
+        "Gharial",
+        "Marine iguana",
+        "Thorny devil"
+      ],
+      "fillIn": true,
+      "explanation": "Though it looks like a lizard, its lineage split from that of lizards and snakes over 200 million years ago.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "sci-x-048",
+      "difficulty": "expert",
+      "prompt": "Pando, a huge clonal colony in Utah, consists of stems of which tree species?",
+      "answer": "Quaking aspen",
+      "aliases": [
+        "Aspen",
+        "Trembling aspen",
+        "Populus tremuloides"
+      ],
+      "distractors": [
+        "Bristlecone pine",
+        "Gambel oak",
+        "Utah juniper"
+      ],
+      "fillIn": true,
+      "explanation": "Its tens of thousands of trunks are genetically identical and share one root system.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-x-049",
+      "difficulty": "expert",
+      "prompt": "Which Namib Desert plant grows just two foliage leaves that keep lengthening for life?",
+      "answer": "Welwitschia",
+      "aliases": [
+        "Welwitschia mirabilis"
+      ],
+      "distractors": [
+        "Baobab",
+        "Quiver tree",
+        "Living stones"
+      ],
+      "fillIn": true,
+      "explanation": "The leaves become split and frayed with age, so the plant can look as if it has many.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    },
+    {
+      "id": "sci-x-050",
+      "difficulty": "expert",
+      "prompt": "Which rare conifer was found alive in a canyon northwest of Sydney, Australia, in 1994?",
+      "answer": "Wollemi pine",
+      "aliases": [
+        "Wollemia",
+        "Wollemia nobilis"
+      ],
+      "distractors": [
+        "Huon pine",
+        "Bunya pine",
+        "Norfolk Island pine"
+      ],
+      "fillIn": true,
+      "explanation": "Its discoverer, David Noble, was a parks officer who came across the trees while canyoning.",
+      "tags": [
+        "plants-and-fungi"
+      ]
+    }
+  ]
+}

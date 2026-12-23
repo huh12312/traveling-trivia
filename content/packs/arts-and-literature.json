@@ -1,0 +1,3862 @@
+{
+  "id": "arts-and-literature",
+  "name": "Arts & Literature",
+  "category": "knowledge",
+  "description": "Novels, poems, plays, paintings, sculpture, buildings, music and dance from every era.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "art-e-001",
+      "difficulty": "easy",
+      "prompt": "In which Italian city is Shakespeare's Romeo and Juliet mainly set?",
+      "answer": "Verona",
+      "aliases": [],
+      "distractors": [
+        "Venice",
+        "Padua",
+        "Milan"
+      ],
+      "fillIn": true,
+      "explanation": "Romeo is banished from the city after he kills Tybalt.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-e-002",
+      "difficulty": "easy",
+      "prompt": "Which captain of the whaling ship Pequod hunts a white whale in Moby-Dick?",
+      "answer": "Captain Ahab",
+      "aliases": [
+        "Ahab"
+      ],
+      "distractors": [
+        "Captain Nemo",
+        "Captain Hook",
+        "Captain Flint"
+      ],
+      "fillIn": true,
+      "explanation": "The whale had bitten off his leg on an earlier voyage.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-003",
+      "difficulty": "easy",
+      "prompt": "Who wrote the novel Pride and Prejudice?",
+      "answer": "Jane Austen",
+      "aliases": [
+        "Austen"
+      ],
+      "distractors": [
+        "Charlotte Brontë",
+        "George Eliot",
+        "Elizabeth Gaskell"
+      ],
+      "fillIn": true,
+      "explanation": "The book was published anonymously in 1813, credited only to the author of Sense and Sensibility.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-004",
+      "difficulty": "easy",
+      "prompt": "In Alice's Adventures in Wonderland, which waistcoat-wearing animal does Alice follow down a hole?",
+      "answer": "The White Rabbit",
+      "aliases": [
+        "Rabbit"
+      ],
+      "distractors": [
+        "The Cheshire Cat",
+        "The March Hare",
+        "The Dormouse"
+      ],
+      "fillIn": true,
+      "explanation": "He carries a pocket watch and worries aloud about being late.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-e-005",
+      "difficulty": "easy",
+      "prompt": "In George Orwell's Animal Farm, which animals take charge after the rebellion?",
+      "answer": "The pigs",
+      "aliases": [
+        "Pig",
+        "Swine"
+      ],
+      "distractors": [
+        "The horses",
+        "The sheep",
+        "The donkeys"
+      ],
+      "fillIn": true,
+      "explanation": "Napoleon and Snowball, the two leading figures, are both this kind of animal.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-006",
+      "difficulty": "easy",
+      "prompt": "Which American author wrote The Adventures of Tom Sawyer?",
+      "answer": "Mark Twain",
+      "aliases": [
+        "Twain",
+        "Samuel Clemens",
+        "Samuel Langhorne Clemens"
+      ],
+      "distractors": [
+        "Jack London",
+        "Herman Melville",
+        "Nathaniel Hawthorne"
+      ],
+      "fillIn": true,
+      "explanation": "His real name was Samuel Clemens, and he had once worked as a riverboat pilot on the Mississippi.",
+      "tags": [
+        "novels",
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-e-007",
+      "difficulty": "easy",
+      "prompt": "Who wrote the 1818 novel Frankenstein?",
+      "answer": "Mary Shelley",
+      "aliases": [
+        "Mary Wollstonecraft Shelley",
+        "Mary Godwin"
+      ],
+      "distractors": [
+        "Percy Bysshe Shelley",
+        "Bram Stoker",
+        "Mary Wollstonecraft"
+      ],
+      "fillIn": true,
+      "explanation": "She began the story in 1816 during a rainy summer near Lake Geneva.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-008",
+      "difficulty": "easy",
+      "prompt": "What does Don Quixote mistake for giants in the novel by Cervantes?",
+      "answer": "Windmills",
+      "aliases": [
+        "Windmill"
+      ],
+      "distractors": [
+        "Haystacks",
+        "Oak trees",
+        "Church towers"
+      ],
+      "fillIn": true,
+      "explanation": "The episode gave English the phrase \"tilting at windmills\".",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-009",
+      "difficulty": "easy",
+      "prompt": "Which ancient Greek epic follows a hero's ten-year journey home from the Trojan War?",
+      "answer": "The Odyssey",
+      "aliases": [],
+      "distractors": [
+        "The Iliad",
+        "The Aeneid",
+        "The Argonautica"
+      ],
+      "fillIn": true,
+      "explanation": "The hero's home is the island of Ithaca, where his wife Penelope waits for him.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-e-010",
+      "difficulty": "easy",
+      "prompt": "Who tells the tales to the king, night after night, in One Thousand and One Nights?",
+      "answer": "Scheherazade",
+      "aliases": [
+        "Shahrazad",
+        "Sheherazade",
+        "Shahrzad",
+        "Shehrazad"
+      ],
+      "distractors": [
+        "Dunyazad",
+        "Morgiana",
+        "Badroulbadour"
+      ],
+      "fillIn": true,
+      "explanation": "She stops each night before the end of a story so that the king will spare her until the next.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-e-011",
+      "difficulty": "easy",
+      "prompt": "Which short Japanese verse form is usually taught in English as three lines of 5, 7 and 5 syllables?",
+      "answer": "Haiku",
+      "aliases": [],
+      "distractors": [
+        "Tanka",
+        "Limerick",
+        "Sonnet"
+      ],
+      "fillIn": true,
+      "explanation": "Traditional examples also include a word that points to the season.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-e-012",
+      "difficulty": "easy",
+      "prompt": "How many lines does a sonnet have?",
+      "answer": "14",
+      "aliases": [
+        "Fourteen lines"
+      ],
+      "distractors": [
+        "10",
+        "12",
+        "16"
+      ],
+      "fillIn": false,
+      "explanation": "The English form usually ends with a rhyming couplet.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the surname of the miser in Charles Dickens's A Christmas Carol?",
+      "answer": "Scrooge",
+      "aliases": [
+        "Ebenezer Scrooge"
+      ],
+      "distractors": [
+        "Marley",
+        "Cratchit",
+        "Fezziwig"
+      ],
+      "fillIn": true,
+      "explanation": "He is visited by his late business partner and then by three spirits in one night.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the family name of the four sisters in Louisa May Alcott's Little Women?",
+      "answer": "March",
+      "aliases": [
+        "The Marches"
+      ],
+      "distractors": [
+        "Bennet",
+        "Dashwood",
+        "Ingalls"
+      ],
+      "fillIn": false,
+      "explanation": "The sisters are Meg, Jo, Beth and Amy.",
+      "tags": [
+        "childrens-classics",
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-015",
+      "difficulty": "easy",
+      "prompt": "In The Little Prince, which flower does the prince look after on his own small planet?",
+      "answer": "A rose",
+      "aliases": [
+        "Roses"
+      ],
+      "distractors": [
+        "A tulip",
+        "A sunflower",
+        "A daisy"
+      ],
+      "fillIn": true,
+      "explanation": "Antoine de Saint-Exupéry's tale was first published in New York in 1943.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-e-016",
+      "difficulty": "easy",
+      "prompt": "Which wooden puppet with a growing nose was created by Carlo Collodi?",
+      "answer": "Pinocchio",
+      "aliases": [],
+      "distractors": [
+        "Geppetto",
+        "Petrushka",
+        "Punch"
+      ],
+      "fillIn": true,
+      "explanation": "His story first appeared as a serial in an Italian children's magazine in 1881.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-e-017",
+      "difficulty": "easy",
+      "prompt": "What is the name of the faraway place where Peter Pan lives?",
+      "answer": "Neverland",
+      "aliases": [
+        "Never Never Land",
+        "The Never Land",
+        "The Neverlands"
+      ],
+      "distractors": [
+        "Lilliput",
+        "Narnia",
+        "Oz"
+      ],
+      "fillIn": true,
+      "explanation": "J. M. Barrie first brought the character to the London stage in a 1904 play.",
+      "tags": [
+        "childrens-classics",
+        "drama"
+      ]
+    },
+    {
+      "id": "art-e-018",
+      "difficulty": "easy",
+      "prompt": "What is the name of the pig in E. B. White's Charlotte's Web?",
+      "answer": "Wilbur",
+      "aliases": [],
+      "distractors": [
+        "Templeton",
+        "Napoleon",
+        "Piglet"
+      ],
+      "fillIn": true,
+      "explanation": "Charlotte the spider saves him by writing words about him in her web.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-e-019",
+      "difficulty": "easy",
+      "prompt": "Which animals raise the boy Mowgli in Rudyard Kipling's The Jungle Book?",
+      "answer": "Wolves",
+      "aliases": [
+        "Wolf",
+        "A wolf pack"
+      ],
+      "distractors": [
+        "Tigers",
+        "Elephants",
+        "Monkeys"
+      ],
+      "fillIn": true,
+      "explanation": "Kipling, who was born in Bombay, wrote much of the book while living in Vermont.",
+      "tags": [
+        "childrens-classics",
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-e-020",
+      "difficulty": "easy",
+      "prompt": "Which Shakespeare play contains the speech that begins \"To be, or not to be\"?",
+      "answer": "Hamlet",
+      "aliases": [
+        "Hamlet, Prince of Denmark"
+      ],
+      "distractors": [
+        "Macbeth",
+        "Othello",
+        "King Lear"
+      ],
+      "fillIn": true,
+      "explanation": "The play is set in Denmark, mostly at Elsinore castle.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-e-021",
+      "difficulty": "easy",
+      "prompt": "Which writer created the Belgian detective Hercule Poirot?",
+      "answer": "Agatha Christie",
+      "aliases": [
+        "Christie"
+      ],
+      "distractors": [
+        "Dorothy L. Sayers",
+        "Georges Simenon",
+        "Ngaio Marsh"
+      ],
+      "fillIn": true,
+      "explanation": "Poirot first appeared in The Mysterious Affair at Styles.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-022",
+      "difficulty": "easy",
+      "prompt": "Which bird keeps repeating \"Nevermore\" in a famous poem by Edgar Allan Poe?",
+      "answer": "A raven",
+      "aliases": [],
+      "distractors": [
+        "A crow",
+        "An owl",
+        "A magpie"
+      ],
+      "fillIn": true,
+      "explanation": "The poem was published in 1845 and made Poe widely known.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-e-023",
+      "difficulty": "easy",
+      "prompt": "Whose face appears on posters with the words \"is watching you\" in Nineteen Eighty-Four?",
+      "answer": "Big Brother",
+      "aliases": [],
+      "distractors": [
+        "Winston Smith",
+        "O'Brien",
+        "Emmanuel Goldstein"
+      ],
+      "fillIn": true,
+      "explanation": "George Orwell's novel was published in 1949.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-024",
+      "difficulty": "easy",
+      "prompt": "Which of the Brontë sisters wrote Wuthering Heights?",
+      "answer": "Emily",
+      "aliases": [
+        "Emily Brontë",
+        "Ellis Bell"
+      ],
+      "distractors": [
+        "Charlotte",
+        "Anne",
+        "Maria"
+      ],
+      "fillIn": true,
+      "explanation": "It was her only novel, and it first appeared under the pen name Ellis Bell.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-e-025",
+      "difficulty": "easy",
+      "prompt": "In Greek myth, which warrior's one weak spot was his heel?",
+      "answer": "Achilles",
+      "aliases": [],
+      "distractors": [
+        "Hector",
+        "Ajax",
+        "Odysseus"
+      ],
+      "fillIn": true,
+      "explanation": "In later versions his mother Thetis dipped him in the River Styx, holding him by the heel.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-e-026",
+      "difficulty": "easy",
+      "prompt": "In Aesop's fable, which slow animal wins a race against the hare?",
+      "answer": "The tortoise",
+      "aliases": [
+        "Turtle"
+      ],
+      "distractors": [
+        "The snail",
+        "The fox",
+        "The ox"
+      ],
+      "fillIn": true,
+      "explanation": "The overconfident hare falls asleep during the race.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-e-027",
+      "difficulty": "easy",
+      "prompt": "Who painted the Mona Lisa?",
+      "answer": "Leonardo da Vinci",
+      "aliases": [
+        "Leonardo",
+        "Da Vinci"
+      ],
+      "distractors": [
+        "Raphael",
+        "Michelangelo",
+        "Titian"
+      ],
+      "fillIn": true,
+      "explanation": "It is painted in oil on a panel of poplar wood.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-028",
+      "difficulty": "easy",
+      "prompt": "Which Dutch artist painted The Starry Night in 1889?",
+      "answer": "Vincent van Gogh",
+      "aliases": [
+        "Van Gogh"
+      ],
+      "distractors": [
+        "Piet Mondrian",
+        "Rembrandt",
+        "Johannes Vermeer"
+      ],
+      "fillIn": true,
+      "explanation": "It shows the view from the window of his room in an asylum at Saint-Rémy-de-Provence.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-029",
+      "difficulty": "easy",
+      "prompt": "In which Vatican chapel did Michelangelo paint the ceiling?",
+      "answer": "The Sistine Chapel",
+      "aliases": [
+        "Sistine"
+      ],
+      "distractors": [
+        "The Pauline Chapel",
+        "The Niccoline Chapel",
+        "The Chigi Chapel"
+      ],
+      "fillIn": true,
+      "explanation": "He worked on the ceiling from 1508 to 1512.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-030",
+      "difficulty": "easy",
+      "prompt": "Which Mexican painter is famous for self-portraits that show her joined eyebrows?",
+      "answer": "Frida Kahlo",
+      "aliases": [
+        "Kahlo",
+        "Frida"
+      ],
+      "distractors": [
+        "María Izquierdo",
+        "Remedios Varo",
+        "Leonora Carrington"
+      ],
+      "fillIn": true,
+      "explanation": "Her Blue House in Coyoacán, Mexico City, became a museum in 1958.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-031",
+      "difficulty": "easy",
+      "prompt": "Which art movement did Pablo Picasso and Georges Braque develop together?",
+      "answer": "Cubism",
+      "aliases": [
+        "Cubist"
+      ],
+      "distractors": [
+        "Surrealism",
+        "Impressionism",
+        "Fauvism"
+      ],
+      "fillIn": true,
+      "explanation": "Its painters broke objects up and showed them from several viewpoints at once.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-032",
+      "difficulty": "easy",
+      "prompt": "Which brand of soup cans did Andy Warhol show in a well-known set of paintings in 1962?",
+      "answer": "Campbell's",
+      "aliases": [
+        "Campbell",
+        "Campbell's Soup",
+        "Campbells"
+      ],
+      "distractors": [
+        "Heinz",
+        "Knorr",
+        "Progresso"
+      ],
+      "fillIn": true,
+      "explanation": "The work is made up of 32 canvases, one for each variety of soup then sold.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-033",
+      "difficulty": "easy",
+      "prompt": "Which everyday objects are melting in Salvador Dalí's The Persistence of Memory?",
+      "answer": "Clocks",
+      "aliases": [
+        "Watches",
+        "Pocket watches",
+        "Clock",
+        "Watch"
+      ],
+      "distractors": [
+        "Candles",
+        "Telephones",
+        "Spoons"
+      ],
+      "fillIn": true,
+      "explanation": "The painting dates from 1931 and entered New York's Museum of Modern Art in 1934.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-034",
+      "difficulty": "easy",
+      "prompt": "Which gem completes the title of Johannes Vermeer's painting Girl with a ... Earring?",
+      "answer": "Pearl",
+      "aliases": [],
+      "distractors": [
+        "Ruby",
+        "Diamond",
+        "Emerald"
+      ],
+      "fillIn": true,
+      "explanation": "The painting belongs to the Mauritshuis in The Hague.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-035",
+      "difficulty": "easy",
+      "prompt": "Which mountain appears in the background of Hokusai's print The Great Wave off Kanagawa?",
+      "answer": "Mount Fuji",
+      "aliases": [
+        "Fuji",
+        "Fujisan",
+        "Fujiyama"
+      ],
+      "distractors": [
+        "Mount Aso",
+        "Mount Tate",
+        "Mount Haku"
+      ],
+      "fillIn": true,
+      "explanation": "The print opens a series of views of the same mountain.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-e-036",
+      "difficulty": "easy",
+      "prompt": "Which Edvard Munch picture shows a figure clutching its face beneath a blood-red sky?",
+      "answer": "The Scream",
+      "aliases": [
+        "Skrik",
+        "The Cry"
+      ],
+      "distractors": [
+        "The Sick Child",
+        "The Dance of Life",
+        "Madonna"
+      ],
+      "fillIn": true,
+      "explanation": "Munch made several versions, in paint, pastel and print.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-037",
+      "difficulty": "easy",
+      "prompt": "Which Auguste Rodin sculpture shows a seated man resting his chin on his hand?",
+      "answer": "The Thinker",
+      "aliases": [
+        "Le Penseur"
+      ],
+      "distractors": [
+        "The Kiss",
+        "The Age of Bronze",
+        "The Walking Man"
+      ],
+      "fillIn": true,
+      "explanation": "The figure was first designed as part of a huge doorway called The Gates of Hell.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-e-038",
+      "difficulty": "easy",
+      "prompt": "Which biblical slayer of Goliath did Michelangelo carve as a giant marble statue?",
+      "answer": "David",
+      "aliases": [
+        "King David"
+      ],
+      "distractors": [
+        "Moses",
+        "Samson",
+        "Joshua"
+      ],
+      "fillIn": true,
+      "explanation": "The statue was unveiled in Florence in 1504.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-e-039",
+      "difficulty": "easy",
+      "prompt": "Which pond flowers did Claude Monet paint over and over in his garden at Giverny?",
+      "answer": "Water lilies",
+      "aliases": [
+        "Water lily",
+        "Lilies",
+        "Waterlilies",
+        "Nymphéas"
+      ],
+      "distractors": [
+        "Sunflowers",
+        "Poppies",
+        "Irises"
+      ],
+      "fillIn": true,
+      "explanation": "He painted about 250 pictures of them.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-040",
+      "difficulty": "easy",
+      "prompt": "Which parts of the body are missing from the ancient statue known as the Venus de Milo?",
+      "answer": "Her arms",
+      "aliases": [
+        "Arms",
+        "Arm",
+        "Both arms"
+      ],
+      "distractors": [
+        "Her legs",
+        "Her head",
+        "Her feet"
+      ],
+      "fillIn": true,
+      "explanation": "She was found in 1820 on the Greek island of Milos and went to the Louvre.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-e-041",
+      "difficulty": "easy",
+      "prompt": "Which farm tool does the man hold in Grant Wood's painting American Gothic?",
+      "answer": "A pitchfork",
+      "aliases": [
+        "Hay fork",
+        "Fork"
+      ],
+      "distractors": [
+        "A rake",
+        "A spade",
+        "A scythe"
+      ],
+      "fillIn": true,
+      "explanation": "The models were the artist's sister and his dentist.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-e-042",
+      "difficulty": "easy",
+      "prompt": "Which giant limestone figure with a lion's body and a human head lies near the pyramids of Giza?",
+      "answer": "The Great Sphinx",
+      "aliases": [
+        "Sphinx",
+        "Great Sphinx of Giza"
+      ],
+      "distractors": [
+        "The Lion of Babylon",
+        "The Lion Gate",
+        "The Lamassu"
+      ],
+      "fillIn": true,
+      "explanation": "It was carved from the bedrock of the Giza plateau.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the Japanese art of folding paper called?",
+      "answer": "Origami",
+      "aliases": [],
+      "distractors": [
+        "Ikebana",
+        "Bonsai",
+        "Shodo"
+      ],
+      "fillIn": true,
+      "explanation": "The crane is one of its most familiar models.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-e-044",
+      "difficulty": "easy",
+      "prompt": "Which Barcelona basilica, begun in 1882, became the life's work of Antoni Gaudí?",
+      "answer": "The Sagrada Família",
+      "aliases": [
+        "La Sagrada Familia"
+      ],
+      "distractors": [
+        "Santa Maria del Mar",
+        "Santa Maria del Pi",
+        "Barcelona Cathedral"
+      ],
+      "fillIn": true,
+      "explanation": "Gaudí took over the project in 1883 and was buried in the crypt.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-e-045",
+      "difficulty": "easy",
+      "prompt": "Which white marble tomb in Agra did Shah Jahan build for his wife Mumtaz Mahal?",
+      "answer": "The Taj Mahal",
+      "aliases": [],
+      "distractors": [
+        "Humayun's Tomb",
+        "The Red Fort",
+        "Akbar's Tomb"
+      ],
+      "fillIn": true,
+      "explanation": "The Mughal building stands on the bank of the Yamuna river.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-e-046",
+      "difficulty": "easy",
+      "prompt": "Which Paris museum gained a glass pyramid as its entrance in 1989?",
+      "answer": "The Louvre",
+      "aliases": [
+        "Musée du Louvre",
+        "Louvre Museum"
+      ],
+      "distractors": [
+        "The Musée d'Orsay",
+        "The Centre Pompidou",
+        "The Musée Rodin"
+      ],
+      "fillIn": true,
+      "explanation": "The pyramid was designed by the architect I. M. Pei.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-e-047",
+      "difficulty": "easy",
+      "prompt": "Which composer wrote Für Elise and went on composing after losing his hearing?",
+      "answer": "Ludwig van Beethoven",
+      "aliases": [
+        "Beethoven"
+      ],
+      "distractors": [
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn",
+        "Franz Schubert"
+      ],
+      "fillIn": true,
+      "explanation": "Für Elise was not published until 1867, forty years after his death.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-e-048",
+      "difficulty": "easy",
+      "prompt": "Which set of violin concertos by Antonio Vivaldi depicts spring, summer, autumn and winter?",
+      "answer": "The Four Seasons",
+      "aliases": [
+        "Le quattro stagioni"
+      ],
+      "distractors": [
+        "The Planets",
+        "Water Music",
+        "The Brandenburg Concertos"
+      ],
+      "fillIn": true,
+      "explanation": "They were published in Amsterdam in 1725 together with sonnets describing the scenes.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-e-049",
+      "difficulty": "easy",
+      "prompt": "Which Tchaikovsky ballet begins at a Christmas Eve party and features the Sugar Plum Fairy?",
+      "answer": "The Nutcracker",
+      "aliases": [],
+      "distractors": [
+        "Swan Lake",
+        "The Sleeping Beauty",
+        "Giselle"
+      ],
+      "fillIn": true,
+      "explanation": "It was first performed in Saint Petersburg in December 1892.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-e-050",
+      "difficulty": "easy",
+      "prompt": "Which art of song, guitar, dance and handclapping comes from Andalusia in southern Spain?",
+      "answer": "Flamenco",
+      "aliases": [],
+      "distractors": [
+        "Tango",
+        "Fado",
+        "Capoeira"
+      ],
+      "fillIn": true,
+      "explanation": "UNESCO recognised it as intangible cultural heritage in 2010.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the fictional town in Gabriel García Márquez's One Hundred Years of Solitude?",
+      "answer": "Macondo",
+      "aliases": [],
+      "distractors": [
+        "Comala",
+        "Vigàta",
+        "Maycomb"
+      ],
+      "fillIn": true,
+      "explanation": "The novel follows seven generations of the Buendía family there.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-002",
+      "difficulty": "medium",
+      "prompt": "Who is the main character of Chinua Achebe's novel Things Fall Apart?",
+      "answer": "Okonkwo",
+      "aliases": [],
+      "distractors": [
+        "Obierika",
+        "Unoka",
+        "Nwoye"
+      ],
+      "fillIn": true,
+      "explanation": "He is a famous wrestler and a leader in the village of Umuofia.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-003",
+      "difficulty": "medium",
+      "prompt": "Which Prague-born author wrote of a salesman who wakes up as a giant insect?",
+      "answer": "Franz Kafka",
+      "aliases": [
+        "Kafka"
+      ],
+      "distractors": [
+        "Max Brod",
+        "Robert Musil",
+        "Rainer Maria Rilke"
+      ],
+      "fillIn": true,
+      "explanation": "The Metamorphosis was published in 1915, and its salesman is named Gregor Samsa.",
+      "tags": [
+        "short-stories",
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-004",
+      "difficulty": "medium",
+      "prompt": "Which Russian novelist wrote Crime and Punishment?",
+      "answer": "Fyodor Dostoevsky",
+      "aliases": [
+        "Dostoevsky",
+        "Dostoyevsky",
+        "Fyodor Dostoyevsky",
+        "Dostoevskii"
+      ],
+      "distractors": [
+        "Leo Tolstoy",
+        "Ivan Turgenev",
+        "Nikolai Gogol"
+      ],
+      "fillIn": true,
+      "explanation": "The novel first appeared in instalments in a literary journal in 1866.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Japanese court lady wrote The Tale of Genji in the early 11th century?",
+      "answer": "Murasaki Shikibu",
+      "aliases": [
+        "Murasaki",
+        "Lady Murasaki"
+      ],
+      "distractors": [
+        "Sei Shōnagon",
+        "Izumi Shikibu",
+        "Ono no Komachi"
+      ],
+      "fillIn": true,
+      "explanation": "She served as a lady-in-waiting to the Empress Shōshi.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-006",
+      "difficulty": "medium",
+      "prompt": "Which Roman poet guides Dante through Hell in the Divine Comedy?",
+      "answer": "Virgil",
+      "aliases": [
+        "Vergil",
+        "Publius Vergilius Maro"
+      ],
+      "distractors": [
+        "Ovid",
+        "Horace",
+        "Lucan"
+      ],
+      "fillIn": true,
+      "explanation": "As a pagan he cannot enter Heaven, so Beatrice becomes the guide there.",
+      "tags": [
+        "poetry",
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-m-007",
+      "difficulty": "medium",
+      "prompt": "In the Aeneid, which queen of Carthage falls in love with Aeneas?",
+      "answer": "Dido",
+      "aliases": [
+        "Elissa",
+        "Queen Dido"
+      ],
+      "distractors": [
+        "Lavinia",
+        "Creusa",
+        "Camilla"
+      ],
+      "fillIn": false,
+      "explanation": "She takes her own life when Aeneas leaves for Italy.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-m-008",
+      "difficulty": "medium",
+      "prompt": "In Shaw's play Pygmalion, which flower seller does Professor Higgins teach to speak like a duchess?",
+      "answer": "Eliza Doolittle",
+      "aliases": [
+        "Eliza",
+        "Liza Doolittle"
+      ],
+      "distractors": [
+        "Clara Eynsford-Hill",
+        "Hedda Gabler",
+        "Nora Helmer"
+      ],
+      "fillIn": true,
+      "explanation": "The play takes its title from the sculptor of Greek myth who fell in love with his own statue.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-m-009",
+      "difficulty": "medium",
+      "prompt": "Who wrote the play Waiting for Godot?",
+      "answer": "Samuel Beckett",
+      "aliases": [
+        "Beckett"
+      ],
+      "distractors": [
+        "Eugène Ionesco",
+        "Harold Pinter",
+        "Tom Stoppard"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote it first in French, and it opened in Paris in January 1953.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the first name of the lawyer father in Harper Lee's To Kill a Mockingbird?",
+      "answer": "Atticus",
+      "aliases": [
+        "Atticus Finch"
+      ],
+      "distractors": [
+        "Jem",
+        "Heck",
+        "Boo"
+      ],
+      "fillIn": true,
+      "explanation": "He defends Tom Robinson, a Black man falsely accused of a crime, in 1930s Alabama.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-011",
+      "difficulty": "medium",
+      "prompt": "What colour is the light at the end of Daisy's dock in The Great Gatsby?",
+      "answer": "Green",
+      "aliases": [
+        "A green light"
+      ],
+      "distractors": [
+        "Red",
+        "Blue",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "Gatsby watches it from across the bay on Long Island.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-012",
+      "difficulty": "medium",
+      "prompt": "Which monster attacks King Hrothgar's hall in the Old English poem Beowulf?",
+      "answer": "Grendel",
+      "aliases": [],
+      "distractors": [
+        "Fafnir",
+        "Unferth",
+        "Nidhogg"
+      ],
+      "fillIn": true,
+      "explanation": "Beowulf fights it with his bare hands and tears off its arm.",
+      "tags": [
+        "myth-and-epic",
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-m-013",
+      "difficulty": "medium",
+      "prompt": "In the Epic of Gilgamesh, which wild man becomes the king's closest friend?",
+      "answer": "Enkidu",
+      "aliases": [],
+      "distractors": [
+        "Humbaba",
+        "Utnapishtim",
+        "Urshanabi"
+      ],
+      "fillIn": true,
+      "explanation": "His death sends Gilgamesh on a search for the secret of eternal life.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-m-014",
+      "difficulty": "medium",
+      "prompt": "In the Ramayana, what is the name of Rama's wife, who is carried off by Ravana?",
+      "answer": "Sita",
+      "aliases": [
+        "Seeta",
+        "Vaidehi"
+      ],
+      "distractors": [
+        "Draupadi",
+        "Kunti",
+        "Damayanti"
+      ],
+      "fillIn": false,
+      "explanation": "Hanuman finds her on the island of Lanka.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-m-015",
+      "difficulty": "medium",
+      "prompt": "Which Bengali poet of Gitanjali won the 1913 Nobel Prize in Literature?",
+      "answer": "Rabindranath Tagore",
+      "aliases": [
+        "Tagore",
+        "Rabindranath Thakur"
+      ],
+      "distractors": [
+        "Kazi Nazrul Islam",
+        "Sarojini Naidu",
+        "Jibanananda Das"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first Asian writer to win the prize.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-m-016",
+      "difficulty": "medium",
+      "prompt": "Which American poet first published Leaves of Grass in 1855?",
+      "answer": "Walt Whitman",
+      "aliases": [
+        "Whitman"
+      ],
+      "distractors": [
+        "Henry Wadsworth Longfellow",
+        "Ralph Waldo Emerson",
+        "Emily Dickinson"
+      ],
+      "fillIn": true,
+      "explanation": "He kept revising and expanding the book for the rest of his life.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-m-017",
+      "difficulty": "medium",
+      "prompt": "Which month is \"the cruellest month\" in T. S. Eliot's The Waste Land?",
+      "answer": "April",
+      "aliases": [],
+      "distractors": [
+        "March",
+        "November",
+        "February"
+      ],
+      "fillIn": true,
+      "explanation": "The words open the poem, which was published in 1922.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the name of the Monkey King in the Chinese novel Journey to the West?",
+      "answer": "Sun Wukong",
+      "aliases": [
+        "Wukong",
+        "Sun Wu-kong"
+      ],
+      "distractors": [
+        "Zhu Bajie",
+        "Sha Wujing",
+        "Nezha"
+      ],
+      "fillIn": true,
+      "explanation": "He joins the monk Tang Sanzang on a journey to fetch Buddhist scriptures.",
+      "tags": [
+        "novels",
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-m-019",
+      "difficulty": "medium",
+      "prompt": "Which one-legged ship's cook leads the mutiny in Treasure Island?",
+      "answer": "Long John Silver",
+      "aliases": [
+        "John Silver",
+        "Silver"
+      ],
+      "distractors": [
+        "Billy Bones",
+        "Ben Gunn",
+        "Israel Hands"
+      ],
+      "fillIn": true,
+      "explanation": "His parrot is named Captain Flint, after a pirate captain.",
+      "tags": [
+        "childrens-classics",
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Englishman bets that he can go around the world in eighty days in Jules Verne's novel?",
+      "answer": "Phileas Fogg",
+      "aliases": [
+        "Fogg"
+      ],
+      "distractors": [
+        "Captain Nemo",
+        "Allan Quatermain",
+        "Lemuel Gulliver"
+      ],
+      "fillIn": true,
+      "explanation": "He makes the bet with fellow members of London's Reform Club.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-021",
+      "difficulty": "medium",
+      "prompt": "In which Canadian province is Anne of Green Gables set?",
+      "answer": "Prince Edward Island",
+      "aliases": [
+        "PEI"
+      ],
+      "distractors": [
+        "Nova Scotia",
+        "New Brunswick",
+        "Ontario"
+      ],
+      "fillIn": true,
+      "explanation": "L. M. Montgomery was born there, and she set the book in the made-up community of Avonlea.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Swedish author created Pippi Longstocking?",
+      "answer": "Astrid Lindgren",
+      "aliases": [
+        "Lindgren"
+      ],
+      "distractors": [
+        "Tove Jansson",
+        "Selma Lagerlöf",
+        "Elsa Beskow"
+      ],
+      "fillIn": true,
+      "explanation": "The name was made up by the author's young daughter Karin.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-m-023",
+      "difficulty": "medium",
+      "prompt": "Which author wrote Midnight's Children, about a boy born at the moment of India's independence?",
+      "answer": "Salman Rushdie",
+      "aliases": [
+        "Rushdie"
+      ],
+      "distractors": [
+        "Vikram Seth",
+        "V. S. Naipaul",
+        "R. K. Narayan"
+      ],
+      "fillIn": true,
+      "explanation": "The book won the 1981 Booker Prize.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Argentine author wrote the short story collection Ficciones?",
+      "answer": "Jorge Luis Borges",
+      "aliases": [
+        "Borges"
+      ],
+      "distractors": [
+        "Julio Cortázar",
+        "Adolfo Bioy Casares",
+        "Ernesto Sabato"
+      ],
+      "fillIn": true,
+      "explanation": "He later became director of Argentina's National Library, by which time he was nearly blind.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-m-025",
+      "difficulty": "medium",
+      "prompt": "Which Washington Irving character sleeps for twenty years in the Catskill Mountains?",
+      "answer": "Rip Van Winkle",
+      "aliases": [
+        "Van Winkle"
+      ],
+      "distractors": [
+        "Ichabod Crane",
+        "Brom Bones",
+        "Natty Bumppo"
+      ],
+      "fillIn": true,
+      "explanation": "He falls asleep before the American Revolution and wakes up after it.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-m-026",
+      "difficulty": "medium",
+      "prompt": "Who painted Las Meninas, a group portrait set at the Spanish court?",
+      "answer": "Diego Velázquez",
+      "aliases": [
+        "Velázquez"
+      ],
+      "distractors": [
+        "Francisco Goya",
+        "El Greco",
+        "Bartolomé Esteban Murillo"
+      ],
+      "fillIn": true,
+      "explanation": "He included himself in the picture, standing at a large canvas.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-027",
+      "difficulty": "medium",
+      "prompt": "Which 1937 mural-sized painting did Pablo Picasso make after the bombing of a Basque town?",
+      "answer": "Guernica",
+      "aliases": [],
+      "distractors": [
+        "Massacre in Korea",
+        "The Charnel House",
+        "The Weeping Woman"
+      ],
+      "fillIn": true,
+      "explanation": "It was made for the Spanish Pavilion at the 1937 Paris International Exposition.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Dutch artist painted The Night Watch in 1642?",
+      "answer": "Rembrandt",
+      "aliases": [
+        "Rembrandt van Rijn"
+      ],
+      "distractors": [
+        "Frans Hals",
+        "Jan Steen",
+        "Jacob van Ruisdael"
+      ],
+      "fillIn": true,
+      "explanation": "The huge canvas shows a company of Amsterdam's civic guard.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-029",
+      "difficulty": "medium",
+      "prompt": "Which Florentine artist painted The Birth of Venus, with the goddess standing on a shell?",
+      "answer": "Sandro Botticelli",
+      "aliases": [
+        "Botticelli"
+      ],
+      "distractors": [
+        "Filippo Lippi",
+        "Domenico Ghirlandaio",
+        "Andrea del Verrocchio"
+      ],
+      "fillIn": true,
+      "explanation": "The picture belongs to the Uffizi, the home of his Primavera too.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the technique of building a picture from small dots of pure colour, used by Georges Seurat?",
+      "answer": "Pointillism",
+      "aliases": [
+        "Pointillist",
+        "Pointilism"
+      ],
+      "distractors": [
+        "Impasto",
+        "Sfumato",
+        "Chiaroscuro"
+      ],
+      "fillIn": true,
+      "explanation": "Seurat used it for A Sunday Afternoon on the Island of La Grande Jatte.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-031",
+      "difficulty": "medium",
+      "prompt": "Which Austrian artist painted The Kiss, a couple wrapped in golden robes?",
+      "answer": "Gustav Klimt",
+      "aliases": [
+        "Klimt"
+      ],
+      "distractors": [
+        "Egon Schiele",
+        "Koloman Moser",
+        "Oskar Kokoschka"
+      ],
+      "fillIn": true,
+      "explanation": "He used real gold leaf in the painting, which is in the Belvedere in Vienna.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-032",
+      "difficulty": "medium",
+      "prompt": "What hides the man's face in René Magritte's The Son of Man?",
+      "answer": "A green apple",
+      "aliases": [
+        "Apple"
+      ],
+      "distractors": [
+        "A white dove",
+        "A pipe",
+        "A rose"
+      ],
+      "fillIn": true,
+      "explanation": "The man wears a bowler hat and stands in front of a low wall.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-033",
+      "difficulty": "medium",
+      "prompt": "Which American painter became famous for dripping and pouring paint onto canvas on the floor?",
+      "answer": "Jackson Pollock",
+      "aliases": [
+        "Pollock"
+      ],
+      "distractors": [
+        "Willem de Kooning",
+        "Mark Rothko",
+        "Franz Kline"
+      ],
+      "fillIn": true,
+      "explanation": "He made many of these works in a barn studio in Springs, New York.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-034",
+      "difficulty": "medium",
+      "prompt": "What ordinary object did Marcel Duchamp present as an artwork titled Fountain in 1917?",
+      "answer": "A urinal",
+      "aliases": [],
+      "distractors": [
+        "A bathtub",
+        "A bucket",
+        "A washbasin"
+      ],
+      "fillIn": true,
+      "explanation": "It was signed \"R. Mutt\" and submitted to an exhibition in New York.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-m-035",
+      "difficulty": "medium",
+      "prompt": "Which French artist, known for pictures of ballerinas, made the Little Dancer Aged Fourteen?",
+      "answer": "Edgar Degas",
+      "aliases": [
+        "Degas"
+      ],
+      "distractors": [
+        "Pierre-Auguste Renoir",
+        "Aristide Maillol",
+        "Henri de Toulouse-Lautrec"
+      ],
+      "fillIn": true,
+      "explanation": "The original is a wax figure dressed in a real cloth skirt.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-m-036",
+      "difficulty": "medium",
+      "prompt": "What name did Marcel Duchamp suggest for Alexander Calder's moving sculptures?",
+      "answer": "Mobiles",
+      "aliases": [
+        "Mobile"
+      ],
+      "distractors": [
+        "Readymades",
+        "Assemblages",
+        "Automata"
+      ],
+      "fillIn": true,
+      "explanation": "Calder's motionless sculptures came to be called stabiles.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-m-037",
+      "difficulty": "medium",
+      "prompt": "Which photographer is known for black-and-white landscapes of Yosemite and the American West?",
+      "answer": "Ansel Adams",
+      "aliases": [
+        "Adams"
+      ],
+      "distractors": [
+        "Walker Evans",
+        "Alfred Stieglitz",
+        "Man Ray"
+      ],
+      "fillIn": true,
+      "explanation": "He helped found Group f/64, which favoured sharply focused photographs.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-m-038",
+      "difficulty": "medium",
+      "prompt": "Who took the 1936 photograph Migrant Mother?",
+      "answer": "Dorothea Lange",
+      "aliases": [
+        "Lange"
+      ],
+      "distractors": [
+        "Margaret Bourke-White",
+        "Diane Arbus",
+        "Berenice Abbott"
+      ],
+      "fillIn": true,
+      "explanation": "The picture was made at a pea pickers' camp in Nipomo, California.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Mexican muralist painted the Detroit Industry Murals?",
+      "answer": "Diego Rivera",
+      "aliases": [
+        "Rivera"
+      ],
+      "distractors": [
+        "David Alfaro Siqueiros",
+        "José Clemente Orozco",
+        "Rufino Tamayo"
+      ],
+      "fillIn": false,
+      "explanation": "The frescoes fill a courtyard of the Detroit Institute of Arts.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-040",
+      "difficulty": "medium",
+      "prompt": "Which American artist painted Nighthawks, a view of people in a late-night diner?",
+      "answer": "Edward Hopper",
+      "aliases": [
+        "Hopper"
+      ],
+      "distractors": [
+        "Norman Rockwell",
+        "Thomas Hart Benton",
+        "Andrew Wyeth"
+      ],
+      "fillIn": true,
+      "explanation": "The Art Institute of Chicago bought it in 1942, the year it was painted.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-041",
+      "difficulty": "medium",
+      "prompt": "What is the technique of painting with pigments on wet plaster called?",
+      "answer": "Fresco",
+      "aliases": [
+        "Buon fresco",
+        "Frescoes"
+      ],
+      "distractors": [
+        "Tempera",
+        "Encaustic",
+        "Gouache"
+      ],
+      "fillIn": true,
+      "explanation": "The colour becomes part of the wall as the plaster dries.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-m-042",
+      "difficulty": "medium",
+      "prompt": "Which architect designed Fallingwater, the house built over a waterfall in Pennsylvania?",
+      "answer": "Frank Lloyd Wright",
+      "aliases": [
+        "Lloyd Wright"
+      ],
+      "distractors": [
+        "Louis Sullivan",
+        "Philip Johnson",
+        "Richard Neutra"
+      ],
+      "fillIn": true,
+      "explanation": "It was designed in 1935 for the Kaufmann family, who owned a Pittsburgh department store.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-m-043",
+      "difficulty": "medium",
+      "prompt": "Which order of Greek columns is recognised by a capital with a pair of large scrolls?",
+      "answer": "Ionic",
+      "aliases": [],
+      "distractors": [
+        "Doric",
+        "Corinthian",
+        "Tuscan"
+      ],
+      "fillIn": false,
+      "explanation": "The scrolls are known as volutes.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-m-044",
+      "difficulty": "medium",
+      "prompt": "Who designed the great dome of Florence Cathedral?",
+      "answer": "Filippo Brunelleschi",
+      "aliases": [
+        "Brunelleschi"
+      ],
+      "distractors": [
+        "Donatello",
+        "Lorenzo Ghiberti",
+        "Leon Battista Alberti"
+      ],
+      "fillIn": true,
+      "explanation": "It was built between 1420 and 1436 without the usual wooden framework to hold up the masonry.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Danish architect won the 1957 competition to design the Sydney Opera House?",
+      "answer": "Jørn Utzon",
+      "aliases": [
+        "Utzon"
+      ],
+      "distractors": [
+        "Arne Jacobsen",
+        "Alvar Aalto",
+        "Eero Saarinen"
+      ],
+      "fillIn": true,
+      "explanation": "He resigned from the project in 1966, seven years before the building opened.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-m-046",
+      "difficulty": "medium",
+      "prompt": "Who composed the opera Madama Butterfly?",
+      "answer": "Giacomo Puccini",
+      "aliases": [
+        "Puccini"
+      ],
+      "distractors": [
+        "Giuseppe Verdi",
+        "Gioachino Rossini",
+        "Gaetano Donizetti"
+      ],
+      "fillIn": true,
+      "explanation": "It had a poor reception at La Scala in 1904, and the composer revised it.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-m-047",
+      "difficulty": "medium",
+      "prompt": "In Bizet's opera, Carmen works in a Seville factory that makes what?",
+      "answer": "Cigarettes",
+      "aliases": [
+        "Cigars",
+        "Tobacco",
+        "Cigarette"
+      ],
+      "distractors": [
+        "Lace",
+        "Fans",
+        "Gloves"
+      ],
+      "fillIn": true,
+      "explanation": "The opera is based on a novella by Prosper Mérimée.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-m-048",
+      "difficulty": "medium",
+      "prompt": "Which English composer wrote the orchestral suite The Planets?",
+      "answer": "Gustav Holst",
+      "aliases": [
+        "Holst"
+      ],
+      "distractors": [
+        "Edward Elgar",
+        "Ralph Vaughan Williams",
+        "Benjamin Britten"
+      ],
+      "fillIn": true,
+      "explanation": "The suite has seven movements and leaves out Earth.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-m-049",
+      "difficulty": "medium",
+      "prompt": "Who composed the music for the 1913 ballet The Rite of Spring?",
+      "answer": "Igor Stravinsky",
+      "aliases": [
+        "Stravinsky"
+      ],
+      "distractors": [
+        "Sergei Prokofiev",
+        "Claude Debussy",
+        "Maurice Ravel"
+      ],
+      "fillIn": true,
+      "explanation": "Its Paris premiere caused an uproar in the theatre.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-m-050",
+      "difficulty": "medium",
+      "prompt": "Which German school of art and design did Walter Gropius found in Weimar in 1919?",
+      "answer": "The Bauhaus",
+      "aliases": [
+        "Staatliches Bauhaus"
+      ],
+      "distractors": [
+        "The Ulm School",
+        "The Blue Rider",
+        "The Vienna Secession"
+      ],
+      "fillIn": true,
+      "explanation": "It moved to Dessau in 1925 and later to Berlin, and closed in 1933.",
+      "tags": [
+        "photography-and-design",
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-h-001",
+      "difficulty": "hard",
+      "prompt": "At which Southwark inn do the pilgrims gather at the start of The Canterbury Tales?",
+      "answer": "The Tabard",
+      "aliases": [
+        "Tabard Inn"
+      ],
+      "distractors": [
+        "The Boar's Head",
+        "The Mermaid",
+        "The George"
+      ],
+      "fillIn": true,
+      "explanation": "Harry Bailly, the host of the inn, proposes the storytelling contest.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-h-002",
+      "difficulty": "hard",
+      "prompt": "What was the real name of the author who wrote Middlemarch as George Eliot?",
+      "answer": "Mary Ann Evans",
+      "aliases": [
+        "Marian Evans",
+        "Mary Anne Evans"
+      ],
+      "distractors": [
+        "Elizabeth Gaskell",
+        "Aurore Dupin",
+        "Frances Trollope"
+      ],
+      "fillIn": true,
+      "explanation": "She was born in Warwickshire in 1819 and worked on the Westminster Review.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-003",
+      "difficulty": "hard",
+      "prompt": "Which Egyptian novelist wrote the Cairo Trilogy?",
+      "answer": "Naguib Mahfouz",
+      "aliases": [
+        "Mahfouz",
+        "Nagib Mahfuz"
+      ],
+      "distractors": [
+        "Taha Hussein",
+        "Yusuf Idris",
+        "Tawfiq al-Hakim"
+      ],
+      "fillIn": true,
+      "explanation": "He received the 1988 Nobel Prize in Literature.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-004",
+      "difficulty": "hard",
+      "prompt": "Which Nigerian wrote the play Death and the King's Horseman and won the 1986 Nobel Prize in Literature?",
+      "answer": "Wole Soyinka",
+      "aliases": [
+        "Soyinka"
+      ],
+      "distractors": [
+        "Ola Rotimi",
+        "John Pepper Clark",
+        "Femi Osofisan"
+      ],
+      "fillIn": true,
+      "explanation": "The play is based on an incident in Oyo in colonial Nigeria.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-h-005",
+      "difficulty": "hard",
+      "prompt": "Which 18th-century writer is credited with the Chinese novel Dream of the Red Chamber?",
+      "answer": "Cao Xueqin",
+      "aliases": [
+        "Tsao Hsueh-chin",
+        "Ts'ao Hsueh-ch'in"
+      ],
+      "distractors": [
+        "Wu Cheng'en",
+        "Luo Guanzhong",
+        "Shi Nai'an"
+      ],
+      "fillIn": false,
+      "explanation": "The novel follows the declining fortunes of the wealthy Jia family.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-006",
+      "difficulty": "hard",
+      "prompt": "Which 17th-century poet wrote The Narrow Road to the Deep North after a journey through Japan?",
+      "answer": "Matsuo Bashō",
+      "aliases": [
+        "Bashō"
+      ],
+      "distractors": [
+        "Yosa Buson",
+        "Kobayashi Issa",
+        "Masaoka Shiki"
+      ],
+      "fillIn": true,
+      "explanation": "He set out from Edo in 1689 and travelled largely on foot.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Persian poet completed the epic Shahnameh, the Book of Kings, around 1010?",
+      "answer": "Ferdowsi",
+      "aliases": [
+        "Firdausi",
+        "Firdawsi",
+        "Ferdosi",
+        "Firdusi"
+      ],
+      "distractors": [
+        "Hafez",
+        "Nizami",
+        "Saadi"
+      ],
+      "fillIn": true,
+      "explanation": "The poem runs to about 50,000 couplets.",
+      "tags": [
+        "myth-and-epic",
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-h-008",
+      "difficulty": "hard",
+      "prompt": "In Joseph Conrad's Heart of Darkness, which sailor tells the story of his river journey?",
+      "answer": "Marlow",
+      "aliases": [
+        "Charles Marlow",
+        "Charlie Marlow"
+      ],
+      "distractors": [
+        "Kurtz",
+        "Nostromo",
+        "Lord Jim"
+      ],
+      "fillIn": false,
+      "explanation": "He speaks to friends aboard the Nellie, a boat anchored on the Thames.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-009",
+      "difficulty": "hard",
+      "prompt": "Which of the Karamazov brothers tells the story of the Grand Inquisitor?",
+      "answer": "Ivan",
+      "aliases": [
+        "Ivan Karamazov",
+        "Vanya"
+      ],
+      "distractors": [
+        "Alyosha",
+        "Dmitri",
+        "Smerdyakov"
+      ],
+      "fillIn": false,
+      "explanation": "He tells it to his brother, a novice monk, in a tavern.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-010",
+      "difficulty": "hard",
+      "prompt": "In Gogol's Dead Souls, who travels around buying up serfs who have died?",
+      "answer": "Chichikov",
+      "aliases": [
+        "Pavel Chichikov",
+        "Pavel Ivanovich Chichikov",
+        "Tchitchikov"
+      ],
+      "distractors": [
+        "Manilov",
+        "Nozdryov",
+        "Plyushkin"
+      ],
+      "fillIn": true,
+      "explanation": "Landowners were taxed on dead serfs until the next census, so many were willing to sell.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-011",
+      "difficulty": "hard",
+      "prompt": "In which fictional Mississippi county did William Faulkner set most of his novels?",
+      "answer": "Yoknapatawpha County",
+      "aliases": [
+        "Yoknapatawpha"
+      ],
+      "distractors": [
+        "Maycomb County",
+        "Raintree County",
+        "Calaveras County"
+      ],
+      "fillIn": false,
+      "explanation": "It is based on Lafayette County, where he lived in the town of Oxford.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-h-012",
+      "difficulty": "hard",
+      "prompt": "Which 19-line verse form did Dylan Thomas use for \"Do not go gentle into that good night\"?",
+      "answer": "Villanelle",
+      "aliases": [],
+      "distractors": [
+        "Sestina",
+        "Pantoum",
+        "Ghazal"
+      ],
+      "fillIn": true,
+      "explanation": "Two lines from the opening tercet take turns as refrains and end the poem together.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-h-013",
+      "difficulty": "hard",
+      "prompt": "Which Chilean poet won the 1945 Nobel Prize in Literature?",
+      "answer": "Gabriela Mistral",
+      "aliases": [
+        "Mistral",
+        "Lucila Godoy Alcayaga"
+      ],
+      "distractors": [
+        "Pablo Neruda",
+        "Vicente Huidobro",
+        "Nicanor Parra"
+      ],
+      "fillIn": true,
+      "explanation": "She was the first Latin American writer to receive the prize, and also worked as a teacher.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-h-014",
+      "difficulty": "hard",
+      "prompt": "Which Mexican poet wrote the book-length essay The Labyrinth of Solitude?",
+      "answer": "Octavio Paz",
+      "aliases": [
+        "Paz"
+      ],
+      "distractors": [
+        "Alfonso Reyes",
+        "Jaime Sabines",
+        "Amado Nervo"
+      ],
+      "fillIn": true,
+      "explanation": "He served as Mexico's ambassador to India in the 1960s.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-h-015",
+      "difficulty": "hard",
+      "prompt": "Which ancient Greek playwright wrote the comedies The Birds and The Frogs?",
+      "answer": "Aristophanes",
+      "aliases": [],
+      "distractors": [
+        "Menander",
+        "Euripides",
+        "Sophocles"
+      ],
+      "fillIn": true,
+      "explanation": "Eleven of his plays survive almost complete.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-h-016",
+      "difficulty": "hard",
+      "prompt": "Which classical Sanskrit writer is the author of the play about Shakuntala and her lost ring?",
+      "answer": "Kālidāsa",
+      "aliases": [
+        "Kalidas"
+      ],
+      "distractors": [
+        "Bhasa",
+        "Shudraka",
+        "Bhavabhuti"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote The Cloud Messenger, a poem in which a cloud carries word to a distant wife.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Icelandic scholar and politician wrote the Prose Edda?",
+      "answer": "Snorri Sturluson",
+      "aliases": [
+        "Snorri"
+      ],
+      "distractors": [
+        "Saxo Grammaticus",
+        "Ari Thorgilsson",
+        "Sæmundr fróði"
+      ],
+      "fillIn": true,
+      "explanation": "He was twice elected lawspeaker of the Althing and was killed in 1241.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-h-018",
+      "difficulty": "hard",
+      "prompt": "What name is given to the West African storyteller-musicians who passed on the epic of Sundiata?",
+      "answer": "Griots",
+      "aliases": [
+        "Griot",
+        "Jeli",
+        "Jali",
+        "Djeli"
+      ],
+      "distractors": [
+        "Skalds",
+        "Troubadours",
+        "Dervishes"
+      ],
+      "fillIn": false,
+      "explanation": "Many of them accompany themselves on the kora, a harp-like string instrument.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-h-019",
+      "difficulty": "hard",
+      "prompt": "In the Mahabharata, which archer prince hears Krishna's teaching in the Bhagavad Gita?",
+      "answer": "Arjuna",
+      "aliases": [],
+      "distractors": [
+        "Bhima",
+        "Karna",
+        "Yudhishthira"
+      ],
+      "fillIn": true,
+      "explanation": "Krishna acts as his charioteer on the battlefield of Kurukshetra.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Swiss author wrote Heidi?",
+      "answer": "Johanna Spyri",
+      "aliases": [
+        "Spyri"
+      ],
+      "distractors": [
+        "Lisa Tetzner",
+        "Alois Carigiet",
+        "Ida Bindschedler"
+      ],
+      "fillIn": true,
+      "explanation": "The story of the girl who lives with her grandfather in the Alps was published in 1880 and 1881.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-h-021",
+      "difficulty": "hard",
+      "prompt": "What is the name of the bored boy who drives through The Phantom Tollbooth?",
+      "answer": "Milo",
+      "aliases": [],
+      "distractors": [
+        "Tock",
+        "Azaz",
+        "Alec"
+      ],
+      "fillIn": false,
+      "explanation": "Norton Juster's book has drawings by the cartoonist Jules Feiffer.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-h-022",
+      "difficulty": "hard",
+      "prompt": "In which seaside resort do the lovers meet in Chekhov's story \"The Lady with the Dog\"?",
+      "answer": "Yalta",
+      "aliases": [],
+      "distractors": [
+        "Sochi",
+        "Odessa",
+        "Feodosia"
+      ],
+      "fillIn": true,
+      "explanation": "Chekhov wrote the story in 1899, while living in the resort himself.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Japanese author wrote the stories \"Rashōmon\" and \"In a Grove\"?",
+      "answer": "Ryūnosuke Akutagawa",
+      "aliases": [
+        "Akutagawa",
+        "Akutagawa Ryunosuke"
+      ],
+      "distractors": [
+        "Yasunari Kawabata",
+        "Jun'ichirō Tanizaki",
+        "Osamu Dazai"
+      ],
+      "fillIn": true,
+      "explanation": "A major Japanese literary prize was founded in his memory in 1935.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-h-024",
+      "difficulty": "hard",
+      "prompt": "Which Paris detective solves \"The Murders in the Rue Morgue\" in Edgar Allan Poe's story?",
+      "answer": "C. Auguste Dupin",
+      "aliases": [
+        "Dupin",
+        "Auguste Dupin",
+        "Chevalier Dupin"
+      ],
+      "distractors": [
+        "Monsieur Lecoq",
+        "Joseph Rouletabille",
+        "Jules Maigret"
+      ],
+      "fillIn": false,
+      "explanation": "He appears again in \"The Mystery of Marie Rogêt\" and \"The Purloined Letter\".",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-h-025",
+      "difficulty": "hard",
+      "prompt": "Under what pen name did William Sydney Porter write \"The Gift of the Magi\"?",
+      "answer": "O. Henry",
+      "aliases": [
+        "Olivier Henry"
+      ],
+      "distractors": [
+        "Ambrose Bierce",
+        "Artemus Ward",
+        "Damon Runyon"
+      ],
+      "fillIn": true,
+      "explanation": "He had spent about three years in an Ohio prison before becoming famous in New York.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Netherlandish artist painted The Garden of Earthly Delights?",
+      "answer": "Hieronymus Bosch",
+      "aliases": [
+        "Bosch",
+        "Jheronimus Bosch"
+      ],
+      "distractors": [
+        "Pieter Bruegel the Elder",
+        "Lucas van Leyden",
+        "Joachim Patinir"
+      ],
+      "fillIn": true,
+      "explanation": "It is a triptych whose outer shutters show the creation of the world in grey tones.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-027",
+      "difficulty": "hard",
+      "prompt": "Who painted the Arnolfini Portrait of 1434?",
+      "answer": "Jan van Eyck",
+      "aliases": [
+        "Van Eyck"
+      ],
+      "distractors": [
+        "Rogier van der Weyden",
+        "Hans Memling",
+        "Robert Campin"
+      ],
+      "fillIn": true,
+      "explanation": "He signed it on the wall above a convex mirror that reflects two more figures.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Italian Baroque painter, trained by her father Orazio, painted Judith Slaying Holofernes?",
+      "answer": "Artemisia Gentileschi",
+      "aliases": [
+        "Artemisia"
+      ],
+      "distractors": [
+        "Sofonisba Anguissola",
+        "Lavinia Fontana",
+        "Elisabetta Sirani"
+      ],
+      "fillIn": true,
+      "explanation": "In 1616 she became the first woman admitted to the Accademia delle Arti del Disegno in Florence.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-029",
+      "difficulty": "hard",
+      "prompt": "Which French artist painted Olympia and A Bar at the Folies-Bergère?",
+      "answer": "Édouard Manet",
+      "aliases": [
+        "Manet"
+      ],
+      "distractors": [
+        "Claude Monet",
+        "Gustave Courbet",
+        "Gustave Caillebotte"
+      ],
+      "fillIn": false,
+      "explanation": "Olympia caused a scandal when it was shown at the Paris Salon of 1865.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-030",
+      "difficulty": "hard",
+      "prompt": "Which French painter showed shipwreck survivors in The Raft of the Medusa?",
+      "answer": "Théodore Géricault",
+      "aliases": [
+        "Géricault"
+      ],
+      "distractors": [
+        "Eugène Delacroix",
+        "Jacques-Louis David",
+        "Antoine-Jean Gros"
+      ],
+      "fillIn": true,
+      "explanation": "He interviewed survivors and had a scale model of the raft built.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-031",
+      "difficulty": "hard",
+      "prompt": "Which Spanish artist made the print series The Disasters of War and Los Caprichos?",
+      "answer": "Francisco Goya",
+      "aliases": [
+        "Goya",
+        "Francisco de Goya"
+      ],
+      "distractors": [
+        "Jusepe de Ribera",
+        "Mariano Fortuny",
+        "Francisco de Zurbarán"
+      ],
+      "fillIn": true,
+      "explanation": "The Disasters of War was not published until 1863, decades after his death.",
+      "tags": [
+        "photography-and-design",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-032",
+      "difficulty": "hard",
+      "prompt": "Which artist, the founder of Suprematism, painted Black Square in 1915?",
+      "answer": "Kazimir Malevich",
+      "aliases": [
+        "Malevich",
+        "Kasimir Malevich"
+      ],
+      "distractors": [
+        "Wassily Kandinsky",
+        "El Lissitzky",
+        "Vladimir Tatlin"
+      ],
+      "fillIn": true,
+      "explanation": "It was hung high in a corner of the room at the 0,10 exhibition in Petrograd.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-033",
+      "difficulty": "hard",
+      "prompt": "Which Dutch painter of grids in red, blue and yellow made Broadway Boogie Woogie?",
+      "answer": "Piet Mondrian",
+      "aliases": [
+        "Mondrian",
+        "Piet Mondriaan"
+      ],
+      "distractors": [
+        "Theo van Doesburg",
+        "Karel Appel",
+        "Bart van der Leck"
+      ],
+      "fillIn": true,
+      "explanation": "He completed it in 1943, after moving to New York.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-034",
+      "difficulty": "hard",
+      "prompt": "Which Japanese genre of woodblock prints and paintings has a name meaning \"pictures of the floating world\"?",
+      "answer": "Ukiyo-e",
+      "aliases": [
+        "Ukiyoe"
+      ],
+      "distractors": [
+        "Nihonga",
+        "Yamato-e",
+        "Suibokuga"
+      ],
+      "fillIn": true,
+      "explanation": "It flourished in the Edo period, with actors, courtesans and landscapes among its subjects.",
+      "tags": [
+        "photography-and-design",
+        "painting"
+      ]
+    },
+    {
+      "id": "art-h-035",
+      "difficulty": "hard",
+      "prompt": "Which artist made the 1830s woodblock series The Fifty-three Stations of the Tōkaidō?",
+      "answer": "Utagawa Hiroshige",
+      "aliases": [
+        "Hiroshige",
+        "Andō Hiroshige"
+      ],
+      "distractors": [
+        "Kitagawa Utamaro",
+        "Suzuki Harunobu",
+        "Tōshūsai Sharaku"
+      ],
+      "fillIn": true,
+      "explanation": "The stations were stopping places on the coastal road between Edo and Kyoto.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-h-036",
+      "difficulty": "hard",
+      "prompt": "In which modern country is the royal palace that the Benin Bronzes once decorated?",
+      "answer": "Nigeria",
+      "aliases": [],
+      "distractors": [
+        "Benin",
+        "Ghana",
+        "Togo"
+      ],
+      "fillIn": true,
+      "explanation": "British forces looted the plaques and sculptures from Benin City in 1897.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-h-037",
+      "difficulty": "hard",
+      "prompt": "Which English sculptor's studio and garden in St Ives, Cornwall, became a museum in 1976?",
+      "answer": "Barbara Hepworth",
+      "aliases": [
+        "Hepworth",
+        "Dame Barbara Hepworth"
+      ],
+      "distractors": [
+        "Henry Moore",
+        "Elisabeth Frink",
+        "Jacob Epstein"
+      ],
+      "fillIn": true,
+      "explanation": "Her Single Form stands outside the United Nations building in New York.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-h-038",
+      "difficulty": "hard",
+      "prompt": "Which Baroque sculptor made the Ecstasy of Saint Teresa in Rome?",
+      "answer": "Gian Lorenzo Bernini",
+      "aliases": [
+        "Bernini",
+        "Gianlorenzo Bernini"
+      ],
+      "distractors": [
+        "Alessandro Algardi",
+        "Stefano Maderno",
+        "François Duquesnoy"
+      ],
+      "fillIn": true,
+      "explanation": "It fills the Cornaro Chapel in the church of Santa Maria della Vittoria.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-h-039",
+      "difficulty": "hard",
+      "prompt": "Which Romanian-born sculptor made Bird in Space and the Endless Column?",
+      "answer": "Constantin Brâncuși",
+      "aliases": [
+        "Brâncuși"
+      ],
+      "distractors": [
+        "Alberto Giacometti",
+        "Jacques Lipchitz",
+        "Ossip Zadkine"
+      ],
+      "fillIn": true,
+      "explanation": "A US court ruled in 1928 that Bird in Space was a work of art, not a taxable piece of metal.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-h-040",
+      "difficulty": "hard",
+      "prompt": "Which French photographer is linked with the idea of \"the decisive moment\"?",
+      "answer": "Henri Cartier-Bresson",
+      "aliases": [
+        "Cartier-Bresson"
+      ],
+      "distractors": [
+        "Robert Doisneau",
+        "Eugène Atget",
+        "Willy Ronis"
+      ],
+      "fillIn": true,
+      "explanation": "He was one of the founders of the Magnum Photos agency in 1947.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Ottoman architect designed the Süleymaniye Mosque in Istanbul?",
+      "answer": "Mimar Sinan",
+      "aliases": [
+        "Sinan",
+        "Koca Mi'mâr Sinân"
+      ],
+      "distractors": [
+        "Sedefkâr Mehmed Agha",
+        "Davud Agha",
+        "Mimar Kemaleddin"
+      ],
+      "fillIn": true,
+      "explanation": "He considered the Selimiye Mosque in Edirne to be his masterpiece.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-h-042",
+      "difficulty": "hard",
+      "prompt": "Which architect designed the cathedral and the main government buildings of Brasília?",
+      "answer": "Oscar Niemeyer",
+      "aliases": [
+        "Niemeyer"
+      ],
+      "distractors": [
+        "Lúcio Costa",
+        "Lina Bo Bardi",
+        "Affonso Eduardo Reidy"
+      ],
+      "fillIn": true,
+      "explanation": "The city, laid out by a separate planner, became Brazil's capital in 1960.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-h-043",
+      "difficulty": "hard",
+      "prompt": "Who designed the Villa Savoye at Poissy, a white house raised on slim columns?",
+      "answer": "Le Corbusier",
+      "aliases": [
+        "Corbusier",
+        "Charles-Édouard Jeanneret"
+      ],
+      "distractors": [
+        "Auguste Perret",
+        "Robert Mallet-Stevens",
+        "Adolf Loos"
+      ],
+      "fillIn": true,
+      "explanation": "It illustrates his \"Five Points\" of architecture, which include a roof garden and ribbon windows.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-h-044",
+      "difficulty": "hard",
+      "prompt": "What is the main building material of the Great Mosque of Djenné in Mali?",
+      "answer": "Mud brick",
+      "aliases": [
+        "Mud",
+        "Adobe",
+        "Earth",
+        "Mud bricks",
+        "Banco"
+      ],
+      "distractors": [
+        "Limestone",
+        "Coral stone",
+        "Granite"
+      ],
+      "fillIn": false,
+      "explanation": "The townspeople take part in a yearly festival to replaster the walls.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-h-045",
+      "difficulty": "hard",
+      "prompt": "Which opera opens Richard Wagner's Ring cycle?",
+      "answer": "Das Rheingold",
+      "aliases": [
+        "The Rhinegold",
+        "Rheingold"
+      ],
+      "distractors": [
+        "Die Walküre",
+        "Siegfried",
+        "Tannhäuser"
+      ],
+      "fillIn": true,
+      "explanation": "It is played without an interval and lasts about two and a half hours.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-h-046",
+      "difficulty": "hard",
+      "prompt": "Which French composer wrote the three piano pieces called Gymnopédies?",
+      "answer": "Erik Satie",
+      "aliases": [
+        "Satie"
+      ],
+      "distractors": [
+        "Francis Poulenc",
+        "Gabriel Fauré",
+        "Camille Saint-Saëns"
+      ],
+      "fillIn": true,
+      "explanation": "Claude Debussy later arranged two of the three for orchestra.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-h-047",
+      "difficulty": "hard",
+      "prompt": "In which Mozart opera does the Queen of the Night appear?",
+      "answer": "The Magic Flute",
+      "aliases": [
+        "Die Zauberflöte"
+      ],
+      "distractors": [
+        "Così fan tutte",
+        "Don Giovanni",
+        "Idomeneo"
+      ],
+      "fillIn": true,
+      "explanation": "It opened in Vienna in September 1791, a little over two months before the composer's death.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-h-048",
+      "difficulty": "hard",
+      "prompt": "In the ballet Giselle, what are the ghostly maidens who dance men to death called?",
+      "answer": "Wilis",
+      "aliases": [
+        "Willis",
+        "Vilis"
+      ],
+      "distractors": [
+        "Sylphs",
+        "Naiads",
+        "Dryads"
+      ],
+      "fillIn": false,
+      "explanation": "Their queen is named Myrtha, and they appear in the second act.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-h-049",
+      "difficulty": "hard",
+      "prompt": "Which choreographer created Appalachian Spring in 1944 to music by Aaron Copland?",
+      "answer": "Martha Graham",
+      "aliases": [
+        "Graham"
+      ],
+      "distractors": [
+        "Agnes de Mille",
+        "Doris Humphrey",
+        "Katherine Dunham"
+      ],
+      "fillIn": true,
+      "explanation": "She also danced the leading role of the Bride at the premiere in Washington, D.C.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-h-050",
+      "difficulty": "hard",
+      "prompt": "Which dance-drama from Kerala in India is known for bold painted faces and huge headdresses?",
+      "answer": "Kathakali",
+      "aliases": [],
+      "distractors": [
+        "Bharatanatyam",
+        "Odissi",
+        "Manipuri"
+      ],
+      "fillIn": true,
+      "explanation": "Green make-up marks out noble characters, and the stories often come from the Hindu epics.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-x-001",
+      "difficulty": "expert",
+      "prompt": "Which Sudanese author wrote Season of Migration to the North?",
+      "answer": "Tayeb Salih",
+      "aliases": [
+        "Salih",
+        "Al-Tayyib Salih",
+        "El Tayeb Salih"
+      ],
+      "distractors": [
+        "Leila Aboulela",
+        "Ghassan Kanafani",
+        "Abdul Rahman Munif"
+      ],
+      "fillIn": true,
+      "explanation": "The novel was published in Arabic in 1966 and contrasts a Nile village with London.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-002",
+      "difficulty": "expert",
+      "prompt": "In Attar's poem The Conference of the Birds, which mythical bird do the birds set out to find?",
+      "answer": "The Simorgh",
+      "aliases": [
+        "Simurgh",
+        "Simurg",
+        "Simorg"
+      ],
+      "distractors": [
+        "The Huma",
+        "The Roc",
+        "The Anqa"
+      ],
+      "fillIn": true,
+      "explanation": "Only thirty birds arrive, and the bird's name can be read as \"thirty birds\" in Persian.",
+      "tags": [
+        "poetry",
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-x-003",
+      "difficulty": "expert",
+      "prompt": "In which ghostly town does Juan Rulfo's novel Pedro Páramo take place?",
+      "answer": "Comala",
+      "aliases": [],
+      "distractors": [
+        "Luvina",
+        "Santa María",
+        "Ixtepec"
+      ],
+      "fillIn": true,
+      "explanation": "Juan Preciado goes there to find his father and learns that everyone in the town is dead.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-004",
+      "difficulty": "expert",
+      "prompt": "What is the name of the huge talking black cat in Bulgakov's The Master and Margarita?",
+      "answer": "Behemoth",
+      "aliases": [
+        "Begemot"
+      ],
+      "distractors": [
+        "Azazello",
+        "Koroviev",
+        "Woland"
+      ],
+      "fillIn": true,
+      "explanation": "He walks on two legs and has a taste for chess, vodka and pistols.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-005",
+      "difficulty": "expert",
+      "prompt": "Which French author wrote La Disparition, a novel that never uses the letter e?",
+      "answer": "Georges Perec",
+      "aliases": [
+        "Perec"
+      ],
+      "distractors": [
+        "Raymond Queneau",
+        "Jacques Roubaud",
+        "Boris Vian"
+      ],
+      "fillIn": true,
+      "explanation": "Gilbert Adair's English translation, A Void, also does without the letter.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-006",
+      "difficulty": "expert",
+      "prompt": "What did Fernando Pessoa call the invented authors, each with a life and style, whose poems he wrote?",
+      "answer": "Heteronyms",
+      "aliases": [
+        "Heteronym",
+        "Heterónimos"
+      ],
+      "distractors": [
+        "Orthonyms",
+        "Avatars",
+        "Ghostwriters"
+      ],
+      "fillIn": true,
+      "explanation": "Alberto Caeiro, Ricardo Reis and Álvaro de Campos are the best known of them.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-x-007",
+      "difficulty": "expert",
+      "prompt": "Which Brazilian wrote The Posthumous Memoirs of Brás Cubas, a novel told by a dead man?",
+      "answer": "Machado de Assis",
+      "aliases": [
+        "Joaquim Maria Machado de Assis",
+        "Machado"
+      ],
+      "distractors": [
+        "José de Alencar",
+        "Aluísio Azevedo",
+        "Graciliano Ramos"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first president of the Brazilian Academy of Letters.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Chinese author wrote The True Story of Ah Q?",
+      "answer": "Lu Xun",
+      "aliases": [
+        "Lu Hsun",
+        "Zhou Shuren"
+      ],
+      "distractors": [
+        "Lao She",
+        "Ba Jin",
+        "Mao Dun"
+      ],
+      "fillIn": false,
+      "explanation": "He had studied medicine in Japan before turning to literature.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-x-009",
+      "difficulty": "expert",
+      "prompt": "In which language did Ngũgĩ wa Thiong'o write Devil on the Cross in prison?",
+      "answer": "Gikuyu",
+      "aliases": [
+        "Kikuyu"
+      ],
+      "distractors": [
+        "Swahili",
+        "Dholuo",
+        "Kamba"
+      ],
+      "fillIn": false,
+      "explanation": "He wrote the draft on prison-issued toilet paper.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-010",
+      "difficulty": "expert",
+      "prompt": "Which Senegalese author wrote So Long a Letter, a novel told by the newly widowed Ramatoulaye?",
+      "answer": "Mariama Bâ",
+      "aliases": [
+        "Ba"
+      ],
+      "distractors": [
+        "Aminata Sow Fall",
+        "Ama Ata Aidoo",
+        "Buchi Emecheta"
+      ],
+      "fillIn": false,
+      "explanation": "It won the first Noma Award for Publishing in Africa in 1980.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-011",
+      "difficulty": "expert",
+      "prompt": "Which sacred narrative of the K'iche' Maya tells of the Hero Twins and the lords of the underworld?",
+      "answer": "The Popol Vuh",
+      "aliases": [
+        "Popol Wuj",
+        "Popul Vuh"
+      ],
+      "distractors": [
+        "The Chilam Balam",
+        "The Annals of the Cakchiquels",
+        "The Rabinal Achí"
+      ],
+      "fillIn": true,
+      "explanation": "The oldest surviving copy was made by the friar Francisco Ximénez in the early 18th century.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-x-012",
+      "difficulty": "expert",
+      "prompt": "In the Finnish epic Kalevala, which magical wealth-bringing object does the smith Ilmarinen forge?",
+      "answer": "The Sampo",
+      "aliases": [],
+      "distractors": [
+        "The Kantele",
+        "The Draupnir",
+        "The Grotti"
+      ],
+      "fillIn": false,
+      "explanation": "It is broken and lost at sea when Louhi, the mistress of the north, fights to get it back.",
+      "tags": [
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-x-013",
+      "difficulty": "expert",
+      "prompt": "Which daughter of Sargon of Akkad, a priestess at Ur, is credited with hymns to the goddess Inanna?",
+      "answer": "Enheduanna",
+      "aliases": [
+        "Enheduana",
+        "En-hedu-ana"
+      ],
+      "distractors": [
+        "Puabi",
+        "Kubaba",
+        "Tashlultum"
+      ],
+      "fillIn": false,
+      "explanation": "A stone disc found at Ur carries her name and a carved image of her.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the third and last play of the Oresteia by Aeschylus?",
+      "answer": "The Eumenides",
+      "aliases": [
+        "The Furies",
+        "The Kindly Ones"
+      ],
+      "distractors": [
+        "Agamemnon",
+        "The Libation Bearers",
+        "The Suppliants"
+      ],
+      "fillIn": true,
+      "explanation": "Orestes stands trial for murder in Athens, and Athena casts the deciding vote.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Noh actor and playwright wrote the treatise Fūshikaden on the art of acting?",
+      "answer": "Zeami",
+      "aliases": [
+        "Zeami Motokiyo",
+        "Kanze Motokiyo",
+        "Seami"
+      ],
+      "distractors": [
+        "Chikamatsu Monzaemon",
+        "Tsuruya Nanboku",
+        "Takeda Izumo"
+      ],
+      "fillIn": false,
+      "explanation": "The shogun Ashikaga Yoshimitsu became his patron after seeing him perform as a boy.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Spanish Golden Age playwright wrote Fuenteovejuna, about a village that unites against its lord?",
+      "answer": "Lope de Vega",
+      "aliases": [
+        "Lope",
+        "Félix Lope de Vega"
+      ],
+      "distractors": [
+        "Pedro Calderón de la Barca",
+        "Tirso de Molina",
+        "Guillén de Castro"
+      ],
+      "fillIn": true,
+      "explanation": "Asked who killed the lord, the villagers all give the name of their village.",
+      "tags": [
+        "drama"
+      ]
+    },
+    {
+      "id": "art-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Russian poet wrote Requiem, about waiting in prison queues during Stalin's terror?",
+      "answer": "Anna Akhmatova",
+      "aliases": [
+        "Akhmatova",
+        "Anna Gorenko"
+      ],
+      "distractors": [
+        "Marina Tsvetaeva",
+        "Zinaida Gippius",
+        "Bella Akhmadulina"
+      ],
+      "fillIn": true,
+      "explanation": "Friends memorised it because it was too dangerous to keep on paper.",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-x-018",
+      "difficulty": "expert",
+      "prompt": "On which Caribbean island is Derek Walcott's epic poem Omeros mainly set?",
+      "answer": "Saint Lucia",
+      "aliases": [
+        "St Lucia"
+      ],
+      "distractors": [
+        "Trinidad",
+        "Barbados",
+        "Grenada"
+      ],
+      "fillIn": true,
+      "explanation": "Its characters include fishermen named Achille and Hector.",
+      "tags": [
+        "poetry",
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-x-019",
+      "difficulty": "expert",
+      "prompt": "Which interlocking rhyme scheme, aba bcb cdc, did Dante use in the Divine Comedy?",
+      "answer": "Terza rima",
+      "aliases": [],
+      "distractors": [
+        "Ottava rima",
+        "Rhyme royal",
+        "Ballade"
+      ],
+      "fillIn": true,
+      "explanation": "Shelley also used it in English for \"Ode to the West Wind\".",
+      "tags": [
+        "poetry"
+      ]
+    },
+    {
+      "id": "art-x-020",
+      "difficulty": "expert",
+      "prompt": "In Through the Looking-Glass, who explains the poem \"Jabberwocky\" to Alice?",
+      "answer": "Humpty Dumpty",
+      "aliases": [],
+      "distractors": [
+        "Tweedledum",
+        "The White Knight",
+        "The Red Queen"
+      ],
+      "fillIn": true,
+      "explanation": "He describes words such as \"slithy\" as being like a portmanteau, with two meanings packed into one.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-x-021",
+      "difficulty": "expert",
+      "prompt": "Which German author wrote Emil and the Detectives, about children chasing a thief through Berlin?",
+      "answer": "Erich Kästner",
+      "aliases": [
+        "Kästner",
+        "Kaestner",
+        "Erich Kaestner"
+      ],
+      "distractors": [
+        "Otfried Preussler",
+        "Michael Ende",
+        "James Krüss"
+      ],
+      "fillIn": true,
+      "explanation": "The Nazis burned his other books in 1933, and he was present at the Berlin burning.",
+      "tags": [
+        "childrens-classics"
+      ]
+    },
+    {
+      "id": "art-x-022",
+      "difficulty": "expert",
+      "prompt": "What shape are the identical rooms in the short story \"The Library of Babel\"?",
+      "answer": "Hexagonal",
+      "aliases": [
+        "Hexagon",
+        "Hexagons",
+        "Six-sided"
+      ],
+      "distractors": [
+        "Circular",
+        "Square",
+        "Octagonal"
+      ],
+      "fillIn": true,
+      "explanation": "The books contain every possible arrangement of their letters, so most of them are nonsense.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-x-023",
+      "difficulty": "expert",
+      "prompt": "Which pen name did H. H. Munro use for stories such as \"Tobermory\" and \"Sredni Vashtar\"?",
+      "answer": "Saki",
+      "aliases": [],
+      "distractors": [
+        "Ouida",
+        "Elia",
+        "Boz"
+      ],
+      "fillIn": false,
+      "explanation": "He was killed in France in 1916 while serving in the First World War.",
+      "tags": [
+        "short-stories"
+      ]
+    },
+    {
+      "id": "art-x-024",
+      "difficulty": "expert",
+      "prompt": "Which novel by Giuseppe Tomasi di Lampedusa follows a Sicilian prince during Italy's unification?",
+      "answer": "The Leopard",
+      "aliases": [
+        "Il Gattopardo"
+      ],
+      "distractors": [
+        "The Betrothed",
+        "The Conformist",
+        "The Viceroys"
+      ],
+      "fillIn": true,
+      "explanation": "It was published in 1958, the year after the author's death.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-025",
+      "difficulty": "expert",
+      "prompt": "Which novel by P. H. Newby won the first Booker Prize in 1969?",
+      "answer": "Something to Answer For",
+      "aliases": [],
+      "distractors": [
+        "The Siege of Krishnapur",
+        "Troubles",
+        "The Elected Member"
+      ],
+      "fillIn": false,
+      "explanation": "It is set in Port Said, Egypt, at the time of the 1956 Suez Crisis.",
+      "tags": [
+        "novels"
+      ]
+    },
+    {
+      "id": "art-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Persian miniature painter headed the royal workshop at Herat in the late 15th century?",
+      "answer": "Kamāl ud-Dīn Behzād",
+      "aliases": [
+        "Behzad",
+        "Bihzad",
+        "Kamal al-Din Bihzad"
+      ],
+      "distractors": [
+        "Reza Abbasi",
+        "Sultan Muhammad",
+        "Mir Sayyid Ali"
+      ],
+      "fillIn": true,
+      "explanation": "He later moved to Tabriz and worked there under the Safavid dynasty.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Indian artist, born at Kilimanoor in Kerala in 1848, painted Hindu gods and heroines in oils?",
+      "answer": "Raja Ravi Varma",
+      "aliases": [
+        "Ravi Varma"
+      ],
+      "distractors": [
+        "Jamini Roy",
+        "Nandalal Bose",
+        "Abanindranath Tagore"
+      ],
+      "fillIn": true,
+      "explanation": "He set up a printing press in 1894 that made colour prints of his pictures widely available.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Cuban artist painted The Jungle, finished in 1943?",
+      "answer": "Wifredo Lam",
+      "aliases": [
+        "Lam",
+        "Wilfredo Lam"
+      ],
+      "distractors": [
+        "Amelia Peláez",
+        "René Portocarrero",
+        "Mariano Rodríguez"
+      ],
+      "fillIn": true,
+      "explanation": "It shows four figures with mask-like heads among dense tropical plants.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-029",
+      "difficulty": "expert",
+      "prompt": "Which Brazilian modernist painted Abaporu in 1928?",
+      "answer": "Tarsila do Amaral",
+      "aliases": [
+        "Tarsila"
+      ],
+      "distractors": [
+        "Anita Malfatti",
+        "Candido Portinari",
+        "Lygia Clark"
+      ],
+      "fillIn": true,
+      "explanation": "The painting inspired her husband Oswald de Andrade's Anthropophagic Manifesto.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Ghanaian artist became known for shimmering wall hangings from flattened bottle tops joined with copper wire?",
+      "answer": "El Anatsui",
+      "aliases": [
+        "Anatsui"
+      ],
+      "distractors": [
+        "Ibrahim Mahama",
+        "Ablade Glover",
+        "Kofi Antubam"
+      ],
+      "fillIn": true,
+      "explanation": "He taught for many years at the University of Nigeria, Nsukka.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-x-031",
+      "difficulty": "expert",
+      "prompt": "Which Song dynasty artist painted Along the River During the Qingming Festival?",
+      "answer": "Zhang Zeduan",
+      "aliases": [],
+      "distractors": [
+        "Fan Kuan",
+        "Guo Xi",
+        "Ma Yuan"
+      ],
+      "fillIn": false,
+      "explanation": "The handscroll, more than five metres long, shows city life usually identified with the Song capital, Bianjing.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-032",
+      "difficulty": "expert",
+      "prompt": "Which Swiss-born artist and Bauhaus teacher made Twittering Machine in 1922?",
+      "answer": "Paul Klee",
+      "aliases": [
+        "Klee"
+      ],
+      "distractors": [
+        "Johannes Itten",
+        "Lyonel Feininger",
+        "Oskar Schlemmer"
+      ],
+      "fillIn": true,
+      "explanation": "The picture shows wire-like birds fixed to a hand crank.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-033",
+      "difficulty": "expert",
+      "prompt": "Which French artist painted The Horse Fair in the 1850s after sketching at a Paris market?",
+      "answer": "Rosa Bonheur",
+      "aliases": [
+        "Bonheur"
+      ],
+      "distractors": [
+        "Constant Troyon",
+        "Berthe Morisot",
+        "Jules Breton"
+      ],
+      "fillIn": true,
+      "explanation": "Police gave her a permit to wear trousers, which helped her to work at the market unnoticed.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-034",
+      "difficulty": "expert",
+      "prompt": "Which casting method, used for bronzes in ancient India and West Africa, melts away a coated model?",
+      "answer": "Lost-wax casting",
+      "aliases": [
+        "Lost wax",
+        "Lost wax process",
+        "Lost wax method",
+        "Cire perdue"
+      ],
+      "distractors": [
+        "Sand casting",
+        "Slush casting",
+        "Die casting"
+      ],
+      "fillIn": true,
+      "explanation": "The bronze is poured into the hollow mould that the melted model leaves behind.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Trojan priest and his sons struggle with sea serpents in a marble group unearthed in Rome in 1506?",
+      "answer": "Laocoön",
+      "aliases": [],
+      "distractors": [
+        "Calchas",
+        "Chryses",
+        "Tiresias"
+      ],
+      "fillIn": true,
+      "explanation": "Pope Julius II acquired the group and put it on show in the Vatican.",
+      "tags": [
+        "sculpture",
+        "myth-and-epic"
+      ]
+    },
+    {
+      "id": "art-x-036",
+      "difficulty": "expert",
+      "prompt": "Which soldier of fortune is shown on horseback in Donatello's bronze monument in Padua?",
+      "answer": "Gattamelata",
+      "aliases": [
+        "Erasmo of Narni",
+        "Erasmo da Narni"
+      ],
+      "distractors": [
+        "Bartolomeo Colleoni",
+        "Niccolò da Tolentino",
+        "John Hawkwood"
+      ],
+      "fillIn": false,
+      "explanation": "The nickname, usually translated as \"honeyed cat\", belonged to the commander Erasmo of Narni.",
+      "tags": [
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Victorian photographer made soft-focus portraits of her Isle of Wight neighbour Tennyson?",
+      "answer": "Julia Margaret Cameron",
+      "aliases": [
+        "Cameron"
+      ],
+      "distractors": [
+        "Clementina Hawarden",
+        "Frances Benjamin Johnston",
+        "Eveleen Myers"
+      ],
+      "fillIn": true,
+      "explanation": "She took up photography at 48, when her daughter and son-in-law gave her a camera.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-x-038",
+      "difficulty": "expert",
+      "prompt": "Which blue photographic process did Anna Atkins use for her 1840s book of British algae?",
+      "answer": "Cyanotype",
+      "aliases": [
+        "Cyanotypes",
+        "Blueprint"
+      ],
+      "distractors": [
+        "Daguerreotype",
+        "Ambrotype",
+        "Photogravure"
+      ],
+      "fillIn": true,
+      "explanation": "The astronomer John Herschel had invented the process in 1842.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-x-039",
+      "difficulty": "expert",
+      "prompt": "Which Albrecht Dürer engraving of 1514 includes a magic square and a brooding winged figure?",
+      "answer": "Melencolia I",
+      "aliases": [
+        "Melancholia",
+        "Melencolia",
+        "Melancholia I",
+        "Melancholy"
+      ],
+      "distractors": [
+        "Knight, Death and the Devil",
+        "Saint Jerome in His Study",
+        "Nemesis"
+      ],
+      "fillIn": true,
+      "explanation": "The two middle numbers in the bottom row of the square give the date, 1514.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-x-040",
+      "difficulty": "expert",
+      "prompt": "What is the term for painting done entirely in shades of grey, often to imitate sculpture?",
+      "answer": "Grisaille",
+      "aliases": [
+        "En grisaille"
+      ],
+      "distractors": [
+        "Sgraffito",
+        "Scumbling",
+        "Gouache"
+      ],
+      "fillIn": true,
+      "explanation": "Giotto used it for the Virtues and Vices along the lower walls of the Arena Chapel in Padua.",
+      "tags": [
+        "painting"
+      ]
+    },
+    {
+      "id": "art-x-041",
+      "difficulty": "expert",
+      "prompt": "Which architect worked with Anthemius of Tralles on Hagia Sophia in Constantinople?",
+      "answer": "Isidore of Miletus",
+      "aliases": [
+        "Isidorus",
+        "Isidore"
+      ],
+      "distractors": [
+        "Apollodorus of Damascus",
+        "Hippodamus of Miletus",
+        "Hermogenes of Priene"
+      ],
+      "fillIn": false,
+      "explanation": "The emperor Justinian had the church built in under six years, from 532 to 537.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Irish-born designer created the seaside villa E-1027 in the south of France?",
+      "answer": "Eileen Gray",
+      "aliases": [
+        "Gray"
+      ],
+      "distractors": [
+        "Charlotte Perriand",
+        "Lilly Reich",
+        "Aino Aalto"
+      ],
+      "fillIn": true,
+      "explanation": "The villa's name is a code built from the initials of the designer and Jean Badovici.",
+      "tags": [
+        "architecture",
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Sri Lankan architect designed the country's parliament building at Kotte, opened in 1982?",
+      "answer": "Geoffrey Bawa",
+      "aliases": [
+        "Bawa"
+      ],
+      "distractors": [
+        "Minnette de Silva",
+        "Charles Correa",
+        "Muzharul Islam"
+      ],
+      "fillIn": true,
+      "explanation": "He trained and worked as a lawyer before he took up architecture.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Egyptian architect designed the village of New Gourna near Luxor in the 1940s?",
+      "answer": "Hassan Fathy",
+      "aliases": [
+        "Fathy"
+      ],
+      "distractors": [
+        "Ramses Wissa Wassef",
+        "Abdel-Wahed El-Wakil",
+        "Sayed Karim"
+      ],
+      "fillIn": true,
+      "explanation": "He described the project in his book Architecture for the Poor.",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "art-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Japanese American sculptor designed the Akari paper lamps?",
+      "answer": "Isamu Noguchi",
+      "aliases": [
+        "Noguchi"
+      ],
+      "distractors": [
+        "George Nakashima",
+        "Ruth Asawa",
+        "Minoru Yamasaki"
+      ],
+      "fillIn": true,
+      "explanation": "He began them in 1951 after visiting the lantern makers of Gifu, Japan.",
+      "tags": [
+        "photography-and-design",
+        "sculpture"
+      ]
+    },
+    {
+      "id": "art-x-046",
+      "difficulty": "expert",
+      "prompt": "Which German-Austrian furniture maker introduced the bentwood café chair known as No. 14 in 1859?",
+      "answer": "Michael Thonet",
+      "aliases": [
+        "Thonet"
+      ],
+      "distractors": [
+        "Marcel Breuer",
+        "Josef Hoffmann",
+        "Koloman Moser"
+      ],
+      "fillIn": true,
+      "explanation": "A disassembled batch of 36 chairs could be packed into one cubic metre for shipping.",
+      "tags": [
+        "photography-and-design"
+      ]
+    },
+    {
+      "id": "art-x-047",
+      "difficulty": "expert",
+      "prompt": "In which Italian city was Monteverdi's opera L'Orfeo first performed in 1607?",
+      "answer": "Mantua",
+      "aliases": [
+        "Mantova"
+      ],
+      "distractors": [
+        "Venice",
+        "Florence",
+        "Cremona"
+      ],
+      "fillIn": true,
+      "explanation": "Monteverdi was working there for the ruling Gonzaga family.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-x-048",
+      "difficulty": "expert",
+      "prompt": "Which Czech composer wrote the opera The Cunning Little Vixen?",
+      "answer": "Leoš Janáček",
+      "aliases": [
+        "Janáček"
+      ],
+      "distractors": [
+        "Antonín Dvořák",
+        "Bedřich Smetana",
+        "Bohuslav Martinů"
+      ],
+      "fillIn": true,
+      "explanation": "It was based on a story with drawings serialised in a Brno newspaper.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-x-049",
+      "difficulty": "expert",
+      "prompt": "Who choreographed the ballet Les Noces, first danced by the Ballets Russes in 1923?",
+      "answer": "Bronislava Nijinska",
+      "aliases": [
+        "Nijinska"
+      ],
+      "distractors": [
+        "Vaslav Nijinsky",
+        "Michel Fokine",
+        "Léonide Massine"
+      ],
+      "fillIn": false,
+      "explanation": "The ballet depicts a Russian peasant wedding, and Natalia Goncharova designed the staging.",
+      "tags": [
+        "music-and-dance"
+      ]
+    },
+    {
+      "id": "art-x-050",
+      "difficulty": "expert",
+      "prompt": "Which Japanese dance form grew out of the work of Tatsumi Hijikata and Kazuo Ohno?",
+      "answer": "Butoh",
+      "aliases": [
+        "Butō",
+        "Ankoku butoh"
+      ],
+      "distractors": [
+        "Kabuki",
+        "Bugaku",
+        "Bon Odori"
+      ],
+      "fillIn": false,
+      "explanation": "Hijikata's Kinjiki, staged in 1959, is regarded as the first work of its kind.",
+      "tags": [
+        "music-and-dance"
+      ]
+    }
+  ]
+}

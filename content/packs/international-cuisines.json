@@ -1,0 +1,4019 @@
+{
+  "id": "international-cuisines",
+  "name": "International Cuisines",
+  "category": "knowledge",
+  "description": "Dishes, breads, spices, sweets, drinks and table customs from every corner of the world.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "food-e-001",
+      "difficulty": "easy",
+      "prompt": "Which Swiss dish has diners dip cubes of bread into a shared pot of melted cheese?",
+      "answer": "Fondue",
+      "aliases": [
+        "Cheese fondue",
+        "Swiss fondue"
+      ],
+      "distractors": [
+        "Raclette",
+        "Rösti",
+        "Birchermüesli"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the French verb fondre, meaning \"to melt\".",
+      "tags": [
+        "cheese-dairy",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-002",
+      "difficulty": "easy",
+      "prompt": "Which chilled soup from Andalusia in Spain is made with raw blended tomatoes, cucumber and peppers?",
+      "answer": "Gazpacho",
+      "aliases": [],
+      "distractors": [
+        "Fabada",
+        "Caldo gallego",
+        "Cocido"
+      ],
+      "fillIn": true,
+      "explanation": "Bread, olive oil, garlic and vinegar are also classic ingredients.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-003",
+      "difficulty": "easy",
+      "prompt": "Which fresh herb gives classic pesto from Genoa its green color?",
+      "answer": "Basil",
+      "aliases": [
+        "Genoese basil",
+        "Sweet basil"
+      ],
+      "distractors": [
+        "Parsley",
+        "Oregano",
+        "Tarragon"
+      ],
+      "fillIn": true,
+      "explanation": "It is pounded with pine nuts, garlic, salt, hard cheese and olive oil.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-004",
+      "difficulty": "easy",
+      "prompt": "Which Italian dessert layers coffee-soaked ladyfingers with mascarpone cream and cocoa?",
+      "answer": "Tiramisu",
+      "aliases": [],
+      "distractors": [
+        "Panna cotta",
+        "Cannoli",
+        "Zabaglione"
+      ],
+      "fillIn": true,
+      "explanation": "The Italian name means \"pick me up\" or \"cheer me up\".",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-e-005",
+      "difficulty": "easy",
+      "prompt": "Which dish of finely cut fermented cabbage is a classic partner for German sausages?",
+      "answer": "Sauerkraut",
+      "aliases": [
+        "Kraut"
+      ],
+      "distractors": [
+        "Spätzle",
+        "Kartoffelsalat",
+        "Sauerbraten"
+      ],
+      "fillIn": true,
+      "explanation": "The German name literally means \"sour cabbage\".",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-006",
+      "difficulty": "easy",
+      "prompt": "Which root vegetable gives red Ukrainian borscht its color?",
+      "answer": "Beetroot",
+      "aliases": [
+        "Beet",
+        "Beets",
+        "Red beet"
+      ],
+      "distractors": [
+        "Radish",
+        "Carrot",
+        "Turnip"
+      ],
+      "fillIn": true,
+      "explanation": "In 2022 UNESCO listed the culture of Ukrainian borscht cooking as heritage in need of urgent safeguarding.",
+      "tags": [
+        "ingredients",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-007",
+      "difficulty": "easy",
+      "prompt": "Which spice, the dried stigmas of a crocus flower, gives Spain's Valencian paella its golden color?",
+      "answer": "Saffron",
+      "aliases": [],
+      "distractors": [
+        "Annatto",
+        "Sweet paprika",
+        "Safflower"
+      ],
+      "fillIn": true,
+      "explanation": "The stigmas are picked by hand, and each flower has only three.",
+      "tags": [
+        "ingredients",
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-e-008",
+      "difficulty": "easy",
+      "prompt": "Which Greek dish bakes layers of eggplant and ground meat under a béchamel topping?",
+      "answer": "Moussaka",
+      "aliases": [
+        "Mousaka"
+      ],
+      "distractors": [
+        "Pastitsio",
+        "Spanakopita",
+        "Dolmades"
+      ],
+      "fillIn": true,
+      "explanation": "Its layers also include tomato, and often potato.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-009",
+      "difficulty": "easy",
+      "prompt": "Which nut is ground with sugar to make marzipan?",
+      "answer": "Almond",
+      "aliases": [
+        "Almonds"
+      ],
+      "distractors": [
+        "Hazelnut",
+        "Pistachio",
+        "Walnut"
+      ],
+      "fillIn": true,
+      "explanation": "The German city of Lübeck is famous for making marzipan.",
+      "tags": [
+        "sweets",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-010",
+      "difficulty": "easy",
+      "prompt": "Which long, thin French loaf has a name that also means \"wand\" or \"stick\"?",
+      "answer": "Baguette",
+      "aliases": [
+        "French stick",
+        "French baguette"
+      ],
+      "distractors": [
+        "Brioche",
+        "Fougasse",
+        "Boule"
+      ],
+      "fillIn": true,
+      "explanation": "The craft and culture of this bread joined UNESCO's intangible heritage list in 2022.",
+      "tags": [
+        "breads",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-e-011",
+      "difficulty": "easy",
+      "prompt": "Which northern Italian dish is made by gradually stirring hot broth into short-grain rice until creamy?",
+      "answer": "Risotto",
+      "aliases": [],
+      "distractors": [
+        "Polenta",
+        "Gnocchi",
+        "Arancini"
+      ],
+      "fillIn": true,
+      "explanation": "Arborio and carnaroli are two of the rice varieties used for it.",
+      "tags": [
+        "noodles-rice",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-e-012",
+      "difficulty": "easy",
+      "prompt": "What are the small dishes served with drinks in Spanish bars called?",
+      "answer": "Tapas",
+      "aliases": [
+        "Tapa"
+      ],
+      "distractors": [
+        "Mezze",
+        "Antipasti",
+        "Canapés"
+      ],
+      "fillIn": true,
+      "explanation": "The word is linked to the Spanish verb tapar, \"to cover\".",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "food-e-013",
+      "difficulty": "easy",
+      "prompt": "Which pungent green paste is commonly served with sushi?",
+      "answer": "Wasabi",
+      "aliases": [],
+      "distractors": [
+        "Yuzu kosho",
+        "Karashi",
+        "Umeboshi"
+      ],
+      "fillIn": true,
+      "explanation": "True wasabi is grated from the stem of a plant in the cabbage family.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-014",
+      "difficulty": "easy",
+      "prompt": "Which Korean staple of salted, spiced and fermented vegetables is most often made with napa cabbage?",
+      "answer": "Kimchi",
+      "aliases": [
+        "Gimchi",
+        "Kimchee"
+      ],
+      "distractors": [
+        "Bulgogi",
+        "Japchae",
+        "Tteokbokki"
+      ],
+      "fillIn": true,
+      "explanation": "Kimjang, its communal making, is on UNESCO's intangible heritage list.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-015",
+      "difficulty": "easy",
+      "prompt": "What are the small Cantonese dishes, such as steamed dumplings and buns, served with tea called?",
+      "answer": "Dim sum",
+      "aliases": [
+        "Dimsum"
+      ],
+      "distractors": [
+        "Hot pot",
+        "Banchan",
+        "Tapas"
+      ],
+      "fillIn": true,
+      "explanation": "The tea-drinking meal itself is known as yum cha, \"drink tea\".",
+      "tags": [
+        "customs",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-016",
+      "difficulty": "easy",
+      "prompt": "Tofu is made from the milk of which bean?",
+      "answer": "Soybean",
+      "aliases": [
+        "Soybeans",
+        "Soy",
+        "Soya bean",
+        "Soya",
+        "Soy bean",
+        "Soya beans"
+      ],
+      "distractors": [
+        "Mung bean",
+        "Adzuki bean",
+        "Fava bean"
+      ],
+      "fillIn": true,
+      "explanation": "The milk is curdled with a coagulant and the curds are pressed into blocks.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-017",
+      "difficulty": "easy",
+      "prompt": "Which fermented paste is stirred into hot stock to make Japan's everyday soup?",
+      "answer": "Miso",
+      "aliases": [
+        "Miso paste"
+      ],
+      "distractors": [
+        "Tahini",
+        "Hoisin",
+        "Wasabi"
+      ],
+      "fillIn": true,
+      "explanation": "The paste is fermented with salt and a mold culture called koji.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-018",
+      "difficulty": "easy",
+      "prompt": "Which Japanese dish serves springy wheat noodles in hot broth, often topped with sliced pork and nori?",
+      "answer": "Ramen",
+      "aliases": [],
+      "distractors": [
+        "Yakisoba",
+        "Soba",
+        "Zaru udon"
+      ],
+      "fillIn": false,
+      "explanation": "The noodles are of Chinese origin, and their spring comes from an alkaline solution called kansui.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-e-019",
+      "difficulty": "easy",
+      "prompt": "Which Japanese dish is seafood or vegetables deep-fried in a light, crisp batter?",
+      "answer": "Tempura",
+      "aliases": [],
+      "distractors": [
+        "Tonkatsu",
+        "Sashimi",
+        "Teriyaki"
+      ],
+      "fillIn": true,
+      "explanation": "The cooking method is usually traced to Portuguese contact in the 16th century.",
+      "tags": [
+        "dishes",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-e-020",
+      "difficulty": "easy",
+      "prompt": "Which bird is roasted until crisp-skinned and served with thin pancakes in Beijing's signature dish?",
+      "answer": "Duck",
+      "aliases": [
+        "Peking duck"
+      ],
+      "distractors": [
+        "Goose",
+        "Chicken",
+        "Quail"
+      ],
+      "fillIn": true,
+      "explanation": "Diners roll the meat with scallion and a sweet bean sauce.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-021",
+      "difficulty": "easy",
+      "prompt": "Which Korean rice bowl, topped with vegetables, meat and chili paste, has a name meaning \"mixed rice\"?",
+      "answer": "Bibimbap",
+      "aliases": [
+        "Bibimbab"
+      ],
+      "distractors": [
+        "Bulgogi",
+        "Japchae",
+        "Samgyetang"
+      ],
+      "fillIn": true,
+      "explanation": "It is stirred together thoroughly just before eating.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-e-022",
+      "difficulty": "easy",
+      "prompt": "Which Thai dish stir-fries rice noodles with egg, a sweet-sour sauce and crushed nuts?",
+      "answer": "Pad thai",
+      "aliases": [
+        "Phat thai",
+        "Phad thai"
+      ],
+      "distractors": [
+        "Pad kra pao",
+        "Khao soi",
+        "Tom yum"
+      ],
+      "fillIn": true,
+      "explanation": "It was popularized around World War II under prime minister Plaek Phibunsongkhram.",
+      "tags": [
+        "noodles-rice",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-e-023",
+      "difficulty": "easy",
+      "prompt": "Which Vietnamese soup combines flat rice noodles, herbs and a fragrant beef or chicken broth?",
+      "answer": "Pho",
+      "aliases": [
+        "Pho bo",
+        "Pho ga"
+      ],
+      "distractors": [
+        "Bun cha",
+        "Banh xeo",
+        "Cha gio"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from northern Vietnam and was first popularized in the early 20th century.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-e-024",
+      "difficulty": "easy",
+      "prompt": "Which clay oven is used to bake naan in Indian cooking?",
+      "answer": "Tandoor",
+      "aliases": [
+        "Tandoori oven",
+        "Tandoori",
+        "Tandur"
+      ],
+      "distractors": [
+        "Kadai",
+        "Comal",
+        "Hibachi"
+      ],
+      "fillIn": true,
+      "explanation": "The dough is slapped onto the hot inner wall to bake.",
+      "tags": [
+        "techniques",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-e-025",
+      "difficulty": "easy",
+      "prompt": "Which fresh, non-melting Indian cheese is cubed for dishes such as palak and matar?",
+      "answer": "Paneer",
+      "aliases": [
+        "Panir"
+      ],
+      "distractors": [
+        "Mozzarella",
+        "Feta",
+        "Gruyère"
+      ],
+      "fillIn": true,
+      "explanation": "It is set with an acid such as lemon juice rather than rennet.",
+      "tags": [
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-e-026",
+      "difficulty": "easy",
+      "prompt": "Which Indian fried snack is a pastry, usually triangular, often filled with spiced potatoes and peas?",
+      "answer": "Samosa",
+      "aliases": [
+        "Samoosa"
+      ],
+      "distractors": [
+        "Pakora",
+        "Vada",
+        "Idli"
+      ],
+      "fillIn": true,
+      "explanation": "Related stuffed pastries were described in medieval Persian and Arab sources as sanbusak.",
+      "tags": [
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-e-027",
+      "difficulty": "easy",
+      "prompt": "Which yellow spice, a relative of ginger, colors many South Asian curries?",
+      "answer": "Turmeric",
+      "aliases": [
+        "Haldi"
+      ],
+      "distractors": [
+        "Mustard seed",
+        "Cumin",
+        "Cardamom"
+      ],
+      "fillIn": true,
+      "explanation": "The underground stems are boiled, dried and ground into powder.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-028",
+      "difficulty": "easy",
+      "prompt": "Which Southeast Asian dish is grilled meat on skewers, typically served with a peanut sauce?",
+      "answer": "Satay",
+      "aliases": [
+        "Sate"
+      ],
+      "distractors": [
+        "Rendang",
+        "Lumpia",
+        "Laksa"
+      ],
+      "fillIn": true,
+      "explanation": "It is popular in Indonesia, Malaysia, Singapore and beyond.",
+      "tags": [
+        "street-food",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-029",
+      "difficulty": "easy",
+      "prompt": "Which cooling Indian side dish mixes yogurt with ingredients such as cucumber and mint?",
+      "answer": "Raita",
+      "aliases": [
+        "Raitha"
+      ],
+      "distractors": [
+        "Sambar",
+        "Dal",
+        "Pickle"
+      ],
+      "fillIn": true,
+      "explanation": "It is often served to balance spicy dishes.",
+      "tags": [
+        "dishes",
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-e-030",
+      "difficulty": "easy",
+      "prompt": "Which pulse is mashed to make the Middle Eastern dip hummus?",
+      "answer": "Chickpeas",
+      "aliases": [
+        "Chickpea",
+        "Garbanzo beans",
+        "Garbanzos"
+      ],
+      "distractors": [
+        "Lentils",
+        "Kidney beans",
+        "Split peas"
+      ],
+      "fillIn": true,
+      "explanation": "The word hummus is simply the Arabic name for the pulse.",
+      "tags": [
+        "ingredients",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-031",
+      "difficulty": "easy",
+      "prompt": "Which seeds are ground to make tahini?",
+      "answer": "Sesame",
+      "aliases": [
+        "Sesame seeds"
+      ],
+      "distractors": [
+        "Sunflower",
+        "Poppy",
+        "Pumpkin"
+      ],
+      "fillIn": true,
+      "explanation": "Tahini also goes into baba ghanoush and some kinds of halva.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-032",
+      "difficulty": "easy",
+      "prompt": "Which clay pot with a cone-shaped lid gives its name to slow-cooked Moroccan stews?",
+      "answer": "Tagine",
+      "aliases": [
+        "Tajine",
+        "Tajin"
+      ],
+      "distractors": [
+        "Cazuela",
+        "Donabe",
+        "Tandoor"
+      ],
+      "fillIn": true,
+      "explanation": "The tall lid returns condensed moisture to the food below.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-033",
+      "difficulty": "easy",
+      "prompt": "Which dessert is made of many layers of filo pastry, chopped nuts and syrup or honey?",
+      "answer": "Baklava",
+      "aliases": [
+        "Baklawa"
+      ],
+      "distractors": [
+        "Basbousa",
+        "Lokum",
+        "Churros"
+      ],
+      "fillIn": true,
+      "explanation": "It is made across Turkey, the Middle East, the Balkans and the Caucasus.",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-e-034",
+      "difficulty": "easy",
+      "prompt": "Which round flatbread puffs up in the oven to form a pocket that can be filled?",
+      "answer": "Pita",
+      "aliases": [
+        "Pitta",
+        "Pita bread",
+        "Pitta bread"
+      ],
+      "distractors": [
+        "Lavash",
+        "Matzo",
+        "Tortilla"
+      ],
+      "fillIn": false,
+      "explanation": "Steam inside the dough makes it balloon in a very hot oven.",
+      "tags": [
+        "breads"
+      ]
+    },
+    {
+      "id": "food-e-035",
+      "difficulty": "easy",
+      "prompt": "Which North African staple consists of tiny steamed granules of rolled semolina?",
+      "answer": "Couscous",
+      "aliases": [
+        "Cous cous"
+      ],
+      "distractors": [
+        "Bulgur",
+        "Freekeh",
+        "Orzo"
+      ],
+      "fillIn": true,
+      "explanation": "Algeria, Mauritania, Morocco and Tunisia jointly won it a UNESCO listing in 2020.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-e-036",
+      "difficulty": "easy",
+      "prompt": "Which spongy, slightly sour flatbread serves as both plate and utensil in Ethiopia?",
+      "answer": "Injera",
+      "aliases": [
+        "Enjera"
+      ],
+      "distractors": [
+        "Chapati",
+        "Lavash",
+        "Naan"
+      ],
+      "fillIn": true,
+      "explanation": "Stews are set on top, and diners tear off pieces to scoop them up.",
+      "tags": [
+        "breads",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-e-037",
+      "difficulty": "easy",
+      "prompt": "Which dried, cured meat snack is a specialty of South Africa?",
+      "answer": "Biltong",
+      "aliases": [],
+      "distractors": [
+        "Boerewors",
+        "Bobotie",
+        "Sosatie"
+      ],
+      "fillIn": true,
+      "explanation": "Vinegar, salt and coriander are typical seasonings.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-038",
+      "difficulty": "easy",
+      "prompt": "Which West African party favorite cooks rice in a tomato and pepper sauce?",
+      "answer": "Jollof rice",
+      "aliases": [
+        "Jollof",
+        "Jolof rice"
+      ],
+      "distractors": [
+        "Waakye",
+        "Ofada rice",
+        "Tuwo shinkafa"
+      ],
+      "fillIn": true,
+      "explanation": "The name is linked to the historic Jolof, or Wolof, Empire of Senegal.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-e-039",
+      "difficulty": "easy",
+      "prompt": "Which starchy relative of the dessert banana is fried as a side dish across West Africa and the Caribbean?",
+      "answer": "Plantain",
+      "aliases": [
+        "Plantains",
+        "Cooking banana"
+      ],
+      "distractors": [
+        "Cassava",
+        "Breadfruit",
+        "Okra"
+      ],
+      "fillIn": true,
+      "explanation": "Plantains can be cooked at every stage, from green and starchy to ripe and sweet.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-e-040",
+      "difficulty": "easy",
+      "prompt": "Which reddish South African herbal tea is made from the needle-like leaves of a Cederberg shrub?",
+      "answer": "Rooibos",
+      "aliases": [
+        "Red bush",
+        "Redbush",
+        "Rooibos tea",
+        "Red bush tea"
+      ],
+      "distractors": [
+        "Hibiscus",
+        "Chamomile",
+        "Yerba mate"
+      ],
+      "fillIn": true,
+      "explanation": "It is naturally free of caffeine, and its Afrikaans name means \"red bush\".",
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "food-e-041",
+      "difficulty": "easy",
+      "prompt": "In Mozambican cooking, what kind of ingredient is peri-peri (also spelled piri-piri)?",
+      "answer": "Chili pepper",
+      "aliases": [
+        "Chili",
+        "Chilli",
+        "Chilli pepper",
+        "Chile",
+        "Hot pepper",
+        "Chile pepper"
+      ],
+      "distractors": [
+        "Citrus fruit",
+        "Smoked fish",
+        "Fermented bean"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from Bantu languages; in Swahili, pilipili means \"pepper\".",
+      "tags": [
+        "ingredients",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-e-042",
+      "difficulty": "easy",
+      "prompt": "Which Mexican dip is made from mashed avocado?",
+      "answer": "Guacamole",
+      "aliases": [
+        "Guac"
+      ],
+      "distractors": [
+        "Pico de gallo",
+        "Salsa roja",
+        "Refried beans"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from Nahuatl words for \"avocado\" and \"sauce\".",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-043",
+      "difficulty": "easy",
+      "prompt": "Which grain is used to make masa, the dough of traditional Mexican tortillas and tamales?",
+      "answer": "Corn",
+      "aliases": [
+        "Maize"
+      ],
+      "distractors": [
+        "Wheat",
+        "Barley",
+        "Oats"
+      ],
+      "fillIn": true,
+      "explanation": "The kernels are cooked and soaked in an alkaline solution before grinding.",
+      "tags": [
+        "ingredients",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-e-044",
+      "difficulty": "easy",
+      "prompt": "What kind of juice traditionally cures the raw fish in Peruvian ceviche?",
+      "answer": "Lime juice",
+      "aliases": [
+        "Lime",
+        "Limes",
+        "Key lime juice",
+        "Citrus juice"
+      ],
+      "distractors": [
+        "Pineapple juice",
+        "Tomato juice",
+        "Mango juice"
+      ],
+      "fillIn": true,
+      "explanation": "The acid makes the fish turn firm and opaque without any heat.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-e-045",
+      "difficulty": "easy",
+      "prompt": "Which stuffed Latin American turnover has a Spanish name meaning \"wrapped in bread\"?",
+      "answer": "Empanada",
+      "aliases": [
+        "Empanadas"
+      ],
+      "distractors": [
+        "Quesadilla",
+        "Tamale",
+        "Enchilada"
+      ],
+      "fillIn": true,
+      "explanation": "Argentine versions can be baked or fried, with fillings that vary by province.",
+      "tags": [
+        "street-food",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-e-046",
+      "difficulty": "easy",
+      "prompt": "Which Jamaican style of cooking rubs meat with allspice and hot peppers and smokes it over pimento wood?",
+      "answer": "Jerk",
+      "aliases": [
+        "Jerk chicken",
+        "Jerk pork",
+        "Jerk seasoning"
+      ],
+      "distractors": [
+        "Escovitch",
+        "Barbacoa",
+        "Asado"
+      ],
+      "fillIn": true,
+      "explanation": "Its roots are linked to the Maroons, communities of people who escaped slavery.",
+      "tags": [
+        "techniques",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-e-047",
+      "difficulty": "easy",
+      "prompt": "Which Canadian dish tops French fries with cheese curds and brown gravy?",
+      "answer": "Poutine",
+      "aliases": [],
+      "distractors": [
+        "Tourtière",
+        "Butter tart",
+        "Jiggs dinner"
+      ],
+      "fillIn": true,
+      "explanation": "It emerged in rural Quebec snack bars in the 1950s.",
+      "tags": [
+        "dishes",
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-e-048",
+      "difficulty": "easy",
+      "prompt": "Which sweet pancake topping is made by boiling down sap from tapped trees, mostly in Quebec?",
+      "answer": "Maple syrup",
+      "aliases": [
+        "Maple"
+      ],
+      "distractors": [
+        "Molasses",
+        "Agave syrup",
+        "Golden syrup"
+      ],
+      "fillIn": true,
+      "explanation": "It takes roughly 40 liters of sap to make one liter of syrup.",
+      "tags": [
+        "ingredients",
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-e-049",
+      "difficulty": "easy",
+      "prompt": "Which meringue dessert, topped with cream and fruit, is named after a Russian ballerina?",
+      "answer": "Pavlova",
+      "aliases": [
+        "Pav"
+      ],
+      "distractors": [
+        "Lamington",
+        "Eton mess",
+        "Baked Alaska"
+      ],
+      "fillIn": true,
+      "explanation": "It honors Anna Pavlova, who toured Australia and New Zealand in the 1920s.",
+      "tags": [
+        "sweets",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-e-050",
+      "difficulty": "easy",
+      "prompt": "Which dark, salty yeast spread was created in Melbourne in the 1920s and is eaten on toast?",
+      "answer": "Vegemite",
+      "aliases": [],
+      "distractors": [
+        "Marmite",
+        "Bovril",
+        "Nutella"
+      ],
+      "fillIn": true,
+      "explanation": "Its inventor, Cyril Callister, made it from leftover brewers' yeast.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-001",
+      "difficulty": "medium",
+      "prompt": "Which blue cheese is ripened in the natural caves of Combalou in southern France?",
+      "answer": "Roquefort",
+      "aliases": [],
+      "distractors": [
+        "Camembert",
+        "Gorgonzola",
+        "Stilton"
+      ],
+      "fillIn": true,
+      "explanation": "It is made from the milk of Lacaune sheep.",
+      "tags": [
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-m-002",
+      "difficulty": "medium",
+      "prompt": "Protected Greek feta must be made mainly from the milk of which animal?",
+      "answer": "Sheep",
+      "aliases": [
+        "Sheep's milk",
+        "Ewe",
+        "Ewes",
+        "Ewe's milk"
+      ],
+      "distractors": [
+        "Cow",
+        "Goat",
+        "Buffalo"
+      ],
+      "fillIn": true,
+      "explanation": "Up to 30 percent goat's milk may be mixed in under the PDO rules.",
+      "tags": [
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-m-003",
+      "difficulty": "medium",
+      "prompt": "What are Portugal's caramelized egg custard tarts, linked to Lisbon's Belém district, called?",
+      "answer": "Pastéis de nata",
+      "aliases": [
+        "Pastel de nata",
+        "Pastéis de Belém"
+      ],
+      "distractors": [
+        "Queijadas",
+        "Malasadas",
+        "Ovos moles"
+      ],
+      "fillIn": false,
+      "explanation": "The recipe is credited to monks at the Jerónimos Monastery.",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-m-004",
+      "difficulty": "medium",
+      "prompt": "Which Nordic dish is raw salmon cured with salt, sugar and dill?",
+      "answer": "Gravlax",
+      "aliases": [
+        "Gravad lax",
+        "Gravlaks",
+        "Gravad laks"
+      ],
+      "distractors": [
+        "Lutefisk",
+        "Surströmming",
+        "Rakfisk"
+      ],
+      "fillIn": true,
+      "explanation": "The name refers to burying: medieval fishermen fermented the fish in sand.",
+      "tags": [
+        "dishes",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Polish half-moon dumplings are often filled with potato and curd cheese, or with fruit?",
+      "answer": "Pierogi",
+      "aliases": [
+        "Pierogies",
+        "Perogies",
+        "Pirogi",
+        "Perogy"
+      ],
+      "distractors": [
+        "Bigos",
+        "Kopytka",
+        "Gołąbki"
+      ],
+      "fillIn": true,
+      "explanation": "They are boiled, then often pan-fried in butter with onion.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-006",
+      "difficulty": "medium",
+      "prompt": "What does the Italian pasta-cooking term \"al dente\" literally mean?",
+      "answer": "To the tooth",
+      "aliases": [
+        "To the teeth",
+        "To the bite"
+      ],
+      "distractors": [
+        "In the pot",
+        "Of the day",
+        "With the sauce"
+      ],
+      "fillIn": false,
+      "explanation": "It describes pasta that is cooked but firm when bitten.",
+      "tags": [
+        "words-history",
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-m-007",
+      "difficulty": "medium",
+      "prompt": "What do free-ranging pigs eat before slaughter to earn the label jamón ibérico de bellota?",
+      "answer": "Acorns",
+      "aliases": [
+        "Acorn"
+      ],
+      "distractors": [
+        "Chestnuts",
+        "Olives",
+        "Truffles"
+      ],
+      "fillIn": true,
+      "explanation": "The pigs graze in oak pastures known in Spain as dehesa.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-008",
+      "difficulty": "medium",
+      "prompt": "Which Roman pasta dish coats spaghetti in eggs, hard cheese, cured pork and black pepper?",
+      "answer": "Carbonara",
+      "aliases": [
+        "Spaghetti alla carbonara",
+        "Spaghetti carbonara",
+        "Pasta carbonara"
+      ],
+      "distractors": [
+        "Cacio e pepe",
+        "Amatriciana",
+        "Puttanesca"
+      ],
+      "fillIn": true,
+      "explanation": "The dish took its modern form and name in the middle of the 20th century.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-m-009",
+      "difficulty": "medium",
+      "prompt": "Which Viennese chocolate cake has a layer of apricot jam under its glossy icing?",
+      "answer": "Sachertorte",
+      "aliases": [
+        "Sacher torte",
+        "Sacher cake"
+      ],
+      "distractors": [
+        "Linzer torte",
+        "Dobos torte",
+        "Black Forest cake"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the pastry cook Franz Sacher.",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the main ingredient of the Welsh specialty laverbread?",
+      "answer": "Seaweed",
+      "aliases": [
+        "Laver",
+        "Edible seaweed",
+        "Porphyra"
+      ],
+      "distractors": [
+        "Oats",
+        "Leeks",
+        "Barley"
+      ],
+      "fillIn": true,
+      "explanation": "It is boiled to a soft puree, then often rolled in oatmeal and fried.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-011",
+      "difficulty": "medium",
+      "prompt": "Which saffron-scented fish stew is the signature dish of Marseille?",
+      "answer": "Bouillabaisse",
+      "aliases": [],
+      "distractors": [
+        "Ratatouille",
+        "Cassoulet",
+        "Blanquette"
+      ],
+      "fillIn": false,
+      "explanation": "The broth is served with rouille, a garlicky sauce, on slices of bread.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-012",
+      "difficulty": "medium",
+      "prompt": "What are Denmark's open-faced sandwiches on buttered rye bread called?",
+      "answer": "Smørrebrød",
+      "aliases": [
+        "Smorrebrod",
+        "Smoerrebroed"
+      ],
+      "distractors": [
+        "Frikadeller",
+        "Æbleskiver",
+        "Stegt flæsk"
+      ],
+      "fillIn": false,
+      "explanation": "The name combines the Danish words for butter and bread.",
+      "tags": [
+        "breads"
+      ]
+    },
+    {
+      "id": "food-m-013",
+      "difficulty": "medium",
+      "prompt": "Which powdered green tea is whisked with hot water in the Japanese tea ceremony?",
+      "answer": "Matcha",
+      "aliases": [
+        "Maccha"
+      ],
+      "distractors": [
+        "Hojicha",
+        "Genmaicha",
+        "Gyokuro"
+      ],
+      "fillIn": true,
+      "explanation": "The tea plants are shaded for several weeks before harvest.",
+      "tags": [
+        "drinks",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-014",
+      "difficulty": "medium",
+      "prompt": "Which thin Japanese noodles are made from buckwheat flour?",
+      "answer": "Soba",
+      "aliases": [],
+      "distractors": [
+        "Udon",
+        "Somen",
+        "Shirataki"
+      ],
+      "fillIn": false,
+      "explanation": "Eating them on New Year's Eve is a Japanese custom called toshikoshi.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-m-015",
+      "difficulty": "medium",
+      "prompt": "Which spice gives the numbing half of the \"numbing and spicy\" mala flavor of southwest China?",
+      "answer": "Sichuan pepper",
+      "aliases": [
+        "Sichuan peppercorn",
+        "Szechuan pepper",
+        "Szechuan peppercorn",
+        "Sichuan peppercorns",
+        "Huajiao"
+      ],
+      "distractors": [
+        "Star anise",
+        "White pepper",
+        "Galangal"
+      ],
+      "fillIn": true,
+      "explanation": "It is the husk of a citrus-family fruit, unrelated to black pepper.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-016",
+      "difficulty": "medium",
+      "prompt": "Which thick, red Korean chili paste contains fermented soybean powder and glutinous rice?",
+      "answer": "Gochujang",
+      "aliases": [
+        "Kochujang",
+        "Gochu jang"
+      ],
+      "distractors": [
+        "Doenjang",
+        "Ganjang",
+        "Saeujeot"
+      ],
+      "fillIn": false,
+      "explanation": "It was traditionally aged in earthenware jars outdoors.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-017",
+      "difficulty": "medium",
+      "prompt": "In Japan, which action with chopsticks is avoided because it recalls a funeral offering?",
+      "answer": "Standing them upright in rice",
+      "aliases": [],
+      "distractors": [
+        "Resting them on a holder",
+        "Lifting a bowl while eating",
+        "Using them to eat sushi"
+      ],
+      "fillIn": false,
+      "explanation": "A bowl of rice with upright chopsticks is offered to the dead.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the Japanese stock made by steeping kombu and bonito flakes?",
+      "answer": "Dashi",
+      "aliases": [],
+      "distractors": [
+        "Ponzu",
+        "Mirin",
+        "Tonkotsu"
+      ],
+      "fillIn": true,
+      "explanation": "It is the base of many Japanese soups, sauces and simmered dishes.",
+      "tags": [
+        "ingredients",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Korean dish of thin, marinated grilled beef has a name that translates as \"fire meat\"?",
+      "answer": "Bulgogi",
+      "aliases": [
+        "Pulgogi"
+      ],
+      "distractors": [
+        "Galbi",
+        "Bossam",
+        "Jokbal"
+      ],
+      "fillIn": true,
+      "explanation": "Soy sauce, sugar, sesame oil and garlic are typical in the marinade.",
+      "tags": [
+        "dishes",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-m-020",
+      "difficulty": "medium",
+      "prompt": "Which dense, round pastry is shared at the Chinese Mid-Autumn Festival?",
+      "answer": "Mooncake",
+      "aliases": [
+        "Mooncakes",
+        "Yuebing"
+      ],
+      "distractors": [
+        "Tangyuan",
+        "Zongzi",
+        "Nian gao"
+      ],
+      "fillIn": true,
+      "explanation": "Lotus seed paste is a classic filling, sometimes around a salted egg yolk.",
+      "tags": [
+        "sweets",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-021",
+      "difficulty": "medium",
+      "prompt": "Which Malaysian dish serves rice cooked in coconut milk with sambal, fried anchovies and cucumber?",
+      "answer": "Nasi lemak",
+      "aliases": [],
+      "distractors": [
+        "Nasi goreng",
+        "Char kway teow",
+        "Roti canai"
+      ],
+      "fillIn": true,
+      "explanation": "It is traditionally sold wrapped in a banana leaf.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Vietnamese sandwich fills a crisp, French-influenced loaf with meats, pickled carrot and cilantro?",
+      "answer": "Banh mi",
+      "aliases": [],
+      "distractors": [
+        "Banh xeo",
+        "Goi cuon",
+        "Com tam"
+      ],
+      "fillIn": true,
+      "explanation": "In Vietnamese the name is also simply the word for bread.",
+      "tags": [
+        "breads",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-m-023",
+      "difficulty": "medium",
+      "prompt": "Which thin, crisp South Indian pancake is made from a fermented batter of rice and black gram?",
+      "answer": "Dosa",
+      "aliases": [
+        "Dosai",
+        "Thosai",
+        "Dose"
+      ],
+      "distractors": [
+        "Idli",
+        "Puri",
+        "Paratha"
+      ],
+      "fillIn": true,
+      "explanation": "Wrapped around spiced potato, it becomes the masala version.",
+      "tags": [
+        "breads",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Filipino dish braises meat in vinegar, soy sauce, garlic, bay leaves and peppercorns?",
+      "answer": "Adobo",
+      "aliases": [
+        "Philippine adobo",
+        "Chicken adobo",
+        "Pork adobo"
+      ],
+      "distractors": [
+        "Sinigang",
+        "Kare-kare",
+        "Lechon"
+      ],
+      "fillIn": true,
+      "explanation": "Spanish colonists gave it their word for marinade, though the method predates them.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-025",
+      "difficulty": "medium",
+      "prompt": "Which pod-borne fruit's sticky brown pulp sours South Indian sambar and many Southeast Asian sauces?",
+      "answer": "Tamarind",
+      "aliases": [
+        "Imli"
+      ],
+      "distractors": [
+        "Mangosteen",
+        "Star fruit",
+        "Jackfruit"
+      ],
+      "fillIn": false,
+      "explanation": "The tree is native to tropical Africa but has long grown in India.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the clarified butter used in Indian cooking called?",
+      "answer": "Ghee",
+      "aliases": [
+        "Ghi"
+      ],
+      "distractors": [
+        "Khoa",
+        "Lassi",
+        "Dahi"
+      ],
+      "fillIn": true,
+      "explanation": "Butter is simmered until its water evaporates and the milk solids separate.",
+      "tags": [
+        "cheese-dairy",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-027",
+      "difficulty": "medium",
+      "prompt": "Which Thai salad is pounded in a mortar from shredded green papaya, lime, fish sauce and chilies?",
+      "answer": "Som tam",
+      "aliases": [
+        "Som tum",
+        "Somtam",
+        "Somtum"
+      ],
+      "distractors": [
+        "Larb",
+        "Nam tok",
+        "Yam nuea"
+      ],
+      "fillIn": true,
+      "explanation": "The name combines the Thai words for \"sour\" and \"pounded\".",
+      "tags": [
+        "dishes",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-m-028",
+      "difficulty": "medium",
+      "prompt": "Which South Asian rice dish may be cooked by the dum method, sealing rice and spiced meat in a pot?",
+      "answer": "Biryani",
+      "aliases": [
+        "Biriyani",
+        "Briyani",
+        "Biriani"
+      ],
+      "distractors": [
+        "Khichdi",
+        "Curd rice",
+        "Pongal"
+      ],
+      "fillIn": true,
+      "explanation": "Hyderabad and Lucknow are both known for their own versions.",
+      "tags": [
+        "noodles-rice",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-m-029",
+      "difficulty": "medium",
+      "prompt": "Which Levantine salad is mostly finely chopped parsley, with mint, tomato and bulgur?",
+      "answer": "Tabbouleh",
+      "aliases": [
+        "Tabouli",
+        "Tabouleh",
+        "Tabbouli",
+        "Taboule",
+        "Tabouley"
+      ],
+      "distractors": [
+        "Fattoush",
+        "Baba ghanoush",
+        "Kibbeh"
+      ],
+      "fillIn": true,
+      "explanation": "It is dressed simply with olive oil and lemon juice.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-030",
+      "difficulty": "medium",
+      "prompt": "What is poached in the spiced tomato sauce of shakshouka?",
+      "answer": "Eggs",
+      "aliases": [
+        "Egg"
+      ],
+      "distractors": [
+        "Meatballs",
+        "Dumplings",
+        "White fish"
+      ],
+      "fillIn": true,
+      "explanation": "The dish is found across North Africa and the Middle East.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-031",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian street dish mixes rice, macaroni and lentils with tomato sauce and fried onions?",
+      "answer": "Koshari",
+      "aliases": [
+        "Kushari",
+        "Koshary",
+        "Kushary",
+        "Koshery"
+      ],
+      "distractors": [
+        "Ful medames",
+        "Mahshi",
+        "Hawawshi"
+      ],
+      "fillIn": true,
+      "explanation": "A garlicky vinegar sauce and hot sauce are often added at the table.",
+      "tags": [
+        "street-food",
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-m-032",
+      "difficulty": "medium",
+      "prompt": "Which tangy, dark red spice, ground from dried berries, is sprinkled on fattoush salad?",
+      "answer": "Sumac",
+      "aliases": [
+        "Sumak",
+        "Sumach"
+      ],
+      "distractors": [
+        "Saffron",
+        "Nigella",
+        "Turmeric"
+      ],
+      "fillIn": true,
+      "explanation": "It adds a lemony sourness and is also common in za'atar mixes.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-033",
+      "difficulty": "medium",
+      "prompt": "Which fruit is preserved in salt and paired with chicken and olives in Moroccan cooking?",
+      "answer": "Lemon",
+      "aliases": [
+        "Lemons",
+        "Preserved lemon",
+        "Preserved lemons"
+      ],
+      "distractors": [
+        "Date",
+        "Fig",
+        "Quince"
+      ],
+      "fillIn": true,
+      "explanation": "The softened rind is the part most often used.",
+      "tags": [
+        "ingredients",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-m-034",
+      "difficulty": "medium",
+      "prompt": "Which spice most often flavors the pale coffee poured for guests in the Arabian Peninsula?",
+      "answer": "Cardamom",
+      "aliases": [],
+      "distractors": [
+        "Nutmeg",
+        "Allspice",
+        "Fennel seed"
+      ],
+      "fillIn": true,
+      "explanation": "The coffee is poured from a spouted pot called a dallah into small handleless cups.",
+      "tags": [
+        "drinks",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-035",
+      "difficulty": "medium",
+      "prompt": "Which smooth, stretchy West African dough, often made from cassava, is swallowed with soup?",
+      "answer": "Fufu",
+      "aliases": [
+        "Foofoo",
+        "Foufou"
+      ],
+      "distractors": [
+        "Akara",
+        "Kilishi",
+        "Chin chin"
+      ],
+      "fillIn": false,
+      "explanation": "Diners pinch off a ball with the right hand and dip it.",
+      "tags": [
+        "dishes",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the stiff maize-meal porridge eaten daily in Kenya and Tanzania called in Swahili?",
+      "answer": "Ugali",
+      "aliases": [],
+      "distractors": [
+        "Githeri",
+        "Mandazi",
+        "Pilau"
+      ],
+      "fillIn": true,
+      "explanation": "It is rolled into a ball by hand and dipped into stews or greens.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-037",
+      "difficulty": "medium",
+      "prompt": "Which South African dish bakes spiced ground meat under an egg custard topping?",
+      "answer": "Bobotie",
+      "aliases": [],
+      "distractors": [
+        "Potjiekos",
+        "Chakalaka",
+        "Denningvleis"
+      ],
+      "fillIn": true,
+      "explanation": "Bay leaves are often laid on top, and it is served with yellow rice.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-038",
+      "difficulty": "medium",
+      "prompt": "Which Durban street food is a hollowed-out loaf of bread filled with curry?",
+      "answer": "Bunny chow",
+      "aliases": [
+        "Bunny",
+        "Bunnychow"
+      ],
+      "distractors": [
+        "Gatsby",
+        "Vetkoek",
+        "Boerewors roll"
+      ],
+      "fillIn": true,
+      "explanation": "It was created in Durban's Indian community.",
+      "tags": [
+        "street-food",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-m-039",
+      "difficulty": "medium",
+      "prompt": "Which red Ethiopian spice blend of chili, fenugreek and other spices seasons doro wat?",
+      "answer": "Berbere",
+      "aliases": [],
+      "distractors": [
+        "Harissa",
+        "Dukkah",
+        "Ras el hanout"
+      ],
+      "fillIn": true,
+      "explanation": "Doro wat is a slow-cooked chicken stew, usually served with hard-boiled eggs.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-040",
+      "difficulty": "medium",
+      "prompt": "Which ground nut thickens the West African stew maafe?",
+      "answer": "Peanut",
+      "aliases": [
+        "Peanuts",
+        "Groundnut",
+        "Groundnuts",
+        "Peanut butter"
+      ],
+      "distractors": [
+        "Cashew",
+        "Brazil nut",
+        "Coconut"
+      ],
+      "fillIn": true,
+      "explanation": "The sauce is made with a paste of the ground nuts and is commonly served over rice.",
+      "tags": [
+        "ingredients",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-041",
+      "difficulty": "medium",
+      "prompt": "Which round griddle cake is split and stuffed with chicken and avocado to make Venezuela's reina pepiada?",
+      "answer": "Arepa",
+      "aliases": [
+        "Arepas"
+      ],
+      "distractors": [
+        "Pupusa",
+        "Sope",
+        "Cachapa"
+      ],
+      "fillIn": true,
+      "explanation": "It is also a daily staple in neighboring Colombia.",
+      "tags": [
+        "breads",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-m-042",
+      "difficulty": "medium",
+      "prompt": "Which hearty Brazilian stew simmers black beans with pork?",
+      "answer": "Feijoada",
+      "aliases": [],
+      "distractors": [
+        "Moqueca",
+        "Vatapá",
+        "Caruru"
+      ],
+      "fillIn": true,
+      "explanation": "It is commonly served with rice, collard greens, toasted cassava flour and orange slices.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-043",
+      "difficulty": "medium",
+      "prompt": "Which fiery Caribbean pepper is named for its resemblance to a tam o' shanter hat?",
+      "answer": "Scotch bonnet",
+      "aliases": [
+        "Scotch bonnet pepper",
+        "Scotch bonnets"
+      ],
+      "distractors": [
+        "Jalapeño",
+        "Ají amarillo",
+        "Serrano"
+      ],
+      "fillIn": true,
+      "explanation": "It belongs to the same species as the habanero.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-m-044",
+      "difficulty": "medium",
+      "prompt": "Which ingredient, better known in desserts, goes into the dark Mexican sauce mole poblano?",
+      "answer": "Chocolate",
+      "aliases": [
+        "Cocoa",
+        "Cacao"
+      ],
+      "distractors": [
+        "Vanilla",
+        "Caramel",
+        "Marshmallow"
+      ],
+      "fillIn": true,
+      "explanation": "Dried chilies, nuts, seeds and spices are also ground into the sauce.",
+      "tags": [
+        "ingredients",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Argentine sauce of parsley, garlic, oregano, oil and vinegar accompanies grilled beef?",
+      "answer": "Chimichurri",
+      "aliases": [],
+      "distractors": [
+        "Pebre",
+        "Huancaína",
+        "Salsa golf"
+      ],
+      "fillIn": true,
+      "explanation": "It can be used both as a table sauce and as a marinade.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-046",
+      "difficulty": "medium",
+      "prompt": "Which South American infusion is sipped from a gourd through a metal straw called a bombilla?",
+      "answer": "Mate",
+      "aliases": [
+        "Yerba mate",
+        "Yerba",
+        "Maté"
+      ],
+      "distractors": [
+        "Guarana",
+        "Chicha",
+        "Api"
+      ],
+      "fillIn": true,
+      "explanation": "One person, the cebador, traditionally prepares it and passes it around the group.",
+      "tags": [
+        "drinks",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-047",
+      "difficulty": "medium",
+      "prompt": "Which Louisiana stew, often thickened with okra, filé or roux, is served over rice?",
+      "answer": "Gumbo",
+      "aliases": [],
+      "distractors": [
+        "Succotash",
+        "Chowder",
+        "Burgoo"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is often traced to a Bantu word for okra.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-m-048",
+      "difficulty": "medium",
+      "prompt": "In which Canadian province is the city that gave its name to the Nanaimo bar?",
+      "answer": "British Columbia",
+      "aliases": [
+        "BC"
+      ],
+      "distractors": [
+        "Alberta",
+        "Ontario",
+        "Nova Scotia"
+      ],
+      "fillIn": true,
+      "explanation": "The no-bake treat layers a crumb base, custard icing and chocolate.",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-m-049",
+      "difficulty": "medium",
+      "prompt": "What is the Māori method of cooking food with heated stones in a pit oven called?",
+      "answer": "Hāngī",
+      "aliases": [
+        "Hangi"
+      ],
+      "distractors": [
+        "Lovo",
+        "Imu",
+        "Pachamanca"
+      ],
+      "fillIn": true,
+      "explanation": "Baskets of meat and root vegetables steam under wet cloth and earth.",
+      "tags": [
+        "techniques",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-m-050",
+      "difficulty": "medium",
+      "prompt": "Which Australian sponge cake squares are dipped in chocolate icing and rolled in coconut?",
+      "answer": "Lamingtons",
+      "aliases": [
+        "Lamington"
+      ],
+      "distractors": [
+        "Anzac biscuits",
+        "Fairy bread",
+        "Friands"
+      ],
+      "fillIn": true,
+      "explanation": "They are generally thought to be named after a governor of Queensland or his wife.",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-h-001",
+      "difficulty": "hard",
+      "prompt": "Which cheese-filled Georgian bread comes boat-shaped and topped with egg in its Adjaran version?",
+      "answer": "Khachapuri",
+      "aliases": [
+        "Hachapuri",
+        "Adjaruli khachapuri"
+      ],
+      "distractors": [
+        "Khinkali",
+        "Lobiani",
+        "Tonis puri"
+      ],
+      "fillIn": false,
+      "explanation": "Other regions make round versions, including Imeretian and Megrelian ones.",
+      "tags": [
+        "breads",
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-h-002",
+      "difficulty": "hard",
+      "prompt": "Which sea creature is boiled and dressed with olive oil and paprika in the Galician dish pulpo a feira?",
+      "answer": "Octopus",
+      "aliases": [
+        "Polbo"
+      ],
+      "distractors": [
+        "Cuttlefish",
+        "Mussel",
+        "Lobster"
+      ],
+      "fillIn": true,
+      "explanation": "It is traditionally served on a round wooden plate.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-003",
+      "difficulty": "hard",
+      "prompt": "From which part of the pig is Italian guanciale made?",
+      "answer": "Cheek",
+      "aliases": [
+        "Jowl",
+        "Jowls",
+        "Cheeks",
+        "Pork cheek",
+        "Pork jowl",
+        "Pig's cheek"
+      ],
+      "distractors": [
+        "Belly",
+        "Shoulder",
+        "Loin"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from guancia, the Italian word for the cut.",
+      "tags": [
+        "ingredients",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-h-004",
+      "difficulty": "hard",
+      "prompt": "Which French mother sauce is made from light stock thickened with a blond roux?",
+      "answer": "Velouté",
+      "aliases": [
+        "Veloute sauce",
+        "Sauce velouté"
+      ],
+      "distractors": [
+        "Béchamel",
+        "Espagnole",
+        "Hollandaise"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the French word for velvet.",
+      "tags": [
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-h-005",
+      "difficulty": "hard",
+      "prompt": "Which flour is used for the savory galettes of Brittany?",
+      "answer": "Buckwheat",
+      "aliases": [
+        "Buckwheat flour",
+        "Sarrasin",
+        "Blé noir"
+      ],
+      "distractors": [
+        "Rye",
+        "Chestnut",
+        "Spelt"
+      ],
+      "fillIn": true,
+      "explanation": "A galette complète is typically filled with ham, cheese and egg.",
+      "tags": [
+        "breads",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-006",
+      "difficulty": "hard",
+      "prompt": "Which cheese is melted over potatoes, bacon and onions in the Savoyard dish tartiflette?",
+      "answer": "Reblochon",
+      "aliases": [],
+      "distractors": [
+        "Époisses",
+        "Cantal",
+        "Saint-Nectaire"
+      ],
+      "fillIn": true,
+      "explanation": "The modern dish appeared on ski-resort menus in the 1980s, and the Reblochon producers' trade body helped promote it.",
+      "tags": [
+        "cheese-dairy",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Hungarian fried flatbread is typically topped with garlic, sour cream and grated cheese?",
+      "answer": "Lángos",
+      "aliases": [],
+      "distractors": [
+        "Pogácsa",
+        "Kürtőskalács",
+        "Palacsinta"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from láng, the Hungarian word for flame.",
+      "tags": [
+        "street-food",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-h-008",
+      "difficulty": "hard",
+      "prompt": "Which cold Bulgarian soup is made from yogurt, cucumber, garlic, dill and often walnuts?",
+      "answer": "Tarator",
+      "aliases": [
+        "Taratur"
+      ],
+      "distractors": [
+        "Okroshka",
+        "Shkembe chorba",
+        "Kapama"
+      ],
+      "fillIn": true,
+      "explanation": "It is related to the Turkish dish cacık.",
+      "tags": [
+        "dishes",
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the Portuguese word for dried, salted cod?",
+      "answer": "Bacalhau",
+      "aliases": [],
+      "distractors": [
+        "Sardinha",
+        "Polvo",
+        "Atum"
+      ],
+      "fillIn": true,
+      "explanation": "Much of the fish used in Portugal has long come from Norway.",
+      "tags": [
+        "words-history",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-010",
+      "difficulty": "hard",
+      "prompt": "Which sticky, stringy Japanese food is made by fermenting beans with Bacillus subtilis?",
+      "answer": "Natto",
+      "aliases": [],
+      "distractors": [
+        "Umeboshi",
+        "Nukazuke",
+        "Konnyaku"
+      ],
+      "fillIn": true,
+      "explanation": "It is often eaten at breakfast over rice, with mustard and soy sauce.",
+      "tags": [
+        "dishes",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-011",
+      "difficulty": "hard",
+      "prompt": "Which savory Japanese pancake has a name meaning roughly \"grilled as you like it\"?",
+      "answer": "Okonomiyaki",
+      "aliases": [],
+      "distractors": [
+        "Takoyaki",
+        "Taiyaki",
+        "Dorayaki"
+      ],
+      "fillIn": true,
+      "explanation": "Hiroshima cooks layer the ingredients, while in Osaka they are mixed into the batter.",
+      "tags": [
+        "street-food",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-h-012",
+      "difficulty": "hard",
+      "prompt": "From a broth of which ingredient did chemist Kikunae Ikeda isolate glutamate in 1908, naming its taste umami?",
+      "answer": "Kombu",
+      "aliases": [
+        "Konbu",
+        "Kelp",
+        "Seaweed"
+      ],
+      "distractors": [
+        "Shiitake",
+        "Katsuobushi",
+        "Sake"
+      ],
+      "fillIn": true,
+      "explanation": "His discovery led to the commercial seasoning monosodium glutamate, or MSG.",
+      "tags": [
+        "words-history",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-013",
+      "difficulty": "hard",
+      "prompt": "Which Chinese city is famous for a clear beef soup with hand-pulled wheat noodles?",
+      "answer": "Lanzhou",
+      "aliases": [],
+      "distractors": [
+        "Chengdu",
+        "Xiamen",
+        "Wuhan"
+      ],
+      "fillIn": true,
+      "explanation": "The soup is closely associated with the Hui, a mostly Muslim people of China.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-h-014",
+      "difficulty": "hard",
+      "prompt": "Pu'er, the fermented tea often pressed into cakes, comes from which Chinese province?",
+      "answer": "Yunnan",
+      "aliases": [],
+      "distractors": [
+        "Fujian",
+        "Zhejiang",
+        "Anhui"
+      ],
+      "fillIn": false,
+      "explanation": "It is made from a large-leaf variety of the tea plant.",
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "food-h-015",
+      "difficulty": "hard",
+      "prompt": "Which Korean soup is a whole young chicken stuffed with glutinous rice, ginseng and jujubes?",
+      "answer": "Samgyetang",
+      "aliases": [
+        "Samgye-tang",
+        "Ginseng chicken soup"
+      ],
+      "distractors": [
+        "Seolleongtang",
+        "Budae-jjigae",
+        "Haejang-guk"
+      ],
+      "fillIn": false,
+      "explanation": "It is traditionally eaten on the hottest days of summer.",
+      "tags": [
+        "customs",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-016",
+      "difficulty": "hard",
+      "prompt": "What is the fermented mare's milk drink of Mongolia called?",
+      "answer": "Airag",
+      "aliases": [
+        "Ayrag",
+        "Kumis",
+        "Koumiss",
+        "Kumiss"
+      ],
+      "distractors": [
+        "Suutei tsai",
+        "Aaruul",
+        "Byaslag"
+      ],
+      "fillIn": true,
+      "explanation": "The milk is churned or stirred in a large container, traditionally a leather bag.",
+      "tags": [
+        "drinks",
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the refined, multi-course traditional Japanese dinner called?",
+      "answer": "Kaiseki",
+      "aliases": [
+        "Kaiseki ryori"
+      ],
+      "distractors": [
+        "Teishoku",
+        "Izakaya",
+        "Okazu"
+      ],
+      "fillIn": true,
+      "explanation": "One form of it grew out of the simple meal served before a tea ceremony.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "food-h-018",
+      "difficulty": "hard",
+      "prompt": "How does the soup get inside xiaolongbao, the steamed dumplings of the Shanghai region?",
+      "answer": "Jellied stock in the filling melts",
+      "aliases": [],
+      "distractors": [
+        "It is injected with a syringe",
+        "The wrapper absorbs it",
+        "Broth is poured in at the table"
+      ],
+      "fillIn": false,
+      "explanation": "Gelatin-rich stock sets firm when cold, so it can be wrapped with the meat.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-019",
+      "difficulty": "hard",
+      "prompt": "The name of the Goan dish vindaloo comes from a Portuguese dish named for which two ingredients?",
+      "answer": "Wine and garlic",
+      "aliases": [
+        "Garlic and wine"
+      ],
+      "distractors": [
+        "Lime and chili",
+        "Salt and pepper",
+        "Onion and saffron"
+      ],
+      "fillIn": false,
+      "explanation": "The Portuguese original is carne de vinha d'alhos.",
+      "tags": [
+        "words-history",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Indonesian soy food is a firm cake bound together by a white mold?",
+      "answer": "Tempeh",
+      "aliases": [
+        "Tempe"
+      ],
+      "distractors": [
+        "Terasi",
+        "Tahu",
+        "Krupuk"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike tofu, it keeps the cooked beans whole.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-021",
+      "difficulty": "hard",
+      "prompt": "What is the purple yam used in many Filipino desserts called?",
+      "answer": "Ube",
+      "aliases": [
+        "Ubi"
+      ],
+      "distractors": [
+        "Gabi",
+        "Kamote",
+        "Saba"
+      ],
+      "fillIn": true,
+      "explanation": "Boiled and mashed with milk and sugar, it becomes the jam ube halaya.",
+      "tags": [
+        "sweets",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-022",
+      "difficulty": "hard",
+      "prompt": "Which fish and rice noodle soup is a traditional breakfast in Myanmar?",
+      "answer": "Mohinga",
+      "aliases": [],
+      "distractors": [
+        "Laksa",
+        "Boat noodles",
+        "Bún bò Huế"
+      ],
+      "fillIn": true,
+      "explanation": "The catfish broth is thickened with ground rice or chickpea flour.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-h-023",
+      "difficulty": "hard",
+      "prompt": "What are Sri Lanka's bowl-shaped pancakes of fermented rice batter and coconut milk called in English?",
+      "answer": "Hoppers",
+      "aliases": [
+        "Hopper",
+        "Appa",
+        "Appam",
+        "Aappa",
+        "Egg hoppers"
+      ],
+      "distractors": [
+        "Rotis",
+        "Pittu",
+        "Lamprais"
+      ],
+      "fillIn": true,
+      "explanation": "An egg can be cracked into the center as the pancake cooks.",
+      "tags": [
+        "breads"
+      ]
+    },
+    {
+      "id": "food-h-024",
+      "difficulty": "hard",
+      "prompt": "Which Cambodian dish steams fish in a coconut curry custard, often in a banana leaf cup?",
+      "answer": "Amok",
+      "aliases": [
+        "Fish amok",
+        "Amok trei",
+        "Amok trey"
+      ],
+      "distractors": [
+        "Lok lak",
+        "Prahok",
+        "Num banh chok"
+      ],
+      "fillIn": true,
+      "explanation": "It is flavored with kroeung, a Khmer curry paste.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-025",
+      "difficulty": "hard",
+      "prompt": "Which minced-meat salad of Laos is seasoned with lime, herbs and toasted ground rice?",
+      "answer": "Larb",
+      "aliases": [
+        "Laap",
+        "Laab",
+        "Lap",
+        "Lahb",
+        "Larp"
+      ],
+      "distractors": [
+        "Or lam",
+        "Khao piak",
+        "Mok pa"
+      ],
+      "fillIn": false,
+      "explanation": "It is also a staple of Isan, the neighboring region of northeastern Thailand.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the pungent resin asafoetida called in Hindi?",
+      "answer": "Hing",
+      "aliases": [],
+      "distractors": [
+        "Jeera",
+        "Methi",
+        "Dhania"
+      ],
+      "fillIn": true,
+      "explanation": "Its raw smell mellows in hot oil to something like onion and garlic.",
+      "tags": [
+        "ingredients",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-h-027",
+      "difficulty": "hard",
+      "prompt": "What is the crisp, golden crust from the bottom of a Persian rice pot called?",
+      "answer": "Tahdig",
+      "aliases": [
+        "Tadig",
+        "Tah dig",
+        "Tahdeeg"
+      ],
+      "distractors": [
+        "Polo",
+        "Kuku",
+        "Kashk"
+      ],
+      "fillIn": true,
+      "explanation": "The name means \"bottom of the pot\".",
+      "tags": [
+        "noodles-rice",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-h-028",
+      "difficulty": "hard",
+      "prompt": "Which layered Levantine pot of rice, meat and vegetables is named \"upside-down\" because it is flipped to serve?",
+      "answer": "Maqluba",
+      "aliases": [
+        "Maqlooba",
+        "Makloubeh",
+        "Maqlouba",
+        "Maqlubeh",
+        "Makluba"
+      ],
+      "distractors": [
+        "Mansaf",
+        "Musakhan",
+        "Mujaddara"
+      ],
+      "fillIn": true,
+      "explanation": "Fried eggplant or cauliflower often lines the pot.",
+      "tags": [
+        "noodles-rice",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-h-029",
+      "difficulty": "hard",
+      "prompt": "What is the hard, dried fermented yogurt used for the sauce of Jordan's national dish, mansaf?",
+      "answer": "Jameed",
+      "aliases": [
+        "Jamid"
+      ],
+      "distractors": [
+        "Labneh",
+        "Shanklish",
+        "Akkawi"
+      ],
+      "fillIn": true,
+      "explanation": "It is traditionally made from sheep's or goat's milk and shaped into balls.",
+      "tags": [
+        "cheese-dairy",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-030",
+      "difficulty": "hard",
+      "prompt": "Which Tunisian red paste of dried hot peppers, garlic, caraway and coriander did UNESCO list in 2022?",
+      "answer": "Harissa",
+      "aliases": [],
+      "distractors": [
+        "Chermoula",
+        "Toum",
+        "Amba"
+      ],
+      "fillIn": false,
+      "explanation": "The peppers are traditionally sun-dried before being ground with the spices.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-031",
+      "difficulty": "hard",
+      "prompt": "Which leafy green, also called jute mallow, is cooked into a thick, garlicky Egyptian soup?",
+      "answer": "Molokhia",
+      "aliases": [
+        "Mulukhiyah",
+        "Molokheya",
+        "Mloukhieh",
+        "Mulukhiyya",
+        "Moroheiya"
+      ],
+      "distractors": [
+        "Purslane",
+        "Chard",
+        "Watercress"
+      ],
+      "fillIn": false,
+      "explanation": "The chopped leaves give the soup a slippery texture.",
+      "tags": [
+        "dishes",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-032",
+      "difficulty": "hard",
+      "prompt": "Which Moroccan pie encloses spiced poultry and nuts in thin pastry dusted with cinnamon and sugar?",
+      "answer": "Pastilla",
+      "aliases": [
+        "Bastilla",
+        "B'stilla",
+        "Bisteeya",
+        "Bstilla",
+        "Bestila"
+      ],
+      "distractors": [
+        "Msemen",
+        "Harcha",
+        "Rfissa"
+      ],
+      "fillIn": true,
+      "explanation": "Pigeon is the traditional filling, though chicken is also common.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-033",
+      "difficulty": "hard",
+      "prompt": "Salep, the flour that thickens Turkish dondurma ice cream, is ground from the tubers of which plants?",
+      "answer": "Orchids",
+      "aliases": [
+        "Orchid",
+        "Wild orchids"
+      ],
+      "distractors": [
+        "Tulips",
+        "Lilies",
+        "Irises"
+      ],
+      "fillIn": true,
+      "explanation": "It is also used to make a hot milk drink of the same name.",
+      "tags": [
+        "sweets",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-034",
+      "difficulty": "hard",
+      "prompt": "Which grain is traditionally used to make the Ethiopian flatbread injera?",
+      "answer": "Teff",
+      "aliases": [
+        "Tef"
+      ],
+      "distractors": [
+        "Rye",
+        "Spelt",
+        "Quinoa"
+      ],
+      "fillIn": true,
+      "explanation": "Its seeds are tiny, less than a millimeter across.",
+      "tags": [
+        "ingredients",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-h-035",
+      "difficulty": "hard",
+      "prompt": "Which spicy Nigerian street skewers of thin grilled meat are linked to the Hausa people?",
+      "answer": "Suya",
+      "aliases": [],
+      "distractors": [
+        "Akara",
+        "Moin moin",
+        "Puff-puff"
+      ],
+      "fillIn": true,
+      "explanation": "The meat is rubbed with yaji, a spice mix that includes ground peanut cake.",
+      "tags": [
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-h-036",
+      "difficulty": "hard",
+      "prompt": "Which Cameroonian dish stews bitterleaf with ground nuts and fish, shrimp or beef?",
+      "answer": "Ndolé",
+      "aliases": [],
+      "distractors": [
+        "Koki",
+        "Achu",
+        "Mbongo tchobi"
+      ],
+      "fillIn": true,
+      "explanation": "The leaves are washed or boiled to reduce their bitterness.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-037",
+      "difficulty": "hard",
+      "prompt": "Which pulse is ground to make both Nigerian akara and Brazilian acarajé fritters?",
+      "answer": "Black-eyed peas",
+      "aliases": [
+        "Black-eyed beans",
+        "Black eyed pea",
+        "Cowpeas",
+        "Cowpea",
+        "Black eyed bean"
+      ],
+      "distractors": [
+        "Red lentils",
+        "Pigeon peas",
+        "Lima beans"
+      ],
+      "fillIn": true,
+      "explanation": "Enslaved West Africans took the recipe to Bahia in Brazil.",
+      "tags": [
+        "street-food",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-038",
+      "difficulty": "hard",
+      "prompt": "Which Senegalese dish of fish, rice and tomato joined UNESCO's heritage list in 2021?",
+      "answer": "Thieboudienne",
+      "aliases": [
+        "Ceebu jen",
+        "Thiéboudiène",
+        "Ceebu jën",
+        "Thiebou dieun"
+      ],
+      "distractors": [
+        "Yassa",
+        "Maafe",
+        "Caldou"
+      ],
+      "fillIn": false,
+      "explanation": "Its name combines the Wolof words for rice and fish.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-h-039",
+      "difficulty": "hard",
+      "prompt": "Which Ethiopian dish is minced raw beef mixed with spiced butter and the chili blend mitmita?",
+      "answer": "Kitfo",
+      "aliases": [
+        "Ketfo"
+      ],
+      "distractors": [
+        "Tibs",
+        "Shiro",
+        "Doro wat"
+      ],
+      "fillIn": true,
+      "explanation": "It is a specialty of the Gurage people and can be ordered lightly cooked.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-040",
+      "difficulty": "hard",
+      "prompt": "Which Ugandan staple is made by steaming and mashing green cooking bananas?",
+      "answer": "Matoke",
+      "aliases": [
+        "Matooke",
+        "Matoki",
+        "Ebitooke"
+      ],
+      "distractors": [
+        "Posho",
+        "Rolex",
+        "Luwombo"
+      ],
+      "fillIn": true,
+      "explanation": "The peeled fruit is often wrapped in banana leaves for steaming.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-041",
+      "difficulty": "hard",
+      "prompt": "Which thick, stuffed corn griddle cake is the national dish of El Salvador?",
+      "answer": "Pupusa",
+      "aliases": [
+        "Pupusas"
+      ],
+      "distractors": [
+        "Baleada",
+        "Tlacoyo",
+        "Gordita"
+      ],
+      "fillIn": true,
+      "explanation": "It is served with curtido, a lightly fermented cabbage slaw.",
+      "tags": [
+        "breads",
+        "street-food"
+      ]
+    },
+    {
+      "id": "food-h-042",
+      "difficulty": "hard",
+      "prompt": "Which Yucatán dish slow-roasts pork with achiote and sour orange in banana leaves?",
+      "answer": "Cochinita pibil",
+      "aliases": [
+        "Pibil",
+        "Puerco pibil"
+      ],
+      "distractors": [
+        "Carnitas",
+        "Birria",
+        "Al pastor"
+      ],
+      "fillIn": true,
+      "explanation": "Pibil refers to the Maya tradition of cooking in an underground pit.",
+      "tags": [
+        "dishes",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Peruvian stir-fry of beef, onion and tomato is served with both French fries and rice?",
+      "answer": "Lomo saltado",
+      "aliases": [],
+      "distractors": [
+        "Anticuchos",
+        "Ají de gallina",
+        "Causa"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from chifa, the cooking of Chinese immigrants in Peru.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-044",
+      "difficulty": "hard",
+      "prompt": "Which root is ground into the flour that is toasted to make Brazilian farofa?",
+      "answer": "Cassava",
+      "aliases": [
+        "Manioc",
+        "Yuca",
+        "Mandioca"
+      ],
+      "distractors": [
+        "Taro",
+        "Jicama",
+        "Arracacha"
+      ],
+      "fillIn": true,
+      "explanation": "Farofa is typically fried in butter or fat, sometimes with bacon, egg or onion.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-h-045",
+      "difficulty": "hard",
+      "prompt": "What is the process of cooking and steeping corn in limewater, used in Mexico since ancient times?",
+      "answer": "Nixtamalization",
+      "aliases": [
+        "Nixtamalisation"
+      ],
+      "distractors": [
+        "Fermentation",
+        "Malting",
+        "Parboiling"
+      ],
+      "fillIn": false,
+      "explanation": "It loosens the hulls and makes niacin in the grain available to the body.",
+      "tags": [
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-h-046",
+      "difficulty": "hard",
+      "prompt": "Which Puerto Rican dish mashes fried green plantains with garlic and pork cracklings?",
+      "answer": "Mofongo",
+      "aliases": [],
+      "distractors": [
+        "Tostones",
+        "Alcapurria",
+        "Pastelón"
+      ],
+      "fillIn": true,
+      "explanation": "It is traditionally pounded in a wooden mortar called a pilón.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-047",
+      "difficulty": "hard",
+      "prompt": "What do Haitians celebrate on January 1 by eating the squash soup called soup joumou?",
+      "answer": "Independence",
+      "aliases": [
+        "Independence Day",
+        "Haitian independence",
+        "Freedom from France"
+      ],
+      "distractors": [
+        "Epiphany",
+        "Carnival",
+        "The squash harvest"
+      ],
+      "fillIn": false,
+      "explanation": "Haiti declared its freedom from France on January 1, 1804.",
+      "tags": [
+        "customs",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-h-048",
+      "difficulty": "hard",
+      "prompt": "Which spiced meat pie is a traditional Christmas Eve dish in Quebec?",
+      "answer": "Tourtière",
+      "aliases": [
+        "Tourtiere du Lac-Saint-Jean"
+      ],
+      "distractors": [
+        "Tarte au sucre",
+        "Pâté chinois",
+        "Cretons"
+      ],
+      "fillIn": false,
+      "explanation": "The version from Saguenay-Lac-Saint-Jean is a deep pie of cubed meat and potatoes.",
+      "tags": [
+        "customs",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-h-049",
+      "difficulty": "hard",
+      "prompt": "Which ceremonial Pacific drink is made from the root of a pepper plant?",
+      "answer": "Kava",
+      "aliases": [
+        "Yaqona",
+        "'Ava",
+        "Sakau"
+      ],
+      "distractors": [
+        "Toddy",
+        "Noni juice",
+        "Kvass"
+      ],
+      "fillIn": false,
+      "explanation": "In Fiji it is known as yaqona and is served from a wide wooden bowl called a tanoa.",
+      "tags": [
+        "drinks",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-h-050",
+      "difficulty": "hard",
+      "prompt": "Which Fijian dish marinates raw fish in citrus juice and mixes it with coconut milk?",
+      "answer": "Kokoda",
+      "aliases": [],
+      "distractors": [
+        "Palusami",
+        "Rourou",
+        "Lovo"
+      ],
+      "fillIn": true,
+      "explanation": "Similar raw fish dishes are made in Tahiti, Tonga and Samoa.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-001",
+      "difficulty": "expert",
+      "prompt": "Sardinia's paper-thin, crisp bread pane carasau shares a nickname with what printed item?",
+      "answer": "Sheet music",
+      "aliases": [
+        "Music paper",
+        "Carta da musica",
+        "Music sheet",
+        "Carta musica"
+      ],
+      "distractors": [
+        "Playing cards",
+        "Newspaper",
+        "Prayer book"
+      ],
+      "fillIn": false,
+      "explanation": "Its Italian nickname is carta da musica.",
+      "tags": [
+        "breads",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-002",
+      "difficulty": "expert",
+      "prompt": "Which leaves form the rind around the semi-hard cheese Cornish Yarg?",
+      "answer": "Nettles",
+      "aliases": [
+        "Nettle",
+        "Nettle leaves",
+        "Stinging nettles",
+        "Stinging nettle"
+      ],
+      "distractors": [
+        "Vine leaves",
+        "Chestnut leaves",
+        "Fig leaves"
+      ],
+      "fillIn": true,
+      "explanation": "\"Yarg\" is \"Gray\" backwards, after the couple who sold the recipe.",
+      "tags": [
+        "cheese-dairy"
+      ]
+    },
+    {
+      "id": "food-x-003",
+      "difficulty": "expert",
+      "prompt": "Which spirit is traditionally drunk between courses in the French custom called the trou normand?",
+      "answer": "Calvados",
+      "aliases": [
+        "Apple brandy"
+      ],
+      "distractors": [
+        "Cognac",
+        "Armagnac",
+        "Pastis"
+      ],
+      "fillIn": true,
+      "explanation": "Today it is often poured over a small scoop of apple sorbet.",
+      "tags": [
+        "drinks",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-x-004",
+      "difficulty": "expert",
+      "prompt": "Sardinia's prized bottarga is the salted, dried roe of which fish?",
+      "answer": "Grey mullet",
+      "aliases": [
+        "Mullet",
+        "Gray mullet",
+        "Flathead grey mullet"
+      ],
+      "distractors": [
+        "Red mullet",
+        "Sturgeon",
+        "Sea bass"
+      ],
+      "fillIn": false,
+      "explanation": "It is served in thin slices or grated over pasta.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-005",
+      "difficulty": "expert",
+      "prompt": "The thin crust of a traditional Karelian pasty from Finland is made with which flour?",
+      "answer": "Rye",
+      "aliases": [
+        "Rye flour"
+      ],
+      "distractors": [
+        "Oat",
+        "Potato",
+        "Spelt"
+      ],
+      "fillIn": true,
+      "explanation": "Rice porridge is the usual filling, and the pasties are eaten with egg butter.",
+      "tags": [
+        "breads"
+      ]
+    },
+    {
+      "id": "food-x-006",
+      "difficulty": "expert",
+      "prompt": "Skerpikjøt, a wind-dried mutton, is a specialty of which North Atlantic islands?",
+      "answer": "Faroe Islands",
+      "aliases": [
+        "Faroes",
+        "The Faroe Islands",
+        "Faeroe Islands",
+        "Faroe"
+      ],
+      "distractors": [
+        "Shetland Islands",
+        "Orkney Islands",
+        "Lofoten Islands"
+      ],
+      "fillIn": true,
+      "explanation": "The meat hangs for months in a ventilated drying shed called a hjallur.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-007",
+      "difficulty": "expert",
+      "prompt": "Lithuania's large, stuffed potato dumplings, cepelinai, are named for resembling what?",
+      "answer": "Zeppelins",
+      "aliases": [
+        "Zeppelin",
+        "Airships",
+        "Airship",
+        "Zeppelin airships",
+        "Blimps"
+      ],
+      "distractors": [
+        "Cannonballs",
+        "Church bells",
+        "Beehives"
+      ],
+      "fillIn": true,
+      "explanation": "They are typically filled with ground meat and served with sour cream and bacon.",
+      "tags": [
+        "words-history",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Basque sauce emulsifies olive oil with gelatin released by gently shaken salt cod?",
+      "answer": "Pil-pil",
+      "aliases": [
+        "Pilpil",
+        "Al pil pil"
+      ],
+      "distractors": [
+        "Romesco",
+        "Mojo verde",
+        "Samfaina"
+      ],
+      "fillIn": true,
+      "explanation": "Garlic and hot peppers also flavor the oil.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-009",
+      "difficulty": "expert",
+      "prompt": "By what nickname is Guillaume Tirel, the medieval French royal cook tied to Le Viandier, known?",
+      "answer": "Taillevent",
+      "aliases": [],
+      "distractors": [
+        "La Varenne",
+        "Vatel",
+        "Carême"
+      ],
+      "fillIn": false,
+      "explanation": "The earliest version of Le Viandier dates from around 1300, before Tirel was born, so he cannot have been its original author.",
+      "tags": [
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-010",
+      "difficulty": "expert",
+      "prompt": "How is the Azorean stew cozido das Furnas traditionally cooked?",
+      "answer": "Buried in hot volcanic ground",
+      "aliases": [],
+      "distractors": [
+        "Over burning vine cuttings",
+        "In a bread oven overnight",
+        "Hung in a smokehouse"
+      ],
+      "fillIn": false,
+      "explanation": "Pots are lowered into the ground near the lake at Furnas on São Miguel island.",
+      "tags": [
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-x-011",
+      "difficulty": "expert",
+      "prompt": "What thickened liquid coats the strings of nuts in the Georgian sweet churchkhela?",
+      "answer": "Grape juice",
+      "aliases": [
+        "Grape must",
+        "Grape",
+        "Grape juice and flour"
+      ],
+      "distractors": [
+        "Honey",
+        "Plum juice",
+        "Birch syrup"
+      ],
+      "fillIn": true,
+      "explanation": "The strings are dipped repeatedly, then hung to dry into a candle shape.",
+      "tags": [
+        "sweets"
+      ]
+    },
+    {
+      "id": "food-x-012",
+      "difficulty": "expert",
+      "prompt": "Funazushi, an old style of fermented sushi, uses crucian carp from which Japanese lake?",
+      "answer": "Lake Biwa",
+      "aliases": [
+        "Biwa"
+      ],
+      "distractors": [
+        "Lake Towada",
+        "Lake Mashu",
+        "Lake Chuzenji"
+      ],
+      "fillIn": true,
+      "explanation": "The salted fish is packed in rice and left to ferment for months or even years.",
+      "tags": [
+        "dishes",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the Japanese drop-lid that sits directly on simmering food called?",
+      "answer": "Otoshibuta",
+      "aliases": [
+        "Otoshi-buta"
+      ],
+      "distractors": [
+        "Makisu",
+        "Suribachi",
+        "Hangiri"
+      ],
+      "fillIn": false,
+      "explanation": "It is often wooden and slightly smaller than the pot, so liquid circulates over the food.",
+      "tags": [
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-x-014",
+      "difficulty": "expert",
+      "prompt": "Buddha Jumps Over the Wall, a rich soup of many luxury ingredients, belongs to which province's cuisine?",
+      "answer": "Fujian",
+      "aliases": [
+        "Fukien",
+        "Hokkien"
+      ],
+      "distractors": [
+        "Hunan",
+        "Guizhou",
+        "Zhejiang"
+      ],
+      "fillIn": true,
+      "explanation": "The name suggests its aroma could tempt even a vegetarian monk.",
+      "tags": [
+        "dishes",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-015",
+      "difficulty": "expert",
+      "prompt": "In China's traditional Eight Cuisines, \"Lu\" stands for the cooking of which province?",
+      "answer": "Shandong",
+      "aliases": [
+        "Shantung"
+      ],
+      "distractors": [
+        "Sichuan",
+        "Jiangsu",
+        "Anhui"
+      ],
+      "fillIn": false,
+      "explanation": "Lu is the traditional short name of the province, after an ancient state.",
+      "tags": [
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-016",
+      "difficulty": "expert",
+      "prompt": "Hongeo-hoe, a strong-smelling Korean delicacy of Jeolla, is made by fermenting which fish?",
+      "answer": "Skate",
+      "aliases": [
+        "Skates"
+      ],
+      "distractors": [
+        "Anchovy",
+        "Monkfish",
+        "Pollock"
+      ],
+      "fillIn": true,
+      "explanation": "Ammonia produced during fermentation helps preserve the flesh and gives it its smell.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the Tibetan staple of roasted barley flour, often kneaded with butter tea, called?",
+      "answer": "Tsampa",
+      "aliases": [
+        "Zanba",
+        "Tsamba"
+      ],
+      "distractors": [
+        "Thukpa",
+        "Shapale",
+        "Chura"
+      ],
+      "fillIn": true,
+      "explanation": "Tibetans also throw it in the air at celebrations and religious events.",
+      "tags": [
+        "ingredients",
+        "customs"
+      ]
+    },
+    {
+      "id": "food-x-018",
+      "difficulty": "expert",
+      "prompt": "What does the Cantonese cooking term \"wok hei\" literally mean?",
+      "answer": "Breath of the wok",
+      "aliases": [
+        "Wok's breath",
+        "Wok breath",
+        "Wok energy",
+        "Wok air"
+      ],
+      "distractors": [
+        "Heart of the fire",
+        "Dance of the pan",
+        "Smoke of the kitchen"
+      ],
+      "fillIn": false,
+      "explanation": "It describes the charred, smoky flavor of food stir-fried over very high heat.",
+      "tags": [
+        "words-history",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-x-019",
+      "difficulty": "expert",
+      "prompt": "Which oily, silvery member of the herring family is the national fish of Bangladesh?",
+      "answer": "Hilsa",
+      "aliases": [
+        "Ilish",
+        "Hilsa shad",
+        "Hilsa herring",
+        "Ilisha"
+      ],
+      "distractors": [
+        "Rohu",
+        "Pomfret",
+        "Barramundi"
+      ],
+      "fillIn": true,
+      "explanation": "Known locally as ilish, it is often cooked in a mustard sauce.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-020",
+      "difficulty": "expert",
+      "prompt": "Dhansak, which combines lentils, vegetables and meat, comes from which Indian community?",
+      "answer": "Parsi",
+      "aliases": [
+        "Parsis",
+        "Parsee",
+        "Parsees",
+        "Zoroastrians",
+        "Zoroastrian",
+        "Parsi Zoroastrian"
+      ],
+      "distractors": [
+        "Jain",
+        "Sindhi",
+        "Chettiar"
+      ],
+      "fillIn": true,
+      "explanation": "Parsi families traditionally cook it on Sundays, as it takes a long time to make.",
+      "tags": [
+        "customs",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-021",
+      "difficulty": "expert",
+      "prompt": "What is the vegetarian feast served on a banana leaf at Onam in Kerala called?",
+      "answer": "Sadya",
+      "aliases": [
+        "Onam sadya",
+        "Sadhya",
+        "Onasadya"
+      ],
+      "distractors": [
+        "Wazwan",
+        "Langar",
+        "Bhandara"
+      ],
+      "fillIn": true,
+      "explanation": "It can run to more than two dozen dishes, ending with sweet payasam.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "food-x-022",
+      "difficulty": "expert",
+      "prompt": "Mas huni, a breakfast dish of the Maldives, mixes grated coconut and onion with which fish?",
+      "answer": "Tuna",
+      "aliases": [
+        "Skipjack tuna",
+        "Smoked tuna",
+        "Skipjack"
+      ],
+      "distractors": [
+        "Snapper",
+        "Grouper",
+        "Sardine"
+      ],
+      "fillIn": true,
+      "explanation": "It is eaten with a thin flatbread called roshi.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-023",
+      "difficulty": "expert",
+      "prompt": "Bhutan's national dish, ema datshi, is named for which two main ingredients?",
+      "answer": "Chili and cheese",
+      "aliases": [
+        "Cheese and chili",
+        "Chilies and cheese",
+        "Cheese and chilies",
+        "Chillies and cheese",
+        "Chilli and cheese"
+      ],
+      "distractors": [
+        "Rice and lentils",
+        "Pork and radish",
+        "Buckwheat and butter"
+      ],
+      "fillIn": true,
+      "explanation": "In Dzongkha, ema is the first ingredient and datshi the second.",
+      "tags": [
+        "cheese-dairy",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-024",
+      "difficulty": "expert",
+      "prompt": "Which fermented and dried leafy green vegetable is a traditional preserved food of Nepal?",
+      "answer": "Gundruk",
+      "aliases": [],
+      "distractors": [
+        "Dhindo",
+        "Sel roti",
+        "Yomari"
+      ],
+      "fillIn": true,
+      "explanation": "Mustard, radish or cauliflower leaves are commonly used, and it is often made into soup.",
+      "tags": [
+        "ingredients",
+        "techniques"
+      ]
+    },
+    {
+      "id": "food-x-025",
+      "difficulty": "expert",
+      "prompt": "Rendang, locally called randang, is a signature dish of which ethnic group native to West Sumatra?",
+      "answer": "Minangkabau",
+      "aliases": [
+        "Minang",
+        "Minangkabau people"
+      ],
+      "distractors": [
+        "Batak",
+        "Sundanese",
+        "Betawi"
+      ],
+      "fillIn": false,
+      "explanation": "Long simmering in coconut milk and spices dries and preserves the meat.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-026",
+      "difficulty": "expert",
+      "prompt": "Cao lầu, a dish of chewy noodles with pork and greens, is a specialty of which Vietnamese town?",
+      "answer": "Hội An",
+      "aliases": [
+        "Hoi An"
+      ],
+      "distractors": [
+        "Đà Lạt",
+        "Sa Pa",
+        "Vũng Tàu"
+      ],
+      "fillIn": true,
+      "explanation": "Local tradition says the noodles need water from the ancient Ba Le well.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-x-027",
+      "difficulty": "expert",
+      "prompt": "Which spice is whipped into the froth that tops Yemen's stew saltah?",
+      "answer": "Fenugreek",
+      "aliases": [
+        "Hulba",
+        "Hilbeh",
+        "Helba",
+        "Holba"
+      ],
+      "distractors": [
+        "Nigella",
+        "Aniseed",
+        "Caraway"
+      ],
+      "fillIn": true,
+      "explanation": "Saltah is often scooped up with flatbread and is widely seen as Yemen's national dish.",
+      "tags": [
+        "dishes",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-028",
+      "difficulty": "expert",
+      "prompt": "Loomi, used to sour stews in the Gulf and Iran, is which fruit in dried form?",
+      "answer": "Lime",
+      "aliases": [
+        "Limes",
+        "Dried lime",
+        "Black lime",
+        "Dried limes"
+      ],
+      "distractors": [
+        "Apricot",
+        "Plum",
+        "Barberry"
+      ],
+      "fillIn": true,
+      "explanation": "The fruit is boiled in brine and then dried until dark and hard.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-029",
+      "difficulty": "expert",
+      "prompt": "Mahleb, a spice used in Middle Eastern and Greek breads, is ground from the kernels of which fruit?",
+      "answer": "Cherry",
+      "aliases": [
+        "Cherries",
+        "St Lucie cherry",
+        "Mahaleb cherry"
+      ],
+      "distractors": [
+        "Peach",
+        "Date",
+        "Pomegranate"
+      ],
+      "fillIn": true,
+      "explanation": "The kernels are taken from the stones of Prunus mahaleb.",
+      "tags": [
+        "ingredients",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-x-030",
+      "difficulty": "expert",
+      "prompt": "Ibn Sayyar al-Warraq's 10th-century Kitab al-Tabikh records dishes from the court of which city?",
+      "answer": "Baghdad",
+      "aliases": [],
+      "distractors": [
+        "Córdoba",
+        "Fez",
+        "Samarkand"
+      ],
+      "fillIn": true,
+      "explanation": "It is the earliest known Arabic cookbook.",
+      "tags": [
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-031",
+      "difficulty": "expert",
+      "prompt": "Which Persian stew is made with ground walnuts and pomegranate molasses?",
+      "answer": "Fesenjan",
+      "aliases": [
+        "Fesenjoon",
+        "Khoresh fesenjan",
+        "Fesenjun",
+        "Fesenjān"
+      ],
+      "distractors": [
+        "Ghormeh sabzi",
+        "Gheymeh",
+        "Abgoosht"
+      ],
+      "fillIn": false,
+      "explanation": "It is traditionally made with poultry such as duck or chicken.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-032",
+      "difficulty": "expert",
+      "prompt": "Tanjia, a slow-cooked Marrakech meat dish, traditionally cooks in the ashes of a furnace that heats what?",
+      "answer": "A public bath",
+      "aliases": [
+        "Public baths",
+        "Hammam",
+        "Hammams",
+        "Bathhouse",
+        "Baths",
+        "Turkish bath"
+      ],
+      "distractors": [
+        "A pottery kiln",
+        "A dye works",
+        "A palace"
+      ],
+      "fillIn": false,
+      "explanation": "The dish shares its name with the clay urn in which it is cooked.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-033",
+      "difficulty": "expert",
+      "prompt": "Egusi, the ground seeds that thicken many West African soups, come from what kind of plant?",
+      "answer": "Melon",
+      "aliases": [
+        "Gourd",
+        "Melons",
+        "Watermelon",
+        "Squash"
+      ],
+      "distractors": [
+        "Palm",
+        "Cactus",
+        "Grass"
+      ],
+      "fillIn": false,
+      "explanation": "The seeds are rich in fat and protein.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-034",
+      "difficulty": "expert",
+      "prompt": "Which slow-cooked stew of hominy corn, beans and meat or fish is the national dish of Cape Verde?",
+      "answer": "Cachupa",
+      "aliases": [
+        "Katxupa"
+      ],
+      "distractors": [
+        "Calulu",
+        "Muamba",
+        "Feijoada"
+      ],
+      "fillIn": false,
+      "explanation": "Leftovers fried up the next morning are a common breakfast.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Malagasy beef and leafy green stew is known for tingling paracress leaves?",
+      "answer": "Romazava",
+      "aliases": [],
+      "distractors": [
+        "Ravitoto",
+        "Koba",
+        "Mofo gasy"
+      ],
+      "fillIn": false,
+      "explanation": "The leaves, called brèdes mafane, cause a mild numbing sensation in the mouth.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-036",
+      "difficulty": "expert",
+      "prompt": "What is Ethiopia's traditional honey wine, often flavored with gesho leaves, called?",
+      "answer": "Tej",
+      "aliases": [
+        "T'ej"
+      ],
+      "distractors": [
+        "Tella",
+        "Areki",
+        "Borde"
+      ],
+      "fillIn": true,
+      "explanation": "It is often drunk from a rounded glass flask called a berele.",
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "food-x-037",
+      "difficulty": "expert",
+      "prompt": "Which tiny-seeded West African cereal, Digitaria exilis, is also known as acha?",
+      "answer": "Fonio",
+      "aliases": [
+        "White fonio"
+      ],
+      "distractors": [
+        "Teff",
+        "Sorghum",
+        "Pearl millet"
+      ],
+      "fillIn": true,
+      "explanation": "It matures very quickly, in as little as six to eight weeks.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-038",
+      "difficulty": "expert",
+      "prompt": "Which sour Ghanaian dumpling of fermented corn dough is steamed in corn husks or plantain leaves?",
+      "answer": "Kenkey",
+      "aliases": [
+        "Dokono",
+        "Komi",
+        "Dorkunu"
+      ],
+      "distractors": [
+        "Omo tuo",
+        "Kelewele",
+        "Red red"
+      ],
+      "fillIn": true,
+      "explanation": "It is commonly eaten with pepper sauce and fried fish.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-039",
+      "difficulty": "expert",
+      "prompt": "Chuño, preserved by freezing on cold Andean nights and drying in the sun, is made from what?",
+      "answer": "Potatoes",
+      "aliases": [
+        "Potato"
+      ],
+      "distractors": [
+        "Quinoa",
+        "Llama meat",
+        "Maize"
+      ],
+      "fillIn": true,
+      "explanation": "People trample the thawed tubers to press out the water.",
+      "tags": [
+        "techniques",
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-040",
+      "difficulty": "expert",
+      "prompt": "What is the edible fungus that grows on ears of maize called in Mexican cooking?",
+      "answer": "Huitlacoche",
+      "aliases": [
+        "Cuitlacoche",
+        "Corn smut"
+      ],
+      "distractors": [
+        "Epazote",
+        "Chapulines",
+        "Nopales"
+      ],
+      "fillIn": false,
+      "explanation": "It turns the kernels into swollen, blue-black galls.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-041",
+      "difficulty": "expert",
+      "prompt": "Although its name includes the word for soup, what kind of food is Paraguay's sopa paraguaya?",
+      "answer": "Cornbread",
+      "aliases": [
+        "Corn bread",
+        "Cheese cornbread"
+      ],
+      "distractors": [
+        "Beef stew",
+        "Fruit punch",
+        "Rice pudding"
+      ],
+      "fillIn": true,
+      "explanation": "It is made with corn flour, cheese, onion and milk or whey.",
+      "tags": [
+        "breads",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Trinidadian street food sandwiches curried chickpeas between two pieces of fried bara?",
+      "answer": "Doubles",
+      "aliases": [
+        "Double"
+      ],
+      "distractors": [
+        "Pholourie",
+        "Aloo pie",
+        "Bake and shark"
+      ],
+      "fillIn": true,
+      "explanation": "The name is said to come from customers asking the seller to double the bara.",
+      "tags": [
+        "street-food",
+        "breads"
+      ]
+    },
+    {
+      "id": "food-x-043",
+      "difficulty": "expert",
+      "prompt": "Which thick, dark syrup boiled down from bitter cassava juice is essential to Guyanese pepperpot?",
+      "answer": "Cassareep",
+      "aliases": [
+        "Casareep",
+        "Cassarip"
+      ],
+      "distractors": [
+        "Angostura bitters",
+        "Achiote",
+        "Sorrel"
+      ],
+      "fillIn": false,
+      "explanation": "Pepperpot is traditionally eaten at Christmas in Guyana.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-044",
+      "difficulty": "expert",
+      "prompt": "Which fish joins cou-cou, a cornmeal and okra dish, on the national plate of Barbados?",
+      "answer": "Flying fish",
+      "aliases": [
+        "Flyingfish"
+      ],
+      "distractors": [
+        "Kingfish",
+        "Marlin",
+        "Red snapper"
+      ],
+      "fillIn": true,
+      "explanation": "The fish are steamed in a gravy or fried.",
+      "tags": [
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-045",
+      "difficulty": "expert",
+      "prompt": "Which oil distinguishes the moqueca of Bahia, Brazil, from the version made in Espírito Santo?",
+      "answer": "Palm oil",
+      "aliases": [
+        "Dendê",
+        "Dendê oil",
+        "Red palm oil",
+        "Palm"
+      ],
+      "distractors": [
+        "Olive oil",
+        "Sesame oil",
+        "Brazil nut oil"
+      ],
+      "fillIn": true,
+      "explanation": "Bahian cooks also add coconut milk, while capixaba cooks color theirs with annatto.",
+      "tags": [
+        "ingredients",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-046",
+      "difficulty": "expert",
+      "prompt": "Curanto, seafood, meat and potatoes cooked on hot stones in a pit, is typical of which Chilean archipelago?",
+      "answer": "Chiloé",
+      "aliases": [
+        "Chiloe Archipelago",
+        "Chiloé Island"
+      ],
+      "distractors": [
+        "Juan Fernández",
+        "Desventuradas",
+        "Diego Ramírez"
+      ],
+      "fillIn": false,
+      "explanation": "Large nalca leaves are traditionally used to cover the food.",
+      "tags": [
+        "techniques",
+        "dishes"
+      ]
+    },
+    {
+      "id": "food-x-047",
+      "difficulty": "expert",
+      "prompt": "Which food of dried, pounded meat mixed with melted fat was made by Indigenous peoples of North America?",
+      "answer": "Pemmican",
+      "aliases": [],
+      "distractors": [
+        "Bannock",
+        "Hominy",
+        "Succotash"
+      ],
+      "fillIn": true,
+      "explanation": "Dried berries were sometimes added, and it became a staple of the fur trade.",
+      "tags": [
+        "dishes",
+        "words-history"
+      ]
+    },
+    {
+      "id": "food-x-048",
+      "difficulty": "expert",
+      "prompt": "In a Cincinnati \"three-way\", chili is ladled over what and topped with shredded cheese?",
+      "answer": "Spaghetti",
+      "aliases": [
+        "Pasta"
+      ],
+      "distractors": [
+        "White rice",
+        "Baked potato",
+        "Tortilla chips"
+      ],
+      "fillIn": true,
+      "explanation": "Beans or onions make it a four-way, and both make it a five-way.",
+      "tags": [
+        "noodles-rice"
+      ]
+    },
+    {
+      "id": "food-x-049",
+      "difficulty": "expert",
+      "prompt": "Traditional Hawaiian poi is made by pounding the cooked corm of which plant?",
+      "answer": "Taro",
+      "aliases": [
+        "Kalo"
+      ],
+      "distractors": [
+        "Sweet potato",
+        "Arrowroot",
+        "Yam"
+      ],
+      "fillIn": true,
+      "explanation": "Left to stand, poi ferments and becomes more sour.",
+      "tags": [
+        "ingredients"
+      ]
+    },
+    {
+      "id": "food-x-050",
+      "difficulty": "expert",
+      "prompt": "What kind of shellfish is New Zealand's toheroa, once canned and famed in a green soup?",
+      "answer": "Clam",
+      "aliases": [
+        "Surf clam",
+        "Clams"
+      ],
+      "distractors": [
+        "Oyster",
+        "Scallop",
+        "Abalone"
+      ],
+      "fillIn": true,
+      "explanation": "Overharvesting led to strict limits on gathering it.",
+      "tags": [
+        "ingredients"
+      ]
+    }
+  ]
+}
