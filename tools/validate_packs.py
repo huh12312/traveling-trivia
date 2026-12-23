@@ -18,7 +18,7 @@ from pathlib import Path
 DIFFS = {"easy": "e", "medium": "m", "hard": "h", "expert": "x"}
 QID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*-[emhx]-\d{3}$")
 PACK_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-CATEGORIES = ("animation", "movies", "tv", "games", "knowledge", "business")
+CATEGORIES = ("animation", "movies", "tv", "games", "music", "sports", "knowledge", "business")
 BUNDLED_DIR = Path(__file__).resolve().parent.parent / "content" / "packs"
 Q_KEYS = {"id", "difficulty", "prompt", "answer", "aliases", "distractors", "fillIn", "explanation", "tags"}
 

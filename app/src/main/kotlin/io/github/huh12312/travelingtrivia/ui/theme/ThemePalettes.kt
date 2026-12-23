@@ -3,6 +3,7 @@ package io.github.huh12312.travelingtrivia.ui.theme
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AcUnit
 import androidx.compose.material.icons.rounded.AccountBalance
+import androidx.compose.material.icons.rounded.Album
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoFixHigh
 import androidx.compose.material.icons.rounded.Bedtime
@@ -10,29 +11,48 @@ import androidx.compose.material.icons.rounded.Biotech
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.BusinessCenter
 import androidx.compose.material.icons.rounded.Castle
+import androidx.compose.material.icons.rounded.CrueltyFree
 import androidx.compose.material.icons.rounded.Cyclone
+import androidx.compose.material.icons.rounded.Devices
+import androidx.compose.material.icons.rounded.Fort
+import androidx.compose.material.icons.rounded.Gamepad
+import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.HistoryEdu
 import androidx.compose.material.icons.rounded.Hub
 import androidx.compose.material.icons.rounded.Landscape
+import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material.icons.rounded.LocalCafe
 import androidx.compose.material.icons.rounded.LocationCity
 import androidx.compose.material.icons.rounded.Memory
+import androidx.compose.material.icons.rounded.Mic
+import androidx.compose.material.icons.rounded.MonitorHeart
 import androidx.compose.material.icons.rounded.Movie
+import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Pets
+import androidx.compose.material.icons.rounded.Print
 import androidx.compose.material.icons.rounded.Public
+import androidx.compose.material.icons.rounded.Radio
 import androidx.compose.material.icons.rounded.Restaurant
+import androidx.compose.material.icons.rounded.Rocket
 import androidx.compose.material.icons.rounded.RocketLaunch
 import androidx.compose.material.icons.rounded.SatelliteAlt
 import androidx.compose.material.icons.rounded.Savings
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.Shield
 import androidx.compose.material.icons.rounded.SmartToy
+import androidx.compose.material.icons.rounded.Speaker
 import androidx.compose.material.icons.rounded.SportsEsports
+import androidx.compose.material.icons.rounded.SportsFootball
 import androidx.compose.material.icons.rounded.SportsScore
 import androidx.compose.material.icons.rounded.SportsSoccer
+import androidx.compose.material.icons.rounded.SportsTennis
 import androidx.compose.material.icons.rounded.Star
+import androidx.compose.material.icons.rounded.Stars
 import androidx.compose.material.icons.rounded.Terminal
 import androidx.compose.material.icons.rounded.TheaterComedy
+import androidx.compose.material.icons.rounded.Thunderstorm
+import androidx.compose.material.icons.rounded.Weekend
 import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
@@ -81,7 +101,7 @@ class ThemePalettes private constructor(private val byId: Map<String, ThemePalet
             val accentIcon: ImageVector? = null,
         )
 
-        /** docs/DESIGN.md section 2, "Bundled themes". Keyed by pack id; adding a row is all a new bundled theme needs. */
+        /** docs/DESIGN.md section 2, "Bundled themes". Keyed by pack id; adding a row is all a new bundled theme needs, and it may come before its pack. */
         private val curated: Map<String, Curated> = mapOf(
             "harry-potter" to Curated(0xFFFEDB74, 0xFF1E2A4A, 0xFFD9A441, 0xFFEBDDB8, Icons.Rounded.AutoFixHigh),
             "sailor-moon" to Curated(0xFFFFA8D0, 0xFFC73A7C, 0xFF1B1F5E, 0xFFFFE9A8, Icons.Rounded.Bedtime, Icons.Rounded.Star),
@@ -111,10 +131,30 @@ class ThemePalettes private constructor(private val byId: Map<String, ThemePalet
             "science" to Curated(0xFFA3EBFF, 0xFF0B5270, 0xFF10314A, 0xFFD4F27A, Icons.Rounded.Science),
             "artificial-intelligence" to Curated(0xFF8788FC, 0xFF4030DC, 0xFF1A1A55, 0xFFA8F0E0, Icons.Rounded.Memory),
             "arts-and-literature" to Curated(0xFFF25D88, 0xFFCE2149, 0xFF2B2238, 0xFFFFE6C7, Icons.Rounded.Palette),
-            "sports-and-leisure" to Curated(0xFF7EB7FE, 0xFF1767D4, 0xFF14264F, 0xFFD9F36B, Icons.Rounded.SportsSoccer),
+            "sports-and-leisure" to Curated(0xFF7EB7FE, 0xFF1767D4, 0xFF14264F, 0xFFD9F36B, Icons.Rounded.SportsTennis),
             "international-cuisines" to Curated(0xFFCCAA05, 0xFFB45400, 0xFF3D2314, 0xFFFFE08A, Icons.Rounded.Restaurant),
             "financial-services" to Curated(0xFF62D28A, 0xFF08421C, 0xFF12302A, 0xFFF2D479, Icons.Rounded.Savings),
             "corporate-america" to Curated(0xFFCC83D2, 0xFF94498A, 0xFF241C33, 0xFFFFD3B0, Icons.Rounded.BusinessCenter),
+            "edm-2010s" to Curated(0xFFC06BFE, 0xFF5A17D2, 0xFF1E1238, 0xFFB8F5E6, Icons.Rounded.Headphones),
+            "classic-rock" to Curated(0xFFFB9A61, 0xFF7E3E1A, 0xFF2A1A16, 0xFFF3DDB0, Icons.Rounded.Speaker),
+            "pop-hits" to Curated(0xFFE099D8, 0xFFC2197B, 0xFF33143A, 0xFFFFE3C2, Icons.Rounded.MusicNote),
+            "hip-hop" to Curated(0xFFA9E842, 0xFF5A6709, 0xFF22261A, 0xFFF2E3B3, Icons.Rounded.Mic),
+            "pop-culture-80s" to Curated(0xFFEE56FD, 0xFF8F0FA2, 0xFF25123F, 0xFFBDF3F0, Icons.Rounded.Radio),
+            "pop-culture-90s" to Curated(0xFF1DE499, 0xFF0C5B21, 0xFF16283A, 0xFFFFD9C2, Icons.Rounded.Album),
+            "star-wars" to Curated(0xFFC9DBFF, 0xFF5D6470, 0xFF171B26, 0xFFF6E2CF, Icons.Rounded.Stars),
+            "friends" to Curated(0xFFB381FF, 0xFF6C46AA, 0xFF2B2140, 0xFFF7DFC1, Icons.Rounded.LocalCafe),
+            "the-office" to Curated(0xFFA8D8C8, 0xFF39675E, 0xFF1D2B2C, 0xFFF4EBD2, Icons.Rounded.Print),
+            "game-of-thrones" to Curated(0xFFFC7C22, 0xFF8A2C0D, 0xFF261A1A, 0xFFE6DFD3, Icons.Rounded.Fort),
+            "the-simpsons" to Curated(0xFFFFE753, 0xFF966C1E, 0xFF36281A, 0xFFFFF0C9, Icons.Rounded.Weekend),
+            "video-games" to Curated(0xFF7D99F2, 0xFF3351B8, 0xFF171E40, 0xFFC6F5DA, Icons.Rounded.Gamepad),
+            "general-knowledge" to Curated(0xFFE3FF2E, 0xFF48591D, 0xFF20281A, 0xFFFBEBB5, Icons.Rounded.Lightbulb),
+            "animals" to Curated(0xFFFFCE1F, 0xFF856A03, 0xFF30280F, 0xFFFFF1C4, Icons.Rounded.CrueltyFree),
+            "space" to Curated(0xFFD886FE, 0xFF59228B, 0xFF170F2E, 0xFFFFE1B0, Icons.Rounded.Rocket),
+            "mythology" to Curated(0xFFF3ECB8, 0xFF6A6253, 0xFF2A2622, 0xFFF2E6C6, Icons.Rounded.Thunderstorm),
+            "human-body" to Curated(0xFFEFB99A, 0xFF8F3A4F, 0xFF33161F, 0xFFFFDCCB, Icons.Rounded.MonitorHeart),
+            "technology" to Curated(0xFF79CAA8, 0xFF116F5E, 0xFF10292B, 0xFFE3F5B8, Icons.Rounded.Devices),
+            "nfl" to Curated(0xFFC98F3E, 0xFF66451F, 0xFF2B1D12, 0xFFF5E9D0, Icons.Rounded.SportsFootball),
+            "soccer" to Curated(0xFF58FDB7, 0xFF13703E, 0xFF12291F, 0xFFF3F0C4, Icons.Rounded.SportsSoccer),
         )
 
         /** The bundled themes with a look of their own. */

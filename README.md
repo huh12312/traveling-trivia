@@ -14,8 +14,9 @@ you have to set up.
     2000s Movies, Entertainment, Pop Culture
   - *TV shows:* The Big Bang Theory, Breaking Bad, Battlestar Galactica
   - *Video games:* Pokémon, Super Mario, The Legend of Zelda
+  - *Sports:* Sports & Leisure
   - *Knowledge:* American History, World History, Geography, Science & Nature, Arts & Literature,
-    Sports & Leisure, Artificial Intelligence, International Cuisines
+    Artificial Intelligence, International Cuisines
   - *Business & money:* Financial Services, Corporate America
 - **Easy to find**: themes are a compact list, grouped into categories such as Animation, TV shows and
   Knowledge that fold away with a tap. Jump to one category or search by name; themes you made are

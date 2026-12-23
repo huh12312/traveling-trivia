@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.data
 
+import io.github.huh12312.travelingtrivia.core.model.PackCategory
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -21,6 +22,8 @@ class ThemeCatalogTest {
         bundled("The Legend of Zelda", "games"),
         bundled("Futurama", "animation"),
         bundled("The Big Bang Theory", "tv"),
+        bundled("Classic Rock", "music"),
+        bundled("Sports & Leisure", "sports"),
         bundled("Artificial Intelligence", "knowledge"),
         bundled("Corporate America", "business"),
         own("grandma's kitchen"),
@@ -28,7 +31,8 @@ class ThemeCatalogTest {
     )
     private val labels = mapOf(
         ThemeGroup.MINE to "My themes", ThemeGroup.ANIMATION to "Animation", ThemeGroup.MOVIES to "Movies & pop culture",
-        ThemeGroup.TV to "TV shows", ThemeGroup.GAMES to "Video games", ThemeGroup.KNOWLEDGE to "Knowledge",
+        ThemeGroup.TV to "TV shows", ThemeGroup.GAMES to "Video games",
+        ThemeGroup.MUSIC to "Music", ThemeGroup.SPORTS to "Sports", ThemeGroup.KNOWLEDGE to "Knowledge",
         ThemeGroup.BUSINESS to "Business & money", ThemeGroup.OTHER to "More themes",
     )
 
@@ -38,12 +42,27 @@ class ThemeCatalogTest {
     fun `sections come in a fixed order with own themes first and empty ones left out`() {
         val sections = ThemeCatalog.sections(installed.shuffled())
         assertEquals(
-            listOf(ThemeGroup.MINE, ThemeGroup.ANIMATION, ThemeGroup.MOVIES, ThemeGroup.TV, ThemeGroup.GAMES, ThemeGroup.KNOWLEDGE, ThemeGroup.BUSINESS),
+            listOf(
+                ThemeGroup.MINE, ThemeGroup.ANIMATION, ThemeGroup.MOVIES, ThemeGroup.TV, ThemeGroup.GAMES, ThemeGroup.MUSIC, ThemeGroup.SPORTS,
+                ThemeGroup.KNOWLEDGE, ThemeGroup.BUSINESS,
+            ),
             sections.map { it.group },
         )
         assertEquals(installed.size, sections.sumOf { it.packs.size })
         assertFalse(ThemeCatalog.sections(installed.filter { it.origin == PackOrigin.BUNDLED }).any { it.group == ThemeGroup.MINE })
         assertEquals(emptyList(), ThemeCatalog.sections(emptyList()))
+    }
+
+    @Test
+    fun `every category has a heading, in the same order`() {
+        assertEquals(PackCategory.entries.toList(), ThemeGroup.entries.mapNotNull { it.category })
+    }
+
+    @Test
+    fun `a category without themes has no section`() {
+        val groups = ThemeCatalog.sections(installed.filter { it.pack.category != "music" }).map { it.group }
+        assertFalse(ThemeGroup.MUSIC in groups)
+        assertTrue(ThemeGroup.SPORTS in groups)
     }
 
     @Test
@@ -99,6 +118,8 @@ class ThemeCatalogTest {
     fun `search finds categories and initials`() {
         assertEquals(listOf("The Legend of Zelda", "Pokémon", "Super Mario"), search("video"))
         assertEquals(listOf("The Big Bang Theory"), search("tv"))
+        assertEquals(listOf("Classic Rock"), search("music"))
+        assertEquals(listOf("Sports & Leisure"), search("sports"))
         assertEquals(listOf("The Legend of Zelda"), search("games zelda"))
         assertEquals(listOf("Artificial Intelligence"), search("ai"))
         assertEquals(listOf("Lord of the Rings"), search("LOTR"))

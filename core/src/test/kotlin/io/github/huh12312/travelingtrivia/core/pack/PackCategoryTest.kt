@@ -18,7 +18,13 @@ class PackCategoryTest {
         val text = PackJson.encode(theme.copy(category = "tv"))
         assertEquals("tv", PackJson.decode(text).category)
         assertEquals(PackCategory.TV, PackCategory.of("tv"))
-        assertEquals(setOf("animation", "movies", "tv", "games", "knowledge", "business"), PackCategory.entries.map { it.key }.toSet())
+        assertEquals(PackCategory.MUSIC, PackCategory.of(PackJson.decode(PackJson.encode(theme.copy(category = "music"))).category))
+        assertEquals(PackCategory.SPORTS, PackCategory.of(PackJson.decode(PackJson.encode(theme.copy(category = "sports"))).category))
+    }
+
+    @Test
+    fun `categories are listed in the order the app shows them`() {
+        assertEquals(listOf("animation", "movies", "tv", "games", "music", "sports", "knowledge", "business"), PackCategory.entries.map { it.key })
     }
 
     @Test

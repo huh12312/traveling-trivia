@@ -50,6 +50,8 @@ app; packs generated on a device use exactly the same format.
 | `movies` | Movies & pop culture |
 | `tv` | TV shows |
 | `games` | Video games |
+| `music` | Music |
+| `sports` | Sports |
 | `knowledge` | Knowledge |
 | `business` | Business & money |
 

@@ -37,6 +37,8 @@ enum class PackCategory(val key: String) {
     MOVIES("movies"),
     TV("tv"),
     GAMES("games"),
+    MUSIC("music"),
+    SPORTS("sports"),
     KNOWLEDGE("knowledge"),
     BUSINESS("business"),
     ;

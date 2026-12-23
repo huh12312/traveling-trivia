@@ -73,6 +73,17 @@ class PaletteMathTest {
     }
 
     @Test
+    fun `a look without its pack and a pack without a look both work`() {
+        val alone = ThemePalettes.of(listOf("zelda" to "The Legend of Zelda"))
+        val all = ThemePalettes.of(bundled.map { it to it })
+        assertEquals(all["zelda"].neon, alone["zelda"].neon)
+        val mixed = ThemePalettes.of((bundled + "unheard-of").map { it to "Unheard of" })
+        assertEquals(null, mixed["unheard-of"].icon)
+        assertEquals("U", mixed["unheard-of"].initial)
+        assertReadsInTheDark("unheard-of", rgb(mixed["unheard-of"].neon))
+    }
+
+    @Test
     fun `no two bundled themes share a colour or an icon`() {
         val palettes = ThemePalettes.of(bundled.map { it to it })
         assertEquals(bundled.size, bundled.map { palettes[it].primary }.toSet().size)
@@ -155,15 +166,20 @@ class PaletteMathTest {
 
     private fun rgb(color: Color): Int = color.toArgb() and 0xFFFFFF
 
-    /** The bundled themes by the section of the theme list they appear in. */
+    /** The themes with a look of their own by the section of the theme list they appear in. Their packs may still be on the way. */
     private val shelves = listOf(
-        listOf("cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek"),
-        listOf("dc", "entertainment", "harry-potter", "lord-of-the-rings", "marvel", "movies-2000s", "pop-culture", "the-matrix"),
-        listOf("battlestar-galactica", "big-bang-theory", "breaking-bad"),
-        listOf("mario", "pokemon", "zelda"),
+        listOf("cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek", "the-simpsons"),
         listOf(
-            "american-history", "artificial-intelligence", "arts-and-literature", "geography", "international-cuisines", "science",
-            "sports-and-leisure", "world-history",
+            "dc", "entertainment", "harry-potter", "lord-of-the-rings", "marvel", "movies-2000s", "pop-culture", "pop-culture-80s", "pop-culture-90s",
+            "star-wars", "the-matrix",
+        ),
+        listOf("battlestar-galactica", "big-bang-theory", "breaking-bad", "friends", "game-of-thrones", "the-office"),
+        listOf("mario", "pokemon", "video-games", "zelda"),
+        listOf("classic-rock", "edm-2010s", "hip-hop", "pop-hits"),
+        listOf("nfl", "soccer", "sports-and-leisure"),
+        listOf(
+            "american-history", "animals", "artificial-intelligence", "arts-and-literature", "general-knowledge", "geography", "human-body",
+            "international-cuisines", "mythology", "science", "space", "technology", "world-history",
         ),
         listOf("corporate-america", "financial-services"),
     )

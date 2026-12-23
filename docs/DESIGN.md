@@ -104,10 +104,30 @@ filled with the palette's first colour and the icon takes its lightest.
 | Science & Nature | ice #A3EBFF | petrol blue #0B5270, ink #10314A, lime #D4F27A | flask (`Science`) |
 | Artificial Intelligence | ultramarine #8788FC | ultramarine #4030DC, midnight #1A1A55, mint #A8F0E0 | chip (`Memory`) |
 | Arts & Literature | crimson #F25D88 | crimson #CE2149, ink #2B2238, blush #FFE6C7 | painter's palette (`Palette`) |
-| Sports & Leisure | sky #7EB7FE | cobalt #1767D4, navy #14264F, lime #D9F36B | soccer ball (`SportsSoccer`) |
+| Sports & Leisure | sky #7EB7FE | cobalt #1767D4, navy #14264F, lime #D9F36B | tennis racket and ball (`SportsTennis`) |
 | International Cuisines | mustard #CCAA05 | paprika #B45400, cocoa #3D2314, saffron #FFE08A | fork and knife (`Restaurant`) |
 | Financial Services | mint #62D28A | bottle green #08421C, spruce #12302A, gold #F2D479 | piggy bank (`Savings`) |
 | Corporate America | mauve #CC83D2 | mauve #94498A, aubergine #241C33, peach #FFD3B0 | briefcase (`BusinessCenter`) |
+| 2010s EDM | ultraviolet #C06BFE | ultraviolet #5A17D2, midnight #1E1238, mint #B8F5E6 | headphones (`Headphones`) |
+| Classic Rock | amber glow #FB9A61 | tobacco #7E3E1A, walnut #2A1A16, cream #F3DDB0 | loudspeaker (`Speaker`) |
+| Pop Hits | sherbet #E099D8 | magenta #C2197B, plum #33143A, peach #FFE3C2 | music note (`MusicNote`) |
+| Hip-Hop & R&B | lime #A9E842 | olive #5A6709, soot #22261A, sand #F2E3B3 | microphone (`Mic`) |
+| 80s Pop Culture | laser violet #EE56FD | violet #8F0FA2, night #25123F, ice #BDF3F0 | radio (`Radio`) |
+| 90s Pop Culture | spearmint #1DE499 | bottle green #0C5B21, ink #16283A, peach #FFD9C2 | compact disc (`Album`) |
+| Star Wars | starlight #C9DBFF | hull grey #5D6470, void #171B26, dust #F6E2CF | star in a disc (`Stars`) |
+| Friends | wisteria #B381FF | wisteria #6C46AA, aubergine #2B2140, latte #F7DFC1 | coffee cup (`LocalCafe`) |
+| The Office | sage #A8D8C8 | spruce #39675E, slate #1D2B2C, paper #F4EBD2 | printer (`Print`) |
+| Game of Thrones | ember #FC7C22 | rust #8A2C0D, char #261A1A, ash #E6DFD3 | fortress (`Fort`) |
+| The Simpsons | butter #FFE753 | ochre #966C1E, cocoa #36281A, cream #FFF0C9 | sofa (`Weekend`) |
+| Video Games | periwinkle #7D99F2 | cobalt #3351B8, midnight #171E40, mint #C6F5DA | direction pad (`Gamepad`) |
+| General Knowledge | citron #E3FF2E | olive #48591D, forest #20281A, vanilla #FBEBB5 | light bulb (`Lightbulb`) |
+| Animals | marigold #FFCE1F | bronze #856A03, bark #30280F, straw #FFF1C4 | rabbit (`CrueltyFree`) |
+| Space & Astronomy | nebula #D886FE | nebula #59228B, deep space #170F2E, sunrise #FFE1B0 | rocket standing upright (`Rocket`) |
+| Mythology | marble #F3ECB8 | stone #6A6253, basalt #2A2622, marble #F2E6C6 | storm cloud (`Thunderstorm`) |
+| The Human Body | peach #EFB99A | rose #8F3A4F, garnet #33161F, blush #FFDCCB | heart monitor (`MonitorHeart`) |
+| Technology & the Internet | jade #79CAA8 | jade #116F5E, deep teal #10292B, lime #E3F5B8 | screen and phone (`Devices`) |
+| NFL Football | leather #C98F3E | saddle #66451F, peat #2B1D12, chalk #F5E9D0 | American football (`SportsFootball`) |
+| World Soccer | turf #58FDB7 | pitch green #13703E, hedge #12291F, floodlight #F3F0C4 | soccer ball (`SportsSoccer`) |
 
 Each neon colour is at least 4.5:1 on every dark surface, so it can also be text. Each light primary takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
 red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp, a
@@ -164,7 +184,7 @@ opens the theme's details. From Home a tap opens them. TalkBack stops once per r
 field and one row of chips stay put above the list (side by side on tablets and in landscape):
 
 - **Chips:** All, "Selected (3)" once anything is, then the categories that have themes: My themes, Animation, Movies & pop culture,
-  TV shows, Video games, Knowledge, Business & money. One at a time; the row scrolls sideways. A theme made or saved here is always
+  TV shows, Video games, Music, Sports, Knowledge, Business & money. One at a time; the row scrolls sideways. A theme made or saved here is always
   under My themes. TalkBack reads "Animation, 8 themes".
 - **All, no search:** the same categories as headings, each list by name, ignoring a leading "The". A heading shows
   how many themes it has ("2 of 8" once some are selected), stays at the top while they scroll, and folds them away when

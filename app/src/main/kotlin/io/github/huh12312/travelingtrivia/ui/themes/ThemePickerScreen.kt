@@ -409,6 +409,8 @@ private fun groupLabel(group: ThemeGroup): String = stringResource(
         ThemeGroup.MOVIES -> R.string.theme_group_movies
         ThemeGroup.TV -> R.string.theme_group_tv
         ThemeGroup.GAMES -> R.string.theme_group_games
+        ThemeGroup.MUSIC -> R.string.theme_group_music
+        ThemeGroup.SPORTS -> R.string.theme_group_sports
         ThemeGroup.KNOWLEDGE -> R.string.theme_group_knowledge
         ThemeGroup.BUSINESS -> R.string.theme_group_business
         ThemeGroup.OTHER -> R.string.theme_group_other

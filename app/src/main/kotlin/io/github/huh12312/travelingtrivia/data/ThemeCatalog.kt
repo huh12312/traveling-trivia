@@ -12,6 +12,8 @@ enum class ThemeGroup(val category: PackCategory? = null) {
     MOVIES(PackCategory.MOVIES),
     TV(PackCategory.TV),
     GAMES(PackCategory.GAMES),
+    MUSIC(PackCategory.MUSIC),
+    SPORTS(PackCategory.SPORTS),
     KNOWLEDGE(PackCategory.KNOWLEDGE),
     BUSINESS(PackCategory.BUSINESS),
 

@@ -3,12 +3,18 @@ package io.github.huh12312.travelingtrivia.core.pack
 import io.github.huh12312.travelingtrivia.core.model.PackCategory
 import java.io.File
 import kotlin.test.Test
+import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 import kotlin.test.fail
 
 /** Every pack shipped in content/packs must load and pass the validator. */
 class BundledPacksTest {
     private val dir = File(System.getProperty("packs.dir") ?: error("system property packs.dir is not set"))
+
+    @Test
+    fun `sports and leisure is a sports theme`() {
+        assertEquals(PackCategory.SPORTS, PackCategory.of(PackJson.decode(File(dir, "sports-and-leisure.json").readText()).category))
+    }
 
     @Test
     fun `every bundled pack is valid`() {
