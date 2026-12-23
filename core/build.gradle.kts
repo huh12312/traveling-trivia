@@ -28,6 +28,8 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
-    // Tests validate the bundled packs in content/packs.
-    systemProperty("packs.dir", rootProject.file("content/packs").absolutePath)
+    // Tests validate the bundled packs in content/packs, so an edited pack must run them again.
+    val packs = rootProject.file("content/packs")
+    inputs.dir(packs).withPropertyName("bundledPacks")
+    systemProperty("packs.dir", packs.absolutePath)
 }

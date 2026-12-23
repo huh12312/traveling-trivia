@@ -1,0 +1,3857 @@
+{
+  "id": "pixar",
+  "name": "Pixar",
+  "description": "Toys, monsters, robots, rats and big feelings from Pixar's feature films and shorts.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pix-e-001",
+      "difficulty": "easy",
+      "prompt": "What do the little green aliens in the arcade machine worship in Toy Story?",
+      "answer": "The Claw",
+      "aliases": [
+        "Claw",
+        "The crane"
+      ],
+      "distractors": [
+        "The Joystick",
+        "The Rocket",
+        "The Big Light"
+      ],
+      "fillIn": true,
+      "explanation": "They believe it decides who will go on to a better place.",
+      "tags": [
+        "objects",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-e-002",
+      "difficulty": "easy",
+      "prompt": "Which space-themed restaurant do Woody and Buzz try to reach in Toy Story?",
+      "answer": "Pizza Planet",
+      "aliases": [],
+      "distractors": [
+        "Rocket Burger",
+        "Star Diner",
+        "Galaxy Grill"
+      ],
+      "fillIn": true,
+      "explanation": "A Pizza Planet delivery truck went on to become a running in-joke in Pixar films.",
+      "tags": [
+        "places",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-e-003",
+      "difficulty": "easy",
+      "prompt": "Which dog in Toy Story has a metal spring for a body?",
+      "answer": "Slinky Dog",
+      "aliases": [
+        "Slinky",
+        "Slink"
+      ],
+      "distractors": [
+        "Scud",
+        "Buster",
+        "Buttercup"
+      ],
+      "fillIn": true,
+      "explanation": "He is one of Woody's most loyal friends and speaks with a Southern drawl.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the name of Woody's sweetheart, a porcelain shepherdess, in Toy Story?",
+      "answer": "Bo Peep",
+      "aliases": [
+        "Bo",
+        "Little Bo Peep"
+      ],
+      "distractors": [
+        "Jessie",
+        "Gabby Gabby",
+        "Dolly"
+      ],
+      "fillIn": true,
+      "explanation": "She began as part of a bedside lamp in Andy's sister's room.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-005",
+      "difficulty": "easy",
+      "prompt": "What is the name of Woody's trusty horse in Toy Story 2?",
+      "answer": "Bullseye",
+      "aliases": [],
+      "distractors": [
+        "Buttercup",
+        "Silver",
+        "Trigger"
+      ],
+      "fillIn": true,
+      "explanation": "He cannot talk, but he acts a lot like an excitable puppy.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the name of the toy Bonnie makes from a spork in Toy Story 4?",
+      "answer": "Forky",
+      "aliases": [],
+      "distractors": [
+        "Sporky",
+        "Knifey",
+        "Spoony"
+      ],
+      "fillIn": true,
+      "explanation": "Bonnie gives him googly eyes, pipe-cleaner arms and popsicle-stick feet.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-007",
+      "difficulty": "easy",
+      "prompt": "In Toy Story, which word completes Buzz's catchphrase, \"To infinity and...\"?",
+      "answer": "Beyond",
+      "aliases": [],
+      "distractors": [
+        "Forever",
+        "Back",
+        "Upward"
+      ],
+      "fillIn": true,
+      "explanation": "He says it before leaping off Andy's bed to prove he can fly.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-008",
+      "difficulty": "easy",
+      "prompt": "What kind of household object is Hamm in Toy Story?",
+      "answer": "A piggy bank",
+      "aliases": [
+        "Money box",
+        "Pig bank",
+        "Coin bank"
+      ],
+      "distractors": [
+        "A cookie jar",
+        "A salt shaker",
+        "An alarm clock"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps his cork in place to stop his coins from falling out.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-009",
+      "difficulty": "easy",
+      "prompt": "At the start of Monsters, Inc., what do monsters collect from children to make energy?",
+      "answer": "Screams",
+      "aliases": [
+        "Scream",
+        "Screaming",
+        "Children's screams"
+      ],
+      "distractors": [
+        "Tears",
+        "Dreams",
+        "Secrets"
+      ],
+      "fillIn": true,
+      "explanation": "Yellow canisters beside each door store the energy until the city needs it.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-e-010",
+      "difficulty": "easy",
+      "prompt": "How many eyes does Mike Wazowski have in Monsters, Inc.?",
+      "answer": "One",
+      "aliases": [
+        "1 eye"
+      ],
+      "distractors": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "His single huge eye takes up most of his round green body.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-011",
+      "difficulty": "easy",
+      "prompt": "What do the monsters step through to reach children's bedrooms in Monsters, Inc.?",
+      "answer": "Closet doors",
+      "aliases": [
+        "Doors",
+        "Closets",
+        "Closet",
+        "Wardrobe doors",
+        "Wardrobes"
+      ],
+      "distractors": [
+        "Mirrors",
+        "Chimneys",
+        "Windows"
+      ],
+      "fillIn": true,
+      "explanation": "The doors are stored in a vast door vault, where they ride on a giant conveyor system inside the factory.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-e-012",
+      "difficulty": "easy",
+      "prompt": "What does Boo call Sulley in Monsters, Inc.?",
+      "answer": "Kitty",
+      "aliases": [],
+      "distractors": [
+        "Doggy",
+        "Teddy",
+        "Daddy"
+      ],
+      "fillIn": true,
+      "explanation": "To a toddler, a big furry monster with a tail looks like a giant cat.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-013",
+      "difficulty": "easy",
+      "prompt": "Which of Nemo's body parts is smaller than usual in Finding Nemo?",
+      "answer": "A fin",
+      "aliases": [
+        "His right fin",
+        "Right fin",
+        "His fin",
+        "Lucky fin",
+        "One fin"
+      ],
+      "distractors": [
+        "His tail",
+        "An eye",
+        "His mouth"
+      ],
+      "fillIn": true,
+      "explanation": "His dad calls it his lucky one, although he worries that it makes Nemo a weak swimmer.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-014",
+      "difficulty": "easy",
+      "prompt": "Which word do the seagulls squawk over and over in Finding Nemo?",
+      "answer": "Mine",
+      "aliases": [],
+      "distractors": [
+        "Food",
+        "Fish",
+        "Catch"
+      ],
+      "fillIn": true,
+      "explanation": "The greedy gulls shout it at anything that looks good to eat.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-015",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Crush, who gives Marlin and Dory a ride in Finding Nemo?",
+      "answer": "Sea turtle",
+      "aliases": [
+        "Turtle",
+        "Green sea turtle"
+      ],
+      "distractors": [
+        "Dolphin",
+        "Manta ray",
+        "Seal"
+      ],
+      "fillIn": true,
+      "explanation": "He says he is 150 years old and talks like a laid-back surfer.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-016",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Hank, Dory's grumpy helper in Finding Dory?",
+      "answer": "Octopus",
+      "aliases": [
+        "Septopus"
+      ],
+      "distractors": [
+        "Squid",
+        "Lobster",
+        "Sea lion"
+      ],
+      "fillIn": true,
+      "explanation": "He has lost an arm, so Dory jokes that he should have a different name.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-017",
+      "difficulty": "easy",
+      "prompt": "Besides making force fields, what can Violet do in The Incredibles?",
+      "answer": "Turn invisible",
+      "aliases": [
+        "Invisibility",
+        "Become invisible",
+        "Go invisible",
+        "Disappear",
+        "Vanish"
+      ],
+      "distractors": [
+        "Read minds",
+        "Fly",
+        "Walk through walls"
+      ],
+      "fillIn": true,
+      "explanation": "At first her ordinary clothes stay visible, so she needs a special suit.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-018",
+      "difficulty": "easy",
+      "prompt": "What is Dash's superpower in The Incredibles?",
+      "answer": "Super speed",
+      "aliases": [
+        "Speed",
+        "Superhuman speed",
+        "Running fast",
+        "Super fast running"
+      ],
+      "distractors": [
+        "Super strength",
+        "Flight",
+        "X-ray vision"
+      ],
+      "fillIn": true,
+      "explanation": "He discovers that he is fast enough to run across water.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-019",
+      "difficulty": "easy",
+      "prompt": "What is the name of the family's baby in The Incredibles?",
+      "answer": "Jack-Jack",
+      "aliases": [
+        "Jack",
+        "Jack-Jack Parr",
+        "John Jackson Parr"
+      ],
+      "distractors": [
+        "Buddy",
+        "Rusty",
+        "Max"
+      ],
+      "fillIn": true,
+      "explanation": "His family thinks he has no powers, until a villain tries to kidnap him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-020",
+      "difficulty": "easy",
+      "prompt": "Which animal does the baby battle in the backyard in Incredibles 2?",
+      "answer": "Raccoon",
+      "aliases": [
+        "A trash panda"
+      ],
+      "distractors": [
+        "Squirrel",
+        "Skunk",
+        "Fox"
+      ],
+      "fillIn": true,
+      "explanation": "The fight breaks out when the masked animal goes raiding the family's trash can.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-021",
+      "difficulty": "easy",
+      "prompt": "Which emotion has flames bursting out of his head in Inside Out?",
+      "answer": "Anger",
+      "aliases": [],
+      "distractors": [
+        "Fear",
+        "Disgust",
+        "Sadness"
+      ],
+      "fillIn": true,
+      "explanation": "He is short, red and square, and reads newspapers with alarming headlines.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-022",
+      "difficulty": "easy",
+      "prompt": "Which new orange emotion takes over the control console in Inside Out 2?",
+      "answer": "Anxiety",
+      "aliases": [],
+      "distractors": [
+        "Envy",
+        "Ennui",
+        "Embarrassment"
+      ],
+      "fillIn": true,
+      "explanation": "She is always planning for everything that could possibly go wrong.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-e-023",
+      "difficulty": "easy",
+      "prompt": "What is the name of Riley's old imaginary friend in Inside Out?",
+      "answer": "Bing Bong",
+      "aliases": [],
+      "distractors": [
+        "Bloofy",
+        "Jangles",
+        "Pouchy"
+      ],
+      "fillIn": true,
+      "explanation": "He wears a tiny hat and a bow tie, and hopes Riley will remember him one day.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-024",
+      "difficulty": "easy",
+      "prompt": "Which kind of animal always distracts the talking dog Dug in Up?",
+      "answer": "Squirrel",
+      "aliases": [
+        "Squirrels"
+      ],
+      "distractors": [
+        "Rabbit",
+        "Cat",
+        "Duck"
+      ],
+      "fillIn": true,
+      "explanation": "He can stop in the middle of a sentence to stare at one.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-025",
+      "difficulty": "easy",
+      "prompt": "Which scouting-style group does Russell belong to in Up?",
+      "answer": "Wilderness Explorers",
+      "aliases": [
+        "Wilderness Explorer",
+        "The Wilderness Explorers"
+      ],
+      "distractors": [
+        "Trail Rangers",
+        "Adventure Scouts",
+        "Forest Pioneers"
+      ],
+      "fillIn": false,
+      "explanation": "He knocks on Carl's door hoping to earn his last missing badge.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-026",
+      "difficulty": "easy",
+      "prompt": "What kind of creature is Kevin in Up?",
+      "answer": "A bird",
+      "aliases": [
+        "Giant bird",
+        "Snipe",
+        "Exotic bird"
+      ],
+      "distractors": [
+        "A dog",
+        "A lizard",
+        "A monkey"
+      ],
+      "fillIn": true,
+      "explanation": "Russell tempts the tall, colorful creature out of the jungle with chocolate.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-027",
+      "difficulty": "easy",
+      "prompt": "What does the robot WALL-E crush into neat cubes in WALL-E?",
+      "answer": "Trash",
+      "aliases": [
+        "Garbage",
+        "Rubbish",
+        "Junk",
+        "Waste",
+        "Litter"
+      ],
+      "distractors": [
+        "Cars",
+        "Rocks",
+        "Sand"
+      ],
+      "fillIn": true,
+      "explanation": "He stacks the cubes into towers as tall as skyscrapers.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-e-028",
+      "difficulty": "easy",
+      "prompt": "What kind of creature is WALL-E's pet and only companion on Earth in WALL-E?",
+      "answer": "Cockroach",
+      "aliases": [
+        "Roach"
+      ],
+      "distractors": [
+        "Rat",
+        "Lizard",
+        "Pigeon"
+      ],
+      "fillIn": true,
+      "explanation": "It survives being run over by WALL-E and loves cream-filled snack cakes.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-029",
+      "difficulty": "easy",
+      "prompt": "Which living thing does WALL-E find on the ruined Earth and give to EVE in WALL-E?",
+      "answer": "A plant",
+      "aliases": [
+        "Seedling",
+        "Green plant",
+        "Sprout",
+        "Small plant"
+      ],
+      "distractors": [
+        "A kitten",
+        "A fish",
+        "A butterfly"
+      ],
+      "fillIn": true,
+      "explanation": "It proves that life on Earth is possible again, so humans can come home.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-e-030",
+      "difficulty": "easy",
+      "prompt": "In which city does Remy become a chef in Ratatouille?",
+      "answer": "Paris",
+      "aliases": [
+        "Paris, France"
+      ],
+      "distractors": [
+        "Lyon",
+        "Rome",
+        "London"
+      ],
+      "fillIn": true,
+      "explanation": "Remy comes out of the sewers and is amazed to see the Eiffel Tower nearby.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-e-031",
+      "difficulty": "easy",
+      "prompt": "According to the famous chef Remy admires in Ratatouille, anyone can do what?",
+      "answer": "Cook",
+      "aliases": [
+        "Anyone can cook",
+        "Be a chef"
+      ],
+      "distractors": [
+        "Dance",
+        "Paint",
+        "Sing"
+      ],
+      "fillIn": true,
+      "explanation": "The words are also the title of the chef's cookbook.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-032",
+      "difficulty": "easy",
+      "prompt": "During which holiday does the story of Coco take place?",
+      "answer": "Day of the Dead",
+      "aliases": [
+        "Día de los Muertos",
+        "Día de Muertos"
+      ],
+      "distractors": [
+        "Three Kings' Day",
+        "Cinco de Mayo",
+        "Halloween"
+      ],
+      "fillIn": true,
+      "explanation": "Families set out photos and food to welcome the spirits of their relatives.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-033",
+      "difficulty": "easy",
+      "prompt": "What do the residents of the Land of the Dead look like in Coco?",
+      "answer": "Skeletons",
+      "aliases": [
+        "Skeleton",
+        "Bones",
+        "Skulls"
+      ],
+      "distractors": [
+        "Ghosts",
+        "Mummies",
+        "Shadows"
+      ],
+      "fillIn": true,
+      "explanation": "Miguel paints his face so that he can blend in with them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-e-034",
+      "difficulty": "easy",
+      "prompt": "How is Mama Coco related to Miguel in Coco?",
+      "answer": "She is his great-grandmother",
+      "aliases": [
+        "Great-grandmother",
+        "Great grandma",
+        "His great-grandmother"
+      ],
+      "distractors": [
+        "She is his grandmother",
+        "She is his great-aunt",
+        "She is his aunt"
+      ],
+      "fillIn": false,
+      "explanation": "She is the oldest living member of the family and often forgets who people are.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-035",
+      "difficulty": "easy",
+      "prompt": "Which insects force the ants to gather food for them every year in A Bug's Life?",
+      "answer": "Grasshoppers",
+      "aliases": [
+        "Grasshopper"
+      ],
+      "distractors": [
+        "Wasps",
+        "Beetles",
+        "Spiders"
+      ],
+      "fillIn": true,
+      "explanation": "The ants greatly outnumber the gang, but have never dared to stand up to it.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-e-036",
+      "difficulty": "easy",
+      "prompt": "What kind of creature is the hungry circus performer Heimlich in A Bug's Life?",
+      "answer": "Caterpillar",
+      "aliases": [],
+      "distractors": [
+        "Snail",
+        "Beetle",
+        "Centipede"
+      ],
+      "fillIn": true,
+      "explanation": "He dreams of the day he will become a beautiful butterfly.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-037",
+      "difficulty": "easy",
+      "prompt": "Which animal does Merida's mother turn into in Brave?",
+      "answer": "A bear",
+      "aliases": [
+        "Black bear"
+      ],
+      "distractors": [
+        "A wolf",
+        "A deer",
+        "A horse"
+      ],
+      "fillIn": true,
+      "explanation": "Merida wanted a spell that would change her mother's mind, not her shape.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-038",
+      "difficulty": "easy",
+      "prompt": "What color is Merida's wild, curly hair in Brave?",
+      "answer": "Red",
+      "aliases": [
+        "Ginger",
+        "Red-orange",
+        "Auburn"
+      ],
+      "distractors": [
+        "Blonde",
+        "Black",
+        "Brown"
+      ],
+      "fillIn": true,
+      "explanation": "Pixar created new software to make all those springy curls move.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-039",
+      "difficulty": "easy",
+      "prompt": "Which instrument does Joe Gardner play in Soul?",
+      "answer": "Piano",
+      "aliases": [
+        "The piano",
+        "Jazz piano",
+        "Keyboard"
+      ],
+      "distractors": [
+        "Trumpet",
+        "Drums",
+        "Guitar"
+      ],
+      "fillIn": true,
+      "explanation": "Joe teaches a school band, but longs to be a professional jazz player.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-e-040",
+      "difficulty": "easy",
+      "prompt": "Joe's soul ends up in the body of which kind of animal in Soul?",
+      "answer": "A cat",
+      "aliases": [
+        "Cat",
+        "Therapy cat"
+      ],
+      "distractors": [
+        "A dog",
+        "A pigeon",
+        "A rat"
+      ],
+      "fillIn": true,
+      "explanation": "The animal was sitting on Joe's hospital bed when his soul fell back to Earth.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-041",
+      "difficulty": "easy",
+      "prompt": "What are Luca and Alberto secretly in Luca?",
+      "answer": "Sea monsters",
+      "aliases": [
+        "Sea monster",
+        "Sea creatures"
+      ],
+      "distractors": [
+        "Ghosts",
+        "Wizards",
+        "Aliens"
+      ],
+      "fillIn": true,
+      "explanation": "They look like ordinary boys on dry land, but getting wet reveals their scales.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-042",
+      "difficulty": "easy",
+      "prompt": "What does Mei turn into when she gets emotional in Turning Red?",
+      "answer": "Red panda",
+      "aliases": [
+        "Giant red panda",
+        "A big red panda"
+      ],
+      "distractors": [
+        "Red fox",
+        "Red squirrel",
+        "Raccoon"
+      ],
+      "fillIn": true,
+      "explanation": "The change is passed down through the women in her family.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-043",
+      "difficulty": "easy",
+      "prompt": "What kind of fantasy creatures are the brothers Ian and Barley in Onward?",
+      "answer": "Elves",
+      "aliases": [
+        "Elf"
+      ],
+      "distractors": [
+        "Trolls",
+        "Goblins",
+        "Gnomes"
+      ],
+      "fillIn": true,
+      "explanation": "They live in a modern suburb where magic has mostly been forgotten.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-044",
+      "difficulty": "easy",
+      "prompt": "Ember, the heroine of Elemental, is made of fire. Which element is Wade made of?",
+      "answer": "Water",
+      "aliases": [],
+      "distractors": [
+        "Air",
+        "Earth",
+        "Ice"
+      ],
+      "fillIn": true,
+      "explanation": "The couple worry that touching each other would be dangerous for them both.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-045",
+      "difficulty": "easy",
+      "prompt": "What does Elio hope will abduct him from Earth in Elio?",
+      "answer": "Aliens",
+      "aliases": [
+        "Alien",
+        "Extraterrestrials",
+        "A UFO",
+        "An alien"
+      ],
+      "distractors": [
+        "Pirates",
+        "Robots",
+        "Time travelers"
+      ],
+      "fillIn": true,
+      "explanation": "He lies on the beach with a message written in the sand, begging to be taken.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-e-046",
+      "difficulty": "easy",
+      "prompt": "What kind of creature is Arlo's wild, growling friend Spot in The Good Dinosaur?",
+      "answer": "A human boy",
+      "aliases": [
+        "Human",
+        "Boy",
+        "Caveboy",
+        "Human child",
+        "Caveman"
+      ],
+      "distractors": [
+        "A wolf cub",
+        "A baby raptor",
+        "A saber-toothed cat"
+      ],
+      "fillIn": true,
+      "explanation": "The film swaps the usual roles, so the dinosaur talks and Spot acts like a pet dog.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the name of the boy who owns Woody and Buzz in Toy Story?",
+      "answer": "Andy",
+      "aliases": [
+        "Andy Davis"
+      ],
+      "distractors": [
+        "Sid",
+        "Russell",
+        "Miguel"
+      ],
+      "fillIn": true,
+      "explanation": "He writes his name on the sole of each favorite toy's foot.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-048",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Bruce, who insists that fish are friends, not food, in Finding Nemo?",
+      "answer": "A shark",
+      "aliases": [
+        "Shark",
+        "Great white shark",
+        "A great white shark",
+        "Great white"
+      ],
+      "distractors": [
+        "A barracuda",
+        "A swordfish",
+        "A moray eel"
+      ],
+      "fillIn": true,
+      "explanation": "He runs a support group for sharks who are trying to give up eating fish.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-e-049",
+      "difficulty": "easy",
+      "prompt": "Which household object hops across the screen in Pixar's opening logo?",
+      "answer": "A desk lamp",
+      "aliases": [
+        "Lamp",
+        "Luxo lamp",
+        "Table lamp",
+        "Luxo Jr."
+      ],
+      "distractors": [
+        "A toaster",
+        "An alarm clock",
+        "A teapot"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from an early short and squashes one of the letters in the studio's name.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-e-050",
+      "difficulty": "easy",
+      "prompt": "Which entertainment company bought Pixar in 2006?",
+      "answer": "The Walt Disney Company",
+      "aliases": [
+        "Disney",
+        "Walt Disney"
+      ],
+      "distractors": [
+        "Warner Bros.",
+        "DreamWorks",
+        "Universal"
+      ],
+      "fillIn": true,
+      "explanation": "It had already released Pixar's films in theaters for more than ten years.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of Andy's little sister in Toy Story?",
+      "answer": "Molly",
+      "aliases": [
+        "Molly Davis"
+      ],
+      "distractors": [
+        "Hannah",
+        "Bonnie",
+        "Emily"
+      ],
+      "fillIn": true,
+      "explanation": "She is a baby in the first film, and Bo Peep's lamp belongs to her.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-002",
+      "difficulty": "medium",
+      "prompt": "What kind of Old West character is Stinky Pete meant to be in Toy Story 2?",
+      "answer": "Prospector",
+      "aliases": [
+        "Gold prospector",
+        "Gold miner",
+        "Miner"
+      ],
+      "distractors": [
+        "Blacksmith",
+        "Outlaw",
+        "Banker"
+      ],
+      "fillIn": true,
+      "explanation": "He has never been taken out of his box and carries a tiny pickaxe.",
+      "tags": [
+        "villains",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-003",
+      "difficulty": "medium",
+      "prompt": "Which song plays while Jessie remembers her first owner in Toy Story 2?",
+      "answer": "When She Loved Me",
+      "aliases": [],
+      "distractors": [
+        "You've Got a Friend in Me",
+        "I Will Go Sailing No More",
+        "We Belong Together"
+      ],
+      "fillIn": false,
+      "explanation": "Sarah McLachlan sings it, and it was nominated for an Academy Award.",
+      "tags": [
+        "music",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-004",
+      "difficulty": "medium",
+      "prompt": "Which motorcycle stuntman toy from Canada helps Woody in Toy Story 4?",
+      "answer": "Duke Caboom",
+      "aliases": [
+        "Duke"
+      ],
+      "distractors": [
+        "Combat Carl",
+        "Rocky Gibraltar",
+        "Axel"
+      ],
+      "fillIn": true,
+      "explanation": "His first owner gave him up because he could not jump as far as the TV ad promised.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-005",
+      "difficulty": "medium",
+      "prompt": "Which doll in the antique store wants Woody's voice box in Toy Story 4?",
+      "answer": "Gabby Gabby",
+      "aliases": [],
+      "distractors": [
+        "Dolly",
+        "Barbie",
+        "Giggle McDimples"
+      ],
+      "fillIn": true,
+      "explanation": "Her own was faulty when she left the factory, so no child ever took her home.",
+      "tags": [
+        "villains",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-006",
+      "difficulty": "medium",
+      "prompt": "Which language does Buzz start speaking after his switch is flipped in Toy Story 3?",
+      "answer": "Spanish",
+      "aliases": [],
+      "distractors": [
+        "French",
+        "Italian",
+        "Portuguese"
+      ],
+      "fillIn": true,
+      "explanation": "In this mode Buzz becomes a dramatic, dancing romantic who is charmed by Jessie.",
+      "tags": [
+        "plot",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-007",
+      "difficulty": "medium",
+      "prompt": "What are the toys sliding toward when they hold hands at the dump in Toy Story 3?",
+      "answer": "An incinerator",
+      "aliases": [
+        "Furnace",
+        "Fire pit"
+      ],
+      "distractors": [
+        "A car crusher",
+        "A swamp",
+        "A trash barge"
+      ],
+      "fillIn": true,
+      "explanation": "Their squeaky three-eyed friends save everyone at the last second from above.",
+      "tags": [
+        "plot",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-008",
+      "difficulty": "medium",
+      "prompt": "Who provides the voice of Woody in the film Toy Story?",
+      "answer": "Tom Hanks",
+      "aliases": [],
+      "distractors": [
+        "Tim Allen",
+        "Billy Crystal",
+        "Tom Cruise"
+      ],
+      "fillIn": true,
+      "explanation": "His brother Jim has often voiced Woody in video games and toys.",
+      "tags": [
+        "behind-the-scenes",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-m-009",
+      "difficulty": "medium",
+      "prompt": "Which fraternity do Mike and Sulley join in Monsters University?",
+      "answer": "Oozma Kappa",
+      "aliases": [
+        "OK"
+      ],
+      "distractors": [
+        "Roar Omega Roar",
+        "Jaws Theta Chi",
+        "Slugma Slugma Kappa"
+      ],
+      "fillIn": true,
+      "explanation": "It is made up of students nobody else wanted, and meets at a member's mother's house.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-m-010",
+      "difficulty": "medium",
+      "prompt": "Which many-legged monster runs the company in Monsters, Inc.?",
+      "answer": "Mr. Waternoose",
+      "aliases": [
+        "Waternoose",
+        "Henry J. Waternoose",
+        "Henry J. Waternoose III"
+      ],
+      "distractors": [
+        "Mr. Fungus",
+        "Mr. Bile",
+        "Mr. Sanderson"
+      ],
+      "fillIn": true,
+      "explanation": "He seems like a kindly boss, but would do anything to save his family's business.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-011",
+      "difficulty": "medium",
+      "prompt": "Which frozen treat does the Abominable Snowman offer his guests in Monsters, Inc.?",
+      "answer": "Snow cones",
+      "aliases": [
+        "Snow cone",
+        "Lemon snow cones",
+        "Yellow snow cones",
+        "Shaved ice"
+      ],
+      "distractors": [
+        "Popsicles",
+        "Ice cream sundaes",
+        "Milkshakes"
+      ],
+      "fillIn": true,
+      "explanation": "He quickly promises them that the yellow ones are lemon.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-012",
+      "difficulty": "medium",
+      "prompt": "Which slug-like clerk keeps nagging Mike about his paperwork in Monsters, Inc.?",
+      "answer": "Roz",
+      "aliases": [],
+      "distractors": [
+        "Celia",
+        "Flint",
+        "Smitty"
+      ],
+      "fillIn": true,
+      "explanation": "She has a gravelly voice and tells Mike that she is always watching.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-013",
+      "difficulty": "medium",
+      "prompt": "What is the name of the dentist's fish-shaking niece in Finding Nemo?",
+      "answer": "Darla",
+      "aliases": [
+        "Darla Sherman"
+      ],
+      "distractors": [
+        "Pearl",
+        "Bonnie",
+        "Molly"
+      ],
+      "fillIn": true,
+      "explanation": "The tank fish are terrified of her because she shook her last pet too hard.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-014",
+      "difficulty": "medium",
+      "prompt": "Which scarred fish leads the tank gang in Finding Nemo?",
+      "answer": "Gill",
+      "aliases": [],
+      "distractors": [
+        "Bloat",
+        "Gurgle",
+        "Bubbles"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Moorish idol who was taken from the ocean and longs to go back.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-015",
+      "difficulty": "medium",
+      "prompt": "Which ocean current do the turtles ride in Finding Nemo?",
+      "answer": "East Australian Current",
+      "aliases": [
+        "EAC",
+        "The EAC",
+        "Eastern Australian Current"
+      ],
+      "distractors": [
+        "Gulf Stream",
+        "Great Barrier Current",
+        "South Pacific Current"
+      ],
+      "fillIn": false,
+      "explanation": "The turtles ride it like a fast undersea highway, carrying Marlin and Dory toward Sydney.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-m-016",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Destiny, Dory's old friend in Finding Dory?",
+      "answer": "Whale shark",
+      "aliases": [],
+      "distractors": [
+        "Beluga whale",
+        "Blue whale",
+        "Tiger shark"
+      ],
+      "fillIn": true,
+      "explanation": "She is nearsighted and often swims straight into the walls of her pool.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-m-017",
+      "difficulty": "medium",
+      "prompt": "What is Frozone's real name in The Incredibles?",
+      "answer": "Lucius Best",
+      "aliases": [
+        "Lucius"
+      ],
+      "distractors": [
+        "Rick Dicker",
+        "Gilbert Huph",
+        "Tony Rydinger"
+      ],
+      "fillIn": true,
+      "explanation": "He and Bob pretend to go bowling so that they can secretly do hero work.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the villain's giant learning robot called in The Incredibles?",
+      "answer": "Omnidroid",
+      "aliases": [
+        "The Omnidroid"
+      ],
+      "distractors": [
+        "Megatron",
+        "Destructobot",
+        "Robosaur"
+      ],
+      "fillIn": true,
+      "explanation": "Each version was tested against real superheroes to make it smarter.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-019",
+      "difficulty": "medium",
+      "prompt": "Which mole-like villain drills up from below at the end of The Incredibles?",
+      "answer": "The Underminer",
+      "aliases": [
+        "Underminer"
+      ],
+      "distractors": [
+        "Bomb Voyage",
+        "Screenslaver",
+        "The Burrower"
+      ],
+      "fillIn": true,
+      "explanation": "He declares war on peace and happiness, and the sequel begins with the fight.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-020",
+      "difficulty": "medium",
+      "prompt": "In which kind of business does Bob Parr have a dull desk job in The Incredibles?",
+      "answer": "Insurance",
+      "aliases": [
+        "Insurance company",
+        "An insurance company"
+      ],
+      "distractors": [
+        "Banking",
+        "Advertising",
+        "Real estate"
+      ],
+      "fillIn": true,
+      "explanation": "He secretly explains to customers how to get their claims paid.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-m-021",
+      "difficulty": "medium",
+      "prompt": "What does Bing Bong cry instead of tears in Inside Out?",
+      "answer": "Candy",
+      "aliases": [
+        "Sweets",
+        "Candies",
+        "Pieces of candy"
+      ],
+      "distractors": [
+        "Glitter",
+        "Bubbles",
+        "Popcorn"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Joy to try the caramel ones.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-022",
+      "difficulty": "medium",
+      "prompt": "Which topping ruins the first pizza Riley sees in San Francisco in Inside Out?",
+      "answer": "Broccoli",
+      "aliases": [],
+      "distractors": [
+        "Pineapple",
+        "Anchovies",
+        "Olives"
+      ],
+      "fillIn": true,
+      "explanation": "Some foreign versions of the film used green peppers, which children there disliked more.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-023",
+      "difficulty": "medium",
+      "prompt": "Which bored new emotion spends her time lounging on a phone in Inside Out 2?",
+      "answer": "Ennui",
+      "aliases": [
+        "Boredom"
+      ],
+      "distractors": [
+        "Envy",
+        "Nostalgia",
+        "Embarrassment"
+      ],
+      "fillIn": true,
+      "explanation": "She works the control console with an app so she never has to leave the couch.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-024",
+      "difficulty": "medium",
+      "prompt": "Which famous explorer turns out to be the villain of Up?",
+      "answer": "Charles Muntz",
+      "aliases": [
+        "Muntz"
+      ],
+      "distractors": [
+        "Percy Fairfax",
+        "Edmund Locke",
+        "Rex Harding"
+      ],
+      "fillIn": true,
+      "explanation": "He was Carl's childhood hero, and has hunted the same rare creature for decades.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-025",
+      "difficulty": "medium",
+      "prompt": "Ellie's homemade badge in Up is made from the cap of which drink?",
+      "answer": "Grape soda",
+      "aliases": [
+        "Grape",
+        "Grape pop"
+      ],
+      "distractors": [
+        "Orange soda",
+        "Root beer",
+        "Cream soda"
+      ],
+      "fillIn": true,
+      "explanation": "Carl wears it for years, then pins it on Russell at the end of the film.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-026",
+      "difficulty": "medium",
+      "prompt": "Which giant corporation covered the Earth with stores and garbage in WALL-E?",
+      "answer": "Buy n Large",
+      "aliases": [
+        "BnL",
+        "Buy and Large",
+        "Buy 'n' Large"
+      ],
+      "distractors": [
+        "Mega Mart World",
+        "Stock n Save",
+        "Global Goods"
+      ],
+      "fillIn": false,
+      "explanation": "It also built the starships that carried people away from the mess it had made.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-m-027",
+      "difficulty": "medium",
+      "prompt": "What does WALL-E use to push himself through space when he dances with EVE in WALL-E?",
+      "answer": "Fire extinguisher",
+      "aliases": [
+        "A fire extinguisher"
+      ],
+      "distractors": [
+        "Leaf blower",
+        "Rocket pack",
+        "Balloon"
+      ],
+      "fillIn": true,
+      "explanation": "He grabbed it just in time to escape an exploding pod.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-028",
+      "difficulty": "medium",
+      "prompt": "Which robot, shaped like a ship's steering wheel, is the villain of WALL-E?",
+      "answer": "AUTO",
+      "aliases": [
+        "Otto",
+        "The autopilot",
+        "Autopilot"
+      ],
+      "distractors": [
+        "GO-4",
+        "M-O",
+        "SECUR-T"
+      ],
+      "fillIn": true,
+      "explanation": "He is following an old secret order never to bring people back to Earth.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-029",
+      "difficulty": "medium",
+      "prompt": "Which tough cook teaches Linguini how to work in the kitchen in Ratatouille?",
+      "answer": "Colette",
+      "aliases": [
+        "Colette Tatou"
+      ],
+      "distractors": [
+        "Renata",
+        "Solene",
+        "Mabel"
+      ],
+      "fillIn": true,
+      "explanation": "She is the only woman among the cooks, and says she had to fight for her place.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the name of the short, bad-tempered head chef in Ratatouille?",
+      "answer": "Skinner",
+      "aliases": [
+        "Chef Skinner"
+      ],
+      "distractors": [
+        "Horst",
+        "Lalo",
+        "Larousse"
+      ],
+      "fillIn": true,
+      "explanation": "He uses the restaurant's famous name to sell cheap frozen meals.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-031",
+      "difficulty": "medium",
+      "prompt": "Which late chef appears to Remy as an imaginary guide in Ratatouille?",
+      "answer": "Auguste Gusteau",
+      "aliases": [
+        "Gusteau",
+        "Chef Gusteau"
+      ],
+      "distractors": [
+        "Anton Ego",
+        "Django",
+        "Pompidou"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps reminding Remy that he is only a figment of his imagination.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-032",
+      "difficulty": "medium",
+      "prompt": "What do the Riveras, Miguel's family, make for a living in Coco?",
+      "answer": "Shoes",
+      "aliases": [
+        "Shoemaking",
+        "Shoe",
+        "Boots",
+        "They make shoes"
+      ],
+      "distractors": [
+        "Candles",
+        "Guitars",
+        "Piñatas"
+      ],
+      "fillIn": true,
+      "explanation": "Miguel's great-great-grandmother started the business after her husband left.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-033",
+      "difficulty": "medium",
+      "prompt": "Which flower's petals form the glowing bridges to the Land of the Dead in Coco?",
+      "answer": "Marigold",
+      "aliases": [
+        "Marigolds",
+        "Cempasúchil",
+        "Mexican marigold"
+      ],
+      "distractors": [
+        "Rose",
+        "Dahlia",
+        "Poinsettia"
+      ],
+      "fillIn": true,
+      "explanation": "In Mexican tradition their bright color and scent help guide spirits home.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-034",
+      "difficulty": "medium",
+      "prompt": "Which scruffy trickster proves to be Miguel's great-great-grandfather in Coco?",
+      "answer": "Héctor",
+      "aliases": [
+        "Héctor Rivera"
+      ],
+      "distractors": [
+        "Ernesto de la Cruz",
+        "Tío Oscar",
+        "Papá Julio"
+      ],
+      "fillIn": true,
+      "explanation": "He needs Miguel to carry his photo home before his daughter forgets him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-035",
+      "difficulty": "medium",
+      "prompt": "Who leads the gang of insects that bullies the ant colony in A Bug's Life?",
+      "answer": "Hopper",
+      "aliases": [],
+      "distractors": [
+        "Molt",
+        "Axel",
+        "Thumper"
+      ],
+      "fillIn": true,
+      "explanation": "He is afraid of only one thing, the kind of bird that once nearly ate him.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-m-036",
+      "difficulty": "medium",
+      "prompt": "Which ladybug is fed up with being mistaken for a girl in A Bug's Life?",
+      "answer": "Francis",
+      "aliases": [],
+      "distractors": [
+        "Slim",
+        "Manny",
+        "Gypsy"
+      ],
+      "fillIn": true,
+      "explanation": "He surprises himself by becoming a favorite of the young Blueberry scouts.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-037",
+      "difficulty": "medium",
+      "prompt": "Which glowing blue spirits lead Merida through the forest in Brave?",
+      "answer": "Will-o'-the-wisps",
+      "aliases": [
+        "Wisps",
+        "Will o' the wisp",
+        "The wisps"
+      ],
+      "distractors": [
+        "Banshees",
+        "Kelpies",
+        "Selkies"
+      ],
+      "fillIn": false,
+      "explanation": "Legend says they lead a person to their fate.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-038",
+      "difficulty": "medium",
+      "prompt": "What enchanted food does Merida give her mother in Brave?",
+      "answer": "A cake",
+      "aliases": [
+        "Tart",
+        "Pastry",
+        "Spell cake",
+        "Small cake"
+      ],
+      "distractors": [
+        "An apple",
+        "A bowl of soup",
+        "A loaf of bread"
+      ],
+      "fillIn": true,
+      "explanation": "A witch conjures it up after Merida agrees to use her pendant to buy all of the witch's wood carvings.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-039",
+      "difficulty": "medium",
+      "prompt": "What number is used as the name of the soul who refuses to be born in Soul?",
+      "answer": "22",
+      "aliases": [
+        "Twenty-two"
+      ],
+      "distractors": [
+        "12",
+        "42",
+        "101"
+      ],
+      "fillIn": true,
+      "explanation": "Mentors including Mother Teresa and Abraham Lincoln failed to inspire this soul.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-m-040",
+      "difficulty": "medium",
+      "prompt": "What does Joe fall into right after winning his big gig in Soul?",
+      "answer": "A manhole",
+      "aliases": [
+        "Open manhole",
+        "Sewer",
+        "Manhole"
+      ],
+      "distractors": [
+        "A river",
+        "An elevator shaft",
+        "A fountain"
+      ],
+      "fillIn": true,
+      "explanation": "He is so excited about landing the gig that he does not look where he is going.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-m-041",
+      "difficulty": "medium",
+      "prompt": "Which local girl teams up with the two boys for the race in Luca?",
+      "answer": "Giulia",
+      "aliases": [
+        "Giulia Marcovaldo",
+        "Julia"
+      ],
+      "distractors": [
+        "Daniela",
+        "Concetta",
+        "Maria"
+      ],
+      "fillIn": true,
+      "explanation": "She spends her summers with her fisherman father and the rest of the year in Genoa.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-m-042",
+      "difficulty": "medium",
+      "prompt": "Which boy band do Mei and her friends adore in Turning Red?",
+      "answer": "4*Town",
+      "aliases": [
+        "Four Town",
+        "4Town",
+        "4 Star Town"
+      ],
+      "distractors": [
+        "5 Alive",
+        "Boyz Next Door",
+        "3rd Avenue"
+      ],
+      "fillIn": true,
+      "explanation": "The band has five members, which confuses Mei's mother.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-m-043",
+      "difficulty": "medium",
+      "prompt": "Which part of their dad do Ian and Barley first bring back by magic in Onward?",
+      "answer": "His legs",
+      "aliases": [
+        "Legs",
+        "Lower half",
+        "Bottom half",
+        "Waist down"
+      ],
+      "distractors": [
+        "His head",
+        "His arms",
+        "His voice"
+      ],
+      "fillIn": true,
+      "explanation": "They have only one day to finish the spell before he vanishes again.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-m-044",
+      "difficulty": "medium",
+      "prompt": "What is Wade's job when he first meets Ember in Elemental?",
+      "answer": "City inspector",
+      "aliases": [
+        "Inspector",
+        "Building inspector",
+        "Safety inspector"
+      ],
+      "distractors": [
+        "Firefighter",
+        "Plumber",
+        "Bus driver"
+      ],
+      "fillIn": true,
+      "explanation": "He is swept into her father's shop through leaking pipes and writes up its faults.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-m-045",
+      "difficulty": "medium",
+      "prompt": "Which crop does Arlo's family grow on its farm in The Good Dinosaur?",
+      "answer": "Corn",
+      "aliases": [
+        "Maize"
+      ],
+      "distractors": [
+        "Wheat",
+        "Pumpkins",
+        "Potatoes"
+      ],
+      "fillIn": true,
+      "explanation": "The family stores it in a stone silo to see them through the winter.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-m-046",
+      "difficulty": "medium",
+      "prompt": "What is the name of Buzz's robot cat in Lightyear?",
+      "answer": "Sox",
+      "aliases": [
+        "Socks"
+      ],
+      "distractors": [
+        "Mittens",
+        "Whiskers",
+        "Gizmo"
+      ],
+      "fillIn": true,
+      "explanation": "He is given to Buzz as an emotional support companion.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-m-047",
+      "difficulty": "medium",
+      "prompt": "What does Luigi sell in his shop in Cars?",
+      "answer": "Tires",
+      "aliases": [
+        "Tyres",
+        "Car tires"
+      ],
+      "distractors": [
+        "Fuel",
+        "Paint jobs",
+        "Car stereos"
+      ],
+      "fillIn": true,
+      "explanation": "He shares the shop with his forklift assistant, Guido.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-m-048",
+      "difficulty": "medium",
+      "prompt": "Which tech entrepreneur bought the computer group that became Pixar in 1986?",
+      "answer": "Steve Jobs",
+      "aliases": [],
+      "distractors": [
+        "Bill Gates",
+        "Larry Ellison",
+        "Michael Dell"
+      ],
+      "fillIn": true,
+      "explanation": "He had recently left Apple, and bought the group from Lucasfilm, the company of Star Wars creator George Lucas.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-m-049",
+      "difficulty": "medium",
+      "prompt": "What comes to life in the Pixar short Bao?",
+      "answer": "A dumpling",
+      "aliases": [
+        "Steamed bun",
+        "Bun",
+        "A steamed bun"
+      ],
+      "distractors": [
+        "A fortune cookie",
+        "A teapot",
+        "A noodle"
+      ],
+      "fillIn": true,
+      "explanation": "A lonely mother raises it like a son in director Domee Shi's Oscar-winning short.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-m-050",
+      "difficulty": "medium",
+      "prompt": "Which board game does an old man play against himself in the Pixar short Geri's Game?",
+      "answer": "Chess",
+      "aliases": [],
+      "distractors": [
+        "Checkers",
+        "Backgammon",
+        "Scrabble"
+      ],
+      "fillIn": true,
+      "explanation": "He switches sides, and personalities, and wins back his own false teeth.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-h-001",
+      "difficulty": "hard",
+      "prompt": "What is Andy's surname in the Toy Story films?",
+      "answer": "Davis",
+      "aliases": [
+        "Andy Davis"
+      ],
+      "distractors": [
+        "Phillips",
+        "Anderson",
+        "Jenkins"
+      ],
+      "fillIn": true,
+      "explanation": "His mother is listed in the credits as Mrs. Davis.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-002",
+      "difficulty": "hard",
+      "prompt": "Which little girl was Lotso's first owner in Toy Story 3?",
+      "answer": "Daisy",
+      "aliases": [],
+      "distractors": [
+        "Emily",
+        "Molly",
+        "Hannah"
+      ],
+      "fillIn": true,
+      "explanation": "He was left behind by accident on a family outing, then found that he had been replaced.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-003",
+      "difficulty": "hard",
+      "prompt": "What kind of animal is the theatrical toy Mr. Pricklepants in Toy Story 3?",
+      "answer": "Hedgehog",
+      "aliases": [],
+      "distractors": [
+        "Porcupine",
+        "Badger",
+        "Bear"
+      ],
+      "fillIn": true,
+      "explanation": "He wears lederhosen and treats playtime like serious stage acting.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-h-004",
+      "difficulty": "hard",
+      "prompt": "Which squeaky penguin does Woody rescue from a yard sale in Toy Story 2?",
+      "answer": "Wheezy",
+      "aliases": [],
+      "distractors": [
+        "Lenny",
+        "Mr. Shark",
+        "Chuckles"
+      ],
+      "fillIn": true,
+      "explanation": "At the end of the film he has a new squeaker and sings like a lounge star.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-h-005",
+      "difficulty": "hard",
+      "prompt": "What is the name of Andy's dog in Toy Story 2?",
+      "answer": "Buster",
+      "aliases": [],
+      "distractors": [
+        "Scud",
+        "Slinky",
+        "Dug"
+      ],
+      "fillIn": true,
+      "explanation": "Woody rides him out into the yard to rescue a friend.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-h-006",
+      "difficulty": "hard",
+      "prompt": "What are the silent ventriloquist dummies called in Toy Story 4?",
+      "answer": "The Bensons",
+      "aliases": [
+        "Benson",
+        "Bensons"
+      ],
+      "distractors": [
+        "The Vincents",
+        "The Winstons",
+        "The Howards"
+      ],
+      "fillIn": true,
+      "explanation": "They patrol the antique store and push a doll's carriage for their boss.",
+      "tags": [
+        "villains",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-h-007",
+      "difficulty": "hard",
+      "prompt": "What job does the grown-up Sid have in his brief appearance in Toy Story 3?",
+      "answer": "Garbage collector",
+      "aliases": [
+        "Garbage man",
+        "Bin man",
+        "Trash collector",
+        "Sanitation worker",
+        "Trash man",
+        "Garbageman"
+      ],
+      "distractors": [
+        "Delivery driver",
+        "Daycare janitor",
+        "Toy store clerk"
+      ],
+      "fillIn": true,
+      "explanation": "You can recognize him by his skull T-shirt as he rocks out to music at work.",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-008",
+      "difficulty": "hard",
+      "prompt": "What is the name of the rival scaring school in Monsters University?",
+      "answer": "Fear Tech",
+      "aliases": [],
+      "distractors": [
+        "Scream State",
+        "Fright College",
+        "Terror Tech"
+      ],
+      "fillIn": true,
+      "explanation": "Sulley first bursts into Mike's room while hiding its stolen mascot.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-h-009",
+      "difficulty": "hard",
+      "prompt": "What name is written on Boo's drawings in Monsters, Inc.?",
+      "answer": "Mary",
+      "aliases": [],
+      "distractors": [
+        "Molly",
+        "Lily",
+        "Emma"
+      ],
+      "fillIn": true,
+      "explanation": "It matches the first name of Mary Gibbs, the little girl who voiced her.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-010",
+      "difficulty": "hard",
+      "prompt": "To which mountains are Mike and Sulley banished in Monsters, Inc.?",
+      "answer": "The Himalayas",
+      "aliases": [
+        "Himalayas",
+        "Himalaya"
+      ],
+      "distractors": [
+        "The Alps",
+        "The Andes",
+        "The Rockies"
+      ],
+      "fillIn": true,
+      "explanation": "Sulley sleds down to a village to find a closet that can lead him back.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-h-011",
+      "difficulty": "hard",
+      "prompt": "What is the name of Randall's nervous assistant in Monsters, Inc.?",
+      "answer": "Fungus",
+      "aliases": [
+        "Jeff Fungus"
+      ],
+      "distractors": [
+        "Needleman",
+        "Smitty",
+        "Bile"
+      ],
+      "fillIn": true,
+      "explanation": "The three-eyed worker is accidentally strapped into his boss's own machine.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-012",
+      "difficulty": "hard",
+      "prompt": "To which US city is Dory due to be shipped by truck in Finding Dory?",
+      "answer": "Cleveland",
+      "aliases": [
+        "Cleveland, Ohio"
+      ],
+      "distractors": [
+        "Chicago",
+        "Detroit",
+        "Denver"
+      ],
+      "fillIn": true,
+      "explanation": "Hank actually wants to go there, because an aquarium means a quiet life in a glass box.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-h-013",
+      "difficulty": "hard",
+      "prompt": "Whose recorded voice welcomes visitors to the Marine Life Institute in Finding Dory?",
+      "answer": "Sigourney Weaver",
+      "aliases": [],
+      "distractors": [
+        "Jamie Lee Curtis",
+        "Meryl Streep",
+        "Helen Mirren"
+      ],
+      "fillIn": true,
+      "explanation": "The actress plays herself, and Dory talks back as if she were in the room.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-h-014",
+      "difficulty": "hard",
+      "prompt": "What kind of bird is Becky, who carries Marlin and Nemo in a bucket in Finding Dory?",
+      "answer": "A loon",
+      "aliases": [
+        "Loon",
+        "Common loon"
+      ],
+      "distractors": [
+        "A pelican",
+        "A puffin",
+        "A cormorant"
+      ],
+      "fillIn": true,
+      "explanation": "Marlin is unsure about her because she has wild eyes and messy feathers.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-015",
+      "difficulty": "hard",
+      "prompt": "Which French cleaner shrimp lives in the dentist's tank in Finding Nemo?",
+      "answer": "Jacques",
+      "aliases": [],
+      "distractors": [
+        "Bloat",
+        "Gurgle",
+        "Peach"
+      ],
+      "fillIn": true,
+      "explanation": "He is always tidying, and cannot resist cleaning a filthy newcomer.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-016",
+      "difficulty": "hard",
+      "prompt": "What is the name of the French mime-like bomber in The Incredibles?",
+      "answer": "Bomb Voyage",
+      "aliases": [],
+      "distractors": [
+        "The Underminer",
+        "Baron von Ruthless",
+        "Mime Blast"
+      ],
+      "fillIn": true,
+      "explanation": "He is robbing a bank vault when a young fan gets in Mr. Incredible's way.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the name of Jack-Jack's teenage babysitter in The Incredibles?",
+      "answer": "Kari",
+      "aliases": [
+        "Kari McKeen"
+      ],
+      "distractors": [
+        "Honey",
+        "Mirage",
+        "Violet"
+      ],
+      "fillIn": true,
+      "explanation": "Her night of dealing with his powers is shown in the short Jack-Jack Attack.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-018",
+      "difficulty": "hard",
+      "prompt": "What is the name of Frozone's wife, heard but not seen in The Incredibles?",
+      "answer": "Honey",
+      "aliases": [
+        "Honey Best"
+      ],
+      "distractors": [
+        "Sugar",
+        "Ginger",
+        "Pearl"
+      ],
+      "fillIn": true,
+      "explanation": "She refuses to say where his super suit is because she has planned a dinner.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-019",
+      "difficulty": "hard",
+      "prompt": "What is the name of Mr. Incredible's old gadget-packed car in Incredibles 2?",
+      "answer": "The Incredibile",
+      "aliases": [
+        "Incredibile"
+      ],
+      "distractors": [
+        "The Incredimobile",
+        "The Elasticar",
+        "The Supermobile"
+      ],
+      "fillIn": false,
+      "explanation": "Bob thought it had been destroyed, until he saw on TV that a billionaire had bought it at auction.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-h-020",
+      "difficulty": "hard",
+      "prompt": "Which brand of gum has the jingle that gets stuck in Riley's head in Inside Out?",
+      "answer": "TripleDent",
+      "aliases": [
+        "TripleDent Gum",
+        "Triple Dent",
+        "Triple Dent Gum"
+      ],
+      "distractors": [
+        "DoubleChew",
+        "MintyMax",
+        "BubbleBurst"
+      ],
+      "fillIn": true,
+      "explanation": "Memory workers send the tune up to Headquarters just for fun.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-h-021",
+      "difficulty": "hard",
+      "prompt": "In which country does Riley's imaginary boyfriend claim to live in Inside Out?",
+      "answer": "Canada",
+      "aliases": [],
+      "distractors": [
+        "France",
+        "Australia",
+        "England"
+      ],
+      "fillIn": true,
+      "explanation": "He says he would die for Riley, and Joy uses a whole stack of him to get home.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the name of the giant clown in Riley's Subconscious in Inside Out?",
+      "answer": "Jangles",
+      "aliases": [
+        "Jangles the Clown"
+      ],
+      "distractors": [
+        "Chuckles",
+        "Giggles",
+        "Bongo"
+      ],
+      "fillIn": true,
+      "explanation": "Joy and Sadness wake him up on purpose to scare Riley out of her sleep.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the name of the villain's airship in Up?",
+      "answer": "Spirit of Adventure",
+      "aliases": [
+        "The Spirit of Adventure"
+      ],
+      "distractors": [
+        "Sky Voyager",
+        "Paradise Explorer",
+        "Lucky Endeavor"
+      ],
+      "fillIn": true,
+      "explanation": "At the end Carl keeps it, and it is seen parked outside an ice cream shop.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-h-024",
+      "difficulty": "hard",
+      "prompt": "Which dog leads the villain's pack in Up?",
+      "answer": "Alpha",
+      "aliases": [],
+      "distractors": [
+        "Beta",
+        "Gamma",
+        "Omega"
+      ],
+      "fillIn": true,
+      "explanation": "He is a fearsome Doberman whose faulty collar gives him a squeaky voice.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-h-025",
+      "difficulty": "hard",
+      "prompt": "What are stuck on the feet of Carl's walking cane in Up?",
+      "answer": "Tennis balls",
+      "aliases": [
+        "Tennis ball"
+      ],
+      "distractors": [
+        "Rubber ducks",
+        "Roller skates",
+        "Golf balls"
+      ],
+      "fillIn": true,
+      "explanation": "Pulling them off and throwing them proves a handy way to distract dogs.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-h-026",
+      "difficulty": "hard",
+      "prompt": "Which small cleaning robot chases after WALL-E's dirt in WALL-E?",
+      "answer": "M-O",
+      "aliases": [
+        "Mo",
+        "Moe",
+        "Microbe Obliterator"
+      ],
+      "distractors": [
+        "GO-4",
+        "AUTO",
+        "BURN-E"
+      ],
+      "fillIn": true,
+      "explanation": "His name stands for Microbe Obliterator.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-027",
+      "difficulty": "hard",
+      "prompt": "What is the surname of the ship's human captain in WALL-E?",
+      "answer": "McCrea",
+      "aliases": [
+        "Captain McCrea",
+        "B. McCrea",
+        "Captain B. McCrea"
+      ],
+      "distractors": [
+        "Reardon",
+        "Forthright",
+        "Brace"
+      ],
+      "fillIn": true,
+      "explanation": "He stands up on his own feet to take back control of his ship.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-028",
+      "difficulty": "hard",
+      "prompt": "What does WALL-E use as a flowerpot for the seedling in WALL-E?",
+      "answer": "An old boot",
+      "aliases": [
+        "Boot",
+        "Shoe",
+        "Old shoe",
+        "A boot"
+      ],
+      "distractors": [
+        "A teapot",
+        "A lunchbox",
+        "A paint can"
+      ],
+      "fillIn": true,
+      "explanation": "He finds the seedling inside an abandoned refrigerator.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-h-029",
+      "difficulty": "hard",
+      "prompt": "What is the name of Remy's food-loving brother in Ratatouille?",
+      "answer": "Emile",
+      "aliases": [
+        "Émile"
+      ],
+      "distractors": [
+        "Django",
+        "Git",
+        "Horst"
+      ],
+      "fillIn": true,
+      "explanation": "He will happily eat almost anything, including garbage he cannot identify.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-030",
+      "difficulty": "hard",
+      "prompt": "What is the name of Remy's father, the leader of the rat colony, in Ratatouille?",
+      "answer": "Django",
+      "aliases": [],
+      "distractors": [
+        "Emile",
+        "Gusteau",
+        "Marcel"
+      ],
+      "fillIn": true,
+      "explanation": "He shows Remy dead rats in an exterminator's shop window to warn him about people.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-031",
+      "difficulty": "hard",
+      "prompt": "What is Linguini's first name in Ratatouille?",
+      "answer": "Alfredo",
+      "aliases": [
+        "Alfredo Linguini"
+      ],
+      "distractors": [
+        "Marcello",
+        "Fabrizio",
+        "Antonio"
+      ],
+      "fillIn": true,
+      "explanation": "Like his surname, it brings a pasta dish to mind.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-032",
+      "difficulty": "hard",
+      "prompt": "Which real Mexican artist does Héctor disguise himself as in Coco?",
+      "answer": "Frida Kahlo",
+      "aliases": [
+        "Frida"
+      ],
+      "distractors": [
+        "Diego Rivera",
+        "Remedios Varo",
+        "José Posada"
+      ],
+      "fillIn": true,
+      "explanation": "The real one is there too, designing a stage show full of dancing versions of herself.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-h-033",
+      "difficulty": "hard",
+      "prompt": "What is the name of Mama Imelda's winged spirit guide in Coco?",
+      "answer": "Pepita",
+      "aliases": [],
+      "distractors": [
+        "Dante",
+        "Paloma",
+        "Lupita"
+      ],
+      "fillIn": true,
+      "explanation": "The colorful alebrije is a mix of big cat, eagle, ram and lizard.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-034",
+      "difficulty": "hard",
+      "prompt": "What falls on Ernesto de la Cruz during his final performance in life in Coco?",
+      "answer": "A giant bell",
+      "aliases": [
+        "Bell",
+        "Church bell",
+        "A bell"
+      ],
+      "distractors": [
+        "A chandelier",
+        "A piano",
+        "A stage light"
+      ],
+      "fillIn": true,
+      "explanation": "The same thing happens to him again in the Land of the Dead.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-h-035",
+      "difficulty": "hard",
+      "prompt": "What is the name of the circus owner in A Bug's Life?",
+      "answer": "P.T. Flea",
+      "aliases": [
+        "PT Flea",
+        "The flea"
+      ],
+      "distractors": [
+        "Mr. Soil",
+        "Thud",
+        "Dr. Flora"
+      ],
+      "fillIn": true,
+      "explanation": "His name is a joke on the American showman P.T. Barnum.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the name of the gang leader's talkative younger brother in A Bug's Life?",
+      "answer": "Molt",
+      "aliases": [],
+      "distractors": [
+        "Thumper",
+        "Axel",
+        "Loco"
+      ],
+      "fillIn": true,
+      "explanation": "He later changes sides and joins the circus as its strongman.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-h-037",
+      "difficulty": "hard",
+      "prompt": "What is the name of the demon bear in Brave?",
+      "answer": "Mor'du",
+      "aliases": [
+        "Mordu"
+      ],
+      "distractors": [
+        "Mac'du",
+        "Dun'mor",
+        "Bal'loch"
+      ],
+      "fillIn": true,
+      "explanation": "He was once a prince who wanted the strength of ten men.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-h-038",
+      "difficulty": "hard",
+      "prompt": "What is the first name of Merida's mother in Brave?",
+      "answer": "Elinor",
+      "aliases": [
+        "Queen Elinor",
+        "Eleanor"
+      ],
+      "distractors": [
+        "Maudie",
+        "Moira",
+        "Isla"
+      ],
+      "fillIn": true,
+      "explanation": "She is determined to make a graceful princess of her daughter.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-039",
+      "difficulty": "hard",
+      "prompt": "Which instrument does jazz star Dorothea Williams play in Soul?",
+      "answer": "Saxophone",
+      "aliases": [
+        "Sax",
+        "Alto saxophone",
+        "Alto sax"
+      ],
+      "distractors": [
+        "Trumpet",
+        "Double bass",
+        "Drums"
+      ],
+      "fillIn": true,
+      "explanation": "Joe earns a place in her quartet by losing himself in the music at his audition.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-h-040",
+      "difficulty": "hard",
+      "prompt": "Which obsessive soul counter hunts for Joe in Soul?",
+      "answer": "Terry",
+      "aliases": [],
+      "distractors": [
+        "Jerry",
+        "Moonwind",
+        "Dez"
+      ],
+      "fillIn": true,
+      "explanation": "Terry notices that the total is off by one and goes to Earth to fix it.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Vespa-riding bully has won the town race many times in Luca?",
+      "answer": "Ercole",
+      "aliases": [
+        "Ercole Visconti"
+      ],
+      "distractors": [
+        "Ciccio",
+        "Guido",
+        "Massimo"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps entering the race even though people point out that he is too old for it.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-h-042",
+      "difficulty": "hard",
+      "prompt": "In which Canadian city does Mei live in Turning Red?",
+      "answer": "Toronto",
+      "aliases": [
+        "Toronto, Ontario"
+      ],
+      "distractors": [
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "fillIn": true,
+      "explanation": "Its CN Tower and streetcars appear in the film.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-h-043",
+      "difficulty": "hard",
+      "prompt": "Which mythical beast runs the family tavern in Onward?",
+      "answer": "Manticore",
+      "aliases": [
+        "The Manticore",
+        "Corey",
+        "Corey the Manticore"
+      ],
+      "distractors": [
+        "Griffin",
+        "Minotaur",
+        "Sphinx"
+      ],
+      "fillIn": true,
+      "explanation": "Once a fearless warrior, she now worries about investors and birthday parties.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-044",
+      "difficulty": "hard",
+      "prompt": "Which flower, able to grow in any element, has Ember always wanted to see in Elemental?",
+      "answer": "Vivisteria",
+      "aliases": [
+        "Vivisteria flower",
+        "Vivisteria flowers"
+      ],
+      "distractors": [
+        "Emberlily",
+        "Fireblossom",
+        "Aquarosa"
+      ],
+      "fillIn": false,
+      "explanation": "She was turned away from an exhibit as a child because fire was not allowed in.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-h-045",
+      "difficulty": "hard",
+      "prompt": "What kind of dinosaur are the ranchers Butch, Nash and Ramsey in The Good Dinosaur?",
+      "answer": "Tyrannosaurus rex",
+      "aliases": [
+        "T. rex",
+        "T-rex",
+        "Tyrannosaurus",
+        "Tyrannosaurs"
+      ],
+      "distractors": [
+        "Triceratops",
+        "Velociraptor",
+        "Allosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "They run as if they were cowboys riding horses, and they herd longhorns.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-046",
+      "difficulty": "hard",
+      "prompt": "Which space ranger friend grows old while Buzz makes his test flights in Lightyear?",
+      "answer": "Alisha Hawthorne",
+      "aliases": [
+        "Alisha",
+        "Commander Hawthorne"
+      ],
+      "distractors": [
+        "Izzy Hawthorne",
+        "Darby Steel",
+        "Mo Morrison"
+      ],
+      "fillIn": true,
+      "explanation": "Each flight takes minutes for him, but years pass for everyone on the ground.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-h-047",
+      "difficulty": "hard",
+      "prompt": "What is the name of the peaceful interplanetary organization in Elio?",
+      "answer": "The Communiverse",
+      "aliases": [
+        "Communiverse"
+      ],
+      "distractors": [
+        "The Star Council",
+        "The Galactic Union",
+        "The Cosmic League"
+      ],
+      "fillIn": true,
+      "explanation": "Its members believe that Elio is the leader of Earth.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-h-048",
+      "difficulty": "hard",
+      "prompt": "Which actor voiced Hamm, Mack and the Abominable Snowman in Pixar films?",
+      "answer": "John Ratzenberger",
+      "aliases": [],
+      "distractors": [
+        "Wallace Shawn",
+        "Joe Ranft",
+        "Don Rickles"
+      ],
+      "fillIn": true,
+      "explanation": "He is known from the sitcom Cheers, and voiced a role in every Pixar feature from 1995's first film to Onward.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-h-049",
+      "difficulty": "hard",
+      "prompt": "In which Californian city did Pixar open its headquarters in 2000?",
+      "answer": "Emeryville",
+      "aliases": [
+        "Emeryville, California"
+      ],
+      "distractors": [
+        "Burbank",
+        "Oakland",
+        "San Rafael"
+      ],
+      "fillIn": true,
+      "explanation": "The studio sits across the bay from San Francisco.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-h-050",
+      "difficulty": "hard",
+      "prompt": "What does a family of workers sweep up in the Pixar short La Luna?",
+      "answer": "Stars",
+      "aliases": [
+        "Fallen stars",
+        "Glowing stars"
+      ],
+      "distractors": [
+        "Feathers",
+        "Snow",
+        "Seashells"
+      ],
+      "fillIn": true,
+      "explanation": "Director Enrico Casarosa later set his feature film Luca on the Italian coast too.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-x-001",
+      "difficulty": "expert",
+      "prompt": "What was an early working name for Buzz Lightyear while Toy Story was being made?",
+      "answer": "Lunar Larry",
+      "aliases": [],
+      "distractors": [
+        "Rocket Randy",
+        "Cosmic Carl",
+        "Major Moonbeam"
+      ],
+      "fillIn": false,
+      "explanation": "He was also called Tempus from Morph before being named after Buzz Aldrin.",
+      "tags": [
+        "behind-the-scenes",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-x-002",
+      "difficulty": "expert",
+      "prompt": "Which satellite's launch ended the popularity of Woody's Roundup in Toy Story 2?",
+      "answer": "Sputnik",
+      "aliases": [
+        "Sputnik 1"
+      ],
+      "distractors": [
+        "Explorer 1",
+        "Telstar",
+        "Vanguard 1"
+      ],
+      "fillIn": true,
+      "explanation": "Stinky Pete complains that afterward children only wanted space toys.",
+      "tags": [
+        "plot",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-x-003",
+      "difficulty": "expert",
+      "prompt": "Which moving company's truck do Woody and Buzz chase at the end of Toy Story?",
+      "answer": "Eggman Movers",
+      "aliases": [
+        "Eggman"
+      ],
+      "distractors": [
+        "Blue Whale Movers",
+        "Beetle Movers",
+        "Speedy Sam's Movers"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after art director Ralph Eggleston.",
+      "tags": [
+        "objects",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Home Improvement tool brand appears on Sid's toolbox in Toy Story?",
+      "answer": "Binford",
+      "aliases": [
+        "Binford Tools"
+      ],
+      "distractors": [
+        "Craftwell",
+        "Hammerhead",
+        "Taylor"
+      ],
+      "fillIn": false,
+      "explanation": "It is a wink at Buzz's voice actor, Tim Allen, the star of the sitcom.",
+      "tags": [
+        "objects",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-x-005",
+      "difficulty": "expert",
+      "prompt": "Who is Trixie's dinosaur-toy friend on the computer in Toy Story 3?",
+      "answer": "Velocistar237",
+      "aliases": [
+        "Velocistar"
+      ],
+      "distractors": [
+        "TriceraGirl99",
+        "RexRules84",
+        "DinoDude316"
+      ],
+      "fillIn": false,
+      "explanation": "Trixie insists that it is just a toy from down the street.",
+      "tags": [
+        "sidekicks",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-x-006",
+      "difficulty": "expert",
+      "prompt": "Which soldier toy does Sid blow up in his yard in Toy Story?",
+      "answer": "Combat Carl",
+      "aliases": [],
+      "distractors": [
+        "Rocky Gibraltar",
+        "Sarge",
+        "Major Steele"
+      ],
+      "fillIn": true,
+      "explanation": "A tougher toy of the same name turns up in the TV special Toy Story of Terror!",
+      "tags": [
+        "toy-story",
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-007",
+      "difficulty": "expert",
+      "prompt": "Director Lee Unkrich revealed that Woody from Toy Story has which surname?",
+      "answer": "Pride",
+      "aliases": [
+        "Woody Pride"
+      ],
+      "distractors": [
+        "Roundup",
+        "Parker",
+        "Calhoun"
+      ],
+      "fillIn": true,
+      "explanation": "It dates from the early days of the first film, though nobody says it on screen.",
+      "tags": [
+        "behind-the-scenes",
+        "toy-story"
+      ]
+    },
+    {
+      "id": "pix-x-008",
+      "difficulty": "expert",
+      "prompt": "What kind of animal is Archie, the stolen college mascot in Monsters University?",
+      "answer": "A pig",
+      "aliases": [
+        "Scare pig",
+        "Pig",
+        "Piglet"
+      ],
+      "distractors": [
+        "A goat",
+        "A bulldog",
+        "A ram"
+      ],
+      "fillIn": true,
+      "explanation": "Sulley steals the pig from a rival school, and Mike ends up chasing it on a wild ride across campus.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-x-009",
+      "difficulty": "expert",
+      "prompt": "Which scarer does young Mike follow through a door on his school trip in Monsters University?",
+      "answer": "Frank McCay",
+      "aliases": [
+        "McCay",
+        "Frightening Frank McCay"
+      ],
+      "distractors": [
+        "Johnny Worthington",
+        "Don Carlton",
+        "Earl Thompson"
+      ],
+      "fillIn": true,
+      "explanation": "He is impressed that he never heard Mike sneak in, and gives him his cap.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-010",
+      "difficulty": "expert",
+      "prompt": "Which furry scarer causes a contamination alert with a child's sock in Monsters, Inc.?",
+      "answer": "George Sanderson",
+      "aliases": [
+        "George"
+      ],
+      "distractors": [
+        "Thaddeus Bile",
+        "Charlie Proctor",
+        "Harley Gibbs"
+      ],
+      "fillIn": true,
+      "explanation": "The Child Detection Agency shaves off all his fur, and he runs into trouble again later.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-011",
+      "difficulty": "expert",
+      "prompt": "Which songwriter won his first Academy Award for a song from Monsters, Inc.?",
+      "answer": "Randy Newman",
+      "aliases": [],
+      "distractors": [
+        "Thomas Newman",
+        "Michael Giacchino",
+        "Alan Menken"
+      ],
+      "fillIn": true,
+      "explanation": "He won for If I Didn't Have You after more than a dozen losing nominations.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-x-012",
+      "difficulty": "expert",
+      "prompt": "What is the model name of the self-cleaning filter in the fish tank in Finding Nemo?",
+      "answer": "AquaScum 2003",
+      "aliases": [
+        "AquaScum",
+        "Aqua Scum 2003"
+      ],
+      "distractors": [
+        "TankMaster 3000",
+        "ClearFin 2000",
+        "AlgaeMax 500"
+      ],
+      "fillIn": true,
+      "explanation": "Installed overnight, it keeps scanning and cleaning the tank, which wrecks the gang's escape plan.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the name of the toy volcano in the fish tank in Finding Nemo?",
+      "answer": "Mount Wannahockaloogie",
+      "aliases": [
+        "Mt. Wannahockaloogie",
+        "Wannahockaloogie"
+      ],
+      "distractors": [
+        "Mount Bubbleupagus",
+        "Mount Fishuvius",
+        "Mount Kabloomie"
+      ],
+      "fillIn": false,
+      "explanation": "Newcomers must swim through its Ring of Fire to join the club.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the name of the hammerhead shark in Bruce's support group in Finding Nemo?",
+      "answer": "Anchor",
+      "aliases": [],
+      "distractors": [
+        "Chum",
+        "Hammer",
+        "Mallet"
+      ],
+      "fillIn": true,
+      "explanation": "He and Chum, a mako, attend Bruce's meetings for sharks who are trying not to eat fish.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-x-015",
+      "difficulty": "expert",
+      "prompt": "What does Sheldon the seahorse say he cannot tolerate in Finding Nemo?",
+      "answer": "Water",
+      "aliases": [
+        "H2O"
+      ],
+      "distractors": [
+        "Salt",
+        "Sand",
+        "Seaweed"
+      ],
+      "fillIn": true,
+      "explanation": "He announces that he is H2O intolerant, then sneezes.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-x-016",
+      "difficulty": "expert",
+      "prompt": "What is the surname of Bob Parr's tiny, angry boss in The Incredibles?",
+      "answer": "Huph",
+      "aliases": [
+        "Gilbert Huph",
+        "Mr. Huph"
+      ],
+      "distractors": [
+        "Sansweet",
+        "Deavor",
+        "McKeen"
+      ],
+      "fillIn": false,
+      "explanation": "Bob loses his temper and throws him through several office walls.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the surname of the teacher who accuses Dash of using a tack in The Incredibles?",
+      "answer": "Kropp",
+      "aliases": [
+        "Bernie Kropp",
+        "Mr. Kropp"
+      ],
+      "distractors": [
+        "Rydinger",
+        "Walker",
+        "Pine"
+      ],
+      "fillIn": false,
+      "explanation": "He sets up a hidden camera, but the footage shows only the faintest blur.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-018",
+      "difficulty": "expert",
+      "prompt": "Which hero does Edna say was lost when his cape caught on a missile in The Incredibles?",
+      "answer": "Thunderhead",
+      "aliases": [],
+      "distractors": [
+        "Dynaguy",
+        "Splashdown",
+        "Meta Man"
+      ],
+      "fillIn": true,
+      "explanation": "Edna even remembers the date, November 15th of '58.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-019",
+      "difficulty": "expert",
+      "prompt": "What password unlocks the villain's computer in The Incredibles?",
+      "answer": "Kronos",
+      "aliases": [],
+      "distractors": [
+        "Titan",
+        "Olympus",
+        "Phoenix"
+      ],
+      "fillIn": true,
+      "explanation": "A fallen hero burned the word into a cave wall with his eye beams.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "pix-x-020",
+      "difficulty": "expert",
+      "prompt": "What is the name of Riley's best friend back home in Inside Out?",
+      "answer": "Meg",
+      "aliases": [],
+      "distractors": [
+        "Bree",
+        "Grace",
+        "Jordan"
+      ],
+      "fillIn": true,
+      "explanation": "Riley gets upset on a video call when she hears about a new girl on the hockey team.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-021",
+      "difficulty": "expert",
+      "prompt": "What is the name of the San Francisco pizza place Riley's family visits in Inside Out?",
+      "answer": "Yeast of Eden",
+      "aliases": [],
+      "distractors": [
+        "Pizza Planet",
+        "The Upper Crust",
+        "Dough Re Mi"
+      ],
+      "fillIn": false,
+      "explanation": "The name is a pun on a John Steinbeck novel set in California.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-x-022",
+      "difficulty": "expert",
+      "prompt": "Which actor voices Riley's imaginary friend in Inside Out?",
+      "answer": "Richard Kind",
+      "aliases": [],
+      "distractors": [
+        "Bill Hader",
+        "Lewis Black",
+        "David Hyde Pierce"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier voiced a grasshopper in A Bug's Life.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-x-023",
+      "difficulty": "expert",
+      "prompt": "What is the name of the retirement home Carl is ordered to move to in Up?",
+      "answer": "Shady Oaks",
+      "aliases": [
+        "Shady Oaks Retirement Village"
+      ],
+      "distractors": [
+        "Golden Pines",
+        "Sunny Meadows",
+        "Quiet Willows"
+      ],
+      "fillIn": true,
+      "explanation": "Two nurses arrive to collect him just before his house takes off.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-x-024",
+      "difficulty": "expert",
+      "prompt": "Which veteran actor voices the villain in Up?",
+      "answer": "Christopher Plummer",
+      "aliases": [],
+      "distractors": [
+        "Ed Asner",
+        "Ian Holm",
+        "Max von Sydow"
+      ],
+      "fillIn": true,
+      "explanation": "He was best known for playing Captain von Trapp in The Sound of Music.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-x-025",
+      "difficulty": "expert",
+      "prompt": "What breed of dog is Beta, one of the pack's lieutenants, in Up?",
+      "answer": "Rottweiler",
+      "aliases": [],
+      "distractors": [
+        "Doberman",
+        "Bulldog",
+        "German Shepherd"
+      ],
+      "fillIn": true,
+      "explanation": "Gamma, the other lieutenant, is a bulldog.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-x-026",
+      "difficulty": "expert",
+      "prompt": "What did Pixar name WALL-E's pet insect, though it is never said on screen in WALL-E?",
+      "answer": "Hal",
+      "aliases": [
+        "HAL"
+      ],
+      "distractors": [
+        "Gus",
+        "Skip",
+        "Buddy"
+      ],
+      "fillIn": true,
+      "explanation": "The name honors film producer Hal Roach and nods to 2001: A Space Odyssey.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-x-027",
+      "difficulty": "expert",
+      "prompt": "In what year does the main story of WALL-E take place?",
+      "answer": "2805",
+      "aliases": [],
+      "distractors": [
+        "2505",
+        "2305",
+        "3005"
+      ],
+      "fillIn": false,
+      "explanation": "By then people have been living aboard starships for about 700 years.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "pix-x-028",
+      "difficulty": "expert",
+      "prompt": "Which actor appears in live-action messages as the corporation's boss in WALL-E?",
+      "answer": "Fred Willard",
+      "aliases": [],
+      "distractors": [
+        "Martin Mull",
+        "Eugene Levy",
+        "Jeff Garlin"
+      ],
+      "fillIn": true,
+      "explanation": "He plays Shelby Forthright, the head of the company and leader of the whole world.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-x-029",
+      "difficulty": "expert",
+      "prompt": "Which American chef designed the layered version of ratatouille that Remy serves in Ratatouille?",
+      "answer": "Thomas Keller",
+      "aliases": [],
+      "distractors": [
+        "Wolfgang Puck",
+        "Alice Waters",
+        "Anthony Bourdain"
+      ],
+      "fillIn": true,
+      "explanation": "He adapted Michel Guérard's confit byaldi, after the film's producer shadowed him at his restaurant, The French Laundry.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Lawrence of Arabia star voices the critic Anton Ego in Ratatouille?",
+      "answer": "Peter O'Toole",
+      "aliases": [],
+      "distractors": [
+        "Omar Sharif",
+        "Alec Guinness",
+        "Anthony Quinn"
+      ],
+      "fillIn": true,
+      "explanation": "Ego works in an office shaped like a coffin.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-x-031",
+      "difficulty": "expert",
+      "prompt": "Which cook keeps changing his story about why he was in prison in Ratatouille?",
+      "answer": "Horst",
+      "aliases": [],
+      "distractors": [
+        "Lalo",
+        "Larousse",
+        "Pompidou"
+      ],
+      "fillIn": true,
+      "explanation": "In one version he killed a man with his thumb.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-032",
+      "difficulty": "expert",
+      "prompt": "What is the name of Miguel's hometown in Coco?",
+      "answer": "Santa Cecilia",
+      "aliases": [],
+      "distractors": [
+        "San Miguel",
+        "Santa Rosa",
+        "San Ángel"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the patron saint of musicians.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-x-033",
+      "difficulty": "expert",
+      "prompt": "Mama Coco's nickname in Coco is short for which first name?",
+      "answer": "Socorro",
+      "aliases": [],
+      "distractors": [
+        "Consuelo",
+        "Carlota",
+        "Concepción"
+      ],
+      "fillIn": true,
+      "explanation": "One of Miguel's baby relatives is given the same name at the end of the film.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Queen's tiny pet aphid in A Bug's Life?",
+      "answer": "Aphie",
+      "aliases": [],
+      "distractors": [
+        "Dewey",
+        "Dot",
+        "Nibbles"
+      ],
+      "fillIn": false,
+      "explanation": "The Queen carries it around as if it were a lapdog.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-x-035",
+      "difficulty": "expert",
+      "prompt": "What kind of beetle is the gentle giant Dim in A Bug's Life?",
+      "answer": "Rhinoceros beetle",
+      "aliases": [
+        "Rhino beetle",
+        "Rhino",
+        "Rhinoceros"
+      ],
+      "distractors": [
+        "Stag beetle",
+        "Dung beetle",
+        "Goliath beetle"
+      ],
+      "fillIn": true,
+      "explanation": "He plays a ferocious beast in the circus but cries over a hurt foot.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the name of the moth who is Manny the mantis's wife in A Bug's Life?",
+      "answer": "Gypsy",
+      "aliases": [],
+      "distractors": [
+        "Rosie",
+        "Atta",
+        "Flora"
+      ],
+      "fillIn": true,
+      "explanation": "She is his glamorous assistant in the magic act.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-x-037",
+      "difficulty": "expert",
+      "prompt": "What was the original title of the film Brave?",
+      "answer": "The Bear and the Bow",
+      "aliases": [
+        "Bear and the Bow"
+      ],
+      "distractors": [
+        "The Archer Princess",
+        "Heart of the Highlands",
+        "The Queen's Curse"
+      ],
+      "fillIn": false,
+      "explanation": "Brenda Chapman came up with the story, inspired by her relationship with her daughter.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "pix-x-038",
+      "difficulty": "expert",
+      "prompt": "Merida's brothers in Brave are Harris, Hubert and who?",
+      "answer": "Hamish",
+      "aliases": [],
+      "distractors": [
+        "Angus",
+        "Duncan",
+        "Callum"
+      ],
+      "fillIn": true,
+      "explanation": "The mischievous triplets will do almost anything for dessert.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-039",
+      "difficulty": "expert",
+      "prompt": "Which barber talks with 22, who is inside Joe's body, in Soul?",
+      "answer": "Dez",
+      "aliases": [],
+      "distractors": [
+        "Curley",
+        "Paul",
+        "Lorenzo"
+      ],
+      "fillIn": true,
+      "explanation": "He had hoped to become a veterinarian, but found that he loves cutting hair.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-040",
+      "difficulty": "expert",
+      "prompt": "Who wrote and performed the jazz piano pieces that Joe plays in Soul?",
+      "answer": "Jon Batiste",
+      "aliases": [
+        "Jonathan Batiste"
+      ],
+      "distractors": [
+        "Herbie Hancock",
+        "Robert Glasper",
+        "Harry Connick Jr."
+      ],
+      "fillIn": true,
+      "explanation": "His hands were filmed and used to animate Joe's playing.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-x-041",
+      "difficulty": "expert",
+      "prompt": "What is the name of the suspicious cat in Luca?",
+      "answer": "Machiavelli",
+      "aliases": [],
+      "distractors": [
+        "Garibaldi",
+        "Figaro",
+        "Galileo"
+      ],
+      "fillIn": true,
+      "explanation": "He belongs to the fisherman Massimo, and eyes the two young house guests with deep suspicion.",
+      "tags": [
+        "sidekicks"
+      ]
+    },
+    {
+      "id": "pix-x-042",
+      "difficulty": "expert",
+      "prompt": "Which singer in the boy band is Mei's favorite in Turning Red?",
+      "answer": "Robaire",
+      "aliases": [],
+      "distractors": [
+        "Jesse",
+        "Tae Young",
+        "Aaron Z."
+      ],
+      "fillIn": false,
+      "explanation": "The other members of the band are Jesse, Tae Young, Aaron Z. and Aaron T.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "pix-x-043",
+      "difficulty": "expert",
+      "prompt": "What is the name of Ian and Barley's hometown in Onward?",
+      "answer": "New Mushroomton",
+      "aliases": [
+        "Mushroomton"
+      ],
+      "distractors": [
+        "New Dragonford",
+        "Toadstool Falls",
+        "Unicorn Heights"
+      ],
+      "fillIn": true,
+      "explanation": "Many of the houses in its suburbs are shaped like giant toadstools.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-x-044",
+      "difficulty": "expert",
+      "prompt": "What is Wade's surname in Elemental?",
+      "answer": "Ripple",
+      "aliases": [
+        "Wade Ripple"
+      ],
+      "distractors": [
+        "Brook",
+        "Cumulus",
+        "Rivers"
+      ],
+      "fillIn": true,
+      "explanation": "His big family loves to cry together, and plays a game to see who can hold out longest.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "pix-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the name of the storm-following pterosaur in The Good Dinosaur?",
+      "answer": "Thunderclap",
+      "aliases": [],
+      "distractors": [
+        "Downpour",
+        "Coldfront",
+        "Skyfire"
+      ],
+      "fillIn": true,
+      "explanation": "He says the storm provides, by which he means that it leaves him easy prey.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-x-046",
+      "difficulty": "expert",
+      "prompt": "What is the name of the planet where the ship is stranded in Lightyear?",
+      "answer": "T'Kani Prime",
+      "aliases": [
+        "Tkani Prime"
+      ],
+      "distractors": [
+        "Morph Prime",
+        "Xandar Prime",
+        "Zeta Prime"
+      ],
+      "fillIn": false,
+      "explanation": "The planet has grabbing vines, giant insects and very little else.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "pix-x-047",
+      "difficulty": "expert",
+      "prompt": "What is the name of Glordon's warlord father in Elio?",
+      "answer": "Lord Grigon",
+      "aliases": [
+        "Grigon"
+      ],
+      "distractors": [
+        "Lord Helix",
+        "Lord Tegmen",
+        "Lord Questa"
+      ],
+      "fillIn": false,
+      "explanation": "Beneath his fearsome armor he turns out to be a loving dad.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "pix-x-048",
+      "difficulty": "expert",
+      "prompt": "What kind of insect pesters André in the pre-Pixar short The Adventures of André & Wally B.?",
+      "answer": "A bee",
+      "aliases": [
+        "Bee",
+        "Bumblebee",
+        "Bumble bee"
+      ],
+      "distractors": [
+        "A wasp",
+        "A mosquito",
+        "A dragonfly"
+      ],
+      "fillIn": true,
+      "explanation": "Pixar's founding team made the 1984 short while they still worked at Lucasfilm.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-x-049",
+      "difficulty": "expert",
+      "prompt": "What kind of object is Red, the star of Pixar's 1987 short Red's Dream?",
+      "answer": "A unicycle",
+      "aliases": [
+        "Unicycle"
+      ],
+      "distractors": [
+        "A balloon",
+        "A toy car",
+        "A lamp"
+      ],
+      "fillIn": true,
+      "explanation": "Stuck in the clearance corner of a bike shop, Red dreams of being a circus star.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "pix-x-050",
+      "difficulty": "expert",
+      "prompt": "What is the name of the image-making software that Pixar licenses to other film studios?",
+      "answer": "RenderMan",
+      "aliases": [
+        "Pixar RenderMan"
+      ],
+      "distractors": [
+        "Marionette",
+        "Presto",
+        "LightWave"
+      ],
+      "fillIn": true,
+      "explanation": "It has been used on effects films such as Jurassic Park and Terminator 2.",
+      "tags": [
+        "studio-history"
+      ]
+    }
+  ]
+}

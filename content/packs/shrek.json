@@ -1,0 +1,3870 @@
+{
+  "id": "shrek",
+  "name": "Shrek",
+  "description": "Swamps, spells and talking donkeys from the Shrek films, plus Puss in Boots.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "shr-e-001",
+      "difficulty": "easy",
+      "prompt": "What kind of place does Shrek call home?",
+      "answer": "Swamp",
+      "aliases": [
+        "bog",
+        "marsh"
+      ],
+      "distractors": [
+        "Cave",
+        "Castle",
+        "Windmill"
+      ],
+      "fillIn": true,
+      "explanation": "He has painted warning signs all around it to keep visitors away.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-e-002",
+      "difficulty": "easy",
+      "prompt": "Which vegetable does Shrek compare himself to when he explains that he has layers?",
+      "answer": "Onion",
+      "aliases": [
+        "onions"
+      ],
+      "distractors": [
+        "Cabbage",
+        "Artichoke",
+        "Leek"
+      ],
+      "fillIn": true,
+      "explanation": "Donkey thinks a sweeter comparison would have been a better choice.",
+      "tags": [
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-e-003",
+      "difficulty": "easy",
+      "prompt": "What does Donkey promise to make in the morning when he invites himself to stay with Shrek?",
+      "answer": "Waffles",
+      "aliases": [],
+      "distractors": [
+        "Pancakes",
+        "Muffins",
+        "Omelettes"
+      ],
+      "fillIn": true,
+      "explanation": "He is also looking forward to staying up late and swapping stories.",
+      "tags": [
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-e-004",
+      "difficulty": "easy",
+      "prompt": "What bubbles beneath the rickety bridge that leads to Fiona's tower in Shrek?",
+      "answer": "Lava",
+      "aliases": [
+        "molten lava",
+        "magma"
+      ],
+      "distractors": [
+        "Quicksand",
+        "Boiling tar",
+        "Acid"
+      ],
+      "fillIn": true,
+      "explanation": "The castle stands in the middle of a volcano, so Donkey is told not to look down.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-e-005",
+      "difficulty": "easy",
+      "prompt": "Which pint-sized nobleman rules the spotless town of Duloc in the first Shrek film?",
+      "answer": "Lord Farquaad",
+      "aliases": [
+        "Farquaad"
+      ],
+      "distractors": [
+        "Prince Charming",
+        "King Harold",
+        "Sir Justin"
+      ],
+      "fillIn": true,
+      "explanation": "He cannot call himself a king until he marries a princess.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-006",
+      "difficulty": "easy",
+      "prompt": "Which part of himself does Gingy beg his interrogator to leave alone in Shrek?",
+      "answer": "His gumdrop buttons",
+      "aliases": [
+        "gumdrop buttons",
+        "gumdrops",
+        "buttons"
+      ],
+      "distractors": [
+        "His icing smile",
+        "His candy eyes",
+        "His sugar cuffs"
+      ],
+      "fillIn": true,
+      "explanation": "By that point he has already had his legs snapped off.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-007",
+      "difficulty": "easy",
+      "prompt": "What is Gingy dunked in while he is being interrogated in the first Shrek film?",
+      "answer": "Milk",
+      "aliases": [
+        "a glass of milk"
+      ],
+      "distractors": [
+        "Hot tea",
+        "Honey",
+        "Cold water"
+      ],
+      "fillIn": true,
+      "explanation": "The masked man doing the dunking is one of the ruler's own henchmen.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-008",
+      "difficulty": "easy",
+      "prompt": "What enchanted object shows the ruler of Duloc three princesses to choose from?",
+      "answer": "Magic Mirror",
+      "aliases": [
+        "mirror",
+        "the mirror on the wall"
+      ],
+      "distractors": [
+        "Crystal ball",
+        "Wishing well",
+        "Singing sword"
+      ],
+      "fillIn": true,
+      "explanation": "It presents the choices in the style of a TV dating show.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-e-009",
+      "difficulty": "easy",
+      "prompt": "Which Smash Mouth song plays over the opening of the first Shrek film?",
+      "answer": "All Star",
+      "aliases": [],
+      "distractors": [
+        "Walkin' on the Sun",
+        "Bad Reputation",
+        "Can't Get Enough of You Baby"
+      ],
+      "fillIn": true,
+      "explanation": "It plays while Shrek enjoys his morning routine, mud shower included.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-e-010",
+      "difficulty": "easy",
+      "prompt": "Which song does Donkey lead at the wedding party that closes the first Shrek film?",
+      "answer": "I'm a Believer",
+      "aliases": [],
+      "distractors": [
+        "All Star",
+        "Hallelujah",
+        "Bad Reputation"
+      ],
+      "fillIn": true,
+      "explanation": "Neil Diamond wrote it, and The Monkees made it a hit in the 1960s.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-e-011",
+      "difficulty": "easy",
+      "prompt": "At what time of day does Fiona's curse change her in the first Shrek film?",
+      "answer": "Sunset",
+      "aliases": [
+        "sundown",
+        "nightfall",
+        "dusk",
+        "night"
+      ],
+      "distractors": [
+        "Noon",
+        "Midnight",
+        "Sunrise"
+      ],
+      "fillIn": true,
+      "explanation": "That is why she insists on camping early during the journey.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-012",
+      "difficulty": "easy",
+      "prompt": "According to the spell, what will finally break Fiona's curse in Shrek?",
+      "answer": "True love's kiss",
+      "aliases": [
+        "true love's first kiss",
+        "a kiss"
+      ],
+      "distractors": [
+        "A wizard's potion",
+        "A dragon's tear",
+        "A royal wedding ring"
+      ],
+      "fillIn": true,
+      "explanation": "It works, though not quite in the way she had been expecting.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-013",
+      "difficulty": "easy",
+      "prompt": "Which legendary outlaw turns up in Shrek with a French accent and a troupe of dancers?",
+      "answer": "Robin Hood",
+      "aliases": [
+        "Monsieur Hood"
+      ],
+      "distractors": [
+        "William Tell",
+        "Dick Turpin",
+        "Zorro"
+      ],
+      "fillIn": true,
+      "explanation": "He tries to rescue Fiona, who defeats his whole band single-handed.",
+      "tags": [
+        "fairy-tale-creatures",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-014",
+      "difficulty": "easy",
+      "prompt": "Which trio in dark glasses scampers across Shrek's dinner table in the first film?",
+      "answer": "Three Blind Mice",
+      "aliases": [
+        "blind mice",
+        "the mice"
+      ],
+      "distractors": [
+        "Three Little Pigs",
+        "Three Billy Goats Gruff",
+        "Three Bears"
+      ],
+      "fillIn": true,
+      "explanation": "They are among the first unwanted guests to get into his house.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-e-015",
+      "difficulty": "easy",
+      "prompt": "Which fairy-tale villain does Shrek find tucked up in his own bed, wearing a nightgown?",
+      "answer": "Big Bad Wolf",
+      "aliases": [
+        "the wolf"
+      ],
+      "distractors": [
+        "Evil Queen",
+        "Captain Hook",
+        "Rumpelstiltskin"
+      ],
+      "fillIn": true,
+      "explanation": "He later becomes a regular member of Shrek's circle of friends.",
+      "tags": [
+        "fairy-tale-creatures",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-e-016",
+      "difficulty": "easy",
+      "prompt": "What do Shrek and Donkey keep joking about when they describe the ruler of Duloc to Fiona?",
+      "answer": "His height",
+      "aliases": [
+        "he is short",
+        "being short",
+        "short",
+        "height"
+      ],
+      "distractors": [
+        "His singing voice",
+        "His old age",
+        "His long beard"
+      ],
+      "fillIn": false,
+      "explanation": "Fiona only sees what they meant when he is lifted down from his horse.",
+      "tags": [
+        "plot",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-e-017",
+      "difficulty": "easy",
+      "prompt": "Why does Shrek agree to go and rescue Fiona in the first film?",
+      "answer": "To get his home to himself again",
+      "aliases": [
+        "to get his swamp back",
+        "swamp"
+      ],
+      "distractors": [
+        "To win a chest of gold",
+        "To become a knight",
+        "To break a curse on himself"
+      ],
+      "fillIn": false,
+      "explanation": "A crowd of banished fairy-tale creatures had been resettled on his land.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-018",
+      "difficulty": "easy",
+      "prompt": "What happens to the ruler of Duloc at the end of the first Shrek film?",
+      "answer": "A dragon swallows him",
+      "aliases": [
+        "eaten by the dragon",
+        "eaten"
+      ],
+      "distractors": [
+        "He is turned into a mouse",
+        "He is locked in the tower",
+        "He sails into exile"
+      ],
+      "fillIn": false,
+      "explanation": "The rescue comes through the cathedral window, just after he claims the crown.",
+      "tags": [
+        "plot",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-e-019",
+      "difficulty": "easy",
+      "prompt": "What color is Fiona's hair?",
+      "answer": "Red",
+      "aliases": [
+        "auburn",
+        "ginger",
+        "orange"
+      ],
+      "distractors": [
+        "Blonde",
+        "Black",
+        "Brown"
+      ],
+      "fillIn": true,
+      "explanation": "She wears it in one long braid for much of the series.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-020",
+      "difficulty": "easy",
+      "prompt": "What accent does Shrek speak with in the original English version of the films?",
+      "answer": "Scottish",
+      "aliases": [
+        "Scots",
+        "Scotland"
+      ],
+      "distractors": [
+        "Irish",
+        "Australian",
+        "Welsh"
+      ],
+      "fillIn": true,
+      "explanation": "The voice was first recorded without it, and then the lines were done again.",
+      "tags": [
+        "voice-cast",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-021",
+      "difficulty": "easy",
+      "prompt": "Which character does Geppetto hand over to the guards for a reward in the first Shrek film?",
+      "answer": "Pinocchio",
+      "aliases": [],
+      "distractors": [
+        "Gingy",
+        "Puss in Boots",
+        "Humpty Dumpty"
+      ],
+      "fillIn": true,
+      "explanation": "His nose gives him away when he says he is a real boy.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-e-022",
+      "difficulty": "easy",
+      "prompt": "What is the name of the glamorous kingdom ruled by Fiona's parents?",
+      "answer": "Far Far Away",
+      "aliases": [],
+      "distractors": [
+        "Neverland",
+        "Camelot",
+        "Wonderland"
+      ],
+      "fillIn": true,
+      "explanation": "It has a hillside sign and palm-lined streets modeled on Hollywood.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-e-023",
+      "difficulty": "easy",
+      "prompt": "How does Puss in Boots melt the hearts of his enemies in Shrek 2?",
+      "answer": "He makes big, sad eyes",
+      "aliases": [
+        "big eyes",
+        "kitten eyes",
+        "sad eyes",
+        "puppy eyes"
+      ],
+      "distractors": [
+        "He plays the violin",
+        "He dances on two legs",
+        "He purrs a lullaby"
+      ],
+      "fillIn": false,
+      "explanation": "He holds his hat in his paws to complete the effect.",
+      "tags": [
+        "characters",
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-e-024",
+      "difficulty": "easy",
+      "prompt": "How is Prince Charming related to the Fairy Godmother?",
+      "answer": "He is her son",
+      "aliases": [
+        "son",
+        "her son"
+      ],
+      "distractors": [
+        "He is her brother",
+        "He is her nephew",
+        "He is her grandson"
+      ],
+      "fillIn": false,
+      "explanation": "She arranged years ago for him to be the one who married Fiona.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-025",
+      "difficulty": "easy",
+      "prompt": "What is Fiona's father turned into at the end of Shrek 2?",
+      "answer": "A frog",
+      "aliases": [],
+      "distractors": [
+        "A mouse",
+        "A swan",
+        "A pigeon"
+      ],
+      "fillIn": true,
+      "explanation": "It turns out to be his original form, and his wife loves him anyway.",
+      "tags": [
+        "plot",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-e-026",
+      "difficulty": "easy",
+      "prompt": "What does a magic potion turn Donkey into in Shrek 2?",
+      "answer": "A white stallion",
+      "aliases": [
+        "stallion",
+        "horse",
+        "white horse",
+        "steed",
+        "noble steed"
+      ],
+      "distractors": [
+        "A unicorn",
+        "A zebra",
+        "A bull"
+      ],
+      "fillIn": true,
+      "explanation": "He is delighted with the change and sorry to lose it.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-027",
+      "difficulty": "easy",
+      "prompt": "What question does Donkey ask again and again on the long carriage ride in Shrek 2?",
+      "answer": "Are we there yet?",
+      "aliases": [
+        "are we there"
+      ],
+      "distractors": [
+        "Is it lunchtime yet?",
+        "Can we go home now?",
+        "Did you hear that noise?"
+      ],
+      "fillIn": true,
+      "explanation": "When he runs out of patience for asking, he starts popping his lips.",
+      "tags": [
+        "plot",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-028",
+      "difficulty": "easy",
+      "prompt": "What kind of giant helps Shrek and his friends storm the castle in Shrek 2?",
+      "answer": "A gingerbread man",
+      "aliases": [
+        "gingerbread",
+        "giant gingerbread man",
+        "Mongo"
+      ],
+      "distractors": [
+        "A snowman",
+        "A scarecrow",
+        "A stone statue"
+      ],
+      "fillIn": true,
+      "explanation": "The rescuers get the Muffin Man to bake him especially for the job.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-029",
+      "difficulty": "easy",
+      "prompt": "What are the winged children of Donkey and Dragon called?",
+      "answer": "Dronkeys",
+      "aliases": [
+        "dronkey"
+      ],
+      "distractors": [
+        "Dragonkeys",
+        "Dragonettes",
+        "Donkadragons"
+      ],
+      "fillIn": true,
+      "explanation": "They can fly and breathe fire, just like their mother.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-030",
+      "difficulty": "easy",
+      "prompt": "What weapon does Puss in Boots fight with?",
+      "answer": "A sword",
+      "aliases": [
+        "rapier"
+      ],
+      "distractors": [
+        "A dagger",
+        "A whip",
+        "A crossbow"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it to scratch the first letter of his name into his targets.",
+      "tags": [
+        "puss-in-boots",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-e-031",
+      "difficulty": "easy",
+      "prompt": "Who is the voice of Shrek in the first four Shrek films?",
+      "answer": "Mike Myers",
+      "aliases": [
+        "Myers"
+      ],
+      "distractors": [
+        "Jim Carrey",
+        "Robin Williams",
+        "John Goodman"
+      ],
+      "fillIn": true,
+      "explanation": "He also played Wayne Campbell in Wayne's World.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-e-032",
+      "difficulty": "easy",
+      "prompt": "Who is the voice of Donkey in the first four Shrek films?",
+      "answer": "Eddie Murphy",
+      "aliases": [
+        "Murphy"
+      ],
+      "distractors": [
+        "Chris Rock",
+        "Will Smith",
+        "Martin Lawrence"
+      ],
+      "fillIn": true,
+      "explanation": "He had already voiced Mushu, another talkative sidekick, in Mulan.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-e-033",
+      "difficulty": "easy",
+      "prompt": "Who is the voice of Princess Fiona in the first four Shrek films?",
+      "answer": "Cameron Diaz",
+      "aliases": [
+        "Diaz"
+      ],
+      "distractors": [
+        "Drew Barrymore",
+        "Julia Roberts",
+        "Reese Witherspoon"
+      ],
+      "fillIn": true,
+      "explanation": "She made her film debut in The Mask in 1994.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-e-034",
+      "difficulty": "easy",
+      "prompt": "Who is the voice of Puss in Boots in both Shrek 2 and the 2011 film Puss in Boots?",
+      "answer": "Antonio Banderas",
+      "aliases": [
+        "Banderas"
+      ],
+      "distractors": [
+        "Javier Bardem",
+        "Benicio del Toro",
+        "Andy Garcia"
+      ],
+      "fillIn": true,
+      "explanation": "He had played another swordsman, Zorro, a few years earlier.",
+      "tags": [
+        "voice-cast",
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-e-035",
+      "difficulty": "easy",
+      "prompt": "In Shrek the Third, which teenager is next in line for the throne if Shrek turns it down?",
+      "answer": "Arthur",
+      "aliases": [
+        "Artie",
+        "Arthur Pendragon",
+        "King Arthur",
+        "Prince Arthur"
+      ],
+      "distractors": [
+        "Lancelot",
+        "Galahad",
+        "Percival"
+      ],
+      "fillIn": true,
+      "explanation": "He is Fiona's cousin, and the other students treat him as a joke.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-036",
+      "difficulty": "easy",
+      "prompt": "What do Donkey and Puss accidentally swap when a spell goes wrong in Shrek the Third?",
+      "answer": "Their bodies",
+      "aliases": [
+        "bodies",
+        "body"
+      ],
+      "distractors": [
+        "Their voices",
+        "Their memories",
+        "Their ages"
+      ],
+      "fillIn": false,
+      "explanation": "Puss ends up in Donkey's body, and Donkey in his.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-037",
+      "difficulty": "easy",
+      "prompt": "How many babies do Shrek and Fiona have at the end of Shrek the Third?",
+      "answer": "Three",
+      "aliases": [
+        "triplets"
+      ],
+      "distractors": [
+        "One",
+        "Two",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "Shrek had been having nightmares about being buried in babies.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-038",
+      "difficulty": "easy",
+      "prompt": "Which retired wizard sends Shrek and his friends home with a botched spell in Shrek the Third?",
+      "answer": "Merlin",
+      "aliases": [],
+      "distractors": [
+        "Oz",
+        "Prospero",
+        "Rumpelstiltskin"
+      ],
+      "fillIn": true,
+      "explanation": "He gave up teaching magic after a breakdown and lives alone in the woods.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-e-039",
+      "difficulty": "easy",
+      "prompt": "Which villain tricks Shrek into trading away the day he was born in Shrek Forever After?",
+      "answer": "Rumpelstiltskin",
+      "aliases": [
+        "Rumpel",
+        "Stiltskin"
+      ],
+      "distractors": [
+        "The Pied Piper",
+        "Prince Charming",
+        "Captain Hook"
+      ],
+      "fillIn": true,
+      "explanation": "The swap creates a world in which he rules from the castle.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-e-040",
+      "difficulty": "easy",
+      "prompt": "What does a boy keep asking Shrek to do at the birthday party in Shrek Forever After?",
+      "answer": "Roar",
+      "aliases": [
+        "do the roar"
+      ],
+      "distractors": [
+        "Dance",
+        "Juggle",
+        "Sing"
+      ],
+      "fillIn": true,
+      "explanation": "Shrek finally does it, but only because he has lost his temper.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-041",
+      "difficulty": "easy",
+      "prompt": "Who serve as the villain's guards and party guests in Shrek Forever After?",
+      "answer": "Witches",
+      "aliases": [],
+      "distractors": [
+        "Goblins",
+        "Trolls",
+        "Pirates"
+      ],
+      "fillIn": true,
+      "explanation": "They hunt their targets from broomsticks and throw exploding pumpkins.",
+      "tags": [
+        "villains",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-e-042",
+      "difficulty": "easy",
+      "prompt": "In the altered world of Shrek Forever After, how has Puss in Boots changed?",
+      "answer": "He has become very fat",
+      "aliases": [
+        "fat",
+        "overweight",
+        "he is fat"
+      ],
+      "distractors": [
+        "He has lost his eyesight",
+        "He has forgotten how to talk",
+        "He has grown very old"
+      ],
+      "fillIn": false,
+      "explanation": "He has retired his sword and lives a pampered life with a pink bow.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-e-043",
+      "difficulty": "easy",
+      "prompt": "What must Shrek sign to get one day of his old life in Shrek Forever After?",
+      "answer": "A contract",
+      "aliases": [
+        "magic contract"
+      ],
+      "distractors": [
+        "A guest book",
+        "A treasure map",
+        "A birthday card"
+      ],
+      "fillIn": true,
+      "explanation": "The villain keeps a whole collection of them ready for desperate customers.",
+      "tags": [
+        "magic",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-e-044",
+      "difficulty": "easy",
+      "prompt": "Which nursery-rhyme character was Puss's childhood best friend in Puss in Boots (2011)?",
+      "answer": "Humpty Dumpty",
+      "aliases": [
+        "Humpty",
+        "Humpty Alexander Dumpty"
+      ],
+      "distractors": [
+        "Little Boy Blue",
+        "Little Jack Horner",
+        "Georgie Porgie"
+      ],
+      "fillIn": true,
+      "explanation": "The two met at the orphanage where they both grew up.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-045",
+      "difficulty": "easy",
+      "prompt": "What does Puss try to steal from an outlaw couple in the 2011 film Puss in Boots?",
+      "answer": "Magic beans",
+      "aliases": [
+        "beans"
+      ],
+      "distractors": [
+        "A magic lamp",
+        "A treasure map",
+        "A royal crown"
+      ],
+      "fillIn": true,
+      "explanation": "He had been searching for them since he was a kitten.",
+      "tags": [
+        "puss-in-boots",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-e-046",
+      "difficulty": "easy",
+      "prompt": "How many lives does Puss have left when he begins his quest in Puss in Boots: The Last Wish?",
+      "answer": "One",
+      "aliases": [
+        "just one",
+        "only one",
+        "1 life",
+        "last one"
+      ],
+      "distractors": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "A doctor adds up the rest for him after an accident with a falling bell.",
+      "tags": [
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-e-047",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is the hooded, whistling stranger who hunts Puss in Puss in Boots: The Last Wish?",
+      "answer": "A wolf",
+      "aliases": [],
+      "distractors": [
+        "A fox",
+        "A panther",
+        "A jackal"
+      ],
+      "fillIn": true,
+      "explanation": "Hearing that whistle makes Puss's fur stand on end.",
+      "tags": [
+        "puss-in-boots",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-e-048",
+      "difficulty": "easy",
+      "prompt": "Which fairy-tale girl leads a crime family of three bears in Puss in Boots: The Last Wish?",
+      "answer": "Goldilocks",
+      "aliases": [
+        "Goldi"
+      ],
+      "distractors": [
+        "Little Red Riding Hood",
+        "Little Bo Peep",
+        "Gretel"
+      ],
+      "fillIn": true,
+      "explanation": "She likes a plan to turn out just right.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-049",
+      "difficulty": "easy",
+      "prompt": "What kind of animal has been living in disguise in a house full of cats in Puss in Boots: The Last Wish?",
+      "answer": "A dog",
+      "aliases": [
+        "chihuahua",
+        "puppy"
+      ],
+      "distractors": [
+        "A rabbit",
+        "A raccoon",
+        "A ferret"
+      ],
+      "fillIn": true,
+      "explanation": "His disguise is not very convincing, but he makes friends with Puss anyway.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-e-050",
+      "difficulty": "easy",
+      "prompt": "Which holiday does Shrek celebrate for the first time in the TV special Shrek the Halls?",
+      "answer": "Christmas",
+      "aliases": [
+        "Xmas"
+      ],
+      "distractors": [
+        "Thanksgiving",
+        "New Year's Eve",
+        "Easter"
+      ],
+      "fillIn": true,
+      "explanation": "His plans for a quiet family evening are ruined by his friends.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-001",
+      "difficulty": "medium",
+      "prompt": "Which princess is the first bachelorette offered to the ruler of Duloc in Shrek?",
+      "answer": "Cinderella",
+      "aliases": [],
+      "distractors": [
+        "Snow White",
+        "Sleeping Beauty",
+        "Rapunzel"
+      ],
+      "fillIn": true,
+      "explanation": "Fiona is the third, introduced with a mention of piña coladas.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-002",
+      "difficulty": "medium",
+      "prompt": "Which nursery-rhyme baker does Gingy talk about while he is being questioned in Shrek?",
+      "answer": "The Muffin Man",
+      "aliases": [],
+      "distractors": [
+        "Simple Simon",
+        "Little Jack Horner",
+        "The Pieman"
+      ],
+      "fillIn": true,
+      "explanation": "A flashback in Shrek the Third shows him baking Gingy.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-m-003",
+      "difficulty": "medium",
+      "prompt": "What does Shrek roast on a spit for Fiona's dinner on their last evening together in the first film?",
+      "answer": "Weed rat",
+      "aliases": [
+        "rat",
+        "weed rats",
+        "weedrat"
+      ],
+      "distractors": [
+        "Swamp toad",
+        "Pond eel",
+        "Bog snail"
+      ],
+      "fillIn": true,
+      "explanation": "She is surprised to find that she likes it.",
+      "tags": [
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-m-004",
+      "difficulty": "medium",
+      "prompt": "Which layered dessert does Donkey suggest as a nicer comparison when he hears that ogres have layers?",
+      "answer": "Parfait",
+      "aliases": [],
+      "distractors": [
+        "Trifle",
+        "Tiramisu",
+        "Baklava"
+      ],
+      "fillIn": true,
+      "explanation": "He argues that nobody in the world has ever turned one down.",
+      "tags": [
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-m-005",
+      "difficulty": "medium",
+      "prompt": "What does Fiona cook for Shrek and Donkey on the morning after her rescue?",
+      "answer": "Eggs",
+      "aliases": [
+        "fried eggs",
+        "bird eggs"
+      ],
+      "distractors": [
+        "Bacon",
+        "Porridge",
+        "Mushrooms"
+      ],
+      "fillIn": true,
+      "explanation": "She cooks them over the campfire while Shrek and Donkey are still asleep.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-006",
+      "difficulty": "medium",
+      "prompt": "What happens to the bluebird that sings a duet with Fiona in the first Shrek film?",
+      "answer": "It explodes",
+      "aliases": [
+        "explodes",
+        "it bursts",
+        "blows up",
+        "it pops"
+      ],
+      "distractors": [
+        "It faints",
+        "It flies away",
+        "It turns to stone"
+      ],
+      "fillIn": false,
+      "explanation": "Fiona holds a high note that the poor bird cannot match.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-007",
+      "difficulty": "medium",
+      "prompt": "What hits Shrek in the backside during the fight in the forest in the first film?",
+      "answer": "An arrow",
+      "aliases": [],
+      "distractors": [
+        "A dart",
+        "A thorn",
+        "A horseshoe"
+      ],
+      "fillIn": true,
+      "explanation": "Fiona pulls it out after sending Donkey away on an errand.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-008",
+      "difficulty": "medium",
+      "prompt": "What sort of flower does Fiona send Donkey to find in the first Shrek film?",
+      "answer": "A blue one with red thorns",
+      "aliases": [
+        "blue flower with red thorns",
+        "blue flower red thorns"
+      ],
+      "distractors": [
+        "A red one with blue thorns",
+        "A white one with gold thorns",
+        "A purple one with no thorns"
+      ],
+      "fillIn": false,
+      "explanation": "She mostly wants him out of the way so she can treat an injury.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-009",
+      "difficulty": "medium",
+      "prompt": "Which flower does Shrek pick for Fiona before he overhears her talking to Donkey?",
+      "answer": "Sunflower",
+      "aliases": [],
+      "distractors": [
+        "Daisy",
+        "Rose",
+        "Tulip"
+      ],
+      "fillIn": true,
+      "explanation": "He had been rehearsing what to say to her as he carried it.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-010",
+      "difficulty": "medium",
+      "prompt": "Which Leonard Cohen song plays while Shrek and Fiona are miserable apart in the first film?",
+      "answer": "Hallelujah",
+      "aliases": [],
+      "distractors": [
+        "Suzanne",
+        "Bird on the Wire",
+        "So Long, Marianne"
+      ],
+      "fillIn": true,
+      "explanation": "The film and the soundtrack album use recordings by two different singers.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-m-011",
+      "difficulty": "medium",
+      "prompt": "In what kind of building does Fiona spend the night before she reaches Duloc in the first Shrek film?",
+      "answer": "A windmill",
+      "aliases": [
+        "mill"
+      ],
+      "distractors": [
+        "A barn",
+        "A chapel",
+        "A lighthouse"
+      ],
+      "fillIn": true,
+      "explanation": "Donkey discovers her secret when he follows her inside.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-m-012",
+      "difficulty": "medium",
+      "prompt": "What gets sprinkled on Donkey and lets him fly for a moment near the start of Shrek?",
+      "answer": "Fairy dust",
+      "aliases": [
+        "pixie dust",
+        "Tinker Bell's dust"
+      ],
+      "distractors": [
+        "Dragon ash",
+        "Witch's powder",
+        "Magic beans"
+      ],
+      "fillIn": true,
+      "explanation": "It spills when a tiny fairy's cage is knocked onto his head.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-013",
+      "difficulty": "medium",
+      "prompt": "What does Shrek refuse to take off at first when Fiona wants to see her rescuer's face?",
+      "answer": "His helmet",
+      "aliases": [
+        "helmet",
+        "knight's helmet"
+      ],
+      "distractors": [
+        "His cloak",
+        "His gloves",
+        "His mask"
+      ],
+      "fillIn": true,
+      "explanation": "He picked it up inside the castle from a fallen knight.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-014",
+      "difficulty": "medium",
+      "prompt": "What shape is the smoke ring that Dragon blows at Donkey in the first Shrek film?",
+      "answer": "A heart",
+      "aliases": [
+        "heart-shaped"
+      ],
+      "distractors": [
+        "A star",
+        "A crescent",
+        "A flower"
+      ],
+      "fillIn": true,
+      "explanation": "He had been flattering her in a desperate attempt not to be eaten.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-m-015",
+      "difficulty": "medium",
+      "prompt": "What does Shrek tell Donkey he plans to build around his land once the quest is over?",
+      "answer": "A wall",
+      "aliases": [
+        "ten-foot wall"
+      ],
+      "distractors": [
+        "A moat",
+        "A hedge",
+        "A row of traps"
+      ],
+      "fillIn": true,
+      "explanation": "He wants it to be ten feet high.",
+      "tags": [
+        "places",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-016",
+      "difficulty": "medium",
+      "prompt": "Which Counting Crows song plays during the honeymoon scenes in Shrek 2?",
+      "answer": "Accidentally in Love",
+      "aliases": [],
+      "distractors": [
+        "Mr. Jones",
+        "Round Here",
+        "Big Yellow Taxi"
+      ],
+      "fillIn": true,
+      "explanation": "It was written for the film and earned an Oscar nomination.",
+      "tags": [
+        "music",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-m-017",
+      "difficulty": "medium",
+      "prompt": "What is written on the label of the potion Shrek steals and drinks in Shrek 2?",
+      "answer": "Happily Ever After",
+      "aliases": [
+        "happily ever after potion"
+      ],
+      "distractors": [
+        "Forever Young",
+        "Perfect Match",
+        "Once Upon a Time"
+      ],
+      "fillIn": true,
+      "explanation": "It promises beauty to the drinker and to the drinker's true love.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-018",
+      "difficulty": "medium",
+      "prompt": "By what time must Shrek kiss Fiona in Shrek 2 to make the potion permanent?",
+      "answer": "Midnight",
+      "aliases": [
+        "12 a.m.",
+        "twelve o'clock",
+        "12 o'clock"
+      ],
+      "distractors": [
+        "Sunset",
+        "Sunrise",
+        "Noon"
+      ],
+      "fillIn": true,
+      "explanation": "He asks why it always has to be that time.",
+      "tags": [
+        "plot",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Bonnie Tyler hit does the Fairy Godmother sing at the royal ball in Shrek 2?",
+      "answer": "Holding Out for a Hero",
+      "aliases": [
+        "I need a hero"
+      ],
+      "distractors": [
+        "Total Eclipse of the Heart",
+        "It's a Heartache",
+        "Lost in France"
+      ],
+      "fillIn": true,
+      "explanation": "The rescue party storms the castle while she performs it.",
+      "tags": [
+        "music",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Ricky Martin hit do Donkey and Puss sing at the party that ends Shrek 2?",
+      "answer": "Livin' la Vida Loca",
+      "aliases": [
+        "living la vida loca"
+      ],
+      "distractors": [
+        "She Bangs",
+        "Shake Your Bon-Bon",
+        "The Cup of Life"
+      ],
+      "fillIn": true,
+      "explanation": "The whole cast joins in for the closing number.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-m-021",
+      "difficulty": "medium",
+      "prompt": "What does Puss cough up in the middle of his first fight with Shrek?",
+      "answer": "A hairball",
+      "aliases": [
+        "furball"
+      ],
+      "distractors": [
+        "A feather",
+        "A fish bone",
+        "A gold coin"
+      ],
+      "fillIn": true,
+      "explanation": "The coughing fit gives Shrek a chance to grab him by the scruff.",
+      "tags": [
+        "puss-in-boots",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-022",
+      "difficulty": "medium",
+      "prompt": "What do the guards find on Puss when they arrest him in Shrek 2?",
+      "answer": "Catnip",
+      "aliases": [],
+      "distractors": [
+        "Stolen jewels",
+        "Magic beans",
+        "A dagger"
+      ],
+      "fillIn": true,
+      "explanation": "He insists that it does not belong to him.",
+      "tags": [
+        "puss-in-boots",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-m-023",
+      "difficulty": "medium",
+      "prompt": "What do the rescuers use as a bridge to reach Shrek in the dungeon in Shrek 2?",
+      "answer": "Pinocchio's nose",
+      "aliases": [
+        "nose"
+      ],
+      "distractors": [
+        "Dragon's tail",
+        "A broomstick",
+        "A chain of mice"
+      ],
+      "fillIn": true,
+      "explanation": "It has to be made longer by getting him to tell a lie.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-024",
+      "difficulty": "medium",
+      "prompt": "Who hires Puss in Boots to get rid of Shrek in Shrek 2?",
+      "answer": "King Harold",
+      "aliases": [
+        "Harold",
+        "the king",
+        "Fiona's father",
+        "Fiona's dad"
+      ],
+      "distractors": [
+        "Prince Charming",
+        "The Fairy Godmother",
+        "Captain Hook"
+      ],
+      "fillIn": true,
+      "explanation": "He goes to a rough tavern in disguise to arrange it.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-025",
+      "difficulty": "medium",
+      "prompt": "What does the Fairy Godmother float in when she first visits Fiona in Shrek 2?",
+      "answer": "A bubble",
+      "aliases": [
+        "soap bubble"
+      ],
+      "distractors": [
+        "A pumpkin",
+        "A teacup",
+        "A cloud"
+      ],
+      "fillIn": true,
+      "explanation": "Fiona's falling tears are what summon her.",
+      "tags": [
+        "villains",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-026",
+      "difficulty": "medium",
+      "prompt": "Which drink is the love potion supposed to be hidden in at the palace in Shrek 2?",
+      "answer": "Tea",
+      "aliases": [
+        "cup of tea"
+      ],
+      "distractors": [
+        "Wine",
+        "Cocoa",
+        "Lemonade"
+      ],
+      "fillIn": true,
+      "explanation": "Fiona never takes it, because her father has second thoughts.",
+      "tags": [
+        "plot",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-027",
+      "difficulty": "medium",
+      "prompt": "What is the name of Fiona's mother?",
+      "answer": "Lillian",
+      "aliases": [
+        "Queen Lillian"
+      ],
+      "distractors": [
+        "Eleanor",
+        "Beatrice",
+        "Rosamund"
+      ],
+      "fillIn": true,
+      "explanation": "She stays calm when the first family dinner turns into a food fight.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-m-028",
+      "difficulty": "medium",
+      "prompt": "Which villain can be found playing the piano in a tavern in Shrek 2?",
+      "answer": "Captain Hook",
+      "aliases": [
+        "Hook"
+      ],
+      "distractors": [
+        "Blackbeard",
+        "Headless Horseman",
+        "Evil Queen"
+      ],
+      "fillIn": true,
+      "explanation": "His missing hand does not seem to slow him down at all.",
+      "tags": [
+        "villains",
+        "music"
+      ]
+    },
+    {
+      "id": "shr-m-029",
+      "difficulty": "medium",
+      "prompt": "Which school does Fiona's cousin attend in Shrek the Third?",
+      "answer": "Worcestershire Academy",
+      "aliases": [
+        "Worcestershire"
+      ],
+      "distractors": [
+        "Camelot Academy",
+        "Sherwood Academy",
+        "Nottingham Academy"
+      ],
+      "fillIn": true,
+      "explanation": "Shrek struggles to pronounce the name on the sign.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-m-030",
+      "difficulty": "medium",
+      "prompt": "What kind of work is Prince Charming doing at the start of Shrek the Third?",
+      "answer": "Dinner theater",
+      "aliases": [
+        "acting",
+        "actor",
+        "theater",
+        "theatre",
+        "dinner theatre",
+        "performing on stage"
+      ],
+      "distractors": [
+        "Selling potions",
+        "Washing carriages",
+        "Teaching fencing"
+      ],
+      "fillIn": false,
+      "explanation": "The audience cheers for the ogre instead of for him.",
+      "tags": [
+        "villains",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-031",
+      "difficulty": "medium",
+      "prompt": "Which long-haired princess betrays Fiona and her friends to Prince Charming in Shrek the Third?",
+      "answer": "Rapunzel",
+      "aliases": [],
+      "distractors": [
+        "Sleeping Beauty",
+        "Snow White",
+        "Cinderella"
+      ],
+      "fillIn": true,
+      "explanation": "Her famous hair turns out to be a wig.",
+      "tags": [
+        "fairy-tale-creatures",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-032",
+      "difficulty": "medium",
+      "prompt": "Which princess sings to woodland animals and then sends them to attack in Shrek the Third?",
+      "answer": "Snow White",
+      "aliases": [],
+      "distractors": [
+        "Cinderella",
+        "Sleeping Beauty",
+        "Rapunzel"
+      ],
+      "fillIn": true,
+      "explanation": "Her targets are a pair of living trees guarding the castle gate.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Round Table name belongs to the jousting champion who bullies the young heir in Shrek the Third?",
+      "answer": "Lancelot",
+      "aliases": [
+        "Lancelot du Lac",
+        "Sir Lancelot",
+        "Lance"
+      ],
+      "distractors": [
+        "Galahad",
+        "Percival",
+        "Gawain"
+      ],
+      "fillIn": true,
+      "explanation": "He is the most popular boy at school.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-m-034",
+      "difficulty": "medium",
+      "prompt": "What news does Fiona shout to Shrek as his ship sails away in Shrek the Third?",
+      "answer": "She is going to have a baby",
+      "aliases": [
+        "pregnant",
+        "she is pregnant",
+        "she's pregnant",
+        "having a baby"
+      ],
+      "distractors": [
+        "She has inherited a castle",
+        "The kingdom is under attack",
+        "Her father has recovered"
+      ],
+      "fillIn": false,
+      "explanation": "A foghorn drowns her out, so she has to repeat herself.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-035",
+      "difficulty": "medium",
+      "prompt": "Which pop star voices the teenage heir to the throne in Shrek the Third?",
+      "answer": "Justin Timberlake",
+      "aliases": [
+        "Timberlake"
+      ],
+      "distractors": [
+        "Nick Lachey",
+        "Aaron Carter",
+        "Usher"
+      ],
+      "fillIn": true,
+      "explanation": "He later voiced Branch in the Trolls films.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-m-036",
+      "difficulty": "medium",
+      "prompt": "What sort of animal is the villain's enormous pet in Shrek Forever After?",
+      "answer": "A goose",
+      "aliases": [],
+      "distractors": [
+        "A swan",
+        "A raven",
+        "A turkey"
+      ],
+      "fillIn": true,
+      "explanation": "He plucks its feathers to use as pens.",
+      "tags": [
+        "characters",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-037",
+      "difficulty": "medium",
+      "prompt": "Which ordinary substance destroys the villain's broom-riding guards in Shrek Forever After?",
+      "answer": "Water",
+      "aliases": [],
+      "distractors": [
+        "Salt",
+        "Sugar",
+        "Vinegar"
+      ],
+      "fillIn": true,
+      "explanation": "They dissolve just like their famous counterpart in The Wizard of Oz.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-038",
+      "difficulty": "medium",
+      "prompt": "What role does Fiona have in the altered world of Shrek Forever After?",
+      "answer": "Leader of the ogre resistance",
+      "aliases": [
+        "ogre leader",
+        "resistance leader",
+        "leader of the ogres",
+        "leader of the resistance"
+      ],
+      "distractors": [
+        "Queen of the witches",
+        "Jailer of Far Far Away",
+        "Cook at the villain's castle"
+      ],
+      "fillIn": false,
+      "explanation": "She escaped from her tower without help and never met Shrek.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-039",
+      "difficulty": "medium",
+      "prompt": "What is the title of the deal that Shrek signs in Shrek Forever After?",
+      "answer": "Ogre for a Day",
+      "aliases": [],
+      "distractors": [
+        "Freedom for a Day",
+        "Back to the Swamp",
+        "Life Without Rules"
+      ],
+      "fillIn": true,
+      "explanation": "Other scrolls in the collection offer a month as a king or a week as a knight.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-m-040",
+      "difficulty": "medium",
+      "prompt": "Which musical figure is hired to capture the rebels in Shrek Forever After?",
+      "answer": "The Pied Piper",
+      "aliases": [
+        "Piper",
+        "Pied Piper of Hamelin"
+      ],
+      "distractors": [
+        "Little Boy Blue",
+        "The Cat and the Fiddle",
+        "Old King Cole"
+      ],
+      "fillIn": true,
+      "explanation": "His instrument has different settings for different creatures.",
+      "tags": [
+        "villains",
+        "music"
+      ]
+    },
+    {
+      "id": "shr-m-041",
+      "difficulty": "medium",
+      "prompt": "What job does Donkey have when Shrek meets him in the altered world of Shrek Forever After?",
+      "answer": "Pulling a prison cart",
+      "aliases": [
+        "pulling a cart",
+        "cart puller",
+        "pulling a wagon"
+      ],
+      "distractors": [
+        "Guarding a bridge",
+        "Working in a mine",
+        "Cooking for the ogres"
+      ],
+      "fillIn": false,
+      "explanation": "He begs Shrek not to get him into trouble, because he needs the work.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-042",
+      "difficulty": "medium",
+      "prompt": "By what time must Shrek escape his deal to avoid vanishing in Shrek Forever After?",
+      "answer": "Sunrise",
+      "aliases": [
+        "dawn",
+        "daybreak"
+      ],
+      "distractors": [
+        "Midnight",
+        "Noon",
+        "Sunset"
+      ],
+      "fillIn": true,
+      "explanation": "An hourglass in the castle counts down the time he has left.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-m-043",
+      "difficulty": "medium",
+      "prompt": "Which masked thief teams up with Puss in his 2011 film and later joins his quest for a wish?",
+      "answer": "Kitty Softpaws",
+      "aliases": [
+        "Kitty"
+      ],
+      "distractors": [
+        "Mama Luna",
+        "Imelda",
+        "Dulcinea"
+      ],
+      "fillIn": true,
+      "explanation": "She can empty your pockets without you feeling a thing.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-m-044",
+      "difficulty": "medium",
+      "prompt": "Who does the hooded hunter turn out to be in Puss in Boots: The Last Wish?",
+      "answer": "Death",
+      "aliases": [
+        "the Grim Reaper"
+      ],
+      "distractors": [
+        "The Devil",
+        "Fate",
+        "Father Time"
+      ],
+      "fillIn": true,
+      "explanation": "He is offended by how carelessly Puss has treated his past lives.",
+      "tags": [
+        "puss-in-boots",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-045",
+      "difficulty": "medium",
+      "prompt": "What does Perrito dream of becoming in Puss in Boots: The Last Wish?",
+      "answer": "A therapy dog",
+      "aliases": [],
+      "distractors": [
+        "A guard dog",
+        "A circus dog",
+        "A sheepdog"
+      ],
+      "fillIn": true,
+      "explanation": "He practices by asking everybody to rub his belly.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-m-046",
+      "difficulty": "medium",
+      "prompt": "Which nursery-rhyme pie maker hoards magical objects in Puss in Boots: The Last Wish?",
+      "answer": "Jack Horner",
+      "aliases": [
+        "Big Jack Horner",
+        "Little Jack Horner"
+      ],
+      "distractors": [
+        "Simple Simon",
+        "The Muffin Man",
+        "Tom the Piper's Son"
+      ],
+      "fillIn": true,
+      "explanation": "He resents the characters who were born with real magic.",
+      "tags": [
+        "puss-in-boots",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-047",
+      "difficulty": "medium",
+      "prompt": "Which nursery-rhyme pair are husband-and-wife outlaws in Puss in Boots (2011)?",
+      "answer": "Jack and Jill",
+      "aliases": [
+        "Jill and Jack"
+      ],
+      "distractors": [
+        "Hansel and Gretel",
+        "Punch and Judy",
+        "Jack Sprat and his wife"
+      ],
+      "fillIn": true,
+      "explanation": "One of them secretly longs to settle down and raise a baby.",
+      "tags": [
+        "puss-in-boots",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-048",
+      "difficulty": "medium",
+      "prompt": "Who wrote and illustrated the picture book that inspired the first Shrek film?",
+      "answer": "William Steig",
+      "aliases": [
+        "Steig"
+      ],
+      "distractors": [
+        "Maurice Sendak",
+        "Roald Dahl",
+        "Quentin Blake"
+      ],
+      "fillIn": true,
+      "explanation": "He also won a Caldecott Medal for Sylvester and the Magic Pebble.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-m-049",
+      "difficulty": "medium",
+      "prompt": "Who is the voice of Duloc's ruler in the first Shrek film?",
+      "answer": "John Lithgow",
+      "aliases": [
+        "Lithgow"
+      ],
+      "distractors": [
+        "John Cleese",
+        "Kelsey Grammer",
+        "Alan Rickman"
+      ],
+      "fillIn": true,
+      "explanation": "He is well known for playing Dick Solomon in 3rd Rock from the Sun.",
+      "tags": [
+        "voice-cast",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-m-050",
+      "difficulty": "medium",
+      "prompt": "Which category did the first Shrek film win when the Oscars introduced it in 2002?",
+      "answer": "Best Animated Feature",
+      "aliases": [
+        "animated feature",
+        "best animated film",
+        "best animated feature film"
+      ],
+      "distractors": [
+        "Best Visual Effects",
+        "Best Original Song",
+        "Best Adapted Screenplay"
+      ],
+      "fillIn": true,
+      "explanation": "It beat Monsters, Inc. and Jimmy Neutron: Boy Genius.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the name of the masked henchman who helps interrogate Gingy in the first Shrek film?",
+      "answer": "Thelonious",
+      "aliases": [
+        "Thelonius"
+      ],
+      "distractors": [
+        "Fiddlesworth",
+        "Jerome",
+        "Reggie"
+      ],
+      "fillIn": true,
+      "explanation": "He advises his boss to pick princess number three while holding up two fingers.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-002",
+      "difficulty": "hard",
+      "prompt": "What does Fiona give Shrek as a token of thanks when he rescues her?",
+      "answer": "Her handkerchief",
+      "aliases": [
+        "handkerchief",
+        "hanky",
+        "hankie"
+      ],
+      "distractors": [
+        "Her ring",
+        "Her necklace",
+        "Her glove"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it to wipe the soot off his face and hands it straight back.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-003",
+      "difficulty": "hard",
+      "prompt": "What does Donkey mistake for a constellation while he is stargazing with Shrek?",
+      "answer": "The Moon",
+      "aliases": [],
+      "distractors": [
+        "The North Star",
+        "A comet",
+        "A firefly"
+      ],
+      "fillIn": true,
+      "explanation": "He is hoping to find a donkey somewhere up there.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-004",
+      "difficulty": "hard",
+      "prompt": "What does a woman in the crowd urge Shrek to use against a knight during the Duloc tournament?",
+      "answer": "A chair",
+      "aliases": [
+        "folding chair"
+      ],
+      "distractors": [
+        "A barrel",
+        "A lance",
+        "A bucket"
+      ],
+      "fillIn": true,
+      "explanation": "The whole fight is staged like a professional wrestling match.",
+      "tags": [
+        "plot",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-h-005",
+      "difficulty": "hard",
+      "prompt": "Which two princesses fight over the bouquet at the end of the first Shrek film?",
+      "answer": "Cinderella and Snow White",
+      "aliases": [
+        "Snow White and Cinderella"
+      ],
+      "distractors": [
+        "Rapunzel and Cinderella",
+        "Snow White and Rapunzel",
+        "Sleeping Beauty and Rapunzel"
+      ],
+      "fillIn": false,
+      "explanation": "Neither of them wins, because Dragon catches the flowers instead.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-006",
+      "difficulty": "hard",
+      "prompt": "Which instrument accompanies the Merry Men's song in the first Shrek film?",
+      "answer": "Accordion",
+      "aliases": [],
+      "distractors": [
+        "Lute",
+        "Fiddle",
+        "Harmonica"
+      ],
+      "fillIn": true,
+      "explanation": "It strikes up just as the outlaw's troupe leaps out to join him in song.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-007",
+      "difficulty": "hard",
+      "prompt": "Which animal does Fiona blow up and twist into a balloon for Shrek in the first film?",
+      "answer": "A snake",
+      "aliases": [],
+      "distractors": [
+        "A lizard",
+        "A worm",
+        "An eel"
+      ],
+      "fillIn": true,
+      "explanation": "It is her answer to the frog balloon he had just made for her.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-008",
+      "difficulty": "hard",
+      "prompt": "What does Donkey say makes it so hard for him to find the flower Fiona asked for?",
+      "answer": "He is color-blind",
+      "aliases": [
+        "color-blind",
+        "colour-blind",
+        "color blindness",
+        "colour blindness"
+      ],
+      "distractors": [
+        "He has hay fever",
+        "He is short-sighted",
+        "He is scared of thorns"
+      ],
+      "fillIn": false,
+      "explanation": "He hurries back with the right one anyway when he hears Shrek shout.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-009",
+      "difficulty": "hard",
+      "prompt": "What does Fiona twirl on a stick to make a cotton candy style snack for Shrek?",
+      "answer": "A spider web",
+      "aliases": [
+        "spiderweb",
+        "web",
+        "cobweb"
+      ],
+      "distractors": [
+        "Dandelion fluff",
+        "Sheep's wool",
+        "Swamp moss"
+      ],
+      "fillIn": true,
+      "explanation": "She runs through the air with it first to collect a coating of flies.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-010",
+      "difficulty": "hard",
+      "prompt": "How does the closing page of the storybook in the first Shrek film say the couple lived?",
+      "answer": "Ugly ever after",
+      "aliases": [
+        "they lived ugly ever after"
+      ],
+      "distractors": [
+        "Loudly ever after",
+        "Muddily ever after",
+        "Grumpily ever after"
+      ],
+      "fillIn": false,
+      "explanation": "The film also opens with a storybook, which gets very rough treatment.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-011",
+      "difficulty": "hard",
+      "prompt": "How many shillings do the guards offer for a talking donkey, if its owner can prove it, in Shrek?",
+      "answer": "Ten",
+      "aliases": [],
+      "distractors": [
+        "Five",
+        "Twenty",
+        "Fifty"
+      ],
+      "fillIn": true,
+      "explanation": "Donkey stays stubbornly silent for the guards, then talks freely once he is airborne.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-012",
+      "difficulty": "hard",
+      "prompt": "What is the candle on Shrek's dinner table made from in the first film?",
+      "answer": "His own earwax",
+      "aliases": [
+        "earwax",
+        "ear wax"
+      ],
+      "distractors": [
+        "Slug slime",
+        "Beeswax",
+        "Tree sap"
+      ],
+      "fillIn": true,
+      "explanation": "He pulls it out just before he sits down to eat.",
+      "tags": [
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-h-013",
+      "difficulty": "hard",
+      "prompt": "What document does the ruler of Duloc hand Shrek in exchange for Fiona?",
+      "answer": "The deed to his land",
+      "aliases": [
+        "deed",
+        "deed to the swamp",
+        "the deed to his swamp"
+      ],
+      "distractors": [
+        "A royal pardon",
+        "A treasure map",
+        "A letter of thanks"
+      ],
+      "fillIn": false,
+      "explanation": "Shrek has his home back, but Donkey can tell that he is not happy.",
+      "tags": [
+        "plot",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-h-014",
+      "difficulty": "hard",
+      "prompt": "Which Joan Jett song plays while Shrek fights the knights in the Duloc tournament?",
+      "answer": "Bad Reputation",
+      "aliases": [],
+      "distractors": [
+        "I Love Rock 'n' Roll",
+        "Crimson and Clover",
+        "Cherry Bomb"
+      ],
+      "fillIn": true,
+      "explanation": "The soundtrack album replaced her recording with one by Halfcocked.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Ugly Stepsister who tends bar in Shrek 2?",
+      "answer": "Doris",
+      "aliases": [],
+      "distractors": [
+        "Mabel",
+        "Griselda",
+        "Drizella"
+      ],
+      "fillIn": true,
+      "explanation": "She joins the princesses in their prison break in Shrek the Third.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-016",
+      "difficulty": "hard",
+      "prompt": "Where does the Fairy Godmother's carriage stop for fast food in Shrek 2?",
+      "answer": "Friar's Fat Boy",
+      "aliases": [],
+      "distractors": [
+        "Burger Prince",
+        "Old Knavery",
+        "Farbucks"
+      ],
+      "fillIn": true,
+      "explanation": "She blames her companions for ruining her diet.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-h-017",
+      "difficulty": "hard",
+      "prompt": "Which TV theme tune does a royal trumpeter slip into after the fanfare in Shrek 2?",
+      "answer": "Hawaii Five-0",
+      "aliases": [
+        "Hawaii Five-O"
+      ],
+      "distractors": [
+        "Mission: Impossible",
+        "Batman",
+        "Knight Rider"
+      ],
+      "fillIn": true,
+      "explanation": "The page bops him on the head with a scroll to make him stop.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Western TV theme does Donkey sing as the carriage sets off in Shrek 2?",
+      "answer": "Rawhide",
+      "aliases": [],
+      "distractors": [
+        "Bonanza",
+        "Maverick",
+        "Gunsmoke"
+      ],
+      "fillIn": true,
+      "explanation": "Frankie Laine sang the original version.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-019",
+      "difficulty": "hard",
+      "prompt": "What name is given to the huge walking pastry in Shrek 2?",
+      "answer": "Mongo",
+      "aliases": [],
+      "distractors": [
+        "Crumbs",
+        "Colossus",
+        "Goliath"
+      ],
+      "fillIn": true,
+      "explanation": "He is baked by the same man who made Gingy.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-h-020",
+      "difficulty": "hard",
+      "prompt": "What does a mushroom become after Shrek sneezes potion on it in Shrek 2?",
+      "answer": "A rose",
+      "aliases": [],
+      "distractors": [
+        "A butterfly",
+        "A lily",
+        "A golden apple"
+      ],
+      "fillIn": true,
+      "explanation": "Nobody in the group notices the first sign that the magic works.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-h-021",
+      "difficulty": "hard",
+      "prompt": "On top of which coffee shop does a giant stop to grab a cup in Shrek 2?",
+      "answer": "Farbucks",
+      "aliases": [
+        "Farbucks Coffee"
+      ],
+      "distractors": [
+        "Coffee Knight",
+        "The Royal Bean",
+        "Ye Olde Java"
+      ],
+      "fillIn": true,
+      "explanation": "Customers run outside, only to see another branch across the street.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-h-022",
+      "difficulty": "hard",
+      "prompt": "What sort of one-eyed creature answers the door of the villains' tavern in Shrek 2?",
+      "answer": "A Cyclops",
+      "aliases": [],
+      "distractors": [
+        "A pirate",
+        "A troll",
+        "A goblin"
+      ],
+      "fillIn": true,
+      "explanation": "His daughter appears in Shrek the Third.",
+      "tags": [
+        "fairy-tale-creatures",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-h-023",
+      "difficulty": "hard",
+      "prompt": "In Shrek 2, which birds do some of the Fairy Godmother's elves turn into during the potion factory chaos?",
+      "answer": "Doves",
+      "aliases": [
+        "dove"
+      ],
+      "distractors": [
+        "Swans",
+        "Peacocks",
+        "Owls"
+      ],
+      "fillIn": true,
+      "explanation": "The spilled potion transforms whoever it splashes.",
+      "tags": [
+        "magic",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-h-024",
+      "difficulty": "hard",
+      "prompt": "Which character does Fiona throw to the sharks during the honeymoon in Shrek 2?",
+      "answer": "The Little Mermaid",
+      "aliases": [
+        "mermaid",
+        "Ariel"
+      ],
+      "distractors": [
+        "The Sea Witch",
+        "Captain Hook",
+        "Davy Jones"
+      ],
+      "fillIn": true,
+      "explanation": "Shrek had been kissing the wrong person after a wave washed over them.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-025",
+      "difficulty": "hard",
+      "prompt": "Which comedian and red carpet host plays herself in the US version of Shrek 2?",
+      "answer": "Joan Rivers",
+      "aliases": [
+        "Rivers"
+      ],
+      "distractors": [
+        "Ellen DeGeneres",
+        "Kathy Griffin",
+        "Rosie O'Donnell"
+      ],
+      "fillIn": true,
+      "explanation": "Kate Thornton did the job in the British version.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Fairy Godmother's chauffeur in Shrek 2?",
+      "answer": "Kyle",
+      "aliases": [],
+      "distractors": [
+        "Jerome",
+        "Reggie",
+        "Raul"
+      ],
+      "fillIn": true,
+      "explanation": "He is mentioned in her song when she offers Fiona a sporty carriage.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-027",
+      "difficulty": "hard",
+      "prompt": "Which star of Mary Poppins voices Fiona's mother?",
+      "answer": "Julie Andrews",
+      "aliases": [
+        "Andrews"
+      ],
+      "distractors": [
+        "Angela Lansbury",
+        "Maggie Smith",
+        "Glynis Johns"
+      ],
+      "fillIn": true,
+      "explanation": "She also played Maria in The Sound of Music.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Wings song does a choir perform at the king's funeral in Shrek the Third?",
+      "answer": "Live and Let Die",
+      "aliases": [],
+      "distractors": [
+        "Band on the Run",
+        "Jet",
+        "Silly Love Songs"
+      ],
+      "fillIn": true,
+      "explanation": "The singers are frogs, in honor of the king's true form.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-029",
+      "difficulty": "hard",
+      "prompt": "What serves as the king's coffin in Shrek the Third?",
+      "answer": "A shoebox",
+      "aliases": [
+        "shoe box"
+      ],
+      "distractors": [
+        "A teapot",
+        "A matchbox",
+        "A jewelry box"
+      ],
+      "fillIn": true,
+      "explanation": "It is set afloat on the pond among the lily pads.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-030",
+      "difficulty": "hard",
+      "prompt": "Which villain admits in Shrek the Third that he always wanted to play the flute?",
+      "answer": "Headless Horseman",
+      "aliases": [
+        "the horseman"
+      ],
+      "distractors": [
+        "Captain Hook",
+        "Rumpelstiltskin",
+        "The Pied Piper"
+      ],
+      "fillIn": true,
+      "explanation": "A speech from the young heir persuades the villains to share their dreams.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-h-031",
+      "difficulty": "hard",
+      "prompt": "Which flowers does Captain Hook say he grows in Shrek the Third?",
+      "answer": "Daffodils",
+      "aliases": [
+        "daffodil"
+      ],
+      "distractors": [
+        "Roses",
+        "Orchids",
+        "Sunflowers"
+      ],
+      "fillIn": true,
+      "explanation": "He adds that they are beautiful, then throws down his sword.",
+      "tags": [
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-h-032",
+      "difficulty": "hard",
+      "prompt": "Which Led Zeppelin song signals the animals' attack on the castle gate in Shrek the Third?",
+      "answer": "Immigrant Song",
+      "aliases": [],
+      "distractors": [
+        "Black Dog",
+        "Kashmir",
+        "Rock and Roll"
+      ],
+      "fillIn": true,
+      "explanation": "The princess starts with a gentle melody and then lets out its famous wail.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-033",
+      "difficulty": "hard",
+      "prompt": "What does Shrek claim to see in the smoke of a magic fire in Shrek the Third?",
+      "answer": "A rainbow pony",
+      "aliases": [
+        "pony"
+      ],
+      "distractors": [
+        "A golden castle",
+        "A dancing bear",
+        "A sleeping dragon"
+      ],
+      "fillIn": false,
+      "explanation": "He really saw a baby carriage but was too scared to admit it.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-034",
+      "difficulty": "hard",
+      "prompt": "What does Snow White give Fiona at the baby shower in Shrek the Third?",
+      "answer": "One of the Seven Dwarfs",
+      "aliases": [
+        "a dwarf",
+        "a dwarf nanny",
+        "a babysitter",
+        "a nanny"
+      ],
+      "distractors": [
+        "A bushel of apples",
+        "A talking mirror",
+        "A glass cradle"
+      ],
+      "fillIn": false,
+      "explanation": "He is meant to be a live-in babysitter, and she has six more at home.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-035",
+      "difficulty": "hard",
+      "prompt": "What does Shrek pretend to be to get past the hall monitor at the academy in Shrek the Third?",
+      "answer": "A costumed mascot",
+      "aliases": [
+        "mascot",
+        "costumed student"
+      ],
+      "distractors": [
+        "A circus strongman",
+        "A stage magician",
+        "A court jester"
+      ],
+      "fillIn": false,
+      "explanation": "A contest for them happens to be taking place that same day.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-036",
+      "difficulty": "hard",
+      "prompt": "Which Shirley Temple song does Gingy sing when he is threatened in Shrek the Third?",
+      "answer": "On the Good Ship Lollipop",
+      "aliases": [
+        "Good Ship Lollipop"
+      ],
+      "distractors": [
+        "Animal Crackers in My Soup",
+        "Baby, Take a Bow",
+        "When I Grow Up"
+      ],
+      "fillIn": true,
+      "explanation": "He sees his whole life flash before his eyes first.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-037",
+      "difficulty": "hard",
+      "prompt": "What is the name of the villain's pet in Shrek Forever After?",
+      "answer": "Fifi",
+      "aliases": [],
+      "distractors": [
+        "Gigi",
+        "Mimi",
+        "Lulu"
+      ],
+      "fillIn": true,
+      "explanation": "The oversized bird was already at his side in his run-down carriage home.",
+      "tags": [
+        "characters",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-h-038",
+      "difficulty": "hard",
+      "prompt": "What is the nickname of the boy who keeps pestering Shrek at the party in Shrek Forever After?",
+      "answer": "Butter Pants",
+      "aliases": [
+        "butterpants"
+      ],
+      "distractors": [
+        "Muffin Top",
+        "Jelly Knees",
+        "Pudding Face"
+      ],
+      "fillIn": true,
+      "explanation": "The film's director, Mike Mitchell, provides his voice.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the villains' old tavern called after its friendly makeover in Shrek Forever After?",
+      "answer": "The Candy Apple",
+      "aliases": [],
+      "distractors": [
+        "The Golden Apple",
+        "The Sweet Tooth",
+        "The Happy Horseman"
+      ],
+      "fillIn": true,
+      "explanation": "It has become a family restaurant that hosts birthday parties.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-h-040",
+      "difficulty": "hard",
+      "prompt": "What food does the ogre army's cook plan to sell from a stand in Shrek Forever After?",
+      "answer": "Chimichangas",
+      "aliases": [
+        "chimichanga"
+      ],
+      "distractors": [
+        "Pretzels",
+        "Dumplings",
+        "Pancakes"
+      ],
+      "fillIn": true,
+      "explanation": "He even adds a model of the stand to the battle plan.",
+      "tags": [
+        "food-and-objects",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Carpenters song plays while Shrek enjoys scaring villagers in Shrek Forever After?",
+      "answer": "Top of the World",
+      "aliases": [],
+      "distractors": [
+        "Close to You",
+        "Yesterday Once More",
+        "We've Only Just Begun"
+      ],
+      "fillIn": true,
+      "explanation": "He goes on a cheerful rampage before noticing that something is wrong.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-h-042",
+      "difficulty": "hard",
+      "prompt": "What does the villain of Shrek Forever After change to suit his mood?",
+      "answer": "His wig",
+      "aliases": [
+        "wig",
+        "wigs",
+        "his wigs"
+      ],
+      "distractors": [
+        "His hat",
+        "His cape",
+        "His shoes"
+      ],
+      "fillIn": true,
+      "explanation": "The Big Bad Wolf, working as his maid, wheels them in on a cart.",
+      "tags": [
+        "villains",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-h-043",
+      "difficulty": "hard",
+      "prompt": "Which of Shrek and Fiona's triplets is the only girl?",
+      "answer": "Felicia",
+      "aliases": [],
+      "distractors": [
+        "Fergus",
+        "Farkle",
+        "Fifi"
+      ],
+      "fillIn": true,
+      "explanation": "In Shrek Forever After, she has a squeaky toy that looks like her father.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-044",
+      "difficulty": "hard",
+      "prompt": "In which town did Puss grow up, according to the 2011 film Puss in Boots?",
+      "answer": "San Ricardo",
+      "aliases": [],
+      "distractors": [
+        "Del Mar",
+        "Santa Coloma",
+        "San Lorenzo"
+      ],
+      "fillIn": true,
+      "explanation": "He becomes its hero, then its most wanted outlaw.",
+      "tags": [
+        "places",
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-h-045",
+      "difficulty": "hard",
+      "prompt": "Which nursery-rhyme character leads the orphanage bullies in Puss in Boots (2011)?",
+      "answer": "Little Boy Blue",
+      "aliases": [
+        "Boy Blue"
+      ],
+      "distractors": [
+        "Georgie Porgie",
+        "Little Jack Horner",
+        "Tom Thumb"
+      ],
+      "fillIn": true,
+      "explanation": "He picks on the boy who cannot fight back, until Puss steps in.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-046",
+      "difficulty": "hard",
+      "prompt": "In Puss in Boots (2011), what did Puss stop from trampling an old lady, earning him his famous boots?",
+      "answer": "A bull",
+      "aliases": [],
+      "distractors": [
+        "A runaway carriage",
+        "A wild boar",
+        "A stampede of horses"
+      ],
+      "fillIn": true,
+      "explanation": "The lady was the mother of the town's Comandante.",
+      "tags": [
+        "puss-in-boots",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-h-047",
+      "difficulty": "hard",
+      "prompt": "What is Kitty Softpaws missing, as Puss discovers in his 2011 film?",
+      "answer": "Her claws",
+      "aliases": [
+        "claws"
+      ],
+      "distractors": [
+        "Her tail",
+        "Her whiskers",
+        "Her sense of smell"
+      ],
+      "fillIn": true,
+      "explanation": "A couple who took her in as a stray had them removed.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-048",
+      "difficulty": "hard",
+      "prompt": "Which cat lady takes Puss in when he retires in Puss in Boots: The Last Wish?",
+      "answer": "Mama Luna",
+      "aliases": [],
+      "distractors": [
+        "Mama Imelda",
+        "Mother Hubbard",
+        "Mama Bear"
+      ],
+      "fillIn": true,
+      "explanation": "She makes the cats wear mittens and use a proper litter box.",
+      "tags": [
+        "puss-in-boots",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-h-049",
+      "difficulty": "hard",
+      "prompt": "What name does Puss get when he becomes a house cat in Puss in Boots: The Last Wish?",
+      "answer": "Pickles",
+      "aliases": [],
+      "distractors": [
+        "Whiskers",
+        "Mittens",
+        "Biscuit"
+      ],
+      "fillIn": true,
+      "explanation": "Perrito soon remarks that he does not look much like a Pickles.",
+      "tags": [
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-h-050",
+      "difficulty": "hard",
+      "prompt": "Which actress is the voice of Kitty Softpaws?",
+      "answer": "Salma Hayek",
+      "aliases": [
+        "Hayek",
+        "Salma Hayek Pinault"
+      ],
+      "distractors": [
+        "Penelope Cruz",
+        "Eva Mendes",
+        "Sofia Vergara"
+      ],
+      "fillIn": true,
+      "explanation": "She had already starred with Puss's voice actor in Desperado.",
+      "tags": [
+        "voice-cast",
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-x-001",
+      "difficulty": "expert",
+      "prompt": "Which ogre in Shrek's constellations is remembered for spitting over three wheat fields?",
+      "answer": "Throwback",
+      "aliases": [],
+      "distractors": [
+        "Bloodnut",
+        "Gabby",
+        "Brogan"
+      ],
+      "fillIn": true,
+      "explanation": "Donkey soon suspects that Shrek is inventing the stories.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-002",
+      "difficulty": "expert",
+      "prompt": "What name does one mouse call another on Shrek's dinner table in the first Shrek film?",
+      "answer": "Gorder",
+      "aliases": [],
+      "distractors": [
+        "Barnaby",
+        "Raul",
+        "Heimlich"
+      ],
+      "fillIn": true,
+      "explanation": "It is heard just after one of the mice mistakes Shrek's ear for cheese.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-x-003",
+      "difficulty": "expert",
+      "prompt": "Which villain says in Shrek the Third that they would like to open a spa in France?",
+      "answer": "The Evil Queen",
+      "aliases": [
+        "Evil Queen"
+      ],
+      "distractors": [
+        "The Wicked Witch",
+        "Captain Hook",
+        "Rumpelstiltskin"
+      ],
+      "fillIn": true,
+      "explanation": "The confession comes after the young heir tells the villains that they can be something else.",
+      "tags": [
+        "fairy-tale-creatures",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-x-004",
+      "difficulty": "expert",
+      "prompt": "How many pieces of silver do the guards pay for a witch near the start of Shrek?",
+      "answer": "Twenty",
+      "aliases": [],
+      "distractors": [
+        "Five",
+        "Ten",
+        "Fifty"
+      ],
+      "fillIn": true,
+      "explanation": "The man who brought her in mutters that it is a lousy price.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-005",
+      "difficulty": "expert",
+      "prompt": "What do the guards record Pinocchio as when they pay his maker in Shrek?",
+      "answer": "A possessed toy",
+      "aliases": [],
+      "distractors": [
+        "An enchanted log",
+        "A haunted doll",
+        "A cursed clock"
+      ],
+      "fillIn": false,
+      "explanation": "He is worth five shillings.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-006",
+      "difficulty": "expert",
+      "prompt": "Which band performs My Beloved Monster, heard in the first Shrek film?",
+      "answer": "Eels",
+      "aliases": [],
+      "distractors": [
+        "Self",
+        "Counting Crows",
+        "Baha Men"
+      ],
+      "fillIn": true,
+      "explanation": "Their songs appear on the soundtracks of the first three films.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-x-007",
+      "difficulty": "expert",
+      "prompt": "Whose recording of a Leonard Cohen song plays in the film Shrek, though it is not on the album?",
+      "answer": "John Cale",
+      "aliases": [
+        "Cale"
+      ],
+      "distractors": [
+        "Jeff Buckley",
+        "Rufus Wainwright",
+        "k.d. lang"
+      ],
+      "fillIn": true,
+      "explanation": "He was a founding member of the Velvet Underground.",
+      "tags": [
+        "music",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-x-008",
+      "difficulty": "expert",
+      "prompt": "Who recorded most of Shrek's dialogue before the part had to be recast?",
+      "answer": "Chris Farley",
+      "aliases": [
+        "Farley"
+      ],
+      "distractors": [
+        "John Candy",
+        "Phil Hartman",
+        "John Belushi"
+      ],
+      "fillIn": true,
+      "explanation": "He died in 1997, before the film was finished.",
+      "tags": [
+        "behind-the-scenes",
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-x-009",
+      "difficulty": "expert",
+      "prompt": "Which French actor voices the outlaw who sings in the forest in the first Shrek film?",
+      "answer": "Vincent Cassel",
+      "aliases": [
+        "Cassel"
+      ],
+      "distractors": [
+        "Jean Reno",
+        "Gerard Depardieu",
+        "Olivier Martinez"
+      ],
+      "fillIn": true,
+      "explanation": "He later played the Night Fox in Ocean's Twelve.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-x-010",
+      "difficulty": "expert",
+      "prompt": "Who directed the first Shrek film with Andrew Adamson?",
+      "answer": "Vicky Jenson",
+      "aliases": [
+        "Victoria Jenson"
+      ],
+      "distractors": [
+        "Brenda Chapman",
+        "Kelly Asbury",
+        "Jennifer Yuh Nelson"
+      ],
+      "fillIn": true,
+      "explanation": "She went on to co-direct Shark Tale.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-x-011",
+      "difficulty": "expert",
+      "prompt": "What does Gingy lean on as a walking stick at the wedding party in the first Shrek film?",
+      "answer": "A candy cane",
+      "aliases": [],
+      "distractors": [
+        "A lollipop stick",
+        "A licorice whip",
+        "A cinnamon stick"
+      ],
+      "fillIn": true,
+      "explanation": "He blesses everybody, in the style of Tiny Tim.",
+      "tags": [
+        "fairy-tale-creatures",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-x-012",
+      "difficulty": "expert",
+      "prompt": "Which Scottish duo recorded I'm on My Way, heard in the first Shrek film?",
+      "answer": "The Proclaimers",
+      "aliases": [],
+      "distractors": [
+        "Hue and Cry",
+        "The Associates",
+        "Arab Strap"
+      ],
+      "fillIn": true,
+      "explanation": "The twin brothers are best known for I'm Gonna Be (500 Miles).",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-x-013",
+      "difficulty": "expert",
+      "prompt": "Which sandwich does the Fairy Godmother order from her receptionist in Shrek 2?",
+      "answer": "A Monte Cristo",
+      "aliases": [],
+      "distractors": [
+        "A croque monsieur",
+        "A Reuben",
+        "A French dip"
+      ],
+      "fillIn": true,
+      "explanation": "She wants a cup of coffee to go with it.",
+      "tags": [
+        "food-and-objects",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Fairy Godmother's receptionist in Shrek 2?",
+      "answer": "Jerome",
+      "aliases": [],
+      "distractors": [
+        "Kyle",
+        "Reggie",
+        "Fiddlesworth"
+      ],
+      "fillIn": true,
+      "explanation": "He tells visitors that his boss is not in, just as she calls him over the speaker.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-015",
+      "difficulty": "expert",
+      "prompt": "Whose poster is stuck above the bed in Fiona's childhood room in Shrek 2?",
+      "answer": "Sir Justin",
+      "aliases": [
+        "Justin"
+      ],
+      "distractors": [
+        "Sir Lancelot",
+        "Prince Charming",
+        "Sir Galahad"
+      ],
+      "fillIn": true,
+      "explanation": "Shrek notices it while he is lying awake after the family dinner.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-016",
+      "difficulty": "expert",
+      "prompt": "A bush in the woods reminds Donkey of which singer in Shrek 2?",
+      "answer": "Shirley Bassey",
+      "aliases": [
+        "Bassey",
+        "Dame Shirley Bassey"
+      ],
+      "distractors": [
+        "Tina Turner",
+        "Diana Ross",
+        "Aretha Franklin"
+      ],
+      "fillIn": true,
+      "explanation": "It proves that he and Shrek have been walking in circles.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-017",
+      "difficulty": "expert",
+      "prompt": "What breed of puppy does the Fairy Godmother give Fiona in her song in Shrek 2?",
+      "answer": "Bichon frise",
+      "aliases": [],
+      "distractors": [
+        "Poodle",
+        "Shih Tzu",
+        "Maltese"
+      ],
+      "fillIn": true,
+      "explanation": "It arrives among a whirl of other gifts and dancing furniture.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-x-018",
+      "difficulty": "expert",
+      "prompt": "Which show would Gingy rather watch than the royal ball in Shrek 2?",
+      "answer": "Wheel of Torture",
+      "aliases": [],
+      "distractors": [
+        "The Price Is Knight",
+        "Jousting with the Stars",
+        "Dungeon Feud"
+      ],
+      "fillIn": true,
+      "explanation": "Pinocchio refuses to change the channel until he sees his friends.",
+      "tags": [
+        "fairy-tale-creatures"
+      ]
+    },
+    {
+      "id": "shr-x-019",
+      "difficulty": "expert",
+      "prompt": "What does the Medieval Meal come with at a drive-thru in Shrek 2?",
+      "answer": "A battle-axe",
+      "aliases": [
+        "axe",
+        "ax",
+        "toy axe",
+        "toy battle-axe",
+        "battle axe"
+      ],
+      "distractors": [
+        "A jester's hat",
+        "A toy catapult",
+        "A shield"
+      ],
+      "fillIn": true,
+      "explanation": "It is only a toy, and the Fairy Godmother later tosses it to King Harold as she leaves him.",
+      "tags": [
+        "food-and-objects",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-x-020",
+      "difficulty": "expert",
+      "prompt": "In Shrek 2, Puss says that in one of his lives he was the great cat burglar of which city?",
+      "answer": "Santiago de Compostela",
+      "aliases": [
+        "Santiago"
+      ],
+      "distractors": [
+        "San Ricardo",
+        "Barcelona",
+        "Seville"
+      ],
+      "fillIn": true,
+      "explanation": "He mentions it before climbing up to fetch a potion.",
+      "tags": [
+        "puss-in-boots",
+        "places"
+      ]
+    },
+    {
+      "id": "shr-x-021",
+      "difficulty": "expert",
+      "prompt": "What is the name of the trumpeter who gets carried away in front of Shrek's house in Shrek 2?",
+      "answer": "Reggie",
+      "aliases": [],
+      "distractors": [
+        "Jerome",
+        "Kyle",
+        "Raul"
+      ],
+      "fillIn": true,
+      "explanation": "He is part of the group delivering an invitation to a royal ball.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-022",
+      "difficulty": "expert",
+      "prompt": "Which comedian voices the Fairy Godmother in Shrek 2?",
+      "answer": "Jennifer Saunders",
+      "aliases": [
+        "Saunders"
+      ],
+      "distractors": [
+        "Dawn French",
+        "Joanna Lumley",
+        "Emma Thompson"
+      ],
+      "fillIn": true,
+      "explanation": "She created and wrote the sitcom Absolutely Fabulous.",
+      "tags": [
+        "voice-cast",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-x-023",
+      "difficulty": "expert",
+      "prompt": "Which sort of organization does Shrek claim to represent to get into the potion factory?",
+      "answer": "A labor union",
+      "aliases": [
+        "union",
+        "trade union",
+        "workers' union"
+      ],
+      "distractors": [
+        "A health inspectorate",
+        "A tax office",
+        "A newspaper"
+      ],
+      "fillIn": false,
+      "explanation": "He asks the receptionist whether he feels oppressed at work.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-024",
+      "difficulty": "expert",
+      "prompt": "What distance is on the road sign that the carriage passes on the way to Fiona's parents?",
+      "answer": "700 miles",
+      "aliases": [],
+      "distractors": [
+        "70 miles",
+        "100 miles",
+        "1,000 miles"
+      ],
+      "fillIn": false,
+      "explanation": "Donkey starts asking about their arrival soon afterwards.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "shr-x-025",
+      "difficulty": "expert",
+      "prompt": "Which TV show broadcasts the arrest of Shrek, Donkey and Puss in Shrek 2?",
+      "answer": "Knights",
+      "aliases": [],
+      "distractors": [
+        "Dungeon Patrol",
+        "Sheriffs",
+        "Far Far Away's Most Wanted"
+      ],
+      "fillIn": true,
+      "explanation": "It is a parody of the American series Cops.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-026",
+      "difficulty": "expert",
+      "prompt": "What is the name of Prince Charming's stage horse in Shrek the Third?",
+      "answer": "Chauncey",
+      "aliases": [],
+      "distractors": [
+        "Chester",
+        "Percival",
+        "Champion"
+      ],
+      "fillIn": true,
+      "explanation": "It is only a hobby horse, with coconut shells for hoofbeats.",
+      "tags": [
+        "villains",
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Ugly Stepsister is behind the bar when Prince Charming visits in Shrek the Third?",
+      "answer": "Mabel",
+      "aliases": [],
+      "distractors": [
+        "Doris",
+        "Anastasia",
+        "Griselda"
+      ],
+      "fillIn": true,
+      "explanation": "American TV host Regis Philbin provides the voice.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-028",
+      "difficulty": "expert",
+      "prompt": "Who prepares Shrek and Fiona for a royal ball with make-up and tight clothes in Shrek the Third?",
+      "answer": "Raul",
+      "aliases": [],
+      "distractors": [
+        "Kyle",
+        "Reggie",
+        "Jerome"
+      ],
+      "fillIn": true,
+      "explanation": "Soon afterwards Shrek's belt buckle snaps off in front of all the guests.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-029",
+      "difficulty": "expert",
+      "prompt": "What is the name of the man Shrek asks to scratch an itch with a scepter in Shrek the Third?",
+      "answer": "Fiddlesworth",
+      "aliases": [],
+      "distractors": [
+        "Primbottom",
+        "Thelonious",
+        "Pynchley"
+      ],
+      "fillIn": true,
+      "explanation": "The ball ends in disaster a few moments later.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Monty Python member voices the wizard in Shrek the Third?",
+      "answer": "Eric Idle",
+      "aliases": [
+        "Idle"
+      ],
+      "distractors": [
+        "Michael Palin",
+        "Terry Jones",
+        "Terry Gilliam"
+      ],
+      "fillIn": true,
+      "explanation": "His old colleague John Cleese voices Fiona's father.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the name of the school principal in Shrek the Third?",
+      "answer": "Principal Pynchley",
+      "aliases": [
+        "Pynchley",
+        "Pinchley"
+      ],
+      "distractors": [
+        "Principal Primbottom",
+        "Principal Fiddlesworth",
+        "Principal Lemke"
+      ],
+      "fillIn": true,
+      "explanation": "He is addressing the students through a megaphone when Shrek interrupts.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-032",
+      "difficulty": "expert",
+      "prompt": "Which star of The Office voices the school jousting champion in Shrek the Third?",
+      "answer": "John Krasinski",
+      "aliases": [
+        "Krasinski"
+      ],
+      "distractors": [
+        "Steve Carell",
+        "Rainn Wilson",
+        "Ed Helms"
+      ],
+      "fillIn": true,
+      "explanation": "He later directed the thriller A Quiet Place.",
+      "tags": [
+        "voice-cast"
+      ]
+    },
+    {
+      "id": "shr-x-033",
+      "difficulty": "expert",
+      "prompt": "What does Donkey see in the smoke of the wizard's fire in Shrek the Third?",
+      "answer": "A Dutch fudge torte",
+      "aliases": [
+        "fudge torte",
+        "torte",
+        "cake"
+      ],
+      "distractors": [
+        "A stack of waffles",
+        "A bowl of parfait",
+        "A field of clover"
+      ],
+      "fillIn": false,
+      "explanation": "He treats the exercise as a game of charades.",
+      "tags": [
+        "magic",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-x-034",
+      "difficulty": "expert",
+      "prompt": "Which carriage park is home to the villain when the royal couple visit in Shrek Forever After?",
+      "answer": "Crone's Nest",
+      "aliases": [
+        "Crone's Nest Carriage Park"
+      ],
+      "distractors": [
+        "Witch's Hollow",
+        "Raven's Rest",
+        "Goblin's End"
+      ],
+      "fillIn": true,
+      "explanation": "It is a fairy-tale version of a run-down trailer park.",
+      "tags": [
+        "places",
+        "villains"
+      ]
+    },
+    {
+      "id": "shr-x-035",
+      "difficulty": "expert",
+      "prompt": "Which king recommended the villain's services to Fiona's parents in Shrek Forever After?",
+      "answer": "King Midas",
+      "aliases": [
+        "Midas"
+      ],
+      "distractors": [
+        "King Arthur",
+        "Old King Cole",
+        "King Lear"
+      ],
+      "fillIn": true,
+      "explanation": "They were desperate to end their daughter's curse.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-036",
+      "difficulty": "expert",
+      "prompt": "Which rebel ogre does Jon Hamm voice in Shrek Forever After?",
+      "answer": "Brogan",
+      "aliases": [],
+      "distractors": [
+        "Gretched",
+        "Cookie",
+        "Bloodnut"
+      ],
+      "fillIn": true,
+      "explanation": "He is one of the leader's most trusted fighters.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "shr-x-037",
+      "difficulty": "expert",
+      "prompt": "Who used to be Donkey's boss in the altered world of Shrek Forever After?",
+      "answer": "Old MacDonald",
+      "aliases": [
+        "Farmer MacDonald",
+        "MacDonald"
+      ],
+      "distractors": [
+        "Farmer Brown",
+        "Little Bo Peep",
+        "The Muffin Man"
+      ],
+      "fillIn": true,
+      "explanation": "He complains about always being told to sing the same five letters.",
+      "tags": [
+        "characters",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the name of the ogre shown on the birthday cake in Shrek Forever After?",
+      "answer": "Sprinkles",
+      "aliases": [
+        "Sprinkles the Ogre"
+      ],
+      "distractors": [
+        "Cupcake",
+        "Smiley",
+        "Giggles"
+      ],
+      "fillIn": true,
+      "explanation": "Donkey points out that, unlike Shrek at that moment, the ogre on the cake looks happy.",
+      "tags": [
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-x-039",
+      "difficulty": "expert",
+      "prompt": "Which member of the film's own story team voices the villain in Shrek Forever After?",
+      "answer": "Walt Dohrn",
+      "aliases": [
+        "Dohrn"
+      ],
+      "distractors": [
+        "Conrad Vernon",
+        "Chris Miller",
+        "Tom McGrath"
+      ],
+      "fillIn": true,
+      "explanation": "He later directed Trolls World Tour.",
+      "tags": [
+        "voice-cast",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-x-040",
+      "difficulty": "expert",
+      "prompt": "Which singer's hit Hello plays as Donkey tries to charm Dragon in Shrek Forever After?",
+      "answer": "Lionel Richie",
+      "aliases": [
+        "Richie"
+      ],
+      "distractors": [
+        "Barry White",
+        "Luther Vandross",
+        "Marvin Gaye"
+      ],
+      "fillIn": true,
+      "explanation": "The romance ends abruptly when she tries to eat him.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "shr-x-041",
+      "difficulty": "expert",
+      "prompt": "What does Gingy fight in the arena in the altered world of Shrek Forever After?",
+      "answer": "Animal crackers",
+      "aliases": [
+        "animal cookies"
+      ],
+      "distractors": [
+        "Gummy bears",
+        "Chocolate soldiers",
+        "Candy canes"
+      ],
+      "fillIn": true,
+      "explanation": "He sharpens a lollipop and uses it like a gladiator's weapon.",
+      "tags": [
+        "fairy-tale-creatures",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-042",
+      "difficulty": "expert",
+      "prompt": "In which town were Puss and Kitty supposed to get married before the events of The Last Wish?",
+      "answer": "Santa Coloma",
+      "aliases": [],
+      "distractors": [
+        "San Ricardo",
+        "Del Mar",
+        "Cordova"
+      ],
+      "fillIn": true,
+      "explanation": "Neither of them actually turned up at the church.",
+      "tags": [
+        "puss-in-boots",
+        "places"
+      ]
+    },
+    {
+      "id": "shr-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Oscar-winning director voices the Comandante in Puss in Boots (2011)?",
+      "answer": "Guillermo del Toro",
+      "aliases": [
+        "del Toro"
+      ],
+      "distractors": [
+        "Alfonso Cuaron",
+        "Alejandro G. Inarritu",
+        "Pedro Almodovar"
+      ],
+      "fillIn": true,
+      "explanation": "He was also an executive producer on the film.",
+      "tags": [
+        "voice-cast",
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-x-044",
+      "difficulty": "expert",
+      "prompt": "What does Puss call the thumb-stabbing move he uses on a giant in The Last Wish?",
+      "answer": "Spanish Splinter",
+      "aliases": [],
+      "distractors": [
+        "Castilian Needle",
+        "Matador's Thorn",
+        "Iberian Sting"
+      ],
+      "fillIn": true,
+      "explanation": "He slides his sword under the giant's nail.",
+      "tags": [
+        "puss-in-boots"
+      ]
+    },
+    {
+      "id": "shr-x-045",
+      "difficulty": "expert",
+      "prompt": "Which legendary weapon does a villain wield with the rock still attached in The Last Wish?",
+      "answer": "Excalibur",
+      "aliases": [],
+      "distractors": [
+        "Durendal",
+        "Mjolnir",
+        "Joyeuse"
+      ],
+      "fillIn": true,
+      "explanation": "He could not get the rock off, but he is proud of it all the same.",
+      "tags": [
+        "puss-in-boots",
+        "food-and-objects"
+      ]
+    },
+    {
+      "id": "shr-x-046",
+      "difficulty": "expert",
+      "prompt": "At the start of The Last Wish, Puss throws a party in the governor's mansion of which town?",
+      "answer": "Del Mar",
+      "aliases": [],
+      "distractors": [
+        "Cordova",
+        "San Ricardo",
+        "Santa Coloma"
+      ],
+      "fillIn": true,
+      "explanation": "Puss gets the name of the town wrong as he greets the crowd.",
+      "tags": [
+        "puss-in-boots",
+        "places"
+      ]
+    },
+    {
+      "id": "shr-x-047",
+      "difficulty": "expert",
+      "prompt": "Which dessert is the magic phrase in Shrek!, the picture book that inspired the films?",
+      "answer": "Apple strudel",
+      "aliases": [],
+      "distractors": [
+        "Cherry pie",
+        "Plum pudding",
+        "Peach cobbler"
+      ],
+      "fillIn": true,
+      "explanation": "A witch's fortune says these words will lead him, by way of a donkey, to a castle and a princess.",
+      "tags": [
+        "behind-the-scenes",
+        "magic"
+      ]
+    },
+    {
+      "id": "shr-x-048",
+      "difficulty": "expert",
+      "prompt": "From which language does the name Shrek come?",
+      "answer": "Yiddish",
+      "aliases": [],
+      "distractors": [
+        "Norwegian",
+        "Dutch",
+        "Gaelic"
+      ],
+      "fillIn": true,
+      "explanation": "It is related to a word for fear or fright.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "shr-x-049",
+      "difficulty": "expert",
+      "prompt": "Which holiday guidebook does Shrek buy in the TV special Shrek the Halls?",
+      "answer": "Christmas for Village Idiots",
+      "aliases": [],
+      "distractors": [
+        "A Swamp Dweller's Christmas",
+        "The Night Before Christmas",
+        "The Merry Ogre's Handbook"
+      ],
+      "fillIn": false,
+      "explanation": "A shopkeeper sells it to him after realizing how little he knows.",
+      "tags": [
+        "food-and-objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "shr-x-050",
+      "difficulty": "expert",
+      "prompt": "Which girlfriend is baked for Gingy in his scary story in Scared Shrekless?",
+      "answer": "Sugar",
+      "aliases": [],
+      "distractors": [
+        "Suzy",
+        "Candy",
+        "Cinnamon"
+      ],
+      "fillIn": true,
+      "explanation": "He asks for far too much of one ingredient, and she becomes obsessed with him.",
+      "tags": [
+        "fairy-tale-creatures",
+        "characters"
+      ]
+    }
+  ]
+}

@@ -3,8 +3,8 @@
 Themed trivia for Android phones and tablets. Play solo, or with up to eight friends: one phone hosts
 the game and everyone else joins it over the same Wi-Fi, with no account and no server to set up.
 
-- **Five bundled themes**, 200 fact-checked questions each: Harry Potter, Sailor Moon, Lord of the
-  Rings, Pokémon and Disney.
+- **Eleven bundled themes**, 200 fact-checked questions each (2,200 in all): Harry Potter, Sailor Moon,
+  Lord of the Rings, Pokémon, Disney, Pixar, Frozen, Cars, Shrek, Super Mario and The Legend of Zelda.
 - **Your game, your rules**: 5–30 questions, easy to expert, one theme or several, multiple choice,
   typed answers, or a mix.
 - **Play with friends**: live rooms, a timer, a speed bonus, a scoreboard after every question, a

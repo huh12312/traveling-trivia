@@ -38,6 +38,8 @@ class PaletteMathTest {
         val launch = mapOf(
             "harry-potter" to 0x1E2A4A, "sailor-moon" to 0xC73A7C, "lord-of-the-rings" to 0x4F6B3A,
             "pokemon" to 0x2A7D3C, "disney" to 0x5B3FA8,
+            "cars" to 0x3A3F47, "shrek" to 0x5F7318, "frozen" to 0x1F6CA6,
+            "pixar" to 0x0E7C86, "mario" to 0xB52B2B, "zelda" to 0x8A5A1C,
         )
         for ((id, rgb) in launch) assertTrue(PaletteMath.contrast(rgb, white) >= 4.5, id)
     }

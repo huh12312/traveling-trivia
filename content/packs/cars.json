@@ -1,0 +1,3980 @@
+{
+  "id": "cars",
+  "name": "Cars",
+  "description": "Lightning McQueen, Mater and friends, from Radiator Springs to the World Grand Prix.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cars-e-001",
+      "difficulty": "easy",
+      "prompt": "Which language does Guido speak most of the time?",
+      "answer": "Italian",
+      "aliases": [],
+      "distractors": [
+        "Spanish",
+        "French",
+        "Portuguese"
+      ],
+      "fillIn": true,
+      "explanation": "His boss usually has to translate for him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-002",
+      "difficulty": "easy",
+      "prompt": "What kind of product is Allinol, promoted around the world in Cars 2?",
+      "answer": "Fuel",
+      "aliases": [
+        "Alternative fuel",
+        "Green fuel",
+        "Gas",
+        "Gasoline",
+        "Petrol"
+      ],
+      "distractors": [
+        "Car wax",
+        "Tires",
+        "Paint"
+      ],
+      "fillIn": true,
+      "explanation": "It is advertised as a clean alternative to gasoline.",
+      "tags": [
+        "cars-2"
+      ]
+    },
+    {
+      "id": "cars-e-003",
+      "difficulty": "easy",
+      "prompt": "The guest rooms at Sally's motel are shaped like which roadside objects?",
+      "answer": "Traffic cones",
+      "aliases": [
+        "Cones",
+        "Road cones",
+        "Caution cones",
+        "Safety cones"
+      ],
+      "distractors": [
+        "Gas pumps",
+        "Stop signs",
+        "Oil drums"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen jokes that cars usually try to avoid them.",
+      "tags": [
+        "radiator-springs",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-e-004",
+      "difficulty": "easy",
+      "prompt": "Which country hosts the first race in Cars 2?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "England",
+        "France"
+      ],
+      "fillIn": true,
+      "explanation": "The course runs through Tokyo and includes a stretch of dirt.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-e-005",
+      "difficulty": "easy",
+      "prompt": "Which Radiator Springs resident turns out to be a former racing champion with a hidden past?",
+      "answer": "Doc Hudson",
+      "aliases": [
+        "Doc",
+        "Hudson Hornet",
+        "Fabulous Hudson Hornet"
+      ],
+      "distractors": [
+        "Sheriff",
+        "Sarge",
+        "Ramone"
+      ],
+      "fillIn": true,
+      "explanation": "His neighbors had no idea until McQueen looked inside his garage.",
+      "tags": [
+        "characters",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-e-006",
+      "difficulty": "easy",
+      "prompt": "What is McQueen's old rival Chick Hicks doing for a living in Cars 3?",
+      "answer": "Hosting a TV show",
+      "aliases": [
+        "TV host",
+        "Television host",
+        "Talk show host",
+        "TV presenter",
+        "Sportscaster"
+      ],
+      "distractors": [
+        "Selling used cars",
+        "Coaching a rookie",
+        "Waving the race flags"
+      ],
+      "fillIn": true,
+      "explanation": "He never lets viewers forget that he once won the championship.",
+      "tags": [
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-e-007",
+      "difficulty": "easy",
+      "prompt": "What must McQueen do as community service in Radiator Springs?",
+      "answer": "Repair the road",
+      "aliases": [
+        "Fix the road",
+        "Pave the road",
+        "Repave the road"
+      ],
+      "distractors": [
+        "Paint the courthouse",
+        "Water the flowers",
+        "Direct the traffic"
+      ],
+      "fillIn": false,
+      "explanation": "He tore it up on the night he arrived, and his first repair job is so bad he has to start over.",
+      "tags": [
+        "radiator-springs",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-008",
+      "difficulty": "easy",
+      "prompt": "What does Ramone keep changing about himself throughout the first Cars film?",
+      "answer": "His paint job",
+      "aliases": [
+        "Paint",
+        "Paint color",
+        "Color",
+        "Colour",
+        "His color"
+      ],
+      "distractors": [
+        "His horn",
+        "His license plate",
+        "His headlights"
+      ],
+      "fillIn": true,
+      "explanation": "He owns the House of Body Art, so he is his own best customer.",
+      "tags": [
+        "characters",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-e-009",
+      "difficulty": "easy",
+      "prompt": "Which boastful Italian race car is McQueen's rival in Cars 2?",
+      "answer": "Francesco Bernoulli",
+      "aliases": [
+        "Francesco",
+        "Bernoulli"
+      ],
+      "distractors": [
+        "Miguel Camino",
+        "Max Schnell",
+        "Raoul ÇaRoule"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Formula racer who is very proud of having no fenders.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-010",
+      "difficulty": "easy",
+      "prompt": "What is the name of the three-race international competition in Cars 2?",
+      "answer": "World Grand Prix",
+      "aliases": [
+        "Grand Prix",
+        "The WGP",
+        "WGP"
+      ],
+      "distractors": [
+        "Global Rally Cup",
+        "International 500",
+        "World Speed Trophy"
+      ],
+      "fillIn": true,
+      "explanation": "It was set up to show off a new kind of fuel.",
+      "tags": [
+        "cars-2",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-011",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle is the fearsome Miss Fritter in Cars 3?",
+      "answer": "School bus",
+      "aliases": [
+        "Bus"
+      ],
+      "distractors": [
+        "Garbage truck",
+        "Ambulance",
+        "Monster truck"
+      ],
+      "fillIn": true,
+      "explanation": "Her stop sign has been turned into a set of spinning blades.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-012",
+      "difficulty": "easy",
+      "prompt": "Who is the sleek, arrogant rookie who keeps beating McQueen in Cars 3?",
+      "answer": "Jackson Storm",
+      "aliases": [
+        "Storm",
+        "Jackson"
+      ],
+      "distractors": [
+        "Danny Swervez",
+        "Bobby Swift",
+        "Chase Racelott"
+      ],
+      "fillIn": true,
+      "explanation": "He is a next-generation racer who trains on high-tech machines.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-013",
+      "difficulty": "easy",
+      "prompt": "Which British secret agent in Cars 2 has a neat mustache-like grille and swings from grappling hooks?",
+      "answer": "Finn McMissile",
+      "aliases": [
+        "Finn",
+        "McMissile",
+        "Agent McMissile"
+      ],
+      "distractors": [
+        "Rod Redline",
+        "Leland Turbo",
+        "Tony Trihull"
+      ],
+      "fillIn": true,
+      "explanation": "He is a tribute to the classic gadget-filled spy movies of the 1960s.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-014",
+      "difficulty": "easy",
+      "prompt": "Which two English words does Guido love to shout when it is time to change tires?",
+      "answer": "Pit stop",
+      "aliases": [],
+      "distractors": [
+        "Green flag",
+        "Full speed",
+        "New wheels"
+      ],
+      "fillIn": true,
+      "explanation": "They are nearly the only English words he says.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-015",
+      "difficulty": "easy",
+      "prompt": "What is Lightning McQueen's racing number?",
+      "answer": "95",
+      "aliases": [],
+      "distractors": [
+        "43",
+        "86",
+        "51"
+      ],
+      "fillIn": true,
+      "explanation": "The number appears inside a big lightning bolt on each of his sides.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-016",
+      "difficulty": "easy",
+      "prompt": "What color is McQueen painted in the final scene of Cars 3?",
+      "answer": "Blue",
+      "aliases": [
+        "Dark blue",
+        "Navy blue",
+        "Navy"
+      ],
+      "distractors": [
+        "Black",
+        "Green",
+        "Silver"
+      ],
+      "fillIn": true,
+      "explanation": "The old-school design is a tribute to his late mentor.",
+      "tags": [
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-e-017",
+      "difficulty": "easy",
+      "prompt": "What nickname does Sally give McQueen in the first Cars film?",
+      "answer": "Stickers",
+      "aliases": [],
+      "distractors": [
+        "Hotshot",
+        "Sparky",
+        "Speedy"
+      ],
+      "fillIn": true,
+      "explanation": "She is teasing him about the decals he wears, some of them in place of headlights.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-018",
+      "difficulty": "easy",
+      "prompt": "Which farm vehicles do Mater and McQueen tip over in a field at night?",
+      "answer": "Tractors",
+      "aliases": [
+        "Tractor"
+      ],
+      "distractors": [
+        "Hay balers",
+        "Plows",
+        "Milk trucks"
+      ],
+      "fillIn": true,
+      "explanation": "They moo and roll onto their backs, just like cows in a prank.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-019",
+      "difficulty": "easy",
+      "prompt": "Which word completes the line McQueen repeats before a race: \"I am...\"?",
+      "answer": "Speed",
+      "aliases": [],
+      "distractors": [
+        "Thunder",
+        "Power",
+        "Victory"
+      ],
+      "fillIn": true,
+      "explanation": "He says it in the dark of his trailer to block everything else out.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-020",
+      "difficulty": "easy",
+      "prompt": "In Cars 3, what must McQueen do if he fails to win the first race of the new season?",
+      "answer": "Retire from racing",
+      "aliases": [
+        "Retire"
+      ],
+      "distractors": [
+        "Change his number",
+        "Sell his trophies",
+        "Leave Radiator Springs"
+      ],
+      "fillIn": false,
+      "explanation": "In return, a win means he alone decides when he is done.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-021",
+      "difficulty": "easy",
+      "prompt": "In Cars 3, where does McQueen's trainer get stuck and then stop dead to avoid a crab?",
+      "answer": "On a beach",
+      "aliases": [
+        "Beach",
+        "The beach",
+        "Fireball Beach"
+      ],
+      "distractors": [
+        "In a harbor",
+        "In a swamp",
+        "On a salt flat"
+      ],
+      "fillIn": true,
+      "explanation": "She had never driven outdoors before, so the soft sand swallowed her wheels.",
+      "tags": [
+        "cars-3",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-e-022",
+      "difficulty": "easy",
+      "prompt": "Which part of Mater's body is missing, leaving his engine in plain view?",
+      "answer": "Hood",
+      "aliases": [
+        "Bonnet"
+      ],
+      "distractors": [
+        "Front bumper",
+        "Windshield",
+        "Tow hook"
+      ],
+      "fillIn": true,
+      "explanation": "He finds it at the very end of the first film, then sneezes it off again.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-023",
+      "difficulty": "easy",
+      "prompt": "What kind of event do McQueen and his trainer enter by mistake at Thunder Hollow in Cars 3?",
+      "answer": "Demolition derby",
+      "aliases": [
+        "Demo derby",
+        "Destruction derby"
+      ],
+      "distractors": [
+        "Drag race",
+        "Truck pull",
+        "Car auction"
+      ],
+      "fillIn": true,
+      "explanation": "They expected an ordinary dirt-track race and got crashing cars and flaming tires.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-024",
+      "difficulty": "easy",
+      "prompt": "Which truck carries Lightning McQueen from race to race?",
+      "answer": "Mack",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Jerry",
+        "Karl"
+      ],
+      "fillIn": true,
+      "explanation": "He nods off at the wheel and loses his famous passenger on the highway.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-025",
+      "difficulty": "easy",
+      "prompt": "Which yellow sports car is assigned to train McQueen in Cars 3?",
+      "answer": "Cruz Ramirez",
+      "aliases": [
+        "Cruz",
+        "Ramirez"
+      ],
+      "distractors": [
+        "Natalie Certain",
+        "Shannon Spokes",
+        "Maddy McGear"
+      ],
+      "fillIn": true,
+      "explanation": "She grew up watching McQueen race on television.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-026",
+      "difficulty": "easy",
+      "prompt": "Which oil company's sponsorship does McQueen dream of landing in the first Cars film?",
+      "answer": "Dinoco",
+      "aliases": [],
+      "distractors": [
+        "Vitoline",
+        "Octane Gain",
+        "Tank Coat"
+      ],
+      "fillIn": true,
+      "explanation": "The same company runs a gas station in an earlier Pixar film.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-027",
+      "difficulty": "easy",
+      "prompt": "What puddle is Mater blamed for leaving on the stage at the Tokyo party in Cars 2?",
+      "answer": "Oil",
+      "aliases": [
+        "Engine oil",
+        "Motor oil"
+      ],
+      "distractors": [
+        "Water",
+        "Antifreeze",
+        "Paint"
+      ],
+      "fillIn": true,
+      "explanation": "He insists that he never leaks, and it turns out he was telling the truth.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-028",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle is Mater?",
+      "answer": "Tow truck",
+      "aliases": [
+        "Wrecker",
+        "Tow lorry",
+        "Breakdown truck",
+        "Recovery truck"
+      ],
+      "distractors": [
+        "Cement mixer",
+        "Dump truck",
+        "Fuel tanker"
+      ],
+      "fillIn": true,
+      "explanation": "He runs a towing and salvage yard, and his hook comes in handy again and again.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-029",
+      "difficulty": "easy",
+      "prompt": "What happens to McQueen in the last race of the season near the start of Cars 3?",
+      "answer": "He crashes badly",
+      "aliases": [],
+      "distractors": [
+        "He wins by a lap",
+        "He runs out of fuel",
+        "He is disqualified"
+      ],
+      "fillIn": false,
+      "explanation": "Months later he is still hiding in his garage, wearing dull gray primer.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-030",
+      "difficulty": "easy",
+      "prompt": "What does the easygoing hippie van Fillmore make and sell?",
+      "answer": "Organic fuel",
+      "aliases": [
+        "Fuel",
+        "Organic gas",
+        "Biofuel",
+        "Organic biofuel"
+      ],
+      "distractors": [
+        "Army surplus",
+        "Snow globes",
+        "Bumper stickers"
+      ],
+      "fillIn": true,
+      "explanation": "His army neighbor thinks little of the homemade recipe.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-e-031",
+      "difficulty": "easy",
+      "prompt": "What honor does the Queen give Mater at the end of Cars 2?",
+      "answer": "A knighthood",
+      "aliases": [
+        "Knighted",
+        "Being knighted",
+        "He is knighted",
+        "Knight"
+      ],
+      "distractors": [
+        "A racing license",
+        "A gold medal",
+        "A palace job"
+      ],
+      "fillIn": true,
+      "explanation": "He politely says that nobody needs to bother with the \"sir\" part.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-032",
+      "difficulty": "easy",
+      "prompt": "Who runs the V8 Cafe in Radiator Springs?",
+      "answer": "Flo",
+      "aliases": [],
+      "distractors": [
+        "Sally",
+        "Lizzie",
+        "Minny"
+      ],
+      "fillIn": true,
+      "explanation": "Her cafe is really a gas station where the locals gather to refuel and gossip.",
+      "tags": [
+        "radiator-springs",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-033",
+      "difficulty": "easy",
+      "prompt": "Which training machine does McQueen smash up at the high-tech racing center in Cars 3?",
+      "answer": "The simulator",
+      "aliases": [
+        "Racing simulator",
+        "Race simulator",
+        "Driving simulator"
+      ],
+      "distractors": [
+        "The wind tunnel",
+        "The treadmill",
+        "The car wash"
+      ],
+      "fillIn": true,
+      "explanation": "He tries it too soon, hits wall after wall and flies through the screen.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-034",
+      "difficulty": "easy",
+      "prompt": "What is locked onto McQueen's wheel to keep him from escaping the impound lot?",
+      "answer": "A parking boot",
+      "aliases": [
+        "Boot",
+        "Wheel clamp",
+        "Clamp",
+        "Wheel boot"
+      ],
+      "distractors": [
+        "An anchor",
+        "A padlock",
+        "A tow cable"
+      ],
+      "fillIn": true,
+      "explanation": "Mater takes it off a little too early, and McQueen shoots out of town.",
+      "tags": [
+        "story",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-e-035",
+      "difficulty": "easy",
+      "prompt": "In Cars 2, what does Holley Shiftwell mistake Mater for when they meet?",
+      "answer": "A spy",
+      "aliases": [
+        "Secret agent",
+        "A secret agent",
+        "An American spy",
+        "American agent"
+      ],
+      "distractors": [
+        "A race car",
+        "A mechanic",
+        "A smuggler"
+      ],
+      "fillIn": true,
+      "explanation": "The spies think his clueless act is a brilliant cover.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-036",
+      "difficulty": "easy",
+      "prompt": "What make of sports car is Sally Carrera?",
+      "answer": "Porsche",
+      "aliases": [
+        "Porsche 911",
+        "Porsche Carrera",
+        "Porsche 911 Carrera"
+      ],
+      "distractors": [
+        "Ferrari",
+        "Jaguar",
+        "Maserati"
+      ],
+      "fillIn": true,
+      "explanation": "She is modeled on a 911 Carrera, which is where her last name comes from.",
+      "tags": [
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-e-037",
+      "difficulty": "easy",
+      "prompt": "What does Lightning McQueen say as he flashes the lightning bolt on his side?",
+      "answer": "Ka-chow",
+      "aliases": [
+        "Kachow"
+      ],
+      "distractors": [
+        "Ka-chicka",
+        "Ka-boom",
+        "Ka-ching"
+      ],
+      "fillIn": true,
+      "explanation": "A rival later steals the move and gives it his own twist.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-038",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle is Red, the shyest resident of Radiator Springs?",
+      "answer": "Fire truck",
+      "aliases": [
+        "Fire engine",
+        "Firetruck"
+      ],
+      "distractors": [
+        "Ambulance",
+        "Ice cream truck",
+        "Mail van"
+      ],
+      "fillIn": true,
+      "explanation": "He rarely speaks, cries easily and looks after the flowers in front of the courthouse.",
+      "tags": [
+        "characters",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-e-039",
+      "difficulty": "easy",
+      "prompt": "What spicy green food does Mater mistake for pistachio ice cream in Cars 2?",
+      "answer": "Wasabi",
+      "aliases": [],
+      "distractors": [
+        "Guacamole",
+        "Jalapeño sauce",
+        "Green curry"
+      ],
+      "fillIn": true,
+      "explanation": "He asks for a whole scoop, then races for the nearest fountain.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-040",
+      "difficulty": "easy",
+      "prompt": "Which job does McQueen take on for his former trainer at the end of Cars 3?",
+      "answer": "Crew chief",
+      "aliases": [
+        "Her crew chief",
+        "Coach",
+        "Mentor"
+      ],
+      "distractors": [
+        "Sponsor",
+        "Hauler",
+        "Announcer"
+      ],
+      "fillIn": true,
+      "explanation": "He passes on what his own mentor once taught him.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-041",
+      "difficulty": "easy",
+      "prompt": "In which capital city does the final race of Cars 2 take place?",
+      "answer": "London",
+      "aliases": [],
+      "distractors": [
+        "Rome",
+        "Madrid",
+        "Berlin"
+      ],
+      "fillIn": true,
+      "explanation": "The course passes Buckingham Palace, where the Queen is watching.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-e-042",
+      "difficulty": "easy",
+      "prompt": "What does Mater claim to be the best in the world at doing?",
+      "answer": "Driving backwards",
+      "aliases": [
+        "Backwards driving",
+        "Driving in reverse",
+        "Reversing",
+        "Driving backward"
+      ],
+      "distractors": [
+        "Parallel parking",
+        "Jumping canyons",
+        "Whistling tunes"
+      ],
+      "fillIn": true,
+      "explanation": "He steers with his mirrors and teaches McQueen the trick.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-043",
+      "difficulty": "easy",
+      "prompt": "Which green racer with a mustache-like grille plays dirty to win in the first Cars film?",
+      "answer": "Chick Hicks",
+      "aliases": [
+        "Chick",
+        "Hicks"
+      ],
+      "distractors": [
+        "Strip Weathers",
+        "Darrell Cartrip",
+        "Dexter Hoover"
+      ],
+      "fillIn": true,
+      "explanation": "He is tired of always finishing second and will bump anyone out of his way.",
+      "tags": [
+        "characters",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-044",
+      "difficulty": "easy",
+      "prompt": "The villains of Cars 2 are named after which fruit, a slang word for cars that always break down?",
+      "answer": "Lemons",
+      "aliases": [
+        "Lemon"
+      ],
+      "distractors": [
+        "Prunes",
+        "Limes",
+        "Plums"
+      ],
+      "fillIn": true,
+      "explanation": "They are bitter because everyone laughs at them.",
+      "tags": [
+        "cars-2"
+      ]
+    },
+    {
+      "id": "cars-e-045",
+      "difficulty": "easy",
+      "prompt": "Which famous American highway runs through the middle of Radiator Springs?",
+      "answer": "Route 66",
+      "aliases": [
+        "Highway 66",
+        "US 66",
+        "US Route 66"
+      ],
+      "distractors": [
+        "Route 101",
+        "Lincoln Highway",
+        "Pacific Coast Highway"
+      ],
+      "fillIn": true,
+      "explanation": "Sally calls it the mother road, a nickname borrowed from real life.",
+      "tags": [
+        "radiator-springs",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-e-046",
+      "difficulty": "easy",
+      "prompt": "Which trophy is Lightning McQueen trying to become the first rookie ever to win?",
+      "answer": "Piston Cup",
+      "aliases": [],
+      "distractors": [
+        "Golden Wheel",
+        "Dipstick Trophy",
+        "Checkered Crown"
+      ],
+      "fillIn": true,
+      "explanation": "He starts out caring about the trophy above all else, then learns that it is only a cup.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-e-047",
+      "difficulty": "easy",
+      "prompt": "What has McQueen's trainer in Cars 3 secretly dreamed of being since she was young?",
+      "answer": "A racer",
+      "aliases": [
+        "Race car",
+        "A race car",
+        "Racing car"
+      ],
+      "distractors": [
+        "A crew chief",
+        "A stunt driver",
+        "A reporter"
+      ],
+      "fillIn": true,
+      "explanation": "She gave up at her very first race because the others looked nothing like her.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-e-048",
+      "difficulty": "easy",
+      "prompt": "What kind of military vehicle is Sarge?",
+      "answer": "Jeep",
+      "aliases": [
+        "Army jeep",
+        "Willys jeep",
+        "Willys"
+      ],
+      "distractors": [
+        "Tank",
+        "Humvee",
+        "Half-track"
+      ],
+      "fillIn": true,
+      "explanation": "He raises the flag every morning outside his surplus store.",
+      "tags": [
+        "car-models",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-e-049",
+      "difficulty": "easy",
+      "prompt": "What kind of vehicle is Luigi's helper, Guido?",
+      "answer": "Forklift",
+      "aliases": [
+        "Fork lift",
+        "Fork truck",
+        "Forklift truck"
+      ],
+      "distractors": [
+        "Golf cart",
+        "Scooter",
+        "Go-kart"
+      ],
+      "fillIn": true,
+      "explanation": "His forks make him perfect for lifting and stacking wheels.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-e-050",
+      "difficulty": "easy",
+      "prompt": "What does McQueen do just before the finish line of the last race in the first Cars film?",
+      "answer": "Stops to help an injured racer",
+      "aliases": [],
+      "distractors": [
+        "Blows two tires",
+        "Runs out of gas",
+        "Takes a wrong turn"
+      ],
+      "fillIn": false,
+      "explanation": "He gives up certain victory and pushes the battered veteran over the line.",
+      "tags": [
+        "story",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-001",
+      "difficulty": "medium",
+      "prompt": "In which country is the seaside racing city of Porto Corsa in Cars 2?",
+      "answer": "Italy",
+      "aliases": [],
+      "distractors": [
+        "Spain",
+        "Monaco",
+        "Portugal"
+      ],
+      "fillIn": true,
+      "explanation": "It is the home track of McQueen's boastful rival.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-m-002",
+      "difficulty": "medium",
+      "prompt": "Which team signs up McQueen's former trainer after her big win in Cars 3?",
+      "answer": "Dinoco",
+      "aliases": [
+        "Team Dinoco"
+      ],
+      "distractors": [
+        "Octane Gain",
+        "Vitoline",
+        "IGNTR"
+      ],
+      "fillIn": true,
+      "explanation": "The team's owner makes his offer moments after she turns down another one.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-003",
+      "difficulty": "medium",
+      "prompt": "How many championship trophies does McQueen find in Doc's garage?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "One",
+        "Two",
+        "Seven"
+      ],
+      "fillIn": true,
+      "explanation": "They date from 1951, 1952 and 1953.",
+      "tags": [
+        "racing",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-004",
+      "difficulty": "medium",
+      "prompt": "What does Finn McMissile turn into to slip away from the oil rigs in Cars 2?",
+      "answer": "Submarine",
+      "aliases": [
+        "A sub",
+        "Sub"
+      ],
+      "distractors": [
+        "Hovercraft",
+        "Glider",
+        "Fishing boat"
+      ],
+      "fillIn": true,
+      "explanation": "He sends up a set of spare tires so that the villains believe he is dead.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-005",
+      "difficulty": "medium",
+      "prompt": "Who secretly tells the reporters that McQueen is in Radiator Springs?",
+      "answer": "Doc Hudson",
+      "aliases": [
+        "Doc",
+        "The judge"
+      ],
+      "distractors": [
+        "Sheriff",
+        "Lizzie",
+        "Sarge"
+      ],
+      "fillIn": true,
+      "explanation": "He says it is best for everyone, but Sally does not agree.",
+      "tags": [
+        "story",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-m-006",
+      "difficulty": "medium",
+      "prompt": "What machines does Mater fight as if they were bulls in the short El Materdor?",
+      "answer": "Bulldozers",
+      "aliases": [
+        "Bulldozer"
+      ],
+      "distractors": [
+        "Steamrollers",
+        "Forklifts",
+        "Snowplows"
+      ],
+      "fillIn": true,
+      "explanation": "The herd turns on McQueen as soon as it notices his red paint.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-m-007",
+      "difficulty": "medium",
+      "prompt": "What has Mater always wanted to ride in?",
+      "answer": "Helicopter",
+      "aliases": [
+        "A helicopter",
+        "Chopper",
+        "Fancy helicopter"
+      ],
+      "distractors": [
+        "Speedboat",
+        "Hot-air balloon",
+        "Steam train"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen keeps his promise and arranges the ride at the end of the first film.",
+      "tags": [
+        "story",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-008",
+      "difficulty": "medium",
+      "prompt": "Which elderly Model T runs the curio shop in Radiator Springs?",
+      "answer": "Lizzie",
+      "aliases": [],
+      "distractors": [
+        "Louise",
+        "Mildred",
+        "Flo"
+      ],
+      "fillIn": true,
+      "explanation": "She is the widow of the town's founder and forgets things in a flash.",
+      "tags": [
+        "radiator-springs",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-009",
+      "difficulty": "medium",
+      "prompt": "In Cars 2, why is McQueen unharmed when the villains fire their ray at him in London?",
+      "answer": "His fuel had been swapped",
+      "aliases": [],
+      "distractors": [
+        "He wore a shield",
+        "The ray had no power",
+        "He drove too fast"
+      ],
+      "fillIn": false,
+      "explanation": "Sarge never trusted the new product and secretly gave him Fillmore's organic brew.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-010",
+      "difficulty": "medium",
+      "prompt": "What does Mater refuse to have repaired in Cars 2 because each one is a memory of McQueen?",
+      "answer": "His dents",
+      "aliases": [
+        "Dents",
+        "Dent"
+      ],
+      "distractors": [
+        "His scratches",
+        "His headlight",
+        "His horn"
+      ],
+      "fillIn": true,
+      "explanation": "His new girlfriend later keeps one of her own for the same reason.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-011",
+      "difficulty": "medium",
+      "prompt": "Cruz Ramirez calms a nervous student in Cars 3 by having him imagine he is a fluffy what?",
+      "answer": "Cloud",
+      "aliases": [],
+      "distractors": [
+        "Pillow",
+        "Kitten",
+        "Sheep"
+      ],
+      "fillIn": true,
+      "explanation": "The same words later help her to relax during her first big race.",
+      "tags": [
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-m-012",
+      "difficulty": "medium",
+      "prompt": "Which statistics expert in Cars 3 is sure that McQueen's career is over?",
+      "answer": "Natalie Certain",
+      "aliases": [
+        "Natalie",
+        "Certain"
+      ],
+      "distractors": [
+        "Shannon Spokes",
+        "Kori Turbowitz",
+        "Maddy McGear"
+      ],
+      "fillIn": true,
+      "explanation": "She insists that numbers never lie, but the final race proves her wrong.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-013",
+      "difficulty": "medium",
+      "prompt": "What spy equipment is Mater allowed to keep at the end of Cars 2?",
+      "answer": "Rocket boosters",
+      "aliases": [
+        "Rockets",
+        "Rocket jets",
+        "Jet rockets",
+        "His rockets"
+      ],
+      "distractors": [
+        "Gatling guns",
+        "Grappling hooks",
+        "Invisible paint"
+      ],
+      "fillIn": true,
+      "explanation": "He uses them to catch up with the field in the Radiator Springs Grand Prix.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-014",
+      "difficulty": "medium",
+      "prompt": "What puzzling advice does Doc give McQueen for getting around a left-hand bend on dirt?",
+      "answer": "Turn right",
+      "aliases": [
+        "Steer right",
+        "Turn right to go left"
+      ],
+      "distractors": [
+        "Brake hard",
+        "Close your eyes",
+        "Shift into reverse"
+      ],
+      "fillIn": false,
+      "explanation": "It describes a drift: the front wheels point away from the corner as the car slides.",
+      "tags": [
+        "racing",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-015",
+      "difficulty": "medium",
+      "prompt": "Which bumper ointment company sponsors McQueen in the first Cars film?",
+      "answer": "Rust-eze",
+      "aliases": [
+        "Rusteze",
+        "Rust-eze Medicated Bumper Ointment"
+      ],
+      "distractors": [
+        "Gasprin",
+        "Clutch Aid",
+        "Leak Less"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen is embarrassed by its rusty customers but ends up staying loyal to it.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the scary glow chasing Mater in the short Mater and the Ghostlight?",
+      "answer": "A lantern on his own hook",
+      "aliases": [],
+      "distractors": [
+        "A low-flying helicopter",
+        "A police spotlight",
+        "A giant firefly"
+      ],
+      "fillIn": false,
+      "explanation": "McQueen and Guido hung it there to pay him back for all his pranks.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-m-017",
+      "difficulty": "medium",
+      "prompt": "What is the official result of the opening race in the first Cars film?",
+      "answer": "A three-way tie",
+      "aliases": [
+        "Tie",
+        "Three way tie",
+        "A tie",
+        "A draw"
+      ],
+      "distractors": [
+        "A win for a rookie",
+        "A cancelled race",
+        "A photo-finish loss"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen sticks out his tongue at the line, but the judges still cannot separate the leaders.",
+      "tags": [
+        "racing",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-018",
+      "difficulty": "medium",
+      "prompt": "Which married minivan couple get lost looking for the interstate in the first Cars film?",
+      "answer": "Van and Minny",
+      "aliases": [
+        "Minny and Van",
+        "Van and Mini"
+      ],
+      "distractors": [
+        "Larry and Elvis",
+        "Rusty and Dusty",
+        "Tex and Lynda"
+      ],
+      "fillIn": true,
+      "explanation": "After the end credits they are still lost, now deep in the desert.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-019",
+      "difficulty": "medium",
+      "prompt": "What is the name of the young British agent in Cars 2 who becomes Mater's girlfriend?",
+      "answer": "Holley Shiftwell",
+      "aliases": [
+        "Holley",
+        "Holly Shiftwell",
+        "Holly"
+      ],
+      "distractors": [
+        "Carla Veloso",
+        "Celine Dephare",
+        "Natalie Certain"
+      ],
+      "fillIn": true,
+      "explanation": "She starts out as a desk-bound technical expert on her first field mission.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-020",
+      "difficulty": "medium",
+      "prompt": "What did the old racers of Thomasville smuggle through the woods at night, as they tell McQueen in Cars 3?",
+      "answer": "Moonshine",
+      "aliases": [
+        "Bootleg liquor",
+        "Whiskey",
+        "Alcohol"
+      ],
+      "distractors": [
+        "Diamonds",
+        "Spare parts",
+        "Race tickets"
+      ],
+      "fillIn": true,
+      "explanation": "Early stock car racing really did grow out of bootleggers with fast cars.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-021",
+      "difficulty": "medium",
+      "prompt": "Whose wedding are Mater and McQueen traveling to in the series Cars on the Road?",
+      "answer": "Mater's sister",
+      "aliases": [
+        "His sister",
+        "Mato"
+      ],
+      "distractors": [
+        "Mater's cousin",
+        "McQueen's brother",
+        "Mack's mother"
+      ],
+      "fillIn": true,
+      "explanation": "Mater and the bride have been fierce rivals since childhood.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-m-022",
+      "difficulty": "medium",
+      "prompt": "Who is unmasked as the secret mastermind in Cars 2?",
+      "answer": "Miles Axlerod",
+      "aliases": [
+        "Sir Miles Axlerod",
+        "Axlerod",
+        "Sir Miles"
+      ],
+      "distractors": [
+        "Professor Zündapp",
+        "Victor Hugo",
+        "Francesco Bernoulli"
+      ],
+      "fillIn": true,
+      "explanation": "He pretended to have converted himself into an electric car.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-023",
+      "difficulty": "medium",
+      "prompt": "What finally cures McQueen in the Cars Toons short Hiccups?",
+      "answer": "A kiss from Sally",
+      "aliases": [
+        "A kiss",
+        "Kiss",
+        "Sally kisses him",
+        "Sally's kiss"
+      ],
+      "distractors": [
+        "A loud scare",
+        "A can of spicy fuel",
+        "A long nap"
+      ],
+      "fillIn": true,
+      "explanation": "When Sheriff gets the hiccups next, Mater tries out the same cure.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-m-024",
+      "difficulty": "medium",
+      "prompt": "Which state hosts the big tiebreaker race in the first Cars film?",
+      "answer": "California",
+      "aliases": [
+        "CA"
+      ],
+      "distractors": [
+        "Florida",
+        "Arizona",
+        "Tennessee"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen is on his way there when he tumbles out of his trailer.",
+      "tags": [
+        "places",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-025",
+      "difficulty": "medium",
+      "prompt": "What is Jackson Storm's racing number?",
+      "answer": "20",
+      "aliases": [
+        "2.0"
+      ],
+      "distractors": [
+        "10",
+        "30",
+        "50"
+      ],
+      "fillIn": true,
+      "explanation": "It is drawn to look like \"2.0\", as if he were an upgraded version.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-026",
+      "difficulty": "medium",
+      "prompt": "What goes wrong for McQueen on the last lap of the opening race in Cars?",
+      "answer": "His rear tires blow out",
+      "aliases": [
+        "Blown tires",
+        "Flat tires",
+        "His tires burst"
+      ],
+      "distractors": [
+        "His engine overheats",
+        "He runs out of fuel",
+        "He hits the pace car"
+      ],
+      "fillIn": false,
+      "explanation": "He had refused fresh tires at his last pit stop.",
+      "tags": [
+        "racing",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-027",
+      "difficulty": "medium",
+      "prompt": "Who is the wealthy new owner of the racing center where McQueen trains in Cars 3?",
+      "answer": "Sterling",
+      "aliases": [
+        "Mr. Sterling"
+      ],
+      "distractors": [
+        "Harv",
+        "Ray Reverham",
+        "Roscoe"
+      ],
+      "fillIn": true,
+      "explanation": "He would rather earn money from McQueen's name than watch him race.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-028",
+      "difficulty": "medium",
+      "prompt": "What racing number does the retiring champion Strip Weathers wear?",
+      "answer": "43",
+      "aliases": [],
+      "distractors": [
+        "42",
+        "86",
+        "95"
+      ],
+      "fillIn": true,
+      "explanation": "It matches the number of his voice actor, NASCAR legend Richard Petty.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-029",
+      "difficulty": "medium",
+      "prompt": "What hides McQueen's famous paint job when he races in disguise in Cars 3?",
+      "answer": "Mud",
+      "aliases": [
+        "Dirt"
+      ],
+      "distractors": [
+        "Snow",
+        "Soot",
+        "Flour"
+      ],
+      "fillIn": true,
+      "explanation": "The cover comes off under a leaking water truck, and the crowd goes wild.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-030",
+      "difficulty": "medium",
+      "prompt": "Which member of the street-racing gang in Cars has sneezing fits that make him shoot forward?",
+      "answer": "Snot Rod",
+      "aliases": [],
+      "distractors": [
+        "Boost",
+        "Wingo",
+        "DJ"
+      ],
+      "fillIn": true,
+      "explanation": "One of his sneezes wakes up a sleeping truck on the highway.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-031",
+      "difficulty": "medium",
+      "prompt": "At the very end of Cars 3, what is Cruz Ramirez's new racing number?",
+      "answer": "51",
+      "aliases": [],
+      "distractors": [
+        "20",
+        "43",
+        "24"
+      ],
+      "fillIn": true,
+      "explanation": "It is the number Doc wore in his racing days.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-032",
+      "difficulty": "medium",
+      "prompt": "What is the name of Sally's motel in Radiator Springs?",
+      "answer": "Cozy Cone Motel",
+      "aliases": [
+        "Cozy Cone",
+        "Cosy Cone",
+        "Cosy Cone Motel"
+      ],
+      "distractors": [
+        "Wheel Well Motel",
+        "Glen Rio Motel",
+        "Top Down Motel"
+      ],
+      "fillIn": true,
+      "explanation": "Its rooms were inspired by the teepee-shaped motels found along the real highway.",
+      "tags": [
+        "radiator-springs",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-m-033",
+      "difficulty": "medium",
+      "prompt": "According to his old crew chief in Cars 3, what was the best part of Doc's life?",
+      "answer": "Coaching McQueen",
+      "aliases": [
+        "Training McQueen",
+        "Mentoring McQueen",
+        "Teaching McQueen"
+      ],
+      "distractors": [
+        "Winning his third title",
+        "Meeting Sally",
+        "Serving as town judge"
+      ],
+      "fillIn": false,
+      "explanation": "A garage wall covered in Doc's letters proves it.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-034",
+      "difficulty": "medium",
+      "prompt": "How is the bomb fitted to Mater in Cars 2 finally switched off?",
+      "answer": "By a voice command",
+      "aliases": [
+        "Voice command",
+        "By voice"
+      ],
+      "distractors": [
+        "By cutting a wire",
+        "By a hidden key",
+        "By freezing it"
+      ],
+      "fillIn": false,
+      "explanation": "Only the voice of whoever armed it will work.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-035",
+      "difficulty": "medium",
+      "prompt": "What does the villains' secret ray weapon in Cars 2 look like?",
+      "answer": "TV camera",
+      "aliases": [
+        "Camera",
+        "Television camera",
+        "Video camera"
+      ],
+      "distractors": [
+        "Fire extinguisher",
+        "Radar gun",
+        "Satellite dish"
+      ],
+      "fillIn": true,
+      "explanation": "It sends out an electromagnetic pulse that makes a special fuel explode.",
+      "tags": [
+        "cars-2"
+      ]
+    },
+    {
+      "id": "cars-m-036",
+      "difficulty": "medium",
+      "prompt": "Luigi follows the races of only one make of car. Which one?",
+      "answer": "Ferrari",
+      "aliases": [
+        "Ferraris"
+      ],
+      "distractors": [
+        "Lamborghini",
+        "Maserati",
+        "Alfa Romeo"
+      ],
+      "fillIn": true,
+      "explanation": "He faints when a real one drives into his shop at the end of the first film.",
+      "tags": [
+        "radiator-springs",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the name of the combine harvester that chases Mater and McQueen across a field?",
+      "answer": "Frank",
+      "aliases": [],
+      "distractors": [
+        "Fred",
+        "Hank",
+        "Rusty"
+      ],
+      "fillIn": true,
+      "explanation": "He is as angry as a bull and turns up again in one of McQueen's nightmares.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-038",
+      "difficulty": "medium",
+      "prompt": "What was Doc's full nickname in his days as a racing star?",
+      "answer": "The Fabulous Hudson Hornet",
+      "aliases": [
+        "Hudson Hornet"
+      ],
+      "distractors": [
+        "The Thomasville Thunderbolt",
+        "The Incredible Hudson Hawk",
+        "The Flying Hudson Comet"
+      ],
+      "fillIn": true,
+      "explanation": "A wreck in 1954 ended his career, and nobody gave him a second chance.",
+      "tags": [
+        "racing",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-039",
+      "difficulty": "medium",
+      "prompt": "What kind of vehicle is Siddeley, who works with the spies in Cars 2?",
+      "answer": "Jet plane",
+      "aliases": [
+        "Jet",
+        "Plane",
+        "Airplane",
+        "Aeroplane",
+        "Spy jet",
+        "Aircraft"
+      ],
+      "distractors": [
+        "Submarine",
+        "Helicopter",
+        "Bullet train"
+      ],
+      "fillIn": true,
+      "explanation": "He is named after the British aircraft maker Hawker Siddeley.",
+      "tags": [
+        "cars-2",
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-m-040",
+      "difficulty": "medium",
+      "prompt": "What does McQueen accidentally break while shouting at Cruz in the trailer in Cars 3?",
+      "answer": "Her trophy",
+      "aliases": [
+        "Trophy",
+        "The trophy",
+        "The Thunder Hollow trophy"
+      ],
+      "distractors": [
+        "Her window",
+        "Her mirror",
+        "His own TV"
+      ],
+      "fillIn": true,
+      "explanation": "He later says sorry by taping it back together.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-m-041",
+      "difficulty": "medium",
+      "prompt": "What move wins the final race of Cars 3 for Cruz Ramirez?",
+      "answer": "Flipping over her rival",
+      "aliases": [],
+      "distractors": [
+        "Drafting behind a truck",
+        "Skipping a pit stop",
+        "Cutting across the grass"
+      ],
+      "fillIn": false,
+      "explanation": "Doc had used the same trick against a rookie decades earlier.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-m-042",
+      "difficulty": "medium",
+      "prompt": "What is London's Big Ben called in the world of Cars 2?",
+      "answer": "Big Bentley",
+      "aliases": [],
+      "distractors": [
+        "Big Benz",
+        "Big Buick",
+        "Big Beemer"
+      ],
+      "fillIn": true,
+      "explanation": "The spies are tied up among its giant gears.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-m-043",
+      "difficulty": "medium",
+      "prompt": "What was Sally's job in Los Angeles before she settled in Radiator Springs?",
+      "answer": "Lawyer",
+      "aliases": [
+        "Attorney",
+        "Attorney at law",
+        "She was a lawyer"
+      ],
+      "distractors": [
+        "Reporter",
+        "Fashion model",
+        "Architect"
+      ],
+      "fillIn": true,
+      "explanation": "Life in the fast lane never made her happy, so she just drove until she broke down.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-044",
+      "difficulty": "medium",
+      "prompt": "Which old mechanic, once Doc's crew chief, helps McQueen in Cars 3?",
+      "answer": "Smokey",
+      "aliases": [],
+      "distractors": [
+        "Stanley",
+        "River Scott",
+        "Junior Moon"
+      ],
+      "fillIn": true,
+      "explanation": "He is a tribute to the real NASCAR mechanic Smokey Yunick.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-045",
+      "difficulty": "medium",
+      "prompt": "Whose statue stands in the center of Radiator Springs?",
+      "answer": "Stanley",
+      "aliases": [],
+      "distractors": [
+        "Stephenson",
+        "Sterling",
+        "Smokey"
+      ],
+      "fillIn": true,
+      "explanation": "He founded the town, and McQueen drags his statue right through it.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-m-046",
+      "difficulty": "medium",
+      "prompt": "What is the name of the tar-spewing road paver that McQueen has to pull?",
+      "answer": "Bessie",
+      "aliases": [],
+      "distractors": [
+        "Betsy",
+        "Bertha",
+        "Lizzie"
+      ],
+      "fillIn": true,
+      "explanation": "Doc proudly calls her the finest road-paving machine ever built.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-m-047",
+      "difficulty": "medium",
+      "prompt": "How is Dinoco racer Cal Weathers related to the former champion Strip Weathers?",
+      "answer": "He is his nephew",
+      "aliases": [
+        "Nephew",
+        "His nephew"
+      ],
+      "distractors": [
+        "He is his son",
+        "He is his grandson",
+        "He is his brother"
+      ],
+      "fillIn": true,
+      "explanation": "His uncle told him that the youngsters would let him know when it was time to stop.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-048",
+      "difficulty": "medium",
+      "prompt": "In which city do Mater and the spies track down a black-market parts dealer in Cars 2?",
+      "answer": "Paris",
+      "aliases": [],
+      "distractors": [
+        "Rome",
+        "Brussels",
+        "Marseille"
+      ],
+      "fillIn": true,
+      "explanation": "Mater gets thoroughly distracted by the stalls at the parts market.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-m-049",
+      "difficulty": "medium",
+      "prompt": "What are the names of McQueen's twin superfans?",
+      "answer": "Mia and Tia",
+      "aliases": [
+        "Tia and Mia"
+      ],
+      "distractors": [
+        "Rhonda and Sheila",
+        "Kori and Andrea",
+        "Minny and Flo"
+      ],
+      "fillIn": true,
+      "explanation": "They briefly switch sides and wear green while he is missing.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-m-050",
+      "difficulty": "medium",
+      "prompt": "Who takes home the championship trophy after the tiebreaker race in the first Cars film?",
+      "answer": "Chick Hicks",
+      "aliases": [
+        "Chick",
+        "Hicks"
+      ],
+      "distractors": [
+        "Lightning McQueen",
+        "Strip Weathers",
+        "Nobody"
+      ],
+      "fillIn": true,
+      "explanation": "The crowd boos him for wrecking a rival to get it.",
+      "tags": [
+        "racing",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-h-001",
+      "difficulty": "hard",
+      "prompt": "In the spies' code phrase in Cars 2, what does a Volkswagen Karmann Ghia not have?",
+      "answer": "A radiator",
+      "aliases": [
+        "Radiator"
+      ],
+      "distractors": [
+        "A carburetor",
+        "A gas cap",
+        "A spare tire"
+      ],
+      "fillIn": true,
+      "explanation": "Mater knows the correct reply by accident: because it is air-cooled.",
+      "tags": [
+        "cars-2",
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-h-002",
+      "difficulty": "hard",
+      "prompt": "The new team owner in Cars 3 made his fortune by selling what?",
+      "answer": "Mudflaps",
+      "aliases": [
+        "Mud flaps",
+        "Mudflap",
+        "Mud guards"
+      ],
+      "distractors": [
+        "Hubcaps",
+        "Floor mats",
+        "Air fresheners"
+      ],
+      "fillIn": true,
+      "explanation": "Mater happily admits that they are good quality for the price.",
+      "tags": [
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-h-003",
+      "difficulty": "hard",
+      "prompt": "McQueen's racing number is a nod to the release year of which Pixar film?",
+      "answer": "Toy Story",
+      "aliases": [],
+      "distractors": [
+        "A Bug's Life",
+        "Monsters, Inc.",
+        "The Incredibles"
+      ],
+      "fillIn": true,
+      "explanation": "John Lasseter directed that film too.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-h-004",
+      "difficulty": "hard",
+      "prompt": "Which pioneering lady racer in Cars 3 stole a number so that she could compete?",
+      "answer": "Louise Nash",
+      "aliases": [
+        "Louise Barnstormer Nash",
+        "Barnstormer Nash",
+        "Barnstormer",
+        "Lou Nash"
+      ],
+      "distractors": [
+        "Shannon Spokes",
+        "Misti Motorkrass",
+        "Sweet Tea"
+      ],
+      "fillIn": true,
+      "explanation": "She was inspired by the real NASCAR pioneer Louise Smith.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-005",
+      "difficulty": "hard",
+      "prompt": "Which rusty fan is thrilled when McQueen reads his name off his license plate?",
+      "answer": "Fred",
+      "aliases": [],
+      "distractors": [
+        "Frank",
+        "Albert",
+        "Greg"
+      ],
+      "fillIn": true,
+      "explanation": "His bumper keeps falling off when he gets excited.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-006",
+      "difficulty": "hard",
+      "prompt": "What makes McQueen nervous about visiting the traveling circus in Cars on the Road?",
+      "answer": "He is afraid of clowns",
+      "aliases": [
+        "Clowns",
+        "Fear of clowns",
+        "Scared of clowns"
+      ],
+      "distractors": [
+        "He is afraid of lions",
+        "He hates loud music",
+        "He dislikes crowds"
+      ],
+      "fillIn": true,
+      "explanation": "He spends the show a nervous wreck while Mater and Ivy enjoy every minute.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-007",
+      "difficulty": "hard",
+      "prompt": "What is the car version of Monsters, Inc. called at the drive-in during the credits of Cars?",
+      "answer": "Monster Trucks, Inc.",
+      "aliases": [
+        "Monster Trucks"
+      ],
+      "distractors": [
+        "Mudsters, Inc.",
+        "Motors, Inc.",
+        "Monster Vans, Inc."
+      ],
+      "fillIn": false,
+      "explanation": "Mack notices that the same actor seems to turn up in every movie.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-h-008",
+      "difficulty": "hard",
+      "prompt": "What real-life car is Luigi based on?",
+      "answer": "Fiat 500",
+      "aliases": [
+        "Fiat",
+        "1959 Fiat 500",
+        "Cinquecento",
+        "Fiat Cinquecento"
+      ],
+      "distractors": [
+        "Mini Cooper",
+        "Citroën 2CV",
+        "Renault 4"
+      ],
+      "fillIn": true,
+      "explanation": "His license plate, 44.5-10.8, is a nod to the map coordinates of Ferrari's home in Italy.",
+      "tags": [
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-h-009",
+      "difficulty": "hard",
+      "prompt": "When Finn introduces himself as \"British intelligence\" in Cars 2, how does Mater reply?",
+      "answer": "Average intelligence",
+      "aliases": [
+        "Tow Mater, average intelligence"
+      ],
+      "distractors": [
+        "American intelligence",
+        "Artificial intelligence",
+        "No intelligence"
+      ],
+      "fillIn": false,
+      "explanation": "He goes on to say that he is affiliated with the AAA.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-010",
+      "difficulty": "hard",
+      "prompt": "What fake name does McQueen give at Thunder Hollow in Cars 3?",
+      "answer": "Chester Whipplefilter",
+      "aliases": [
+        "Chester",
+        "Whipplefilter"
+      ],
+      "distractors": [
+        "Buster Fanbelt",
+        "Lester Gasketworth",
+        "Cletus Dipstick"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it again later to phone his trainer.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-h-011",
+      "difficulty": "hard",
+      "prompt": "Which gang leader does Mater race against in the short Tokyo Mater?",
+      "answer": "Kabuto",
+      "aliases": [],
+      "distractors": [
+        "Ito-San",
+        "Kingpin Nobunaga",
+        "Okuni"
+      ],
+      "fillIn": true,
+      "explanation": "The loser has to become a plain stock car.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-012",
+      "difficulty": "hard",
+      "prompt": "What is the name of the beach where McQueen trains with Cruz in Cars 3?",
+      "answer": "Fireball Beach",
+      "aliases": [
+        "Fireball"
+      ],
+      "distractors": [
+        "Firebird Beach",
+        "Flathead Beach",
+        "Fender Beach"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen says it is where all the old greats used to race.",
+      "tags": [
+        "cars-3",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-h-013",
+      "difficulty": "hard",
+      "prompt": "What is the figure-eight smash-up at Thunder Hollow called in Cars 3?",
+      "answer": "Crazy Eight",
+      "aliases": [
+        "Crazy 8",
+        "Crazy Eights"
+      ],
+      "distractors": [
+        "Dead Man's Curve",
+        "Muddy Mayhem",
+        "Figure of Fear"
+      ],
+      "fillIn": true,
+      "explanation": "The last car still running wins, and once the gate closes you have to race.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-014",
+      "difficulty": "hard",
+      "prompt": "Which commentator shares the booth with Darrell Cartrip in the first Cars film?",
+      "answer": "Bob Cutlass",
+      "aliases": [
+        "Cutlass"
+      ],
+      "distractors": [
+        "Brent Mustangburger",
+        "David Hobbscap",
+        "Mel Dorado"
+      ],
+      "fillIn": true,
+      "explanation": "He is voiced by the sportscaster Bob Costas.",
+      "tags": [
+        "characters",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-015",
+      "difficulty": "hard",
+      "prompt": "What racing number does Chick Hicks wear?",
+      "answer": "86",
+      "aliases": [],
+      "distractors": [
+        "68",
+        "83",
+        "36"
+      ],
+      "fillIn": true,
+      "explanation": "It is exactly double the number worn by the champion he can never beat.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-016",
+      "difficulty": "hard",
+      "prompt": "What is Mater's ring name in the short Monster Truck Mater?",
+      "answer": "The Tormentor",
+      "aliases": [],
+      "distractors": [
+        "The Rastacarian",
+        "Captain Collision",
+        "The I-Screamer"
+      ],
+      "fillIn": true,
+      "explanation": "At first he interrupts the announcer to say that his name is really Tow Mater.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-017",
+      "difficulty": "hard",
+      "prompt": "Which monocle-wearing German scientist builds the secret weapon in Cars 2?",
+      "answer": "Professor Zündapp",
+      "aliases": [
+        "Zündapp",
+        "Professor Z",
+        "Professor Zundapp",
+        "Zundapp"
+      ],
+      "distractors": [
+        "Vladimir Trunkov",
+        "Max Schnell",
+        "Tubbs Pacer"
+      ],
+      "fillIn": true,
+      "explanation": "He is a tiny Zündapp Janus, a real microcar from the 1950s.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-018",
+      "difficulty": "hard",
+      "prompt": "What does Sarge run for pampered SUVs at the end of the first Cars film?",
+      "answer": "A boot camp",
+      "aliases": [
+        "Boot camp",
+        "SUV boot camp"
+      ],
+      "distractors": [
+        "A car wash",
+        "A paint shop",
+        "A driving range"
+      ],
+      "fillIn": true,
+      "explanation": "One nervous Hummer complains about getting dirt in his rims.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-h-019",
+      "difficulty": "hard",
+      "prompt": "Which country does Carla Veloso race for in Cars 2?",
+      "answer": "Brazil",
+      "aliases": [],
+      "distractors": [
+        "Portugal",
+        "Argentina",
+        "Mexico"
+      ],
+      "fillIn": true,
+      "explanation": "She is the only female racer in the competition.",
+      "tags": [
+        "cars-2",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-020",
+      "difficulty": "hard",
+      "prompt": "What is the name of the little flying saucer Mater befriends in Unidentified Flying Mater?",
+      "answer": "Mator",
+      "aliases": [],
+      "distractors": [
+        "Mato",
+        "Roger",
+        "Marty"
+      ],
+      "fillIn": true,
+      "explanation": "Mater rescues him from a secret base with the help of McQueen and a mother ship.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-021",
+      "difficulty": "hard",
+      "prompt": "In Cars on the Road, the groom at the wedding is a cousin of which racer?",
+      "answer": "Cruz Ramirez",
+      "aliases": [
+        "Cruz"
+      ],
+      "distractors": [
+        "Jackson Storm",
+        "Bobby Swift",
+        "Chick Hicks"
+      ],
+      "fillIn": true,
+      "explanation": "She also steps in to perform the ceremony.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-022",
+      "difficulty": "hard",
+      "prompt": "What does the sticker on McQueen's bumper say in the Radiator Springs race that ends Cars 2?",
+      "answer": "Ka-ciao, Francesco!",
+      "aliases": [
+        "Ka-ciao"
+      ],
+      "distractors": [
+        "Arrivederci, Francesco!",
+        "Grazie, Francesco!",
+        "Ka-boom, Francesco!"
+      ],
+      "fillIn": false,
+      "explanation": "It is payback for the farewell sticker his rival showed him in Tokyo.",
+      "tags": [
+        "cars-2"
+      ]
+    },
+    {
+      "id": "cars-h-023",
+      "difficulty": "hard",
+      "prompt": "What hidden talent brings Guido a cheering crowd in a Cars Toons short from 2013?",
+      "answer": "Sign spinning",
+      "aliases": [
+        "Spinning a sign",
+        "Spinning signs",
+        "Sign twirling",
+        "Spinning"
+      ],
+      "distractors": [
+        "Opera singing",
+        "Ice skating",
+        "Juggling hubcaps"
+      ],
+      "fillIn": true,
+      "explanation": "His boss misses the whole show and tells him to get back to work.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-024",
+      "difficulty": "hard",
+      "prompt": "What is the name of McQueen's fast-talking agent, who is only ever heard on the phone?",
+      "answer": "Harv",
+      "aliases": [],
+      "distractors": [
+        "Mel",
+        "Tex",
+        "Marco"
+      ],
+      "fillIn": true,
+      "explanation": "He cheerfully takes ten percent of McQueen's winnings.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-025",
+      "difficulty": "hard",
+      "prompt": "In Cars 3, why is McQueen also listed as a winner of the final race?",
+      "answer": "He started the race",
+      "aliases": [],
+      "distractors": [
+        "He set the fastest lap",
+        "He owned the team",
+        "He led the most laps"
+      ],
+      "fillIn": false,
+      "explanation": "Swapping cars was allowed because the rules only said that the number had to be out there.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-026",
+      "difficulty": "hard",
+      "prompt": "The Cars 2 villain Acer is based on which unloved AMC model?",
+      "answer": "Pacer",
+      "aliases": [
+        "AMC Pacer"
+      ],
+      "distractors": [
+        "Gremlin",
+        "Hornet",
+        "Matador"
+      ],
+      "fillIn": true,
+      "explanation": "The real car was known for its wide body and huge windows.",
+      "tags": [
+        "cars-2",
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-h-027",
+      "difficulty": "hard",
+      "prompt": "What is the name of the electronic voice assistant that calls out speeds for Cruz in Cars 3?",
+      "answer": "Hamilton",
+      "aliases": [],
+      "distractors": [
+        "Harrison",
+        "Jefferson",
+        "Franklin"
+      ],
+      "fillIn": true,
+      "explanation": "He is voiced by the Formula One champion with the same surname.",
+      "tags": [
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-h-028",
+      "difficulty": "hard",
+      "prompt": "Which interstate bypassed Radiator Springs and turned it into a ghost town?",
+      "answer": "Interstate 40",
+      "aliases": [
+        "I-40",
+        "40"
+      ],
+      "distractors": [
+        "Interstate 10",
+        "Interstate 15",
+        "Interstate 70"
+      ],
+      "fillIn": true,
+      "explanation": "The real one replaced much of the old road across Arizona and New Mexico.",
+      "tags": [
+        "radiator-springs",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-h-029",
+      "difficulty": "hard",
+      "prompt": "Who buys McQueen's sponsor company from its unpleasant owner at the end of Cars 3?",
+      "answer": "Tex",
+      "aliases": [
+        "Tex Dinoco",
+        "Mr. Tex"
+      ],
+      "distractors": [
+        "Harv",
+        "Chick Hicks",
+        "Strip Weathers"
+      ],
+      "fillIn": true,
+      "explanation": "He describes it as a Texas-sized offer.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-h-030",
+      "difficulty": "hard",
+      "prompt": "What model of car is the lowrider Ramone?",
+      "answer": "Chevrolet Impala",
+      "aliases": [
+        "Impala",
+        "Chevy Impala",
+        "1959 Chevrolet Impala"
+      ],
+      "distractors": [
+        "Ford Thunderbird",
+        "Buick Riviera",
+        "Pontiac Bonneville"
+      ],
+      "fillIn": true,
+      "explanation": "He is a 1959 model with hydraulics that let him bounce.",
+      "tags": [
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-h-031",
+      "difficulty": "hard",
+      "prompt": "What is the name of the TV show hosted by a former champion in Cars 3?",
+      "answer": "Chick's Picks",
+      "aliases": [
+        "Chick's Picks with Chick Hicks"
+      ],
+      "distractors": [
+        "Piston Talk",
+        "The Winner's Circle",
+        "Hicks' Tricks"
+      ],
+      "fillIn": true,
+      "explanation": "The host plugs his own championship at every chance.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-032",
+      "difficulty": "hard",
+      "prompt": "Which Hollywood star, a racing driver in real life, voiced Doc Hudson?",
+      "answer": "Paul Newman",
+      "aliases": [
+        "Newman"
+      ],
+      "distractors": [
+        "Robert Redford",
+        "James Garner",
+        "Gene Hackman"
+      ],
+      "fillIn": true,
+      "explanation": "Unused recordings of his voice allowed Doc to speak again in the third film.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-h-033",
+      "difficulty": "hard",
+      "prompt": "Which monster truck is mistaken for Bigfoot in Cars on the Road?",
+      "answer": "Ivy",
+      "aliases": [],
+      "distractors": [
+        "Iris",
+        "Miss Fritter",
+        "Dr. Feel Bad"
+      ],
+      "fillIn": true,
+      "explanation": "She ran off to the mountains because she disliked crushing cars for show.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-034",
+      "difficulty": "hard",
+      "prompt": "Where do the lemon families hold their secret meeting in Cars 2?",
+      "answer": "In a casino",
+      "aliases": [
+        "Casino",
+        "Porto Corsa casino",
+        "Casino di Porto Corsa"
+      ],
+      "distractors": [
+        "In an opera house",
+        "On a yacht",
+        "In a junkyard"
+      ],
+      "fillIn": true,
+      "explanation": "Mater gets in by posing as a crime boss's personal tow truck.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-h-035",
+      "difficulty": "hard",
+      "prompt": "On whose TV talk show does Mater phone in to defend McQueen in Cars 2?",
+      "answer": "Mel Dorado",
+      "aliases": [
+        "Mel Dorado's",
+        "The Mel Dorado Show"
+      ],
+      "distractors": [
+        "Jay Limo",
+        "Chuck Manifold",
+        "David Hobbscap"
+      ],
+      "fillIn": true,
+      "explanation": "The host's name is a play on the Cadillac Eldorado.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the name of the abandoned mountain motel that Sally shows McQueen?",
+      "answer": "Wheel Well",
+      "aliases": [
+        "Wheel Well Motel"
+      ],
+      "distractors": [
+        "Glen Rio",
+        "Top Down",
+        "Comfy Caverns"
+      ],
+      "fillIn": true,
+      "explanation": "By the second film it has been turned into a restaurant.",
+      "tags": [
+        "places",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-h-037",
+      "difficulty": "hard",
+      "prompt": "In which county is Radiator Springs?",
+      "answer": "Carburetor County",
+      "aliases": [
+        "Carburetor"
+      ],
+      "distractors": [
+        "Camshaft County",
+        "Crankcase County",
+        "Cadillac County"
+      ],
+      "fillIn": true,
+      "explanation": "Mater proudly calls the town the cutest one in the whole county.",
+      "tags": [
+        "radiator-springs",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-h-038",
+      "difficulty": "hard",
+      "prompt": "McQueen was named in memory of Glenn McQueen. What was Glenn's job at Pixar?",
+      "answer": "Animator",
+      "aliases": [
+        "Supervising animator",
+        "Animation"
+      ],
+      "distractors": [
+        "Composer",
+        "Film editor",
+        "Sound designer"
+      ],
+      "fillIn": true,
+      "explanation": "He died in 2002, and Finding Nemo is dedicated to him.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-h-039",
+      "difficulty": "hard",
+      "prompt": "Which small town does McQueen visit in Cars 3 because it was Doc's home track?",
+      "answer": "Thomasville",
+      "aliases": [],
+      "distractors": [
+        "Emeryville",
+        "Glen Ellen",
+        "Copper Canyon"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen greets Doc as they pull up, then takes Cruz for a lap of the old track.",
+      "tags": [
+        "cars-3",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-h-040",
+      "difficulty": "hard",
+      "prompt": "What is Mater's sister called in Cars on the Road?",
+      "answer": "Mato",
+      "aliases": [],
+      "distractors": [
+        "Mator",
+        "Doreen",
+        "Judd"
+      ],
+      "fillIn": true,
+      "explanation": "With \"tuh\" in front, her name sounds like tomato, a match for her brother's full name.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-h-041",
+      "difficulty": "hard",
+      "prompt": "What does Miss Fritter collect from the cars she defeats?",
+      "answer": "License plates",
+      "aliases": [
+        "Licence plates",
+        "Number plates",
+        "License plate"
+      ],
+      "distractors": [
+        "Hubcaps",
+        "Hood ornaments",
+        "Side mirrors"
+      ],
+      "fillIn": true,
+      "explanation": "At the derby she promises that a newcomer's plate will look real nice in her collection.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-042",
+      "difficulty": "hard",
+      "prompt": "Which American agent hides a tracking device on Mater in Cars 2?",
+      "answer": "Rod Redline",
+      "aliases": [
+        "Rod \"Torque\" Redline",
+        "Rod Torque Redline",
+        "Redline"
+      ],
+      "distractors": [
+        "Leland Turbo",
+        "Josh Coolant",
+        "Brent Mustangburger"
+      ],
+      "fillIn": true,
+      "explanation": "He had infiltrated the villains disguised as a Gremlin.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-043",
+      "difficulty": "hard",
+      "prompt": "At which track does the opening race of the first Cars film take place?",
+      "answer": "Motor Speedway of the South",
+      "aliases": [],
+      "distractors": [
+        "Copper Canyon Speedway",
+        "Thunder Hollow Speedway",
+        "Florida International Speedway"
+      ],
+      "fillIn": false,
+      "explanation": "Tennessee's Bristol Motor Speedway was one of the real ovals that inspired it.",
+      "tags": [
+        "places",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-044",
+      "difficulty": "hard",
+      "prompt": "Which friend of McQueen's announces his retirement after a run of losses to the rookies in Cars 3?",
+      "answer": "Cal Weathers",
+      "aliases": [
+        "Cal"
+      ],
+      "distractors": [
+        "Brick Yardley",
+        "Jeff Gorvette",
+        "Darrell Cartrip"
+      ],
+      "fillIn": true,
+      "explanation": "The news is a shock to McQueen, who has just told reporters it is only a slump.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-h-045",
+      "difficulty": "hard",
+      "prompt": "Which desert landmark do Doc and McQueen race around when they settle who fixes the road?",
+      "answer": "Willy's Butte",
+      "aliases": [
+        "Willy's Bute"
+      ],
+      "distractors": [
+        "Radiator Cap Mountain",
+        "Cadillac Range",
+        "Tailfin Pass"
+      ],
+      "fillIn": true,
+      "explanation": "The rock is shaped like an old Pontiac hood ornament.",
+      "tags": [
+        "places",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-h-046",
+      "difficulty": "hard",
+      "prompt": "Which bank sponsors Chick Hicks in the first Cars film?",
+      "answer": "Hostile Takeover Bank",
+      "aliases": [
+        "Hostile Takeover",
+        "HTB"
+      ],
+      "distractors": [
+        "Easy Idle Bank",
+        "Fender Federal Bank",
+        "First Lug Nut Bank"
+      ],
+      "fillIn": true,
+      "explanation": "The letters HTB appear all over his green paint.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-h-047",
+      "difficulty": "hard",
+      "prompt": "Which comedian voices Cruz Ramirez in Cars 3?",
+      "answer": "Cristela Alonzo",
+      "aliases": [
+        "Alonzo"
+      ],
+      "distractors": [
+        "Aubrey Plaza",
+        "Gina Rodriguez",
+        "Anjelah Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "She is from Texas, and the character's personality drew on her own story.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-h-048",
+      "difficulty": "hard",
+      "prompt": "What unusual type of bolt helps Mater identify the mastermind in Cars 2?",
+      "answer": "Whitworth",
+      "aliases": [
+        "Whitworth bolts",
+        "Whitworth bolt"
+      ],
+      "distractors": [
+        "Phillips",
+        "Torx",
+        "Allen"
+      ],
+      "fillIn": true,
+      "explanation": "The old British standard does not fit metric or inch wrenches, not even Guido's.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-h-049",
+      "difficulty": "hard",
+      "prompt": "What make of truck does McQueen chase down the wrong road, thinking it is Mack?",
+      "answer": "Peterbilt",
+      "aliases": [],
+      "distractors": [
+        "Kenworth",
+        "Freightliner",
+        "Volvo"
+      ],
+      "fillIn": true,
+      "explanation": "The grumpy truck is offended at being taken for a Mack.",
+      "tags": [
+        "car-models",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-h-050",
+      "difficulty": "hard",
+      "prompt": "Who gives McQueen wise advice about friendship during his stay in Italy in Cars 2?",
+      "answer": "Uncle Topolino",
+      "aliases": [
+        "Topolino",
+        "Luigi's uncle",
+        "Zio Topolino"
+      ],
+      "distractors": [
+        "Uncle Giuseppe",
+        "Papa Bernoulli",
+        "Tomber"
+      ],
+      "fillIn": true,
+      "explanation": "He once ran the shop where Luigi and Guido worked and argued.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-001",
+      "difficulty": "expert",
+      "prompt": "Which British actor voices both Siddeley and Leland Turbo in Cars 2?",
+      "answer": "Jason Isaacs",
+      "aliases": [
+        "Isaacs"
+      ],
+      "distractors": [
+        "Eddie Izzard",
+        "Colin Firth",
+        "Martin Jarvis"
+      ],
+      "fillIn": true,
+      "explanation": "As Leland Turbo, his is the voice sending the distress call in the opening scene.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-2"
+      ]
+    },
+    {
+      "id": "cars-x-002",
+      "difficulty": "expert",
+      "prompt": "Which Pixar short, set in a school playground, was shown in theaters before Cars 3?",
+      "answer": "Lou",
+      "aliases": [],
+      "distractors": [
+        "Piper",
+        "Lava",
+        "Bao"
+      ],
+      "fillIn": true,
+      "explanation": "Its hero is made of toys from a lost-and-found box.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-x-003",
+      "difficulty": "expert",
+      "prompt": "Which member of the street-racing gang plays the soft music that sends a tired truck to sleep in Cars?",
+      "answer": "DJ",
+      "aliases": [],
+      "distractors": [
+        "Boost",
+        "Wingo",
+        "Snot Rod"
+      ],
+      "fillIn": true,
+      "explanation": "The gang then bumps the dozing truck back and forth between them.",
+      "tags": [
+        "characters",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-x-004",
+      "difficulty": "expert",
+      "prompt": "How many wins does Cruz credit Louise Nash with when they meet in Cars 3?",
+      "answer": "38",
+      "aliases": [],
+      "distractors": [
+        "18",
+        "27",
+        "45"
+      ],
+      "fillIn": false,
+      "explanation": "Cruz reels off the figure the moment she recognises the old racer.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-005",
+      "difficulty": "expert",
+      "prompt": "Who voiced McQueen's agent in the British release of the first Cars film?",
+      "answer": "Jeremy Clarkson",
+      "aliases": [
+        "Clarkson"
+      ],
+      "distractors": [
+        "Jeremy Piven",
+        "Richard Hammond",
+        "Chris Evans"
+      ],
+      "fillIn": true,
+      "explanation": "He was best known as a presenter of the motoring show Top Gear.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-006",
+      "difficulty": "expert",
+      "prompt": "Whom does Mater meet during his \"out-of-chassis\" experience in Cars on the Road?",
+      "answer": "The Speed Demon",
+      "aliases": [
+        "Speed Demon"
+      ],
+      "distractors": [
+        "The Ghostlight",
+        "The Rust Reaper",
+        "The Road Phantom"
+      ],
+      "fillIn": true,
+      "explanation": "It happens while he is testing rocket engines on the salt flats.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-007",
+      "difficulty": "expert",
+      "prompt": "What does Mater's license plate say?",
+      "answer": "A113",
+      "aliases": [
+        "A-113"
+      ],
+      "distractors": [
+        "B1957",
+        "TOW66",
+        "JL95"
+      ],
+      "fillIn": false,
+      "explanation": "It is the number of a CalArts classroom, hidden as a joke in many animated films.",
+      "tags": [
+        "characters",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-008",
+      "difficulty": "expert",
+      "prompt": "Which film beat the first Cars film to the Academy Award for Best Animated Feature?",
+      "answer": "Happy Feet",
+      "aliases": [],
+      "distractors": [
+        "Monster House",
+        "Over the Hedge",
+        "Flushed Away"
+      ],
+      "fillIn": true,
+      "explanation": "Cars did win the very first Golden Globe given to an animated feature.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-009",
+      "difficulty": "expert",
+      "prompt": "The owner in Cars 3 treasures a piece of asphalt from the site of McQueen's first win. Where was it?",
+      "answer": "Glen Ellen",
+      "aliases": [],
+      "distractors": [
+        "Copper Canyon",
+        "Willow Springs",
+        "Watkins Glen"
+      ],
+      "fillIn": true,
+      "explanation": "It is kept with jars of \"sacred dirt\" from the tracks where Doc raced.",
+      "tags": [
+        "cars-3",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-x-010",
+      "difficulty": "expert",
+      "prompt": "What chance of winning is McQueen given on TV before the final race of Cars 3?",
+      "answer": "1.2 percent",
+      "aliases": [
+        "1.2%"
+      ],
+      "distractors": [
+        "0.4 percent",
+        "4.8 percent",
+        "9.5 percent"
+      ],
+      "fillIn": false,
+      "explanation": "His rival's chance was put at more than 95 percent.",
+      "tags": [
+        "cars-3",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-011",
+      "difficulty": "expert",
+      "prompt": "What is the name of Mater's garage band in the short Heavy Metal Mater?",
+      "answer": "Mater and the Gas Caps",
+      "aliases": [
+        "The Gas Caps",
+        "Gas Caps"
+      ],
+      "distractors": [
+        "Mater and the Lug Nuts",
+        "Mater and the Tow Hooks",
+        "Mater and the Rust Buckets"
+      ],
+      "fillIn": false,
+      "explanation": "A fly in the recording studio turns their song into heavy metal.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-012",
+      "difficulty": "expert",
+      "prompt": "Which cousin taught Mater to sing and whistle at the same time, as he says in Cars 3?",
+      "answer": "Doyle",
+      "aliases": [
+        "Cousin Doyle"
+      ],
+      "distractors": [
+        "Buford",
+        "Cletus",
+        "Judd"
+      ],
+      "fillIn": true,
+      "explanation": "The chat gives McQueen the idea of finding the car who taught Doc.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-013",
+      "difficulty": "expert",
+      "prompt": "Three of Cruz's tires in Cars 3 are named Maria, Juanita and Ronaldo. What is the fourth called?",
+      "answer": "Debbie Richardson",
+      "aliases": [
+        "Debbie"
+      ],
+      "distractors": [
+        "Betty Robertson",
+        "Wendy Peterson",
+        "Donna Henderson"
+      ],
+      "fillIn": true,
+      "explanation": "When asked why, she only says that it is a long story.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-014",
+      "difficulty": "expert",
+      "prompt": "According to the sign on his clinic, Doc is a doctor of what?",
+      "answer": "Internal combustion",
+      "aliases": [
+        "Internal combustion engines"
+      ],
+      "distractors": [
+        "Mechanical medicine",
+        "Motor surgery",
+        "Automotive repair"
+      ],
+      "fillIn": true,
+      "explanation": "The clinic hides a cluttered back garage that he keeps off limits.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-x-015",
+      "difficulty": "expert",
+      "prompt": "According to the museum in the credits of Cars, how many races did Doc win in 1952?",
+      "answer": "27",
+      "aliases": [],
+      "distractors": [
+        "17",
+        "22",
+        "31"
+      ],
+      "fillIn": false,
+      "explanation": "In the film's world that is the most wins in a single season.",
+      "tags": [
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-016",
+      "difficulty": "expert",
+      "prompt": "What kind of racers challenge McQueen in the short The Radiator Springs 500 1/2?",
+      "answer": "Baja racers",
+      "aliases": [
+        "Baja",
+        "Off-road racers",
+        "Desert racers"
+      ],
+      "distractors": [
+        "Drag racers",
+        "Drift racers",
+        "Ice racers"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen and the visitors get badly lost while the others enjoy a leisurely drive.",
+      "tags": [
+        "shorts-and-series",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-017",
+      "difficulty": "expert",
+      "prompt": "Rip Clutchgoneski in Cars 2 represents which made-up country?",
+      "answer": "New Rearendia",
+      "aliases": [
+        "Rearendia"
+      ],
+      "distractors": [
+        "Upper Gasketonia",
+        "Axleslovakia",
+        "San Pistonio"
+      ],
+      "fillIn": false,
+      "explanation": "The other racers in the competition come from real countries.",
+      "tags": [
+        "cars-2",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-018",
+      "difficulty": "expert",
+      "prompt": "What racing number was first planned for McQueen, matching the year director John Lasseter was born?",
+      "answer": "57",
+      "aliases": [],
+      "distractors": [
+        "55",
+        "59",
+        "64"
+      ],
+      "fillIn": true,
+      "explanation": "It was dropped in favor of a number that points to a Pixar milestone.",
+      "tags": [
+        "behind-the-scenes",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-019",
+      "difficulty": "expert",
+      "prompt": "Which company made the electrical system of the mystery engine in Cars 2, as Mater points out?",
+      "answer": "Lucas",
+      "aliases": [
+        "Lucas Electrical",
+        "Lucas Industries",
+        "Joseph Lucas"
+      ],
+      "distractors": [
+        "Bosch",
+        "Marelli",
+        "Delco"
+      ],
+      "fillIn": true,
+      "explanation": "The old British brand was notorious among drivers for being unreliable.",
+      "tags": [
+        "cars-2",
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-x-020",
+      "difficulty": "expert",
+      "prompt": "Which stranded \"autonaut\" does Mater tow home in the short Moon Mater?",
+      "answer": "Impala XIII",
+      "aliases": [
+        "Impala 13"
+      ],
+      "distractors": [
+        "Galaxie IX",
+        "Comet VII",
+        "Thunderbird X"
+      ],
+      "fillIn": false,
+      "explanation": "The name is a pun on a famous real space mission that also went wrong.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-021",
+      "difficulty": "expert",
+      "prompt": "In which deadly arena are Mater and McQueen forced to fight in Cars on the Road?",
+      "answer": "The Thundercone",
+      "aliases": [
+        "Thunder Cone"
+      ],
+      "distractors": [
+        "The Rustbowl",
+        "The Scrapheap",
+        "The Wreckatorium"
+      ],
+      "fillIn": true,
+      "explanation": "The episode spoofs the Mad Max films.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-022",
+      "difficulty": "expert",
+      "prompt": "The Hugo crime family in Cars 2 is based on which much-mocked Yugoslav car?",
+      "answer": "Yugo",
+      "aliases": [
+        "Yugo 45",
+        "Zastava Yugo",
+        "Zastava"
+      ],
+      "distractors": [
+        "Trabant",
+        "Lada",
+        "Wartburg"
+      ],
+      "fillIn": true,
+      "explanation": "Their boss is so unreliable that he is towed everywhere.",
+      "tags": [
+        "cars-2",
+        "car-models"
+      ]
+    },
+    {
+      "id": "cars-x-023",
+      "difficulty": "expert",
+      "prompt": "What is the town founder selling when Mater meets him in the short Time Travel Mater?",
+      "answer": "Radiator caps",
+      "aliases": [
+        "Radiator cap",
+        "Caps"
+      ],
+      "distractors": [
+        "Hubcaps",
+        "Road maps",
+        "Oil cans"
+      ],
+      "fillIn": true,
+      "explanation": "Mater has to go back again, because without this salesman there would be no town.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-024",
+      "difficulty": "expert",
+      "prompt": "Which pun of a free meal does Sally offer to passing travelers?",
+      "answer": "Lincoln Continental breakfast",
+      "aliases": [
+        "Continental breakfast"
+      ],
+      "distractors": [
+        "Thunderbird brunch",
+        "Buick buffet lunch",
+        "Cadillac cream tea"
+      ],
+      "fillIn": false,
+      "explanation": "The minivans she tells about it drive on anyway.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-x-025",
+      "difficulty": "expert",
+      "prompt": "The hometown shown to the homesick trainee Gabriel in Cars 3 comes from which Pixar film?",
+      "answer": "Coco",
+      "aliases": [],
+      "distractors": [
+        "Luca",
+        "Inside Out",
+        "Up"
+      ],
+      "fillIn": true,
+      "explanation": "It is Santa Cecilia, which audiences first visited properly later that same year.",
+      "tags": [
+        "cars-3",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-026",
+      "difficulty": "expert",
+      "prompt": "For how many days was Miles Axlerod said to be lost in the wild before the events of Cars 2?",
+      "answer": "36",
+      "aliases": [],
+      "distractors": [
+        "12",
+        "21",
+        "50"
+      ],
+      "fillIn": false,
+      "explanation": "He ran out of gas while trying to circle the globe without GPS.",
+      "tags": [
+        "cars-2",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-x-027",
+      "difficulty": "expert",
+      "prompt": "Who directed Cars 3?",
+      "answer": "Brian Fee",
+      "aliases": [
+        "Fee"
+      ],
+      "distractors": [
+        "John Lasseter",
+        "Lee Unkrich",
+        "Dan Scanlon"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked as a storyboard artist on the first two films.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-x-028",
+      "difficulty": "expert",
+      "prompt": "How much does Mater jokingly claim McQueen owes him in legal fees?",
+      "answer": "$32,000",
+      "aliases": [
+        "32000",
+        "32,000 dollars"
+      ],
+      "distractors": [
+        "$5,000",
+        "$12,000",
+        "$50,000"
+      ],
+      "fillIn": false,
+      "explanation": "He had volunteered as McQueen's lawyer when no one else would.",
+      "tags": [
+        "story",
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-x-029",
+      "difficulty": "expert",
+      "prompt": "What alias does Cruz give at the derby in Cars 3?",
+      "answer": "Frances Beltline",
+      "aliases": [
+        "Frances",
+        "Francis Beltline",
+        "Beltline"
+      ],
+      "distractors": [
+        "Roxanne Sparkplug",
+        "Mabel Crankshaft",
+        "Betty Bumperton"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen later uses the name over the radio to jolt her into racing harder.",
+      "tags": [
+        "cars-3",
+        "story"
+      ]
+    },
+    {
+      "id": "cars-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the name of the spy train that carries Mater to Italy in Cars 2?",
+      "answer": "Stephenson",
+      "aliases": [],
+      "distractors": [
+        "Brunel",
+        "Siddeley",
+        "Trevithick"
+      ],
+      "fillIn": true,
+      "explanation": "He shares his name with George Stephenson, the British railway pioneer.",
+      "tags": [
+        "cars-2",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-031",
+      "difficulty": "expert",
+      "prompt": "Brick Yardley's name in Cars 3 plays on the nickname of which race track?",
+      "answer": "Indianapolis Motor Speedway",
+      "aliases": [
+        "Indianapolis",
+        "Indianapolis Speedway",
+        "Indy",
+        "The Brickyard"
+      ],
+      "distractors": [
+        "Daytona International Speedway",
+        "Talladega Superspeedway",
+        "Charlotte Motor Speedway"
+      ],
+      "fillIn": true,
+      "explanation": "The track was once paved with more than three million bricks.",
+      "tags": [
+        "cars-3",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-032",
+      "difficulty": "expert",
+      "prompt": "According to Lizzie, who is the only one strong enough to fix the town's road?",
+      "answer": "Big Al",
+      "aliases": [
+        "Al"
+      ],
+      "distractors": [
+        "Big Earl",
+        "Big Stan",
+        "Big Jim"
+      ],
+      "fillIn": true,
+      "explanation": "She is reminded that he left about fifteen years ago.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-x-033",
+      "difficulty": "expert",
+      "prompt": "What does the loser of the big race in the short Tokyo Mater have to give up?",
+      "answer": "All modifications",
+      "aliases": [
+        "His modifications",
+        "Modifications",
+        "Custom parts"
+      ],
+      "distractors": [
+        "His license",
+        "His tires",
+        "His name"
+      ],
+      "fillIn": false,
+      "explanation": "In other words, the loser becomes a \"stock\" car.",
+      "tags": [
+        "shorts-and-series",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-034",
+      "difficulty": "expert",
+      "prompt": "Who is the first racer to blow an engine in the Tokyo race in Cars 2?",
+      "answer": "Miguel Camino",
+      "aliases": [
+        "Miguel"
+      ],
+      "distractors": [
+        "Rip Clutchgoneski",
+        "Nigel Gearsley",
+        "Shu Todoroki"
+      ],
+      "fillIn": true,
+      "explanation": "The commentators are puzzled, as Spain's star had been reliable all year.",
+      "tags": [
+        "cars-2",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-035",
+      "difficulty": "expert",
+      "prompt": "In which country's impound lot was Tomber held when Finn McMissile first rescued him?",
+      "answer": "Morocco",
+      "aliases": [
+        "A Moroccan impound"
+      ],
+      "distractors": [
+        "Tunisia",
+        "Egypt",
+        "Turkey"
+      ],
+      "fillIn": true,
+      "explanation": "He was serving 20 years to life at the time.",
+      "tags": [
+        "cars-2",
+        "places"
+      ]
+    },
+    {
+      "id": "cars-x-036",
+      "difficulty": "expert",
+      "prompt": "In his final offer to McQueen, how many free snow tires does Luigi add to the sale of one tire?",
+      "answer": "Seven",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "McQueen is not interested, since racers get their tires for free.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-x-037",
+      "difficulty": "expert",
+      "prompt": "What name does McQueen wrongly call the pit crew member who quits after the opening race?",
+      "answer": "Chuck",
+      "aliases": [],
+      "distractors": [
+        "Chick",
+        "Buddy",
+        "Earl"
+      ],
+      "fillIn": true,
+      "explanation": "The furious forklift is listed in the credits as \"Not Chuck\".",
+      "tags": [
+        "characters",
+        "racing"
+      ]
+    },
+    {
+      "id": "cars-x-038",
+      "difficulty": "expert",
+      "prompt": "What was the title of the early script about an electric car that grew into Cars?",
+      "answer": "The Yellow Car",
+      "aliases": [
+        "Yellow Car"
+      ],
+      "distractors": [
+        "The Little Blue Coupe",
+        "The Rusty Roadster",
+        "The Last Gas Station"
+      ],
+      "fillIn": true,
+      "explanation": "Jorgen Klubien's idea was inspired by The Ugly Duckling.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-039",
+      "difficulty": "expert",
+      "prompt": "Which real moonshine runner turned NASCAR legend voices Junior Moon in Cars 3?",
+      "answer": "Junior Johnson",
+      "aliases": [
+        "Robert Glenn Johnson Jr."
+      ],
+      "distractors": [
+        "Ned Jarrett",
+        "Cale Yarborough",
+        "Bobby Allison"
+      ],
+      "fillIn": true,
+      "explanation": "He is often credited with discovering drafting at Daytona in 1960.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-3"
+      ]
+    },
+    {
+      "id": "cars-x-040",
+      "difficulty": "expert",
+      "prompt": "What illegal goods are being made by the villains of the short Mater Private Eye?",
+      "answer": "Counterfeit tires",
+      "aliases": [
+        "Fake tires",
+        "Tire counterfeiting"
+      ],
+      "distractors": [
+        "Watered-down fuel",
+        "Fake headlights",
+        "Forged license plates"
+      ],
+      "fillIn": true,
+      "explanation": "The trail leads him to a nightclub called the Carbacabana.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-041",
+      "difficulty": "expert",
+      "prompt": "What name does Miss Fritter call the yellow newcomer Cruz at the derby in Cars 3?",
+      "answer": "Lemonade",
+      "aliases": [],
+      "distractors": [
+        "Sunshine",
+        "Banana Split",
+        "Mustard"
+      ],
+      "fillIn": true,
+      "explanation": "She calls the dirt-covered McQueen \"Muddy Britches\".",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-042",
+      "difficulty": "expert",
+      "prompt": "A Paris restaurant named Gastow's in Cars 2 is a nod to which other Pixar film?",
+      "answer": "Ratatouille",
+      "aliases": [],
+      "distractors": [
+        "Up",
+        "Inside Out",
+        "The Incredibles"
+      ],
+      "fillIn": true,
+      "explanation": "The original restaurant is Gusteau's.",
+      "tags": [
+        "cars-2",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-043",
+      "difficulty": "expert",
+      "prompt": "Who sings \"Our Town\", heard as Sally explains how Radiator Springs faded away?",
+      "answer": "James Taylor",
+      "aliases": [],
+      "distractors": [
+        "Brad Paisley",
+        "John Mayer",
+        "Randy Newman"
+      ],
+      "fillIn": true,
+      "explanation": "The song earned an Academy Award nomination.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-044",
+      "difficulty": "expert",
+      "prompt": "Miss Fritter threatens McQueen with the wrath of which county's school district in Cars 3?",
+      "answer": "Lower Belleville County",
+      "aliases": [
+        "Lower Belleville"
+      ],
+      "distractors": [
+        "Upper Clutchville County",
+        "East Bumperton County",
+        "Lake Axleton County"
+      ],
+      "fillIn": false,
+      "explanation": "She used to carry pupils before she turned to smashing cars.",
+      "tags": [
+        "cars-3",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-045",
+      "difficulty": "expert",
+      "prompt": "Fillmore is convinced that one in how many blinks of the town's traffic light is slower?",
+      "answer": "Three",
+      "aliases": [
+        "Every third",
+        "Third",
+        "One in three"
+      ],
+      "distractors": [
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "Sarge replies that the sixties were not good to him.",
+      "tags": [
+        "radiator-springs"
+      ]
+    },
+    {
+      "id": "cars-x-046",
+      "difficulty": "expert",
+      "prompt": "What real sports car are McQueen's twin superfans based on?",
+      "answer": "Mazda Miata",
+      "aliases": [
+        "Miata",
+        "Mazda MX-5",
+        "MX-5",
+        "Mazda MX5"
+      ],
+      "distractors": [
+        "Toyota MR2",
+        "Honda S2000",
+        "Fiat Barchetta"
+      ],
+      "fillIn": true,
+      "explanation": "Both of the twins' names can be spelled with letters from the model's name.",
+      "tags": [
+        "car-models",
+        "characters"
+      ]
+    },
+    {
+      "id": "cars-x-047",
+      "difficulty": "expert",
+      "prompt": "What ring name is McQueen given by mistake as Mater's wrestling partner in a Cars Toons short?",
+      "answer": "Frightening McMean",
+      "aliases": [],
+      "distractors": [
+        "Frightening McQueen",
+        "Lightning McMean",
+        "Thundering McScream"
+      ],
+      "fillIn": false,
+      "explanation": "The referee mishears him when asking for his name.",
+      "tags": [
+        "shorts-and-series"
+      ]
+    },
+    {
+      "id": "cars-x-048",
+      "difficulty": "expert",
+      "prompt": "Who composed the score for Cars 2, the only film of the first three not scored by Randy Newman?",
+      "answer": "Michael Giacchino",
+      "aliases": [
+        "Giacchino"
+      ],
+      "distractors": [
+        "Thomas Newman",
+        "Alan Silvestri",
+        "John Powell"
+      ],
+      "fillIn": true,
+      "explanation": "He had already scored The Incredibles, Ratatouille and Up.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-2"
+      ]
+    },
+    {
+      "id": "cars-x-049",
+      "difficulty": "expert",
+      "prompt": "Which Route 66 historian guided Pixar's research trips and also voices Sheriff?",
+      "answer": "Michael Wallis",
+      "aliases": [
+        "Wallis"
+      ],
+      "distractors": [
+        "Bob Waldmire",
+        "Paul Dooley",
+        "Jay Ward"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote the book Route 66: The Mother Road.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "cars-x-050",
+      "difficulty": "expert",
+      "prompt": "Which captain from the TV show Deadliest Catch voices the crab boat in Cars 2?",
+      "answer": "Sig Hansen",
+      "aliases": [
+        "Captain Sig Hansen",
+        "Hansen"
+      ],
+      "distractors": [
+        "Keith Colburn",
+        "Phil Harris",
+        "Wild Bill Wichrowski"
+      ],
+      "fillIn": true,
+      "explanation": "The boat is modeled on his own vessel, the Northwestern.",
+      "tags": [
+        "behind-the-scenes",
+        "cars-2"
+      ]
+    }
+  ]
+}

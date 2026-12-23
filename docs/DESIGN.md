@@ -49,7 +49,7 @@ Amber (secondary) is a fill, never text on a light background.
 - Give tiles a 2dp `outline` border (light tiles are low-contrast on the light background, dark tiles on dark).
 - No tile is green, so none reads as "correct" before the reveal.
 
-**Launch themes [J]:**
+**Bundled themes [J]:**
 
 | Theme | Palette (primary, dark, accent) | Icon |
 |---|---|---|
@@ -58,9 +58,15 @@ Amber (secondary) is a fill, never text on a light background.
 | Lord of the Rings | moss #4F6B3A, slate #2E3436, bronze #D9953F | mountain range (`Landscape`) |
 | Pokémon | meadow #2A7D3C, spark #F6C945, pond #1F7A99 | paw print (`Pets`) |
 | Disney | twilight #5B3FA8, night #1D1B4C, starlight #F4D58D | wishing-star sparkles (`AutoAwesome`) |
+| Cars | asphalt #3A3F47, signal red #D9412B, lane yellow #F4C542 | finish flag (`SportsScore`) |
+| Shrek | swamp #5F7318, mud #3A2E1E, lily #E9D97A | fairy-tale castle (`Castle`) |
+| Frozen | glacier #1F6CA6, fjord #14284B, frost #DDF1FA | snowflake (`AcUnit`) |
+| Pixar | lagoon #0E7C86, dusk #17324A, sunbeam #FFD166 | toys (`Toys`) |
+| Super Mario | brick red #B52B2B, soil #5A3A22, coin #F7C948 | gamepad (`SportsEsports`) |
+| The Legend of Zelda | bronze #8A5A1C, deep wood #1F3A2E, glade #BFE3D0 | shield (`Shield`) |
 
 Each first colour takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
-red-and-white ball, ring script).
+red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp).
 
 **Generated themes [J]:** hue = hash(pack id) mod 12 × 30°, stepping 30° past any installed theme
 within 30°; derive the theme colour from that hue at a saturation/lightness that takes white text at
@@ -222,6 +228,19 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 - **How it is wired:** Nearby Connections in a star around the host, one message per payload, behind the small
   `NearbyRadio` interface (`app/.../net/nearby/`). The room code and game handshake decide who gets in, as on Wi-Fi.
   The host keeps listening for 6 s after closing, so a guest who had dropped out still hears how it ended.
+- **Keeping the host's themes:** a host with own themes, or own additions to a bundled one, in the game gets a switch in the
+  lobby, "Let friends keep my themes" (on by default, remembered), with what is being shared below it. Guests get a card
+  in the lobby and on the final scores with **Save** per theme; nothing is saved without a tap. During a game a line under
+  the scores says it can be saved afterwards, because a theme holds the game's answers and the room refuses to
+  send one until the game is over. Bundled questions are never sent.
+- **What saving does:** a theme that is new here becomes a user theme tagged "From Quiet Tiger". One that is here already
+  (same name, or additions to the same bundled theme) only gains the questions it lacks; nothing existing changes. The app
+  numbers questions, so different questions can share an id: the one already here keeps it and the newcomer gets
+  another. Where things came from is noted in `shared-themes.json`, apart from the themes.
+- **How themes travel:** the host uploads them (`share`, `keepShared`), snapshots list only name, size and a fingerprint
+  (`sharedThemes`), and a guest asks for one (`getTheme`, answered by `theme`). The room holds them in memory: at
+  most 10 themes, 256 KB each and 1 MB together, 15 requests per player per minute. Host, room and guest each check them with
+  `ThemeSharing` and `PackValidator`. The protocol version stays 2: older builds ignore all of this and offer nothing.
 
 ## 7. Accessibility and pitfalls
 

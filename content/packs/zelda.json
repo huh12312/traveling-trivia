@@ -1,0 +1,3670 @@
+{
+  "id": "zelda",
+  "name": "The Legend of Zelda",
+  "description": "Heroes, dungeons, songs and secrets from every era of Nintendo's Zelda games.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zel-e-001",
+      "difficulty": "easy",
+      "prompt": "In Ocarina of Time, what is the name of the fairy who follows Link and calls out \"Hey! Listen!\"?",
+      "answer": "Navi",
+      "aliases": [],
+      "distractors": [
+        "Tatl",
+        "Ciela",
+        "Fi"
+      ],
+      "fillIn": true,
+      "explanation": "The Great Deku Tree sends Navi to wake Link at the very start of the adventure.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-e-002",
+      "difficulty": "easy",
+      "prompt": "In Ocarina of Time, which ocarina tune calls Link's horse to him?",
+      "answer": "Epona's Song",
+      "aliases": [
+        "Epona"
+      ],
+      "distractors": [
+        "Saria's Song",
+        "Zelda's Lullaby",
+        "Sun's Song"
+      ],
+      "fillIn": true,
+      "explanation": "Malon teaches Link the tune at Lon Lon Ranch, where the horse grew up.",
+      "tags": [
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-e-003",
+      "difficulty": "easy",
+      "prompt": "Which virtue does Link's piece of the Triforce stand for in Ocarina of Time?",
+      "answer": "Courage",
+      "aliases": [
+        "Triforce of Courage"
+      ],
+      "distractors": [
+        "Power",
+        "Wisdom",
+        "Kindness"
+      ],
+      "fillIn": true,
+      "explanation": "The Triforce broke apart when Ganondorf touched it with an unbalanced heart.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-004",
+      "difficulty": "easy",
+      "prompt": "Ganondorf, the villain of Ocarina of Time, was born among which desert people?",
+      "answer": "The Gerudo",
+      "aliases": [],
+      "distractors": [
+        "The Sheikah",
+        "The Zora",
+        "The Gorons"
+      ],
+      "fillIn": true,
+      "explanation": "They are nearly all women: a male child is born only once every hundred years and becomes king.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-e-005",
+      "difficulty": "easy",
+      "prompt": "What are the colourful gems used as money across Hyrule called?",
+      "answer": "Rupees",
+      "aliases": [
+        "Rupee"
+      ],
+      "distractors": [
+        "Kinstones",
+        "Force Gems",
+        "Ore Chunks"
+      ],
+      "fillIn": true,
+      "explanation": "Their colour shows their value: in most games green is worth one and blue is worth five.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-006",
+      "difficulty": "easy",
+      "prompt": "In Ocarina of Time, which legendary blade does Link draw from the pedestal in the Temple of Time?",
+      "answer": "The Master Sword",
+      "aliases": [
+        "Blade of Evil's Bane"
+      ],
+      "distractors": [
+        "Biggoron's Sword",
+        "The Goddess Sword",
+        "The Four Sword"
+      ],
+      "fillIn": true,
+      "explanation": "Drawing it sends Link's spirit to sleep until he is old enough to be the Hero of Time.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-007",
+      "difficulty": "easy",
+      "prompt": "In Breath of the Wild, what does the mysterious Old Man give Link for gliding down from the first plateau?",
+      "answer": "The Paraglider",
+      "aliases": [
+        "Glider"
+      ],
+      "distractors": [
+        "The Sailcloth",
+        "The Deku Leaf",
+        "The Magic Cape"
+      ],
+      "fillIn": true,
+      "explanation": "Link earns it by collecting Spirit Orbs from the first shrines he visits.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-008",
+      "difficulty": "easy",
+      "prompt": "In Breath of the Wild, which small leaf-faced forest spirits hide all over Hyrule and hand out seeds?",
+      "answer": "Koroks",
+      "aliases": [
+        "Korok"
+      ],
+      "distractors": [
+        "Kikwis",
+        "Kokiri",
+        "Picori"
+      ],
+      "fillIn": true,
+      "explanation": "They cry \"Yahaha! You found me!\" whenever Link solves one of their little puzzles.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-e-009",
+      "difficulty": "easy",
+      "prompt": "Which Zora princess is one of the four Champions in Breath of the Wild?",
+      "answer": "Mipha",
+      "aliases": [
+        "Princess Mipha"
+      ],
+      "distractors": [
+        "Midna",
+        "Ruto",
+        "Urbosa"
+      ],
+      "fillIn": true,
+      "explanation": "She is Prince Sidon's older sister and has the power to heal.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-010",
+      "difficulty": "easy",
+      "prompt": "Which animal does Link turn into in Twilight Princess?",
+      "answer": "A wolf",
+      "aliases": [
+        "Wolves"
+      ],
+      "distractors": [
+        "A rabbit",
+        "A fox",
+        "A bear"
+      ],
+      "fillIn": true,
+      "explanation": "On four paws he can follow scents, dig holes and see spirits.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-011",
+      "difficulty": "easy",
+      "prompt": "In Twilight Princess, who is the impish companion who rides on Link's back in his animal form?",
+      "answer": "Midna",
+      "aliases": [],
+      "distractors": [
+        "Mipha",
+        "Fi",
+        "Ilia"
+      ],
+      "fillIn": true,
+      "explanation": "She comes from the Twilight Realm and wears a strange stone helmet over one eye.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-e-012",
+      "difficulty": "easy",
+      "prompt": "In Majora's Mask, what is about to crash into the land and destroy it?",
+      "answer": "The moon",
+      "aliases": [],
+      "distractors": [
+        "The sun",
+        "A comet",
+        "A floating castle"
+      ],
+      "fillIn": true,
+      "explanation": "It has an angry face, and it looms lower in the sky with every hour that passes.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-013",
+      "difficulty": "easy",
+      "prompt": "In Majora's Mask, how many days does Link have before disaster strikes?",
+      "answer": "Three",
+      "aliases": [
+        "3 days",
+        "Three days"
+      ],
+      "distractors": [
+        "Two",
+        "Five",
+        "Seven"
+      ],
+      "fillIn": true,
+      "explanation": "Link plays an ocarina song to go back and live the same days over and over.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the name of Link's talking boat in The Wind Waker?",
+      "answer": "The King of Red Lions",
+      "aliases": [
+        "Red Lions"
+      ],
+      "distractors": [
+        "The S.S. Linebeck",
+        "The Ghost Ship",
+        "The Pirate Ship"
+      ],
+      "fillIn": true,
+      "explanation": "The dragon-headed boat finds Link at sea and gives him advice on the voyage.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-e-015",
+      "difficulty": "easy",
+      "prompt": "In The Wind Waker, who is the young captain of the pirates?",
+      "answer": "Tetra",
+      "aliases": [
+        "Captain Tetra"
+      ],
+      "distractors": [
+        "Aryll",
+        "Medli",
+        "Jolene"
+      ],
+      "fillIn": true,
+      "explanation": "She is captured by a giant bird at the start of the game and falls into a forest on Link's island.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-016",
+      "difficulty": "easy",
+      "prompt": "The magical Wind Waker that Link uses to change the wind is what kind of object?",
+      "answer": "A conductor's baton",
+      "aliases": [
+        "Baton",
+        "Conducting baton",
+        "Wand"
+      ],
+      "distractors": [
+        "A wooden flute",
+        "A golden harp",
+        "A brass horn"
+      ],
+      "fillIn": false,
+      "explanation": "Link waves it in time to a beat, and different patterns make different songs.",
+      "tags": [
+        "items",
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-e-017",
+      "difficulty": "easy",
+      "prompt": "In Ocarina of Time, which huge talking plant watches over the Kokiri children?",
+      "answer": "The Great Deku Tree",
+      "aliases": [
+        "Deku Tree"
+      ],
+      "distractors": [
+        "The Maku Tree",
+        "Deku Baba",
+        "Kalle Demos"
+      ],
+      "fillIn": true,
+      "explanation": "He has been cursed, so Link's first dungeon is inside his trunk.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-018",
+      "difficulty": "easy",
+      "prompt": "What do the Gorons like to eat?",
+      "answer": "Rocks",
+      "aliases": [
+        "Rock",
+        "Stones",
+        "Stone",
+        "Boulders",
+        "Rock roast"
+      ],
+      "distractors": [
+        "Fish",
+        "Mushrooms",
+        "Honey"
+      ],
+      "fillIn": true,
+      "explanation": "Dodongo's Cavern is a favourite pantry in Ocarina of Time because its rocks are so tasty.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-e-019",
+      "difficulty": "easy",
+      "prompt": "What are the chickens of Hyrule called?",
+      "answer": "Cuccos",
+      "aliases": [
+        "Cucco"
+      ],
+      "distractors": [
+        "Guays",
+        "Keese",
+        "Loftwings"
+      ],
+      "fillIn": true,
+      "explanation": "Link can hold one over his head to flutter gently down from high places.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-020",
+      "difficulty": "easy",
+      "prompt": "What usually happens in Zelda games if you keep hitting a village chicken with your sword?",
+      "answer": "A whole flock attacks you",
+      "aliases": [
+        "Chickens attack you",
+        "They attack you"
+      ],
+      "distractors": [
+        "It lays a golden egg",
+        "It turns into a fairy",
+        "It grows to giant size"
+      ],
+      "fillIn": false,
+      "explanation": "The angry birds pour in from every side, and running indoors is the best escape.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-e-021",
+      "difficulty": "easy",
+      "prompt": "What are the giant birds that people ride in Skyward Sword called?",
+      "answer": "Loftwings",
+      "aliases": [
+        "Loftwing"
+      ],
+      "distractors": [
+        "Kargarocs",
+        "Cuccos",
+        "Guays"
+      ],
+      "fillIn": true,
+      "explanation": "Link's own bird is a rare crimson one.",
+      "tags": [
+        "companions",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-022",
+      "difficulty": "easy",
+      "prompt": "On which island does Link wash ashore in Link's Awakening?",
+      "answer": "Koholint Island",
+      "aliases": [
+        "Koholint"
+      ],
+      "distractors": [
+        "Windfall Island",
+        "Outset Island",
+        "Crescent Island"
+      ],
+      "fillIn": true,
+      "explanation": "Link is shipwrecked in a storm and wakes up in a house in Mabe Village.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-e-023",
+      "difficulty": "easy",
+      "prompt": "In A Link to the Past, what is the shadowy twin of Hyrule called?",
+      "answer": "The Dark World",
+      "aliases": [
+        "Dark World"
+      ],
+      "distractors": [
+        "The Twilight Realm",
+        "Lorule",
+        "The Silent Realm"
+      ],
+      "fillIn": true,
+      "explanation": "It was once the Golden Land, until Ganon's wish twisted it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-e-024",
+      "difficulty": "easy",
+      "prompt": "In the first Legend of Zelda, what does the old man in the cave give Link after saying \"It's dangerous to go alone!\"?",
+      "answer": "A wooden sword",
+      "aliases": [],
+      "distractors": [
+        "A blue candle",
+        "A magic boomerang",
+        "A small shield"
+      ],
+      "fillIn": false,
+      "explanation": "The cave is on the very first screen, so most players begin their quest with this gift.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-025",
+      "difficulty": "easy",
+      "prompt": "In Ocarina of Time, which masked young warrior plays a harp and teaches songs to the grown-up Link?",
+      "answer": "Sheik",
+      "aliases": [],
+      "distractors": [
+        "Impa",
+        "Nabooru",
+        "Kass"
+      ],
+      "fillIn": true,
+      "explanation": "The stranger appears near each temple and vanishes with a flash of a Deku Nut.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-026",
+      "difficulty": "easy",
+      "prompt": "What are the four giant animal-shaped machines in Breath of the Wild called?",
+      "answer": "Divine Beasts",
+      "aliases": [
+        "Divine Beast"
+      ],
+      "distractors": [
+        "Guardians",
+        "Constructs",
+        "Light Spirits"
+      ],
+      "fillIn": true,
+      "explanation": "Each one was once piloted by a Champion before being taken over by the enemy.",
+      "tags": [
+        "dungeons",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-027",
+      "difficulty": "easy",
+      "prompt": "In which high, cliff-ringed area does Link begin Breath of the Wild?",
+      "answer": "The Great Plateau",
+      "aliases": [],
+      "distractors": [
+        "The Gerudo Highlands",
+        "The Akkala Highlands",
+        "The Dueling Peaks"
+      ],
+      "fillIn": true,
+      "explanation": "Link cannot safely leave until he has a way to glide down from the cliffs.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-e-028",
+      "difficulty": "easy",
+      "prompt": "What is the tablet-like device Link carries on his belt in Breath of the Wild?",
+      "answer": "The Sheikah Slate",
+      "aliases": [],
+      "distractors": [
+        "The Purah Pad",
+        "The Pictobox",
+        "The Gossip Stone"
+      ],
+      "fillIn": true,
+      "explanation": "It works as a map, a camera and a source of powers such as Magnesis and Stasis.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-029",
+      "difficulty": "easy",
+      "prompt": "In Tears of the Kingdom, which power lets Link pick up objects and stick them together?",
+      "answer": "Ultrahand",
+      "aliases": [],
+      "distractors": [
+        "Recall",
+        "Fuse",
+        "Ascend"
+      ],
+      "fillIn": true,
+      "explanation": "Players use it to build anything from simple bridges to flying machines.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-030",
+      "difficulty": "easy",
+      "prompt": "In Tears of the Kingdom, which power lets Link swim straight up through a ceiling?",
+      "answer": "Ascend",
+      "aliases": [],
+      "distractors": [
+        "Recall",
+        "Ultrahand",
+        "Stasis"
+      ],
+      "fillIn": true,
+      "explanation": "Link pops his head out at the top and can choose to climb out or drop back down.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-031",
+      "difficulty": "easy",
+      "prompt": "In Echoes of Wisdom, what does Princess Zelda use to make copies of objects and monsters?",
+      "answer": "The Tri Rod",
+      "aliases": [
+        "Tri's Rod"
+      ],
+      "distractors": [
+        "The Dominion Rod",
+        "The Sand Rod",
+        "The Cane of Somaria"
+      ],
+      "fillIn": true,
+      "explanation": "She can conjure helpful things like beds, tables and friendly monsters.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-032",
+      "difficulty": "easy",
+      "prompt": "Which item, first found in A Link to the Past, fires a chain that pulls Link across gaps?",
+      "answer": "The Hookshot",
+      "aliases": [],
+      "distractors": [
+        "The Slingshot",
+        "The Boomerang",
+        "The Bow"
+      ],
+      "fillIn": true,
+      "explanation": "Its cousin, the Clawshot, appears in Twilight Princess and Skyward Sword.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-033",
+      "difficulty": "easy",
+      "prompt": "In most Zelda games, what does a defeated dungeon boss leave behind that adds a whole extra heart?",
+      "answer": "A Heart Container",
+      "aliases": [
+        "Heart Containers"
+      ],
+      "distractors": [
+        "A Piece of Heart",
+        "A Recovery Heart",
+        "A Fairy"
+      ],
+      "fillIn": false,
+      "explanation": "Smaller Pieces of Heart must be collected in sets before they add a heart.",
+      "tags": [
+        "items",
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-e-034",
+      "difficulty": "easy",
+      "prompt": "Which race of bird-like people lives in a village around a tall rock pillar in Breath of the Wild?",
+      "answer": "The Rito",
+      "aliases": [],
+      "distractors": [
+        "The Zora",
+        "The Gorons",
+        "The Gerudo"
+      ],
+      "fillIn": true,
+      "explanation": "Their warriors are superb archers who shoot while flying.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-e-035",
+      "difficulty": "easy",
+      "prompt": "Which fish-like people live in the waters of Hyrule in Ocarina of Time?",
+      "answer": "The Zora",
+      "aliases": [
+        "Zoras"
+      ],
+      "distractors": [
+        "The Gorons",
+        "The Kokiri",
+        "The Sheikah"
+      ],
+      "fillIn": true,
+      "explanation": "Young Link has to find their missing princess inside the belly of the giant fish Lord Jabu-Jabu.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-e-036",
+      "difficulty": "easy",
+      "prompt": "In A Link Between Worlds, what can Link turn himself into to slip along walls?",
+      "answer": "A painting",
+      "aliases": [
+        "Mural",
+        "Picture"
+      ],
+      "distractors": [
+        "A shadow",
+        "A puddle",
+        "A paper plane"
+      ],
+      "fillIn": false,
+      "explanation": "A sorcerer turns Link into a painting, but a magic bracelet frees him and lets him merge into walls at will.",
+      "tags": [
+        "items",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-037",
+      "difficulty": "easy",
+      "prompt": "Which vehicle does Link drive in Spirit Tracks?",
+      "answer": "A train",
+      "aliases": [
+        "Steam train",
+        "Spirit Train",
+        "Locomotive"
+      ],
+      "distractors": [
+        "A steamboat",
+        "A motorbike",
+        "A hot-air balloon"
+      ],
+      "fillIn": true,
+      "explanation": "Link has only just earned his engineer's licence when the adventure begins.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-e-038",
+      "difficulty": "easy",
+      "prompt": "In Majora's Mask, who steals the cursed mask and causes all the trouble?",
+      "answer": "Skull Kid",
+      "aliases": [
+        "The Skull Kid"
+      ],
+      "distractors": [
+        "Tingle",
+        "Kafei",
+        "Happy Mask Salesman"
+      ],
+      "fillIn": true,
+      "explanation": "He steals Link's ocarina and horse in the opening scene, too.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-039",
+      "difficulty": "easy",
+      "prompt": "Which Nintendo designer, also famous for Mario, co-created The Legend of Zelda?",
+      "answer": "Shigeru Miyamoto",
+      "aliases": [
+        "Miyamoto"
+      ],
+      "distractors": [
+        "Satoru Iwata",
+        "Gunpei Yokoi",
+        "Genyo Takeda"
+      ],
+      "fillIn": false,
+      "explanation": "He has said that exploring caves and countryside as a boy helped inspire the game.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-e-040",
+      "difficulty": "easy",
+      "prompt": "On which Nintendo console was Ocarina of Time first released?",
+      "answer": "Nintendo 64",
+      "aliases": [
+        "N64"
+      ],
+      "distractors": [
+        "GameCube",
+        "Super Nintendo",
+        "Wii"
+      ],
+      "fillIn": true,
+      "explanation": "It came out in 1998 and was the first Zelda game with 3D worlds.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-e-041",
+      "difficulty": "easy",
+      "prompt": "In Skyward Sword, what is the name of the spirit who lives inside Link's sword?",
+      "answer": "Fi",
+      "aliases": [],
+      "distractors": [
+        "Navi",
+        "Midna",
+        "Ciela"
+      ],
+      "fillIn": true,
+      "explanation": "She often tells Link the odds of something happening, right down to the percentage.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-e-042",
+      "difficulty": "easy",
+      "prompt": "Which odd little man in a green suit believes he is a fairy and sells maps in Majora's Mask?",
+      "answer": "Tingle",
+      "aliases": [],
+      "distractors": [
+        "Beedle",
+        "Kilton",
+        "Linebeck"
+      ],
+      "fillIn": true,
+      "explanation": "He floats about on a red balloon and shouts \"Kooloo-Limpah!\"",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the night-time event that brings defeated monsters back to life in Breath of the Wild?",
+      "answer": "The Blood Moon",
+      "aliases": [],
+      "distractors": [
+        "The Twilight",
+        "The Great Flood",
+        "The Eclipse"
+      ],
+      "fillIn": true,
+      "explanation": "The sky turns red at midnight, and Zelda's voice warns Link to be careful.",
+      "tags": [
+        "lore",
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-e-044",
+      "difficulty": "easy",
+      "prompt": "Which village sits at the foot of Death Mountain in Ocarina of Time?",
+      "answer": "Kakariko Village",
+      "aliases": [
+        "Kakariko"
+      ],
+      "distractors": [
+        "Ordon Village",
+        "Hateno Village",
+        "Mabe Village"
+      ],
+      "fillIn": true,
+      "explanation": "It has a windmill, a graveyard and a lady whose cuccos keep escaping their pen.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-e-045",
+      "difficulty": "easy",
+      "prompt": "In Tears of the Kingdom, what is the huge, dark underground world beneath Hyrule called?",
+      "answer": "The Depths",
+      "aliases": [
+        "Depths"
+      ],
+      "distractors": [
+        "Subrosia",
+        "The Dark World",
+        "The Silent Realm"
+      ],
+      "fillIn": true,
+      "explanation": "Link reaches it by jumping into chasms, and he must light it up as he explores.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-e-046",
+      "difficulty": "easy",
+      "prompt": "In Ocarina of Time, which green-haired Kokiri girl is Link's best friend?",
+      "answer": "Saria",
+      "aliases": [],
+      "distractors": [
+        "Malon",
+        "Ruto",
+        "Ilia"
+      ],
+      "fillIn": true,
+      "explanation": "She gives him her own little ocarina when he leaves the forest.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-e-047",
+      "difficulty": "easy",
+      "prompt": "What colour is the tunic Link traditionally wears?",
+      "answer": "Green",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Blue",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "He has worn it with a long pointed cap since the very first game.",
+      "tags": [
+        "items",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-e-048",
+      "difficulty": "easy",
+      "prompt": "Which octopus-like enemies spit rocks at Link in many Zelda games?",
+      "answer": "Octoroks",
+      "aliases": [
+        "Octorok"
+      ],
+      "distractors": [
+        "Moblins",
+        "Tektites",
+        "Keese"
+      ],
+      "fillIn": true,
+      "explanation": "Players can often bounce the rocks straight back with a shield.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-e-049",
+      "difficulty": "easy",
+      "prompt": "Which real animals do the flying enemies called Keese look like?",
+      "answer": "Bats",
+      "aliases": [
+        "Bat"
+      ],
+      "distractors": [
+        "Owls",
+        "Crows",
+        "Moths"
+      ],
+      "fillIn": true,
+      "explanation": "Some of them are covered in fire or ice, which makes them more dangerous.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-e-050",
+      "difficulty": "easy",
+      "prompt": "How many years does Link sleep in Ocarina of Time before waking as an adult?",
+      "answer": "Seven",
+      "aliases": [
+        "Seven years",
+        "7 years"
+      ],
+      "distractors": [
+        "Three",
+        "Five",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "While he slept, Hyrule fell under Ganondorf's rule and its castle was destroyed.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-001",
+      "difficulty": "medium",
+      "prompt": "In Ocarina of Time, which red-haired girl sings to the horses at Lon Lon Ranch?",
+      "answer": "Malon",
+      "aliases": [],
+      "distractors": [
+        "Marin",
+        "Talon",
+        "Cremia"
+      ],
+      "fillIn": true,
+      "explanation": "Her father Talon is a sleepy fellow who delivers milk to Hyrule Castle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-002",
+      "difficulty": "medium",
+      "prompt": "Which three gems are the Spiritual Stones of Ocarina of Time made from?",
+      "answer": "Emerald, ruby and sapphire",
+      "aliases": [],
+      "distractors": [
+        "Emerald, diamond and topaz",
+        "Amber, ruby and pearl",
+        "Amethyst, topaz and sapphire"
+      ],
+      "fillIn": false,
+      "explanation": "Together they are needed to open the Door of Time.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-m-003",
+      "difficulty": "medium",
+      "prompt": "In Majora's Mask, which song sends Link back to the dawn of the First Day?",
+      "answer": "Song of Time",
+      "aliases": [],
+      "distractors": [
+        "Song of Healing",
+        "Song of Soaring",
+        "Song of Storms"
+      ],
+      "fillIn": true,
+      "explanation": "Played backwards it slows the clock down instead.",
+      "tags": [
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-m-004",
+      "difficulty": "medium",
+      "prompt": "Who is the leader of the Gorons in Ocarina of Time?",
+      "answer": "Darunia",
+      "aliases": [],
+      "distractors": [
+        "Daruk",
+        "Darbus",
+        "Biggoron"
+      ],
+      "fillIn": true,
+      "explanation": "He cheers up and dances wildly when Link plays him a tune from the Lost Woods.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Zora princess hands Link the Zora's Sapphire and says it means they are engaged?",
+      "answer": "Ruto",
+      "aliases": [
+        "Princess Ruto"
+      ],
+      "distractors": [
+        "Rutela",
+        "Laruto",
+        "Mipha"
+      ],
+      "fillIn": true,
+      "explanation": "Link finds her inside Lord Jabu-Jabu and has to carry her around.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-006",
+      "difficulty": "medium",
+      "prompt": "In which Ocarina of Time dungeon does Link fight a shadowy copy of himself?",
+      "answer": "The Water Temple",
+      "aliases": [],
+      "distractors": [
+        "The Shadow Temple",
+        "The Spirit Temple",
+        "The Forest Temple"
+      ],
+      "fillIn": true,
+      "explanation": "The double rises beside a lone tree in a room that looks like an endless lake.",
+      "tags": [
+        "dungeons",
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the name of the single giant witch that Koume and Kotake merge into in Ocarina of Time?",
+      "answer": "Twinrova",
+      "aliases": [],
+      "distractors": [
+        "Veran",
+        "Onox",
+        "Syrup"
+      ],
+      "fillIn": true,
+      "explanation": "Link beats her by absorbing her fire and ice magic with the Mirror Shield.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-m-008",
+      "difficulty": "medium",
+      "prompt": "Which town, preparing for a carnival, is the central hub of Majora's Mask?",
+      "answer": "Clock Town",
+      "aliases": [],
+      "distractors": [
+        "Castle Town",
+        "Tarrey Town",
+        "Windfall"
+      ],
+      "fillIn": true,
+      "explanation": "It has a huge tower at its centre and gates leading north, south, east and west.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-m-009",
+      "difficulty": "medium",
+      "prompt": "In which land does Majora's Mask take place?",
+      "answer": "Termina",
+      "aliases": [],
+      "distractors": [
+        "Holodrum",
+        "Labrynna",
+        "Lorule"
+      ],
+      "fillIn": true,
+      "explanation": "Many of its people look just like people Link met in Hyrule.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-m-010",
+      "difficulty": "medium",
+      "prompt": "In Majora's Mask, what do ghostly invaders come to steal from Romani Ranch?",
+      "answer": "Cows",
+      "aliases": [
+        "Cow",
+        "The cows",
+        "Cattle"
+      ],
+      "distractors": [
+        "Horses",
+        "Dogs",
+        "Cuccos"
+      ],
+      "fillIn": true,
+      "explanation": "Link has to defend the barn with his bow until the sun comes up.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-011",
+      "difficulty": "medium",
+      "prompt": "In Majora's Mask, who is Anju's missing fiancé, turned into a child by a curse?",
+      "answer": "Kafei",
+      "aliases": [],
+      "distractors": [
+        "Mikau",
+        "Kamaro",
+        "Sakon"
+      ],
+      "fillIn": true,
+      "explanation": "The couple's quest runs across all three days and is one of the longest in the game.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-012",
+      "difficulty": "medium",
+      "prompt": "Which wizard kidnaps the maidens in A Link to the Past?",
+      "answer": "Agahnim",
+      "aliases": [],
+      "distractors": [
+        "Sahasrahla",
+        "Vaati",
+        "Yuga"
+      ],
+      "fillIn": true,
+      "explanation": "He is really a puppet for a greater evil that is sealed away.",
+      "tags": [
+        "bosses",
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-013",
+      "difficulty": "medium",
+      "prompt": "Which item takes Link back to the Light World from the Dark World in A Link to the Past?",
+      "answer": "The Magic Mirror",
+      "aliases": [
+        "Mirror"
+      ],
+      "distractors": [
+        "The Moon Pearl",
+        "The Book of Mudora",
+        "The Mirror Shield"
+      ],
+      "fillIn": true,
+      "explanation": "It leaves a sparkling portal behind so Link can return to the same spot.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-m-014",
+      "difficulty": "medium",
+      "prompt": "In A Link to the Past, what does Link turn into if he enters the other world without magical protection?",
+      "answer": "A rabbit",
+      "aliases": [
+        "Bunny",
+        "Pink bunny",
+        "Pink rabbit"
+      ],
+      "distractors": [
+        "A wolf",
+        "A frog",
+        "A pig"
+      ],
+      "fillIn": true,
+      "explanation": "He is pink and cannot use a sword until he finds the Moon Pearl.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-015",
+      "difficulty": "medium",
+      "prompt": "Which sleeping creature must Link wake to leave the island in Link's Awakening?",
+      "answer": "The Wind Fish",
+      "aliases": [],
+      "distractors": [
+        "Levias",
+        "Jabun",
+        "Lord Jabu-Jabu"
+      ],
+      "fillIn": true,
+      "explanation": "It lies dreaming inside a giant spotted egg on top of a mountain.",
+      "tags": [
+        "characters",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-016",
+      "difficulty": "medium",
+      "prompt": "Who finds Link on the beach at the start of Link's Awakening?",
+      "answer": "Marin",
+      "aliases": [],
+      "distractors": [
+        "Malon",
+        "Maple",
+        "Medli"
+      ],
+      "fillIn": true,
+      "explanation": "She loves to sing and wishes she could fly over the sea like a seagull.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-017",
+      "difficulty": "medium",
+      "prompt": "What Super Mario enemy is Madam MeowMeow's pet BowWow in Link's Awakening?",
+      "answer": "A Chain Chomp",
+      "aliases": [
+        "Chomp"
+      ],
+      "distractors": [
+        "A Goomba",
+        "A Shy Guy",
+        "A Piranha Plant"
+      ],
+      "fillIn": true,
+      "explanation": "Link takes him for a walk, and he eats the flowers blocking a swamp dungeon.",
+      "tags": [
+        "companions",
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-m-018",
+      "difficulty": "medium",
+      "prompt": "Which dragon is the guardian of Dragon Roost Island in The Wind Waker?",
+      "answer": "Valoo",
+      "aliases": [],
+      "distractors": [
+        "Volvagia",
+        "Jabun",
+        "Argorok"
+      ],
+      "fillIn": true,
+      "explanation": "He is in a terrible temper because a monster is hurting his tail.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-019",
+      "difficulty": "medium",
+      "prompt": "What is the name of Link's home island in The Wind Waker?",
+      "answer": "Outset Island",
+      "aliases": [
+        "Outset"
+      ],
+      "distractors": [
+        "Windfall Island",
+        "Koholint Island",
+        "Dragon Roost Island"
+      ],
+      "fillIn": true,
+      "explanation": "Link lives there with his sister and grandmother.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-m-020",
+      "difficulty": "medium",
+      "prompt": "Which item lets Link float through the air in The Wind Waker?",
+      "answer": "The Deku Leaf",
+      "aliases": [],
+      "distractors": [
+        "The Paraglider",
+        "The Sailcloth",
+        "Roc's Feather"
+      ],
+      "fillIn": true,
+      "explanation": "It also makes a gust of wind when swung, and gliding slowly uses up magic.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-m-021",
+      "difficulty": "medium",
+      "prompt": "What is the name of Link's little sister in The Wind Waker?",
+      "answer": "Aryll",
+      "aliases": [],
+      "distractors": [
+        "Medli",
+        "Tetra",
+        "Maggie"
+      ],
+      "fillIn": true,
+      "explanation": "She lends Link her beloved telescope and is then carried off by a giant bird.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-022",
+      "difficulty": "medium",
+      "prompt": "Which usurper seizes the throne of the Twilight Realm in Twilight Princess?",
+      "answer": "Zant",
+      "aliases": [],
+      "distractors": [
+        "Ghirahim",
+        "Vaati",
+        "Yuga"
+      ],
+      "fillIn": true,
+      "explanation": "He wears a helmet that hides a much less dignified face.",
+      "tags": [
+        "bosses",
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-023",
+      "difficulty": "medium",
+      "prompt": "In which village does Link live at the start of Twilight Princess?",
+      "answer": "Ordon Village",
+      "aliases": [
+        "Ordon"
+      ],
+      "distractors": [
+        "Kakariko Village",
+        "Mabe Village",
+        "Hateno Village"
+      ],
+      "fillIn": true,
+      "explanation": "He works there as a ranch hand, herding goats on horseback.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-m-024",
+      "difficulty": "medium",
+      "prompt": "In Twilight Princess, what is the yeti Yeto cooking in his kitchen when Link arrives?",
+      "answer": "Soup",
+      "aliases": [],
+      "distractors": [
+        "Bread",
+        "Pie",
+        "Porridge"
+      ],
+      "fillIn": false,
+      "explanation": "It gets better as Link adds pumpkin and goat cheese.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-025",
+      "difficulty": "medium",
+      "prompt": "In Skyward Sword, what is the name of the floating town where Link grew up?",
+      "answer": "Skyloft",
+      "aliases": [],
+      "distractors": [
+        "Skytown",
+        "Lookout Landing",
+        "The City in the Sky"
+      ],
+      "fillIn": true,
+      "explanation": "Its people think that nothing but clouds lies below them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-m-026",
+      "difficulty": "medium",
+      "prompt": "Which red-haired bully with a towering quiff picks on Link early in Skyward Sword?",
+      "answer": "Groose",
+      "aliases": [],
+      "distractors": [
+        "Fledge",
+        "Cawlin",
+        "Strich"
+      ],
+      "fillIn": true,
+      "explanation": "He later builds a catapult and becomes one of Link's most useful allies.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-027",
+      "difficulty": "medium",
+      "prompt": "Which vain villain in Skyward Sword introduces himself as a Demon Lord?",
+      "answer": "Ghirahim",
+      "aliases": [
+        "Lord Ghirahim",
+        "Demon Lord Ghirahim"
+      ],
+      "distractors": [
+        "Demise",
+        "Zant",
+        "Yuga"
+      ],
+      "fillIn": true,
+      "explanation": "He prefers to be known by his full title, and he loves to show off.",
+      "tags": [
+        "bosses",
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-028",
+      "difficulty": "medium",
+      "prompt": "Who is the Gerudo Champion in Breath of the Wild?",
+      "answer": "Urbosa",
+      "aliases": [
+        "Lady Urbosa"
+      ],
+      "distractors": [
+        "Riju",
+        "Nabooru",
+        "Buliara"
+      ],
+      "fillIn": true,
+      "explanation": "She snaps her fingers to call down lightning.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-029",
+      "difficulty": "medium",
+      "prompt": "Which boastful Rito archer is one of the four Champions in Breath of the Wild?",
+      "answer": "Revali",
+      "aliases": [],
+      "distractors": [
+        "Teba",
+        "Kass",
+        "Tulin"
+      ],
+      "fillIn": true,
+      "explanation": "His special gift to Link is an updraft that launches him high into the sky.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-030",
+      "difficulty": "medium",
+      "prompt": "Which instrument does the travelling Rito minstrel Kass play in Breath of the Wild?",
+      "answer": "An accordion",
+      "aliases": [
+        "Concertina",
+        "Bandoneon"
+      ],
+      "distractors": [
+        "A harp",
+        "A flute",
+        "A violin"
+      ],
+      "fillIn": true,
+      "explanation": "Many of his ancient songs are clues to hidden shrines.",
+      "tags": [
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-m-031",
+      "difficulty": "medium",
+      "prompt": "Which rare blue-and-white flower is closely linked with Zelda in Breath of the Wild?",
+      "answer": "The Silent Princess",
+      "aliases": [],
+      "distractors": [
+        "The Blue Nightshade",
+        "The Swift Violet",
+        "The Sundelion"
+      ],
+      "fillIn": true,
+      "explanation": "Zelda fears that the endangered flower cannot be grown by people and thrives only in the wild.",
+      "tags": [
+        "items",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-032",
+      "difficulty": "medium",
+      "prompt": "Which fruit are members of the Yiga Clan crazy about in Breath of the Wild?",
+      "answer": "Bananas",
+      "aliases": [
+        "Banana",
+        "Mighty bananas"
+      ],
+      "distractors": [
+        "Apples",
+        "Durians",
+        "Wildberries"
+      ],
+      "fillIn": true,
+      "explanation": "Dropping some on the floor is a handy way to distract the guards in their hideout.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-033",
+      "difficulty": "medium",
+      "prompt": "Whose arm replaces Link's injured right arm in Tears of the Kingdom?",
+      "answer": "Rauru's",
+      "aliases": [
+        "Rauru",
+        "King Rauru"
+      ],
+      "distractors": [
+        "Mineru's",
+        "Rhoam's",
+        "Ganondorf's"
+      ],
+      "fillIn": false,
+      "explanation": "The arm gives Link the powers he needs to build and explore.",
+      "tags": [
+        "characters",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-034",
+      "difficulty": "medium",
+      "prompt": "What does Zelda turn into after swallowing her secret stone in Tears of the Kingdom?",
+      "answer": "A dragon",
+      "aliases": [
+        "The Light Dragon",
+        "Light Dragon"
+      ],
+      "distractors": [
+        "A phoenix",
+        "An owl",
+        "A fairy"
+      ],
+      "fillIn": true,
+      "explanation": "She gives up her old self so that she can restore the Master Sword over thousands of years.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-035",
+      "difficulty": "medium",
+      "prompt": "In Tears of the Kingdom, which power sends an object backwards along the path it has just taken?",
+      "answer": "Recall",
+      "aliases": [],
+      "distractors": [
+        "Ascend",
+        "Autobuild",
+        "Stasis"
+      ],
+      "fillIn": true,
+      "explanation": "It can turn a fallen rock into a lift to the sky islands.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-m-036",
+      "difficulty": "medium",
+      "prompt": "In Tears of the Kingdom, which devoted worker needs help to hold up signs showing his company's president?",
+      "answer": "Addison",
+      "aliases": [],
+      "distractors": [
+        "Bolson",
+        "Penn",
+        "Karson"
+      ],
+      "fillIn": true,
+      "explanation": "Link props up each sign with nearby building materials so it stays up when he lets go.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the name of the talking green cap in The Minish Cap?",
+      "answer": "Ezlo",
+      "aliases": [],
+      "distractors": [
+        "Gentari",
+        "Festari",
+        "Melari"
+      ],
+      "fillIn": true,
+      "explanation": "He was once a famous craftsman, before his own apprentice cursed him.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-m-038",
+      "difficulty": "medium",
+      "prompt": "Which cowardly sea captain ferries Link around in Phantom Hourglass?",
+      "answer": "Linebeck",
+      "aliases": [
+        "Captain Linebeck"
+      ],
+      "distractors": [
+        "Alfonzo",
+        "Byrne",
+        "Niko"
+      ],
+      "fillIn": true,
+      "explanation": "He is much keener on finding treasure than on facing danger.",
+      "tags": [
+        "companions",
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-039",
+      "difficulty": "medium",
+      "prompt": "In Spirit Tracks, which armoured guards can Zelda's spirit possess?",
+      "answer": "Phantoms",
+      "aliases": [
+        "Phantom"
+      ],
+      "distractors": [
+        "Darknuts",
+        "Iron Knuckles",
+        "Armos"
+      ],
+      "fillIn": true,
+      "explanation": "They patrol the Tower of Spirits, and in them she can carry Link across lava.",
+      "tags": [
+        "companions",
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-m-040",
+      "difficulty": "medium",
+      "prompt": "Which ruined kingdom mirrors Hyrule in A Link Between Worlds?",
+      "answer": "Lorule",
+      "aliases": [],
+      "distractors": [
+        "Termina",
+        "Subrosia",
+        "Holodrum"
+      ],
+      "fillIn": true,
+      "explanation": "Its ruler is Princess Hilda, a dark-haired counterpart to Zelda.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-m-041",
+      "difficulty": "medium",
+      "prompt": "Which merchant in a rabbit hood rents out items in A Link Between Worlds?",
+      "answer": "Ravio",
+      "aliases": [],
+      "distractors": [
+        "Rosso",
+        "Yuga",
+        "Beedle"
+      ],
+      "fillIn": true,
+      "explanation": "He sets up shop in Link's own house, and his pet bird takes the rented items back whenever Link falls in battle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-042",
+      "difficulty": "medium",
+      "prompt": "In Zelda II: The Adventure of Link, which oddly named villager simply says \"I am...\" followed by his name?",
+      "answer": "Error",
+      "aliases": [],
+      "distractors": [
+        "Bagu",
+        "Bug",
+        "Kasuto"
+      ],
+      "fillIn": true,
+      "explanation": "It was no mistake: a man in another town later sends Link back to speak to him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-043",
+      "difficulty": "medium",
+      "prompt": "Who composed the main theme of the original Legend of Zelda?",
+      "answer": "Koji Kondo",
+      "aliases": [
+        "Kondo"
+      ],
+      "distractors": [
+        "Nobuo Uematsu",
+        "Yoko Shimomura",
+        "Junichi Masuda"
+      ],
+      "fillIn": false,
+      "explanation": "He also wrote the music for Super Mario Bros.",
+      "tags": [
+        "history",
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-m-044",
+      "difficulty": "medium",
+      "prompt": "Breath of the Wild came out on the same day as which Nintendo console?",
+      "answer": "Nintendo Switch",
+      "aliases": [
+        "Switch"
+      ],
+      "distractors": [
+        "Wii U",
+        "Nintendo 3DS",
+        "Nintendo DS"
+      ],
+      "fillIn": true,
+      "explanation": "The game was released for the older Wii U on the same day.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Ocarina of Time item reveals invisible things and fake walls?",
+      "answer": "The Lens of Truth",
+      "aliases": [],
+      "distractors": [
+        "The Mask of Truth",
+        "The Magic Mirror",
+        "Din's Fire"
+      ],
+      "fillIn": true,
+      "explanation": "It is hidden at the bottom of a well and slowly drains Link's magic.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-m-046",
+      "difficulty": "medium",
+      "prompt": "Why does Link's grandmother give him a green outfit at the start of The Wind Waker?",
+      "answer": "It is his birthday",
+      "aliases": [
+        "His birthday"
+      ],
+      "distractors": [
+        "He has joined the pirates",
+        "He won a sword contest",
+        "He is starting school"
+      ],
+      "fillIn": false,
+      "explanation": "Boys on the island are dressed like the legendary hero when they reach a certain age.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-m-047",
+      "difficulty": "medium",
+      "prompt": "Which tube-shaped enemy is known for swallowing Link and eating his shield?",
+      "answer": "A Like Like",
+      "aliases": [
+        "Like Likes"
+      ],
+      "distractors": [
+        "A Wallmaster",
+        "A ReDead",
+        "A Dodongo"
+      ],
+      "fillIn": true,
+      "explanation": "Defeat it quickly and you can usually get your gear back.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-m-048",
+      "difficulty": "medium",
+      "prompt": "Which travelling salesman is known for shouting \"Thank you!\" and turns up with a shop in many Zelda games?",
+      "answer": "Beedle",
+      "aliases": [],
+      "distractors": [
+        "Tingle",
+        "Ravio",
+        "Rupin"
+      ],
+      "fillIn": true,
+      "explanation": "He sells from a boat in The Wind Waker and from a flying shop in Skyward Sword.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-m-049",
+      "difficulty": "medium",
+      "prompt": "Which fierce half-lion, half-horse enemies roam Breath of the Wild?",
+      "answer": "Lynels",
+      "aliases": [
+        "Lynel"
+      ],
+      "distractors": [
+        "Hinoxes",
+        "Moldugas",
+        "Taluses"
+      ],
+      "fillIn": true,
+      "explanation": "They also appear in the 1986 original, where they guard the high ground.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-m-050",
+      "difficulty": "medium",
+      "prompt": "Which large, maraca-shaking Korok expands Link's inventory in Breath of the Wild?",
+      "answer": "Hestu",
+      "aliases": [],
+      "distractors": [
+        "Chio",
+        "Makar",
+        "Walton"
+      ],
+      "fillIn": true,
+      "explanation": "He asks for Korok Seeds and does a joyful dance each time.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-001",
+      "difficulty": "hard",
+      "prompt": "Which Twilight Princess item can Link ride like a giant spinning top?",
+      "answer": "The Spinner",
+      "aliases": [],
+      "distractors": [
+        "The Dominion Rod",
+        "The Ball and Chain",
+        "The Hawkeye"
+      ],
+      "fillIn": true,
+      "explanation": "It runs along rails in the walls and is the key to beating a skeletal boss.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-002",
+      "difficulty": "hard",
+      "prompt": "Which zombie-like enemies freeze Link with a scream and then cling to him in Ocarina of Time?",
+      "answer": "ReDeads",
+      "aliases": [
+        "ReDead"
+      ],
+      "distractors": [
+        "Stalfos",
+        "Poes",
+        "Iron Knuckles"
+      ],
+      "fillIn": true,
+      "explanation": "They haunt the ruined Market when Link returns as an adult.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-h-003",
+      "difficulty": "hard",
+      "prompt": "In Tri Force Heroes, what is the formation called when the three Links stand on each other's shoulders?",
+      "answer": "A Totem",
+      "aliases": [
+        "Totem formation"
+      ],
+      "distractors": [
+        "A Tower",
+        "A Ladder",
+        "A Pillar"
+      ],
+      "fillIn": false,
+      "explanation": "Only the one at the top can attack, but he can reach high targets.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-h-004",
+      "difficulty": "hard",
+      "prompt": "How many heart containers does Link need to pull the Master Sword free in Breath of the Wild?",
+      "answer": "Thirteen",
+      "aliases": [
+        "13 hearts"
+      ],
+      "distractors": [
+        "Ten",
+        "Fifteen",
+        "Twenty"
+      ],
+      "fillIn": true,
+      "explanation": "Temporary yellow hearts do not count, so there is no shortcut by cooking.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-005",
+      "difficulty": "hard",
+      "prompt": "Which drumming monster with giant hands is the boss of the Shadow Temple in Ocarina of Time?",
+      "answer": "Bongo Bongo",
+      "aliases": [],
+      "distractors": [
+        "Barinade",
+        "Morpha",
+        "Phantom Ganon"
+      ],
+      "fillIn": true,
+      "explanation": "He plays an enormous drum that Link must stand on during the fight.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-006",
+      "difficulty": "hard",
+      "prompt": "Which dying Zora guitarist does Link find at Great Bay Coast in Majora's Mask?",
+      "answer": "Mikau",
+      "aliases": [],
+      "distractors": [
+        "Evan",
+        "Japas",
+        "Tijo"
+      ],
+      "fillIn": true,
+      "explanation": "His spirit becomes a mask that lets Link swim like a Zora.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Kokiri boy acts as the bossy leader of the forest children in Ocarina of Time?",
+      "answer": "Mido",
+      "aliases": [
+        "The Great Mido"
+      ],
+      "distractors": [
+        "Fado",
+        "Ingo",
+        "Talo"
+      ],
+      "fillIn": true,
+      "explanation": "He blocks Link's way until he has a sword and a shield.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-008",
+      "difficulty": "hard",
+      "prompt": "Which Gerudo thief awakens as the Sage of Spirit in Ocarina of Time?",
+      "answer": "Nabooru",
+      "aliases": [],
+      "distractors": [
+        "Impa",
+        "Urbosa",
+        "Aveil"
+      ],
+      "fillIn": true,
+      "explanation": "She was brainwashed by the witches and made to fight in heavy armour.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-009",
+      "difficulty": "hard",
+      "prompt": "Which fiery dragon is the boss of the Fire Temple in Ocarina of Time?",
+      "answer": "Volvagia",
+      "aliases": [],
+      "distractors": [
+        "Valoo",
+        "Argorok",
+        "King Dodongo"
+      ],
+      "fillIn": true,
+      "explanation": "Link smashes its head with the Megaton Hammer as it pops out of lava pits.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-010",
+      "difficulty": "hard",
+      "prompt": "Which mask does Link get in Majora's Mask by handing his ordinary masks to the children on the moon?",
+      "answer": "The Fierce Deity's Mask",
+      "aliases": [
+        "Fierce Deity"
+      ],
+      "distractors": [
+        "The Giant's Mask",
+        "The Mask of Truth",
+        "The Couple's Mask"
+      ],
+      "fillIn": true,
+      "explanation": "It makes Link tall and terrifyingly strong for the last fight.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-011",
+      "difficulty": "hard",
+      "prompt": "Which charging mechanical beast is the boss of Snowhead Temple in Majora's Mask?",
+      "answer": "Goht",
+      "aliases": [],
+      "distractors": [
+        "Gyorg",
+        "Odolwa",
+        "Twinmold"
+      ],
+      "fillIn": true,
+      "explanation": "Link has to thaw it out of a block of ice, then chase it as a rolling Goron.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-012",
+      "difficulty": "hard",
+      "prompt": "In Majora's Mask, what is the name of the purple fairy who is Tatl's brother?",
+      "answer": "Tael",
+      "aliases": [],
+      "distractors": [
+        "Leaf",
+        "Neri",
+        "Navi"
+      ],
+      "fillIn": true,
+      "explanation": "Put together, the two fairies' names sound like \"tattle tale\".",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-h-013",
+      "difficulty": "hard",
+      "prompt": "Which book lets Link read ancient Hylian writing in A Link to the Past?",
+      "answer": "The Book of Mudora",
+      "aliases": [
+        "Mudora"
+      ],
+      "distractors": [
+        "The Black Book of Koridai",
+        "The Book of Magic",
+        "The Ancient Sky Book"
+      ],
+      "fillIn": true,
+      "explanation": "It sits on a high library shelf, and Link has to dash into the shelf to shake it down.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-014",
+      "difficulty": "hard",
+      "prompt": "Which thief in A Link to the Past poses as a rescued maiden and hates bright light?",
+      "answer": "Blind",
+      "aliases": [
+        "Blind the Thief"
+      ],
+      "distractors": [
+        "Mothula",
+        "Kholdstare",
+        "Vitreous"
+      ],
+      "fillIn": true,
+      "explanation": "Bombing a floor above lets sunlight in and forces the disguise off.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-015",
+      "difficulty": "hard",
+      "prompt": "Which wise village elder guides Link by telepathy in A Link to the Past?",
+      "answer": "Sahasrahla",
+      "aliases": [],
+      "distractors": [
+        "Agahnim",
+        "Aginah",
+        "Osfala"
+      ],
+      "fillIn": true,
+      "explanation": "He hides near the Eastern Palace and rewards Link with the Pegasus Boots.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-016",
+      "difficulty": "hard",
+      "prompt": "What does everyone call you in Link's Awakening after you steal from the shop?",
+      "answer": "Thief",
+      "aliases": [],
+      "distractors": [
+        "Liar",
+        "Robber",
+        "Crook"
+      ],
+      "fillIn": true,
+      "explanation": "The shopkeeper also takes a deadly revenge if you dare to come back.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-h-017",
+      "difficulty": "hard",
+      "prompt": "In The Wind Waker, in which stronghold is Link's sister locked up?",
+      "answer": "The Forsaken Fortress",
+      "aliases": [],
+      "distractors": [
+        "The Tower of the Gods",
+        "Ganon's Tower",
+        "The Ghost Ship"
+      ],
+      "fillIn": true,
+      "explanation": "The pirates fire Link into it from a catapult.",
+      "tags": [
+        "places",
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-h-018",
+      "difficulty": "hard",
+      "prompt": "Who teaches Link swordplay on his home island in The Wind Waker?",
+      "answer": "Orca",
+      "aliases": [],
+      "distractors": [
+        "Sturgeon",
+        "Rusl",
+        "Eagus"
+      ],
+      "fillIn": true,
+      "explanation": "He lives downstairs from his bookish brother.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-019",
+      "difficulty": "hard",
+      "prompt": "Which skeletal swordsman teaches Link the Hidden Skills in Twilight Princess?",
+      "answer": "The Hero's Shade",
+      "aliases": [
+        "Hero's Shade",
+        "Hero's Spirit",
+        "The Golden Wolf"
+      ],
+      "distractors": [
+        "The Death Sword",
+        "Stallord",
+        "Garo Master"
+      ],
+      "fillIn": true,
+      "explanation": "He was a hero in a long-ago age and regrets never passing on his techniques.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Twilight Princess dungeon is a frozen mansion that is home to a yeti couple?",
+      "answer": "Snowpeak Ruins",
+      "aliases": [
+        "Snowpeak"
+      ],
+      "distractors": [
+        "The Goron Mines",
+        "The Lakebed Temple",
+        "Arbiter's Grounds"
+      ],
+      "fillIn": true,
+      "explanation": "Link finds the Ball and Chain here while searching for the bedroom key.",
+      "tags": [
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-h-021",
+      "difficulty": "hard",
+      "prompt": "Which giant skeleton is the boss of Arbiter's Grounds in Twilight Princess?",
+      "answer": "Stallord",
+      "aliases": [
+        "Twilit Fossil"
+      ],
+      "distractors": [
+        "Fyrus",
+        "Argorok",
+        "Blizzeta"
+      ],
+      "fillIn": true,
+      "explanation": "Its full title is Twilit Fossil, and it fights on even as a flying skull.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-022",
+      "difficulty": "hard",
+      "prompt": "What are the ancient pieces of dark magic that Link's companion wants to collect in Twilight Princess?",
+      "answer": "Fused Shadows",
+      "aliases": [
+        "Fused Shadow"
+      ],
+      "distractors": [
+        "Mirror Shards",
+        "Shadow Crystals",
+        "Sols"
+      ],
+      "fillIn": true,
+      "explanation": "One of the pieces is already part of her strange headgear.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-023",
+      "difficulty": "hard",
+      "prompt": "Which deadpan toddler opens a shop in Kakariko Village in Twilight Princess?",
+      "answer": "Malo",
+      "aliases": [],
+      "distractors": [
+        "Talo",
+        "Colin",
+        "Fado"
+      ],
+      "fillIn": true,
+      "explanation": "His business later takes over a posh shop in Castle Town and slashes the prices.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-024",
+      "difficulty": "hard",
+      "prompt": "Which demon king is the final boss of Skyward Sword?",
+      "answer": "Demise",
+      "aliases": [],
+      "distractors": [
+        "Ghirahim",
+        "Malladus",
+        "Bellum"
+      ],
+      "fillIn": true,
+      "explanation": "He is also the true form of the monster known as The Imprisoned.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-025",
+      "difficulty": "hard",
+      "prompt": "In Skyward Sword, in which dreamlike realm does Link gather Sacred Tears without his weapons?",
+      "answer": "The Silent Realm",
+      "aliases": [
+        "Silent Realm"
+      ],
+      "distractors": [
+        "The Sacred Realm",
+        "The Twilight Realm",
+        "The Sealed Grounds"
+      ],
+      "fillIn": true,
+      "explanation": "One hit from a Guardian ends the trial, so running and planning are vital.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-h-026",
+      "difficulty": "hard",
+      "prompt": "Which treasure-hunting, mole-like people live around Eldin Volcano in Skyward Sword?",
+      "answer": "The Mogma",
+      "aliases": [
+        "Mogmas"
+      ],
+      "distractors": [
+        "The Kikwi",
+        "The Parella",
+        "The Gorons"
+      ],
+      "fillIn": true,
+      "explanation": "They pop out of the ground and are always looking for Rupees.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Divine Beast in Breath of the Wild is shaped like a camel?",
+      "answer": "Vah Naboris",
+      "aliases": [
+        "Naboris"
+      ],
+      "distractors": [
+        "Vah Medoh",
+        "Vah Ruta",
+        "Vah Rudania"
+      ],
+      "fillIn": true,
+      "explanation": "It wanders the desert surrounded by a sandstorm and lightning.",
+      "tags": [
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-h-028",
+      "difficulty": "hard",
+      "prompt": "Which of the three great dragons in Breath of the Wild crackles with electricity?",
+      "answer": "Farosh",
+      "aliases": [],
+      "distractors": [
+        "Dinraal",
+        "Naydra",
+        "Valoo"
+      ],
+      "fillIn": true,
+      "explanation": "It can often be seen near Lake Hylia and in the Faron region.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-h-029",
+      "difficulty": "hard",
+      "prompt": "Which builder founds Tarrey Town in Breath of the Wild?",
+      "answer": "Hudson",
+      "aliases": [],
+      "distractors": [
+        "Bolson",
+        "Karson",
+        "Addison"
+      ],
+      "fillIn": true,
+      "explanation": "He only wants helpers whose names end in \"-son\", to match his company's rule.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-030",
+      "difficulty": "hard",
+      "prompt": "How many shrines are in Breath of the Wild without any downloadable content?",
+      "answer": "120",
+      "aliases": [],
+      "distractors": [
+        "100",
+        "136",
+        "152"
+      ],
+      "fillIn": false,
+      "explanation": "Finishing them all earns Link a green outfit like the one worn by classic heroes.",
+      "tags": [
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-h-031",
+      "difficulty": "hard",
+      "prompt": "Which Sheikah scientist in Hateno Village looks like a small child in Breath of the Wild?",
+      "answer": "Purah",
+      "aliases": [],
+      "distractors": [
+        "Paya",
+        "Robbie",
+        "Impa"
+      ],
+      "fillIn": true,
+      "explanation": "An anti-ageing experiment worked rather too well.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-h-032",
+      "difficulty": "hard",
+      "prompt": "In Tears of the Kingdom, who is the Sage of Spirit whose mind survives inside a construct?",
+      "answer": "Mineru",
+      "aliases": [],
+      "distractors": [
+        "Sonia",
+        "Purah",
+        "Riju"
+      ],
+      "fillIn": true,
+      "explanation": "She is the elder sister of the first king of Hyrule.",
+      "tags": [
+        "characters",
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-h-033",
+      "difficulty": "hard",
+      "prompt": "Which flying ice monster is the boss of the Wind Temple in Tears of the Kingdom?",
+      "answer": "Colgera",
+      "aliases": [],
+      "distractors": [
+        "Molgera",
+        "Mucktorok",
+        "Marbled Gohma"
+      ],
+      "fillIn": true,
+      "explanation": "Its armour has weak spots of thin ice that Link can dive straight through.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-034",
+      "difficulty": "hard",
+      "prompt": "Which seeds light up the dark underground in Tears of the Kingdom when thrown?",
+      "answer": "Brightbloom Seeds",
+      "aliases": [
+        "Brightbloom",
+        "Brightblooms"
+      ],
+      "distractors": [
+        "Korok Seeds",
+        "Sundelions",
+        "Puffshrooms"
+      ],
+      "fillIn": true,
+      "explanation": "They grow in caves on the surface and can also be shot on arrows.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-035",
+      "difficulty": "hard",
+      "prompt": "In Tears of the Kingdom, which settlement stands just south of Hyrule Castle as a base for explorers?",
+      "answer": "Lookout Landing",
+      "aliases": [],
+      "distractors": [
+        "Tarrey Town",
+        "Lurelin Village",
+        "Gerudo Town"
+      ],
+      "fillIn": true,
+      "explanation": "It has an underground shelter, and one of the Skyview Towers stands beside it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-h-036",
+      "difficulty": "hard",
+      "prompt": "Which hooded people live in a lava-filled underground world in Oracle of Seasons?",
+      "answer": "Subrosians",
+      "aliases": [
+        "Subrosian"
+      ],
+      "distractors": [
+        "Mogma",
+        "Tokay",
+        "Gorons"
+      ],
+      "fillIn": true,
+      "explanation": "They trade in Ore Chunks rather than Rupees.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-h-037",
+      "difficulty": "hard",
+      "prompt": "Which sorceress possesses the singer Nayru in Oracle of Ages?",
+      "answer": "Veran",
+      "aliases": [],
+      "distractors": [
+        "Twinrova",
+        "Onox",
+        "Maple"
+      ],
+      "fillIn": true,
+      "explanation": "She uses Nayru's powers to travel back in time and change history.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-038",
+      "difficulty": "hard",
+      "prompt": "Which boxing kangaroo is one of Link's animal helpers in the Oracle games?",
+      "answer": "Ricky",
+      "aliases": [],
+      "distractors": [
+        "Moosh",
+        "Dimitri",
+        "Rover"
+      ],
+      "fillIn": true,
+      "explanation": "He can hop up cliffs and punch out a small tornado.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-h-039",
+      "difficulty": "hard",
+      "prompt": "What are the broken medallions called that Link matches with other characters in The Minish Cap?",
+      "answer": "Kinstones",
+      "aliases": [
+        "Kinstone",
+        "Kinstone Pieces"
+      ],
+      "distractors": [
+        "Mudora Stones",
+        "Force Gems",
+        "Spirit Stones"
+      ],
+      "fillIn": true,
+      "explanation": "Two halves that fit together bring luck, such as opening a cave or revealing a chest.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-h-040",
+      "difficulty": "hard",
+      "prompt": "Which dungeon does Link have to visit again and again in Phantom Hourglass?",
+      "answer": "The Temple of the Ocean King",
+      "aliases": [
+        "Ocean King's Temple"
+      ],
+      "distractors": [
+        "The Tower of Spirits",
+        "The Temple of Courage",
+        "The Ghost Ship"
+      ],
+      "fillIn": false,
+      "explanation": "Its curse drains his life unless he carries the sand-filled hourglass.",
+      "tags": [
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-h-041",
+      "difficulty": "hard",
+      "prompt": "Which villainous adviser in Spirit Tracks hides two horns under his hats?",
+      "answer": "Chancellor Cole",
+      "aliases": [
+        "Cole"
+      ],
+      "distractors": [
+        "Minister Potho",
+        "Alfonzo",
+        "Byrne"
+      ],
+      "fillIn": true,
+      "explanation": "He needs Zelda's body so that the Demon King can return.",
+      "tags": [
+        "characters",
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-042",
+      "difficulty": "hard",
+      "prompt": "Which sorcerer in A Link Between Worlds turns people into paintings?",
+      "answer": "Yuga",
+      "aliases": [],
+      "distractors": [
+        "Ravio",
+        "Vaati",
+        "Agahnim"
+      ],
+      "fillIn": true,
+      "explanation": "He is obsessed with beauty and with his own artistic skill.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-043",
+      "difficulty": "hard",
+      "prompt": "Who is the final boss of Zelda II: The Adventure of Link?",
+      "answer": "Dark Link",
+      "aliases": [
+        "Shadow Link",
+        "Link's Shadow"
+      ],
+      "distractors": [
+        "Ganon",
+        "Thunderbird",
+        "Horsehead"
+      ],
+      "fillIn": true,
+      "explanation": "He is a dark copy of the hero, and beating him is the final test before Link can wake Princess Zelda.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-044",
+      "difficulty": "hard",
+      "prompt": "In the first Legend of Zelda, into how many pieces has the Triforce of Wisdom been split?",
+      "answer": "Eight",
+      "aliases": [
+        "8 pieces"
+      ],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "One piece lies in each dungeon except the last, where Ganon is waiting.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-h-045",
+      "difficulty": "hard",
+      "prompt": "What happens in the original Legend of Zelda if you name your save file ZELDA?",
+      "answer": "The harder second quest begins",
+      "aliases": [
+        "Second Quest"
+      ],
+      "distractors": [
+        "You start with a full life bar",
+        "You play as the princess",
+        "The music changes"
+      ],
+      "fillIn": false,
+      "explanation": "Dungeons and secrets are moved around, which normally requires finishing the game first.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-h-046",
+      "difficulty": "hard",
+      "prompt": "Which being of nothingness is the true villain of Echoes of Wisdom?",
+      "answer": "Null",
+      "aliases": [],
+      "distractors": [
+        "Bellum",
+        "Vaati",
+        "Demise"
+      ],
+      "fillIn": true,
+      "explanation": "It is behind the rifts that swallow up parts of Hyrule and the people in them.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-h-047",
+      "difficulty": "hard",
+      "prompt": "Princess Zelda's name was borrowed from the wife of which American novelist?",
+      "answer": "F. Scott Fitzgerald",
+      "aliases": [
+        "Fitzgerald",
+        "Scott Fitzgerald"
+      ],
+      "distractors": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "William Faulkner"
+      ],
+      "fillIn": false,
+      "explanation": "Zelda Fitzgerald was a writer and artist, and Miyamoto liked the sound of her name.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-h-048",
+      "difficulty": "hard",
+      "prompt": "Who directed The Wind Waker and Twilight Princess, and later produced Breath of the Wild?",
+      "answer": "Eiji Aonuma",
+      "aliases": [
+        "Aonuma"
+      ],
+      "distractors": [
+        "Hidemaro Fujibayashi",
+        "Takashi Tezuka",
+        "Yoshiaki Koizumi"
+      ],
+      "fillIn": false,
+      "explanation": "He also designed dungeons for Ocarina of Time.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-h-049",
+      "difficulty": "hard",
+      "prompt": "Which little Guardian travels back in time in Hyrule Warriors: Age of Calamity?",
+      "answer": "Terrako",
+      "aliases": [],
+      "distractors": [
+        "Tri",
+        "Robbie",
+        "Beedle"
+      ],
+      "fillIn": true,
+      "explanation": "The egg-shaped machine plays a lullaby and was first brought to life by Zelda as a child.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-h-050",
+      "difficulty": "hard",
+      "prompt": "Which goddess shaped the red earth of the land in Ocarina of Time's creation story?",
+      "answer": "Din",
+      "aliases": [],
+      "distractors": [
+        "Nayru",
+        "Farore",
+        "Hylia"
+      ],
+      "fillIn": true,
+      "explanation": "The Great Deku Tree tells the story, and a fire spell in the game bears her name.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-x-001",
+      "difficulty": "expert",
+      "prompt": "Which three-headed monster is the boss of Turtle Rock in A Link to the Past?",
+      "answer": "Trinexx",
+      "aliases": [],
+      "distractors": [
+        "Kholdstare",
+        "Vitreous",
+        "Arrghus"
+      ],
+      "fillIn": true,
+      "explanation": "One of its heads breathes fire and another breathes ice, so Link needs both magic rods.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-002",
+      "difficulty": "expert",
+      "prompt": "Which medallion opens the way into Misery Mire in A Link to the Past?",
+      "answer": "Ether",
+      "aliases": [
+        "Ether Medallion"
+      ],
+      "distractors": [
+        "Bombos",
+        "Quake",
+        "Shadow"
+      ],
+      "fillIn": true,
+      "explanation": "Its magic normally strikes foes with a freezing flash from the sky.",
+      "tags": [
+        "items",
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-x-003",
+      "difficulty": "expert",
+      "prompt": "In Link's Awakening, who sends Link to collect the Golden Leaves from Kanalet Castle?",
+      "answer": "Richard",
+      "aliases": [
+        "Prince Richard"
+      ],
+      "distractors": [
+        "Papahl",
+        "Ulrira",
+        "Schule Donavitch"
+      ],
+      "fillIn": true,
+      "explanation": "His own servants have turned against him, so he hides in a villa nearby.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-004",
+      "difficulty": "expert",
+      "prompt": "Whose photo does Christine the goat send Mr. Write, claiming it is her own, in Link's Awakening?",
+      "answer": "Princess Peach",
+      "aliases": [
+        "Peach"
+      ],
+      "distractors": [
+        "Princess Daisy",
+        "Pauline",
+        "Princess Zelda"
+      ],
+      "fillIn": true,
+      "explanation": "The letter is part of a long trading quest that begins with a Yoshi doll.",
+      "tags": [
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-x-005",
+      "difficulty": "expert",
+      "prompt": "In Ocarina of Time, what is the name of the blue cucco that Link carries during the Biggoron's Sword quest?",
+      "answer": "Cojiro",
+      "aliases": [],
+      "distractors": [
+        "Grog",
+        "Fado",
+        "Kiki"
+      ],
+      "fillIn": true,
+      "explanation": "Its owner, Grog, is found sitting alone in the Lost Woods.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-x-006",
+      "difficulty": "expert",
+      "prompt": "In Ocarina of Time, which of the four Poe Sisters splits into copies of herself?",
+      "answer": "Meg",
+      "aliases": [],
+      "distractors": [
+        "Amy",
+        "Beth",
+        "Joelle"
+      ],
+      "fillIn": true,
+      "explanation": "She is the purple one and the last to be beaten in the Forest Temple.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-x-007",
+      "difficulty": "expert",
+      "prompt": "Which pale, long-necked creature guards the Lens of Truth in Ocarina of Time?",
+      "answer": "Dead Hand",
+      "aliases": [],
+      "distractors": [
+        "Floormaster",
+        "Gibdo",
+        "Big Poe"
+      ],
+      "fillIn": true,
+      "explanation": "It leans in only after one of its white arms has grabbed Link from the ground.",
+      "tags": [
+        "bosses",
+        "dungeons"
+      ]
+    },
+    {
+      "id": "zel-x-008",
+      "difficulty": "expert",
+      "prompt": "Which electrified parasite is the boss of the dungeon inside Jabu-Jabu in Ocarina of Time?",
+      "answer": "Barinade",
+      "aliases": [],
+      "distractors": [
+        "Morpha",
+        "Arrghus",
+        "Bongo Bongo"
+      ],
+      "fillIn": true,
+      "explanation": "It is surrounded by jellyfish, and the Boomerang is the key to beating it.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-009",
+      "difficulty": "expert",
+      "prompt": "In Ocarina of Time, who is the brother of the ghostly composer Sharp?",
+      "answer": "Flat",
+      "aliases": [],
+      "distractors": [
+        "Clef",
+        "Guru-Guru",
+        "Dampé"
+      ],
+      "fillIn": true,
+      "explanation": "The brothers served the royal family and studied the mystery of the Triforce.",
+      "tags": [
+        "characters",
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-x-010",
+      "difficulty": "expert",
+      "prompt": "What is the name of the talkative owl who advises Link in Ocarina of Time?",
+      "answer": "Kaepora Gaebora",
+      "aliases": [
+        "Kaepora"
+      ],
+      "distractors": [
+        "Gaepora",
+        "Owlan",
+        "Eagus"
+      ],
+      "fillIn": true,
+      "explanation": "Gossip Stones say he is the reincarnation of an ancient Sage.",
+      "tags": [
+        "companions"
+      ]
+    },
+    {
+      "id": "zel-x-011",
+      "difficulty": "expert",
+      "prompt": "Which skeletal king does Link battle in his ruined castle in Majora's Mask?",
+      "answer": "Igos du Ikana",
+      "aliases": [
+        "King Igos du Ikana",
+        "Ikana",
+        "King of Ikana",
+        "Igos"
+      ],
+      "distractors": [
+        "Captain Keeta",
+        "Sakon",
+        "Darmani"
+      ],
+      "fillIn": true,
+      "explanation": "Afterwards he teaches Link the Elegy of Emptiness.",
+      "tags": [
+        "bosses",
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-012",
+      "difficulty": "expert",
+      "prompt": "Which thief steals the Sun's Mask in Majora's Mask?",
+      "answer": "Sakon",
+      "aliases": [],
+      "distractors": [
+        "Gorman",
+        "Kafei",
+        "Mutoh"
+      ],
+      "fillIn": true,
+      "explanation": "He also robs the old lady from the Bomb Shop on the first night.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-013",
+      "difficulty": "expert",
+      "prompt": "Which ghostly dancer in Majora's Mask fears that his dance will die with him?",
+      "answer": "Kamaro",
+      "aliases": [],
+      "distractors": [
+        "Guru-Guru",
+        "Mikau",
+        "Darmani"
+      ],
+      "fillIn": true,
+      "explanation": "He performs on a mushroom-shaped rock at night, and gives Link a mask of his face.",
+      "tags": [
+        "characters",
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-x-014",
+      "difficulty": "expert",
+      "prompt": "What kind of animals make up the choir that Don Gero's Mask brings together in Majora's Mask?",
+      "answer": "Frogs",
+      "aliases": [
+        "Frog"
+      ],
+      "distractors": [
+        "Birds",
+        "Dogs",
+        "Monkeys"
+      ],
+      "fillIn": true,
+      "explanation": "Link has to track down its scattered members and bring them back to the mountains.",
+      "tags": [
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-x-015",
+      "difficulty": "expert",
+      "prompt": "How many masks fill the Masks page of the pause menu in Majora's Mask once Link has them all?",
+      "answer": "24",
+      "aliases": [],
+      "distractors": [
+        "18",
+        "20",
+        "28"
+      ],
+      "fillIn": false,
+      "explanation": "Twenty are ordinary masks, three hold spirits, and the last is earned on the moon.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Zora sage of the past teaches Medli's song to Link in The Wind Waker?",
+      "answer": "Laruto",
+      "aliases": [],
+      "distractors": [
+        "Ruto",
+        "Rutela",
+        "Fado"
+      ],
+      "fillIn": true,
+      "explanation": "She once prayed in the Earth Temple to keep the Master Sword powerful.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-017",
+      "difficulty": "expert",
+      "prompt": "Which giant plant is the boss of the Forbidden Woods in The Wind Waker?",
+      "answer": "Kalle Demos",
+      "aliases": [],
+      "distractors": [
+        "Gohdan",
+        "Molgera",
+        "Jalhalla"
+      ],
+      "fillIn": true,
+      "explanation": "It swallows little Makar, and Link cuts its tentacles with the Boomerang.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-018",
+      "difficulty": "expert",
+      "prompt": "What is the name of the King of Hyrule in The Wind Waker?",
+      "answer": "Daphnes Nohansen Hyrule",
+      "aliases": [
+        "Daphnes",
+        "King Daphnes"
+      ],
+      "distractors": [
+        "Rhoam Bosphoramus Hyrule",
+        "Daltus Hyrule",
+        "Gustaf Hyrule"
+      ],
+      "fillIn": false,
+      "explanation": "He wishes for his drowned kingdom to be washed away so the children can have a future.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-019",
+      "difficulty": "expert",
+      "prompt": "Which sculptor carves figurines for the Nintendo Gallery in The Wind Waker?",
+      "answer": "Carlov",
+      "aliases": [
+        "Master Carlov"
+      ],
+      "distractors": [
+        "Lenzo",
+        "Salvatore",
+        "Orca"
+      ],
+      "fillIn": true,
+      "explanation": "He works from colour photographs that Link takes with the Deluxe Picto Box.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-020",
+      "difficulty": "expert",
+      "prompt": "Who runs the Fishing Hole in Twilight Princess?",
+      "answer": "Hena",
+      "aliases": [],
+      "distractors": [
+        "Iza",
+        "Luda",
+        "Telma"
+      ],
+      "fillIn": true,
+      "explanation": "Her sister runs a boat ride on the river nearby.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-021",
+      "difficulty": "expert",
+      "prompt": "Which self-styled princess of the insect kingdom buys golden bugs in Twilight Princess?",
+      "answer": "Agitha",
+      "aliases": [
+        "Princess Agitha"
+      ],
+      "distractors": [
+        "Ashei",
+        "Louise",
+        "Beth"
+      ],
+      "fillIn": true,
+      "explanation": "She gives a bigger wallet for the first bug, and Rupees for each one after that.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-022",
+      "difficulty": "expert",
+      "prompt": "Which strange bird-like beings live in the City in the Sky in Twilight Princess?",
+      "answer": "The Oocca",
+      "aliases": [],
+      "distractors": [
+        "The Rito",
+        "The Twili",
+        "The Wind Tribe"
+      ],
+      "fillIn": true,
+      "explanation": "They have human-looking heads on plump, chicken-like bodies.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-x-023",
+      "difficulty": "expert",
+      "prompt": "Which huge eel-like monster is the boss of the Lakebed Temple in Twilight Princess?",
+      "answer": "Morpheel",
+      "aliases": [],
+      "distractors": [
+        "Morpha",
+        "Armogohma",
+        "Fyrus"
+      ],
+      "fillIn": true,
+      "explanation": "Link drags its roaming eye close with the Clawshot, and later latches onto it and slashes away while standing on the beast's back.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-024",
+      "difficulty": "expert",
+      "prompt": "Which many-armed golden automaton is the boss of the Ancient Cistern in Skyward Sword?",
+      "answer": "Koloktos",
+      "aliases": [],
+      "distractors": [
+        "Moldarach",
+        "Tentalus",
+        "Scaldera"
+      ],
+      "fillIn": true,
+      "explanation": "Link pulls off its arms with the Whip, then swings its own huge sword at it.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-025",
+      "difficulty": "expert",
+      "prompt": "Which demon beneath Skyloft wants Gratitude Crystals so that he can become human?",
+      "answer": "Batreaux",
+      "aliases": [],
+      "distractors": [
+        "Ghirahim",
+        "Strich",
+        "Gondo"
+      ],
+      "fillIn": true,
+      "explanation": "He is gentle and lonely, and he hates that his looks scare people.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-026",
+      "difficulty": "expert",
+      "prompt": "In Skyward Sword, what do you strike in Lanayru Desert to turn the area around it back to the distant past?",
+      "answer": "Timeshift Stones",
+      "aliases": [
+        "Timeshift Stone"
+      ],
+      "distractors": [
+        "Gossip Stones",
+        "Gates of Time",
+        "Goddess Cubes"
+      ],
+      "fillIn": false,
+      "explanation": "Sand turns to grass, and broken robots spring to life within its range.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the name of Kilton's monster-themed shop in Breath of the Wild?",
+      "answer": "Fang and Bone",
+      "aliases": [],
+      "distractors": [
+        "Fang and Claw",
+        "Horn and Tooth",
+        "Skull and Scale"
+      ],
+      "fillIn": true,
+      "explanation": "It opens only at night, and it sells goods for a special currency called mon.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-x-028",
+      "difficulty": "expert",
+      "prompt": "Who holds the snowfield shield-surfing challenge in the Hebra Mountains in Breath of the Wild?",
+      "answer": "Selmie",
+      "aliases": [],
+      "distractors": [
+        "Pondo",
+        "Botrick",
+        "Loone"
+      ],
+      "fillIn": true,
+      "explanation": "She runs the course from her cabin, Selmie's Spot, high in the snow.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-029",
+      "difficulty": "expert",
+      "prompt": "On which mountain does the glowing Lord of the Mountain appear in Breath of the Wild?",
+      "answer": "Satori Mountain",
+      "aliases": [
+        "Satori"
+      ],
+      "distractors": [
+        "Mount Lanayru",
+        "Mount Floria",
+        "Mount Hylia"
+      ],
+      "fillIn": true,
+      "explanation": "The mountain gives off an eerie glow on the nights when the creature can be found there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-x-030",
+      "difficulty": "expert",
+      "prompt": "How many Korok Seeds are hidden in Breath of the Wild?",
+      "answer": "900",
+      "aliases": [],
+      "distractors": [
+        "441",
+        "650",
+        "1,000"
+      ],
+      "fillIn": false,
+      "explanation": "Link needs only about half of them to expand his inventory fully.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "zel-x-031",
+      "difficulty": "expert",
+      "prompt": "Which travelling collector trades rewards for Bubbul Gems in Tears of the Kingdom?",
+      "answer": "Koltin",
+      "aliases": [],
+      "distractors": [
+        "Kilton",
+        "Hestu",
+        "Beedle"
+      ],
+      "fillIn": true,
+      "explanation": "He believes that eating the gems will turn him into a mystical creature.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-032",
+      "difficulty": "expert",
+      "prompt": "Which mushroom-loving fashion designer runs for mayor of Hateno Village in Tears of the Kingdom?",
+      "answer": "Cece",
+      "aliases": [],
+      "distractors": [
+        "Sophie",
+        "Claree",
+        "Paya"
+      ],
+      "fillIn": true,
+      "explanation": "She is challenging Reede, who prefers the village's traditional farming life.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-033",
+      "difficulty": "expert",
+      "prompt": "Which small, sludge-spitting creature is the boss of the Water Temple in Tears of the Kingdom?",
+      "answer": "Mucktorok",
+      "aliases": [],
+      "distractors": [
+        "Morpha",
+        "Colgera",
+        "Morpheel"
+      ],
+      "fillIn": true,
+      "explanation": "It hides inside a shark made of muck, and splashes of water wash it out.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-034",
+      "difficulty": "expert",
+      "prompt": "Which flying creature guards the Great Palace just before the last fight of Zelda II?",
+      "answer": "Thunderbird",
+      "aliases": [],
+      "distractors": [
+        "Horsehead",
+        "Barba",
+        "Carock"
+      ],
+      "fillIn": true,
+      "explanation": "Link must cast the Thunder spell before his sword can hurt it.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-035",
+      "difficulty": "expert",
+      "prompt": "Which item makes the one-eyed boss Digdogger shrink in the first Legend of Zelda?",
+      "answer": "The Recorder",
+      "aliases": [
+        "Flute",
+        "Whistle"
+      ],
+      "distractors": [
+        "The Magical Rod",
+        "The Candle",
+        "The Bomb"
+      ],
+      "fillIn": true,
+      "explanation": "An old man in one of the dungeons drops the clue: \"Digdogger hates certain kind of sound.\"",
+      "tags": [
+        "items",
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-036",
+      "difficulty": "expert",
+      "prompt": "Which hungry monster mutters \"Grumble, grumble...\" until Link feeds it in the first Legend of Zelda?",
+      "answer": "Goriya",
+      "aliases": [],
+      "distractors": [
+        "Moblin",
+        "Pols Voice",
+        "Lynel"
+      ],
+      "fillIn": true,
+      "explanation": "It blocks a dungeon corridor and moves aside for a piece of meat bought from a shop.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "zel-x-037",
+      "difficulty": "expert",
+      "prompt": "Which armoured General of Darkness kidnaps Din in Oracle of Seasons?",
+      "answer": "Onox",
+      "aliases": [
+        "General Onox"
+      ],
+      "distractors": [
+        "Veran",
+        "Ghirahim",
+        "Vaati"
+      ],
+      "fillIn": true,
+      "explanation": "With the Oracle locked away, the seasons of Holodrum fall into chaos.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-038",
+      "difficulty": "expert",
+      "prompt": "Which lizard-like people steal Link's belongings on Crescent Island in Oracle of Ages?",
+      "answer": "The Tokay",
+      "aliases": [
+        "Tokays"
+      ],
+      "distractors": [
+        "The Subrosians",
+        "The Dinolfos",
+        "The Mogma"
+      ],
+      "fillIn": true,
+      "explanation": "They walk off with his gear while he lies unconscious on the beach.",
+      "tags": [
+        "races"
+      ]
+    },
+    {
+      "id": "zel-x-039",
+      "difficulty": "expert",
+      "prompt": "On which mountain does Link find the Minish smith Melari in The Minish Cap?",
+      "answer": "Mount Crenel",
+      "aliases": [
+        "Crenel"
+      ],
+      "distractors": [
+        "Death Mountain",
+        "Mount Lanayru",
+        "Snowpeak"
+      ],
+      "fillIn": true,
+      "explanation": "Melari works on the broken Picori Blade in a mine there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "zel-x-040",
+      "difficulty": "expert",
+      "prompt": "Which squid-like evil is the final boss of Phantom Hourglass?",
+      "answer": "Bellum",
+      "aliases": [],
+      "distractors": [
+        "Malladus",
+        "Cubus",
+        "Null"
+      ],
+      "fillIn": true,
+      "explanation": "It feeds on life force and has drained the Ocean King of his power.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "zel-x-041",
+      "difficulty": "expert",
+      "prompt": "Which Lokomo apprentice betrays Anjean and serves Chancellor Cole in Spirit Tracks?",
+      "answer": "Byrne",
+      "aliases": [
+        "Staven"
+      ],
+      "distractors": [
+        "Gage",
+        "Alfonzo",
+        "Linebeck III"
+      ],
+      "fillIn": true,
+      "explanation": "He fights with a clawed metal gauntlet and later changes sides.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-042",
+      "difficulty": "expert",
+      "prompt": "In A Link Between Worlds, what are the 100 lost babies that Link can return to their mother?",
+      "answer": "Maiamais",
+      "aliases": [
+        "Maiamai"
+      ],
+      "distractors": [
+        "Minish",
+        "Cuccos",
+        "Koroks"
+      ],
+      "fillIn": true,
+      "explanation": "Their grateful mother upgrades Link's items for every ten that he returns.",
+      "tags": [
+        "companions",
+        "lore"
+      ]
+    },
+    {
+      "id": "zel-x-043",
+      "difficulty": "expert",
+      "prompt": "Which witch curses the princess of Hytopia in Tri Force Heroes?",
+      "answer": "Lady Maud",
+      "aliases": [
+        "Maud"
+      ],
+      "distractors": [
+        "Madame Couture",
+        "Syrup",
+        "Maple"
+      ],
+      "fillIn": true,
+      "explanation": "Fashion-mad Princess Styla is left stuck in an ugly outfit that she cannot take off.",
+      "tags": [
+        "bosses",
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-044",
+      "difficulty": "expert",
+      "prompt": "Who builds clockwork Automatons for Zelda in Echoes of Wisdom?",
+      "answer": "Dampé",
+      "aliases": [],
+      "distractors": [
+        "Lueberry",
+        "Conde",
+        "Lefte"
+      ],
+      "fillIn": true,
+      "explanation": "In earlier games a character of the same name works as a gravekeeper.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "zel-x-045",
+      "difficulty": "expert",
+      "prompt": "Which outside company developed Oracle of Seasons and Oracle of Ages with Nintendo?",
+      "answer": "Capcom",
+      "aliases": [
+        "Flagship"
+      ],
+      "distractors": [
+        "Konami",
+        "Namco",
+        "Hudson Soft"
+      ],
+      "fillIn": true,
+      "explanation": "Its Flagship studio worked on the pair, and the company later made The Minish Cap.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-x-046",
+      "difficulty": "expert",
+      "prompt": "Who directed the original Legend of Zelda alongside Shigeru Miyamoto?",
+      "answer": "Takashi Tezuka",
+      "aliases": [
+        "Tezuka"
+      ],
+      "distractors": [
+        "Eiji Aonuma",
+        "Toshihiko Nakago",
+        "Koji Kondo"
+      ],
+      "fillIn": false,
+      "explanation": "He also wrote the game's story outline and went on to direct A Link to the Past.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-x-047",
+      "difficulty": "expert",
+      "prompt": "Which studio developed the Nintendo 3DS remake of Ocarina of Time with Nintendo?",
+      "answer": "Grezzo",
+      "aliases": [],
+      "distractors": [
+        "Tantalus Media",
+        "Vanpool",
+        "Monolith Soft"
+      ],
+      "fillIn": true,
+      "explanation": "The same studio worked on the 2019 version of Link's Awakening for Nintendo Switch.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-x-048",
+      "difficulty": "expert",
+      "prompt": "Cadence of Hyrule is a crossover between Zelda and which rhythm game?",
+      "answer": "Crypt of the NecroDancer",
+      "aliases": [
+        "NecroDancer"
+      ],
+      "distractors": [
+        "Rhythm Heaven",
+        "Patapon",
+        "Theatrhythm Final Fantasy"
+      ],
+      "fillIn": false,
+      "explanation": "Moving in time to the beat is the key to winning battles.",
+      "tags": [
+        "history",
+        "songs-and-music"
+      ]
+    },
+    {
+      "id": "zel-x-049",
+      "difficulty": "expert",
+      "prompt": "Under which Japanese working title was Majora's Mask first announced?",
+      "answer": "Zelda Gaiden",
+      "aliases": [],
+      "distractors": [
+        "Ura Zelda",
+        "Zelda Zero",
+        "Zelda Tensei"
+      ],
+      "fillIn": false,
+      "explanation": "The word means something like \"side story\" in Japanese.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "zel-x-050",
+      "difficulty": "expert",
+      "prompt": "On which Famicom add-on was The Legend of Zelda first released in Japan?",
+      "answer": "Famicom Disk System",
+      "aliases": [
+        "Disk System",
+        "Family Computer Disk System",
+        "FDS"
+      ],
+      "distractors": [
+        "Satellaview",
+        "64DD",
+        "Famicom Data Recorder"
+      ],
+      "fillIn": true,
+      "explanation": "The add-on let players save their progress without a battery inside a cartridge.",
+      "tags": [
+        "history"
+      ]
+    }
+  ]
+}

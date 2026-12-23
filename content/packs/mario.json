@@ -1,0 +1,3754 @@
+{
+  "id": "mario",
+  "name": "Super Mario",
+  "description": "Power-ups, princesses, castles and karts from Donkey Kong to Super Mario Bros. Wonder.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mar-e-001",
+      "difficulty": "easy",
+      "prompt": "What is the name of Mario's twin brother?",
+      "answer": "Luigi",
+      "aliases": [],
+      "distractors": [
+        "Wario",
+        "Waluigi",
+        "Toad"
+      ],
+      "fillIn": true,
+      "explanation": "Luigi is taller and slimmer than Mario, and usually jumps higher too.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-002",
+      "difficulty": "easy",
+      "prompt": "Who is the fire-breathing, spiky-shelled archenemy of Mario?",
+      "answer": "Bowser",
+      "aliases": [
+        "King Koopa",
+        "King Bowser",
+        "Bowser Koopa"
+      ],
+      "distractors": [
+        "King Boo",
+        "King K. Rool",
+        "Bowser Jr."
+      ],
+      "fillIn": true,
+      "explanation": "He leads an army of Koopas and Goombas and rarely gives up on a kidnapping plan.",
+      "tags": [
+        "characters",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-e-003",
+      "difficulty": "easy",
+      "prompt": "What happens to small Mario when he grabs a Super Mushroom?",
+      "answer": "He grows bigger",
+      "aliases": [],
+      "distractors": [
+        "He turns invisible",
+        "He throws fireballs",
+        "He gains an extra life"
+      ],
+      "fillIn": false,
+      "explanation": "Big Mario can break bricks and survive one extra hit.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-e-004",
+      "difficulty": "easy",
+      "prompt": "Which power-up lets Mario throw fireballs?",
+      "answer": "Fire Flower",
+      "aliases": [],
+      "distractors": [
+        "Ice Flower",
+        "Super Leaf",
+        "Super Star"
+      ],
+      "fillIn": true,
+      "explanation": "In Super Mario Bros. it only sprouts from a block if Mario is already big.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-e-005",
+      "difficulty": "easy",
+      "prompt": "What kind of creature is Yoshi?",
+      "answer": "A dinosaur",
+      "aliases": [
+        "Dino"
+      ],
+      "distractors": [
+        "A crocodile",
+        "A frog",
+        "A chameleon"
+      ],
+      "fillIn": true,
+      "explanation": "Mario first met him on a vacation to a land full of prehistoric creatures.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-006",
+      "difficulty": "easy",
+      "prompt": "Which small, brown, frowning enemy is the first one Mario meets in Super Mario Bros.?",
+      "answer": "Goomba",
+      "aliases": [
+        "Little Goomba"
+      ],
+      "distractors": [
+        "Koopa Troopa",
+        "Spiny",
+        "Buzzy Beetle"
+      ],
+      "fillIn": true,
+      "explanation": "One stomp flattens it, but it catches out plenty of first-time players.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-007",
+      "difficulty": "easy",
+      "prompt": "Which trade is Mario best known for?",
+      "answer": "Plumbing",
+      "aliases": [
+        "Plumber",
+        "He is a plumber"
+      ],
+      "distractors": [
+        "Baking",
+        "Plastering",
+        "Gardening"
+      ],
+      "fillIn": false,
+      "explanation": "Mario and his brother have been in the pipe business since their 1980s arcade days.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-008",
+      "difficulty": "easy",
+      "prompt": "What is the name of the realm ruled by Princess Peach?",
+      "answer": "Mushroom Kingdom",
+      "aliases": [],
+      "distractors": [
+        "Flower Kingdom",
+        "Beanbean Kingdom",
+        "Sarasaland"
+      ],
+      "fillIn": true,
+      "explanation": "It takes its name from its many fungus-shaped inhabitants and landmarks.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-e-009",
+      "difficulty": "easy",
+      "prompt": "What color is Luigi's cap?",
+      "answer": "Green",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Yellow",
+        "Purple"
+      ],
+      "fillIn": true,
+      "explanation": "His early look simply swapped the colors of his brother's sprite.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-010",
+      "difficulty": "easy",
+      "prompt": "How many coins earn Mario an extra life in Super Mario Bros.?",
+      "answer": "100",
+      "aliases": [],
+      "distractors": [
+        "50",
+        "150",
+        "200"
+      ],
+      "fillIn": true,
+      "explanation": "The coin counter then goes back to zero and starts again.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-011",
+      "difficulty": "easy",
+      "prompt": "Which flashing item makes Mario temporarily invincible in Super Mario Bros.?",
+      "answer": "Super Star",
+      "aliases": [
+        "Starman",
+        "Star",
+        "Invincibility Star"
+      ],
+      "distractors": [
+        "Fire Flower",
+        "1-Up Mushroom",
+        "Super Mushroom"
+      ],
+      "fillIn": true,
+      "explanation": "While its music plays, Mario can run straight through enemies.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-e-012",
+      "difficulty": "easy",
+      "prompt": "Which ghostly enemy shyly covers its face when Mario looks at it?",
+      "answer": "Boo",
+      "aliases": [
+        "Boo Diddly",
+        "Boos"
+      ],
+      "distractors": [
+        "Dry Bones",
+        "Peepa",
+        "Magikoopa"
+      ],
+      "fillIn": true,
+      "explanation": "Turn your back and it starts creeping toward you again.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-013",
+      "difficulty": "easy",
+      "prompt": "What does Mario grab at the end of a normal level in Super Mario Bros.?",
+      "answer": "A flagpole",
+      "aliases": [
+        "Flag",
+        "Goal pole",
+        "Flag pole"
+      ],
+      "distractors": [
+        "A bell rope",
+        "A ladder",
+        "A lever"
+      ],
+      "fillIn": false,
+      "explanation": "The higher he grabs it, the more points he scores.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-014",
+      "difficulty": "easy",
+      "prompt": "Which Mario Kart item chases down the racer in first place?",
+      "answer": "Blue Shell",
+      "aliases": [
+        "Spiny Shell",
+        "Blue Spiny Shell"
+      ],
+      "distractors": [
+        "Red Shell",
+        "Green Shell",
+        "Bob-omb"
+      ],
+      "fillIn": true,
+      "explanation": "Its official name is the Spiny Shell, but nearly everybody goes by its color.",
+      "tags": [
+        "mario-kart",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-015",
+      "difficulty": "easy",
+      "prompt": "Which fruit's peel makes karts spin out in Mario Kart?",
+      "answer": "Banana",
+      "aliases": [
+        "Banana peel",
+        "Bananas"
+      ],
+      "distractors": [
+        "Orange",
+        "Mango",
+        "Melon"
+      ],
+      "fillIn": true,
+      "explanation": "Racers can drop one behind them or fling it ahead.",
+      "tags": [
+        "mario-kart",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-016",
+      "difficulty": "easy",
+      "prompt": "What are the little mushroom-headed helpers of Princess Peach called?",
+      "answer": "Toads",
+      "aliases": [
+        "Toad",
+        "Mushroom Retainers"
+      ],
+      "distractors": [
+        "Shy Guys",
+        "Lumas",
+        "Piantas"
+      ],
+      "fillIn": true,
+      "explanation": "They come in many colors and serve loyally at the castle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-017",
+      "difficulty": "easy",
+      "prompt": "What do Mario and Luigi wear over their shirts?",
+      "answer": "Overalls",
+      "aliases": [
+        "Dungarees",
+        "Bib overalls"
+      ],
+      "distractors": [
+        "Aprons",
+        "Waistcoats",
+        "Raincoats"
+      ],
+      "fillIn": true,
+      "explanation": "They helped his arms stand out in the tiny pixel art of the original arcade game.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-018",
+      "difficulty": "easy",
+      "prompt": "What is the name of Mario's hat-shaped companion in Super Mario Odyssey?",
+      "answer": "Cappy",
+      "aliases": [],
+      "distractors": [
+        "Tiara",
+        "Topper",
+        "Starlow"
+      ],
+      "fillIn": true,
+      "explanation": "Throwing him onto a creature lets Mario take control of it.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-019",
+      "difficulty": "easy",
+      "prompt": "Which greedy, yellow-capped rival looks like a mean, bulky version of Mario?",
+      "answer": "Wario",
+      "aliases": [],
+      "distractors": [
+        "Waluigi",
+        "Foreman Spike",
+        "Mouser"
+      ],
+      "fillIn": true,
+      "explanation": "He loves treasure and garlic in roughly equal measure.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-020",
+      "difficulty": "easy",
+      "prompt": "Who is the tall, thin trickster in a purple cap who partners Wario in sports games?",
+      "answer": "Waluigi",
+      "aliases": [],
+      "distractors": [
+        "Luigi",
+        "Toadsworth",
+        "Kamek"
+      ],
+      "fillIn": true,
+      "explanation": "The upside-down L on his cap marks him as Luigi's opposite number.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-021",
+      "difficulty": "easy",
+      "prompt": "What household appliance does Luigi use to catch ghosts in Luigi's Mansion?",
+      "answer": "Vacuum cleaner",
+      "aliases": [
+        "Vacuum",
+        "Hoover",
+        "Poltergust",
+        "Poltergust 3000"
+      ],
+      "distractors": [
+        "Hair dryer",
+        "Leaf blower",
+        "Electric fan"
+      ],
+      "fillIn": true,
+      "explanation": "The gadget is called the Poltergust 3000.",
+      "tags": [
+        "items",
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-e-022",
+      "difficulty": "easy",
+      "prompt": "Which big ape rolls barrels at Mario in a classic 1981 arcade game?",
+      "answer": "Donkey Kong",
+      "aliases": [
+        "DK"
+      ],
+      "distractors": [
+        "Diddy Kong",
+        "Funky Kong",
+        "Donkey Kong Jr."
+      ],
+      "fillIn": true,
+      "explanation": "Mario had to climb ladders and girders to reach him.",
+      "tags": [
+        "characters",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-e-023",
+      "difficulty": "easy",
+      "prompt": "Which son of Bowser wears a bib with a fanged mouth drawn on it?",
+      "answer": "Bowser Jr.",
+      "aliases": [
+        "Bowser Junior"
+      ],
+      "distractors": [
+        "Baby Bowser",
+        "Morton Koopa Jr.",
+        "Larry Koopa"
+      ],
+      "fillIn": true,
+      "explanation": "He pulls the bib up over his face like a mask.",
+      "tags": [
+        "characters",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-e-024",
+      "difficulty": "easy",
+      "prompt": "What does a 1-Up Mushroom give Mario?",
+      "answer": "An extra life",
+      "aliases": [
+        "Extra life",
+        "One extra life",
+        "1 life",
+        "A life"
+      ],
+      "distractors": [
+        "Extra time",
+        "Extra height",
+        "Extra speed"
+      ],
+      "fillIn": false,
+      "explanation": "One is hidden in an invisible block in the very first stage of Super Mario Bros.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-025",
+      "difficulty": "easy",
+      "prompt": "Which part of his body does Yoshi use to grab and swallow enemies?",
+      "answer": "His tongue",
+      "aliases": [
+        "Tongue"
+      ],
+      "distractors": [
+        "His tail",
+        "His feet",
+        "His nose"
+      ],
+      "fillIn": true,
+      "explanation": "It shoots out like a chameleon's, and whatever it catches may become an egg.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-026",
+      "difficulty": "easy",
+      "prompt": "Which company makes the Super Mario games?",
+      "answer": "Nintendo",
+      "aliases": [],
+      "distractors": [
+        "Sega",
+        "Sony",
+        "Capcom"
+      ],
+      "fillIn": true,
+      "explanation": "The Kyoto firm started out in 1889 making playing cards.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-e-027",
+      "difficulty": "easy",
+      "prompt": "Which round, metal, barking enemy lunges at Mario like a guard dog on a leash?",
+      "answer": "Chain Chomp",
+      "aliases": [
+        "Chomp"
+      ],
+      "distractors": [
+        "Bob-omb",
+        "Thwomp",
+        "Bullet Bill"
+      ],
+      "fillIn": true,
+      "explanation": "A famous one guards a star near the start of Super Mario 64.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-028",
+      "difficulty": "easy",
+      "prompt": "Which enemy is a walking black explosive with a wind-up key in its back?",
+      "answer": "Bob-omb",
+      "aliases": [],
+      "distractors": [
+        "Bullet Bill",
+        "Chain Chomp",
+        "Goomba"
+      ],
+      "fillIn": true,
+      "explanation": "Stomp on it and the fuse starts burning.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-029",
+      "difficulty": "easy",
+      "prompt": "Which toothy enemy pops up out of green pipes in Super Mario Bros.?",
+      "answer": "Piranha Plant",
+      "aliases": [],
+      "distractors": [
+        "Blooper",
+        "Buzzy Beetle",
+        "Hammer Bro"
+      ],
+      "fillIn": true,
+      "explanation": "It will not come out while Mario stands right beside its pipe.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-030",
+      "difficulty": "easy",
+      "prompt": "Which enemy rides a smiling cloud and tosses spiky creatures at Mario?",
+      "answer": "Lakitu",
+      "aliases": [],
+      "distractors": [
+        "Magikoopa",
+        "Boo",
+        "Hammer Bro"
+      ],
+      "fillIn": true,
+      "explanation": "He also works as the referee in the Mario Kart games.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-031",
+      "difficulty": "easy",
+      "prompt": "What is the name of the skeletal Koopa that crumbles and then pulls itself back together?",
+      "answer": "Dry Bones",
+      "aliases": [],
+      "distractors": [
+        "Spiny",
+        "Koopa Troopa",
+        "Buzzy Beetle"
+      ],
+      "fillIn": true,
+      "explanation": "Stomping only knocks it apart for a few seconds.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-032",
+      "difficulty": "easy",
+      "prompt": "Which grumpy stone block slams down from the ceiling when Mario walks underneath?",
+      "answer": "Thwomp",
+      "aliases": [],
+      "distractors": [
+        "Whomp",
+        "Bob-omb",
+        "Chain Chomp"
+      ],
+      "fillIn": true,
+      "explanation": "It often guards Bowser's castles, then slowly rises for another try.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-033",
+      "difficulty": "easy",
+      "prompt": "Which series sends Mario and friends around virtual game boards between minigames?",
+      "answer": "Mario Party",
+      "aliases": [],
+      "distractors": [
+        "Mario Kart",
+        "Mario Tennis",
+        "Mario Golf"
+      ],
+      "fillIn": true,
+      "explanation": "The first one arrived on the Nintendo 64 in the late 1990s.",
+      "tags": [
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-e-034",
+      "difficulty": "easy",
+      "prompt": "In which crossover fighting series does Mario battle Link, Pikachu and Kirby?",
+      "answer": "Super Smash Bros.",
+      "aliases": [
+        "Smash Bros",
+        "Smash",
+        "Super Smash Brothers"
+      ],
+      "distractors": [
+        "Street Fighter",
+        "Tekken",
+        "Soulcalibur"
+      ],
+      "fillIn": true,
+      "explanation": "Mario has been in the lineup since the 1999 original.",
+      "tags": [
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-e-035",
+      "difficulty": "easy",
+      "prompt": "What is the main color of Princess Daisy's usual gown?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "Pink",
+        "Purple",
+        "Light blue"
+      ],
+      "fillIn": true,
+      "explanation": "Orange trim and flower-shaped jewelry complete the outfit.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-036",
+      "difficulty": "easy",
+      "prompt": "Which punctuation mark is on the blocks Mario hits in Super Mario Bros.?",
+      "answer": "A question mark",
+      "aliases": [
+        "Question"
+      ],
+      "distractors": [
+        "An exclamation point",
+        "An asterisk",
+        "A comma"
+      ],
+      "fillIn": false,
+      "explanation": "They can hold a coin, a power-up or even a climbing vine.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-037",
+      "difficulty": "easy",
+      "prompt": "What does Mario climb into to reach the hidden coin room in World 1-1 of Super Mario Bros.?",
+      "answer": "A pipe",
+      "aliases": [
+        "Warp Pipe",
+        "Green pipe",
+        "A green pipe"
+      ],
+      "distractors": [
+        "A well",
+        "A treasure chest",
+        "A cave"
+      ],
+      "fillIn": true,
+      "explanation": "It skips a good chunk of the level as well.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-e-038",
+      "difficulty": "easy",
+      "prompt": "Which real-life animals do Koopa Troopas look like?",
+      "answer": "Turtles",
+      "aliases": [
+        "Tortoises",
+        "Tortoise"
+      ],
+      "distractors": [
+        "Crabs",
+        "Hedgehogs",
+        "Snails"
+      ],
+      "fillIn": true,
+      "explanation": "Stomp one and its shell becomes a sliding weapon.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-e-039",
+      "difficulty": "easy",
+      "prompt": "Mario famously speaks with an accent from which country?",
+      "answer": "Italy",
+      "aliases": [],
+      "distractors": [
+        "Spain",
+        "France",
+        "Greece"
+      ],
+      "fillIn": true,
+      "explanation": "\"Mamma mia!\" and \"It's-a me!\" are his trademark lines.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-040",
+      "difficulty": "easy",
+      "prompt": "Which animal does a Super Bell turn Mario into in Super Mario 3D World?",
+      "answer": "A cat",
+      "aliases": [
+        "Cat Mario",
+        "Kitty"
+      ],
+      "distractors": [
+        "A fox",
+        "A raccoon",
+        "A bear"
+      ],
+      "fillIn": true,
+      "explanation": "In this form he can scratch, pounce and climb straight up walls.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-e-041",
+      "difficulty": "easy",
+      "prompt": "Which huge animal can Mario transform into in Super Mario Bros. Wonder?",
+      "answer": "An elephant",
+      "aliases": [],
+      "distractors": [
+        "A rhinoceros",
+        "A hippopotamus",
+        "A gorilla"
+      ],
+      "fillIn": true,
+      "explanation": "He can store water in his trunk and use it to make flowers bloom.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-e-042",
+      "difficulty": "easy",
+      "prompt": "Which multicolored Mario Kart course is usually set high up among the stars?",
+      "answer": "Rainbow Road",
+      "aliases": [],
+      "distractors": [
+        "Moo Moo Meadows",
+        "Koopa Beach",
+        "Yoshi Valley"
+      ],
+      "fillIn": true,
+      "explanation": "It is traditionally the last race of the Special Cup.",
+      "tags": [
+        "mario-kart"
+      ]
+    },
+    {
+      "id": "mar-e-043",
+      "difficulty": "easy",
+      "prompt": "Which Wii U game first let players build and share their own side-scrolling Mario courses?",
+      "answer": "Super Mario Maker",
+      "aliases": [
+        "Mario Maker"
+      ],
+      "distractors": [
+        "New Super Mario Bros. U",
+        "Super Mario 3D World",
+        "Mario Party 10"
+      ],
+      "fillIn": true,
+      "explanation": "It arrived in 2015 as part of a 30th anniversary celebration.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-e-044",
+      "difficulty": "easy",
+      "prompt": "Where are most levels of Super Mario Galaxy set?",
+      "answer": "In outer space",
+      "aliases": [
+        "Space",
+        "Outer space"
+      ],
+      "distractors": [
+        "Under the ocean",
+        "Inside a volcano",
+        "In a haunted forest"
+      ],
+      "fillIn": false,
+      "explanation": "Mario runs right around tiny planets with their own gravity.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-e-045",
+      "difficulty": "easy",
+      "prompt": "What kind of facial hair does Mario have?",
+      "answer": "A mustache",
+      "aliases": [
+        "Moustache"
+      ],
+      "distractors": [
+        "A goatee",
+        "A full beard",
+        "Long sideburns"
+      ],
+      "fillIn": true,
+      "explanation": "It was easier than drawing a mouth in the tiny original artwork.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-e-046",
+      "difficulty": "easy",
+      "prompt": "Which tool can Mario swing to smash barrels in the arcade game Donkey Kong?",
+      "answer": "A hammer",
+      "aliases": [
+        "Mallet"
+      ],
+      "distractors": [
+        "A wrench",
+        "A shovel",
+        "A saw"
+      ],
+      "fillIn": true,
+      "explanation": "He cannot climb ladders while he is swinging it.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-047",
+      "difficulty": "easy",
+      "prompt": "Which Mario Kart item turns a racer into a flying missile that steers itself?",
+      "answer": "Bullet Bill",
+      "aliases": [],
+      "distractors": [
+        "Golden Mushroom",
+        "Super Star",
+        "Lightning"
+      ],
+      "fillIn": true,
+      "explanation": "It usually goes to drivers stuck near the back of the pack.",
+      "tags": [
+        "mario-kart",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-048",
+      "difficulty": "easy",
+      "prompt": "Which Mario Kart item shrinks every other racer at once?",
+      "answer": "Lightning",
+      "aliases": [
+        "Lightning Bolt",
+        "Thunderbolt"
+      ],
+      "distractors": [
+        "Blooper",
+        "Super Star",
+        "Bullet Bill"
+      ],
+      "fillIn": true,
+      "explanation": "Tiny karts are slower and can be squashed flat by bigger ones.",
+      "tags": [
+        "mario-kart",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-e-049",
+      "difficulty": "easy",
+      "prompt": "Finish the line from Super Mario Bros.: \"Thank you Mario! But our princess is in another...\"",
+      "answer": "Castle",
+      "aliases": [],
+      "distractors": [
+        "Tower",
+        "Kingdom",
+        "Palace"
+      ],
+      "fillIn": true,
+      "explanation": "A rescued retainer says it after each of the first seven worlds.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-e-050",
+      "difficulty": "easy",
+      "prompt": "Which princess is Mario trying to rescue in Super Mario Bros.?",
+      "answer": "Princess Peach",
+      "aliases": [
+        "Peach",
+        "Princess Toadstool",
+        "Toadstool",
+        "Peach Toadstool"
+      ],
+      "distractors": [
+        "Princess Daisy",
+        "Rosalina",
+        "Pauline"
+      ],
+      "fillIn": true,
+      "explanation": "English versions called her Princess Toadstool for years before her other name caught on.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of the water-spraying backpack in Super Mario Sunshine?",
+      "answer": "FLUDD",
+      "aliases": [
+        "F.L.U.D.D.",
+        "Flash Liquidizer Ultra Dousing Device"
+      ],
+      "distractors": [
+        "Poltergust",
+        "Cappy",
+        "Starlow"
+      ],
+      "fillIn": true,
+      "explanation": "It stands for Flash Liquidizer Ultra Dousing Device, and it can talk.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-m-002",
+      "difficulty": "medium",
+      "prompt": "On which tropical island does Mario take his vacation in Super Mario Sunshine?",
+      "answer": "Isle Delfino",
+      "aliases": [
+        "Delfino",
+        "Delfino Island"
+      ],
+      "distractors": [
+        "Lavalava Island",
+        "Yoshi's Island",
+        "Wuhu Island"
+      ],
+      "fillIn": true,
+      "explanation": "Seen from above, the island is shaped like a dolphin.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-m-003",
+      "difficulty": "medium",
+      "prompt": "Who lives in the Comet Observatory in Super Mario Galaxy?",
+      "answer": "Rosalina",
+      "aliases": [
+        "Princess Rosalina"
+      ],
+      "distractors": [
+        "Daisy",
+        "Pauline",
+        "Lubba"
+      ],
+      "fillIn": true,
+      "explanation": "She reads a storybook to the little stars she cares for.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-004",
+      "difficulty": "medium",
+      "prompt": "Which princess does Mario rescue in the Game Boy game Super Mario Land?",
+      "answer": "Princess Daisy",
+      "aliases": [
+        "Daisy"
+      ],
+      "distractors": [
+        "Princess Peach",
+        "Rosalina",
+        "Pauline"
+      ],
+      "fillIn": true,
+      "explanation": "She later became a regular in kart racing and sports games.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-005",
+      "difficulty": "medium",
+      "prompt": "Who was held captive in the 1981 arcade game Donkey Kong and later became a mayor in Super Mario Odyssey?",
+      "answer": "Pauline",
+      "aliases": [
+        "Mayor Pauline",
+        "Lady"
+      ],
+      "distractors": [
+        "Daisy",
+        "Peach",
+        "Rosalina"
+      ],
+      "fillIn": true,
+      "explanation": "She was simply called \"Lady\" in the original arcade instructions.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-006",
+      "difficulty": "medium",
+      "prompt": "Which composer wrote the famous music for the original Super Mario Bros.?",
+      "answer": "Koji Kondo",
+      "aliases": [
+        "Kondo"
+      ],
+      "distractors": [
+        "Mahito Yokota",
+        "Kazumi Totaka",
+        "Nobuo Uematsu"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote the main theme for The Legend of Zelda.",
+      "tags": [
+        "music",
+        "history"
+      ]
+    },
+    {
+      "id": "mar-m-007",
+      "difficulty": "medium",
+      "prompt": "Which game designer created Mario?",
+      "answer": "Shigeru Miyamoto",
+      "aliases": [
+        "Miyamoto"
+      ],
+      "distractors": [
+        "Satoru Iwata",
+        "Gunpei Yokoi",
+        "Hideo Kojima"
+      ],
+      "fillIn": true,
+      "explanation": "He joined the company in 1977 as an artist.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-m-008",
+      "difficulty": "medium",
+      "prompt": "Which actor voiced Mario in Super Mario 64, Super Mario Sunshine and Super Mario Galaxy?",
+      "answer": "Charles Martinet",
+      "aliases": [
+        "Martinet"
+      ],
+      "distractors": [
+        "Kevin Afghani",
+        "Lou Albano",
+        "Bob Hoskins"
+      ],
+      "fillIn": false,
+      "explanation": "He also voiced several other characters, including Mario's brother and his greedy rival.",
+      "tags": [
+        "history",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-009",
+      "difficulty": "medium",
+      "prompt": "By what name was Mario known in the original arcade instructions for Donkey Kong?",
+      "answer": "Jumpman",
+      "aliases": [
+        "Jump Man"
+      ],
+      "distractors": [
+        "Stanley",
+        "Mr. Video",
+        "Foreman Spike"
+      ],
+      "fillIn": true,
+      "explanation": "It described exactly what he did over all those barrels.",
+      "tags": [
+        "history",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the setting of Super Mario World called?",
+      "answer": "Dinosaur Land",
+      "aliases": [
+        "Dinosaur Island"
+      ],
+      "distractors": [
+        "Isle Delfino",
+        "Sarasaland",
+        "Subcon"
+      ],
+      "fillIn": true,
+      "explanation": "Mario, his brother and the princess go there on vacation.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-m-011",
+      "difficulty": "medium",
+      "prompt": "Which Super Mario World power-up gives Mario a cape?",
+      "answer": "Cape Feather",
+      "aliases": [
+        "Feather"
+      ],
+      "distractors": [
+        "Super Leaf",
+        "Wing Cap",
+        "Propeller Mushroom"
+      ],
+      "fillIn": true,
+      "explanation": "Caped Mario can fly, glide and swat enemies with a spin.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-012",
+      "difficulty": "medium",
+      "prompt": "Which green Super Mario Bros. 3 suit makes Mario a superb swimmer but clumsy on land?",
+      "answer": "Frog Suit",
+      "aliases": [],
+      "distractors": [
+        "Tanooki Suit",
+        "Penguin Suit",
+        "Hammer Suit"
+      ],
+      "fillIn": true,
+      "explanation": "On dry ground he can only hop along awkwardly.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-013",
+      "difficulty": "medium",
+      "prompt": "Which Super Mario Bros. 3 power-up turns Mario into Raccoon Mario?",
+      "answer": "Super Leaf",
+      "aliases": [
+        "Leaf"
+      ],
+      "distractors": [
+        "Tanooki Suit",
+        "Cape Feather",
+        "Frog Suit"
+      ],
+      "fillIn": true,
+      "explanation": "He can whip enemies with his tail and fly after a good run-up.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-014",
+      "difficulty": "medium",
+      "prompt": "How many Koopalings take over the kings' airships in Super Mario Bros. 3?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "8",
+        "9"
+      ],
+      "fillIn": true,
+      "explanation": "One of them guards each world before the final one.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-m-015",
+      "difficulty": "medium",
+      "prompt": "How many Power Stars are there in total in the Nintendo 64 version of Super Mario 64?",
+      "answer": "120",
+      "aliases": [],
+      "distractors": [
+        "100",
+        "150",
+        "242"
+      ],
+      "fillIn": false,
+      "explanation": "You only need 70 of them to face Bowser for the last time.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the first painting course Mario enters in Super Mario 64?",
+      "answer": "Bob-omb Battlefield",
+      "aliases": [],
+      "distractors": [
+        "Whomp's Fortress",
+        "Jolly Roger Bay",
+        "Cool, Cool Mountain"
+      ],
+      "fillIn": true,
+      "explanation": "A big mustached king waits at the top of its mountain.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-m-017",
+      "difficulty": "medium",
+      "prompt": "Which cap lets Mario fly in Super Mario 64?",
+      "answer": "Wing Cap",
+      "aliases": [
+        "Winged Cap"
+      ],
+      "distractors": [
+        "Metal Cap",
+        "Vanish Cap",
+        "Propeller Cap"
+      ],
+      "fillIn": true,
+      "explanation": "Hitting the red switch in a hidden tower makes it appear across the courses.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-018",
+      "difficulty": "medium",
+      "prompt": "What are the star-shaped children who live in the Comet Observatory called?",
+      "answer": "Lumas",
+      "aliases": [
+        "Luma"
+      ],
+      "distractors": [
+        "Sprixies",
+        "Star Bits",
+        "Piantas"
+      ],
+      "fillIn": true,
+      "explanation": "Fed enough, some of them turn into planets and galaxies.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-019",
+      "difficulty": "medium",
+      "prompt": "What does Mario collect to power his airship in Super Mario Odyssey?",
+      "answer": "Power Moons",
+      "aliases": [
+        "Moons",
+        "Power Moon"
+      ],
+      "distractors": [
+        "Power Stars",
+        "Shine Sprites",
+        "Grand Stars"
+      ],
+      "fillIn": true,
+      "explanation": "They come in different colors depending on the kingdom.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-m-020",
+      "difficulty": "medium",
+      "prompt": "Which skyscraper-filled city in Super Mario Odyssey is modeled on New York?",
+      "answer": "New Donk City",
+      "aliases": [],
+      "distractors": [
+        "Tostarena",
+        "Bonneton",
+        "Rogueport"
+      ],
+      "fillIn": true,
+      "explanation": "It is the heart of the Metro Kingdom, and its streets are named after Kong characters.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-m-021",
+      "difficulty": "medium",
+      "prompt": "Which fluffy Super Mario RPG hero grew up believing he was a tadpole?",
+      "answer": "Mallow",
+      "aliases": [],
+      "distractors": [
+        "Geno",
+        "Booster",
+        "Frogfucius"
+      ],
+      "fillIn": true,
+      "explanation": "He was raised in a pond but really comes from a kingdom in the clouds.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Super Mario RPG hero is a star spirit living in a wooden doll?",
+      "answer": "Geno",
+      "aliases": [],
+      "distractors": [
+        "Mallow",
+        "Smithy",
+        "Culex"
+      ],
+      "fillIn": true,
+      "explanation": "His real name is a heart, a music note, an exclamation point and a question mark.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-023",
+      "difficulty": "medium",
+      "prompt": "Which crown-wearing ghost is the main villain of Luigi's Mansion?",
+      "answer": "King Boo",
+      "aliases": [],
+      "distractors": [
+        "Boolossus",
+        "Petey Piranha",
+        "King Bob-omb"
+      ],
+      "fillIn": true,
+      "explanation": "He trapped Mario inside a painting.",
+      "tags": [
+        "bosses",
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-m-024",
+      "difficulty": "medium",
+      "prompt": "Which eccentric scientist gives Luigi his ghost-catching gear?",
+      "answer": "Professor E. Gadd",
+      "aliases": [
+        "E. Gadd",
+        "Elvin Gadd",
+        "Professor Elvin Gadd",
+        "Gadd",
+        "Professor Gadd"
+      ],
+      "distractors": [
+        "Professor Frankly",
+        "Toadsworth",
+        "Dr. Snoozemore"
+      ],
+      "fillIn": false,
+      "explanation": "He lives near the haunted mansion and calls ghosts his favorite subject.",
+      "tags": [
+        "characters",
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-m-025",
+      "difficulty": "medium",
+      "prompt": "On which console did the very first Mario Kart game appear?",
+      "answer": "Super Nintendo",
+      "aliases": [
+        "SNES",
+        "Super NES",
+        "Super Famicom",
+        "Super Nintendo Entertainment System"
+      ],
+      "distractors": [
+        "Nintendo 64",
+        "Game Boy Advance",
+        "Nintendo GameCube"
+      ],
+      "fillIn": true,
+      "explanation": "It came out in 1992, using the machine's Mode 7 effect to make flat tracks look 3D.",
+      "tags": [
+        "mario-kart",
+        "history"
+      ]
+    },
+    {
+      "id": "mar-m-026",
+      "difficulty": "medium",
+      "prompt": "Which Mario Kart game puts two characters on every kart?",
+      "answer": "Mario Kart: Double Dash!!",
+      "aliases": [
+        "Double Dash",
+        "Mario Kart Double Dash"
+      ],
+      "distractors": [
+        "Mario Kart Wii",
+        "Mario Kart 64",
+        "Mario Kart DS"
+      ],
+      "fillIn": true,
+      "explanation": "One drives while the other holds the items, and they can swap at any time.",
+      "tags": [
+        "mario-kart"
+      ]
+    },
+    {
+      "id": "mar-m-027",
+      "difficulty": "medium",
+      "prompt": "Which game added motorbikes to the Mario Kart series?",
+      "answer": "Mario Kart Wii",
+      "aliases": [],
+      "distractors": [
+        "Mario Kart 7",
+        "Mario Kart 8",
+        "Mario Kart DS"
+      ],
+      "fillIn": true,
+      "explanation": "Bikes could pop wheelies for extra speed on straights.",
+      "tags": [
+        "mario-kart"
+      ]
+    },
+    {
+      "id": "mar-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Mario Kart game introduced hang gliders and underwater driving?",
+      "answer": "Mario Kart 7",
+      "aliases": [],
+      "distractors": [
+        "Mario Kart 8",
+        "Mario Kart Wii",
+        "Mario Kart DS"
+      ],
+      "fillIn": true,
+      "explanation": "This Nintendo 3DS entry also let players build a kart from separate parts.",
+      "tags": [
+        "mario-kart"
+      ]
+    },
+    {
+      "id": "mar-m-029",
+      "difficulty": "medium",
+      "prompt": "Who is the final boss of the Super Mario Bros. 2 released in North America in 1988?",
+      "answer": "Wart",
+      "aliases": [],
+      "distractors": [
+        "Mouser",
+        "Tryclyde",
+        "Fryguy"
+      ],
+      "fillIn": true,
+      "explanation": "This giant frog king sits beside the very Dream Machine that is used to defeat him.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-m-030",
+      "difficulty": "medium",
+      "prompt": "What do the heroes mostly pull from the ground and throw in the Western Super Mario Bros. 2?",
+      "answer": "Vegetables",
+      "aliases": [
+        "Veggies",
+        "Turnips",
+        "Vegetable"
+      ],
+      "distractors": [
+        "Mushrooms",
+        "Eggs",
+        "Fire Flowers"
+      ],
+      "fillIn": false,
+      "explanation": "Shells, potions and bombs can also be hiding under the grass.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-m-031",
+      "difficulty": "medium",
+      "prompt": "On which handheld console was New Super Mario Bros. originally released in 2006?",
+      "answer": "Nintendo DS",
+      "aliases": [
+        "DS"
+      ],
+      "distractors": [
+        "Nintendo 3DS",
+        "Game Boy Advance",
+        "Game Boy Color"
+      ],
+      "fillIn": true,
+      "explanation": "It brought side-scrolling Mario back after years of 3D adventures.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-m-032",
+      "difficulty": "medium",
+      "prompt": "Which infant rides on Yoshi's back in the SNES game Yoshi's Island?",
+      "answer": "Baby Mario",
+      "aliases": [],
+      "distractors": [
+        "Baby Luigi",
+        "Baby Peach",
+        "Baby Bowser"
+      ],
+      "fillIn": true,
+      "explanation": "If Yoshi is hit, he floats off in a bubble and cries until rescued.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-033",
+      "difficulty": "medium",
+      "prompt": "Which broomstick-riding Magikoopa looked after Bowser when he was a baby?",
+      "answer": "Kamek",
+      "aliases": [],
+      "distractors": [
+        "Kammy Koopa",
+        "Ludwig von Koopa",
+        "Lakitu"
+      ],
+      "fillIn": true,
+      "explanation": "He makes ordinary enemies grow into bosses in Yoshi's Island.",
+      "tags": [
+        "characters",
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-m-034",
+      "difficulty": "medium",
+      "prompt": "Which item makes Mario almost as tall as the screen in New Super Mario Bros. on DS?",
+      "answer": "Mega Mushroom",
+      "aliases": [],
+      "distractors": [
+        "Mini Mushroom",
+        "Super Mushroom",
+        "Poison Mushroom"
+      ],
+      "fillIn": true,
+      "explanation": "Giant Mario can plow straight through pipes, bricks and enemies.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-035",
+      "difficulty": "medium",
+      "prompt": "Which suit in New Super Mario Bros. Wii lets Mario belly-slide and throw ice balls?",
+      "answer": "Penguin Suit",
+      "aliases": [],
+      "distractors": [
+        "Propeller Suit",
+        "Frog Suit",
+        "Tanooki Suit"
+      ],
+      "fillIn": true,
+      "explanation": "It also gives him better grip on slippery ground and better control in water.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-036",
+      "difficulty": "medium",
+      "prompt": "Which item in Super Mario 3D World creates an extra copy of your character?",
+      "answer": "Double Cherry",
+      "aliases": [],
+      "distractors": [
+        "Super Bell",
+        "Mega Mushroom",
+        "Boomerang Flower"
+      ],
+      "fillIn": true,
+      "explanation": "Collect more of them and a whole crowd moves in step.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-m-037",
+      "difficulty": "medium",
+      "prompt": "Which caterpillar-like prince rules the Flower Kingdom in Super Mario Bros. Wonder?",
+      "answer": "Prince Florian",
+      "aliases": [
+        "Florian"
+      ],
+      "distractors": [
+        "Prince Peasley",
+        "Prince Mush",
+        "Prince Dreambert"
+      ],
+      "fillIn": true,
+      "explanation": "He joins the heroes on their adventure after Bowser merges with his castle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-038",
+      "difficulty": "medium",
+      "prompt": "Which treasure-hunting explorer with a heavy backpack stars in his own Wii U puzzle game?",
+      "answer": "Captain Toad",
+      "aliases": [],
+      "distractors": [
+        "Toadette",
+        "Toadsworth",
+        "Toad"
+      ],
+      "fillIn": true,
+      "explanation": "His pack is so heavy that he cannot jump.",
+      "tags": [
+        "characters",
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-m-039",
+      "difficulty": "medium",
+      "prompt": "Which elderly steward with a cane accompanies Princess Peach in Super Mario Sunshine?",
+      "answer": "Toadsworth",
+      "aliases": [],
+      "distractors": [
+        "Toadofsky",
+        "Captain Toad",
+        "Toadette"
+      ],
+      "fillIn": true,
+      "explanation": "He has a bushy white mustache, spectacles and a very proper manner.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-m-040",
+      "difficulty": "medium",
+      "prompt": "Who voices Bowser in the 2023 film The Super Mario Bros. Movie?",
+      "answer": "Jack Black",
+      "aliases": [],
+      "distractors": [
+        "Chris Pratt",
+        "Charlie Day",
+        "Seth Rogen"
+      ],
+      "fillIn": true,
+      "explanation": "He also performs the villain's lovesick piano ballad, \"Peaches.\"",
+      "tags": [
+        "characters",
+        "music"
+      ]
+    },
+    {
+      "id": "mar-m-041",
+      "difficulty": "medium",
+      "prompt": "What are Koopas with wings called?",
+      "answer": "Paratroopas",
+      "aliases": [
+        "Koopa Paratroopa",
+        "Paratroopa",
+        "Koopa Paratroopas",
+        "Parakoopa",
+        "Parakoopas"
+      ],
+      "distractors": [
+        "Paragoombas",
+        "Magikoopas",
+        "Shellcreepers"
+      ],
+      "fillIn": true,
+      "explanation": "Stomp one and it loses its wings, becoming an ordinary Koopa Troopa.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-m-042",
+      "difficulty": "medium",
+      "prompt": "Which white, squid-like enemy chases Mario in underwater levels?",
+      "answer": "Blooper",
+      "aliases": [],
+      "distractors": [
+        "Cheep Cheep",
+        "Urchin",
+        "Porcupuffer"
+      ],
+      "fillIn": true,
+      "explanation": "In Mario Kart it squirts ink over the other racers' screens.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-m-043",
+      "difficulty": "medium",
+      "prompt": "Which enemies wear hooded robes and plain white masks, and march around in the Western Super Mario Bros. 2?",
+      "answer": "Shy Guys",
+      "aliases": [
+        "Shy Guy"
+      ],
+      "distractors": [
+        "Porcupos",
+        "Ninjis",
+        "Tweeters"
+      ],
+      "fillIn": true,
+      "explanation": "Players never get to see the face hidden behind the mask.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-m-044",
+      "difficulty": "medium",
+      "prompt": "Which enemy is a walking cactus made of stacked round segments?",
+      "answer": "Pokey",
+      "aliases": [],
+      "distractors": [
+        "Wiggler",
+        "Spike",
+        "Piranha Plant"
+      ],
+      "fillIn": true,
+      "explanation": "Yoshi can eat it one piece at a time.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-m-045",
+      "difficulty": "medium",
+      "prompt": "Which flower-wearing caterpillar turns red with rage when Mario stomps on it?",
+      "answer": "Wiggler",
+      "aliases": [],
+      "distractors": [
+        "Pokey",
+        "Fuzzy",
+        "Buzzy Beetle"
+      ],
+      "fillIn": true,
+      "explanation": "It strolls along happily until its flower is knocked off.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-m-046",
+      "difficulty": "medium",
+      "prompt": "Which big-band song plays during the city festival in Super Mario Odyssey?",
+      "answer": "Jump Up, Super Star!",
+      "aliases": [],
+      "distractors": [
+        "Break Free (Lead the Way)",
+        "Gusty Garden Galaxy",
+        "Dire, Dire Docks"
+      ],
+      "fillIn": false,
+      "explanation": "Mario runs through a tribute to his arcade days while it plays.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "mar-m-047",
+      "difficulty": "medium",
+      "prompt": "Which item in Super Mario Bros. 3 whisks Mario away to a warp zone when he plays it?",
+      "answer": "Warp Whistle",
+      "aliases": [
+        "Magic Whistle",
+        "Whistle",
+        "Warp Flute",
+        "Magic Flute",
+        "Flute"
+      ],
+      "distractors": [
+        "Music Box",
+        "Lakitu's Cloud",
+        "P-Wing"
+      ],
+      "fillIn": true,
+      "explanation": "Its tune and whirlwind come from the original Legend of Zelda.",
+      "tags": [
+        "items",
+        "music"
+      ]
+    },
+    {
+      "id": "mar-m-048",
+      "difficulty": "medium",
+      "prompt": "What does Mario drop into the bottle to clear away viruses in Dr. Mario?",
+      "answer": "Vitamin capsules",
+      "aliases": [
+        "Pills",
+        "Capsules",
+        "Vitamins",
+        "Megavitamins",
+        "Pill",
+        "Medicine",
+        "Capsule"
+      ],
+      "distractors": [
+        "Bandages",
+        "Test tubes",
+        "Ice cubes"
+      ],
+      "fillIn": false,
+      "explanation": "Each one has two halves, which must be matched with viruses of the same color.",
+      "tags": [
+        "spin-offs",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-m-049",
+      "difficulty": "medium",
+      "prompt": "What do players mainly need to collect to win a game of Mario Party?",
+      "answer": "Stars",
+      "aliases": [
+        "Star",
+        "Power Stars"
+      ],
+      "distractors": [
+        "Shells",
+        "Keys",
+        "Crowns"
+      ],
+      "fillIn": true,
+      "explanation": "Coins earned in minigames are usually spent to buy them.",
+      "tags": [
+        "spin-offs",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-m-050",
+      "difficulty": "medium",
+      "prompt": "How many worlds are there in the original Super Mario Bros., not counting glitches?",
+      "answer": "8",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "7",
+        "10"
+      ],
+      "fillIn": true,
+      "explanation": "Each has four stages, giving 32 in all.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-001",
+      "difficulty": "hard",
+      "prompt": "Which pink, bow-wearing boss spits eggs at the heroes in the Western Super Mario Bros. 2?",
+      "answer": "Birdo",
+      "aliases": [],
+      "distractors": [
+        "Wart",
+        "Mouser",
+        "Clawgrip"
+      ],
+      "fillIn": true,
+      "explanation": "Jump on an egg in mid-air, pick it up and throw it back.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-002",
+      "difficulty": "hard",
+      "prompt": "Which Japanese game was reworked to create the Super Mario Bros. 2 sold in North America?",
+      "answer": "Doki Doki Panic",
+      "aliases": [
+        "Yume Kojo: Doki Doki Panic",
+        "Yume Kojo"
+      ],
+      "distractors": [
+        "Balloon Fight",
+        "Ice Climber",
+        "Devil World"
+      ],
+      "fillIn": true,
+      "explanation": "Its original heroes were a family of four, replaced by Mario and friends.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-h-003",
+      "difficulty": "hard",
+      "prompt": "What is World 4 of Super Mario Bros. 3, where many enemies are enormous, called?",
+      "answer": "Giant Land",
+      "aliases": [
+        "Big Island"
+      ],
+      "distractors": [
+        "Sky Land",
+        "Ice Land",
+        "Pipe Land"
+      ],
+      "fillIn": true,
+      "explanation": "Even the blocks and pipes are supersized there.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-004",
+      "difficulty": "hard",
+      "prompt": "What is the name of the eighth and final world of Super Mario Bros. 3?",
+      "answer": "Dark Land",
+      "aliases": [
+        "Castle of Koopa"
+      ],
+      "distractors": [
+        "Valley of Bowser",
+        "Pipe Land",
+        "Ice Land"
+      ],
+      "fillIn": true,
+      "explanation": "Mario must get past tanks and battleships before reaching the castle.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-005",
+      "difficulty": "hard",
+      "prompt": "What is the hidden area with levels such as Tubular and Funky in Super Mario World?",
+      "answer": "Special Zone",
+      "aliases": [
+        "Special World",
+        "Special"
+      ],
+      "distractors": [
+        "Chocolate Island",
+        "Vanilla Dome",
+        "Forest of Illusion"
+      ],
+      "fillIn": true,
+      "explanation": "On the SNES, clearing it gives the map autumn colors and changes how some enemies look.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-006",
+      "difficulty": "hard",
+      "prompt": "In which Super Mario World area do normal exits lead in circles until a secret exit is found?",
+      "answer": "Forest of Illusion",
+      "aliases": [],
+      "distractors": [
+        "Chocolate Island",
+        "Vanilla Dome",
+        "Donut Plains"
+      ],
+      "fillIn": true,
+      "explanation": "It is also where the Blue Switch Palace is hidden.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Koopaling is the boss of the first castle in Super Mario World?",
+      "answer": "Iggy Koopa",
+      "aliases": [
+        "Iggy"
+      ],
+      "distractors": [
+        "Larry Koopa",
+        "Lemmy Koopa",
+        "Morton Koopa Jr."
+      ],
+      "fillIn": true,
+      "explanation": "He is fought on a tilting platform floating in lava.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-008",
+      "difficulty": "hard",
+      "prompt": "Which Koopaling is famous for balancing on a ball?",
+      "answer": "Lemmy Koopa",
+      "aliases": [
+        "Lemmy"
+      ],
+      "distractors": [
+        "Larry Koopa",
+        "Iggy Koopa",
+        "Roy Koopa"
+      ],
+      "fillIn": true,
+      "explanation": "He is one of the smallest of the group, with a rainbow mohawk.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-009",
+      "difficulty": "hard",
+      "prompt": "Who is the only female member of the Koopalings?",
+      "answer": "Wendy O. Koopa",
+      "aliases": [
+        "Wendy",
+        "Wendy Koopa"
+      ],
+      "distractors": [
+        "Pom Pom",
+        "Kammy Koopa",
+        "Birdo"
+      ],
+      "fillIn": true,
+      "explanation": "She attacks with bouncing candy-colored rings.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-010",
+      "difficulty": "hard",
+      "prompt": "Which wild-haired Koopaling shares his first name with a famous deaf composer?",
+      "answer": "Ludwig von Koopa",
+      "aliases": [
+        "Ludwig"
+      ],
+      "distractors": [
+        "Morton Koopa Jr.",
+        "Roy Koopa",
+        "Iggy Koopa"
+      ],
+      "fillIn": false,
+      "explanation": "Several of his siblings were named after rock and pop musicians instead.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-011",
+      "difficulty": "hard",
+      "prompt": "What is the name of the yellow rabbit Mario chases in the castle basement in Super Mario 64?",
+      "answer": "MIPS",
+      "aliases": [],
+      "distractors": [
+        "Nabbit",
+        "Topper",
+        "Hoot"
+      ],
+      "fillIn": true,
+      "explanation": "He shares his name with the type of processor inside the Nintendo 64.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-012",
+      "difficulty": "hard",
+      "prompt": "What is the name of the last Bowser stage in Super Mario 64?",
+      "answer": "Bowser in the Sky",
+      "aliases": [],
+      "distractors": [
+        "Bowser in the Dark World",
+        "Bowser in the Fire Sea",
+        "Rainbow Ride"
+      ],
+      "fillIn": false,
+      "explanation": "Mario must swing Bowser into bombs three times to win there.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-013",
+      "difficulty": "hard",
+      "prompt": "Which shelled speedster challenges Mario to a race to the mountaintop in Super Mario 64's first course?",
+      "answer": "Koopa the Quick",
+      "aliases": [],
+      "distractors": [
+        "Il Piantissimo",
+        "Kooper",
+        "Koops"
+      ],
+      "fillIn": true,
+      "explanation": "He also wants a rematch on Tiny-Huge Island.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-014",
+      "difficulty": "hard",
+      "prompt": "Which owl gives Mario a lift over Whomp's Fortress in Super Mario 64?",
+      "answer": "Hoot",
+      "aliases": [
+        "Hoot the Owl"
+      ],
+      "distractors": [
+        "Klepto",
+        "Ukiki",
+        "Polari"
+      ],
+      "fillIn": true,
+      "explanation": "Hold on too long and he tells Mario to lay off the pasta.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the name of the gentle sea creature Mario can ride in Hazy Maze Cave in Super Mario 64?",
+      "answer": "Dorrie",
+      "aliases": [],
+      "distractors": [
+        "Unagi",
+        "Klepto",
+        "Bubba"
+      ],
+      "fillIn": true,
+      "explanation": "This long-necked swimmer returns in the Lake Kingdom in Super Mario Odyssey.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-016",
+      "difficulty": "hard",
+      "prompt": "What are the burly islanders with palm trees on their heads in Super Mario Sunshine called?",
+      "answer": "Piantas",
+      "aliases": [
+        "Pianta"
+      ],
+      "distractors": [
+        "Nokis",
+        "Bonneters",
+        "Volbonans"
+      ],
+      "fillIn": true,
+      "explanation": "They put Mario on trial soon after he lands.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-017",
+      "difficulty": "hard",
+      "prompt": "What name is given to the see-through blue figure who paints graffiti in Super Mario Sunshine?",
+      "answer": "Shadow Mario",
+      "aliases": [],
+      "distractors": [
+        "Cosmic Mario",
+        "Metal Mario",
+        "Mr. L"
+      ],
+      "fillIn": true,
+      "explanation": "It is really Bowser's son in disguise, using a magic paintbrush.",
+      "tags": [
+        "characters",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-018",
+      "difficulty": "hard",
+      "prompt": "Which area of Super Mario Sunshine is an amusement park?",
+      "answer": "Pinna Park",
+      "aliases": [],
+      "distractors": [
+        "Ricco Harbor",
+        "Gelato Beach",
+        "Sirena Beach"
+      ],
+      "fillIn": true,
+      "explanation": "Mario fights a giant mechanical Bowser from a roller coaster there.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Super Mario Galaxy power-up lets Mario hover briefly and cling to honey?",
+      "answer": "Bee Mushroom",
+      "aliases": [],
+      "distractors": [
+        "Spring Mushroom",
+        "Boo Mushroom",
+        "Cloud Flower"
+      ],
+      "fillIn": true,
+      "explanation": "Touching water takes the power away.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-h-020",
+      "difficulty": "hard",
+      "prompt": "Which large purple Luma runs Starship Mario in Super Mario Galaxy 2?",
+      "answer": "Lubba",
+      "aliases": [],
+      "distractors": [
+        "Polari",
+        "Starlow",
+        "Prince Florian"
+      ],
+      "fillIn": true,
+      "explanation": "The ship itself is a planet shaped like Mario's head.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-021",
+      "difficulty": "hard",
+      "prompt": "Which Super Mario Galaxy 2 power-up lets Mario make his own platforms in mid-air?",
+      "answer": "Cloud Flower",
+      "aliases": [],
+      "distractors": [
+        "Rock Mushroom",
+        "Spring Mushroom",
+        "Bee Mushroom"
+      ],
+      "fillIn": true,
+      "explanation": "He can create three before he needs another one.",
+      "tags": [
+        "power-ups"
+      ]
+    },
+    {
+      "id": "mar-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the name of the rabbit wedding planners who work for Bowser in Super Mario Odyssey?",
+      "answer": "The Broodals",
+      "aliases": [
+        "Broodal"
+      ],
+      "distractors": [
+        "The Bonneters",
+        "The Volbonans",
+        "The Shroobs"
+      ],
+      "fillIn": false,
+      "explanation": "Their leader is a round fellow with a stack of green hats.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the name of Cappy's little sister in Super Mario Odyssey?",
+      "answer": "Tiara",
+      "aliases": [],
+      "distractors": [
+        "Olivia",
+        "Kersti",
+        "Hariet"
+      ],
+      "fillIn": true,
+      "explanation": "Bowser takes her to be the bride's headpiece.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-024",
+      "difficulty": "hard",
+      "prompt": "Which kingdom in Super Mario Odyssey is home to the town of Tostarena?",
+      "answer": "Sand Kingdom",
+      "aliases": [],
+      "distractors": [
+        "Lake Kingdom",
+        "Luncheon Kingdom",
+        "Cascade Kingdom"
+      ],
+      "fillIn": true,
+      "explanation": "An unnatural chill has settled over this desert and its inverted pyramid.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-025",
+      "difficulty": "hard",
+      "prompt": "In which land is the Game Boy game Super Mario Land set?",
+      "answer": "Sarasaland",
+      "aliases": [],
+      "distractors": [
+        "Dinosaur Land",
+        "Subcon",
+        "Beanbean Kingdom"
+      ],
+      "fillIn": true,
+      "explanation": "It is made up of four smaller kingdoms.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-026",
+      "difficulty": "hard",
+      "prompt": "Which alien is the final boss of Super Mario Land?",
+      "answer": "Tatanga",
+      "aliases": [],
+      "distractors": [
+        "Wart",
+        "Princess Shroob",
+        "Totomesu"
+      ],
+      "fillIn": true,
+      "explanation": "Mario takes him on in an airplane.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-027",
+      "difficulty": "hard",
+      "prompt": "In which game did Wario make his debut?",
+      "answer": "Super Mario Land 2: 6 Golden Coins",
+      "aliases": [
+        "Super Mario Land 2",
+        "6 Golden Coins"
+      ],
+      "distractors": [
+        "Super Mario Land",
+        "Mario Kart 64",
+        "Wario's Woods"
+      ],
+      "fillIn": false,
+      "explanation": "He had taken over Mario's castle while the hero was away.",
+      "tags": [
+        "history",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the name of the dream world in the Western Super Mario Bros. 2?",
+      "answer": "Subcon",
+      "aliases": [
+        "Land of Dreams",
+        "World of Dreams"
+      ],
+      "distractors": [
+        "Sarasaland",
+        "Nimbus Land",
+        "Dream Depot"
+      ],
+      "fillIn": true,
+      "explanation": "Its people are fairy-like creatures imprisoned by a frog king.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-029",
+      "difficulty": "hard",
+      "prompt": "Which wish-granting treasure does Bowser steal at the start of Paper Mario on the Nintendo 64?",
+      "answer": "Star Rod",
+      "aliases": [],
+      "distractors": [
+        "Beanstar",
+        "Vibe Scepter",
+        "Dream Stone"
+      ],
+      "fillIn": true,
+      "explanation": "He also turns the seven Star Spirits into playing cards.",
+      "tags": [
+        "rpgs",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-h-030",
+      "difficulty": "hard",
+      "prompt": "Which rough seaside town is the hub of Paper Mario: The Thousand-Year Door?",
+      "answer": "Rogueport",
+      "aliases": [],
+      "distractors": [
+        "Glitzville",
+        "Petalburg",
+        "Toad Town"
+      ],
+      "fillIn": true,
+      "explanation": "An ancient ruined city lies buried beneath its streets.",
+      "tags": [
+        "rpgs",
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-031",
+      "difficulty": "hard",
+      "prompt": "Which archaeology student is Mario's first partner in Paper Mario: The Thousand-Year Door?",
+      "answer": "Goombella",
+      "aliases": [],
+      "distractors": [
+        "Goombario",
+        "Madame Flurrie",
+        "Koops"
+      ],
+      "fillIn": true,
+      "explanation": "Her tattles describe every enemy, place and person in the game.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-032",
+      "difficulty": "hard",
+      "prompt": "Which monocled villain uses the Chaos Heart to try to destroy all worlds in Super Paper Mario?",
+      "answer": "Count Bleck",
+      "aliases": [
+        "Bleck",
+        "Lord Blumiere",
+        "Blumiere"
+      ],
+      "distractors": [
+        "Dimentio",
+        "O'Chunks",
+        "Fawful"
+      ],
+      "fillIn": true,
+      "explanation": "He constantly refers to himself in the third person.",
+      "tags": [
+        "rpgs",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-033",
+      "difficulty": "hard",
+      "prompt": "Which henchman in Mario & Luigi: Superstar Saga shouts \"I have fury!\"?",
+      "answer": "Fawful",
+      "aliases": [],
+      "distractors": [
+        "Popple",
+        "Prince Peasley",
+        "Dimentio"
+      ],
+      "fillIn": true,
+      "explanation": "His mangled, food-filled speeches made him a fan favorite.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-034",
+      "difficulty": "hard",
+      "prompt": "Which witch steals Princess Peach's voice in Mario & Luigi: Superstar Saga?",
+      "answer": "Cackletta",
+      "aliases": [],
+      "distractors": [
+        "Princess Shroob",
+        "Kammy Koopa",
+        "Valentina"
+      ],
+      "fillIn": true,
+      "explanation": "She needs the voice to wake the mighty Beanstar.",
+      "tags": [
+        "rpgs",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-035",
+      "difficulty": "hard",
+      "prompt": "Which weapon-making king is the final boss of Super Mario RPG?",
+      "answer": "Smithy",
+      "aliases": [],
+      "distractors": [
+        "Booster",
+        "Valentina",
+        "Bowyer"
+      ],
+      "fillIn": true,
+      "explanation": "His giant talking sword crashes into Bowser's castle at the start.",
+      "tags": [
+        "rpgs",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-036",
+      "difficulty": "hard",
+      "prompt": "Which feature introduced in Mario Kart 8 lets karts drive along walls and ceilings?",
+      "answer": "Anti-gravity",
+      "aliases": [
+        "Antigravity"
+      ],
+      "distractors": [
+        "Bullet time",
+        "Star power",
+        "Magnet mode"
+      ],
+      "fillIn": true,
+      "explanation": "The wheels fold sideways, and bumping other racers gives a boost.",
+      "tags": [
+        "mario-kart"
+      ]
+    },
+    {
+      "id": "mar-h-037",
+      "difficulty": "hard",
+      "prompt": "Which 1980s toy robot is an unlockable racer in Mario Kart DS?",
+      "answer": "R.O.B.",
+      "aliases": [
+        "ROB",
+        "Robotic Operating Buddy"
+      ],
+      "distractors": [
+        "Mecha-Bowser",
+        "Metal Mario",
+        "Mr. Game & Watch"
+      ],
+      "fillIn": false,
+      "explanation": "He was originally an accessory sold with the Nintendo Entertainment System.",
+      "tags": [
+        "mario-kart",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-038",
+      "difficulty": "hard",
+      "prompt": "In which game did Waluigi make his first appearance?",
+      "answer": "Mario Tennis",
+      "aliases": [
+        "Mario Tennis 64"
+      ],
+      "distractors": [
+        "Mario Party 3",
+        "Mario Golf",
+        "Mario Kart: Double Dash!!"
+      ],
+      "fillIn": true,
+      "explanation": "The Nintendo 64 game needed a doubles partner for Wario.",
+      "tags": [
+        "spin-offs",
+        "history"
+      ]
+    },
+    {
+      "id": "mar-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the name of the haunted hotel in Luigi's Mansion 3?",
+      "answer": "The Last Resort",
+      "aliases": [
+        "Last Resort Hotel"
+      ],
+      "distractors": [
+        "Hotel Delfino",
+        "Evershade Valley",
+        "Creepy Steeple"
+      ],
+      "fillIn": true,
+      "explanation": "Its owner, Hellen Gravely, is a devoted fan of a certain ghost king.",
+      "tags": [
+        "spin-offs",
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the name of the green goo copy who helps Luigi in Luigi's Mansion 3?",
+      "answer": "Gooigi",
+      "aliases": [],
+      "distractors": [
+        "Mr. L",
+        "Doopliss",
+        "Polterpup"
+      ],
+      "fillIn": true,
+      "explanation": "He can slip through bars and grates but dissolves in water.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-041",
+      "difficulty": "hard",
+      "prompt": "Who played Mario in the 1993 live-action film Super Mario Bros.?",
+      "answer": "Bob Hoskins",
+      "aliases": [
+        "Hoskins"
+      ],
+      "distractors": [
+        "John Leguizamo",
+        "Dennis Hopper",
+        "Danny DeVito"
+      ],
+      "fillIn": true,
+      "explanation": "John Leguizamo co-starred as Luigi.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-h-042",
+      "difficulty": "hard",
+      "prompt": "Which SNES art program came with a mouse and let players compose tunes?",
+      "answer": "Mario Paint",
+      "aliases": [],
+      "distractors": [
+        "Mario Teaches Typing",
+        "Mario Is Missing!",
+        "Mario's Time Machine"
+      ],
+      "fillIn": true,
+      "explanation": "Its fly-swatting minigame, Gnat Attack, is fondly remembered.",
+      "tags": [
+        "music",
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "mar-h-043",
+      "difficulty": "hard",
+      "prompt": "Which instruments join the music in Super Mario World whenever Mario hops on Yoshi?",
+      "answer": "Bongos",
+      "aliases": [
+        "Drums",
+        "Bongo drums",
+        "Percussion",
+        "Bongo"
+      ],
+      "distractors": [
+        "Trumpets",
+        "Violins",
+        "Bagpipes"
+      ],
+      "fillIn": false,
+      "explanation": "The extra rhythm stops as soon as he climbs off.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "mar-h-044",
+      "difficulty": "hard",
+      "prompt": "How many exits are there to find in Super Mario World?",
+      "answer": "96",
+      "aliases": [
+        "96 exits"
+      ],
+      "distractors": [
+        "72",
+        "80",
+        "120"
+      ],
+      "fillIn": false,
+      "explanation": "A star appears next to the number on the save file once all are found.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-h-045",
+      "difficulty": "hard",
+      "prompt": "Mario was given a cap in Donkey Kong partly so the artist could avoid drawing what?",
+      "answer": "His hair",
+      "aliases": [
+        "Hair",
+        "A hairstyle"
+      ],
+      "distractors": [
+        "His ears",
+        "His teeth",
+        "His neck"
+      ],
+      "fillIn": false,
+      "explanation": "Animating it in so few pixels would have been very difficult.",
+      "tags": [
+        "history",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-046",
+      "difficulty": "hard",
+      "prompt": "Where is the 1983 arcade game Mario Bros. set?",
+      "answer": "In the sewers",
+      "aliases": [
+        "Sewers",
+        "New York sewers",
+        "Sewer"
+      ],
+      "distractors": [
+        "On a building site",
+        "In a cement factory",
+        "In a bottling plant"
+      ],
+      "fillIn": false,
+      "explanation": "The brothers knock pests over from below and then kick them away.",
+      "tags": [
+        "worlds",
+        "history"
+      ]
+    },
+    {
+      "id": "mar-h-047",
+      "difficulty": "hard",
+      "prompt": "Which dark-shelled walking enemy in Super Mario Bros. shrugs off Mario's fireballs?",
+      "answer": "Buzzy Beetle",
+      "aliases": [],
+      "distractors": [
+        "Spiny",
+        "Koopa Troopa",
+        "Goomba"
+      ],
+      "fillIn": true,
+      "explanation": "Stomping works fine, and its shell can be kicked like a Koopa's.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-h-048",
+      "difficulty": "hard",
+      "prompt": "Which giant plant boss does Mario fight at the windmill in Bianco Hills in Super Mario Sunshine?",
+      "answer": "Petey Piranha",
+      "aliases": [],
+      "distractors": [
+        "Gooper Blooper",
+        "Naval Piranha",
+        "Phantamanta"
+      ],
+      "fillIn": true,
+      "explanation": "Mario sprays water into Petey's open mouth until he topples over.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-h-049",
+      "difficulty": "hard",
+      "prompt": "Which sack-carrying purple rabbit steals items from Toad Houses in New Super Mario Bros. U?",
+      "answer": "Nabbit",
+      "aliases": [],
+      "distractors": [
+        "MIPS",
+        "Rango",
+        "Popple"
+      ],
+      "fillIn": true,
+      "explanation": "Catch him and he hands over a P-Acorn.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-h-050",
+      "difficulty": "hard",
+      "prompt": "Which boss, the female counterpart of Boom Boom, first appears in Super Mario 3D Land?",
+      "answer": "Pom Pom",
+      "aliases": [],
+      "distractors": [
+        "Wendy O. Koopa",
+        "Kammy Koopa",
+        "Birdo"
+      ],
+      "fillIn": true,
+      "explanation": "She throws a big shuriken and uses decoys to confuse Mario.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-001",
+      "difficulty": "expert",
+      "prompt": "What are the turtle enemies in the 1983 arcade game Mario Bros. called?",
+      "answer": "Shellcreepers",
+      "aliases": [
+        "Shellcreeper"
+      ],
+      "distractors": [
+        "Sidesteppers",
+        "Fighter Flies",
+        "Koopa Troopas"
+      ],
+      "fillIn": true,
+      "explanation": "They must be flipped from below, because jumping on them hurts Mario.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-x-002",
+      "difficulty": "expert",
+      "prompt": "In Super Mario Land 2, which zone is inside a giant mechanical statue of the hero?",
+      "answer": "Mario Zone",
+      "aliases": [],
+      "distractors": [
+        "Macro Zone",
+        "Pumpkin Zone",
+        "Turtle Zone"
+      ],
+      "fillIn": false,
+      "explanation": "Its stages feature gears, rubber balls and toy blocks.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-003",
+      "difficulty": "expert",
+      "prompt": "What is the name of Mario's submarine in Super Mario Land?",
+      "answer": "Marine Pop",
+      "aliases": [],
+      "distractors": [
+        "Sky Pop",
+        "Starshroom",
+        "Koopa Clown Car"
+      ],
+      "fillIn": true,
+      "explanation": "It fires torpedoes and is only used in World 2-3.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-x-004",
+      "difficulty": "expert",
+      "prompt": "What is the first world of Super Mario Land, based on ancient Egypt, called?",
+      "answer": "Birabuto Kingdom",
+      "aliases": [
+        "Birabuto"
+      ],
+      "distractors": [
+        "Muda Kingdom",
+        "Easton Kingdom",
+        "Chai Kingdom"
+      ],
+      "fillIn": true,
+      "explanation": "Its boss, King Totomesu, is a fire-breathing sphinx.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-005",
+      "difficulty": "expert",
+      "prompt": "In which single level of Super Mario Bros. 3 on the NES can Mario hop around in a giant green boot?",
+      "answer": "5-3",
+      "aliases": [
+        "World 5-3",
+        "World 5 Level 3"
+      ],
+      "distractors": [
+        "4-3",
+        "6-3",
+        "3-5"
+      ],
+      "fillIn": false,
+      "explanation": "The footwear is known as Kuribo's Shoe or Goomba's Shoe.",
+      "tags": [
+        "power-ups",
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-006",
+      "difficulty": "expert",
+      "prompt": "Which giant Super Mario Bros. 3 fish swims along with its baby in its mouth?",
+      "answer": "Big Bertha",
+      "aliases": [],
+      "distractors": [
+        "Cheep Chomp",
+        "Rip Van Fish",
+        "Porcupuffer"
+      ],
+      "fillIn": true,
+      "explanation": "She lets the little one out for short swims, then scoops it back up.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-x-007",
+      "difficulty": "expert",
+      "prompt": "Which level is the first in Super Mario World's Special Zone, coming just before Tubular?",
+      "answer": "Gnarly",
+      "aliases": [],
+      "distractors": [
+        "Awesome",
+        "Mondo",
+        "Groovy"
+      ],
+      "fillIn": true,
+      "explanation": "Mario climbs vines there; the next stage, a balloon-floating challenge, is dreaded by many players.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-008",
+      "difficulty": "expert",
+      "prompt": "Which dinosaur boss appears in groups of four on a turning wheel in Super Mario World fortresses?",
+      "answer": "Reznor",
+      "aliases": [],
+      "distractors": [
+        "Dino-Rhino",
+        "Boom Boom",
+        "Big Boo"
+      ],
+      "fillIn": true,
+      "explanation": "Its name matches the surname of Nine Inch Nails' lead singer.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-009",
+      "difficulty": "expert",
+      "prompt": "Which boss ends World 1-4 of Yoshi's Island on the Super Nintendo?",
+      "answer": "Burt the Bashful",
+      "aliases": [
+        "Burt"
+      ],
+      "distractors": [
+        "Salvo the Slime",
+        "Bigger Boo",
+        "Roger the Potted Ghost"
+      ],
+      "fillIn": false,
+      "explanation": "Each hit makes his trousers slip a little lower.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-010",
+      "difficulty": "expert",
+      "prompt": "Complete the title of this Yoshi's Island level: \"Touch Fuzzy, Get...\"",
+      "answer": "Dizzy",
+      "aliases": [],
+      "distractors": [
+        "Woozy",
+        "Sleepy",
+        "Silly"
+      ],
+      "fillIn": true,
+      "explanation": "The floating puffballs make the scenery ripple and Yoshi stagger.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-011",
+      "difficulty": "expert",
+      "prompt": "Which bird boss in Yoshi's Island is fought while running around a tiny moon?",
+      "answer": "Raphael the Raven",
+      "aliases": [
+        "Raphael Raven",
+        "Raphael"
+      ],
+      "distractors": [
+        "Hookbill the Koopa",
+        "Prince Froggy",
+        "Naval Piranha"
+      ],
+      "fillIn": false,
+      "explanation": "Yoshi runs right around the little moon and pounds stakes through it to hit him from the far side.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-012",
+      "difficulty": "expert",
+      "prompt": "In which Super Mario 64 course does the time you enter decide how fast the machinery moves?",
+      "answer": "Tick Tock Clock",
+      "aliases": [],
+      "distractors": [
+        "Rainbow Ride",
+        "Wet-Dry World",
+        "Tiny-Huge Island"
+      ],
+      "fillIn": true,
+      "explanation": "Jump in as the minute hand reaches twelve and everything stands still.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-013",
+      "difficulty": "expert",
+      "prompt": "Which condor swoops down to steal Mario's cap in Super Mario 64's Shifting Sand Land?",
+      "answer": "Klepto",
+      "aliases": [],
+      "distractors": [
+        "Hoot",
+        "Ukiki",
+        "Fwoosh"
+      ],
+      "fillIn": true,
+      "explanation": "Hit the bird and it drops what it stole.",
+      "tags": [
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-x-014",
+      "difficulty": "expert",
+      "prompt": "Which boss in Super Mario 64 is a pair of stone hands with eyes in the palms?",
+      "answer": "Eyerok",
+      "aliases": [],
+      "distractors": [
+        "Whomp King",
+        "Big Bully",
+        "Wiggler"
+      ],
+      "fillIn": true,
+      "explanation": "It waits deep inside the pyramid in the desert course.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-015",
+      "difficulty": "expert",
+      "prompt": "How many blue coins are hidden throughout Super Mario Sunshine?",
+      "answer": "240",
+      "aliases": [],
+      "distractors": [
+        "120",
+        "200",
+        "300"
+      ],
+      "fillIn": false,
+      "explanation": "Every ten can be swapped for a Shine Sprite.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mar-x-016",
+      "difficulty": "expert",
+      "prompt": "Which arrogant runner in a costume challenges Mario to foot races in Super Mario Sunshine?",
+      "answer": "Il Piantissimo",
+      "aliases": [
+        "Piantissimo"
+      ],
+      "distractors": [
+        "Koopa the Quick",
+        "Shadow Mario",
+        "Cosmic Mario"
+      ],
+      "fillIn": false,
+      "explanation": "He is a human dressed up as one of the islanders.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-017",
+      "difficulty": "expert",
+      "prompt": "Which shadowy ray makes Hotel Delfino vanish in Super Mario Sunshine?",
+      "answer": "Phantamanta",
+      "aliases": [
+        "Manta",
+        "The Manta"
+      ],
+      "distractors": [
+        "Eely-Mouth",
+        "Gooper Blooper",
+        "Megaleg"
+      ],
+      "fillIn": true,
+      "explanation": "Spray it and it splits into smaller and smaller copies.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-018",
+      "difficulty": "expert",
+      "prompt": "Which three-legged robot is the boss of Bowser Jr.'s Robot Reactor in Super Mario Galaxy?",
+      "answer": "Megaleg",
+      "aliases": [],
+      "distractors": [
+        "Digga-Leg",
+        "Topmaniac",
+        "Kingfin"
+      ],
+      "fillIn": true,
+      "explanation": "Mario climbs it and tricks its Bullet Bills into breaking the cage on top.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-019",
+      "difficulty": "expert",
+      "prompt": "What is the final galaxy to be unlocked in Super Mario Galaxy 2?",
+      "answer": "Grandmaster Galaxy",
+      "aliases": [],
+      "distractors": [
+        "Grand Finale Galaxy",
+        "Throwback Galaxy",
+        "Flip-Swap Galaxy"
+      ],
+      "fillIn": true,
+      "explanation": "It opens after 240 stars, and its second mission is called The Perfect Run.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Super Mario 64 course is recreated in Super Mario Galaxy 2's Throwback Galaxy?",
+      "answer": "Whomp's Fortress",
+      "aliases": [],
+      "distractors": [
+        "Bob-omb Battlefield",
+        "Cool, Cool Mountain",
+        "Jolly Roger Bay"
+      ],
+      "fillIn": true,
+      "explanation": "Even the slab-like king at the summit returns.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-021",
+      "difficulty": "expert",
+      "prompt": "What is the final course to be unlocked in Super Mario 3D World called?",
+      "answer": "Champion's Road",
+      "aliases": [
+        "Champion Road"
+      ],
+      "distractors": [
+        "The Perfect Run",
+        "Darker Side",
+        "Special 8-Crown"
+      ],
+      "fillIn": true,
+      "explanation": "It has no checkpoints or power-ups, and unlocks only once you have every star, stamp and golden flagpole.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-022",
+      "difficulty": "expert",
+      "prompt": "Which boss in Super Mario Odyssey throws a hat with sawblades hidden in its brim?",
+      "answer": "Rango",
+      "aliases": [],
+      "distractors": [
+        "Topper",
+        "Spewart",
+        "Hariet"
+      ],
+      "fillIn": true,
+      "explanation": "He is the lanky one in a team of rabbit wedding planners.",
+      "tags": [
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-023",
+      "difficulty": "expert",
+      "prompt": "In which Super Mario Odyssey kingdom do the fork-like Volbonans live?",
+      "answer": "Luncheon Kingdom",
+      "aliases": [],
+      "distractors": [
+        "Lake Kingdom",
+        "Snow Kingdom",
+        "Seaside Kingdom"
+      ],
+      "fillIn": true,
+      "explanation": "They are cooking a giant pot of Stupendous Stew in a volcano.",
+      "tags": [
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-024",
+      "difficulty": "expert",
+      "prompt": "What is the cat-like stone statue Mario can ride through the desert in Super Mario Odyssey?",
+      "answer": "Jaxi",
+      "aliases": [],
+      "distractors": [
+        "Dorrie",
+        "Glydon",
+        "Lochlady"
+      ],
+      "fillIn": true,
+      "explanation": "The first ride costs coins; after that you can call it for free.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-025",
+      "difficulty": "expert",
+      "prompt": "What are the flower-capped people who live in the Flower Kingdom in Super Mario Bros. Wonder?",
+      "answer": "Poplins",
+      "aliases": [
+        "Poplin"
+      ],
+      "distractors": [
+        "Sprixies",
+        "Piantas",
+        "Nimbus people"
+      ],
+      "fillIn": false,
+      "explanation": "They are this land's answer to the mushroom-headed folk of Mario's usual home.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Boo joins Mario as a partner in the first Paper Mario?",
+      "answer": "Lady Bow",
+      "aliases": [
+        "Bow"
+      ],
+      "distractors": [
+        "Bootler",
+        "Boolossus",
+        "Big Boo"
+      ],
+      "fillIn": true,
+      "explanation": "She can hide Mario from danger or slap enemies with her fan.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-027",
+      "difficulty": "expert",
+      "prompt": "What is Mario's wrestling name in the Glitz Pit in Paper Mario: The Thousand-Year Door?",
+      "answer": "The Great Gonzales",
+      "aliases": [
+        "Gonzales"
+      ],
+      "distractors": [
+        "Rawk Hawk",
+        "The Koopinator",
+        "Prince Mush"
+      ],
+      "fillIn": true,
+      "explanation": "The arena's manager, Grubba, makes it up on the spot.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-028",
+      "difficulty": "expert",
+      "prompt": "Which shape-shifter steals Mario's name and body in Paper Mario: The Thousand-Year Door?",
+      "answer": "Doopliss",
+      "aliases": [],
+      "distractors": [
+        "Beldam",
+        "Cortez",
+        "Magnus von Grapple"
+      ],
+      "fillIn": true,
+      "explanation": "Guessing his name is hard at first because a letter has gone missing.",
+      "tags": [
+        "rpgs",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-029",
+      "difficulty": "expert",
+      "prompt": "Which town between dimensions is Mario's base in Super Paper Mario?",
+      "answer": "Flipside",
+      "aliases": [],
+      "distractors": [
+        "Flopside",
+        "Toad Town",
+        "Rogueport"
+      ],
+      "fillIn": false,
+      "explanation": "It has a mirror-image twin that is found later in the adventure.",
+      "tags": [
+        "rpgs",
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the name of Mario's butterfly-shaped guide in Super Paper Mario?",
+      "answer": "Tippi",
+      "aliases": [
+        "Timpani",
+        "Lady Timpani"
+      ],
+      "distractors": [
+        "Kersti",
+        "Olivia",
+        "Thoreau"
+      ],
+      "fillIn": true,
+      "explanation": "Her true identity is tied to the villain's lost love.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the name of King Olly's sister, who helps Mario in Paper Mario: The Origami King?",
+      "answer": "Olivia",
+      "aliases": [],
+      "distractors": [
+        "Kersti",
+        "Tippi",
+        "Vivian"
+      ],
+      "fillIn": true,
+      "explanation": "Cheerful and curious, she wants to stop her brother folding the whole world.",
+      "tags": [
+        "rpgs",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-032",
+      "difficulty": "expert",
+      "prompt": "Which purple aliens invade the past in Mario & Luigi: Partners in Time?",
+      "answer": "The Shroobs",
+      "aliases": [
+        "Shroob"
+      ],
+      "distractors": [
+        "The X-Nauts",
+        "The Lumas",
+        "The Piantas"
+      ],
+      "fillIn": true,
+      "explanation": "Surprisingly, baby tears turn out to be their great weakness.",
+      "tags": [
+        "rpgs",
+        "enemies"
+      ]
+    },
+    {
+      "id": "mar-x-033",
+      "difficulty": "expert",
+      "prompt": "What disease makes Toads swell up and roll around in Mario & Luigi: Bowser's Inside Story?",
+      "answer": "The blorbs",
+      "aliases": [
+        "Blorb"
+      ],
+      "distractors": [
+        "Bean Fever",
+        "Shroomshock",
+        "Roseitis"
+      ],
+      "fillIn": false,
+      "explanation": "It spreads when Toads eat strange mushrooms from a shady salesman.",
+      "tags": [
+        "rpgs",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-x-034",
+      "difficulty": "expert",
+      "prompt": "On which island does Mario & Luigi: Dream Team take place?",
+      "answer": "Pi'illo Island",
+      "aliases": [
+        "Piillo Island"
+      ],
+      "distractors": [
+        "Lavalava Island",
+        "Yo'ster Isle",
+        "Wuhu Island"
+      ],
+      "fillIn": false,
+      "explanation": "Its ancient inhabitants, the pillow-like Pi'illos, were turned to stone by the bat king Antasma.",
+      "tags": [
+        "rpgs",
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-035",
+      "difficulty": "expert",
+      "prompt": "Which optional boss in Super Mario RPG comes from another world and fights with four crystals?",
+      "answer": "Culex",
+      "aliases": [],
+      "distractors": [
+        "Jinx",
+        "Exor",
+        "Bowyer"
+      ],
+      "fillIn": true,
+      "explanation": "He and his music are a nod to the Final Fantasy series.",
+      "tags": [
+        "rpgs",
+        "bosses"
+      ]
+    },
+    {
+      "id": "mar-x-036",
+      "difficulty": "expert",
+      "prompt": "Which studio, famous for Final Fantasy, developed the original Super Mario RPG?",
+      "answer": "Square",
+      "aliases": [
+        "SquareSoft",
+        "Square Co",
+        "Square Enix"
+      ],
+      "distractors": [
+        "Enix",
+        "Intelligent Systems",
+        "AlphaDream"
+      ],
+      "fillIn": true,
+      "explanation": "The SNES game was released in 1996 and never sold in Europe at the time.",
+      "tags": [
+        "rpgs",
+        "history"
+      ]
+    },
+    {
+      "id": "mar-x-037",
+      "difficulty": "expert",
+      "prompt": "Which studio developed the original Mario Party for the Nintendo 64?",
+      "answer": "Hudson Soft",
+      "aliases": [
+        "Hudson"
+      ],
+      "distractors": [
+        "Camelot",
+        "HAL Laboratory",
+        "Rare"
+      ],
+      "fillIn": true,
+      "explanation": "The same company was behind the Bomberman series.",
+      "tags": [
+        "spin-offs",
+        "history"
+      ]
+    },
+    {
+      "id": "mar-x-038",
+      "difficulty": "expert",
+      "prompt": "Which member of the Kong family is a playable racer in the original Super Mario Kart?",
+      "answer": "Donkey Kong Jr.",
+      "aliases": [
+        "DK Jr",
+        "Donkey Kong Junior"
+      ],
+      "distractors": [
+        "Donkey Kong",
+        "Diddy Kong",
+        "Dixie Kong"
+      ],
+      "fillIn": true,
+      "explanation": "A bigger relative took his seat in Mario Kart 64.",
+      "tags": [
+        "mario-kart",
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-039",
+      "difficulty": "expert",
+      "prompt": "Which special item in Mario Kart: Double Dash!! belongs to Peach and Daisy?",
+      "answer": "Heart",
+      "aliases": [
+        "Hearts"
+      ],
+      "distractors": [
+        "Golden Mushroom",
+        "Birdo Egg",
+        "Giant Banana"
+      ],
+      "fillIn": true,
+      "explanation": "Two little hearts circle the kart, and an item that hits one can then be used as your own.",
+      "tags": [
+        "mario-kart",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-x-040",
+      "difficulty": "expert",
+      "prompt": "Who directed Super Mario Galaxy?",
+      "answer": "Yoshiaki Koizumi",
+      "aliases": [
+        "Koizumi"
+      ],
+      "distractors": [
+        "Koichi Hayashida",
+        "Kenta Motokura",
+        "Takashi Tezuka"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-directed Super Mario Sunshine and wrote the storybook read in the game's library.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-x-041",
+      "difficulty": "expert",
+      "prompt": "What was the surname of the American landlord Mario was named after?",
+      "answer": "Segale",
+      "aliases": [
+        "Mario Segale"
+      ],
+      "distractors": [
+        "Arakawa",
+        "Howard",
+        "Lincoln"
+      ],
+      "fillIn": false,
+      "explanation": "He rented a warehouse to Nintendo of America around the time of Donkey Kong.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-x-042",
+      "difficulty": "expert",
+      "prompt": "Which singer performs Pauline's English vocals in Super Mario Odyssey?",
+      "answer": "Kate Higgins",
+      "aliases": [
+        "Kate Davis",
+        "Kate Higgins Davis"
+      ],
+      "distractors": [
+        "Samantha Kelly",
+        "Jen Taylor",
+        "Laura Faye Smith"
+      ],
+      "fillIn": false,
+      "explanation": "She was credited on the soundtrack as Kate Davis.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "mar-x-043",
+      "difficulty": "expert",
+      "prompt": "Who composed most of the music for the original Super Mario RPG?",
+      "answer": "Yoko Shimomura",
+      "aliases": [
+        "Shimomura"
+      ],
+      "distractors": [
+        "Motoi Sakuraba",
+        "Mahito Yokota",
+        "Shinobu Tanaka"
+      ],
+      "fillIn": true,
+      "explanation": "She went on to score the Mario & Luigi series and Kingdom Hearts.",
+      "tags": [
+        "music",
+        "rpgs"
+      ]
+    },
+    {
+      "id": "mar-x-044",
+      "difficulty": "expert",
+      "prompt": "Who composed the soundtrack of the Game Boy's Super Mario Land?",
+      "answer": "Hirokazu Tanaka",
+      "aliases": [
+        "Hip Tanaka",
+        "Tanaka",
+        "Chip Tanaka"
+      ],
+      "distractors": [
+        "Koji Kondo",
+        "Kazumi Totaka",
+        "Kenta Nagata"
+      ],
+      "fillIn": false,
+      "explanation": "He also worked on the music for Metroid and EarthBound.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "mar-x-045",
+      "difficulty": "expert",
+      "prompt": "The underwater music in the original Super Mario Bros. is in the style of which dance?",
+      "answer": "A waltz",
+      "aliases": [
+        "Waltz time"
+      ],
+      "distractors": [
+        "A tango",
+        "A polka",
+        "A samba"
+      ],
+      "fillIn": true,
+      "explanation": "Its gentle three-beat rhythm contrasts with the bouncy main theme.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "mar-x-046",
+      "difficulty": "expert",
+      "prompt": "Which pigeon gives lessons on course design in Super Mario Maker 2?",
+      "answer": "Yamamura",
+      "aliases": [],
+      "distractors": [
+        "Undodog",
+        "Mary O.",
+        "Mr. Eraser"
+      ],
+      "fillIn": true,
+      "explanation": "His coos are translated on screen for the player.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "mar-x-047",
+      "difficulty": "expert",
+      "prompt": "In which SNES collection did The Lost Levels first reach players outside Japan?",
+      "answer": "Super Mario All-Stars",
+      "aliases": [
+        "Mario All Stars"
+      ],
+      "distractors": [
+        "Tetris & Dr. Mario",
+        "Super Mario Bros. Deluxe",
+        "Kirby Super Star"
+      ],
+      "fillIn": true,
+      "explanation": "The original disk version had been judged too hard for overseas players.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mar-x-048",
+      "difficulty": "expert",
+      "prompt": "In which spooky valley is Luigi's Mansion: Dark Moon set?",
+      "answer": "Evershade Valley",
+      "aliases": [
+        "Evershade"
+      ],
+      "distractors": [
+        "Boo Woods",
+        "Twilight Town",
+        "Forever Forest"
+      ],
+      "fillIn": true,
+      "explanation": "Its ghosts were peaceful until the moon above was shattered.",
+      "tags": [
+        "spin-offs",
+        "worlds"
+      ]
+    },
+    {
+      "id": "mar-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the handheld gadget Luigi uses as a map and scanner in the first Luigi's Mansion?",
+      "answer": "Game Boy Horror",
+      "aliases": [],
+      "distractors": [
+        "Dual Scream",
+        "Virtual Boo",
+        "Game Boo"
+      ],
+      "fillIn": true,
+      "explanation": "It is a spooky pun on the color handheld of the time.",
+      "tags": [
+        "spin-offs",
+        "items"
+      ]
+    },
+    {
+      "id": "mar-x-050",
+      "difficulty": "expert",
+      "prompt": "Which jester boss in Super Mario 3D World covers himself in blobs to become a giant clown?",
+      "answer": "Motley Bossblob",
+      "aliases": [],
+      "distractors": [
+        "Hisstocrat",
+        "Dimentio",
+        "King Ka-thunk"
+      ],
+      "fillIn": true,
+      "explanation": "On his last slam he splits from the blobs and flees in jester form, which is the moment to hit him.",
+      "tags": [
+        "bosses"
+      ]
+    }
+  ]
+}
