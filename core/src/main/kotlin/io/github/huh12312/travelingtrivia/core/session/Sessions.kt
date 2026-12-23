@@ -58,6 +58,7 @@ object Sessions {
         val remote = RemoteGameSession(
             scope, loopback, roomCode = null, playerName = playerName, playerId = playerId,
             timings = RemoteGameSession.Timings(connectTimeoutMs = HOST_START_TIMEOUT_MS),
+            joinAddresses = { Net.localAddresses().map { if (actualPort == Net.DEFAULT_PORT) it.address else "${it.address}:$actualPort" } },
         )
         // The session always reaches Closed, even when the scope is cancelled, so this never leaks the server.
         SERVER_WATCH.launch {
@@ -147,6 +148,12 @@ class HostedGame internal constructor(
 ) {
     /** Lets in a friend who is connected by something other than the network. See [RoomServer.attach]. */
     fun attach(link: MessageLink) = server.attach(link)
+
+    /**
+     * The page to open in a TV's browser, by each of this device's addresses, the likeliest first. Empty without a
+     * network. The page only shows the game while `session.setTvView(true)` is in force.
+     */
+    fun tvUrls(): List<String> = Net.localAddresses().mapNotNull { Net.tvUrl("${it.address}:$port", roomCode) }
 
     /** Same as `session.leave()`. Safe to call more than once. */
     fun close() = session.leave()

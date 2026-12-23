@@ -3,6 +3,8 @@ package io.github.huh12312.travelingtrivia.core.net
 import io.github.huh12312.travelingtrivia.core.engine.RoomEngine
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.share.ThemeReply
+import io.github.huh12312.travelingtrivia.core.tv.TvClosed
+import io.github.huh12312.travelingtrivia.core.tv.TvMessage
 import io.ktor.server.application.Application
 import io.ktor.server.application.install
 import io.ktor.server.cio.CIO
@@ -41,10 +43,12 @@ import java.security.MessageDigest
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicInteger
+import java.util.concurrent.atomic.AtomicReference
 import kotlin.random.Random
 
 /**
- * The game server: a WebSocket endpoint at `/ws` (see [Protocol]) and a plain `GET /health`.
+ * The game server: a WebSocket endpoint at `/ws` (see [Protocol]) and a plain `GET /health`. For TVs there is a web
+ * page at `/tv` and the endpoint it listens to, `/tv/ws`; see [TvPage].
  * Players on any other transport come in through [attach], and can share a room with the WebSocket ones.
  * It runs unchanged inside the Android app (the host's phone) and headless on a PC or in Docker.
  *
@@ -67,6 +71,9 @@ class RoomServer(
     private val rooms = ConcurrentHashMap<String, RoomEngine>()
     private val connections = AtomicInteger(0)
 
+    /** TVs, counted apart so that they can never keep a player out. */
+    private val tvConnections = AtomicInteger(0)
+
     /** Why recent rooms closed, for players who were offline at the time and come back to ask. Oldest first. */
     private val endedRooms = LinkedHashMap<String, EndedRoom>()
 
@@ -83,6 +90,10 @@ class RoomServer(
     /** How long one message may take to hand over before the player counts as gone. Tests shorten it. */
     @Volatile
     internal var sendTimeoutMs = SEND_TIMEOUT_MS
+
+    /** How often a TV is sent a frame even if nothing happens, which is how it knows that we are still here. */
+    @Volatile
+    internal var tvHeartbeatMs = TV_HEARTBEAT_MS
 
     /** The port actually bound. 0 until [start] has returned. */
     @Volatile
@@ -141,13 +152,13 @@ class RoomServer(
     fun stop(message: String? = RoomEngine.HOST_LEFT) {
         if (!stopped.compareAndSet(false, true)) return
         // The host's own goodbye may already have closed the room, so go by the connections, not the rooms.
-        val hadPlayers = connections.get() > 0
+        val hadCompany = connections.get() + tvConnections.get() > 0
         for (room in rooms.values.toList()) room.close(message)
         val running = synchronized(this) { server.also { server = null } }
         if (running != null) {
             quietly {
-                if (hadPlayers) Thread.sleep(FLUSH_MS)
-                waitUntil(MAX_FLUSH_MS) { connections.get() == 0 }
+                if (hadCompany) Thread.sleep(FLUSH_MS)
+                waitUntil(MAX_FLUSH_MS) { connections.get() + tvConnections.get() == 0 }
                 if (anyoneUnaware()) {
                     waitUntil(LINGER_MS) { !anyoneUnaware() }
                     Thread.sleep(FLUSH_MS)
@@ -213,6 +224,75 @@ class RoomServer(
         routing {
             get("/health") { call.respondText("ok") }
             webSocket(Net.WS_PATH) { accept(WebSocketLink(this)) }
+            with(TvPage) { serve() }
+            webSocket(Net.TV_WS_PATH) { acceptTv(WebSocketLink(this), call.request.queryParameters["code"].orEmpty()) }
+        }
+    }
+
+    private suspend fun acceptTv(link: MessageLink, code: String) {
+        try {
+            if (tvConnections.incrementAndGet() <= maxTvConnections(maxRooms)) showTv(link, code.trim().uppercase())
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            // The TV is gone.
+        } finally {
+            withContext(NonCancellable) { hangUp(link) }
+            tvConnections.decrementAndGet()
+        }
+    }
+
+    /** One TV, from beginning to end. It is only ever talked to: whatever it sends is thrown away. */
+    private suspend fun showTv(link: MessageLink, code: String): Unit = coroutineScope {
+        suspend fun send(message: TvMessage): Boolean = withTimeoutOrNull(sendTimeoutMs) { link.send(message.toJson()) } != null
+
+        val room = rooms[code]
+        if (room == null) {
+            val ended = synchronized(endedRooms) { endedRooms[code] }
+            send(if (ended == null) TvMessage.Closed(TvClosed.UNKNOWN_ROOM) else TvMessage.Closed(TvClosed.ENDED, ended.message))
+            return@coroutineScope
+        }
+
+        // Holds "there is news" at most once: a slow TV skips frames instead of falling behind.
+        val news = Channel<Unit>(Channel.CONFLATED)
+        val goodbye = AtomicReference<TvMessage.Closed?>(null)
+        val spectator = object : RoomEngine.Spectator {
+            override fun changed() {
+                news.trySend(Unit)
+            }
+
+            override fun closed(reason: TvClosed, message: String?) {
+                goodbye.set(TvMessage.Closed(reason, message))
+                news.close()
+            }
+        }
+        val refusal = room.watch(spectator)
+        if (refusal != null) {
+            send(TvMessage.Closed(refusal, room.closedMessage))
+            return@coroutineScope
+        }
+        val reader = launch {
+            try {
+                while (link.receive() != null) {
+                    // Nothing a TV says matters.
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (_: Exception) {
+                // Broken: the same as closed.
+            }
+            news.close()
+        }
+        try {
+            while (true) {
+                val result = withTimeoutOrNull(tvHeartbeatMs) { news.receiveCatching() }
+                if (result != null && result.isClosed) break
+                if (!send(TvMessage.Frame(room.tvFrame() ?: continue))) break
+            }
+            goodbye.get()?.let { send(it) }
+        } finally {
+            room.unwatch(spectator)
+            reader.cancel()
         }
     }
 
@@ -329,6 +409,7 @@ class RoomServer(
             is ClientMessage.ShareTheme -> room.shareTheme(playerId, message.id, message.name, message.questionCount, message.added, message.pack)
             is ClientMessage.KeepShared -> room.keepShared(playerId, message.ids)
             is ClientMessage.RequestTheme -> room.requestTheme(playerId, message.id)
+            is ClientMessage.SetTvView -> room.setTvView(playerId, message.on)
             ClientMessage.Leave -> room.leave(playerId)
             is ClientMessage.CreateRoom, is ClientMessage.JoinRoom, null -> Unit
         }
@@ -456,12 +537,15 @@ class RoomServer(
         /** Longer than the longest pause between an app's attempts to reconnect. */
         private const val LINGER_MS = 4_000L
         private const val POLL_MS = 20L
+        private const val TV_HEARTBEAT_MS = 5_000L
         private const val MAX_ENDED_ROOMS = 200
         private const val STOP_GRACE_MS = 100L
         private const val STOP_TIMEOUT_MS = 500L
 
         /** Full rooms, twice over for reconnects that overlap the old connection, plus some for mistyped codes. */
         internal fun maxConnections(maxRooms: Int): Int = maxRooms * 16 + 32
+
+        internal fun maxTvConnections(maxRooms: Int): Int = maxRooms * RoomEngine.MAX_SPECTATORS + 16
 
         fun newRoomCode(random: Random = Random.Default): String =
             String(CharArray(ROOM_CODE_LENGTH) { ROOM_CODE_ALPHABET[random.nextInt(ROOM_CODE_ALPHABET.length)] })

@@ -27,6 +27,7 @@ fun main() {
     }
     if (actualPort != port) log("Port $port was busy")
     log("Traveling Trivia room server ready: ws://<this-host>:$actualPort${Net.WS_PATH}  (health: http://<this-host>:$actualPort/health)")
+    log("TV page, once a host switches it on: http://<this-host>:$actualPort${Net.TV_PATH}?code=<room code>")
 
     // SIGTERM (docker stop) and Ctrl-C both land here: tell the players, then let the JVM exit.
     val done = CountDownLatch(1)

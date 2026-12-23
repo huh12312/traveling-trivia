@@ -290,6 +290,10 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   most 10 themes, 256 KB each and 1 MB together, 15 requests per player per minute. Host, room and guest each check them with
   `ThemeSharing` and `PackValidator`. The protocol version stays 2: older builds ignore all of this and offer nothing.
 
+- **On a TV:** a read-only page for the whole room, in the app's dark theme with the same tiles and shapes, set in very
+  large type and clear of the 5% a TV may cut off. It shows the answer for 5 to 9 seconds and then the scores.
+  What it may show, and when, is in [TV.md](TV.md).
+
 ## 7. Accessibility and pitfalls
 
 - Text contrast 4.5:1, non-text 3:1; touch targets 48dp with 8dp gaps. Verdicts are always icon plus word.

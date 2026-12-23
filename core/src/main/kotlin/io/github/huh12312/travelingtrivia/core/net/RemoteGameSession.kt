@@ -11,6 +11,9 @@ import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.github.huh12312.travelingtrivia.core.share.OutgoingTheme
 import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
 import io.github.huh12312.travelingtrivia.core.share.ThemeReply
+import io.github.huh12312.travelingtrivia.core.tv.TvClosed
+import io.github.huh12312.travelingtrivia.core.tv.TvFrames
+import io.github.huh12312.travelingtrivia.core.tv.TvMessage
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.websocket.WebSockets
@@ -25,9 +28,11 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.transformWhile
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -65,12 +70,15 @@ class RemoteGameSession private constructor(
     private val playerId: String,
     private val timings: Timings,
     private val protocolVersion: Int,
+    /** Where friends can join, for a TV to show. */
+    private val joinAddresses: () -> List<String>,
 ) : GameSession {
 
     /**
      * Plays over a WebSocket.
      *
      * @param endpoint where the server is; null (an address that could not be parsed) closes immediately with a message
+     * @param joinAddresses what [tvMessages] should tell people to type to join
      */
     constructor(
         scope: CoroutineScope,
@@ -80,11 +88,12 @@ class RemoteGameSession private constructor(
         playerId: String,
         timings: Timings = Timings(),
         protocolVersion: Int = Protocol.VERSION,
+        joinAddresses: () -> List<String> = { listOfNotNull(endpoint?.let(Net::typedAddress)) },
     ) : this(
         scope,
         listOfNotNull(endpoint).map { Route(WebSocketTransport(it, SharedHttp(timings)), timings.connectTimeoutMs) },
         endpoint?.let { "Couldn't reach a game at ${it.host}. Check the address and that you're on the same network." } ?: BAD_ADDRESS,
-        roomCode, playerName, playerId, timings, protocolVersion,
+        roomCode, playerName, playerId, timings, protocolVersion, joinAddresses,
     )
 
     /**
@@ -104,7 +113,7 @@ class RemoteGameSession private constructor(
         protocolVersion: Int = Protocol.VERSION,
     ) : this(
         scope, listOf(Route(LinkTransport(connect), timings.connectTimeoutMs)), LINK_UNREACHABLE,
-        roomCode, playerName, playerId, timings, protocolVersion,
+        roomCode, playerName, playerId, timings, protocolVersion, { emptyList() },
     )
 
     /**
@@ -119,7 +128,7 @@ class RemoteGameSession private constructor(
         playerName: String,
         playerId: String,
         timings: Timings = JoinRoute.timings(routes),
-    ) : this(scope, transports(routes, timings), unreachable(routes), roomCode, playerName, playerId, timings, Protocol.VERSION)
+    ) : this(scope, transports(routes, timings), unreachable(routes), roomCode, playerName, playerId, timings, Protocol.VERSION, { emptyList() })
 
     data class Timings(
         /** Longest wait for the connection to open, and then for the server's first reply. */
@@ -174,6 +183,14 @@ class RemoteGameSession private constructor(
 
     @Volatile
     private var unconfirmed: Unconfirmed? = null
+
+    /** The latest from [setTvView]; null until the first call. */
+    @Volatile
+    private var tvView: Boolean? = null
+    private val tvFrames = TvFrames()
+
+    /** Counts what [tvFrames] has recorded; [TV_OVER] once the session has closed. */
+    private val tvChanges = MutableStateFlow(0L)
 
     /** The last snapshot received and when. Only touched by [job]. */
     private var lastRoom: RoomSnapshot? = null
@@ -266,6 +283,20 @@ class RemoteGameSession private constructor(
 
     override fun removePlayer(playerId: String) = send(ClientMessage.RemovePlayer(playerId))
 
+    override fun setTvView(on: Boolean) {
+        tvView = on
+        send(ClientMessage.SetTvView(on))
+    }
+
+    override fun tvMessages(): Flow<TvMessage> = tvChanges.transformWhile { change ->
+        if (change == TV_OVER) {
+            emit(TvMessage.Closed(TvClosed.ENDED, (_state.value as? SessionState.Closed)?.message))
+        } else {
+            tvFrames.frame(joinAddresses())?.let { emit(TvMessage.Frame(it)) }
+        }
+        change != TV_OVER
+    }
+
     override fun leave() {
         if (!left.compareAndSet(false, true)) return
         finish(null)
@@ -288,6 +319,7 @@ class RemoteGameSession private constructor(
     private fun finish(message: String?) {
         _state.update { if (it is SessionState.Closed) it else SessionState.Closed(message) }
         _tryingAnotherRoute.value = false
+        tvChanges.value = TV_OVER
     }
 
     private sealed interface Outcome {
@@ -378,11 +410,15 @@ class RemoteGameSession private constructor(
                                     roomCode = room.roomCode
                                     lastRoom = room
                                     lastRoomAt = nowMs()
+                                    tvFrames.record(room)
+                                    tvChanges.update { if (it == TV_OVER) it else it + 1 }
                                     val lostAnswer = stillUnconfirmed(room).takeIf { first }
                                     _state.update { if (it is SessionState.Closed) it else SessionState.Active(room) }
                                     // After the state change: from here on planGame() sends for itself.
                                     if (first && room.isHost && room.phase == RoomPhase.LOBBY) plan?.let { send(ClientMessage.PlanGame(it)) }
                                     if (first) openSharing(room)
+                                    // Said before the room existed, or lost with the last connection.
+                                    if (first && room.isHost && room.tvView != null) tvView?.let { if (it != room.tvView) send(ClientMessage.SetTvView(it)) }
                                     lostAnswer?.let(::send)
                                 }
                                 is ServerMessage.Theme -> {
@@ -480,6 +516,7 @@ class RemoteGameSession private constructor(
         private const val LINK_PATIENCE_MS = 5_000L
         /** Everything ahead of a theme has to get through too, and the largest takes a while over Bluetooth. */
         private const val THEME_TIMEOUT_MS = 40_000L
+        private const val TV_OVER = -1L
         private const val LEAVE_FLUSH_MS = 500L
         private const val CLOSE_TIMEOUT_MS = 500L
     }

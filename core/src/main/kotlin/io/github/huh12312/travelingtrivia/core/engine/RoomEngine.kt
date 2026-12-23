@@ -18,6 +18,9 @@ import io.github.huh12312.travelingtrivia.core.share.SharedTheme
 import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
 import io.github.huh12312.travelingtrivia.core.share.ThemeReply
 import io.github.huh12312.travelingtrivia.core.share.ThemeSharing
+import io.github.huh12312.travelingtrivia.core.tv.TvClosed
+import io.github.huh12312.travelingtrivia.core.tv.TvFrame
+import io.github.huh12312.travelingtrivia.core.tv.TvFrames
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -63,6 +66,15 @@ class RoomEngine(
         fun closed(message: String?)
     }
 
+    /** A TV watching the room. Like a [Sink] it is called with the engine lock held. */
+    interface Spectator {
+        /** Something changed: there is a new [tvFrame] to show. */
+        fun changed()
+
+        /** Terminal. [message] is what the players were told, if the room has closed. */
+        fun closed(reason: TvClosed, message: String?)
+    }
+
     sealed interface JoinResult {
         /** [name] is the display name actually given, after trimming and de-duplication. */
         data class Joined(val playerId: String, val name: String) : JoinResult
@@ -83,6 +95,11 @@ class RoomEngine(
     }
 
     private val lock = Any()
+
+    /** Fed from the start, whether or not anyone watches, so that the awards are right however late a TV comes. */
+    private val tvFrames = TvFrames(clock)
+    private var tvView = false
+    private val spectators = LinkedHashSet<Spectator>()
     private val players = LinkedHashMap<String, Player>()
     private var hostId: String = ""
     private var phase = RoomPhase.LOBBY
@@ -274,6 +291,39 @@ class RoomEngine(
         sink.theme(id, if (refusal == null && pack != null) ThemeReply.Content(pack) else ThemeReply.Refused(refusal ?: ThemeRefusal.NOT_SHARED))
     }
 
+    /** Host only, in any phase: whether TVs may [watch]. Off to begin with; switching it off sends them away. */
+    fun setTvView(playerId: String, on: Boolean): Unit = synchronized(lock) {
+        if (closed || solo || playerId != hostId || on == tvView) return
+        lastActivityAt = clock()
+        tvView = on
+        if (!on) dismissSpectators(TvClosed.OFF, null)
+        broadcast()
+    }
+
+    /**
+     * Lets a TV look on. It takes no seat, does not keep the room open and has no say in anything.
+     * @return null when it may, in which case [Spectator.changed] has been called; otherwise why not
+     */
+    fun watch(spectator: Spectator): TvClosed? = synchronized(lock) {
+        when {
+            closed -> TvClosed.ENDED
+            !tvView -> TvClosed.OFF
+            spectators.size >= MAX_SPECTATORS -> TvClosed.FULL
+            else -> {
+                spectators += spectator
+                spectator.changed()
+                null
+            }
+        }
+    }
+
+    fun unwatch(spectator: Spectator) {
+        synchronized(lock) { spectators -= spectator }
+    }
+
+    /** What a TV should show right now. Null before anyone has joined. */
+    fun tvFrame(joinAddresses: List<String> = emptyList()): TvFrame? = tvFrames.frame(joinAddresses)
+
     /** Host only, from LOBBY. Questions beyond the configured count are tie-break reserves; see `GameSession.startGame`. */
     fun startGame(playerId: String, config: GameConfig, questions: List<GameQuestion>): Unit = synchronized(lock) {
         if (closed || playerId != hostId || phase != RoomPhase.LOBBY || questions.isEmpty()) return
@@ -353,10 +403,16 @@ class RoomEngine(
             p.sink?.closed(message)
             p.sink = null
         }
+        dismissSpectators(TvClosed.ENDED, message)
         onClosed(this)
     }
 
     // ---- everything below runs with the lock held ----
+
+    private fun dismissSpectators(reason: TvClosed, message: String?) {
+        for (spectator in spectators) spectator.closed(reason, message)
+        spectators.clear()
+    }
 
     private fun detach(player: Player) {
         player.sink = null
@@ -587,23 +643,23 @@ class RoomEngine(
         val round = if (inRound) roundState(now) else null
         val sharing = if (solo) null else shared.values.map { it.summary }
         val game = if (inRound && inTieBreak) summary?.copy(totalQuestions = index + 1) else summary
-        for (p in players.values) {
-            val sink = p.sink ?: continue
-            sink.snapshot(
-                RoomSnapshot(
-                    roomCode = roomCode,
-                    phase = phase,
-                    youId = p.id,
-                    hostId = hostId,
-                    players = states,
-                    game = game,
-                    round = round?.copy(yourAnswer = p.answer),
-                    solo = solo,
-                    planned = if (phase == RoomPhase.LOBBY) planned else null,
-                    sharedThemes = sharing,
-                ),
-            )
-        }
+        // As it looks to nobody in particular; each player gets their own copy.
+        val room = RoomSnapshot(
+            roomCode = roomCode,
+            phase = phase,
+            youId = "",
+            hostId = hostId,
+            players = states,
+            game = game,
+            round = round,
+            solo = solo,
+            planned = if (phase == RoomPhase.LOBBY) planned else null,
+            sharedThemes = sharing,
+            tvView = if (solo) null else tvView,
+        )
+        if (!solo) tvFrames.record(room)
+        for (p in players.values) p.sink?.snapshot(room.copy(youId = p.id, round = round?.copy(yourAnswer = p.answer)))
+        for (spectator in spectators) spectator.changed()
     }
 
     private fun roundState(now: Long): RoundState {
@@ -650,6 +706,9 @@ class RoomEngine(
         const val ENDED = "This game has ended"
         const val HOST_LEFT = "The host ended the game"
         const val HOST_GONE = "The host lost connection, so the game has ended"
+
+        /** A television, a laptop and a couple to spare. */
+        const val MAX_SPECTATORS = 4
 
         const val REMOVED = "The host removed you from the game"
         internal const val MAX_REMOVED = 32

@@ -5,7 +5,10 @@ import io.github.huh12312.travelingtrivia.core.model.GameQuestion
 import io.github.huh12312.travelingtrivia.core.share.OutgoingTheme
 import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
 import io.github.huh12312.travelingtrivia.core.share.ThemeReply
+import io.github.huh12312.travelingtrivia.core.tv.TvMessage
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.emptyFlow
 
 /**
  * One player's connection to a game, solo or multiplayer. The UI observes [state] and calls the
@@ -69,6 +72,23 @@ interface GameSession {
      * another device, so check it with `ThemeSharing.problem` before keeping it.
      */
     suspend fun requestTheme(id: String): ThemeReply = ThemeReply.Refused(ThemeRefusal.NO_ANSWER)
+
+    /**
+     * Host only, in any phase: lets TVs watch this room (see `Net.tvUrl` and `HostedGame.tvUrls`), or sends them away.
+     * Off in a new room. [RoomSnapshot.tvView] says how it stands; while that is null, the server cannot do it and this
+     * has no effect. The setting outlasts a dropped connection. It has no bearing on [tvMessages].
+     */
+    fun setTvView(on: Boolean) {}
+
+    /**
+     * What a TV should show of this room, for passing on to a screen by other means, such as Google Cast: send each
+     * message on as `TvMessage.toJson()`. Contains nothing personal to this player, their own answer included.
+     *
+     * Every collector gets the whole picture at once and then a new one after each change, with times as of when it is
+     * delivered. A slow one skips to the latest. Ends with a `TvMessage.Closed` when the session does. Works without
+     * [setTvView] and whatever the age of the server. Empty for solo games.
+     */
+    fun tvMessages(): Flow<TvMessage> = emptyFlow()
 
     /** Leave the room and release all resources. If the host leaves, the room closes for everyone. */
     fun leave()

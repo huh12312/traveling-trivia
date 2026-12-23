@@ -20,6 +20,8 @@ import kotlinx.serialization.json.Json
  *
  * The `playerId` a device sends is its private key to its seat. Snapshots identify players by a different,
  * per-room id derived from it, so nobody can take over a seat with what they see on their own screen.
+ *
+ * TVs are not players and speak something else, on their own endpoint: see `TvMessage` and [Net.TV_WS_PATH].
  */
 object Protocol {
     /** Bump on any change an older app could not understand. */
@@ -102,6 +104,11 @@ sealed interface ClientMessage {
     @Serializable
     @SerialName("getTheme")
     data class RequestTheme(val id: String) : ClientMessage
+
+    /** Host only, in any phase: whether TVs may watch. Older servers ignore it. */
+    @Serializable
+    @SerialName("tvView")
+    data class SetTvView(val on: Boolean) : ClientMessage
 
     @Serializable
     @SerialName("leave")

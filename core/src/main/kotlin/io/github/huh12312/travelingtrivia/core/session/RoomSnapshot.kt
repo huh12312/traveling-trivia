@@ -41,6 +41,11 @@ data class RoomSnapshot(
     val planned: GameSummary? = null,
     /** The host's own themes that friends may keep. Null in solo games and from a server too old to pass themes on. */
     val sharedThemes: List<SharedTheme>? = null,
+    /**
+     * Whether TVs may watch this room; see `GameSession.setTvView`. Null in solo games and from a server too old to
+     * serve a TV.
+     */
+    val tvView: Boolean? = null,
 ) {
     val isHost: Boolean get() = youId == hostId
     val you: PlayerState? get() = players.firstOrNull { it.id == youId }
