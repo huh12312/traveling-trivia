@@ -401,6 +401,22 @@ class RoomEngineTest {
     }
 
     @Test
+    fun `a name that looks blank or breaks the layout is put right`() = runTest {
+        val engine = room()
+        val host = engine.seat("h", "a\u2028b\u2029c")
+        assertEquals("a b c", host.last.player("h").name)
+        // Combining marks, Hangul filler and tag characters, from the security test.
+        val cases = listOf(
+            "Z\u0300\u0301\u0302\u0303\u0304\u0305\u0306\u0307\u0308\u0309" to "Z\u0300\u0301\u0302", "\u3164" to "Player",
+            "\uDB40\uDC41\uDB40\uDC42" to "Player 2", "\u061C\u061C" to "Player 3",
+        )
+        cases.forEachIndexed { i, (typed, shown) ->
+            engine.seat("p$i", typed)
+            assertEquals(shown, host.last.player("p$i").name)
+        }
+    }
+
+    @Test
     fun `auto advance is a multiplayer setting and never moves a solo player on`() = runTest {
         val engine = room(solo = true, code = "")
         val me = engine.seat("me")
