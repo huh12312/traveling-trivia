@@ -1,7 +1,8 @@
 # Traveling Trivia
 
 Themed trivia for Android phones and tablets. Play solo, or with up to eight friends: one phone hosts
-the game and everyone else joins it over the same Wi-Fi, with no account and no server to set up.
+the game and everyone else joins it over Wi-Fi, Bluetooth or the internet, with no account and no server
+you have to set up.
 
 - **Eleven bundled themes**, 200 fact-checked questions each (2,200 in all): Harry Potter, Sailor Moon,
   Lord of the Rings, Pokémon, Disney, Pixar, Frozen, Cars, Shrek, Super Mario and The Legend of Zelda.
@@ -12,10 +13,29 @@ the game and everyone else joins it over the same Wi-Fi, with no account and no 
 - **Fair questions**: a game never includes one question that gives away another, and you can flag
   anything that looks wrong and send the report back.
 - **Make your own themes**: paste your own Claude, OpenAI or OpenRouter API key and the app researches
-  a topic and writes new questions for it.
+  a topic and writes new questions for it. Friends you play with can keep the themes you made.
 
 Traveling Trivia is an unofficial, fan-made game. It is not affiliated with, endorsed by, or sponsored
 by the owners of any franchise its questions are about, and it contains no franchise artwork or logos.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.png" width="24%" alt="Home screen with Play solo, Host a game and Join a game">
+  <img src="docs/screenshots/themes.png" width="24%" alt="Theme list showing the bundled themes">
+  <img src="docs/screenshots/setup.png" width="24%" alt="Game setup: themes, number of questions, difficulty and answer style">
+  <img src="docs/screenshots/question.png" width="24%" alt="A multiple-choice question with the timer running">
+</p>
+<p align="center">
+  <img src="docs/screenshots/answer.png" width="24%" alt="A correct answer with its points and explanation">
+  <img src="docs/screenshots/lobby-host.png" width="24%" alt="The host's lobby with the room code and joining options">
+  <img src="docs/screenshots/scoreboard.png" width="24%" alt="After a question in a hosted game: who picked what">
+  <img src="docs/screenshots/results.png" width="24%" alt="Final results with a podium and awards">
+</p>
+<p align="center">
+  <img src="docs/screenshots/tablet-question.png" width="49%" alt="A question on a tablet">
+  <img src="docs/screenshots/tablet-scoreboard.png" width="49%" alt="Answer and scoreboard side by side on a tablet">
+</p>
 
 ## Install
 
@@ -26,29 +46,65 @@ Requires Android 8.0 or newer.
 
 ## Playing with friends
 
-One person taps **Host a game**, picks the settings, and gets a four-letter room code.
+One person taps **Host a game**, picks the settings, and gets a four-letter room code. Up to eight
+people can play. There are five ways for everyone else to reach that game; pick the first one that
+fits where you are.
 
-| Where your friends are | How they join |
-|---|---|
-| On the same Wi-Fi | **Join a game** → the host's game appears in the list → tap it. |
-| Same Wi-Fi, but the game doesn't appear | Some routers block device discovery. Type the address and room code shown on the host's lobby screen. |
-| No Wi-Fi at all (a car, a plane) | The host turns on **Let friends join without Wi-Fi** in the lobby. Friends sitting close by choose **Join a game**, allow Bluetooth search, and tap the game. See below. |
-| Somewhere else, and you all use [Tailscale](https://tailscale.com) | Type the host's Tailscale address (shown on the host's lobby screen) and the room code. |
-| Somewhere else, no Tailscale | Run the room server below and share its public address. |
+| | Way to connect | Use it when | What it needs | Where the game runs |
+|---|---|---|---|---|
+| 1 | **Same Wi-Fi** | You are all in one home, office or hotel room | Everyone on the same Wi-Fi network | On the host's phone |
+| 2 | **Phone hotspot** | There is no Wi-Fi, but someone can share theirs | Friends join the host's hotspot | On the host's phone |
+| 3 | **Bluetooth** | No network at all: a car, a plane, a campsite | Bluetooth on, Google Play services, players close together | On the host's phone |
+| 4 | **Tailscale** | You are in different places and all use [Tailscale](https://tailscale.com) | Everyone signed in to the same Tailscale network | On the host's phone |
+| 5 | **Room server** | You are in different places and not everyone has Tailscale | One always-on computer running the room server, with a public address | On that computer |
 
-Tapping a game in the list tries every way to reach the host, first over the network (Tailscale included)
-and then over Bluetooth if it was found that way too, so a VPN or a guest Wi-Fi that keeps devices apart need not stop you.
+In options 1 to 4 the host's phone *is* the game server, so the host should keep the app open until
+the game ends. Nothing needs to be installed or run anywhere else.
 
-The host's phone is the game server, so the host should keep the app open until the game ends.
+Tapping a game in the **Join a game** list tries every way to reach the host: first over the network
+(Tailscale included), then over Bluetooth if the game was found that way too. A VPN or a guest Wi-Fi
+that keeps devices apart need not stop you.
 
-### Keeping a friend's themes
+### 1. Same Wi-Fi
 
-If the host plays with themes they made, or questions they added to a bundled one, friends in the room can
-tap **Save** in the lobby or on the final scores to keep them for good, play them offline and pass them on in
-their own games. The host can turn this off with **Let friends keep my themes** in the lobby. A theme can't be
-saved while a game is on, since it holds the answers.
+Friends open **Join a game**, see the host's game in the list, and tap it. That is all.
 
-### Without Wi-Fi
+If the game doesn't appear, the router is probably blocking device discovery (common on guest and hotel
+networks). Friends can still join by typing the address and room code shown on the host's lobby screen.
+If the network keeps devices from talking to each other at all, use the hotspot or Bluetooth instead.
+
+Connections on a local network are not encrypted, so play on networks you trust.
+
+### 2. Phone hotspot
+
+The host turns on their phone's hotspot and hosts as usual; friends connect to the hotspot and join
+exactly as on Wi-Fi. No mobile data is used by the game itself. This has not been tested as widely as
+the other options: if the game doesn't appear, type the address from the host's lobby, or use Bluetooth.
+
+### 3. Bluetooth, with no network at all
+
+The host turns on **Let friends join without Wi-Fi** in the lobby. Friends sitting close by choose
+**Join a game**, allow the Bluetooth search, and tap the game. Wi-Fi and Bluetooth players can share a
+room. Details and limits are under [Bluetooth details](#without-wi-fi-bluetooth-details) below.
+
+### 4. Tailscale, between different networks
+
+If everyone has [Tailscale](https://tailscale.com) on their phone and is in the same Tailscale network,
+the host's lobby shows a second address labelled **From anywhere with Tailscale**. Friends type that
+address and the room code in **Join a game**. This works from anywhere, including over mobile data,
+and Tailscale encrypts the connection.
+
+A phone cannot publish itself to people *outside* Tailscale (Tailscale's Android app has no Funnel),
+which is what the room server is for.
+
+### 5. A room server, for friends anywhere
+
+When friends are scattered and don't share a Tailscale network, run the small room server on any
+always-on computer and give it a public address. Every phone, the host's included, connects out to it,
+so it works from any Wi-Fi or mobile data. Setup is under
+[A room server for friends anywhere](#optional-a-room-server-for-friends-anywhere) below.
+
+### Without Wi-Fi: Bluetooth details
 
 Playing with no network uses Bluetooth, through Google's Nearby Connections. Wi-Fi and Bluetooth
 players can share a room. Anyone close by can join, so the host can remove a player at any time, and
@@ -86,6 +142,17 @@ type the same address and the room code.
 The server has no accounts and no rate limiting. A room code is all it takes to join a game, so share
 the address only with people you want to play with.
 
+## Keeping a friend's themes
+
+If the host plays with themes they made, or questions they added to a bundled one, friends in the room can
+tap **Save** in the lobby or on the final scores to keep them for good, play them offline and pass them on in
+their own games. The host can turn this off with **Let friends keep my themes** in the lobby. A theme can't be
+saved while a game is on, since it holds the answers.
+
+<p align="center">
+  <img src="docs/screenshots/tablet-lobby.png" width="70%" alt="A guest's lobby offering to save the host's theme">
+</p>
+
 ## Creating themes with AI
 
 In **Settings → AI question writer**, choose Claude, OpenAI or OpenRouter and paste an API key. Then use
@@ -111,7 +178,7 @@ Requirements: JDK 21 and the Android SDK (API 37.2 platform).
 python3 tools/validate_packs.py       # check the question packs
 ```
 
-Pushing a tag such as `v0.1.0` makes GitHub Actions build a signed APK and attach it to a release.
+Pushing a tag such as `v0.2.0` makes GitHub Actions build a signed APK and attach it to a release.
 Signing needs the `TT_KEYSTORE_BASE64`, `TT_KEYSTORE_PASSWORD`, `TT_KEY_ALIAS` and `TT_KEY_PASSWORD`
 repository secrets; without them CI still builds an unsigned APK.
 
