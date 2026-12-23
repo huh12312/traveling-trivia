@@ -58,6 +58,8 @@ import java.util.concurrent.atomic.AtomicBoolean
  *   lost with the connection, so it is sent again on coming back, if the same question is still open and unanswered.
  * - Cancelling [scope] releases everything, like [leave].
  *
+ * What the server gets to see is an id for this room only, never the install's secret: see [PlayerIds].
+ *
  * @param roomCode the room to join, or null to create a new room and become its host
  */
 class RemoteGameSession private constructor(
@@ -67,7 +69,8 @@ class RemoteGameSession private constructor(
     private val unreachable: String,
     roomCode: String?,
     private val playerName: String,
-    private val playerId: String,
+    installSecret: String,
+    seatKey: String?,
     private val timings: Timings,
     private val protocolVersion: Int,
     /** Where friends can join, for a TV to show. */
@@ -78,6 +81,8 @@ class RemoteGameSession private constructor(
      * Plays over a WebSocket.
      *
      * @param endpoint where the server is; null (an address that could not be parsed) closes immediately with a message
+     * @param installSecret known to nobody but this install, and the same each time. It is not sent anywhere
+     * @param seatKey the [RemoteGameSession.seatKey] of the session that created the room, to come back as its host
      * @param joinAddresses what [tvMessages] should tell people to type to join
      */
     constructor(
@@ -85,15 +90,16 @@ class RemoteGameSession private constructor(
         endpoint: Endpoint?,
         roomCode: String?,
         playerName: String,
-        playerId: String,
+        installSecret: String,
         timings: Timings = Timings(),
         protocolVersion: Int = Protocol.VERSION,
+        seatKey: String? = null,
         joinAddresses: () -> List<String> = { listOfNotNull(endpoint?.let(Net::typedAddress)) },
     ) : this(
         scope,
         listOfNotNull(endpoint).map { Route(WebSocketTransport(it, SharedHttp(timings)), timings.connectTimeoutMs) },
         endpoint?.let { "Couldn't reach a game at ${it.host}. Check the address and that you're on the same network." } ?: BAD_ADDRESS,
-        roomCode, playerName, playerId, timings, protocolVersion, joinAddresses,
+        roomCode, playerName, installSecret, seatKey, timings, protocolVersion, joinAddresses,
     )
 
     /**
@@ -108,12 +114,12 @@ class RemoteGameSession private constructor(
         connect: suspend () -> MessageLink,
         roomCode: String?,
         playerName: String,
-        playerId: String,
+        installSecret: String,
         timings: Timings = Timings(),
         protocolVersion: Int = Protocol.VERSION,
     ) : this(
         scope, listOf(Route(LinkTransport(connect), timings.connectTimeoutMs)), LINK_UNREACHABLE,
-        roomCode, playerName, playerId, timings, protocolVersion, { emptyList() },
+        roomCode, playerName, installSecret, null, timings, protocolVersion, { emptyList() },
     )
 
     /**
@@ -126,9 +132,9 @@ class RemoteGameSession private constructor(
         routes: List<JoinRoute>,
         roomCode: String,
         playerName: String,
-        playerId: String,
+        installSecret: String,
         timings: Timings = JoinRoute.timings(routes),
-    ) : this(scope, transports(routes, timings), unreachable(routes), roomCode, playerName, playerId, timings, Protocol.VERSION, { emptyList() })
+    ) : this(scope, transports(routes, timings), unreachable(routes), roomCode, playerName, installSecret, null, timings, Protocol.VERSION, { emptyList() })
 
     data class Timings(
         /** Longest wait for the connection to open, and then for the server's first reply. */
@@ -151,6 +157,12 @@ class RemoteGameSession private constructor(
 
     @Volatile
     private var roomCode: String? = roomCode?.trim()?.uppercase()
+
+    /**
+     * What gets this player back into their seat, and the only thing about this install that the server is told. For a
+     * room this session created it is random, so to come back to that one in a new session it has to be remembered.
+     */
+    val seatKey: String = seatKey ?: this.roomCode?.let { PlayerIds.forRoom(installSecret, it) } ?: PlayerIds.forNewRoom()
 
     /** Commands waiting for the writer of the current connection. Emptied whenever a new connection opens. */
     private val outbox = Channel<ClientMessage>(Channel.UNLIMITED)
@@ -384,9 +396,9 @@ class RemoteGameSession private constructor(
                 }
                 val code = roomCode
                 val hello = if (code == null) {
-                    ClientMessage.CreateRoom(protocolVersion, playerId, playerName)
+                    ClientMessage.CreateRoom(protocolVersion, seatKey, playerName)
                 } else {
-                    ClientMessage.JoinRoom(protocolVersion, code, playerId, playerName)
+                    ClientMessage.JoinRoom(protocolVersion, code, seatKey, playerName)
                 }
                 withTimeoutOrNull(route.timeoutMs) { link.send(Protocol.encode(hello)) } ?: return Outcome.Dropped(false)
 
@@ -410,7 +422,8 @@ class RemoteGameSession private constructor(
                                     joined = true
                                     _tryingAnotherRoute.value = false
                                     connected = true
-                                    roomCode = room.roomCode
+                                    // Only for a room just created: a server has no business sending us to another one.
+                                    if (roomCode == null) roomCode = room.roomCode
                                     lastRoom = room
                                     lastRoomAt = nowMs()
                                     tvFrames.record(room)
@@ -567,6 +580,9 @@ private class SharedHttp(private val timings: RemoteGameSession.Timings) {
         install(WebSockets) { pingIntervalMillis = timings.pingMs }
         engine {
             config {
+                // A redirect could lead from wss to ws. Ktor has these off as well, but it matters too much to leave to a default.
+                followRedirects(false)
+                followSslRedirects(false)
                 connectTimeout(timings.connectTimeoutMs, TimeUnit.MILLISECONDS)
                 pingInterval(timings.pingMs, TimeUnit.MILLISECONDS)
             }

@@ -17,6 +17,7 @@ import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.github.huh12312.travelingtrivia.core.session.Sessions
 import io.github.huh12312.travelingtrivia.data.FlagNote
 import io.github.huh12312.travelingtrivia.data.FlagReason
+import io.github.huh12312.travelingtrivia.data.HostedSeat
 import io.github.huh12312.travelingtrivia.data.PackRepository
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
@@ -182,15 +183,19 @@ class GameHolder(
             if (serverAddress != null) {
                 val endpoint = Net.parseAddress(serverAddress)
                 // A null room code asks the server to create a room and make this player its host.
-                val remote = RemoteGameSession(scope, endpoint, roomCode = null, playerName = me.playerName, playerId = me.playerId)
+                val remote = RemoteGameSession(scope, endpoint, roomCode = null, playerName = me.playerName, installSecret = settings.installSecret())
                 _hostInfo.value = HostInfo(endpoint?.port ?: Net.DEFAULT_PORT, "", emptyList(), serverAddress = serverAddress.trim())
                 _hosting.value = Hosting(remote, browsers = null)
                 attach(remote)
+                if (endpoint != null) scope.launch {
+                    val first = remote.state.first { it !is SessionState.Connecting }
+                    if (first is SessionState.Active) settings.rememberHostedSeat(HostedSeat(endpoint.url, first.room.roomCode, remote.seatKey))
+                }
                 return@launch
             }
             try {
                 // Binding the port and waiting for the room must not hold up the main thread.
-                val hosted = withContext(Dispatchers.Default) { Sessions.host(scope, me.playerName, me.playerId) }
+                val hosted = withContext(Dispatchers.Default) { Sessions.host(scope, me.playerName, settings.installSecret()) }
                 _hostInfo.value = HostInfo(hosted.port, hosted.roomCode, localAddresses())
                 bluetooth.roomOpened(HostRoom(NearbyAdvert(hosted.roomCode, me.playerName), hosted::attach))
                 _hosting.value = Hosting(hosted.session, hosted.tvAudio)
@@ -211,7 +216,8 @@ class GameHolder(
         starter = scope.launch {
             val me = settings.current()
             val name = playerName?.takeIf { it.isNotBlank() } ?: me.playerName
-            attach(Sessions.join(scope, address.trim(), roomCode.trim().uppercase(), name, me.playerId))
+            val seatKey = Net.parseAddress(address)?.let { settings.hostedSeatKey(it.url, roomCode) }
+            attach(Sessions.join(scope, address.trim(), roomCode.trim().uppercase(), name, settings.installSecret(), seatKey))
         }
     }
 
@@ -224,7 +230,7 @@ class GameHolder(
             val me = settings.current()
             val name = playerName?.takeIf { it.isNotBlank() } ?: me.playerName
             val routes = game.routes(BluetoothPlay.CONNECT_TIMEOUT_MS) { bluetooth.guest.connect(game.roomCode) }
-            attach(Sessions.join(scope, routes, game.roomCode, name, me.playerId))
+            attach(Sessions.join(scope, routes, game.roomCode, name, settings.installSecret()))
         }
     }
 

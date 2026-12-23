@@ -76,7 +76,7 @@ class RoomServerEndToEndTest {
     private fun endpoint(port: Int) = checkNotNull(Net.parseAddress("127.0.0.1:$port"))
 
     private fun create(port: Int, name: String, id: String): GameSession =
-        RemoteGameSession(scope, endpoint(port), roomCode = null, playerName = name, playerId = id)
+        RemoteGameSession(scope, endpoint(port), roomCode = null, playerName = name, installSecret = id)
 
     private fun awaitRoom(session: GameSession, what: String, predicate: (RoomSnapshot) -> Boolean): RoomSnapshot = runBlocking {
         try {
@@ -463,7 +463,9 @@ class RoomServerEndToEndTest {
         assertTrue(spy.frames.none { "host-secret" in it || "mallory-secret" in it }, "a private id was sent to another player")
 
         // The real host, who knows the private id, can still come back to the host's seat.
-        val again = Sessions.join(scope, "127.0.0.1:$port", code, "Host", "host-secret")
+        val key = (host as RemoteGameSession).seatKey
+        assertTrue(spy.frames.none { key in it })
+        val again = Sessions.join(scope, "127.0.0.1:$port", code, "Host", "host-secret", key)
         assertTrue(awaitPhase(again, RoomPhase.LOBBY).isHost)
     }
 

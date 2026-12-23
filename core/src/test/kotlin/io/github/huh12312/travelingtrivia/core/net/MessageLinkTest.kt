@@ -333,7 +333,7 @@ class MessageLinkTest {
         val silent = Sessions.join(scope, { mine }, "BCDF", "Ann", "ann-id", quick)
         assertEquals(SessionState.Closed(RemoteGameSession.LINK_UNREACHABLE), awaitClosed(silent))
         runBlocking {
-            assertEquals(hello("BCDF", "Ann").replace("Ann-id", "ann-id"), theirs.receive())
+            assertEquals(hello("BCDF", "Ann").replace("Ann-id", PlayerIds.forRoom("ann-id", "BCDF")), theirs.receive())
             assertNull(theirs.receive(), "the session closes the links it was given")
         }
     }

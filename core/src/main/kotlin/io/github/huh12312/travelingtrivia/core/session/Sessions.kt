@@ -1,9 +1,11 @@
 package io.github.huh12312.travelingtrivia.core.session
 
+import io.github.huh12312.travelingtrivia.core.net.ClientAddresses
 import io.github.huh12312.travelingtrivia.core.net.Endpoint
 import io.github.huh12312.travelingtrivia.core.net.JoinRoute
 import io.github.huh12312.travelingtrivia.core.net.MessageLink
 import io.github.huh12312.travelingtrivia.core.net.Net
+import io.github.huh12312.travelingtrivia.core.net.PlayerIds
 import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
 import io.github.huh12312.travelingtrivia.core.net.RoomServer
 import io.github.huh12312.travelingtrivia.core.tv.TvAudio
@@ -30,17 +32,17 @@ object Sessions {
      * [HostedGame.port]. The server stops when the session ends for any reason: [GameSession.leave],
      * [HostedGame.close], or [scope] being cancelled.
      *
-     * @param playerId a stable id for this install (e.g. a stored UUID), so the host can be recognised again
+     * @param installSecret a stored random secret of this install. It never leaves the device: see [PlayerIds]
      * @param port preferred port; the next nine are tried if it is busy
      * @throws IOException when no port could be bound or the room could not be created
      */
     suspend fun host(
         scope: CoroutineScope,
         playerName: String,
-        playerId: String,
+        installSecret: String,
         port: Int = Net.DEFAULT_PORT,
     ): HostedGame {
-        val server = RoomServer(requestedPort = port, maxRooms = 1)
+        val server = RoomServer(requestedPort = port, maxRooms = 1, clients = ClientAddresses.PEER)
         val stopped = AtomicBoolean(false)
         val stopServer = {
             // stop() waits for goodbyes to flush, so it gets its own thread rather than the caller's.
@@ -57,7 +59,7 @@ object Sessions {
         // The server is on this device, so a slow first reply means a slow start (the first game after an install
         // has all of the networking code to load), not an unreachable host: wait far longer than for a friend's game.
         val remote = RemoteGameSession(
-            scope, loopback, roomCode = null, playerName = playerName, playerId = playerId,
+            scope, loopback, roomCode = null, playerName = playerName, installSecret = installSecret,
             timings = RemoteGameSession.Timings(connectTimeoutMs = HOST_START_TIMEOUT_MS),
             joinAddresses = { Net.localAddresses().map { if (actualPort == Net.DEFAULT_PORT) it.address else "${it.address}:$actualPort" } },
         )
@@ -94,15 +96,18 @@ object Sessions {
      *
      * @param address anything [Net.parseAddress] accepts: a LAN or Tailscale IP, a host name, or a `ws(s)://` / `http(s)://` URL
      * @param roomCode the four letters shown on the host's screen (case and surrounding spaces are ignored)
-     * @param playerId a stable id for this install, which is what lets a dropped player back into their seat
+     * @param installSecret a stored random secret of this install, from which follows what lets a dropped player back into
+     * their seat. It never leaves the device: see [PlayerIds]
+     * @param seatKey to come back as the host of a room on a room server: the [RemoteGameSession.seatKey] of the session that created it
      */
     fun join(
         scope: CoroutineScope,
         address: String,
         roomCode: String,
         playerName: String,
-        playerId: String,
-    ): GameSession = RemoteGameSession(scope, Net.parseAddress(address), roomCode, playerName, playerId)
+        installSecret: String,
+        seatKey: String? = null,
+    ): GameSession = RemoteGameSession(scope, Net.parseAddress(address), roomCode, playerName, installSecret, seatKey = seatKey)
 
     /**
      * Joins a friend's game over links from [connect] instead of the network. Otherwise the same as joining by address.
@@ -116,9 +121,9 @@ object Sessions {
         connect: suspend () -> MessageLink,
         roomCode: String,
         playerName: String,
-        playerId: String,
+        installSecret: String,
         timings: RemoteGameSession.Timings = RemoteGameSession.Timings(),
-    ): GameSession = RemoteGameSession(scope, connect, roomCode, playerName, playerId, timings)
+    ): GameSession = RemoteGameSession(scope, connect, roomCode, playerName, installSecret, timings)
 
     /**
      * Joins a friend's game that may be reachable in several ways, trying [routes] in order. The first on which the host
@@ -130,9 +135,9 @@ object Sessions {
         routes: List<JoinRoute>,
         roomCode: String,
         playerName: String,
-        playerId: String,
+        installSecret: String,
         timings: RemoteGameSession.Timings = JoinRoute.timings(routes),
-    ): RemoteGameSession = RemoteGameSession(scope, routes, roomCode, playerName, playerId, timings)
+    ): RemoteGameSession = RemoteGameSession(scope, routes, roomCode, playerName, installSecret, timings)
 
     private val SERVER_WATCH = CoroutineScope(Dispatchers.Default)
 }

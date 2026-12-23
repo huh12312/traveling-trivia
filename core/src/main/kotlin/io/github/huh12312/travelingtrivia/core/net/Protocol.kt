@@ -19,7 +19,9 @@ import kotlinx.serialization.json.Json
  * a single [ServerMessage.Closed] explaining why not. `Closed` is always the last message on a connection.
  *
  * The `playerId` a device sends is its private key to its seat. Snapshots identify players by a different,
- * per-room id derived from it, so nobody can take over a seat with what they see on their own screen.
+ * per-room id derived from it, so nobody can take over a seat with what they see on their own screen. Since version 0.9
+ * of the app a device sends a different one to every room; [PlayerIds] says why, and what someone who
+ * reads along on an unencrypted connection can still do. To a server it is just some text of up to 64 characters.
  *
  * TVs are not players and speak something else, on their own endpoint: see `TvMessage` and [Net.TV_WS_PATH].
  */

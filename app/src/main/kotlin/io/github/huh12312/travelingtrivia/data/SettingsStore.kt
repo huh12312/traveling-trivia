@@ -12,6 +12,7 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
+import io.github.huh12312.travelingtrivia.core.net.PlayerIds
 import io.github.huh12312.travelingtrivia.llm.LlmProvider
 import io.github.huh12312.travelingtrivia.update.Release
 import io.github.huh12312.travelingtrivia.update.UpdateMemory
@@ -26,15 +27,15 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.serialization.json.Json
 import java.io.IOException
-import java.util.UUID
 import kotlin.random.Random
 
 private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
 
+/** Apart from the settings because it is left out of backups; see res/xml/backup_rules.xml, which has its file name. */
+private val Context.identityDataStore: DataStore<Preferences> by preferencesDataStore(name = "identity")
+
 data class AppSettings(
     val playerName: String,
-    /** Stable id for this install, so a player who drops and rejoins a room keeps their score. */
-    val playerId: String,
     /** The options used for the last solo game; Quick play repeats them and the solo setup screen starts from them. */
     val lastSetup: GameConfig,
     /** The options used for the last hosted game, which the host setup screen starts from; null before the first. */
@@ -80,14 +81,27 @@ enum class Appearance { NEON, LIGHT, SYSTEM }
 /** Tips shown once each, at the moment they first matter. */
 enum class Hint { SPEED_BONUS, STREAK_BONUS, TYPED_ANSWERS, JOINING }
 
-class SettingsStore internal constructor(private val store: DataStore<Preferences>, scope: CoroutineScope) : UpdateMemory {
-    constructor(context: Context, scope: CoroutineScope) : this(context.applicationContext.settingsDataStore, scope)
+/** The seat of a room this device opened on a room server. [key] is the `seatKey` of the session, [server] the address it connected to. */
+data class HostedSeat(val server: String, val roomCode: String, val key: String)
+
+class SettingsStore internal constructor(
+    private val store: DataStore<Preferences>,
+    scope: CoroutineScope,
+    private val identity: DataStore<Preferences> = store,
+) : UpdateMemory {
+    constructor(context: Context, scope: CoroutineScope) :
+        this(context.applicationContext.settingsDataStore, scope, context.applicationContext.identityDataStore)
 
     private val json = Json { ignoreUnknownKeys = true }
 
     private object Keys {
         val name = stringPreferencesKey("player_name")
-        val id = stringPreferencesKey("player_id")
+        /** Up to version 0.8.0: an id that was sent to every room, and so is known to strangers. */
+        val oldId = stringPreferencesKey("player_id")
+        val secret = stringPreferencesKey("install_secret")
+        val hostedServer = stringPreferencesKey("hosted_server")
+        val hostedCode = stringPreferencesKey("hosted_code")
+        val hostedKey = stringPreferencesKey("hosted_key")
         val setup = stringPreferencesKey("last_setup")
         val hostSetup = stringPreferencesKey("last_host_setup")
         val haptics = booleanPreferencesKey("haptics")
@@ -118,20 +132,51 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         .stateIn(scope, SharingStarted.Eagerly, null)
 
     init {
-        // Give a first-run install its identity and default name.
+        // Give a first-run install its default name.
         scope.launch {
             store.edit { p ->
-                if (p[Keys.id].isNullOrBlank()) p[Keys.id] = UUID.randomUUID().toString()
+                p.remove(Keys.oldId)
                 if (p[Keys.name].isNullOrBlank()) p[Keys.name] = NameGenerator.random(Random.Default)
             }
         }
     }
 
-    suspend fun current(): AppSettings = settings.first { it != null && it.playerId.isNotBlank() }!!
+    suspend fun current(): AppSettings = settings.first { it != null && it.playerName.isNotBlank() }!!
+
+    /** If storage fails: better a player who loses their seat when the app restarts than one who cannot play. */
+    private val makeshiftSecret by lazy { PlayerIds.newInstallSecret() }
+
+    /**
+     * What this install proves to a room with that it has been there before. Made up here and never sent anywhere: rooms
+     * get an id derived from it, see [PlayerIds]. Not part of [AppSettings], so that it does not end up in a log by accident.
+     */
+    suspend fun installSecret(): String = try {
+        identity.edit { if (it[Keys.secret].isNullOrBlank()) it[Keys.secret] = PlayerIds.newInstallSecret() }[Keys.secret]!!
+    } catch (_: IOException) {
+        makeshiftSecret
+    }
+
+    /** Remembers the latest room opened on a room server, so that its host can return to it if the app was closed meanwhile. */
+    suspend fun rememberHostedSeat(seat: HostedSeat) {
+        try {
+            identity.edit {
+                it[Keys.hostedServer] = seat.server
+                it[Keys.hostedCode] = seat.roomCode
+                it[Keys.hostedKey] = seat.key
+            }
+        } catch (_: IOException) {
+            // Only matters if the app is closed in the middle of this game.
+        }
+    }
+
+    /** The key to the host's seat, for that room on that server only: nobody else gets to see it. */
+    suspend fun hostedSeatKey(server: String, roomCode: String): String? {
+        val p = identity.data.catch { if (it is IOException) emit(emptyPreferences()) else throw it }.first()
+        return p[Keys.hostedKey]?.takeIf { p[Keys.hostedServer] == server && p[Keys.hostedCode] == roomCode.trim().uppercase() }
+    }
 
     private fun read(p: Preferences): AppSettings = AppSettings(
         playerName = p[Keys.name].orEmpty(),
-        playerId = p[Keys.id].orEmpty(),
         lastSetup = p[Keys.setup]
             ?.let { runCatching { json.decodeFromString(GameConfig.serializer(), it) }.getOrNull() }
             ?: GameConfig(packIds = emptyList()),

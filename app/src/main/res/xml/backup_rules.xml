@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Android 11 and older. API keys are encrypted with a device-bound key, so they must never leave the device. -->
+<!-- Android 11 and older. API keys are encrypted with a device-bound key, so they must never leave the device.
+     datastore/identity holds the secret that rooms recognise this install by, which must not end up on a second device either. -->
 <full-backup-content>
     <exclude domain="sharedpref" path="ai_keys.xml" />
+    <exclude domain="file" path="datastore/identity.preferences_pb" />
 </full-backup-content>
