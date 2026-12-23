@@ -1,8 +1,10 @@
 package io.github.huh12312.travelingtrivia.net.nearby
 
+import io.github.huh12312.travelingtrivia.core.net.JoinRoute
 import io.github.huh12312.travelingtrivia.net.NearbyGame
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFalse
 import kotlin.test.assertNotNull
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
@@ -44,13 +46,27 @@ class NearbyRulesTest {
     }
 
     @Test
-    fun `a room found both ways is listed once, on Wi-Fi`() {
+    fun `a room found both ways is listed once, with both ways in`() {
         val wifi = NearbyGame("s", "Sam", "BCDF", "192.168.1.2:47600", 3, "Disney", false)
         val merged = mergeGames(listOf(wifi), listOf(NearbyAdvert("BCDF", "Sam"), NearbyAdvert("GHJK", "Alex"), NearbyAdvert("GHJK", "Alex")))
         assertEquals(listOf("Alex", "Sam"), merged.map { it.hostName })
-        assertEquals(wifi, merged[1])
-        assertTrue(merged[0].bluetooth)
+        assertEquals(wifi.copy(bluetooth = true), merged[1])
+        assertFalse(merged[1].bluetoothOnly)
+        assertEquals(listOf("192.168.1.2:47600", "bluetooth"), merged[1].routeNames())
+        assertTrue(merged[0].bluetoothOnly)
+        assertEquals(listOf("bluetooth"), merged[0].routeNames())
+        assertEquals(listOf(wifi), mergeGames(listOf(wifi), emptyList()))
         assertEquals("GHJK", merged[0].roomCode)
+    }
+
+    private fun NearbyGame.routeNames() = routes(25_000) { error("not opened") }.map { if (it is JoinRoute.Address) it.address else "bluetooth" }
+
+    @Test
+    fun `routes are tried in order and never twice, Bluetooth last`() {
+        val game = NearbyGame("s", "Sam", "BCDF", "a:1", 3, "Disney", false, bluetooth = true, otherAddresses = listOf("b:1", "a:1", "c:1", "b:1"))
+        assertEquals(listOf("a:1", "b:1", "c:1", "bluetooth"), game.routeNames())
+        assertEquals(listOf("a:1", "b:1", "c:1"), game.copy(bluetooth = false).routeNames())
+        assertEquals(25_000, (game.routes(25_000) { error("not opened") }.last() as JoinRoute.Link).timeoutMs)
     }
 
     @Test

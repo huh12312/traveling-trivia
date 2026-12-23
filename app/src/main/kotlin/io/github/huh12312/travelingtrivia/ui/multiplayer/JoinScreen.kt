@@ -52,6 +52,7 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.data.NameGenerator
+import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.ui.components.OneTimeHint
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
@@ -98,12 +99,12 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
         onJoining()
     }
 
-    fun joinOverBluetooth(roomCode: String) {
+    fun join(game: NearbyGame) {
         val clean = NameGenerator.clean(name)
         container.scope.launch {
             if (clean.isNotEmpty()) container.settings.setPlayerName(clean)
         }
-        container.game.joinOverBluetooth(roomCode, clean.ifEmpty { null })
+        container.game.join(game, clean.ifEmpty { null })
         onJoining()
     }
 
@@ -144,7 +145,7 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
         }
         NearbyGamesPanel(
             container.discovery,
-            onJoin = { game -> if (game.bluetooth) joinOverBluetooth(game.roomCode) else join(game.address, game.roomCode) },
+            onJoin = { game -> join(game) },
             bluetooth = container.bluetooth,
         )
     }

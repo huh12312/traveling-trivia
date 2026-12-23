@@ -91,7 +91,7 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
                 },
                 onJoin = { navController.navigate(Routes.JOIN) },
                 onJoinNearby = { game ->
-                    container.game.join(game.address, game.roomCode)
+                    container.game.join(game)
                     openGame()
                 },
                 onThemes = { navController.navigate(Routes.themes(BROWSE)) },

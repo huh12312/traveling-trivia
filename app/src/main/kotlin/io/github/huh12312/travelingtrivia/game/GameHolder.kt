@@ -22,6 +22,7 @@ import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.net.HostAdvert
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
+import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.HostRoom
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyAdvert
@@ -45,7 +46,8 @@ sealed interface GameUi {
     /** No game in progress. */
     data object Idle : GameUi
 
-    data class Connecting(val mode: PlayMode) : GameUi
+    /** [anotherRoute]: the first way to the game did not work, and the next one is being tried. */
+    data class Connecting(val mode: PlayMode, val anotherRoute: Boolean = false) : GameUi
 
     data class Active(
         val room: RoomSnapshot,
@@ -201,15 +203,16 @@ class GameHolder(
         }
     }
 
-    /** Joins a game found over Bluetooth. The connection is made, and restored after a drop, without any network. */
-    fun joinOverBluetooth(roomCode: String, playerName: String? = null) {
+    /** Joins a game from the list, by whichever known way in works first. */
+    fun join(game: NearbyGame, playerName: String? = null) {
         release()
         mode = PlayMode.JOIN
         _ui.value = GameUi.Connecting(PlayMode.JOIN)
         starter = scope.launch {
             val me = settings.current()
             val name = playerName?.takeIf { it.isNotBlank() } ?: me.playerName
-            attach(Sessions.join(scope, { bluetooth.guest.connect(roomCode) }, roomCode, name, me.playerId, BluetoothPlay.TIMINGS))
+            val routes = game.routes(BluetoothPlay.CONNECT_TIMEOUT_MS) { bluetooth.guest.connect(game.roomCode) }
+            attach(Sessions.join(scope, routes, game.roomCode, name, me.playerId))
         }
     }
 
@@ -235,7 +238,12 @@ class GameHolder(
     fun refreshAddresses() {
         val info = _hostInfo.value ?: return
         if (info.serverAddress != null) return
-        scope.launch { _hostInfo.value = info.copy(addresses = localAddresses()) }
+        scope.launch {
+            val addresses = localAddresses()
+            // The room may have closed meanwhile.
+            _hostInfo.update { if (it?.roomCode == info.roomCode) it.copy(addresses = addresses) else it }
+            advertise()
+        }
     }
 
     private suspend fun localAddresses(): List<LocalAddress> = withContext(Dispatchers.IO) { Net.localAddresses() }
@@ -243,7 +251,10 @@ class GameHolder(
     private fun attach(s: GameSession) {
         session = s
         collector?.cancel()
-        collector = scope.launch { s.state.collect { onState(s, it) } }
+        collector = scope.launch {
+            if (s is RemoteGameSession) launch { s.tryingAnotherRoute.collect { if (it && s.state.value is SessionState.Connecting) onState(s, SessionState.Connecting) } }
+            s.state.collect { onState(s, it) }
+        }
     }
 
     // ---- playing ----
@@ -354,7 +365,7 @@ class GameHolder(
     private fun onState(s: GameSession, state: SessionState) {
         if (session !== s) return
         when (state) {
-            SessionState.Connecting -> _ui.value = GameUi.Connecting(mode)
+            SessionState.Connecting -> _ui.value = GameUi.Connecting(mode, anotherRoute = (s as? RemoteGameSession)?.tryingAnotherRoute?.value == true)
             is SessionState.Active -> {
                 val room = state.room
                 wasConnected = true
@@ -405,6 +416,7 @@ class GameHolder(
                 players = room.players.size,
                 themes = themeNames.joinToString(", "),
                 inGame = room.phase != RoomPhase.LOBBY,
+                addresses = info.addresses,
             ),
         )
     }

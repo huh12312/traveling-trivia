@@ -1,6 +1,7 @@
 package io.github.huh12312.travelingtrivia.core.session
 
 import io.github.huh12312.travelingtrivia.core.net.Endpoint
+import io.github.huh12312.travelingtrivia.core.net.JoinRoute
 import io.github.huh12312.travelingtrivia.core.net.MessageLink
 import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
@@ -116,6 +117,20 @@ object Sessions {
         playerId: String,
         timings: RemoteGameSession.Timings = RemoteGameSession.Timings(),
     ): GameSession = RemoteGameSession(scope, connect, roomCode, playerName, playerId, timings)
+
+    /**
+     * Joins a friend's game that may be reachable in several ways, trying [routes] in order. The first on which the host
+     * answers is used, and preferred when reconnecting; if the host's answer is a refusal, that is final. The
+     * session closes as unreachable only after every route has failed.
+     */
+    fun join(
+        scope: CoroutineScope,
+        routes: List<JoinRoute>,
+        roomCode: String,
+        playerName: String,
+        playerId: String,
+        timings: RemoteGameSession.Timings = JoinRoute.timings(routes),
+    ): RemoteGameSession = RemoteGameSession(scope, routes, roomCode, playerName, playerId, timings)
 
     private val SERVER_WATCH = CoroutineScope(Dispatchers.Default)
 }

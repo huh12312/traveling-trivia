@@ -1,7 +1,6 @@
 package io.github.huh12312.travelingtrivia.net.nearby
 
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
-import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -58,6 +57,6 @@ class BluetoothPlay(
 
     companion object {
         /** Finding a host and connecting to it takes far longer over Bluetooth than on Wi-Fi. */
-        val TIMINGS = RemoteGameSession.Timings(connectTimeoutMs = 25_000, reconnectWindowMs = 60_000)
+        const val CONNECT_TIMEOUT_MS = 25_000L
     }
 }

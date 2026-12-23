@@ -36,6 +36,9 @@ One person taps **Host a game**, picks the settings, and gets a four-letter room
 | Somewhere else, and you all use [Tailscale](https://tailscale.com) | Type the host's Tailscale address (shown on the host's lobby screen) and the room code. |
 | Somewhere else, no Tailscale | Run the room server below and share its public address. |
 
+Tapping a game in the list tries every way to reach the host, first over the network (Tailscale included)
+and then over Bluetooth if it was found that way too, so a VPN or a guest Wi-Fi that keeps devices apart need not stop you.
+
 The host's phone is the game server, so the host should keep the app open until the game ends.
 
 ### Without Wi-Fi

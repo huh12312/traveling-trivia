@@ -8,6 +8,9 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import androidx.annotation.RequiresApi
+import io.github.huh12312.travelingtrivia.core.net.JoinRoute
+import io.github.huh12312.travelingtrivia.core.net.LocalAddress
+import io.github.huh12312.travelingtrivia.core.net.MessageLink
 import io.github.huh12312.travelingtrivia.core.net.Net
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -16,19 +19,30 @@ import java.net.Inet4Address
 import java.net.InetAddress
 import java.util.concurrent.Executor
 
-/** A game another device on this Wi-Fi is hosting right now. */
+/** A game another device close by is hosting right now. */
 data class NearbyGame(
     val serviceName: String,
     val hostName: String,
     val roomCode: String,
-    /** `host:port`, ready to hand to `Sessions.join`. */
+    /** `host:port`, ready to hand to `Sessions.join`. Empty if the game was only found over Bluetooth. */
     val address: String,
     val players: Int,
     val themes: String,
     val inGame: Boolean,
-    /** Found over Bluetooth: there is no [address], and [players] and [themes] are not known. */
+    /** Found over Bluetooth, perhaps as well as on Wi-Fi. */
     val bluetooth: Boolean = false,
-)
+    /** More places to try if [address] does not answer, best first, in the same form. */
+    val otherAddresses: List<String> = emptyList(),
+) {
+    /** There is no [address], and [players] and [themes] are not known. */
+    val bluetoothOnly: Boolean get() = address.isEmpty()
+
+    /** Every known way in, in the order to try them. [connect] opens a Bluetooth link to the host. */
+    fun routes(bluetoothTimeoutMs: Long, connect: suspend () -> MessageLink): List<JoinRoute> = buildList {
+        (listOf(address) + otherAddresses).filter { it.isNotEmpty() }.distinct().mapTo(this) { JoinRoute.Address(it) }
+        if (bluetooth) add(JoinRoute.Link(bluetoothTimeoutMs, connect))
+    }
+}
 
 /** What the host tells the network about its room. */
 data class HostAdvert(
@@ -38,6 +52,8 @@ data class HostAdvert(
     val players: Int,
     val themes: String,
     val inGame: Boolean,
+    /** Where this device can be reached, as shown in the lobby. */
+    val addresses: List<LocalAddress> = emptyList(),
 )
 
 /**
@@ -109,6 +125,7 @@ class LanDiscovery(context: Context) {
             setAttribute(ATTR_PLAYERS, want.players.toString())
             setAttribute(ATTR_THEMES, want.themes.truncateUtf8(120))
             setAttribute(ATTR_STATE, if (want.inGame) STATE_PLAYING else STATE_LOBBY)
+            encodeAddresses(want.addresses).takeIf { it.isNotEmpty() }?.let { setAttribute(ATTR_ADDRESSES, it) }
         }
         val listener = object : NsdManager.RegistrationListener {
             override fun onServiceRegistered(info: NsdServiceInfo) = onMain {
@@ -334,6 +351,10 @@ class LanDiscovery(context: Context) {
         const val ATTR_PLAYERS = "players"
         const val ATTR_THEMES = "themes"
         const val ATTR_STATE = "state"
+
+        /** The host's IPv4 addresses, comma-separated, all on the advertised port. Absent from older hosts. */
+        const val ATTR_ADDRESSES = "addrs"
+        const val MAX_ADDRESSES = 4
         const val STATE_LOBBY = "lobby"
         const val STATE_PLAYING = "playing"
 
@@ -347,21 +368,40 @@ class LanDiscovery(context: Context) {
             fun text(key: String) = attributes[key]?.toString(Charsets.UTF_8).orEmpty()
             val code = text(ATTR_CODE).ifEmpty { serviceName.removePrefix(SERVICE_PREFIX).take(4) }
             // IPv4 first: an IPv6 link-local address needs a scope id that does not survive being typed or shared.
-            val host = addresses.firstOrNull { it is Inet4Address }
-                ?: addresses.firstOrNull { !it.isLinkLocalAddress }
-                ?: addresses.firstOrNull()
-            val hostText = host?.hostAddress?.takeIf { it.isNotBlank() } ?: return null
-            if (code.length != 4 || port <= 0) return null
-            val address = if (':' in hostText) "[$hostText]:$port" else "$hostText:$port"
+            // One IPv6 address is enough: a phone often has several, and every dead one costs the player seconds.
+            val resolved = (addresses.filter { it is Inet4Address }.take(MAX_ADDRESSES) + listOfNotNull(addresses.firstOrNull { it !is Inet4Address && !it.isLinkLocalAddress }))
+                .ifEmpty { addresses.take(1) }
+                .mapNotNull { it.hostAddress?.takeIf(String::isNotBlank) }
+            if (resolved.isEmpty() || code.length != 4 || port <= 0) return null
+            val all = (resolved + decodeAddresses(text(ATTR_ADDRESSES))).distinct().map { if (':' in it) "[$it]:$port" else "$it:$port" }
             return NearbyGame(
                 serviceName = serviceName,
                 hostName = text(ATTR_HOST).ifEmpty { "Someone" },
                 roomCode = code.uppercase(),
-                address = address,
+                address = all.first(),
+                otherAddresses = all.drop(1),
                 players = text(ATTR_PLAYERS).toIntOrNull() ?: 1,
                 themes = text(ATTR_THEMES),
                 inGame = text(ATTR_STATE) == STATE_PLAYING,
             )
+        }
+
+        /** At most [MAX_ADDRESSES], which is far below the 255 bytes a TXT entry can hold. A Tailscale address always makes the cut. */
+        fun encodeAddresses(addresses: List<LocalAddress>): String {
+            val usable = addresses.filter { isUsableIpv4(it.address) }.distinctBy { it.address }
+            val tailscale = usable.filter { it.kind == LocalAddress.Kind.TAILSCALE }.take(1)
+            return ((usable - tailscale.toSet()).take(MAX_ADDRESSES - tailscale.size) + tailscale).joinToString(",") { it.address }
+        }
+
+        /** Never trusts what it reads: any device can advertise. */
+        fun decodeAddresses(text: String): List<String> =
+            text.split(',').map { it.trim() }.filter(::isUsableIpv4).distinct().take(MAX_ADDRESSES)
+
+        private fun isUsableIpv4(text: String): Boolean {
+            val parts = text.split('.')
+            if (parts.size != 4 || parts.any { p -> p.length !in 1..3 || p.any { it !in '0'..'9' } || p != p.toInt().toString() || p.toInt() > 255 }) return false
+            // Not "this network", loopback, multicast or broadcast.
+            return parts[0].toInt().let { it != 0 && it != 127 && it < 224 }
         }
 
         /** Cuts a string so its UTF-8 form fits a DNS-SD TXT value without splitting a character. */

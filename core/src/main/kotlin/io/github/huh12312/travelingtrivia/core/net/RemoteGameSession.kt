@@ -39,6 +39,8 @@ import java.util.concurrent.atomic.AtomicBoolean
  * - Starts in [SessionState.Connecting]. If the server cannot be reached, or refuses (wrong code,
  *   room full, version mismatch), the session ends in [SessionState.Closed] with a message for the
  *   player, within about [Timings.connectTimeoutMs].
+ * - Given several routes to the same room, it tries them in order until the server answers on one. Any answer
+ *   settles it, a refusal included. Reconnecting starts with the route that worked last and then tries the others.
  * - If the connection drops mid-session it reconnects by itself with the same player id, backing
  *   off between attempts, for [Timings.reconnectWindowMs]. Meanwhile the last snapshot stays up with
  *   this player marked `connected = false`. After that: `Closed("Lost connection to the game")`.
@@ -50,7 +52,9 @@ import java.util.concurrent.atomic.AtomicBoolean
  */
 class RemoteGameSession private constructor(
     private val scope: CoroutineScope,
-    private val transport: Transport?,
+    private val routes: List<Route>,
+    /** What to tell the player if no route works the first time. */
+    private val unreachable: String,
     roomCode: String?,
     private val playerName: String,
     private val playerId: String,
@@ -71,7 +75,12 @@ class RemoteGameSession private constructor(
         playerId: String,
         timings: Timings = Timings(),
         protocolVersion: Int = Protocol.VERSION,
-    ) : this(scope, endpoint?.let { WebSocketTransport(it, timings) }, roomCode, playerName, playerId, timings, protocolVersion)
+    ) : this(
+        scope,
+        listOfNotNull(endpoint).map { Route(WebSocketTransport(it, SharedHttp(timings)), timings.connectTimeoutMs) },
+        endpoint?.let { "Couldn't reach a game at ${it.host}. Check the address and that you're on the same network." } ?: BAD_ADDRESS,
+        roomCode, playerName, playerId, timings, protocolVersion,
+    )
 
     /**
      * Plays over links from [connect].
@@ -88,7 +97,24 @@ class RemoteGameSession private constructor(
         playerId: String,
         timings: Timings = Timings(),
         protocolVersion: Int = Protocol.VERSION,
-    ) : this(scope, LinkTransport(connect), roomCode, playerName, playerId, timings, protocolVersion)
+    ) : this(
+        scope, listOf(Route(LinkTransport(connect), timings.connectTimeoutMs)), LINK_UNREACHABLE,
+        roomCode, playerName, playerId, timings, protocolVersion,
+    )
+
+    /**
+     * Joins the room over the first of [routes] that works. Addresses that cannot be parsed are skipped.
+     *
+     * @param timings `connectTimeoutMs` is for each [JoinRoute.Address]; a [JoinRoute.Link] brings its own
+     */
+    constructor(
+        scope: CoroutineScope,
+        routes: List<JoinRoute>,
+        roomCode: String,
+        playerName: String,
+        playerId: String,
+        timings: Timings = JoinRoute.timings(routes),
+    ) : this(scope, transports(routes, timings), unreachable(routes), roomCode, playerName, playerId, timings, Protocol.VERSION)
 
     data class Timings(
         /** Longest wait for the connection to open, and then for the server's first reply. */
@@ -103,6 +129,11 @@ class RemoteGameSession private constructor(
 
     private val _state = MutableStateFlow<SessionState>(SessionState.Connecting)
     override val state: StateFlow<SessionState> = _state.asStateFlow()
+
+    private val _tryingAnotherRoute = MutableStateFlow(false)
+
+    /** True once the first route has failed and another is being tried, until the session gets in or gives up. */
+    val tryingAnotherRoute: StateFlow<Boolean> = _tryingAnotherRoute.asStateFlow()
 
     @Volatile
     private var roomCode: String? = roomCode?.trim()?.uppercase()
@@ -134,7 +165,7 @@ class RemoteGameSession private constructor(
         // Also runs when the scope was cancelled before the coroutine ever started.
         job.invokeOnCompletion {
             finish(null)
-            transport?.close()
+            routes.forEach { it.transport.close() }
         }
     }
 
@@ -192,7 +223,10 @@ class RemoteGameSession private constructor(
         if (_state.value is SessionState.Active) outbox.trySend(message)
     }
 
-    private fun finish(message: String?) = _state.update { if (it is SessionState.Closed) it else SessionState.Closed(message) }
+    private fun finish(message: String?) {
+        _state.update { if (it is SessionState.Closed) it else SessionState.Closed(message) }
+        _tryingAnotherRoute.value = false
+    }
 
     private sealed interface Outcome {
         /** The server said goodbye. */
@@ -203,25 +237,35 @@ class RemoteGameSession private constructor(
     }
 
     private suspend fun run() {
-        val transport = transport ?: return finish(BAD_ADDRESS)
+        // Loading the networking code can take seconds on a slow phone, which the short time per route has no room for.
+        if (routes.size > 1) routes.forEach { route -> runCatching { route.transport.prepare() } }
+        var order = routes
         var everJoined = false
         var lostAt = 0L
         var backoff = timings.firstBackoffMs
         while (true) {
-            val outcome = connectAndServe(transport, rejoining = everJoined)
-            if (left.get()) return
-            when (outcome) {
-                is Outcome.Ended -> return finish(outcome.message)
-                is Outcome.Dropped -> {
-                    if (outcome.joined) {
+            for ((index, route) in order.withIndex()) {
+                if (everJoined && index > 0) {
+                    val away = nowMs() - lostAt
+                    if (away >= timings.reconnectWindowMs) break
+                    // A search by radio would keep us from noticing that the usual route is back after a short dip.
+                    if (route.transport is LinkTransport && away < LINK_PATIENCE_MS.coerceAtMost(timings.reconnectWindowMs / 2)) continue
+                }
+                if (!everJoined && index > 0) _tryingAnotherRoute.value = true
+                val outcome = connectAndServe(route, rejoining = everJoined)
+                if (left.get()) return
+                when (outcome) {
+                    is Outcome.Ended -> return finish(outcome.message)
+                    is Outcome.Dropped -> if (outcome.joined) {
                         everJoined = true
                         lostAt = nowMs()
                         backoff = timings.firstBackoffMs
-                    } else if (!everJoined) {
-                        return finish(transport.unreachable)
+                        order = listOf(route) + (routes - route)
+                        break
                     }
                 }
             }
+            if (!everJoined) return finish(unreachable)
             showDisconnected()
             val remaining = timings.reconnectWindowMs - (nowMs() - lostAt)
             if (remaining <= 0) return finish(LOST_CONNECTION)
@@ -230,13 +274,13 @@ class RemoteGameSession private constructor(
         }
     }
 
-    private suspend fun connectAndServe(transport: Transport, rejoining: Boolean): Outcome {
+    private suspend fun connectAndServe(route: Route, rejoining: Boolean): Outcome {
         var joined = false
         try {
             var opened: MessageLink? = null
             try {
                 // Assigned inside, so that a link which opens just as the time runs out still gets closed.
-                withTimeoutOrNull(timings.connectTimeoutMs) { opened = transport.open() }
+                withTimeoutOrNull(route.timeoutMs) { opened = route.transport.open() }
                 val link = opened ?: return Outcome.Dropped(false)
                 while (outbox.tryReceive().isSuccess) {
                     // Commands queued while offline belonged to a moment that has passed.
@@ -247,7 +291,7 @@ class RemoteGameSession private constructor(
                 } else {
                     ClientMessage.JoinRoom(protocolVersion, code, playerId, playerName)
                 }
-                withTimeoutOrNull(timings.connectTimeoutMs) { link.send(Protocol.encode(hello)) } ?: return Outcome.Dropped(false)
+                withTimeoutOrNull(route.timeoutMs) { link.send(Protocol.encode(hello)) } ?: return Outcome.Dropped(false)
 
                 return coroutineScope {
                     val writer = launch {
@@ -260,13 +304,14 @@ class RemoteGameSession private constructor(
                         }
                     }
                     try {
-                        var message = withTimeoutOrNull(timings.connectTimeoutMs) { receive(link) }
+                        var message = withTimeoutOrNull(route.timeoutMs) { receive(link) }
                         while (message != null) {
                             when (message) {
                                 is ServerMessage.Snapshot -> {
                                     val room = message.room
                                     val first = !joined
                                     joined = true
+                                    _tryingAnotherRoute.value = false
                                     connected = true
                                     roomCode = room.roomCode
                                     lastRoom = room
@@ -324,6 +369,27 @@ class RemoteGameSession private constructor(
         const val LOST_CONNECTION = "Lost connection to the game"
         const val BAD_ADDRESS = "That address doesn't look right. Try something like 192.168.1.20"
         const val LINK_UNREACHABLE = "Couldn't reach the game. Make sure the host is nearby and the game is still open."
+        const val NETWORK_UNREACHABLE = "Couldn't reach the game over the network. This Wi-Fi may be keeping devices apart, or a VPN on " +
+            "this device may be in the way. Turn the VPN off and try again, or ask the host to turn on “Let friends join " +
+            "without Wi-Fi” and join over Bluetooth."
+        const val ALL_UNREACHABLE = "Couldn't reach the game over the network or over Bluetooth. Move closer to the host and make sure " +
+            "the game is still open. If this device uses a VPN, turn it off and try again."
+
+        private fun unreachable(routes: List<JoinRoute>): String {
+            val byNetwork = routes.any { it is JoinRoute.Address && Net.parseAddress(it.address) != null }
+            val byLink = routes.any { it is JoinRoute.Link }
+            return if (byNetwork && byLink) ALL_UNREACHABLE else if (byNetwork) NETWORK_UNREACHABLE else if (byLink) LINK_UNREACHABLE else BAD_ADDRESS
+        }
+
+        private fun transports(routes: List<JoinRoute>, timings: Timings): List<Route> {
+            val http = SharedHttp(timings)
+            return routes.mapNotNull { route ->
+                when (route) {
+                    is JoinRoute.Address -> Net.parseAddress(route.address)?.let { Route(WebSocketTransport(it, http), timings.connectTimeoutMs) }
+                    is JoinRoute.Link -> Route(LinkTransport(route.connect), route.timeoutMs)
+                }
+            }
+        }
 
         /** [room] as its own player should see it [age] ms after it arrived, now that the connection is gone. */
         internal fun offlineView(room: RoomSnapshot, age: Long): RoomSnapshot = room.copy(
@@ -340,15 +406,20 @@ class RemoteGameSession private constructor(
             },
         )
 
+        /** How long a lost connection has to be gone before a link that was not in use is tried in its place. */
+        private const val LINK_PATIENCE_MS = 5_000L
         private const val LEAVE_FLUSH_MS = 500L
         private const val CLOSE_TIMEOUT_MS = 500L
     }
 }
 
+/** One way to the server. [timeoutMs] is the longest wait for a connection to open, and then for the first reply. */
+private class Route(val transport: Transport, val timeoutMs: Long)
+
 /** How a [RemoteGameSession] gets its connections. */
 private interface Transport {
-    /** What to tell the player if the first connection fails. */
-    val unreachable: String
+    /** Does slow work that need not count towards the time [open] is given. */
+    fun prepare() {}
 
     /** Opens a new connection, or throws. */
     suspend fun open(): MessageLink
@@ -358,24 +429,29 @@ private interface Transport {
 }
 
 private class LinkTransport(private val connect: suspend () -> MessageLink) : Transport {
-    override val unreachable get() = RemoteGameSession.LINK_UNREACHABLE
     override suspend fun open(): MessageLink = connect()
 }
 
-private class WebSocketTransport(private val endpoint: Endpoint, private val timings: RemoteGameSession.Timings) : Transport {
+private class WebSocketTransport(private val endpoint: Endpoint, private val http: SharedHttp) : Transport {
+    override fun prepare() {
+        http.client()
+    }
+
+    override suspend fun open(): MessageLink = WebSocketLink(http.client().webSocketSession(endpoint.url))
+
+    override fun close() = http.close()
+}
+
+/** The one HTTP client of a session, made when first needed. */
+private class SharedHttp(private val timings: RemoteGameSession.Timings) {
     @Volatile
     private var client: HttpClient? = null
 
-    override val unreachable
-        get() = "Couldn't reach a game at ${endpoint.host}. Check the address and that you're on the same network."
-
-    override suspend fun open(): MessageLink = WebSocketLink(http().webSocketSession(endpoint.url))
-
-    override fun close() {
+    fun close() {
         client?.close()
     }
 
-    private fun http(): HttpClient = client ?: HttpClient(OkHttp) {
+    fun client(): HttpClient = client ?: HttpClient(OkHttp) {
         install(WebSockets) { pingIntervalMillis = timings.pingMs }
         engine {
             config {

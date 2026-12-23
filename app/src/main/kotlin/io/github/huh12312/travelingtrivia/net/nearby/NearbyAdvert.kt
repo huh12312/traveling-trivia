@@ -45,9 +45,10 @@ data class NearbyAdvert(val roomCode: String, val hostName: String) {
     }
 }
 
-/** One list from both searches. A room found both ways is shown once, on Wi-Fi, which is faster and says more. */
+/** One list from both searches. A room found both ways is shown once, as on Wi-Fi, which is faster and says more, with Bluetooth to fall back on. */
 fun mergeGames(wifi: List<NearbyGame>, bluetooth: List<NearbyAdvert>): List<NearbyGame> {
     val known = wifi.mapTo(HashSet()) { it.roomCode }
+    val inRange = bluetooth.mapTo(HashSet()) { it.roomCode }
     val extra = bluetooth.filter { known.add(it.roomCode) }.map {
         NearbyGame(
             serviceName = "bluetooth-${it.roomCode}",
@@ -60,5 +61,5 @@ fun mergeGames(wifi: List<NearbyGame>, bluetooth: List<NearbyAdvert>): List<Near
             bluetooth = true,
         )
     }
-    return (wifi + extra).sortedBy { it.hostName.lowercase() }
+    return (wifi.map { if (it.roomCode in inRange) it.copy(bluetooth = true) else it } + extra).sortedBy { it.hostName.lowercase() }
 }

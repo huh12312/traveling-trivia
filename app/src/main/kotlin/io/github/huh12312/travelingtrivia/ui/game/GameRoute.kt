@@ -103,7 +103,7 @@ fun GameRoute(
 
         is GameUi.Connecting -> {
             BackHandler { holder.leave() }
-            ConnectingScreen(state.mode, onCancel = holder::leave)
+            ConnectingScreen(state.mode, onCancel = holder::leave, anotherRoute = state.anotherRoute)
         }
 
         is GameUi.Closed -> {
@@ -291,7 +291,7 @@ private fun JoinSound(room: RoomSnapshot, feedback: Feedback) {
 
 /** What is on its way, in outline: a question for solo games, a lobby for the rest. */
 @Composable
-private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit) {
+private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit, anotherRoute: Boolean = false) {
     Box(
         Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing),
         contentAlignment = Alignment.TopCenter,
@@ -311,6 +311,14 @@ private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit) {
                         },
                     ),
                     style = MaterialTheme.typography.titleLarge,
+                    modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                )
+            }
+            if (anotherRoute) {
+                Text(
+                    stringResource(R.string.connecting_join_another),
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
                 )
             }

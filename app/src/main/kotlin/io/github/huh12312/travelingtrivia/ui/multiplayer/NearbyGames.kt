@@ -98,12 +98,12 @@ fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modi
 private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
     val full = game.players >= GameConfig.MAX_PLAYERS
     val status = when {
-        game.bluetooth -> stringResource(R.string.nearby_tap_to_join_bluetooth)
+        game.bluetoothOnly -> stringResource(R.string.nearby_tap_to_join_bluetooth)
         full -> stringResource(R.string.nearby_full)
         game.inGame -> stringResource(R.string.nearby_in_game)
         else -> stringResource(R.string.nearby_tap_to_join)
     }
-    val spoken = if (game.bluetooth) stringResource(R.string.nearby_row_spoken_bluetooth, game.hostName, status) else stringResource(R.string.nearby_row_spoken, game.hostName, game.themes.ifBlank { "-" }, game.players, GameConfig.MAX_PLAYERS, status)
+    val spoken = if (game.bluetoothOnly) stringResource(R.string.nearby_row_spoken_bluetooth, game.hostName, status) else stringResource(R.string.nearby_row_spoken, game.hostName, game.themes.ifBlank { "-" }, game.players, GameConfig.MAX_PLAYERS, status)
     Surface(
         onClick = onJoin,
         enabled = !full,
@@ -128,7 +128,7 @@ private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
                 }
                 Text(status, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            if (game.bluetooth) {
+            if (game.bluetoothOnly) {
                 Icon(Icons.Rounded.Bluetooth, contentDescription = null, modifier = Modifier.size(20.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
             } else Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 Icon(Icons.Rounded.Groups, contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)

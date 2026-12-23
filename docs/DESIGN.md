@@ -208,10 +208,17 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   one status line ("Bluetooth on") or the one thing in the way, with a button to the right system screen. With no
   Wi-Fi address the room-code card points to Bluetooth instead of showing an empty address.
 - **Finding Bluetooth games:** they share the list with Wi-Fi games on the Join screen, marked "Bluetooth" and
-  without a player count, which is not known until you join. A room found both ways shows once and joins over
-  Wi-Fi. Permission is only asked for on a tap; until then, or after a refusal, a quiet row offers it. The search
+  without a player count, which is not known until you join. A room found both ways shows once, as a
+  Wi-Fi game. Permission is only asked for on a tap; until then, or after a refusal, a quiet row offers it. The search
   stops while connecting and connected. Home does not search over Bluetooth. Without Google Play services
   the feature is absent; "How to play" says why.
+- **One tap tries every way in:** being listed does not mean being reachable (guest Wi-Fi that keeps devices apart, a
+  VPN that swallows local addresses). A tap tries the addresses found by mDNS, then the others the host advertises
+  (TXT entry `addrs`: up to 4 IPv4 addresses, comma-separated, Tailscale included), then Bluetooth if the room was seen
+  that way too. An address gets 4 s to connect when there is something else to try. Any answer from the host, a refusal
+  included, ends the search. After the first failure the connecting screen adds "Trying another way to reach the
+  game…"; an error appears only once everything has failed. Reconnecting starts with the way that worked, then tries
+  the rest, but Bluetooth in place of a network only after 5 s. An address typed by hand is tried alone.
 - **How it is wired:** Nearby Connections in a star around the host, one message per payload, behind the small
   `NearbyRadio` interface (`app/.../net/nearby/`). The room code and game handshake decide who gets in, as on Wi-Fi.
   The host keeps listening for 6 s after closing, so a guest who had dropped out still hears how it ended.
