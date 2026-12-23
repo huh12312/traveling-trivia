@@ -36,7 +36,7 @@ app; packs generated on a device use exactly the same format.
 | `difficulty` | `easy`, `medium`, `hard` or `expert` |
 | `prompt` | One question, at most 160 characters, ends with `?` (or is a clear "Name the..." instruction) |
 | `answer` | The canonical correct answer, at most 40 characters. Shown as the correct multiple-choice option |
-| `aliases` | Other strings accepted in fill-in mode (alternate names, spellings, with/without titles). May be empty |
+| `aliases` | Other strings accepted in fill-in mode (alternate names, spellings, with/without titles). May be empty; at most 50, of up to 200 characters |
 | `distractors` | Exactly 3 wrong answers for multiple choice |
 | `fillIn` | `true` if a player can reasonably type the answer; `false` forces multiple choice |
 | `explanation` | One sentence, at most 180 characters, shown after the answer is revealed |

@@ -91,8 +91,8 @@ class PackRepository(
     /** Saves a brand-new theme and returns the id it was stored under (made unique if needed). */
     suspend fun saveNewTheme(name: String, description: String, questions: List<Question>): String = mutex.withLock {
         val current = _packs.value ?: reloadLocked()
-        val id = PackMerge.uniquePackId(name, current.map { it.id }.toSet())
-        val pack = Pack(id = id, name = name.trim(), description = description.trim(), questions = questions)
+        val id = PackMerge.uniquePackId(name, takenIds(current))
+        val pack = PackValidator.sanitize(Pack(id = id, name = name.trim(), description = description.trim(), questions = questions)).first
         withContext(io) { write(File(userDir, "$id.json"), pack) }
         reloadLocked()
         id
@@ -112,7 +112,7 @@ class PackRepository(
                 )
                 PackOrigin.BUNDLED -> {
                     val file = File(additionsDir, "$packId.json")
-                    val existing = read(file)?.questions.orEmpty()
+                    val existing = (read(file) ?: setAside(file))?.questions.orEmpty()
                     write(
                         file,
                         Pack(
@@ -144,8 +144,7 @@ class PackRepository(
         withContext(io) {
             when (target?.origin) {
                 null -> {
-                    // A file that could not be read is still not ours to replace.
-                    val taken = current.map { it.id }.toSet() + userDir.list().orEmpty().map { it.removeSuffix(".json") }
+                    val taken = takenIds(current)
                     val id = if (shared.id !in taken) shared.id else PackMerge.uniquePackId(shared.name, taken)
                     write(File(userDir, "$id.json"), shared.copy(id = id, category = null, questions = fresh))
                     changeOrigins { it.copy(themes = it.themes + (id to from)) }
@@ -153,7 +152,7 @@ class PackRepository(
                 PackOrigin.USER -> write(File(userDir, "${target.id}.json"), target.pack.copy(questions = target.pack.questions + fresh))
                 PackOrigin.BUNDLED -> {
                     val file = File(additionsDir, "${target.id}.json")
-                    val existing = read(file)?.questions.orEmpty()
+                    val existing = (read(file) ?: setAside(file))?.questions.orEmpty()
                     write(file, target.pack.copy(questions = existing + fresh))
                     changeOrigins { it.copy(questions = it.questions + (target.id to it.questions[target.id].orEmpty() + fresh.associate { q -> q.id to from })) }
                 }
@@ -211,12 +210,25 @@ class PackRepository(
             ?.mapNotNull(::read)
             .orEmpty()
 
-    private fun read(file: File): Pack? =
-        if (!file.isFile) null else runCatching { PackJson.decode(file.readText()) }.getOrNull()
+    /** A file that could not be read is still not ours to replace. */
+    private fun takenIds(current: List<LoadedPack>): Set<String> =
+        current.map { it.id }.toSet() + userDir.list().orEmpty().map { it.removeSuffix(".json") }
+
+    /** Null for a file that is missing, damaged or far larger than any the app writes. It is left where it is. */
+    private fun read(file: File): Pack? = decode(file, PackJson::decode)
 
     private fun readOrigins(): SharedOrigins =
-        if (!sharedFile.isFile) SharedOrigins()
-        else runCatching { PackJson.json.decodeFromString(SharedOrigins.serializer(), sharedFile.readText()) }.getOrDefault(SharedOrigins())
+        decode(sharedFile) { PackJson.json.decodeFromString(SharedOrigins.serializer(), it) } ?: SharedOrigins()
+
+    private fun <T> decode(file: File, transform: (String) -> T): T? =
+        // The size first: a file is read into memory as a whole.
+        if (!file.isFile || file.length() > PackValidator.MAX_PACK_BYTES) null else runCatching { transform(file.readText()) }.getOrNull()
+
+    /** Makes way for a new [file] without losing one that could not be read. */
+    private fun setAside(file: File): Pack? {
+        if (file.isFile) file.renameTo(File(file.parentFile, "${file.name}.unreadable"))
+        return null
+    }
 
     private fun changeOrigins(transform: (SharedOrigins) -> SharedOrigins) {
         val before = readOrigins()
@@ -306,9 +318,11 @@ object PackMerge {
     fun newQuestions(local: Pack?, incoming: Pack): List<Question> {
         val ids = local?.questions.orEmpty().map { it.id }.toMutableSet()
         val prompts = local?.questions.orEmpty().map { PackValidator.normalize(it.prompt) }.toMutableSet()
+        val room = PackValidator.Room(local ?: incoming.copy(questions = emptyList()))
         return incoming.questions.mapNotNull { q ->
+            if (PackValidator.check(q).isNotEmpty()) return@mapNotNull null
             val prompt = PackValidator.normalize(q.prompt)
-            if (PackValidator.check(q).isNotEmpty() || !prompts.add(prompt)) return@mapNotNull null
+            if (!prompts.add(prompt) || !room.take(q)) return@mapNotNull null
             if (ids.add(q.id)) return@mapNotNull q
             val hash = MessageDigest.getInstance("SHA-256").digest(prompt.toByteArray()).copyOf(4).joinToString("") { "%02x".format(it) }
             q.copy(id = "${q.id.take(50)}-$hash").takeIf { ids.add(it.id) }

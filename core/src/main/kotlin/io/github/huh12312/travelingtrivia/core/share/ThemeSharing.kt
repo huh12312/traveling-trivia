@@ -50,27 +50,23 @@ sealed interface ThemeReply {
     data class Refused(val reason: ThemeRefusal) : ThemeReply
 }
 
-/** The rules for themes that travel between devices. Applied by the host, by the room, and again by whoever receives one. */
+/** The rules for themes that travel between devices, on top of those for every pack in [PackValidator]. Applied by the host, by the room, and again by whoever receives one. */
 object ThemeSharing {
     /**
      * Largest theme that can be shared, some 500 questions. Half of what one message may hold, because everything else
-     * a player is waiting for queues behind it, and a slow Bluetooth connection has to manage it in one go.
+     * a player is waiting for queues behind it, and a slow Bluetooth connection has to manage it in one go. A pack on a
+     * device may be larger ([PackValidator.MAX_PACK_BYTES]); it then cannot be shared.
      */
     const val MAX_THEME_BYTES = 256 * 1024
 
     /** All of a room's shared themes together. They stay in the server's memory as long as the room does. */
     const val MAX_ROOM_BYTES = 1024 * 1024
     const val MAX_THEMES = 10
-    const val MAX_QUESTIONS = 1_000
 
     /** The app lets people type 60. */
     const val MAX_NAME = 80
 
-    /** Also a file name on the receiving device. */
-    private const val MAX_ID = 64
     private const val MAX_DESCRIPTION = 500
-    private const val MAX_LIST = 50
-    private const val MAX_ENTRY = 200
 
     /** Characters that turn the direction of the text around them. */
     private val directional = ('\u202A'..'\u202E') + ('\u2066'..'\u2069')
@@ -89,18 +85,14 @@ object ThemeSharing {
     private fun problem(pack: Pack, bytes: Int): String? = when {
         bytes > MAX_THEME_BYTES -> "too large"
         pack.questions.isEmpty() -> "no questions"
-        pack.questions.size > MAX_QUESTIONS -> "too many questions"
         !isValidLabel(pack.id, pack.name) -> "bad id or name"
         pack.description.length > MAX_DESCRIPTION -> "description too long"
-        pack.questions.any { q -> q.id.length > MAX_ID || !fits(q.aliases) || !fits(q.tags) } -> "oversized question"
         else -> PackValidator.validate(pack).firstOrNull()?.message
     }
 
     internal fun isValidLabel(id: String, name: String): Boolean =
-        id.length <= MAX_ID && PackValidator.isValidPackId(id) &&
+        PackValidator.isValidPackId(id) &&
             name.isNotBlank() && name.length <= MAX_NAME && name.none { it.isISOControl() || it in directional }
-
-    private fun fits(texts: List<String>) = texts.size <= MAX_LIST && texts.all { it.length <= MAX_ENTRY }
 
     private fun encoded(pack: Pack): ByteArray = Protocol.json.encodeToString(Pack.serializer(), pack).encodeToByteArray()
 

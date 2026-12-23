@@ -147,4 +147,34 @@ class SharedThemesTest {
         assertEquals("{ damaged", File(userDir, "films.json").readText())
         assertEquals("Films", repo.find("films-2")?.name)
     }
+
+    @Test
+    fun `a damaged or enormous file is passed over and kept`(): Unit = runBlocking {
+        // Sparse, so this costs no disk. Reading it would take more memory than the tests have.
+        java.io.RandomAccessFile(File(userDir, "films.json"), "rw").use { it.setLength(8L shl 30) }
+        File(additionsDir, "alpha.json").writeText("{ damaged")
+        File(tmp.root, "shared-themes.json").writeText("[".repeat(100_000))
+        val repo = repository()
+        assertEquals(listOf("alpha"), repo.reload().map { it.id })
+        assertEquals(bundled, repo.find("alpha")?.pack)
+
+        // New themes and questions go next to them, not over them.
+        assertEquals("films-2", repo.saveNewTheme("Films", "", films.questions))
+        assertEquals(8L shl 30, File(userDir, "films.json").length())
+        assertEquals(1, repo.addQuestions("alpha", listOf(question("a-e-101"))))
+        assertEquals("{ damaged", File(additionsDir, "alpha.json.unreadable").readText())
+        assertEquals(setOf("a-e-101"), repository().also { it.reload() }.find("alpha")?.addedIds)
+    }
+
+    @Test
+    fun `a theme that is full takes no more and can still be read`(): Unit = runBlocking {
+        val repo = repository()
+        val heavy = List(150) { n -> question("h-e-$n").copy(aliases = List(50) { "$n $it".padEnd(200, 'a') }) }
+        val id = repo.saveNewTheme("Heavy", "", heavy)
+        val kept = assertNotNull(repo.find(id)).pack.questions.size
+        assertTrue(kept in 50..149, "$kept")
+        assertEquals(0, repo.addQuestions(id, heavy.takeLast(1)))
+        assertEquals(0, repo.saveShared(pack(id, heavy.last(), name = "Heavy"), added = false, from = "Quiet Tiger"))
+        assertEquals(kept, repository().also { it.reload() }.find(id)?.pack?.questions?.size)
+    }
 }

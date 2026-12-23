@@ -35,6 +35,12 @@ MAX_TAG_SHARE = 0.25
 MAX_TAGS = 14
 MIN_SPOILER_LENGTH = 4
 
+# The app's own limits, from PackValidator.kt.
+MAX_ALIASES = 50
+MAX_ENTRY = 200
+MAX_QUESTIONS = 1000
+MAX_PACK_BYTES = 1024 * 1024
+
 
 def spoiler_pairs(questions: list[dict]) -> list[tuple[dict, dict, str]]:
     """(a, b, giveaway) where a's prompt or explanation contains b's answer or an alias of it.
@@ -87,6 +93,10 @@ def validate(path: Path, expect: int | None, list_spoilers: bool = False) -> tup
             errs.append(f"unknown category {pack['category']!r}; use one of {', '.join(CATEGORIES)}")
     elif path.resolve().parent == BUNDLED_DIR:
         errs.append(f"bundled packs need a 'category', one of {', '.join(CATEGORIES)}")
+    if len(pack["questions"]) > MAX_QUESTIONS:
+        errs.append(f"{len(pack['questions'])} questions (over {MAX_QUESTIONS})")
+    if path.stat().st_size > MAX_PACK_BYTES:
+        errs.append(f"file is {path.stat().st_size} bytes (over {MAX_PACK_BYTES})")
     ids, prompts = Counter(), Counter()
     per_diff = Counter()
     for i, q in enumerate(pack["questions"]):
@@ -118,8 +128,12 @@ def validate(path: Path, expect: int | None, list_spoilers: bool = False) -> tup
         if not isinstance(q["aliases"], list) or any(not isinstance(a, str) or not a.strip() for a in q["aliases"]):
             errs.append(f"{where}: aliases must be a list of non-empty strings")
             continue
+        if len(q["aliases"]) > MAX_ALIASES or any(len(a) > MAX_ENTRY for a in q["aliases"]):
+            errs.append(f"{where}: more than {MAX_ALIASES} aliases, or one longer than {MAX_ENTRY} chars")
         if not isinstance(q["tags"], list) or not (1 <= len(q["tags"]) <= 2):
             errs.append(f"{where}: tags must have 1-2 entries")
+        elif any(not isinstance(t, str) or len(t) > MAX_ENTRY for t in q["tags"]):
+            errs.append(f"{where}: tags must be strings of at most {MAX_ENTRY} chars")
         ds = q["distractors"]
         if not isinstance(ds, list) or len(ds) != 3 or any(not isinstance(x, str) or not x.strip() for x in ds):
             errs.append(f"{where}: needs exactly 3 non-empty distractors")
