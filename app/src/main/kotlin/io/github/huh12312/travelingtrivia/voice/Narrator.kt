@@ -1,7 +1,6 @@
 package io.github.huh12312.travelingtrivia.voice
 
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
-import io.github.huh12312.travelingtrivia.core.model.QuestionKind
 import io.github.huh12312.travelingtrivia.core.session.GameSession
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
@@ -16,8 +15,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
-import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.flow.mapNotNull
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
@@ -25,20 +22,25 @@ import kotlinx.coroutines.withTimeoutOrNull
 data class NarratorOptions(
     val on: Boolean = false,
     val style: SpeakingStyle = SpeakingStyle(),
-    /** Also read why, after the answer. */
+    /** At the reveal, say which answer was right. */
+    val answers: Boolean = false,
+    /** At the reveal, read why. */
     val explanations: Boolean = false,
-    /** Hold the clock of a question until it has been read. */
-    val clockWaits: Boolean = true,
 )
 
 /**
- * Reads a hosted game aloud, on the host's device only: each question as it appears, its options once they are on
- * screen, the answer at the reveal and the winner at the end.
+ * Reads a hosted game aloud, on the host's device only: each question as it appears and the winner at the end. The
+ * options are never read. The answer and its explanation are read at the reveal only if the host asked for them.
+ *
+ * The clock of a question starts when its prompt has been read: nobody answers while the voice is still speaking. A
+ * prompt is not started once its clock runs. Only a room server from before lead-ins could be asked for starts its clock
+ * regardless, and there a prompt runs on into the answering time.
  *
  * It follows the room's snapshots like a screen does, and only ever speaks what they show, so it cannot give anything away.
  * What comes next is turned into clips beforehand, while the previous answer is up. The length of a prompt's clip decides
- * how long that question's clock waits ([GameSession.setLeadIn]); until it is known an estimate stands in, and if there is
- * no clip the game carries on at its usual pace. Nothing here can hold the game up: the room starts the clock by itself.
+ * how long that question's clock waits ([GameSession.setLeadIn]); until it is known an estimate stands in, with the time a
+ * late clip is given to turn up on top. If there is no clip the game carries on at its usual pace. Nothing here can hold
+ * the game up: the room starts the clock by itself.
  *
  * Main-thread only. Knows nothing of Android, so that all of this can be tested.
  *
@@ -69,7 +71,7 @@ class Narrator(
     /** What has been said to the end, not to be repeated when the voice is interrupted and comes back. */
     private val said = mutableSetOf<Pair<Topic, Part>>()
 
-    private enum class Part { PROMPT, OPTIONS, ANSWER, EXPLANATION, RESULT }
+    private enum class Part { PROMPT, ANSWER, EXPLANATION, RESULT }
 
     private val _speaking = MutableStateFlow(false)
 
@@ -156,27 +158,30 @@ class Narrator(
         val known = known(round.index, round)
         if (known != null) prepareAnswers(known, cue.options)
 
-        if (cue.topic to Part.PROMPT !in said) {
-            val estimate = SpeechTiming.leadIn(SpeechTiming.estimate(prompt, style.speed), output.startDelayMs)
-            if (!coming.isCompleted && shelf.problem.value == null) hold(cue, estimate, shorten = false)
-            val clip = withTimeoutOrNull(SpeechTiming.PATIENCE) { coming.await() }
-            if (clip == null) {
-                log("question ${round.index + 1}: no voice")
-                hold(cue, 0, shorten = true)
-            } else {
-                val pause = (SpeechTiming.BEFORE_PROMPT - (clock() - appearedAt)).coerceAtLeast(0)
-                hold(cue, pause + output.startDelayMs + clip.durationMs + SpeechTiming.AFTER_PROMPT, shorten = true)
-                delay(pause)
-                say(cue, output, Part.PROMPT, clip)
-                hold(cue, SpeechTiming.AFTER_PROMPT, shorten = true)
-            }
+        if (cue.topic to Part.PROMPT in said) return
+        val estimate = SpeechTiming.leadIn(SpeechTiming.estimate(prompt, style.speed), output.startDelayMs)
+        // A clip may be as late as PATIENCE and still be read: the clock must not have started by then.
+        if (!coming.isCompleted && shelf.problem.value == null) hold(cue, SpeechTiming.PATIENCE + estimate, shorten = false)
+        val clip = withTimeoutOrNull(SpeechTiming.PATIENCE) { coming.await() }
+        if (clip == null) {
+            log("question ${round.index + 1}: no voice")
+            hold(cue, 0, shorten = true)
+        } else if (clockRuns(cue)) {
+            // Switched on, or back in earshot, in the middle of a question. Its time is for thinking, not for listening.
+            log("question ${round.index + 1}: not read, its clock is running")
+        } else {
+            val pause = (SpeechTiming.BEFORE_PROMPT - (clock() - appearedAt)).coerceAtLeast(0)
+            hold(cue, pause + output.startDelayMs + clip.durationMs + SpeechTiming.AFTER_PROMPT, shorten = true)
+            delay(pause)
+            say(cue, output, Part.PROMPT, clip)
+            hold(cue, SpeechTiming.AFTER_PROMPT, shorten = true)
         }
-        if (round.kind != QuestionKind.MULTIPLE_CHOICE) return
-        // The room keeps the options back until the clock starts, and so does the voice.
-        val options = scene.mapNotNull { it?.room?.round }.first { it.leadInMs <= 0 && it.options.isNotEmpty() }.options
-        val clip = shelf.get(script.options(options), style)
-        delay(SpeechTiming.BEFORE_OPTIONS)
-        say(cue, output, Part.OPTIONS, clip.await())
+    }
+
+    /** Whether the question that [cue] is about can already be answered. Never so in a game without a clock. */
+    private fun clockRuns(cue: Cue): Boolean {
+        val round = scene.value?.room?.round ?: return false
+        return round.index == cue.topic.index && round.durationMs > 0 && round.leadInMs <= 0
     }
 
     /**
@@ -184,7 +189,6 @@ class Narrator(
      * @param shorten whether it may also start sooner than it was going to
      */
     private fun hold(cue: Cue, ms: Long, shorten: Boolean) {
-        if (!cue.options.clockWaits) return
         val now = scene.value ?: return
         val round = now.room.round ?: return
         if (now.room.phase != RoomPhase.QUESTION || round.index != cue.topic.index || round.leadInMs <= 0) return
@@ -200,10 +204,11 @@ class Narrator(
 
     private suspend fun answer(cue: Cue, output: ClipOutput) {
         val reveal = scene.value?.room?.round?.reveal ?: return
-        val answer = shelf.get(script.answer(reveal.correctAnswer), cue.options.style)
+        val answer = if (cue.options.answers) shelf.get(script.answer(reveal.correctAnswer), cue.options.style) else null
         val explanation = if (cue.options.explanations) shelf.get(script.explanation(reveal.explanation), cue.options.style) else null
+        if (answer == null && explanation == null) return
         delay(SpeechTiming.BEFORE_ANSWER)
-        say(cue, output, Part.ANSWER, answer.await())
+        if (answer != null) say(cue, output, Part.ANSWER, answer.await())
         if (explanation != null) say(cue, output, Part.EXPLANATION, explanation.await())
     }
 
@@ -216,27 +221,23 @@ class Narrator(
         val index = round.index + 1
         val coming = prepareQuestion(cue.session, index, cue.options) ?: return
         val clip = coming.await()
-        if (cue.options.clockWaits) {
-            // The question may have come up meanwhile; then this is about that one, and sorted out there.
-            askFor(cue.session, index, if (clip == null) 0 else SpeechTiming.leadIn(clip.durationMs, output.startDelayMs))
-        }
+        // The question may have come up meanwhile; then this is about that one, and sorted out there.
+        askFor(cue.session, index, if (clip == null) 0 else SpeechTiming.leadIn(clip.durationMs, output.startDelayMs))
     }
 
     /** Starts on the clips for a question to come, and asks the room to wait for as long as they will probably take. */
     private fun prepareQuestion(session: GameSession, index: Int, options: NarratorOptions) = questions.getOrNull(index)?.let { next ->
         val prompt = script.prompt(next.question.prompt)
         val coming = shelf.get(prompt, options.style)
-        if (next.kind == QuestionKind.MULTIPLE_CHOICE) shelf.get(script.options(next.options), options.style)
         // After a failure, wait for proof that it works again.
-        if (options.clockWaits && prompt.isNotEmpty() && shelf.problem.value == null) {
+        if (prompt.isNotEmpty() && shelf.problem.value == null) {
             askFor(session, index, SpeechTiming.leadIn(SpeechTiming.estimate(prompt, options.style.speed), current?.startDelayMs ?: 0))
         }
         coming
     }
 
     private fun prepareAnswers(question: GameQuestion, options: NarratorOptions) {
-        if (question.kind == QuestionKind.MULTIPLE_CHOICE) shelf.get(script.options(question.options), options.style)
-        shelf.get(script.answer(question.question.answer), options.style)
+        if (options.answers) shelf.get(script.answer(question.question.answer), options.style)
         if (options.explanations) shelf.get(script.explanation(question.question.explanation), options.style)
     }
 

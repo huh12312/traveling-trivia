@@ -31,11 +31,11 @@ class VoiceSettingsTest {
     private suspend fun await(predicate: (AppSettings) -> Boolean) = withTimeout(5_000) { store.settings.filterNotNull().first(predicate) }
 
     @Test
-    fun `reading aloud is off at first and the clock waits for it`() = runBlocking {
+    fun `reading aloud is off at first, and so is everything about the answer`() = runBlocking {
         val settings = await { true }
         assertFalse(settings.readAloud)
+        assertFalse(settings.sayAnswers)
         assertFalse(settings.readExplanations)
-        assertTrue(settings.clockWaitsForVoice)
         assertEquals("" to 1f, settings.voice to settings.voiceSpeed)
     }
 
@@ -43,12 +43,11 @@ class VoiceSettingsTest {
     fun `the host's choices are remembered`() = runBlocking {
         store.setReadAloud(true)
         store.setReadExplanations(true)
-        store.setClockWaitsForVoice(false)
+        store.setSayAnswers(true)
         store.setVoice("android/en-gb-x")
         store.setVoiceSpeed(1.2f)
         val settings = await { it.voiceSpeed == 1.2f }
-        assertTrue(settings.readAloud && settings.readExplanations)
-        assertFalse(settings.clockWaitsForVoice)
+        assertTrue(settings.readAloud && settings.readExplanations && settings.sayAnswers)
         assertEquals("android/en-gb-x", settings.voice)
     }
 }

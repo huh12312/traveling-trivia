@@ -765,7 +765,7 @@
     <!-- Reading questions aloud -->
     <string name="settings_voice">Voice</string>
     <string name="read_aloud_title">Read questions aloud</string>
-    <string name="read_aloud_hint">In games you host, this device speaks each question, then the answer.</string>
+    <string name="read_aloud_hint">In games you host, this device speaks each question, and the clock starts when it has finished.</string>
     <string name="voice_title">Voice</string>
     <string name="voice_automatic">Automatic</string>
     <string name="voice_automatic_hint">The best English voice on this device</string>
@@ -774,15 +774,15 @@
     <string name="voice_test">Test voice</string>
     <string name="voice_test_stop">Stop</string>
     <string name="voice_test_failed">The voice couldn\'t be played. Try again, or choose another one.</string>
-    <string name="voice_sample">Which planet is known as the red planet? A: Venus. B: Mars.</string>
+    <string name="voice_sample">Which planet, the fourth from the sun, is known as the red planet?</string>
     <string name="voice_speed">Speed</string>
     <string name="voice_speed_slow">Slow</string>
     <string name="voice_speed_normal">Normal</string>
     <string name="voice_speed_fast">Fast</string>
-    <string name="voice_clock_title">Wait for the voice before starting the clock</string>
-    <string name="voice_clock_hint">Answers open once the question has been read, for everyone at the same time.</string>
+    <string name="voice_answer_title">Say the right answer too</string>
+    <string name="voice_answer_hint">When the answer is shown, say which one it was. The choices are never read out.</string>
     <string name="voice_explanation_title">Read explanations too</string>
-    <string name="voice_explanation_hint">After the answer, also read why. Stops when the game moves on.</string>
+    <string name="voice_explanation_hint">When the answer is shown, also read why. Stops when the game moves on.</string>
     <string name="voice_problem_engine">Nothing on this device can speak yet. Install or turn on a text-to-speech app.</string>
     <string name="voice_problem_voice">There is no English voice on this device yet.</string>
     <string name="voice_problem_failed">The voice didn\'t work just now. The game goes on without it.</string>
@@ -814,7 +814,6 @@
     <string name="better_voice_problem_incompatible">The better voice doesn\'t work on this device. It needs a 64-bit ARM processor.</string>
     <!-- Spoken, not shown -->
     <string name="voice_speed_sample">The answer is Mars, the fourth planet from the sun.</string>
-    <string name="voice_says_option">%1$s: %2$s.</string>
     <string name="voice_says_answer">The answer is %1$s.</string>
     <string name="voice_says_nameless_winner">We have a winner!</string>
 </resources>

@@ -54,7 +54,6 @@ class HostVoice(private val app: Context, private val scope: CoroutineScope, set
         shelf = shelf,
         script = Script(
             SpokenLines(
-                option = { letter, text -> app.getString(R.string.voice_says_option, letter, text) },
                 answer = { app.getString(R.string.voice_says_answer, it) },
                 winner = { app.getString(R.string.results_winner, it) },
                 namelessWinner = app.getString(R.string.voice_says_nameless_winner),
@@ -148,8 +147,8 @@ class HostVoice(private val app: Context, private val scope: CoroutineScope, set
     private fun options(settings: AppSettings) = NarratorOptions(
         on = settings.readAloud,
         style = SpeakingStyle(settings.voice, settings.voiceSpeed),
+        answers = settings.sayAnswers,
         explanations = settings.readExplanations,
-        clockWaits = settings.clockWaitsForVoice,
     )
 
     private companion object {

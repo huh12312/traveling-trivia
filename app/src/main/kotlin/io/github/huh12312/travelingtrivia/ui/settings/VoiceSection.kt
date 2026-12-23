@@ -84,8 +84,8 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
             SwitchRow(stringResource(R.string.read_aloud_title), stringResource(R.string.read_aloud_hint), settings.readAloud) { on ->
                 save { container.settings.setReadAloud(on) }
             }
-            SwitchRow(stringResource(R.string.voice_clock_title), stringResource(R.string.voice_clock_hint), settings.clockWaitsForVoice) { on ->
-                save { container.settings.setClockWaitsForVoice(on) }
+            SwitchRow(stringResource(R.string.voice_answer_title), stringResource(R.string.voice_answer_hint), settings.sayAnswers) { on ->
+                save { container.settings.setSayAnswers(on) }
             }
             SwitchRow(stringResource(R.string.voice_explanation_title), stringResource(R.string.voice_explanation_hint), settings.readExplanations) { on ->
                 save { container.settings.setReadExplanations(on) }

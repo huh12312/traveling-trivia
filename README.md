@@ -150,20 +150,45 @@ The host can put the game on a big screen for the whole room: the lobby with its
 its clock and who has answered, then the answer, the scores and the podium. It never shows what anyone
 picked before the answer is up, the host included. Everyone still answers on their own phone.
 
-Tap **Show on a TV** in the lobby or during the game. There are two ways, and both can be on at once:
+Tap **Show on a TV** in the lobby, or the TV button at the top during a game. There are two ways, and both can
+be on at once: Chromecast, and any web browser.
 
-- **Any web browser.** Switch it on, open the address it shows in the browser of a TV or laptop, and type
-  the room code. Up to four screens can watch.
-- **Chromecast or Google TV.** Pick the TV from the list. For now this only works on Cast devices that are
-  registered to the app's receiver, because the receiver is not published yet. Other TVs do not
-  appear in the list, so use the browser there. It needs Google Play services, and Google's Cast software
-  sends Google usage data of its own.
+#### Chromecast
 
-With [Read questions aloud](#reading-questions-aloud) switched on, the TV speaks the questions too.
+For a Chromecast, a Google TV or Android TV, or a TV with Chromecast built in. There is nothing to install on the TV.
 
-The TV has to be on the same Wi-Fi as the host's phone. The exception is the web page of a game on a
-room server, which opens anywhere. Keep the app open while you play: with the app in the background, Android
-may pause the game and the TV with it.
+1. Put the TV and the host's phone on the same Wi-Fi.
+2. Host a game and tap **Show on a TV** in the lobby.
+3. Under **Chromecast or Google TV**, tap your TV's name. The TV opens the game by itself and shows the lobby
+   with the room code.
+4. Start the game. Friends join and answer on their phones as usual.
+5. To stop, tap the TV button again and choose **Stop casting**.
+
+If your TV is not in the list:
+
+- Check that it is switched on and on the same Wi-Fi as the phone. A guest network often keeps devices apart.
+- A VPN on the phone can hide the devices on your Wi-Fi. Turn it off while you cast.
+- Restart the TV, then open **Show on a TV** again.
+- Only TVs with Chromecast built in appear. For any other TV, use the web browser below.
+
+Casting needs Google Play services on the host's phone, and Google's Cast software sends Google usage data of
+its own. Guests need nothing extra.
+
+#### Any web browser
+
+For a smart TV with a browser, or a laptop on HDMI.
+
+1. In **Show on a TV**, switch on **Any web browser**.
+2. Open the address it shows in the browser on the TV or laptop.
+3. Type the room code. Up to four screens can watch.
+
+#### Good to know
+
+- With [Read questions aloud](#reading-questions-aloud) switched on, the TV speaks the questions too: always
+  on a Chromecast, and in a browser once somebody has pressed **Turn on sound** on the page.
+- The TV has to be on the same Wi-Fi as the host's phone. The exception is the web page of a game on a
+  room server, which opens anywhere.
+- Keep the app open while you play: with the app in the background, Android may pause the game and the TV with it.
 
 ### Without Wi-Fi: Bluetooth details
 
@@ -206,16 +231,18 @@ the address only with people you want to play with.
 ## Reading questions aloud
 
 <p align="center">
-  <img src="docs/screenshots/settings-voice.png" width="30%" alt="The Voice section in Settings: reading aloud, waiting for the voice, choice of voice and speed">
+  <img src="docs/screenshots/settings-voice.png" width="30%" alt="The Voice section in Settings: reading aloud, saying the answer, choice of voice and speed">
 </p>
 
 When you host, your phone can be the quizmaster. Turn on **Read questions aloud** in the lobby, or with the speaking-head button
-at the top during a game. It reads each question and its options, then the answer, and names the winner at the end.
+at the top during a game. It reads each question, and names the winner at the end. The answer choices are never read out.
 
-- The clock starts once the question has been read, at the same moment for everyone, so nobody loses speed bonus by listening. You can
-  turn that off in **Settings → Voice**.
-- It uses the voice already on your phone: free, offline, and nothing is sent anywhere by this app. Pick another voice, try it out,
-  change its speed or have the explanations read too in the same place.
+- The clock starts when the voice has finished the question, at the same moment for everyone, so nobody loses speed bonus by
+  listening and nobody answers over the voice. With reading aloud off, the game keeps its usual pace.
+- It stays quiet while the clock runs and when the answer is shown. If you would like it to say the right answer, or read the
+  explanation, switch those on in **Settings → Voice**.
+- It uses the voice already on your phone: free, offline, and nothing is sent anywhere by this app. Pick another voice, try it out
+  or change its speed in the same place.
 - **A better voice**, if you want one: **Settings → Voice → Get the better voice** downloads eight American and British voices made by
   [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a neural network that runs on your phone. It is about 180 MB, installs as a
   separate app (Traveling Trivia Voice, under the GPL-3.0) and needs no internet afterwards. It wants a 64-bit phone with at least 3 GB

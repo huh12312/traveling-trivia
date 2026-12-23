@@ -74,8 +74,8 @@ is `HostedGame.tvUrls()` or, for a game on a room server, `Net.tvUrl(address, ro
 ## Chromecast
 
 - **Ids:** application `6BB5AB5B`, namespace `urn:x-cast:io.github.huh12312.travelingtrivia`. They are in `CastChannel` in the
-  app and in `web/cast/`; `CastTvTest` checks that they agree. The receiver is unpublished, so it only opens on Cast devices
-  registered to it in the Google Cast console, and only those are found.
+  app and in `web/cast/`; `CastTvTest` checks that they agree. The receiver is published in the Google Cast console
+  (listing off, video only), so any Cast device opens it.
 - **Sender:** `CastTv` decides what is sent and when, against the small `CastRadio` interface. `GmsCast` is the only class
   that touches the Cast SDK, which is not loaded until the sheet is first opened. It needs neither `setTvView` nor a new
   server, as the frames come from the host's own snapshots.

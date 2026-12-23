@@ -98,8 +98,11 @@ class NarratorTest {
 
     private val on = NarratorOptions(on = true)
 
+    /** Says the answer too. */
+    private val loud = on.copy(answers = true)
+
     @Test
-    fun `a whole game is read out in order, and the clocks wait`() = runTest {
+    fun `only the questions and the winner are read, and each clock waits for its question`() = runTest {
         val g = Game(this, on)
         g.start(question(1), question(2, QuestionKind.FILL_IN))
         for (i in 0..1) {
@@ -110,8 +113,28 @@ class NarratorTest {
             assertTrue(prompt.from - g.appeared(i) in 0..SpeechTiming.BEFORE_PROMPT + 200)
             assertEquals(if (i == 0) 20_000 else 30_000, g.round.remainingMs)
             g.pass(8_000)
-            if (i == 0) assertEquals("A: Wrong 1 a. B: Right 1. C: Wrong 1 b. D: Wrong 1 c.", g.phone.texts.last())
             assertEquals(RoomPhase.QUESTION, g.phase)
+            g.room.submitAnswer("ann", if (i == 0) "Right 1" else "Right 2")
+            g.room.submitAnswer("host", "Wrong")
+            g.pass(5_000)
+            assertEquals(i + 1, g.phone.heard.size, "neither the options nor the answer: ${g.phone.texts}")
+            g.session.next()
+        }
+        g.pass(10_000)
+        assertEquals("Ann wins!", g.phone.texts.last())
+        assertEquals(3, g.phone.heard.size)
+        assertTrue(g.engine.made.none { "Wrong" in it || "Right" in it }, "nor were they made ready: ${g.engine.made}")
+        assertFalse(g.narrator.speaking.value)
+    }
+
+    @Test
+    fun `the answer is said at the reveal when the host asks for it, the options never`() = runTest {
+        val g = Game(this, loud)
+        g.start(question(1), question(2, QuestionKind.FILL_IN))
+        for (i in 0..1) {
+            g.clockStart(i)
+            g.pass(8_000)
+            assertTrue(g.phone.texts.last().startsWith("What is"), "nothing while the clock runs")
             g.room.submitAnswer("ann", if (i == 0) "Right 1" else "Right 2")
             g.room.submitAnswer("host", "Wrong")
             g.pass(5_000)
@@ -119,15 +142,23 @@ class NarratorTest {
             g.session.next()
         }
         g.pass(10_000)
-        assertEquals("Ann wins!", g.phone.texts.last())
-        assertEquals(6, g.phone.heard.size)
-        assertEquals(g.phone.texts.filter { !it.startsWith("What") }, listOf("A: Wrong 1 a. B: Right 1. C: Wrong 1 b. D: Wrong 1 c.", "The answer is Right 1.", "The answer is Right 2.", "Ann wins!"))
-        assertFalse(g.narrator.speaking.value)
+        assertEquals(listOf("The answer is Right 1.", "The answer is Right 2.", "Ann wins!"), g.phone.texts.filter { !it.startsWith("What") })
+    }
+
+    @Test
+    fun `an explanation can be read without the answer`() = runTest {
+        val g = Game(this, on.copy(explanations = true))
+        g.start(question(1), question(2))
+        g.clockStart(0)
+        g.answerAll()
+        g.pass(5_000)
+        assertEquals("Because 1.", g.phone.texts.last())
+        assertEquals(2, g.phone.heard.size)
     }
 
     @Test
     fun `nothing about the answer is said before the reveal`() = runTest {
-        val g = Game(this, on.copy(explanations = true))
+        val g = Game(this, loud.copy(explanations = true))
         g.start(question(1), question(2))
         g.clockStart(0)
         g.pass(19_900)
@@ -169,6 +200,18 @@ class NarratorTest {
     }
 
     @Test
+    fun `a short question whose clip is late is still read before its clock starts`() = runTest {
+        val g = Game(this, on)
+        g.engine.workMs = 3_000
+        val short = question(1).let { it.copy(question = it.question.copy(prompt = "Who?")) }
+        g.start(short, question(2))
+        val started = g.clockStart(0)
+        val prompt = g.heard("Who?")
+        assertTrue(prompt.whole && prompt.from >= 3_000, "$prompt")
+        assertTrue(started - prompt.to in 0..600, "$prompt, clock at $started")
+    }
+
+    @Test
     fun `a wrong estimate is put right either way`() = runTest {
         for (pace in listOf(20L, 120L)) {
             val g = Game(this, on)
@@ -194,7 +237,7 @@ class NarratorTest {
     @Test
     fun `without a voice the game keeps its usual pace`() = runTest {
         for (problem in VoiceProblem.entries) {
-            val g = Game(this, on)
+            val g = Game(this, loud)
             g.engine.broken = problem
             g.start(question(1), question(2))
             assertTrue(g.clockStart(0) - g.appeared(0) <= Pacing.MAX_LEAD_IN_MS)
@@ -237,43 +280,32 @@ class NarratorTest {
     }
 
     @Test
-    fun `without the clock waiting, the prompt runs on into the answering time and the options follow`() = runTest {
-        val g = Game(this, on.copy(clockWaits = false))
-        g.start(question(1), question(2))
-        assertEquals(Pacing.leadInMs(g.round.prompt), g.clockStart(0) - g.appeared(0))
-        assertEquals(emptyList(), g.session.asked)
-        g.pass(10_000)
-        assertEquals(listOf(true, true), g.phone.heard.map { it.whole })
-        assertTrue(g.phone.texts[1].startsWith("A: "))
-        assertTrue(g.phone.heard[1].from >= g.phone.heard[0].to)
-    }
-
-    @Test
     fun `an older room server keeps its own clock and the reading goes on regardless`() = runTest {
         val g = Game(this, on, old = true)
         g.start(question(1), question(2))
         assertEquals(Pacing.leadInMs(g.round.prompt), g.clockStart(0) - g.appeared(0))
         g.pass(10_000)
-        assertEquals(2, g.phone.heard.size)
+        assertEquals(1, g.phone.heard.size)
+        assertTrue(g.phone.heard.single().whole)
     }
 
     @Test
     fun `switching off stops the voice and starts the clock, switching on picks up where the game is`() = runTest {
-        val g = Game(this, on)
+        val g = Game(this, loud)
         g.start(question(1), question(2))
         g.pass(1_600)
         assertTrue(g.phone.playing != null && g.round.leadInMs > 0)
-        g.options.value = on.copy(on = false)
+        g.options.value = loud.copy(on = false)
         g.pass(1_000)
         assertEquals(null, g.phone.playing)
         assertEquals(0, g.round.leadInMs)
         g.answerAll()
         g.pass(5_000)
         assertEquals(1, g.phone.heard.size)
-        g.options.value = on
+        g.options.value = loud
         g.pass(5_000)
         assertEquals("The answer is Right 1.", g.phone.texts.last())
-        g.options.value = on.copy(on = false)
+        g.options.value = loud.copy(on = false)
         runCurrent()
         g.session.next()
         runCurrent()
@@ -282,18 +314,63 @@ class NarratorTest {
 
     @Test
     fun `leaving the app is silence, coming back finishes the sentence without repeating the last`() = runTest {
-        val g = Game(this, on)
+        val g = Game(this, loud.copy(explanations = true))
         g.start(question(1), question(2))
         g.clockStart(0)
-        g.pass(1_000)
-        assertTrue(g.phone.playing!!.startsWith("A: "))
+        g.answerAll()
+        g.pass(SpeechTiming.BEFORE_ANSWER + 1_300)
+        assertEquals("Because 1.", g.phone.playing)
         g.phone.ready.value = false
         runCurrent()
         assertEquals(null, g.phone.playing)
         g.phone.ready.value = true
         g.pass(8_000)
-        assertEquals(listOf(true, false, true), g.phone.heard.map { it.whole })
-        assertEquals(g.phone.texts[1], g.phone.texts[2])
+        assertEquals(listOf(true, true, false, true), g.phone.heard.map { it.whole })
+        assertEquals(listOf("The answer is Right 1.", "Because 1.", "Because 1."), g.phone.texts.drop(1))
+    }
+
+    @Test
+    fun `a question is not read once its clock runs`() = runTest {
+        // Leaving the app in the middle of a question lets the clock start: nobody waits for a voice that has gone.
+        val g = Game(this, on)
+        g.start(question(1), question(2))
+        g.pass(1_600)
+        assertTrue(g.phone.playing != null && g.round.leadInMs > 0)
+        g.phone.ready.value = false
+        g.pass(300)
+        assertEquals(null, g.phone.playing)
+        assertEquals(0, g.round.leadInMs)
+        g.phone.ready.value = true
+        g.pass(8_000)
+        assertEquals(listOf(false), g.phone.heard.map { it.whole }, "coming back does not start it again over the clock")
+
+        // Nor when the voice is switched on in the middle of one.
+        val h = Game(this, NarratorOptions())
+        h.start(question(1), question(2))
+        h.clockStart(0)
+        h.options.value = on
+        h.pass(8_000)
+        assertEquals(emptyList(), h.phone.heard)
+        h.answerAll()
+        h.pass(3_000)
+        h.session.next()
+        h.clockStart(1)
+        assertTrue(h.heard("What is").whole, "the next one is read as usual")
+    }
+
+    @Test
+    fun `in a game without a clock the questions are read all the same`() = runTest {
+        val g = Game(this, on)
+        g.config = g.config.copy(secondsPerQuestion = 0)
+        g.start(question(1), question(2))
+        g.pass(8_000)
+        assertEquals(listOf(true), g.phone.heard.map { it.whole })
+        g.answerAll()
+        g.pass(3_000)
+        g.session.next()
+        g.pass(8_000)
+        assertEquals(listOf(true, true), g.phone.heard.map { it.whole })
+        assertEquals(2, g.phone.texts.count { it.startsWith("What is") })
     }
 
     @Test
@@ -305,11 +382,18 @@ class NarratorTest {
         val started = g.clockStart(0)
         assertEquals(emptyList(), g.phone.heard)
         assertTrue(started - g.tv.heard.single().to in 0..600, "its delay counts too")
-        g.pass(1_000)
+
+        // It goes away in the middle of the next question: the phone reads that one from the start, and the clock waits.
+        g.answerAll()
+        g.pass(3_000)
+        g.session.next()
+        g.pass(1_600)
+        assertTrue(g.tv.playing != null)
         g.tv.ready.value = false
-        g.pass(8_000)
+        val second = g.clockStart(1)
         assertFalse(g.tv.heard.last().whole)
         assertEquals(g.tv.texts.last(), g.phone.texts.single())
+        assertTrue(second - g.phone.heard.single().to in 0..600, "clock at $second, read by ${g.phone.heard.single().to}")
     }
 
     @Test

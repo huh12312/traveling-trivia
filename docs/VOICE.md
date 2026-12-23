@@ -1,6 +1,7 @@
 # Reading questions aloud
 
-The host's device can read a hosted game out: each question, its options, the answer and the winner. The code is in
+The host's device can read a hosted game out: each question and the winner, and at the reveal the answer and its
+explanation if the host asks for them. The options are never read. The code is in
 `app/.../voice/`. Two interfaces keep it open: a `VoiceEngine` turns text into a clip, a `ClipOutput` plays clips.
 
 ```
@@ -13,12 +14,13 @@ RoomSnapshot → Narrator → Script + SpeechText → ClipShelf → VoiceEngine 
 | When | What |
 |---|---|
 | A question appears | The prompt, after 0.25 s. Options are not on screen yet and the clock stands still |
-| The clock has started | "A: Venus. B: Mars. …" in the order shown, after 0.45 s. Nothing for a question to be typed |
-| The reveal | "The answer is Mars.", after 1.2 s, so the chime goes first. The explanation follows if that is switched on |
+| The clock has started | Nothing. The time on the clock is for thinking |
+| The reveal | Nothing, unless switched on: "The answer is Mars." after 1.2 s, so the chime goes first, and then the explanation. Each has its own switch |
 | The end | "Sam wins!" or "It's a tie!", after 3 s, when the podium has got to first place |
 
-- **Only what is on screen is said.** The narrator speaks from the room's snapshot. The clip with the answer is made while the
-  question is open, because the host's device picked the questions and knows it, but is not played before the reveal.
+- **Only what is on screen is said.** The narrator speaks from the room's snapshot. If the answer is to be said, its clip is
+  made while the question is open, because the host's device picked the questions and knows it, but it is not played before
+  the reveal.
 - A change of phase or question cuts the voice off. Changes within a question, such as someone answering, do not.
 - `SpeechText` rewrites what reads well and sounds bad: symbols, abbreviations, initials, brackets, gaps, Roman numerals,
   emoji. An engine gets text that is ready to be spoken.
@@ -27,21 +29,23 @@ RoomSnapshot → Narrator → Script + SpeechText → ClipShelf → VoiceEngine 
 
 ## The clock
 
-The speed bonus rewards quick answers, so the clock waits for the prompt. Rooms have always opened a question with a short
-lead-in. The host can now ask for a longer one: `GameSession.setLeadIn(questionIndex, ms)`.
+The clock of a question starts when the voice has finished reading it. That is a rule, not a setting: the speed bonus rewards
+quick answers, and nobody should have to answer over the voice. Rooms have always opened a question with a short lead-in. The host can now ask for a longer one: `GameSession.setLeadIn(questionIndex, ms)`.
 
 1. During a reveal the next prompt is made into a clip. The room is asked for the estimated time at once, and for the real one
    (clip + 0.25 s before + 0.35 s after + the output's delay) when the clip is there.
-2. If the question appears first, or something changes, the lead-in under way is moved.
-3. The options are read with the clock running. Everybody can see them, and holding them back for another 5 to 10 seconds
-   would drag.
+2. If the question appears first, or something changes, the lead-in under way is moved. While a clip is still being made,
+   the room is asked to wait for the 4 seconds a clip is given to turn up as well, so that a late one is not read over a
+   clock that has already started.
+3. Once the clock runs, the voice does not start on that question any more: not when it is switched on in the middle of
+   one, and not when the host comes back to the app.
 
 The room is in charge of the clock throughout: the lead-in ends by itself, is never shorter than the usual one and never
 longer than 20 seconds (`Pacing.MAX_SPOKEN_LEAD_IN_MS`). Without a clip after 4 seconds the question goes on in silence, and
 after a failure the next one opens at its usual pace. So does everything else when the voice is off or the app is not in front.
 
 **Compatibility.** The protocol version stays 2. The host sends one new message, `{"type":"leadIn","questionIndex":3,"ms":7000}`,
-which an older room server ignores: its clock then does not wait, and the reading goes on into the answering time. Guests get
+which an older room server ignores: its clock then does not wait, and a prompt that was begun goes on into the answering time. Guests get
 nothing new. They see a larger `leadInMs`, a field they have had since protocol 2, and already wait for the snapshot in which
 it is 0.
 

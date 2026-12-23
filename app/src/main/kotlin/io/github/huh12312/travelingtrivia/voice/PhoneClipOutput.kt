@@ -53,7 +53,7 @@ class PhoneClipOutput(context: Context) : ClipOutput {
         }, main)
         .build()
 
-    /** Let go of the focus only after a pause, or music would swell up between a question and its options. */
+    /** Let go of the focus only after a pause, or music would swell up between an answer and its explanation. */
     private val letGo = Runnable {
         if (hasFocus) audio.abandonAudioFocusRequest(focus)
         hasFocus = false

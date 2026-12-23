@@ -65,10 +65,10 @@ data class AppSettings(
     /** The chosen voice, as `VoiceRef` writes it; empty for the best there is. */
     val voice: String = "",
     val voiceSpeed: Float = 1f,
-    /** Also read the explanation after the answer. */
+    /** At the reveal, say which answer was right. The voice never reads the options. */
+    val sayAnswers: Boolean = false,
+    /** At the reveal, read the explanation. */
     val readExplanations: Boolean = false,
-    /** Start the clock of a question only once it has been read. */
-    val clockWaitsForVoice: Boolean = true,
     val appearance: Appearance = Appearance.NEON,
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
@@ -106,7 +106,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val voice = stringPreferencesKey("voice")
         val voiceSpeed = floatPreferencesKey("voice_speed")
         val readExplanations = booleanPreferencesKey("voice_explanations")
-        val clockWaits = booleanPreferencesKey("voice_clock_waits")
+        val sayAnswers = booleanPreferencesKey("voice_answers")
         val appearance = stringPreferencesKey("appearance")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
@@ -152,7 +152,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         voice = p[Keys.voice].orEmpty(),
         voiceSpeed = p[Keys.voiceSpeed] ?: 1f,
         readExplanations = p[Keys.readExplanations] ?: false,
-        clockWaitsForVoice = p[Keys.clockWaits] ?: true,
+        sayAnswers = p[Keys.sayAnswers] ?: false,
         appearance = Appearance.entries.firstOrNull { it.name == p[Keys.appearance] } ?: Appearance.NEON,
     )
 
@@ -190,7 +190,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
     suspend fun setVoice(voice: String) = store.edit { it[Keys.voice] = voice }.let { }
     suspend fun setVoiceSpeed(speed: Float) = store.edit { it[Keys.voiceSpeed] = speed }.let { }
     suspend fun setReadExplanations(on: Boolean) = store.edit { it[Keys.readExplanations] = on }.let { }
-    suspend fun setClockWaitsForVoice(on: Boolean) = store.edit { it[Keys.clockWaits] = on }.let { }
+    suspend fun setSayAnswers(on: Boolean) = store.edit { it[Keys.sayAnswers] = on }.let { }
 
     override suspend fun load(): UpdateMemory.Saved =
         settings.filterNotNull().first().let { UpdateMemory.Saved(it.automaticUpdateCheck, it.lastUpdateCheck, it.knownUpdate) }

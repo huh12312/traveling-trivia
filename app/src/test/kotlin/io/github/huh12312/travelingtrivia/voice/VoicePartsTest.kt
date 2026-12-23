@@ -33,8 +33,6 @@ class VoicePartsTest {
     @Test
     fun `the script says what is on screen`() {
         assertEquals("Who said \"Hi\" (1999)?".let { "Who said Hi, 1999?" }, script.prompt("Who said \"Hi\" (1999)?"))
-        assertEquals("A: Mister White. B: Who? C: Axis and Allies.", script.options(listOf("Mr. White", "Who?", "Axis & Allies")))
-        assertEquals("", script.options(emptyList()))
         assertEquals("The answer is Donkey Kong Junior.", script.answer("Donkey Kong Jr."))
         assertEquals("The answer is Yu-Gi-Oh!", script.answer("Yu-Gi-Oh!"))
         assertEquals("", script.explanation(""))

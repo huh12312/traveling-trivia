@@ -13,7 +13,6 @@ import java.io.File
 val fakeFormat = ClipFormat("audio/wav", 24_000, 1, 16)
 
 val testLines = SpokenLines(
-    option = { letter, text -> "$letter: $text." },
     answer = { "The answer is $it." },
     winner = { "$it wins!" },
     namelessWinner = "We have a winner!",
