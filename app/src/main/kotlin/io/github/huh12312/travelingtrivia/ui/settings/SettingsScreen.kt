@@ -1,5 +1,7 @@
 package io.github.huh12312.travelingtrivia.ui.settings
 
+import android.view.WindowManager
+import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
@@ -58,6 +60,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -384,6 +387,8 @@ private fun AiSection(vm: AiSettingsViewModel, settings: AppSettings) {
                     KeyTestResult(state.test)
                 }
                 else -> {
+                    // Before there is anything to see: "show key" can be on while the field is still empty.
+                    if (showKey || draftKey.text.isNotEmpty()) KeepOffScreenshots()
                     OutlinedSecureTextField(
                         state = draftKey,
                         label = { Text(stringResource(R.string.settings_ai_key_label)) },
@@ -477,6 +482,19 @@ private fun AiSection(vm: AiSettingsViewModel, settings: AppSettings) {
             },
             onDismiss = vm::closeModels,
         )
+    }
+}
+
+/**
+ * While this is on screen the app cannot be captured, and is blank in the list of recent apps. Only for as long as there is
+ * a key to see, because on a phone all the settings are on one page.
+ */
+@Composable
+private fun KeepOffScreenshots() {
+    val window = LocalActivity.current?.window ?: return
+    DisposableEffect(window) {
+        window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        onDispose { window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE) }
     }
 }
 
