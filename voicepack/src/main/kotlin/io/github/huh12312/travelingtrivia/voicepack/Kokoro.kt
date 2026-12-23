@@ -85,12 +85,14 @@ class Kokoro private constructor(private val app: Context) {
             phonemizerReady = true
         }
         val british = voice.locale.country == "GB"
-        val result = piperPhonemizeText(Phonemes.readable(text), if (british) "en-gb-x-rp" else "en-us")
-            ?: throw SpeechException("espeak-ng could not read the text")
-        val sentences = try {
-            result.getAllPhonemesAsStrings()
-        } finally {
-            result.close()
+        val sentences = EspeakInput.parts(Phonemes.readable(text)).flatMap { part ->
+            val result = piperPhonemizeText(part, if (british) "en-gb-x-rp" else "en-us")
+                ?: throw SpeechException("espeak-ng could not read the text")
+            try {
+                result.getAllPhonemesAsStrings()
+            } finally {
+                result.close()
+            }
         }
         return Phonemes.pieces(sentences.map { Phonemes.toKokoro(it, british) }).filter { piece -> piece.any(Char::isLetter) }
     }

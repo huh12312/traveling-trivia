@@ -149,6 +149,36 @@ Why it is like this, as measured in December 2026:
   draw the screen without a graphics chip, the first two prompts came too late and the rest were read.
 - **Threads.** As many as there are fast cores, 2 to 4, with one core left for the screen.
 
+### What espeak-ng gets to see
+
+Any app may bind to a text-to-speech engine, so the voice pack has to expect any text, and espeak-ng 1.52.0.1 is C code from May 2023
+that does not check all its buffers. `EspeakInput` stands in front of it. It takes out control characters (byte 1 starts an embedded command, which is the
+way to CVE-2023-49994; byte 2 starts raw phonemes) and scripts an English voice cannot read, breaks up endless words and abbreviations, and hands
+over at most 250 bytes at a time and 4000 characters in all. No prompt, answer or explanation of the bundled themes is changed by it.
+
+This was found by building the pinned source with AddressSanitizer on a PC, with the voice pack's own data. Without `EspeakInput`,
+`\u0001B!!!…`, `[\u0002…`, `s's's's…` and `a.a.a.…` write out of bounds. With it, 100,000 random and hostile parts did not.
+What remains are reads of one or five bytes just outside a buffer on the stack. So keep `EspeakInput` in front of every call, also after the upgrade.
+
+**The upgrade, still to be done.** It is not a change of version: espeak-ng comes ready-made inside piper-phonemize's AAR, and 1.6.1, the
+latest release in December 2026, is built from this same source. So the AAR has to be built by us, or by its author if asked:
+
+1. Fork `csukuangfj/piper-phonemize` at `v1.6.1`. In its `CMakeLists.txt`, set `espeak_ng_URL` to
+   `https://github.com/espeak-ng/espeak-ng/archive/10da8e2886b576196784534e7baad2776406018a.zip` and `espeak_ng_HASH` to
+   `SHA256=e9dfc86918106bbbecc29ebc078e65ddbbc616ecfda82e31c83114d931016d85`, and the paths below them to match. The official project now has
+   `espeak_TextToPhonemesWithTerminator`, for which the fork was needed. Its 1.52.0 release does not, and has only the fixes of 2023:
+   the ones for abbreviations, suffixes and the table of words are from 2026.
+2. The official project has other build options. Next to `BUILD_ESPEAK_NG_EXE` and `BUILD_ESPEAK_NG_TESTS`, which it does not know, set
+   `COMPILE_INTONATIONS` and `ENABLE_TESTS` to `OFF`. It always builds its command-line program and speechPlayer; if that gets in the way, take
+   `espeak-ng-bin` out.
+3. Build the AAR with that project's own workflow, `.github/workflows/android.yaml`, which runs on GitHub. It must
+   make libraries aligned to 16 KB. Attach it to a release of the fork, under a version of its own such as 1.6.1.1.
+4. Point the `piper-phonemize.release` line in `settings.gradle.kts` at the fork, and follow "Bumping versions" below. In `sources.sh`, the
+   repositories change as well as the commits.
+
+The data does not have to change: this commit reads the files that come with the model, and on a PC it gave the same phonemes as now for
+all prompts and explanations of the bundled themes.
+
 ### Bumping versions
 
 The build downloads the parts from their projects' GitHub releases into Gradle's cache, and stops if a file's SHA-256 is not the
