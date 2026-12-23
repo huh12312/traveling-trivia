@@ -224,6 +224,16 @@ body {
 }
 #status:not([hidden]) ~ #stage .theme { visibility: hidden; }
 
+/* Browsers only: they stay silent until somebody has touched the page. In the same place as #status, which goes first. */
+#sound {
+  position: absolute; z-index: 1; left: 50%; top: 50%; margin: -20.4rem 0 0 -36rem; padding: 0 1.6rem; height: 3rem; border: 0; border-radius: 1.5rem;
+  background: var(--primary); color: #1A1766; font: 600 1.5rem Fredoka, system-ui, sans-serif;
+}
+#status:not([hidden]) ~ #sound { display: none; }
+#sound:not([hidden]) ~ #stage .theme { visibility: hidden; }
+#sound:focus { outline: .2rem solid var(--text); outline-offset: .15rem; }
+.mouse, .mouse * { cursor: auto; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

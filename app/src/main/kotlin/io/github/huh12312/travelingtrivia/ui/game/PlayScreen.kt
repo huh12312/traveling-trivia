@@ -154,6 +154,8 @@ fun PlayScreen(
     onClose: () -> Unit,
     /** For guests: a note below the scores about themes they may keep after the game. */
     sharingNote: String? = null,
+    /** Host only: the button for showing the game on a TV. */
+    tv: @Composable () -> Unit = {},
 ) {
     val room = active.room
     val round = room.round ?: return
@@ -291,7 +293,7 @@ fun PlayScreen(
         val progress: @Composable (Modifier) -> Unit = { modifier -> QuestionProgressBar(round, room.game, outcomes, modifier) }
         // A phone held upright is too narrow for thirty segments beside the score, so they get their own row there.
         val inline = layout.wide || layout.short
-        GameTopBar(room, scoreSettled = reveal == null || shown != null, soundOn, onToggleSound, readAloud, onToggleReadAloud, onClose, progress = if (inline) progress else null)
+        GameTopBar(room, scoreSettled = reveal == null || shown != null, soundOn, onToggleSound, readAloud, onToggleReadAloud, onClose, tv, progress = if (inline) progress else null)
         if (!inline) progress(Modifier.padding(horizontal = 20.dp))
         Box(Modifier.padding(horizontal = 20.dp).heightIn(min = 28.dp), contentAlignment = Alignment.Center) {
             if (timed && reveal == null) TimerBar(remaining, round.durationMs, urgent = undecided && remaining <= Urgency.SECONDS * 1000L)
@@ -520,6 +522,7 @@ private fun GameTopBar(
     readAloud: Boolean?,
     onToggleReadAloud: () -> Unit,
     onClose: () -> Unit,
+    tv: @Composable () -> Unit,
     /** The progress bar, when it fits between the buttons. */
     progress: (@Composable (Modifier) -> Unit)?,
 ) {
@@ -559,6 +562,7 @@ private fun GameTopBar(
                 )
             }
         }
+        tv()
         val soundLabel = stringResource(R.string.sound_toggle)
         val soundState = stringResource(if (soundOn) R.string.setting_on else R.string.setting_off)
         IconToggleButton(

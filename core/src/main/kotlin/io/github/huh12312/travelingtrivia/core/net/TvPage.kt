@@ -26,13 +26,14 @@ internal object TvPage {
     private val files = mapOf(
         "tv.css" to ContentType.Text.CSS,
         "render.js" to ContentType.Text.JavaScript,
+        "sound.js" to ContentType.Text.JavaScript,
         "socket.js" to ContentType.Text.JavaScript,
         "fredoka.ttf" to ContentType("font", "ttf"),
         "atkinson_hyperlegible_next.ttf" to ContentType("font", "ttf"),
     )
 
     /** `ws:` and `wss:` because older browsers do not count a WebSocket to the page's own server as `'self'`. */
-    private const val POLICY = "default-src 'none'; img-src data:; script-src 'self'; style-src 'self'; font-src 'self'; " +
+    private const val POLICY = "default-src 'none'; img-src data:; script-src 'self'; style-src 'self'; font-src 'self'; media-src blob:; " +
         "connect-src 'self' ws: wss:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
 
     fun Route.serve() {

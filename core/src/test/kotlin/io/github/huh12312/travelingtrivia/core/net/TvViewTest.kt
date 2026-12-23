@@ -9,6 +9,7 @@ import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.SessionState
 import io.github.huh12312.travelingtrivia.core.session.Sessions
+import io.github.huh12312.travelingtrivia.core.tv.TvClip
 import io.github.huh12312.travelingtrivia.core.tv.TvClosed
 import io.github.huh12312.travelingtrivia.core.tv.TvFrame
 import io.github.huh12312.travelingtrivia.core.tv.TvMessage
@@ -26,12 +27,14 @@ import java.net.http.HttpClient
 import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.net.http.WebSocket
+import java.util.Base64
 import java.util.concurrent.CompletableFuture
 import java.util.concurrent.CompletionStage
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.TimeUnit
 import kotlin.test.AfterTest
 import kotlin.test.Test
+import kotlin.test.assertContentEquals
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
 import kotlin.test.assertIs
@@ -64,13 +67,13 @@ class TvViewTest {
     private fun host() = RemoteGameSession(scope, Net.parseAddress("127.0.0.1:${server.port}"), null, "Host", "host-key")
     private fun join(code: String, name: String) = Sessions.join(scope, "127.0.0.1:${server.port}", code, name, "$name-key")
 
-    private inner class Tv(query: String) : WebSocket.Listener {
+    private inner class Tv(query: String, port: Int = server.port) : WebSocket.Listener {
         val received = CopyOnWriteArrayList<String>()
         private val partial = StringBuilder()
 
         @Volatile
         var hungUp = false
-        val socket: WebSocket = http.newWebSocketBuilder().buildAsync(URI("ws://127.0.0.1:${server.port}${Net.TV_WS_PATH}$query"), this)
+        val socket: WebSocket = http.newWebSocketBuilder().buildAsync(URI("ws://127.0.0.1:$port${Net.TV_WS_PATH}$query"), this)
             .get(5, TimeUnit.SECONDS).also { sockets += it }
 
         val messages: List<TvMessage> get() = received.map { checkNotNull(TvMessage.parse(it)) { it } }
@@ -277,7 +280,7 @@ class TvViewTest {
         assertEquals("text/html; charset=utf-8", page.headers().firstValue("Content-Type").get().lowercase())
         assertTrue("default-src 'none'" in page.headers().firstValue("Content-Security-Policy").get())
         val linked = Regex("""(?:src|href)="(tv/[^"]+)"""").findAll(page.body()).map { "/" + it.groupValues[1] }.toList()
-        assertEquals(3, linked.size)
+        assertEquals(4, linked.size)
         val css = get("/tv/tv.css").body()
         val fonts = Regex("""url\(([^)]+)\)""").findAll(css).map { "/tv/" + it.groupValues[1] }.toList()
         assertEquals(2, fonts.size)
@@ -293,6 +296,41 @@ class TvViewTest {
         assertEquals(302, get("${Net.TV_PATH}/?code=BCDF").statusCode())
         assertEquals(404, get("/tv/tv.html").statusCode())
         assertEquals("ok", get("/health").body())
+    }
+
+    @Test
+    fun `a clip goes to every TV, and counts once one with its sound on has it`() = runBlocking {
+        val hosted = Sessions.host(scope, "Host", "host-key", port = 47662)
+        try {
+            val audio = hosted.tvAudio
+            val clip = TvClip("q1", "audio/wav", ByteArray(100_000) { it.toByte() }, questionIndex = 0)
+            assertFalse(audio.play(clip), "nobody is watching")
+            hosted.session.setTvView(true)
+            room(hosted.session, "TV view on") { it.tvView == true }
+
+            val quiet = Tv("?code=${hosted.roomCode}", hosted.port)
+            quiet.frame("a frame") { true }
+            assertFalse(audio.ready.value)
+            assertFalse(audio.play(clip), "nobody would hear it")
+            quiet.await("the clip all the same, to offer sound") { messages.filterIsInstance<TvMessage.Clip>().takeIf { it.size == 3 } }
+
+            val loud = Tv("?code=${hosted.roomCode}", hosted.port)
+            loud.frame("a frame") { true }
+            loud.socket.sendText("""{"type":"sound","on":true}""", true).get(5, TimeUnit.SECONDS)
+            withTimeout(5_000) { audio.ready.first { it } }
+            assertTrue(audio.play(clip))
+            val pieces = loud.await("the clip") { messages.filterIsInstance<TvMessage.Clip>().takeIf { it.size == 3 } }
+            assertEquals(listOf(0, 1, 2), pieces.map { it.index })
+            assertContentEquals(clip.bytes, pieces.map { Base64.getDecoder().decode(it.data) }.reduce(ByteArray::plus))
+            audio.stop()
+            loud.await("silence") { messages.lastOrNull { it is TvMessage.StopClip } }
+
+            loud.socket.abort()
+            withTimeout(5_000) { audio.ready.first { !it } }
+            assertFalse(audio.play(clip))
+        } finally {
+            hosted.close()
+        }
     }
 
     @Test

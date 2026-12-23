@@ -87,6 +87,9 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.play.services.nearby)
+    // Showing the game on a Chromecast.
+    implementation(libs.play.services.cast.framework)
+    implementation(libs.androidx.mediarouter)
     // The app's own updates; the same OkHttp that :core and :llm already bring in.
     implementation(libs.okhttp)
 

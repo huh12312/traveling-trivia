@@ -61,7 +61,10 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostSharingCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostVoiceCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
+import io.github.huh12312.travelingtrivia.ui.multiplayer.ShowOnTvSheet
 import io.github.huh12312.travelingtrivia.ui.multiplayer.ThemeOffersCard
+import io.github.huh12312.travelingtrivia.ui.multiplayer.TvButton
+import io.github.huh12312.travelingtrivia.ui.multiplayer.TvCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.sharingNote
 import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
 
@@ -102,6 +105,8 @@ fun GameRoute(
     var choosingRemoval by rememberSaveable { mutableStateOf(false) }
     var removing by rememberSaveable { mutableStateOf<String?>(null) }
 
+    var choosingTv by rememberSaveable { mutableStateOf(false) }
+
     /** Index of the question being flagged, while the "why?" dialog is up. */
     var flagging by rememberSaveable { mutableStateOf<Int?>(null) }
     // Its game is over and another has begun: do not come back at that game's question of the same number.
@@ -129,6 +134,7 @@ fun GameRoute(
             val offersCard: @Composable () -> Unit = {
                 if (offers.isNotEmpty()) ThemeOffersCard(hostName, offers, onSave = container.themeExchange::save)
             }
+            val tvButton: @Composable () -> Unit = { if (room.isHost && !room.solo) TvButton(container.tv.radio, room) { choosingTv = true } }
             CompositionLocalProvider(LocalPlayerLooks provides looks) {
                 when (room.phase) {
                     RoomPhase.LOBBY -> if (room.solo) {
@@ -158,6 +164,7 @@ fun GameRoute(
                                     HostVoiceCard(readAloud, problem, setReadAloud)
                                 }
                             },
+                            tv = { TvCard(container.tv.radio, room) { choosingTv = true } },
                             sharing = {
                                 val own = chosen.count(ThemeExchange::isShareable)
                                 if (!room.isHost) {
@@ -182,7 +189,7 @@ fun GameRoute(
                                     if (holder.isFlagged(entry, progress.flagged)) holder.unflag(entry) else flagging = entry.index
                                 }
                             },
-                            paused = flagging != null || confirmLeave || choosingRemoval || removing != null,
+                            paused = flagging != null || confirmLeave || choosingRemoval || removing != null || choosingTv,
                             hintsSeen = settings?.hintsSeen.orEmpty(),
                             onHintSeen = { hint -> container.scope.launch { container.settings.markHintSeen(hint) } },
                             soundOn = settings?.sound ?: false,
@@ -201,6 +208,7 @@ fun GameRoute(
                             onRemovePlayer = { choosingRemoval = true },
                             onClose = { confirmLeave = true },
                             sharingNote = sharingNote(hostName, offers),
+                            tv = tvButton,
                         )
                     }
 
@@ -221,6 +229,7 @@ fun GameRoute(
                         onRemovePlayer = { choosingRemoval = true },
                         onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
                         sharing = offersCard,
+                        tv = tvButton,
                     )
                 }
 
@@ -242,6 +251,10 @@ fun GameRoute(
                         removing = it.id
                     }
                 }
+            }
+
+            if (choosingTv && room.isHost) {
+                ShowOnTvSheet(container.tv.radio, room, hostInfo, holder::refreshAddresses, onTvView = holder::setTvView, onDismiss = { choosingTv = false })
             }
 
             if (room.you?.connected == false) ReconnectingBanner()

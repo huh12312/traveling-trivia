@@ -1,21 +1,23 @@
 <!doctype html>
 <!-- Traveling Trivia TV view. Registered as a Google Cast custom receiver, application id 6BB5AB5B. -->
+<!-- tv/ is core/src/main/resources/tvpage/tv, put beside this page by web/assemble.sh. See docs/TV.md. -->
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Traveling Trivia on TV</title>
-  <style>
-    html, body { height: 100%; margin: 0; }
-    body { display: grid; place-items: center; background: #14121c; color: #f4f1ea;
-           font: 600 4vw/1.3 system-ui, sans-serif; text-align: center; }
-    p { font-weight: 400; font-size: 2vw; opacity: .75; margin: 1vw 0 0; }
-  </style>
+<meta charset="utf-8">
+<title>Traveling Trivia</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- The Cast SDK comes from www.gstatic.com, talks to the TV over a WebSocket on localhost and writes some styles of its own. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src blob:; connect-src 'self' ws://localhost:* wss://localhost:* http://localhost:* https://www.gstatic.com; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="tv/tv.css">
+<script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
 </head>
 <body>
-  <div>
-    Traveling Trivia
-    <p>The TV view is on its way. Start a game on the host's phone to use it.</p>
-  </div>
+<div id="status" role="status" hidden></div>
+<div id="stage"></div>
+<script src="tv/sound.js"></script>
+<script src="tv/render.js"></script>
+<script src="cast.js"></script>
 </body>
 </html>

@@ -298,6 +298,11 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 - **On a TV:** a read-only page for the whole room, in the app's dark theme with the same tiles and shapes, set in very
   large type and clear of the 5% a TV may cut off. It shows the answer for 5 to 9 seconds and then the scores.
   What it may show, and when, is in [TV.md](TV.md).
+- **Show on a TV:** host only. A row in the lobby, and one icon button in the top bar during the game and beside the
+  final scores. It opens a sheet with a Chromecast list and a switch for the web page with its address, set large
+  because someone will type it with a remote. While a TV is being fed the row says how ("Showing on Living room TV", "TV page is
+  on") and the button is filled; nothing else is added to the screen. Without Play services the Chromecast part says so.
+  Opening the sheet during a question does not stop the clock.
 
 ## 7. Accessibility and pitfalls
 

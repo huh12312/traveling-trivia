@@ -21,6 +21,8 @@ import io.github.huh12312.travelingtrivia.net.LanDiscovery
 import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.GmsNearbyRadio
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyAccess
+import io.github.huh12312.travelingtrivia.tv.GmsCast
+import io.github.huh12312.travelingtrivia.tv.TvShow
 import io.github.huh12312.travelingtrivia.ui.game.SoundEffects
 import io.github.huh12312.travelingtrivia.update.AppUpdater
 import io.github.huh12312.travelingtrivia.update.GitHubClient
@@ -85,6 +87,9 @@ class AppContainer(private val app: Application) {
     /** Reading hosted games aloud. */
     val voice = HostVoice(app, scope, settings)
     val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth, themeExchange, voice.narrator)
+
+    /** The TVs showing the game this device hosts. `tv.audio` plays a clip on them. */
+    val tv = TvShow(GmsCast(app), game.hosting, scope)
 
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }

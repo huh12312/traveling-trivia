@@ -27,6 +27,7 @@ import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.HostRoom
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyAdvert
+import io.github.huh12312.travelingtrivia.tv.Hosting
 import io.github.huh12312.travelingtrivia.voice.Narrator
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -123,6 +124,11 @@ class GameHolder(
     private val _hostInfo = MutableStateFlow<HostInfo?>(null)
     val hostInfo: StateFlow<HostInfo?> = _hostInfo.asStateFlow()
 
+    private val _hosting = MutableStateFlow<Hosting?>(null)
+
+    /** The room this device is the host of, for showing it on TVs. Null once it has closed, and for solo games and guests. */
+    val hosting: StateFlow<Hosting?> = _hosting.asStateFlow()
+
     private val log = GameLog()
     private val _review = MutableStateFlow<List<ReviewEntry>>(emptyList())
 
@@ -178,6 +184,7 @@ class GameHolder(
                 // A null room code asks the server to create a room and make this player its host.
                 val remote = RemoteGameSession(scope, endpoint, roomCode = null, playerName = me.playerName, playerId = me.playerId)
                 _hostInfo.value = HostInfo(endpoint?.port ?: Net.DEFAULT_PORT, "", emptyList(), serverAddress = serverAddress.trim())
+                _hosting.value = Hosting(remote, browsers = null)
                 attach(remote)
                 return@launch
             }
@@ -186,6 +193,7 @@ class GameHolder(
                 val hosted = withContext(Dispatchers.Default) { Sessions.host(scope, me.playerName, me.playerId) }
                 _hostInfo.value = HostInfo(hosted.port, hosted.roomCode, localAddresses())
                 bluetooth.roomOpened(HostRoom(NearbyAdvert(hosted.roomCode, me.playerName), hosted::attach))
+                _hosting.value = Hosting(hosted.session, hosted.tvAudio)
                 attach(hosted.session)
             } catch (e: CancellationException) {
                 throw e
@@ -336,6 +344,11 @@ class GameHolder(
         session?.removePlayer(playerId)
     }
 
+    /** Host: lets browsers show the game, or sends them away. */
+    fun setTvView(on: Boolean) {
+        session?.setTvView(on)
+    }
+
     /** Leaves the game. If this device is the host, the room closes for everyone. */
     fun leave() {
         val s = session
@@ -362,6 +375,7 @@ class GameHolder(
         _review.value = emptyList()
         if (old != null && _ui.value !is GameUi.Closed) old.leave()
         _hostInfo.value = null
+        _hosting.value = null
         discovery.stopAdvertising()
         bluetooth.roomClosed()
         themes.closed()
@@ -390,6 +404,7 @@ class GameHolder(
                 themes.closed()
                 narrator.closed()
                 _hostInfo.value = null
+                _hosting.value = null
                 _ui.value = GameUi.Closed(state.message, mode, wasConnected)
             }
         }

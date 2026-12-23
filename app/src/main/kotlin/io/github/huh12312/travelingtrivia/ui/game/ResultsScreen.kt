@@ -89,6 +89,8 @@ fun ResultsScreen(
     onLeave: () -> Unit,
     /** For guests: the host's themes they may keep. */
     sharing: @Composable () -> Unit = {},
+    /** Host only: the button for showing the game on a TV. */
+    tv: @Composable () -> Unit = {},
 ) {
     val layout = Trivia.layout
     val total = room.game?.totalQuestions ?: 0
@@ -159,6 +161,7 @@ fun ResultsScreen(
             Column(Modifier.fillMaxWidth()) {
                 Row(Modifier.fillMaxWidth().padding(bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text(stringResource(R.string.results_final_scores), style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f).semantics { heading() })
+                    tv()
                     RemovePlayerButton(room, onRemovePlayer)
                 }
                 Standings.rows(room).forEach { row ->

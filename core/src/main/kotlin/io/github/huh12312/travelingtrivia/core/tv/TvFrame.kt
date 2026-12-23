@@ -7,6 +7,9 @@ import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.booleanOrNull
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 
 /**
  * What a TV is told: one JSON object per message, with a `type` field naming it. The same text goes to a browser over
@@ -25,6 +28,28 @@ sealed interface TvMessage {
     @SerialName("closed")
     data class Closed(val reason: TvClosed, val message: String? = null) : TvMessage
 
+    /**
+     * Piece [index] (from 0) of the [count] that make up a [TvClip]. They come in order; a first piece starts a new clip,
+     * and a TV that misses one forgets the rest. A page from before clips ignores them.
+     */
+    @Serializable
+    @SerialName("clip")
+    data class Clip(
+        val id: String,
+        val mime: String,
+        val index: Int,
+        val count: Int,
+        /** Base64. */
+        val data: String,
+        /** Play it only while the question with this [TvQuestion.number] is up; null = at once. */
+        val question: Int? = null,
+    ) : TvMessage
+
+    /** Stop playing, and forget any clip that is not complete or still waiting for its question. */
+    @Serializable
+    @SerialName("stopClip")
+    data object StopClip : TvMessage
+
     fun toJson(): String = json.encodeToString(serializer(), this)
 
     companion object {
@@ -39,6 +64,20 @@ sealed interface TvMessage {
 
         /** Null when the text is not a message this version understands. */
         fun parse(text: String): TvMessage? = runCatching { json.decodeFromString(serializer(), text) }.getOrNull()
+
+        /**
+         * The one thing a TV ever says that matters, `{"type":"sound","on":true}`: whether it can play a clip.
+         * Null for everything else.
+         */
+        fun soundReport(text: String): Boolean? {
+            if (text.length > MAX_REPORT) return null
+            return runCatching {
+                val report = json.parseToJsonElement(text).jsonObject
+                if (report["type"]?.jsonPrimitive?.content == "sound") report["on"]?.jsonPrimitive?.booleanOrNull else null
+            }.getOrNull()
+        }
+
+        private const val MAX_REPORT = 200
     }
 }
 
@@ -177,11 +216,6 @@ data class TvQuestion(
     /** All of the time allowed, and what is left of it. */
     val durationMs: Long = 0,
     val remainingMs: Long = 0,
-    /**
-     * Not used yet. Meant for a clip of the question being read out: a URL that the TV itself can fetch. It must not
-     * give away more than [prompt] and [options] do.
-     */
-    val audioUrl: String? = null,
 )
 
 @Serializable

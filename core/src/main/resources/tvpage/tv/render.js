@@ -9,11 +9,10 @@
  *   TV.status(text)       a small note over whatever is showing, such as "Reconnecting…"; null takes it away.
  *   TV.address            what to tell people to type to join when a frame does not say.
  *
- * socket.js is the transport for a browser. A Google Cast receiver loads this file and tv.css, but instead of socket.js
- * a few lines that pass each custom message to TV.receive (docs/TV.md).
+ *   TV.asksCode           false where nobody can type: a TV that has nothing to show then does not ask for a room code.
  *
- * To come: question.audioUrl, a clip of the question being read out. Nothing sets or plays it yet. The place to do it is
- * where questionScreen is built, which happens once per question, however many frames repeat it.
+ * socket.js is the transport for a browser. On a Chromecast it is web/cast/cast.js, which loads this same file, sound.js
+ * and tv.css (docs/TV.md). Messages of a type this does not know are ignored; sound.js plays the clips among them.
  *
  * Browsers inside TVs can be years old, so this keeps to ES2015. Text from the room only ever goes in as text nodes.
  */
@@ -481,8 +480,11 @@
     refit.forEach((run) => run());
   }
 
+  const sound = window.TVSound;
+
   const api = {
     address: '',
+    asksCode: true,
 
     receive: function (message) {
       let m = message;
@@ -491,9 +493,11 @@
       }
       if (m && m.type === 'frame' && m.frame) api.render(m.frame);
       else if (m && m.type === 'closed') api.closed(m.reason, m.message);
+      else if (m) sound.receive(m);
     },
 
     render: function (f) {
+      sound.frame(f);
       const key = screen && screen.key;
       frame = f;
       at = performance.now();
@@ -503,10 +507,12 @@
     },
 
     closed: function (reason, message) {
+      sound.stop();
       if (reason === 'OFF') api.notice('TV view is off', 'The host can switch it on in the app. This screen will notice.');
       else if (reason === 'FULL') api.notice('Enough screens already', 'This game is showing on as many screens as it can. This one will join in when another leaves.');
       else if (reason === 'UNKNOWN_ROOM') api.notice('No game with that code', 'Check the four letters in the host’s lobby.', { askCode: true });
-      else api.notice(message || 'This game has ended', 'Thanks for playing! To watch another game, type its room code.', { askCode: true });
+      else if (api.asksCode) api.notice(message || 'This game has ended', 'Thanks for playing! To watch another game, type its room code.', { askCode: true });
+      else api.notice(message || 'This game has ended', 'Thanks for playing!');
     },
 
     notice: function (title, text, options) {

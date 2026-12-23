@@ -130,6 +130,25 @@ always-on computer and give it a public address. Every phone, the host's include
 so it works from any Wi-Fi or mobile data. Setup is under
 [A room server for friends anywhere](#optional-a-room-server-for-friends-anywhere) below.
 
+### Show the game on a TV
+
+The host can put the game on a big screen for the whole room: the lobby with its code, each question with
+its clock and who has answered, then the answer, the scores and the podium. It never shows what anyone
+picked before the answer is up, the host included. Everyone still answers on their own phone.
+
+Tap **Show on a TV** in the lobby or during the game. There are two ways, and both can be on at once:
+
+- **Any web browser.** Switch it on, open the address it shows in the browser of a TV or laptop, and type
+  the room code. Up to four screens can watch.
+- **Chromecast or Google TV.** Pick the TV from the list. For now this only works on Cast devices that are
+  registered to the app's receiver, because the receiver is not published yet. Other TVs do not
+  appear in the list, so use the browser there. It needs Google Play services, and Google's Cast software
+  sends Google usage data of its own.
+
+The TV has to be on the same Wi-Fi as the host's phone. The exception is the web page of a game on a
+room server, which opens anywhere. Keep the app open while you play: with the app in the background, Android
+may pause the game and the TV with it.
+
 ### Without Wi-Fi: Bluetooth details
 
 Playing with no network uses Bluetooth, through Google's Nearby Connections. Wi-Fi and Bluetooth
@@ -231,6 +250,8 @@ repository secrets; without them CI still builds an unsigned APK.
 | `llm/` | Question generation through Claude, OpenAI and OpenRouter. |
 | `server/` | A small launcher and Dockerfile that run the room server on its own. |
 | `content/packs/` | The bundled question packs. Format: [`content/SCHEMA.md`](content/SCHEMA.md). |
+| `web/` | The project's web pages, with the Chromecast receiver. `web/assemble.sh` puts the site together. |
+| `docs/TV.md` | How the TV view and Chromecast work. |
 | `docs/DESIGN.md` | The visual and interaction design reference. |
 | `docs/VOICE.md` | How questions are read aloud, and how to add another voice. |
 | `tools/validate_packs.py` | Structural checks for question packs. |

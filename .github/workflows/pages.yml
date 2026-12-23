@@ -1,10 +1,11 @@
 name: Publish TV view
 
-# Publishes web/ to GitHub Pages. web/cast/ is the page a Chromecast loads when the host casts a game.
+# Publishes web/ to GitHub Pages. web/cast/ is the page a Chromecast loads when the host casts a game. It is drawn by the
+# same files as the page that a phone serves to a browser, so web/assemble.sh adds those from core/.
 on:
   push:
     branches: [main]
-    paths: ['web/**', '.github/workflows/pages.yml']
+    paths: ['web/**', 'core/src/main/resources/tvpage/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -24,9 +25,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+      - run: web/assemble.sh _site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: web
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v5

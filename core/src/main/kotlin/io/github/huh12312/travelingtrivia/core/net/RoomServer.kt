@@ -3,7 +3,10 @@ package io.github.huh12312.travelingtrivia.core.net
 import io.github.huh12312.travelingtrivia.core.engine.RoomEngine
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.share.ThemeReply
+import io.github.huh12312.travelingtrivia.core.tv.TvAudience
+import io.github.huh12312.travelingtrivia.core.tv.TvAudio
 import io.github.huh12312.travelingtrivia.core.tv.TvClosed
+import io.github.huh12312.travelingtrivia.core.tv.TvFeed
 import io.github.huh12312.travelingtrivia.core.tv.TvMessage
 import io.ktor.server.application.Application
 import io.ktor.server.application.install
@@ -74,6 +77,9 @@ class RoomServer(
     /** TVs, counted apart so that they can never keep a player out. */
     private val tvConnections = AtomicInteger(0)
 
+    /** By room code, for as long as the room is open. */
+    private val audiences = ConcurrentHashMap<String, TvAudience>()
+
     /** Why recent rooms closed, for players who were offline at the time and come back to ask. Oldest first. */
     private val endedRooms = LinkedHashMap<String, EndedRoom>()
 
@@ -93,7 +99,7 @@ class RoomServer(
 
     /** How often a TV is sent a frame even if nothing happens, which is how it knows that we are still here. */
     @Volatile
-    internal var tvHeartbeatMs = TV_HEARTBEAT_MS
+    internal var tvHeartbeatMs = TvFeed.HEARTBEAT_MS
 
     /** The port actually bound. 0 until [start] has returned. */
     @Volatile
@@ -242,7 +248,7 @@ class RoomServer(
         }
     }
 
-    /** One TV, from beginning to end. It is only ever talked to: whatever it sends is thrown away. */
+    /** One TV, from beginning to end. All it can say is whether its sound is on; anything else it sends is thrown away. */
     private suspend fun showTv(link: MessageLink, code: String): Unit = coroutineScope {
         suspend fun send(message: TvMessage): Boolean = withTimeoutOrNull(sendTimeoutMs) { link.send(message.toJson()) } != null
 
@@ -253,17 +259,14 @@ class RoomServer(
             return@coroutineScope
         }
 
-        // Holds "there is news" at most once: a slow TV skips frames instead of falling behind.
-        val news = Channel<Unit>(Channel.CONFLATED)
+        val feed = TvFeed(tvHeartbeatMs) { room.tvFrame()?.let(TvMessage::Frame) }
         val goodbye = AtomicReference<TvMessage.Closed?>(null)
         val spectator = object : RoomEngine.Spectator {
-            override fun changed() {
-                news.trySend(Unit)
-            }
+            override fun changed() = feed.changed()
 
             override fun closed(reason: TvClosed, message: String?) {
                 goodbye.set(TvMessage.Closed(reason, message))
-                news.close()
+                feed.end()
             }
         }
         val refusal = room.watch(spectator)
@@ -271,30 +274,34 @@ class RoomServer(
             send(TvMessage.Closed(refusal, room.closedMessage))
             return@coroutineScope
         }
+        val audience = tvAudience(code)
+        audience.add(feed)
         val reader = launch {
             try {
-                while (link.receive() != null) {
-                    // Nothing a TV says matters.
+                while (true) {
+                    val text = link.receive() ?: break
+                    TvMessage.soundReport(text)?.let { audience.sound(feed, it) }
                 }
             } catch (e: CancellationException) {
                 throw e
             } catch (_: Exception) {
                 // Broken: the same as closed.
             }
-            news.close()
+            feed.end()
         }
         try {
-            while (true) {
-                val result = withTimeoutOrNull(tvHeartbeatMs) { news.receiveCatching() }
-                if (result != null && result.isClosed) break
-                if (!send(TvMessage.Frame(room.tvFrame() ?: continue))) break
-            }
-            goodbye.get()?.let { send(it) }
+            if (feed.run(::send)) goodbye.get()?.let { send(it) }
         } finally {
+            audience.remove(feed)
             room.unwatch(spectator)
             reader.cancel()
         }
     }
+
+    private fun tvAudience(code: String): TvAudience = audiences[code] ?: TvAudience()
+
+    /** For clips to the TVs that watch room [code] through this server. */
+    internal fun tvAudio(code: String): TvAudio = tvAudience(code)
 
     /** A new connection of any kind. Returns when it is over, with [link] closed. */
     private suspend fun accept(link: MessageLink) {
@@ -501,10 +508,12 @@ class RoomServer(
                         if (endedRooms.size > MAX_ENDED_ROOMS) endedRooms.remove(endedRooms.keys.first())
                     }
                     rooms.remove(code, closedRoom)
+                    audiences.remove(code)
                     log("Room $code closed")
                 },
             )
             if (rooms.putIfAbsent(code, room) == null) {
+                audiences[code] = TvAudience()
                 synchronized(endedRooms) { endedRooms.remove(code) }
                 log("Room $code opened")
                 return room
@@ -538,7 +547,6 @@ class RoomServer(
         /** Longer than the longest pause between an app's attempts to reconnect. */
         private const val LINGER_MS = 4_000L
         private const val POLL_MS = 20L
-        private const val TV_HEARTBEAT_MS = 5_000L
         private const val MAX_ENDED_ROOMS = 200
         private const val STOP_GRACE_MS = 100L
         private const val STOP_TIMEOUT_MS = 500L

@@ -12,6 +12,13 @@
 
   let failures = 0;
   let watchdog = 0;
+  let live = null;
+  let sound = false;
+
+  /** The room only sends a TV sound, and counts on it, once it has heard that somebody will hear it. */
+  function reportSound() {
+    if (live) live.send(JSON.stringify({ type: 'sound', on: sound }));
+  }
 
   function connect() {
     // Relative to the page, in case a proxy serves it below another path.
@@ -22,8 +29,9 @@
     function done(retryMs) {
       if (over) return;
       over = true;
+      if (live === socket) live = null;
       clearTimeout(watchdog);
-      socket.onmessage = socket.onclose = socket.onerror = null;
+      socket.onopen = socket.onmessage = socket.onclose = socket.onerror = null;
       try { socket.close(); } catch (e) { /* it never opened */ }
       if (retryMs) setTimeout(connect, retryMs);
     }
@@ -39,6 +47,10 @@
       watchdog = setTimeout(lost, SILENCE_MS);
     }
 
+    socket.onopen = function () {
+      live = socket;
+      reportSound();
+    };
     socket.onmessage = function (event) {
       let message;
       try { message = JSON.parse(event.data); } catch (e) { return; }
@@ -61,6 +73,12 @@
   }
   document.addEventListener('visibilitychange', stayAwake);
   stayAwake();
+
+  window.TVSound.report = function (on) {
+    sound = on;
+    reportSound();
+  };
+  window.TVSound.check();
 
   if (code) {
     window.TV.notice('Looking for the game…', 'Room ' + code.toUpperCase());

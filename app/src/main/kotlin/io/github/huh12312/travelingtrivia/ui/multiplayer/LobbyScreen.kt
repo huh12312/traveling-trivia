@@ -97,6 +97,8 @@ fun LobbyScreen(
     onClose: () -> Unit,
     /** Host only, and only when the game runs on this device. */
     bluetooth: BluetoothPlay? = null,
+    /** Host only: the way to show the game on a TV. */
+    tv: @Composable () -> Unit = {},
     /** The host's switch for sharing themes, or a guest's chance to keep them. */
     sharing: @Composable () -> Unit = {},
     /** The host's switch for reading the questions aloud. */
@@ -153,6 +155,7 @@ fun LobbyScreen(
                 val canUseBluetooth = bluetooth != null && hostInfo != null && hostInfo.serverAddress == null
                 HostCodeCard(room.roomCode, hostInfo, if (canUseBluetooth) bluetoothHint(bluetooth) else null)
                 if (canUseBluetooth) BluetoothHostCard(bluetooth)
+                tv()
             } else {
                 JoinerCodeCard(room.roomCode, hostName)
             }

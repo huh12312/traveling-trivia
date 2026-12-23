@@ -6,6 +6,7 @@ import io.github.huh12312.travelingtrivia.core.net.MessageLink
 import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.core.net.RemoteGameSession
 import io.github.huh12312.travelingtrivia.core.net.RoomServer
+import io.github.huh12312.travelingtrivia.core.tv.TvAudio
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
@@ -154,6 +155,9 @@ class HostedGame internal constructor(
      * network. The page only shows the game while `session.setTvView(true)` is in force.
      */
     fun tvUrls(): List<String> = Net.localAddresses().mapNotNull { Net.tvUrl("${it.address}:$port", roomCode) }
+
+    /** For making the browsers that show this game play a sound. A Chromecast is not among them: the app reaches that itself. */
+    val tvAudio: TvAudio = server.tvAudio(roomCode)
 
     /** Same as `session.leave()`. Safe to call more than once. */
     fun close() = session.leave()

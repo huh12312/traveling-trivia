@@ -294,6 +294,35 @@
     <string name="lobby_joined">You\'re in %1$s\'s game</string>
     <string name="lobby_waiting_for_host">Waiting for %1$s to start…</string>
 
+    <!-- Show on a TV -->
+    <string name="tv_title">Show on a TV</string>
+    <string name="tv_card_hint">Questions and scores on a big screen</string>
+    <string name="tv_what">The TV shows the question, the clock and who has answered, then the answer and the scores. It never shows anyone\'s pick, yours included, before the answer is up.</string>
+    <string name="tv_status_off">Off</string>
+    <string name="tv_status_cast">Showing on %1$s</string>
+    <string name="tv_status_connecting">Connecting to %1$s…</string>
+    <string name="tv_status_reconnecting">Lost touch with %1$s. Reconnecting…</string>
+    <string name="tv_status_browser">TV page is on</string>
+    <string name="tv_status_both">Showing on %1$s, and the TV page is on</string>
+    <string name="tv_cast_title">Chromecast or Google TV</string>
+    <string name="tv_cast_searching">Looking for TVs…</string>
+    <string name="tv_cast_none">No TVs found. Is yours on, and on this Wi-Fi? Casting is still in testing and only finds TVs set up for it.</string>
+    <string name="tv_cast_unavailable">Casting needs Google Play services, which this device doesn\'t have or needs to update. The web page below works without them.</string>
+    <string name="tv_cast_failed">That didn\'t work. Check the TV and try again.</string>
+    <string name="tv_cast_to">Show on %1$s</string>
+    <string name="tv_cast_stop">Stop casting</string>
+    <string name="tv_browser_title">Any web browser</string>
+    <string name="tv_browser_hint">For a TV or laptop with a browser on the same network.</string>
+    <string name="tv_browser_hint_server">For a TV or laptop with a browser, anywhere.</string>
+    <string name="tv_browser_old_server">This room server is too old to show a game in a browser. Update it to use this.</string>
+    <string name="tv_browser_open">Open this address</string>
+    <string name="tv_browser_or">Or this one, if the first doesn\'t work</string>
+    <string name="tv_browser_tailscale">From anywhere with Tailscale</string>
+    <string name="tv_browser_code">Then type the room code, %1$s.</string>
+    <string name="tv_browser_no_network">No network found. Connect to the same Wi-Fi as the TV.</string>
+    <string name="tv_browser_copy">Copy link</string>
+    <string name="tv_browser_share">Share link</string>
+
     <!-- Join -->
     <string name="join_title">Join a game</string>
     <string name="nearby_title">Games on this Wi-Fi</string>

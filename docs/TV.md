@@ -5,10 +5,11 @@ countdown, who has answered, then the answer, the scores and the podium. The hos
 
 One web page draws it, and frames reach that page in one of two ways:
 
-- **Any browser on the network** (built): the room server serves the page at `/tv?code=BCDF` and feeds it over a WebSocket.
-- **Chromecast** (to come): the host's app passes the same frames to the same page over the Cast channel.
+- **Any browser on the network:** the room server serves the page at `/tv?code=BCDF` and feeds it over a WebSocket.
+- **Chromecast** (built, not yet tried on a real one): the host's app passes the same frames to the same page over a Cast
+  channel. See [Chromecast](#chromecast).
 
-There is no switch for it in the app yet.
+The host finds both under **Show on a TV**, in the lobby, during the game and on the final scores.
 
 ## The rule
 
@@ -28,6 +29,8 @@ Options are in the same order for every player, so the TV's A to D are the phone
 | Message | Meaning |
 |---|---|
 | `{"type":"frame","frame":{…}}` | The whole picture. It replaces what was showing. |
+| `{"type":"clip",…}` | A piece of a sound to play. See [Sound](#sound). |
+| `{"type":"stopClip"}` | Stop the sound, and forget any that is still coming. |
 | `{"type":"closed","reason":"…","message":"…"}` | The last message. Reasons: `ENDED`, `OFF`, `FULL`, `UNKNOWN_ROOM`. |
 
 | Phase | What a frame has, besides `phase`, `roomCode`, `joinAddresses`, `game` and `players` |
@@ -49,7 +52,8 @@ Options are in the same order for every player, so the TV's A to D are the phone
 
 - `GET /tv?code=BCDF` is the page: static files from `core/src/main/resources/tvpage`, no build step. It loads nothing from
   elsewhere, and its Content-Security-Policy would not let it.
-- `/tv/ws?code=BCDF` is a WebSocket on which the server only talks. What a TV sends is thrown away. A slow TV skips frames
+- `/tv/ws?code=BCDF` is a WebSocket on which the server does the talking. All it listens for is `{"type":"sound","on":true}`,
+  by which a TV says whether it can play sound; the rest is thrown away. A slow TV skips frames
   rather than falling behind. The current frame is repeated every 5 seconds, so that silence means the server is gone.
 - The host switches it on per room with `{"type":"tvView","on":true}`. It is off in a new room, and switching it off
   disconnects every TV. Snapshots carry the state as `tvView`.
@@ -64,21 +68,62 @@ As for joining, the code is all it takes to watch, and on plain `http` anyone on
 On `GameSession`: `setTvView(on)`, `RoomSnapshot.tvView` (null: this server cannot) and `tvMessages()`. The address to show
 is `HostedGame.tvUrls()` or, for a game on a room server, `Net.tvUrl(address, roomCode)`.
 
-## Adding a Cast receiver
+`TriviaApp.tv` (`app/.../tv/TvShow.kt`) holds the Chromecast side and lives as long as the app. The sheet and its buttons are in
+`ui/multiplayer/TvUi.kt`.
 
-- **Sender:** collect `session.tvMessages()` while a Cast session is on and send each `toJson()` on a custom channel, such as
-  `urn:x-cast:io.github.huh12312.travelingtrivia`. Collect afresh for every (re)connected receiver, which gets it the whole
-  picture. It needs neither `setTvView` nor a new server, as the frames come from the host's own snapshots.
-- **Receiver:** a copy of `tv.html` and `tv/` on an HTTPS host, with the Cast receiver SDK and this in place of `tv/socket.js`:
+## Chromecast
 
-  ```js
-  const context = cast.framework.CastReceiverContext.getInstance();
-  context.addCustomMessageListener('urn:x-cast:io.github.huh12312.travelingtrivia', (event) => TV.receive(event.data));
-  context.start({ disableIdleTimeout: true }); // there is no media playing to keep it open
-  ```
+- **Ids:** application `6BB5AB5B`, namespace `urn:x-cast:io.github.huh12312.travelingtrivia`. They are in `CastChannel` in the
+  app and in `web/cast/`; `CastTvTest` checks that they agree. The receiver is unpublished, so it only opens on Cast devices
+  registered to it in the Google Cast console, and only those are found.
+- **Sender:** `CastTv` decides what is sent and when, against the small `CastRadio` interface. `GmsCast` is the only class
+  that touches the Cast SDK, which is not loaded until the sheet is first opened. It needs neither `setTvView` nor a new
+  server, as the frames come from the host's own snapshots.
+- **Choosing a TV:** the app lists `MediaRouter` routes itself and calls `route.select()`. The SDK's own dialog does no more
+  than that, and needs an AppCompat activity.
+- **Permissions:** none beyond those the app has. Once it targets Android 17 (API 37), finding devices on the local network
+  will need `ACCESS_LOCAL_NETWORK`, asked for at run time.
+
+| What happens | What follows |
+|---|---|
+| Connected, or connected again | The whole picture at once, then every change, repeated every 5 seconds |
+| The phone loses Wi-Fi for a moment | "Reconnecting" on the phone; the TV keeps its picture and says it is waiting |
+| Stopped from the TV, or something else is cast to it | The app shows it as disconnected. The game goes on |
+| The host ends or leaves the game | "This game has ended" for 4 seconds, then the page closes. A new game within that time takes over |
+| The app is in the background | As for the players: it works for as long as Android lets the app run. An emulator froze it after about a minute; the game and the TV then wait until the host is back |
+| The app is gone | The TV says it is waiting, and closes the page after 10 minutes of silence |
+
+### The receiver page
+
+The registered address is `https://huh12312.github.io/traveling-trivia/cast/`. `web/cast/` holds only `index.html` and the
+transport, `cast.js`. `web/assemble.sh <folder>` puts the site together from `web/` and the page's own files in
+`core/src/main/resources/tvpage`, so there is one copy of the drawing code. `.github/workflows/pages.yml` runs it when either changes.
 
 - `render.js` neither knows nor cares where messages come from. Its first comment lists what a transport may call.
-- The hosted copy can be older or newer than the app that talks to it: only ever add fields, and never change what one means.
-- **Reading questions aloud:** `question.audioUrl` is reserved for a clip and always null today. The TV has to be able to
-  fetch it. A receiver on HTTPS may refuse a clip from the phone's plain `http` address, so try that first. The page's policy
-  will need a `media-src`.
+- The Cast receiver SDK, from `www.gstatic.com`, is all it loads from elsewhere. Its Content-Security-Policy, in a `<meta>`,
+  allows that and the local socket the SDK talks to.
+- The hosted page can be older or newer than the app that talks to it: only ever add fields and message types, and never
+  change what one means. It ignores what it does not know.
+
+## Sound
+
+The app can play a short clip on every TV that shows the game. It only carries sound; it makes none.
+
+```kotlin
+container.tv.audio.ready                        // StateFlow<Boolean>: a TV that can play sound is attached
+container.tv.audio.play(TvClip(id, mime, bytes, questionIndex = 3))  // suspend; true once a TV has all of it
+container.tv.audio.stop()
+```
+
+- **`play` returns when a TV has the clip,** not when it has finished playing. Cancelling stops the waiting, not the sound.
+- **`questionIndex`** (from 0) ties it to a question. Sent early it waits for that question, sent late it is dropped, and it
+  stops at the reveal. Without one it plays at once. A new clip replaces the last.
+- **Formats:** whatever the TV's browser plays; WAV, AAC and Opus should do. Only WAV has been tried. At most 2 MB, about 43 seconds of
+  24 kHz mono WAV.
+- **On the way** it is cut into pieces of 36,000 bytes, as base64 in JSON, to stay under Cast's 64 KB per message. Frames go
+  first, so a clip never holds up the picture. The page puts it together and plays it from a Blob, at 80% volume. Nothing is
+  fetched: an HTTPS page may not load sound from the phone's plain `http` address.
+- **Browsers** do not play sound before somebody touches the page. It has a "Turn on sound" button, which the
+  OK button of a remote presses too. Until then that browser does not count as `ready`. A Chromecast needs no touch.
+- **A game on a room server** has sound on a Chromecast only, not in browsers: the clip is on the host's phone, and the room
+  server has no way to take it yet.

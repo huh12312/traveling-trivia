@@ -71,5 +71,9 @@
         <receiver
             android:name=".update.InstallResultReceiver"
             android:exported="false" />
+        <!-- Read by the Cast SDK. -->
+        <meta-data
+            android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
+            android:value="io.github.huh12312.travelingtrivia.tv.CastSetup" />
     </application>
 </manifest>
