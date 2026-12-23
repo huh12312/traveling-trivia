@@ -56,6 +56,31 @@
         <item quantity="one">%d theme</item>
         <item quantity="other">%d themes</item>
     </plurals>
+    <string name="themes_search">Search themes</string>
+    <string name="themes_search_clear">Clear search</string>
+    <string name="themes_search_all">Search all themes</string>
+    <string name="themes_none_title">No themes found</string>
+    <string name="themes_none_body">Nothing here matches “%1$s”.</string>
+    <plurals name="themes_found">
+        <item quantity="one">%d theme found</item>
+        <item quantity="other">%d themes found</item>
+    </plurals>
+    <string name="themes_selected_chip">Selected (%1$d)</string>
+    <string name="themes_your_selection">Your selection</string>
+    <string name="themes_clear_selection">Clear your selection</string>
+    <string name="themes_select_all">Select all</string>
+    <string name="themes_select_all_spoken">Select all in %1$s</string>
+    <string name="themes_select_none">Clear</string>
+    <string name="themes_select_none_spoken">Clear all in %1$s</string>
+    <string name="theme_group_all">All</string>
+    <string name="theme_group_mine">My themes</string>
+    <string name="theme_group_animation">Animation</string>
+    <string name="theme_group_movies">Movies &amp; pop culture</string>
+    <string name="theme_group_tv">TV shows</string>
+    <string name="theme_group_games">Video games</string>
+    <string name="theme_group_knowledge">Knowledge</string>
+    <string name="theme_group_business">Business &amp; money</string>
+    <string name="theme_group_other">More themes</string>
     <string name="theme_card_spoken">%1$s, %2$s</string>
     <string name="theme_manage">More about %1$s</string>
     <string name="theme_tag_yours">Made by you</string>

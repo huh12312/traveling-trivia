@@ -27,8 +27,6 @@ import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -68,7 +66,9 @@ import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.net.Net
 import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
+import io.github.huh12312.travelingtrivia.data.ThemeCatalog
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
+import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.OneTimeHint
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
@@ -117,6 +117,7 @@ fun GameSetupScreen(
     val serverValid = !server.enabled || Net.parseAddress(server.address) != null
 
     val chosen = draft.packIds.mapNotNull { id -> packs?.firstOrNull { it.id == id } }
+    val named = chosen.sortedWith(ThemeCatalog.byName)
     val levels = draft.difficulties.ifEmpty { Difficulty.entries.toSet() }
     val settings by container.settings.settings.collectAsStateWithLifecycle()
     val pool = chosen.flatMap { p -> QuestionProgress.withoutFlagged(p.pack, progress.flagged).questions.filter { it.difficulty in levels } }
@@ -134,7 +135,7 @@ fun GameSetupScreen(
                     TextButton(onClick = onChangeThemes, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.change)) }
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    chosen.forEach { pack ->
+                    named.forEach { pack ->
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             ThemeBadge(palettes[pack.id, pack.name], size = 32.dp)
                             Text(pack.name, style = MaterialTheme.typography.bodyLarge, maxLines = nameLines(), overflow = TextOverflow.Ellipsis)
@@ -182,7 +183,7 @@ fun GameSetupScreen(
             OptionCard(stringResource(R.string.summary_difficulty), stringResource(R.string.setup_difficulty_hint)) {
                 Difficulty.entries.forEach { level ->
                     val on = level in draft.difficulties
-                    Choice(difficultyLabel(level), on) {
+                    ChoiceChip(difficultyLabel(level), on) {
                         // At least one level always stays selected.
                         change { c ->
                             val next = if (on) c.difficulties - level else c.difficulties + level
@@ -194,7 +195,7 @@ fun GameSetupScreen(
 
             OptionCard(stringResource(R.string.summary_answers), stringResource(R.string.setup_answers_hint)) {
                 AnswerMode.entries.forEach { mode ->
-                    Choice(answerModeLabel(mode), draft.answerMode == mode) { change { it.copy(answerMode = mode) } }
+                    ChoiceChip(answerModeLabel(mode), draft.answerMode == mode) { change { it.copy(answerMode = mode) } }
                 }
             }
             val seenHints = settings?.hintsSeen
@@ -210,16 +211,16 @@ fun GameSetupScreen(
                 stringResource(R.string.summary_timer),
                 stringResource(if (multiplayer) R.string.setup_timer_hint_multi else R.string.setup_timer_hint_solo),
             ) {
-                if (!multiplayer) Choice(stringResource(R.string.timer_none), draft.secondsPerQuestion <= 0) { change { it.copy(secondsPerQuestion = 0) } }
+                if (!multiplayer) ChoiceChip(stringResource(R.string.timer_none), draft.secondsPerQuestion <= 0) { change { it.copy(secondsPerQuestion = 0) } }
                 TimerChoices.forEach { seconds ->
-                    Choice(timerLabel(seconds), draft.secondsPerQuestion == seconds) { change { it.copy(secondsPerQuestion = seconds) } }
+                    ChoiceChip(timerLabel(seconds), draft.secondsPerQuestion == seconds) { change { it.copy(secondsPerQuestion = seconds) } }
                 }
             }
 
             if (multiplayer) {
                 OptionCard(stringResource(R.string.summary_advance), stringResource(R.string.setup_advance_hint)) {
                     AdvanceChoices.forEach { seconds ->
-                        Choice(
+                        ChoiceChip(
                             if (seconds == 0) stringResource(R.string.advance_host) else pluralStringResource(R.plurals.advance_auto, seconds, seconds),
                             draft.autoAdvanceSeconds == seconds,
                         ) { change { it.copy(autoAdvanceSeconds = seconds) } }
@@ -299,7 +300,7 @@ fun GameSetupScreen(
                     TriviaCard(Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer, border = null) {
                         Text(stringResource(R.string.setup_summary), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
                         Spacer(Modifier.height(12.dp))
-                        ConfigSummary(draft, chosen.map { it.name }, multiplayer, actualQuestions = actual.takeIf { canStart })
+                        ConfigSummary(draft, named.map { it.name }, multiplayer, actualQuestions = actual.takeIf { canStart })
                     }
                     note()
                     confirm(Modifier.fillMaxWidth())
@@ -377,21 +378,4 @@ private fun OptionCard(title: String, hint: String, choices: @Composable () -> U
         Spacer(Modifier.height(10.dp))
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { choices() }
     }
-}
-
-/** A 48dp chip; the tick means "on" so selection never relies on colour. */
-@Composable
-private fun Choice(label: String, selected: Boolean, onClick: () -> Unit) {
-    FilterChip(
-        selected = selected,
-        onClick = onClick,
-        label = { Text(label, style = MaterialTheme.typography.labelLarge) },
-        leadingIcon = if (selected) ({ Icon(Icons.Rounded.Check, contentDescription = null, modifier = Modifier.size(18.dp)) }) else null,
-        colors = FilterChipDefaults.filterChipColors(
-            selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
-            selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
-            selectedLeadingIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
-        ),
-        modifier = Modifier.heightIn(min = 48.dp),
-    )
 }

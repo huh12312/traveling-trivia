@@ -29,24 +29,25 @@ object PaletteMath {
      * Assigns a hue to every id in [packIds]. Each starts at [baseHue] and steps 30 degrees at a time past
      * any hue already [taken] (or handed out earlier in this call) that is closer than 30 degrees.
      * Ids are processed in sorted order so the result does not depend on the order themes were loaded in.
-     * With more themes than free slots, hues are reused rather than looping forever.
+     * Once [taken] and earlier ids leave no slot free, only the earlier ids are avoided (themes in [taken] have an icon to
+     * tell them apart), and after that hues are reused.
      */
     fun assignHues(packIds: Collection<String>, taken: Collection<Int>): Map<String, Int> {
-        val used = taken.map { Math.floorMod(it, 360) }.toMutableList()
+        val reserved = taken.map { Math.floorMod(it, 360) }
+        val given = mutableListOf<Int>()
         val result = LinkedHashMap<String, Int>()
         for (id in packIds.toSortedSet()) {
-            var hue = baseHue(id)
-            var steps = 0
-            while (steps < HUE_SLOTS && used.any { hueDistance(it, hue) < HUE_STEP }) {
-                hue = (hue + HUE_STEP) % 360
-                steps++
-            }
-            if (steps == HUE_SLOTS) hue = baseHue(id)
-            used += hue
+            val base = baseHue(id)
+            val hue = freeSlot(base, reserved + given) ?: freeSlot(base, given) ?: base
+            given += hue
             result[id] = hue
         }
         return result
     }
+
+    /** The first slot from [start] on that is a full step away from everything in [used]. */
+    private fun freeSlot(start: Int, used: List<Int>): Int? =
+        (0 until HUE_SLOTS).map { (start + it * HUE_STEP) % 360 }.firstOrNull { slot -> used.all { hueDistance(it, slot) >= HUE_STEP } }
 
     /** A palette for [hue] whose primary colour takes white text at 4.5:1 or better. */
     fun paletteFor(hue: Int): Generated {

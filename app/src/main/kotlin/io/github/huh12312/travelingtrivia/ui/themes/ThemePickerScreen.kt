@@ -4,9 +4,12 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -15,50 +18,66 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.OutlinedFlag
+import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material.icons.rounded.SearchOff
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -68,8 +87,14 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.data.LoadedPack
 import io.github.huh12312.travelingtrivia.data.PackOrigin
+import io.github.huh12312.travelingtrivia.data.ThemeCatalog
+import io.github.huh12312.travelingtrivia.data.ThemeGroup
+import io.github.huh12312.travelingtrivia.data.ThemeSection
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
+import io.github.huh12312.travelingtrivia.ui.components.MessageBox
+import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
 import io.github.huh12312.travelingtrivia.ui.components.ThemeGlyph
@@ -83,6 +108,8 @@ import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
+private const val MAX_QUERY = 60
+
 enum class PickerPurpose {
     /** Choosing themes for a solo game or for a game about to be hosted. */
     PLAY,
@@ -95,10 +122,11 @@ enum class PickerPurpose {
 }
 
 /**
- * Theme cards in an adaptive 160dp grid (two columns on phones, four or five on tablets), multi-select
- * with check badges, a sticky "3 themes · Next" bar, and "Create theme" as the last card.
+ * Theme cards in an adaptive 160dp grid (two columns on phones, four or five on tablets), under a search field and
+ * category chips that stay put. All themes show under category headings; a chip or a search narrows that to one
+ * alphabetical list. Multi-select with check badges, a sticky "3 themes · Next" bar, and "Create theme" as the last card.
  */
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun ThemePickerScreen(
     container: AppContainer,
@@ -114,10 +142,47 @@ fun ThemePickerScreen(
     val palettes = LocalThemePalettes.current
     var manageId by rememberSaveable { mutableStateOf<String?>(null) }
     var confirmDelete by rememberSaveable { mutableStateOf<String?>(null) }
+    var query by rememberSaveable { mutableStateOf("") }
+    var pickedGroup by rememberSaveable { mutableStateOf<ThemeGroup?>(null) }
+    var pickedSelection by rememberSaveable { mutableStateOf(false) }
 
+    val layout = LocalWindowLayout.current
+    // 160dp gives two columns on phones and four on an upright tablet; a wide tablet would get seven, so its cells grow
+    // to keep the four or five the design asks for. A 360dp phone just misses two, unless large text needs the width.
+    val columns = GridCells.Adaptive(
+        when {
+            layout.expanded -> 220.dp
+            layout.wide || LocalDensity.current.fontScale > 1.3f -> 160.dp
+            else -> 150.dp
+        },
+    )
+    val focus = LocalFocusManager.current
+    val grid = rememberLazyGridState()
     val installed = packs
     val selectedIds = draft.packIds.filter { id -> installed?.any { it.id == id } ?: true }
     val selecting = purpose != PickerPurpose.BROWSE
+
+    val labels = ThemeGroup.entries.associateWith { groupLabel(it) }
+    val sections = remember(installed) { ThemeCatalog.sections(installed.orEmpty()) }
+    // A chip can go away while it is on: the last own theme deleted, the last selected theme tapped off.
+    val group = pickedGroup?.takeIf { g -> sections.any { it.group == g } }
+    val selectionOnly = pickedSelection && selecting && selectedIds.isNotEmpty()
+    val searching = ThemeCatalog.isSearch(query)
+    val dragging by grid.interactionSource.collectIsDraggedAsState()
+    LaunchedEffect(dragging) { if (dragging) focus.clearFocus() }
+
+    fun show(group: ThemeGroup?, selection: Boolean = false) {
+        pickedGroup = group
+        pickedSelection = selection
+        grid.requestScrollToItem(0)
+    }
+    fun search(text: String) {
+        query = text
+        grid.requestScrollToItem(0)
+    }
+    fun setSelected(ids: List<String>, on: Boolean) = container.setupDraft.update { c ->
+        c.copy(packIds = if (on) (c.packIds + ids).distinct() else c.packIds - ids.toSet())
+    }
 
     fun toggle(id: String) = container.setupDraft.update { c ->
         c.copy(packIds = if (id in c.packIds) c.packIds - id else c.packIds + id)
@@ -126,8 +191,13 @@ fun ThemePickerScreen(
     TriviaScaffold(
         title = stringResource(if (selecting) R.string.themes_pick_title else R.string.themes_title),
         onBack = onBack,
+        actions = {
+            IconButton(onClick = { onCreate(null) }) { Icon(Icons.Rounded.Add, contentDescription = stringResource(R.string.theme_create)) }
+        },
         bottomBar = {
-            if (selecting) {
+            // A phone has room for the keyboard and a row of results, or for this bar.
+            val crowded = WindowInsets.isImeVisible && (!layout.wide || layout.short)
+            if (selecting && !crowded) {
                 BottomActionBar {
                     Row(
                         Modifier.fillMaxWidth(),
@@ -162,7 +232,7 @@ fun ThemePickerScreen(
         if (installed == null) {
             val loading = stringResource(R.string.themes_loading)
             LazyVerticalGrid(
-                columns = GridCells.Adaptive(if (LocalWindowLayout.current.expanded) 220.dp else 160.dp),
+                columns = columns,
                 modifier = Modifier.fillMaxSize().padding(padding).clearAndSetSemantics { contentDescription = loading },
                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -173,26 +243,84 @@ fun ThemePickerScreen(
             }
             return@TriviaScaffold
         }
-        LazyVerticalGrid(
-            // 160dp gives two columns on phones and four on an upright tablet; a wide tablet would get seven, so its
-            // cells grow to keep the four or five the design asks for.
-            columns = GridCells.Adaptive(if (LocalWindowLayout.current.expanded) 220.dp else 160.dp),
-            modifier = Modifier.fillMaxSize().padding(padding),
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            items(installed, key = { it.id }) { pack ->
+        Column(Modifier.fillMaxSize().padding(padding)) {
+            ThemeFilters(
+                query = query,
+                onQuery = ::search,
+                sections = sections,
+                labels = labels,
+                total = installed.size,
+                group = group,
+                selected = if (selecting) selectedIds.size else 0,
+                selectionOnly = selectionOnly,
+                onShow = ::show,
+            )
+            val card: @Composable (LoadedPack) -> Unit = { pack ->
                 ThemeCard(
                     pack = pack,
                     palette = palettes[pack.id, pack.name],
                     selected = selecting && pack.id in selectedIds,
                     selectable = selecting,
-                    onClick = { if (selecting) toggle(pack.id) else manageId = pack.id },
+                    onClick = {
+                        focus.clearFocus()
+                        if (selecting) toggle(pack.id) else manageId = pack.id
+                    },
                     onManage = { manageId = pack.id },
                 )
             }
-            item(key = "create") { CreateThemeCard { onCreate(null) } }
+            val selectAll: @Composable (ThemeSection) -> Unit = { section ->
+                if (selecting) {
+                    val ids = section.packs.map { it.id }
+                    val all = selectedIds.containsAll(ids)
+                    HeaderAction(
+                        stringResource(if (all) R.string.themes_select_none else R.string.themes_select_all),
+                        stringResource(if (all) R.string.themes_select_none_spoken else R.string.themes_select_all_spoken, labels.getValue(section.group)),
+                    ) { setSelected(ids, !all) }
+                }
+            }
+            LazyVerticalGrid(
+                columns = columns,
+                state = grid,
+                modifier = Modifier.fillMaxWidth().weight(1f),
+                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                // Theme ids hold no colons, so these keys never clash with a theme's.
+                fun header(key: String, content: @Composable () -> Unit) =
+                    item(key = "header:$key", span = { GridItemSpan(maxLineSpan) }) { content() }
+
+                if (searching || selectionOnly) {
+                    val within = installed.filter { (group == null || ThemeCatalog.groupOf(it) == group) && (!selectionOnly || it.id in selectedIds) }
+                    val found = ThemeCatalog.search(within, query, labels::getValue)
+                    if (found.isEmpty()) {
+                        item(key = "none", span = { GridItemSpan(maxLineSpan) }) {
+                            val elsewhere = (group != null || selectionOnly) && ThemeCatalog.search(installed, query, labels::getValue).isNotEmpty()
+                            NoMatches(query.trim(), onClear = { search("") }, onSearchAll = if (elsewhere) ({ show(null) }) else null)
+                        }
+                    } else {
+                        if (searching) {
+                            header("found") { ThemesHeader(pluralStringResource(R.plurals.themes_found, found.size, found.size), live = true) }
+                        } else {
+                            header("selected") {
+                                ThemesHeader(stringResource(R.string.themes_your_selection)) {
+                                    HeaderAction(stringResource(R.string.themes_select_none), stringResource(R.string.themes_clear_selection)) {
+                                        setSelected(selectedIds, false)
+                                    }
+                                }
+                            }
+                        }
+                        items(found, key = { it.id }) { card(it) }
+                    }
+                } else {
+                    val shown = sections.filter { group == null || it.group == group }
+                    shown.forEach { section ->
+                        header(section.group.name) { ThemesHeader(labels.getValue(section.group)) { selectAll(section) } }
+                        items(section.packs, key = { it.id }) { card(it) }
+                    }
+                    if (group == null || group == ThemeGroup.MINE) item(key = "card:create") { CreateThemeCard { onCreate(null) } }
+                }
+            }
         }
     }
 
@@ -245,6 +373,109 @@ fun ThemePickerScreen(
             },
             dismissButton = { TextButton(onClick = { confirmDelete = null }) { Text(stringResource(R.string.cancel)) } },
         )
+    }
+}
+
+@Composable
+private fun groupLabel(group: ThemeGroup): String = stringResource(
+    when (group) {
+        ThemeGroup.MINE -> R.string.theme_group_mine
+        ThemeGroup.ANIMATION -> R.string.theme_group_animation
+        ThemeGroup.MOVIES -> R.string.theme_group_movies
+        ThemeGroup.TV -> R.string.theme_group_tv
+        ThemeGroup.GAMES -> R.string.theme_group_games
+        ThemeGroup.KNOWLEDGE -> R.string.theme_group_knowledge
+        ThemeGroup.BUSINESS -> R.string.theme_group_business
+        ThemeGroup.OTHER -> R.string.theme_group_other
+    },
+)
+
+/** The search field and the chips; side by side where there is width for it or no height to spare. */
+@Composable
+private fun ThemeFilters(
+    query: String,
+    onQuery: (String) -> Unit,
+    sections: List<ThemeSection>,
+    labels: Map<ThemeGroup, String>,
+    total: Int,
+    group: ThemeGroup?,
+    /** How many themes are selected; the "Selected" chip only shows when there are any. */
+    selected: Int,
+    selectionOnly: Boolean,
+    onShow: (group: ThemeGroup?, selection: Boolean) -> Unit,
+) {
+    val focus = LocalFocusManager.current
+    val field: @Composable (Modifier) -> Unit = { modifier ->
+        OutlinedTextField(
+            value = query,
+            onValueChange = { onQuery(it.take(MAX_QUERY)) },
+            singleLine = true,
+            label = { Text(stringResource(R.string.themes_search)) },
+            leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
+            trailingIcon = if (query.isEmpty()) null else ({
+                IconButton(onClick = { onQuery("") }) { Icon(Icons.Rounded.Close, contentDescription = stringResource(R.string.themes_search_clear)) }
+            }),
+            keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search),
+            keyboardActions = KeyboardActions(onSearch = { focus.clearFocus() }),
+            modifier = modifier,
+        )
+    }
+    val chips: @Composable (Modifier) -> Unit = { modifier ->
+        Row(
+            modifier.horizontalScroll(rememberScrollState()).selectableGroup().padding(horizontal = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            @Composable
+            fun chip(label: String, count: Int, on: Boolean, onClick: () -> Unit) = ChoiceChip(
+                label, on,
+                spoken = stringResource(R.string.theme_card_spoken, label, pluralStringResource(R.plurals.themes_selected, count, count)),
+                onClick = onClick,
+            )
+            chip(stringResource(R.string.theme_group_all), total, group == null && !selectionOnly) { onShow(null, false) }
+            if (selected > 0) ChoiceChip(stringResource(R.string.themes_selected_chip, selected), selectionOnly) { onShow(null, !selectionOnly) }
+            sections.forEach { s ->
+                val on = group == s.group && !selectionOnly
+                chip(labels.getValue(s.group), s.packs.size, on) { onShow(s.group.takeIf { !on }, false) }
+            }
+        }
+    }
+    if (LocalWindowLayout.current.tileGrid) {
+        Row(Modifier.fillMaxWidth().padding(start = 16.dp, bottom = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+            field(Modifier.width(280.dp))
+            chips(Modifier.weight(1f))
+        }
+    } else {
+        Column(Modifier.fillMaxWidth().padding(bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            field(Modifier.fillMaxWidth().padding(horizontal = 16.dp))
+            chips(Modifier.fillMaxWidth())
+        }
+    }
+}
+
+/** A heading across the whole grid, with room for one action. [live]: TalkBack announces it when it changes. */
+@Composable
+private fun ThemesHeader(title: String, live: Boolean = false, action: @Composable () -> Unit = {}) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
+        SectionTitle(title, Modifier.weight(1f).then(if (live) Modifier.semantics { liveRegion = LiveRegionMode.Polite } else Modifier))
+        action()
+    }
+}
+
+@Composable
+private fun HeaderAction(text: String, spoken: String, onClick: () -> Unit) {
+    TextButton(onClick = onClick, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = spoken }) { Text(text) }
+}
+
+@Composable
+private fun NoMatches(query: String, onClear: () -> Unit, /** Null when no other theme matches either. */ onSearchAll: (() -> Unit)?) {
+    MessageBox(
+        title = stringResource(R.string.themes_none_title),
+        body = stringResource(R.string.themes_none_body, query),
+        icon = Icons.Rounded.SearchOff,
+        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+    ) {
+        if (onSearchAll != null) TriviaButton(stringResource(R.string.themes_search_all), onSearchAll)
+        TriviaButton(stringResource(R.string.themes_search_clear), onClear, kind = ButtonKind.TONAL)
     }
 }
 

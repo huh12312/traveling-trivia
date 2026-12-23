@@ -18,6 +18,8 @@ from pathlib import Path
 DIFFS = {"easy": "e", "medium": "m", "hard": "h", "expert": "x"}
 QID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*-[emhx]-\d{3}$")
 PACK_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+CATEGORIES = ("animation", "movies", "tv", "games", "knowledge", "business")
+BUNDLED_DIR = Path(__file__).resolve().parent.parent / "content" / "packs"
 Q_KEYS = {"id", "difficulty", "prompt", "answer", "aliases", "distractors", "fillIn", "explanation", "tags"}
 
 
@@ -80,6 +82,11 @@ def validate(path: Path, expect: int | None, list_spoilers: bool = False) -> tup
         return errs, warns
     if not PACK_ID.match(pack["id"]) or pack["id"] != path.stem:
         errs.append(f"pack id '{pack['id']}' must be kebab-case and match file name '{path.stem}'")
+    if "category" in pack:
+        if pack["category"] not in CATEGORIES:
+            errs.append(f"unknown category {pack['category']!r}; use one of {', '.join(CATEGORIES)}")
+    elif path.resolve().parent == BUNDLED_DIR:
+        errs.append(f"bundled packs need a 'category', one of {', '.join(CATEGORIES)}")
     ids, prompts = Counter(), Counter()
     per_diff = Counter()
     for i, q in enumerate(pack["questions"]):
@@ -167,8 +174,7 @@ def main() -> int:
         del args[i : i + 2]
     list_spoilers = "--spoilers" in args
     args = [a for a in args if a != "--spoilers"]
-    root = Path(__file__).resolve().parent.parent
-    files = [Path(a) for a in args] or sorted((root / "content" / "packs").glob("*.json"))
+    files = [Path(a) for a in args] or sorted(BUNDLED_DIR.glob("*.json"))
     if not files:
         print("no packs found")
         return 1

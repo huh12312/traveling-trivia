@@ -53,7 +53,11 @@ class BundledAnswersTest {
                 .flatMap { a ->
                     (1 until a.length - 1).filter { a[it].isLetter() }.flatMap { i ->
                         listOf(a.removeRange(i, i + 1), a.replaceRange(i, i + 1, "q"), a.replaceRange(i, i, "q"))
-                    }.filterNot { AnswerMatcher.matches(it, q) }.map { "${q.id}: '$it' for '$a'" }
+                    }
+                        // A slip that happens to spell a number ("Seven" for "Steven", "four" for "flour") is a different
+                        // answer to the matcher, which never forgives a wrong number.
+                        .filterNot { numbers.containsMatchIn(it) }
+                        .filterNot { AnswerMatcher.matches(it, q) }.map { "${q.id}: '$it' for '$a'" }
                 }
         })
     }

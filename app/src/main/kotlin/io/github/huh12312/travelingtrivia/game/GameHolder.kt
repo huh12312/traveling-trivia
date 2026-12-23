@@ -20,6 +20,7 @@ import io.github.huh12312.travelingtrivia.data.FlagReason
 import io.github.huh12312.travelingtrivia.data.PackRepository
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
+import io.github.huh12312.travelingtrivia.data.ThemeCatalog
 import io.github.huh12312.travelingtrivia.net.HostAdvert
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
 import io.github.huh12312.travelingtrivia.net.NearbyGame
@@ -233,7 +234,7 @@ class GameHolder(
         val chosen = config.packIds.mapNotNull(packs::find)
         if (chosen.isEmpty()) return
         val available = availableQuestions(chosen, config.difficulties, progress.flagged)
-        val plan = GameSummary(config, chosen.map { it.name }, minOf(available, config.questionCount))
+        val plan = GameSummary(config, chosen.sortedWith(ThemeCatalog.byName).map { it.name }, minOf(available, config.questionCount))
         if (room.planned != plan) session?.planGame(plan)
     }
 
@@ -412,7 +413,7 @@ class GameHolder(
         // A room on an external server is not on this Wi-Fi, so there is nothing to announce here.
         if (mode != PlayMode.HOST || info.serverAddress != null) return
         val room = active.room
-        val themeNames = _config.value?.packIds.orEmpty().mapNotNull { packs.find(it)?.name }
+        val themeNames = _config.value?.packIds.orEmpty().mapNotNull(packs::find).sortedWith(ThemeCatalog.byName).map { it.name }
         discovery.advertise(
             HostAdvert(
                 port = info.port,

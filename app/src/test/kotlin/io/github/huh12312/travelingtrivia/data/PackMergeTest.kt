@@ -145,4 +145,20 @@ class PackMergeTest {
         val repo = repository(userDir, tmp.newFolder("additions"))
         assertEquals(listOf("alpha"), repo.reload().map { it.id })
     }
+
+    @Test
+    fun `categories stay with bundled themes and never travel to friends`() = runBlocking {
+        val shipped = bundled.copy(category = "movies")
+        val merged = PackMerge.combine(listOf(shipped), listOf(pack("alpha", question("a-e-101"))), emptyList()).single()
+        assertEquals("movies", merged.pack.category)
+        assertNull(assertNotNull(PackMerge.shareable(merged)).category)
+
+        // A friend's build has a bundled theme that this one lacks: its questions arrive as a theme of one's own.
+        val repo = PackRepository({ emptyList() }, File(tmp.root, "user"), File(tmp.root, "additions"), Dispatchers.Unconfined)
+        repo.reload()
+        assertEquals(2, repo.saveShared(shipped, added = true, from = "Sam"))
+        val saved = assertNotNull(repo.find("alpha"))
+        assertNull(saved.pack.category)
+        assertEquals(ThemeGroup.MINE, ThemeCatalog.groupOf(saved))
+    }
 }

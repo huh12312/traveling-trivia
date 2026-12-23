@@ -147,7 +147,7 @@ class PackRepository(
                     // A file that could not be read is still not ours to replace.
                     val taken = current.map { it.id }.toSet() + userDir.list().orEmpty().map { it.removeSuffix(".json") }
                     val id = if (shared.id !in taken) shared.id else PackMerge.uniquePackId(shared.name, taken)
-                    write(File(userDir, "$id.json"), shared.copy(id = id, questions = fresh))
+                    write(File(userDir, "$id.json"), shared.copy(id = id, category = null, questions = fresh))
                     changeOrigins { it.copy(themes = it.themes + (id to from)) }
                 }
                 PackOrigin.USER -> write(File(userDir, "${target.id}.json"), target.pack.copy(questions = target.pack.questions + fresh))
@@ -285,7 +285,7 @@ object PackMerge {
     /** What the host may pass on of a theme: all of its own, or its additions to a bundled one. Null if that is nothing. */
     fun shareable(pack: LoadedPack): Pack? = when (pack.origin) {
         PackOrigin.USER -> pack.pack
-        PackOrigin.BUNDLED -> pack.pack.copy(questions = pack.pack.questions.filter { it.id in pack.addedIds })
+        PackOrigin.BUNDLED -> pack.pack.copy(category = null, questions = pack.pack.questions.filter { it.id in pack.addedIds })
     }.takeIf { it.questions.isNotEmpty() }
 
     /**

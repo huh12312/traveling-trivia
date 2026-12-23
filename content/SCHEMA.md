@@ -7,6 +7,7 @@ app; packs generated on a device use exactly the same format.
 {
   "id": "harry-potter",
   "name": "Harry Potter",
+  "category": "movies",
   "description": "One short sentence shown under the theme name.",
   "version": 1,
   "questions": [
@@ -30,6 +31,7 @@ app; packs generated on a device use exactly the same format.
 | Field | Rules |
 |---|---|
 | `id` (pack) | lowercase kebab-case, matches the file name |
+| `category` | The heading the theme is listed under, one of the keys below. Required for bundled packs; themes made on a device have none and are listed under "My themes" |
 | `id` (question) | `<prefix>-<e\|m\|h\|x>-<NNN>`, unique in the pack. `e/m/h/x` = easy/medium/hard/expert |
 | `difficulty` | `easy`, `medium`, `hard` or `expert` |
 | `prompt` | One question, at most 160 characters, ends with `?` (or is a clear "Name the..." instruction) |
@@ -39,6 +41,17 @@ app; packs generated on a device use exactly the same format.
 | `fillIn` | `true` if a player can reasonably type the answer; `false` forces multiple choice |
 | `explanation` | One sentence, at most 180 characters, shown after the answer is revealed |
 | `tags` | 1-2 lowercase subtopic labels (e.g. `characters`, `places`, `items`) |
+
+## Categories
+
+| Key | Shown as |
+|---|---|
+| `animation` | Animation |
+| `movies` | Movies & pop culture |
+| `tv` | TV shows |
+| `games` | Video games |
+| `knowledge` | Knowledge |
+| `business` | Business & money |
 
 ## Fill-in matching (what the app already forgives)
 

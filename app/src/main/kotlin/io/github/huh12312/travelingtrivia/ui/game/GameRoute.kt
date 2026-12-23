@@ -40,7 +40,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -48,6 +47,7 @@ import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import io.github.huh12312.travelingtrivia.data.ThemeCatalog
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.PlayMode
 import io.github.huh12312.travelingtrivia.game.ThemeExchange
@@ -137,7 +137,7 @@ fun GameRoute(
                             room = room,
                             hostInfo = hostInfo,
                             config = config,
-                            themeNames = chosen.map { it.name },
+                            themeNames = chosen.sortedWith(ThemeCatalog.byName).map { it.name },
                             actualQuestions = available?.let { minOf(it, config?.questionCount ?: it) },
                             onStart = {
                                 feedback.tap()

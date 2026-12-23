@@ -2,17 +2,38 @@ package io.github.huh12312.travelingtrivia.ui.theme
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AcUnit
+import androidx.compose.material.icons.rounded.AccountBalance
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoFixHigh
 import androidx.compose.material.icons.rounded.Bedtime
+import androidx.compose.material.icons.rounded.Biotech
+import androidx.compose.material.icons.rounded.Bolt
+import androidx.compose.material.icons.rounded.BusinessCenter
 import androidx.compose.material.icons.rounded.Castle
+import androidx.compose.material.icons.rounded.Cyclone
+import androidx.compose.material.icons.rounded.HistoryEdu
+import androidx.compose.material.icons.rounded.Hub
 import androidx.compose.material.icons.rounded.Landscape
+import androidx.compose.material.icons.rounded.LocationCity
+import androidx.compose.material.icons.rounded.Memory
+import androidx.compose.material.icons.rounded.Movie
+import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Pets
+import androidx.compose.material.icons.rounded.Public
+import androidx.compose.material.icons.rounded.Restaurant
+import androidx.compose.material.icons.rounded.RocketLaunch
+import androidx.compose.material.icons.rounded.SatelliteAlt
+import androidx.compose.material.icons.rounded.Savings
+import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.Shield
 import androidx.compose.material.icons.rounded.SmartToy
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.SportsScore
+import androidx.compose.material.icons.rounded.SportsSoccer
 import androidx.compose.material.icons.rounded.Star
+import androidx.compose.material.icons.rounded.Terminal
+import androidx.compose.material.icons.rounded.TheaterComedy
+import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
@@ -66,7 +87,31 @@ class ThemePalettes private constructor(private val byId: Map<String, ThemePalet
             "pixar" to Curated(0xFF0E7C86, 0xFF17324A, 0xFFFFD166, Icons.Rounded.SmartToy),
             "mario" to Curated(0xFFB52B2B, 0xFF5A3A22, 0xFFF7C948, Icons.Rounded.SportsEsports),
             "zelda" to Curated(0xFF8A5A1C, 0xFF1F3A2E, 0xFFBFE3D0, Icons.Rounded.Shield),
+            "futurama" to Curated(0xFFD3340A, 0xFF3B1D4A, 0xFFC9F2E7, Icons.Rounded.RocketLaunch),
+            "rick-and-morty" to Curated(0xFFB21FA6, 0xFF2A1540, 0xFFFFD9A0, Icons.Rounded.Cyclone),
+            "the-matrix" to Curated(0xFF054E4E, 0xFF1B1F24, 0xFFE8D9B5, Icons.Rounded.Terminal),
+            "marvel" to Curated(0xFF6E0C1E, 0xFF2B1626, 0xFFFFCF99, Icons.Rounded.Bolt),
+            "dc" to Curated(0xFF7E6B00, 0xFF1C2230, 0xFFF3EBC8, Icons.Rounded.LocationCity),
+            "movies-2000s" to Curated(0xFF7166B3, 0xFF23233F, 0xFFFFE0B8, Icons.Rounded.Movie),
+            "entertainment" to Curated(0xFFAD5837, 0xFF3B1A22, 0xFFFFE9B0, Icons.Rounded.TheaterComedy),
+            "pop-culture" to Curated(0xFFB21B52, 0xFF3A1230, 0xFFFFE27A, Icons.Rounded.Whatshot),
+            "big-bang-theory" to Curated(0xFF9E4C5C, 0xFF2C2A4A, 0xFFFFE3A3, Icons.Rounded.Hub),
+            "battlestar-galactica" to Curated(0xFF646B87, 0xFF1A2130, 0xFFF7D3A6, Icons.Rounded.SatelliteAlt),
+            "breaking-bad" to Curated(0xFF7D6946, 0xFF2F3B1F, 0xFFF5E08A, Icons.Rounded.Biotech),
+            "american-history" to Curated(0xFF6F3A24, 0xFF22304F, 0xFFF0DFC0, Icons.Rounded.AccountBalance),
+            "world-history" to Curated(0xFF4F1F48, 0xFF2A1D2E, 0xFFE9D3A8, Icons.Rounded.HistoryEdu),
+            "geography" to Curated(0xFF397E0C, 0xFF1D3322, 0xFFF6E3A1, Icons.Rounded.Public),
+            "science" to Curated(0xFF0B5270, 0xFF10314A, 0xFFD4F27A, Icons.Rounded.Science),
+            "artificial-intelligence" to Curated(0xFF4030DC, 0xFF1A1A55, 0xFFA8F0E0, Icons.Rounded.Memory),
+            "arts-and-literature" to Curated(0xFFCE2149, 0xFF2B2238, 0xFFFFE6C7, Icons.Rounded.Palette),
+            "sports-and-leisure" to Curated(0xFF1767D4, 0xFF14264F, 0xFFD9F36B, Icons.Rounded.SportsSoccer),
+            "international-cuisines" to Curated(0xFFB45400, 0xFF3D2314, 0xFFFFE08A, Icons.Rounded.Restaurant),
+            "financial-services" to Curated(0xFF08421C, 0xFF12302A, 0xFFF2D479, Icons.Rounded.Savings),
+            "corporate-america" to Curated(0xFF94498A, 0xFF241C33, 0xFFFFD3B0, Icons.Rounded.BusinessCenter),
         )
+
+        /** The bundled themes with a look of their own. */
+        internal val curatedIds: Set<String> get() = curated.keys
 
         val Empty = ThemePalettes(emptyMap())
 

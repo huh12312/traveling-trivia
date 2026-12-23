@@ -1,0 +1,70 @@
+package io.github.huh12312.travelingtrivia.data
+
+import io.github.huh12312.travelingtrivia.core.model.PackCategory
+import java.text.Normalizer
+import java.util.Locale
+
+/** The headings themes are listed under, in the order they are shown. */
+enum class ThemeGroup(val category: PackCategory? = null) {
+    /** Everything made or saved on this device, whatever its file says. */
+    MINE,
+    ANIMATION(PackCategory.ANIMATION),
+    MOVIES(PackCategory.MOVIES),
+    TV(PackCategory.TV),
+    GAMES(PackCategory.GAMES),
+    KNOWLEDGE(PackCategory.KNOWLEDGE),
+    BUSINESS(PackCategory.BUSINESS),
+
+    /** A bundled theme without a category this build knows. The tests keep that from shipping. */
+    OTHER,
+}
+
+data class ThemeSection(val group: ThemeGroup, val packs: List<LoadedPack>)
+
+/** Sorting, grouping and searching themes. Pure, so it can be tested without a screen. */
+object ThemeCatalog {
+    private val marks = Regex("\\p{M}+")
+    private val apostrophes = Regex("['\u2018\u2019]")
+    private val separators = Regex("[^\\p{L}\\p{N}]+")
+
+    /** By name, ignoring case, accents and a leading "The". */
+    val byName: Comparator<LoadedPack> = compareBy<LoadedPack>({ sortKey(it.name) }, { it.name }, { it.id })
+
+    fun groupOf(pack: LoadedPack): ThemeGroup = when (pack.origin) {
+        PackOrigin.USER -> ThemeGroup.MINE
+        PackOrigin.BUNDLED -> PackCategory.of(pack.pack.category)?.let { c -> ThemeGroup.entries.first { it.category == c } } ?: ThemeGroup.OTHER
+    }
+
+    /** Every group that has a theme, in display order, each sorted by name. */
+    fun sections(packs: List<LoadedPack>): List<ThemeSection> =
+        packs.groupBy(::groupOf).toSortedMap().map { (group, themes) -> ThemeSection(group, themes.sortedWith(byName)) }
+
+    /** False for a query with nothing to look for in it, such as spaces. */
+    fun isSearch(query: String): Boolean = words(query).isNotEmpty()
+
+    /**
+     * The themes matching [query], by name. Every word typed has to start a word of the theme's name or of its group's
+     * [label], or be the name's initials ("ai", "lotr").
+     */
+    fun search(packs: List<LoadedPack>, query: String, label: (ThemeGroup) -> String): List<LoadedPack> {
+        val wanted = words(query)
+        return packs.filter { pack ->
+            val name = words(pack.name)
+            val targets = name + words(label(groupOf(pack)))
+            val initials = setOf(name, withoutArticle(name)).filter { it.size > 1 }.map { w -> w.joinToString("") { it.take(1) } }
+            wanted.all { typed -> targets.any { it.startsWith(typed) } || typed in initials }
+        }.sortedWith(byName)
+    }
+
+    private fun sortKey(name: String): String = withoutArticle(words(name)).joinToString(" ")
+
+    private fun withoutArticle(words: List<String>) = if (words.size > 1 && words[0] == "the") words.drop(1) else words
+
+    private fun words(text: String): List<String> =
+        Normalizer.normalize(text, Normalizer.Form.NFKD)
+            .replace(marks, "")
+            .replace(apostrophes, "")
+            .lowercase(Locale.ROOT)
+            .split(separators)
+            .filter { it.isNotEmpty() }
+}

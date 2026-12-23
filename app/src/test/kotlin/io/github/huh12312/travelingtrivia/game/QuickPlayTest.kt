@@ -44,4 +44,11 @@ class QuickPlayTest {
         assertEquals(6, QuickPlay.from(last, listOf(alpha, beta), flagged)!!.questions)
         assertEquals(GameConfig.MAX_QUESTIONS, QuickPlay.from(last.copy(questionCount = 99), listOf(alpha, beta), emptySet())!!.config.questionCount)
     }
+
+    @Test
+    fun `theme names are listed by name whatever order they were picked in`() {
+        val quick = QuickPlay.from(last.copy(packIds = listOf("beta", "alpha")), listOf(alpha, beta), emptySet())
+        assertEquals(listOf("Alpha", "Beta"), quick?.themeNames)
+        assertEquals(listOf("beta", "alpha"), quick?.config?.packIds)
+    }
 }

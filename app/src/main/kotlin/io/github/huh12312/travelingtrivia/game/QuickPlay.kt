@@ -4,6 +4,7 @@ import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.data.LoadedPack
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
+import io.github.huh12312.travelingtrivia.data.ThemeCatalog
 
 /** What "Quick play" on Home would start. */
 data class QuickPlay(val config: GameConfig, val themeNames: List<String>, val questions: Int) {
@@ -22,7 +23,7 @@ data class QuickPlay(val config: GameConfig, val themeNames: List<String>, val q
             )
             val available = availableQuestions(packs, config.difficulties, flagged)
             if (available == 0) return null
-            return QuickPlay(config, packs.map { it.name }, minOf(available, config.questionCount))
+            return QuickPlay(config, packs.sortedWith(ThemeCatalog.byName).map { it.name }, minOf(available, config.questionCount))
         }
     }
 }

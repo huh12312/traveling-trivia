@@ -64,12 +64,36 @@ Amber (secondary) is a fill, never text on a light background.
 | Pixar | lagoon #0E7C86, dusk #17324A, sunbeam #FFD166 | friendly robot (`SmartToy`) |
 | Super Mario | brick red #B52B2B, soil #5A3A22, coin #F7C948 | gamepad (`SportsEsports`) |
 | The Legend of Zelda | bronze #8A5A1C, deep wood #1F3A2E, glade #BFE3D0 | shield (`Shield`) |
+| Futurama | ember #D3340A, plum #3B1D4A, mint #C9F2E7 | rocket (`RocketLaunch`) |
+| Rick and Morty | orchid #B21FA6, aubergine #2A1540, apricot #FFD9A0 | spiral (`Cyclone`) |
+| The Matrix | petrol #054E4E, ink #1B1F24, linen #E8D9B5 | terminal prompt (`Terminal`) |
+| Marvel Movies | wine #6E0C1E, damson #2B1626, peach #FFCF99 | lightning bolt (`Bolt`) |
+| DC Movies | moss gold #7E6B00, night #1C2230, cream #F3EBC8 | city skyline (`LocationCity`) |
+| 2000s Movies | lavender #7166B3, night #23233F, apricot #FFE0B8 | clapperboard (`Movie`) |
+| Entertainment | terracotta #AD5837, maroon #3B1A22, butter #FFE9B0 | theatre masks (`TheaterComedy`) |
+| Pop Culture | raspberry #B21B52, plum #3A1230, lemon #FFE27A | flame (`Whatshot`) |
+| The Big Bang Theory | rosewood #9E4C5C, navy #2C2A4A, custard #FFE3A3 | linked nodes (`Hub`) |
+| Battlestar Galactica | gunmetal #646B87, midnight #1A2130, peach #F7D3A6 | satellite (`SatelliteAlt`) |
+| Breaking Bad | sand #7D6946, cactus #2F3B1F, straw #F5E08A | microscope (`Biotech`) |
+| American History | chestnut #6F3A24, navy #22304F, parchment #F0DFC0 | columned building (`AccountBalance`) |
+| World History | mulberry #4F1F48, dusk #2A1D2E, vellum #E9D3A8 | quill and scroll (`HistoryEdu`) |
+| Geography | fern #397E0C, pine #1D3322, sand #F6E3A1 | globe (`Public`) |
+| Science & Nature | petrol blue #0B5270, ink #10314A, lime #D4F27A | flask (`Science`) |
+| Artificial Intelligence | ultramarine #4030DC, midnight #1A1A55, mint #A8F0E0 | chip (`Memory`) |
+| Arts & Literature | crimson #CE2149, ink #2B2238, blush #FFE6C7 | painter's palette (`Palette`) |
+| Sports & Leisure | cobalt #1767D4, navy #14264F, lime #D9F36B | soccer ball (`SportsSoccer`) |
+| International Cuisines | paprika #B45400, cocoa #3D2314, saffron #FFE08A | fork and knife (`Restaurant`) |
+| Financial Services | bottle green #08421C, spruce #12302A, gold #F2D479 | piggy bank (`Savings`) |
+| Corporate America | mauve #94498A, aubergine #241C33, peach #FFD3B0 | briefcase (`BusinessCenter`) |
 
 Each first colour takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
-red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp).
+red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp, a
+bat or a lettered shield, green code rain, a green portal, periodic-table tiles). The general-knowledge themes stay clear of
+board games too: no wedges or pies, and none of them has the colour a well-known trivia game gives its subject. An icon is used
+once. Themes under the same heading have clearly different first colours.
 
 **Generated themes [J]:** hue = hash(pack id) mod 12 × 30°, stepping 30° past any installed theme
-within 30°; derive the theme colour from that hue at a saturation/lightness that takes white text at
+within 30° (once the bundled themes fill the wheel, only past other generated ones); derive the theme colour from that hue at a saturation/lightness that takes white text at
 4.5:1 or better; the icon is the theme's initial letter.
 
 ## 3. Type and shape
@@ -91,8 +115,22 @@ Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns
 up before; hidden until then. Hosted games keep their own settings and never change it. Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
 Settings. Tablet: actions left, nearby games right so joining is one tap.
 
-**Theme picker** — `GridCells.Adaptive(160.dp)` cards (two columns on phones, four or five on
-tablets), as pulsing outlines while themes load. Multi-select with check badges; sticky "3 themes · Next" bar; "Create theme" as the last card.
+**Theme picker** — `GridCells.Adaptive(160.dp)` cards (two columns on phones, 360dp ones included unless the
+font is large; four or five on tablets), as pulsing outlines while themes load. Multi-select with check badges; sticky
+"3 themes · Next" bar; "Create theme" as the last card of the full list and of "My themes", and as a + in the top bar. A search field and one row of chips stay put above the grid
+(side by side on tablets and in landscape):
+
+- **Chips:** All, "Selected (3)" once anything is, then the categories that have themes: My themes, Animation, Movies & pop culture,
+  TV shows, Video games, Knowledge, Business & money. One at a time; the row scrolls sideways. A theme made or saved here is always
+  under My themes. TalkBack reads "Animation, 8 themes".
+- **All, no search:** the same categories as headings, each list by name, ignoring a leading "The". When choosing, a heading has
+  "Select all" / "Clear".
+- **Searching:** one list by name, with the number found. Each word typed has to start a word of the theme's name or category, or be
+  the name's initials ("ai"); case and accents do not matter. It searches within the chip that is on. Nothing found offers "Clear
+  search", and "Search all themes" if a chip is what hides the matches.
+- **Selected** shows only the selection, with "Clear".
+- On phones the bottom bar makes way for the keyboard; tapping a theme or dragging the list puts the keyboard away.
+- Wherever several themes are named (setup, lobby, Quick play), they are in the same name order.
 
 **Game setup** — Phone: one scroll with a question-count slider (5–30), difficulty chips, answer mode,
 timer. Multiplayer adds how the game moves on and "Tie-break if scores are level" (on by default).

@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.core.pack
 
+import io.github.huh12312.travelingtrivia.core.model.PackCategory
 import java.io.File
 import kotlin.test.Test
 import kotlin.test.assertTrue
@@ -23,6 +24,7 @@ class BundledPacksTest {
             }
             if (pack.id != file.nameWithoutExtension) problems += "${file.name}: pack id '${pack.id}' does not match the file name"
             if (pack.questions.isEmpty()) problems += "${file.name}: no questions"
+            if (PackCategory.of(pack.category) == null) problems += "${file.name}: missing or unknown category '${pack.category}'"
             PackValidator.validate(pack).forEach { problems += "${file.name}: ${it.questionId}: ${it.message}" }
         }
         if (problems.isNotEmpty()) fail("${problems.size} problem(s) in bundled packs:\n" + problems.take(60).joinToString("\n"))

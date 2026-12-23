@@ -17,15 +17,21 @@ object PackValidator {
 
     private val packIdPattern = Regex("^[a-z0-9]+(-[a-z0-9]+)*$")
 
+    // Compiled once: loading the bundled themes normalises tens of thousands of strings.
+    private val marks = Regex("\\p{M}+")
+    private val punctuation = Regex("[^a-z0-9 ]+")
+    private val article = Regex("^(the|a|an) ")
+    private val spaces = Regex("\\s+")
+
     /** Simple normalisation for duplicate detection (not the fill-in matcher). */
     fun normalize(text: String): String {
         val stripped = Normalizer.normalize(text, Normalizer.Form.NFKD)
-            .replace(Regex("\\p{M}+"), "")
+            .replace(marks, "")
             .lowercase()
-            .replace(Regex("[^a-z0-9 ]+"), " ")
+            .replace(punctuation, " ")
             .trim()
-            .replace(Regex("^(the|a|an) "), "")
-        return stripped.replace(Regex("\\s+"), " ").trim()
+            .replace(article, "")
+        return stripped.replace(spaces, " ").trim()
     }
 
     fun isValidPackId(id: String): Boolean = packIdPattern.matches(id)

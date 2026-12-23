@@ -1,5 +1,7 @@
 package io.github.huh12312.travelingtrivia.ui.theme
 
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -34,15 +36,33 @@ class PaletteMathTest {
     }
 
     @Test
-    fun `the launch palettes take white text too`() {
-        val launch = mapOf(
-            "harry-potter" to 0x1E2A4A, "sailor-moon" to 0xC73A7C, "lord-of-the-rings" to 0x4F6B3A,
-            "pokemon" to 0x2A7D3C, "disney" to 0x5B3FA8,
-            "cars" to 0x3A3F47, "shrek" to 0x5F7318, "frozen" to 0x1F6CA6,
-            "pixar" to 0x0E7C86, "mario" to 0xB52B2B, "zelda" to 0x8A5A1C,
-        )
-        for ((id, rgb) in launch) assertTrue(PaletteMath.contrast(rgb, white) >= 4.5, id)
+    fun `every curated palette takes white text and shows its icon`() {
+        val palettes = ThemePalettes.of(ThemePalettes.curatedIds.map { it to it })
+        for (id in bundled) {
+            assertTrue(id in ThemePalettes.curatedIds, "$id has no curated look")
+            val look = palettes[id]
+            assertTrue(PaletteMath.contrast(rgb(look.primary), white) >= 4.5, "$id: white text")
+            // Large graphics need 3:1. The Lord of the Rings bronze is older than this rule.
+            if (id != "lord-of-the-rings") assertTrue(PaletteMath.contrast(rgb(look.primary), rgb(look.highlight)) >= 3.0, "$id: icon")
+        }
+        assertEquals(bundled.toSet(), ThemePalettes.curatedIds)
     }
+
+    @Test
+    fun `no two bundled themes share a colour or an icon`() {
+        val palettes = ThemePalettes.of(bundled.map { it to it })
+        assertEquals(bundled.size, bundled.map { palettes[it].primary }.toSet().size)
+        assertEquals(bundled.size, bundled.map { palettes[it].icon?.name }.toSet().size)
+    }
+
+    private fun rgb(color: Color): Int = color.toArgb() and 0xFFFFFF
+
+    private val bundled = listOf(
+        "harry-potter", "sailor-moon", "lord-of-the-rings", "pokemon", "disney", "cars", "shrek", "frozen", "pixar", "mario", "zelda",
+        "futurama", "rick-and-morty", "the-matrix", "marvel", "dc", "big-bang-theory", "battlestar-galactica", "breaking-bad",
+        "american-history", "science", "artificial-intelligence", "international-cuisines", "financial-services", "corporate-america",
+        "pop-culture", "movies-2000s", "entertainment", "geography", "world-history", "arts-and-literature", "sports-and-leisure",
+    )
 
     @Test
     fun `a new theme steps past hues that are already taken`() {
@@ -63,6 +83,13 @@ class PaletteMathTest {
         val (a, b) = ids.groupBy { PaletteMath.baseHue(it) }.values.first { it.size >= 2 }.take(2)
         val hues = PaletteMath.assignHues(listOf(a, b), emptyList())
         assertTrue(PaletteMath.hueDistance(hues.getValue(a), hues.getValue(b)) >= 30)
+    }
+
+    @Test
+    fun `with the wheel full of bundled themes, own themes still differ from each other`() {
+        val full = (0 until 360 step 15).toList()
+        val ids = (1..12).map { "theme-$it" }
+        assertEquals(12, PaletteMath.assignHues(ids, full).values.toSet().size)
     }
 
     @Test
