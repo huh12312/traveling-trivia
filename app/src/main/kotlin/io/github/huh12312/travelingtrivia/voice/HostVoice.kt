@@ -37,7 +37,10 @@ enum class VoiceTest { IDLE, PREPARING, SPEAKING, FAILED }
 class HostVoice(private val app: Context, private val scope: CoroutineScope, settings: SettingsStore) {
     private val engines: List<VoiceEngine> = listOf(AndroidVoiceEngine(app))
     val phone = PhoneClipOutput(app)
-    private val outputs: List<ClipOutput> = listOf(phone)
+
+    /** The TVs showing the game. Ahead of the phone: when a TV can play the voice, that is where it comes from. */
+    val tv = TvClipOutput(scope)
+    private val outputs: List<ClipOutput> = listOf(tv, phone)
     private val log: (String) -> Unit = { Log.d(TAG, it) }
     private val shelf = ClipShelf(scope, engines, File(app.cacheDir, "voice"), log = log)
 

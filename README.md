@@ -145,6 +145,8 @@ Tap **Show on a TV** in the lobby or during the game. There are two ways, and bo
   appear in the list, so use the browser there. It needs Google Play services, and Google's Cast software
   sends Google usage data of its own.
 
+With [Read questions aloud](#reading-questions-aloud) switched on, the TV speaks the questions too.
+
 The TV has to be on the same Wi-Fi as the host's phone. The exception is the web page of a game on a
 room server, which opens anywhere. Keep the app open while you play: with the app in the background, Android
 may pause the game and the TV with it.
@@ -198,6 +200,8 @@ at the top during a game. It reads each question and its options, then the answe
   change its speed or have the explanations read too in the same place.
 - Only the host's phone speaks, at its media volume. Music from other apps is turned down meanwhile. Connect a Bluetooth speaker
   to fill a room.
+- If you are [showing the game on a TV](#show-the-game-on-a-tv), the voice comes out of the TV instead: always on a
+  Chromecast, and in a web browser once somebody has pressed **Turn on sound** on the page.
 - It goes quiet while you are on a call or in another app, and the game carries on.
 - Friends on older versions of the app can join as usual. On a room server that has not been updated, the clock does not wait.
 

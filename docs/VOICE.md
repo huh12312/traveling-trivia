@@ -66,9 +66,13 @@ Such as Kokoro, a neural voice that runs on the device.
 If it is slower than real time, the clips still have the whole reveal to be made in. The first question has only the time
 since the host tapped Start.
 
-## Adding an output
+## Outputs
 
-Such as a TV.
+There are two, in this order: `TvClipOutput`, then `PhoneClipOutput`. The TV one hands a clip's bytes to `TvAudio`
+(docs/TV.md), which is ready while a Chromecast shows the game or a browser has had its sound turned on, and then waits
+for the clip's length. Its `startDelayMs` is a guess until it has been timed on a real Chromecast.
+
+## Adding an output
 
 1. Implement `ClipOutput`:
    - `ready`: true while a clip would be heard. When it turns false the narrator moves to the next output and starts the sentence

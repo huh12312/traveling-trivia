@@ -89,7 +89,7 @@ class AppContainer(private val app: Application) {
     val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth, themeExchange, voice.narrator)
 
     /** The TVs showing the game this device hosts. `tv.audio` plays a clip on them. */
-    val tv = TvShow(GmsCast(app), game.hosting, scope)
+    val tv = TvShow(GmsCast(app), game.hosting, scope).also { voice.tv.attach(it.audio) }
 
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }

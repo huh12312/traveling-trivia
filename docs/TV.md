@@ -107,7 +107,8 @@ transport, `cast.js`. `web/assemble.sh <folder>` puts the site together from `we
 
 ## Sound
 
-The app can play a short clip on every TV that shows the game. It only carries sound; it makes none.
+The app can play a short clip on every TV that shows the game. It only carries sound; it makes none. The voice that reads
+questions aloud is its one user: `TvClipOutput` in the app's `voice` package (docs/VOICE.md).
 
 ```kotlin
 container.tv.audio.ready                        // StateFlow<Boolean>: a TV that can play sound is attached
