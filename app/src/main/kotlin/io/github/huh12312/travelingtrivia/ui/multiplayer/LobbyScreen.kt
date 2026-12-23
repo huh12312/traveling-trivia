@@ -97,6 +97,8 @@ fun LobbyScreen(
     onClose: () -> Unit,
     /** Host only, and only when the game runs on this device. */
     bluetooth: BluetoothPlay? = null,
+    /** The host's switch for sharing themes, or a guest's chance to keep them. */
+    sharing: @Composable () -> Unit = {},
 ) {
     val layout = Trivia.layout
     val hostName = room.players.firstOrNull { it.id == room.hostId }?.name.orEmpty()
@@ -195,6 +197,7 @@ fun LobbyScreen(
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
                     codeCard()
+                    sharing()
                     settings()
                 }
                 Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp)) {
@@ -209,6 +212,7 @@ fun LobbyScreen(
                 ) {
                     codeCard()
                     players(false)
+                    sharing()
                     settings()
                 }
             }

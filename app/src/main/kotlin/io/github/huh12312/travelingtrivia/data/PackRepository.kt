@@ -13,9 +13,23 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.Serializable
 import java.io.File
+import java.security.MessageDigest
 
 enum class PackOrigin { BUNDLED, USER }
+
+/**
+ * What came from friends rather than from this device's own player. Kept apart from the themes, so a theme never says
+ * so about itself.
+ */
+@Serializable
+data class SharedOrigins(
+    /** Who a whole theme came from, by theme id. */
+    val themes: Map<String, String> = emptyMap(),
+    /** Who questions added to a bundled theme came from: theme id, then question id. */
+    val questions: Map<String, Map<String, String>> = emptyMap(),
+)
 
 /** A theme as the app plays it: bundled questions merged with anything added on this device. */
 data class LoadedPack(
@@ -23,6 +37,10 @@ data class LoadedPack(
     val origin: PackOrigin,
     /** Ids of questions that were added on this device to a bundled theme. Empty for user themes. */
     val addedIds: Set<String> = emptySet(),
+    /** The friend a whole user theme, or every one of [addedIds], came from. */
+    val sharedFrom: String? = null,
+    /** Those of [addedIds] that came from friends. */
+    val sharedIds: Set<String> = emptySet(),
 ) {
     val id: String get() = pack.id
     val name: String get() = pack.name
@@ -36,12 +54,14 @@ data class LoadedPack(
  * - User themes live in `userDir/<id>.json`.
  * - Questions the player adds to a bundled theme live in `additionsDir/<id>.json` and are merged at load,
  *   because the bundled files themselves can never be rewritten.
+ * - Which of all that came from friends is noted in [sharedFile].
  */
 class PackRepository(
     private val bundledSource: () -> List<Pack>,
     private val userDir: File,
     private val additionsDir: File,
     private val io: CoroutineDispatcher = Dispatchers.IO,
+    private val sharedFile: File = File(additionsDir.parentFile, "shared-themes.json"),
 ) {
     private val mutex = Mutex()
     private val _packs = MutableStateFlow<List<LoadedPack>?>(null)
@@ -55,10 +75,12 @@ class PackRepository(
 
     private suspend fun reloadLocked(): List<LoadedPack> = withContext(io) {
         val bundled = bundledCache ?: bundledSource().also { bundledCache = it }
+        rehomeClashingThemes(bundled.map { it.id }.toSet())
         val loaded = PackMerge.combine(
             bundled = bundled,
             additions = readDir(additionsDir),
             user = readDir(userDir),
+            origins = readOrigins(),
         )
         _packs.value = loaded
         loaded
@@ -107,18 +129,80 @@ class PackRepository(
         fresh.questions.size
     }
 
+    /**
+     * Keeps a theme from a friend, which the caller has checked: as a theme of its own, or by adding what is new to the one
+     * [PackMerge.sharedTarget] finds. Nothing that is already here changes. Returns how many questions were new.
+     *
+     * @param added these are questions for a theme that comes with the app
+     * @param from the friend's name
+     */
+    suspend fun saveShared(shared: Pack, added: Boolean, from: String): Int = mutex.withLock {
+        val current = _packs.value ?: reloadLocked()
+        val target = PackMerge.sharedTarget(current, shared.id, shared.name, added)
+        val fresh = PackMerge.newQuestions(target?.pack, shared)
+        if (fresh.isEmpty()) return@withLock 0
+        withContext(io) {
+            when (target?.origin) {
+                null -> {
+                    // A file that could not be read is still not ours to replace.
+                    val taken = current.map { it.id }.toSet() + userDir.list().orEmpty().map { it.removeSuffix(".json") }
+                    val id = if (shared.id !in taken) shared.id else PackMerge.uniquePackId(shared.name, taken)
+                    write(File(userDir, "$id.json"), shared.copy(id = id, questions = fresh))
+                    changeOrigins { it.copy(themes = it.themes + (id to from)) }
+                }
+                PackOrigin.USER -> write(File(userDir, "${target.id}.json"), target.pack.copy(questions = target.pack.questions + fresh))
+                PackOrigin.BUNDLED -> {
+                    val file = File(additionsDir, "${target.id}.json")
+                    val existing = read(file)?.questions.orEmpty()
+                    write(file, target.pack.copy(questions = existing + fresh))
+                    changeOrigins { it.copy(questions = it.questions + (target.id to it.questions[target.id].orEmpty() + fresh.associate { q -> q.id to from })) }
+                }
+            }
+        }
+        reloadLocked()
+        fresh.size
+    }
+
     /** Deletes a player-made theme entirely. Bundled themes are untouched. */
     suspend fun deleteUserPack(packId: String) = mutex.withLock {
-        withContext(io) { File(userDir, "$packId.json").delete() }
+        withContext(io) {
+            File(userDir, "$packId.json").delete()
+            changeOrigins { it.copy(themes = it.themes - packId) }
+        }
         reloadLocked()
         Unit
     }
 
     /** Removes the questions added on this device to a bundled theme. */
     suspend fun deleteAdditions(packId: String) = mutex.withLock {
-        withContext(io) { File(additionsDir, "$packId.json").delete() }
+        withContext(io) {
+            File(additionsDir, "$packId.json").delete()
+            changeOrigins { it.copy(questions = it.questions - packId) }
+        }
         reloadLocked()
         Unit
+    }
+
+    /**
+     * A theme made on this device can have the id of a theme that a later version of the app comes with
+     * (someone's own "Mario" before Mario was bundled). Move it to a free id so it stays playable.
+     */
+    private fun rehomeClashingThemes(bundledIds: Set<String>) {
+        val files = userDir.listFiles { f -> f.isFile && f.name.endsWith(".json") }?.sortedBy { it.name } ?: return
+        val packs = files.mapNotNull { file -> read(file)?.let { file to it } }
+        if (packs.none { it.second.id in bundledIds }) return
+        val taken = (bundledIds + packs.map { it.second.id } + files.map { it.name.removeSuffix(".json") }).toMutableSet()
+        for ((file, pack) in packs) {
+            if (pack.id !in bundledIds) continue
+            val id = PackMerge.uniquePackId(pack.id, taken)
+            taken += id
+            write(File(userDir, "$id.json"), pack.copy(id = id))
+            file.delete()
+            changeOrigins { all ->
+                val from = all.themes[pack.id] ?: return@changeOrigins all
+                all.copy(themes = all.themes - pack.id + (id to from))
+            }
+        }
     }
 
     private fun readDir(dir: File): List<Pack> =
@@ -130,10 +214,22 @@ class PackRepository(
     private fun read(file: File): Pack? =
         if (!file.isFile) null else runCatching { PackJson.decode(file.readText()) }.getOrNull()
 
-    private fun write(file: File, pack: Pack) {
+    private fun readOrigins(): SharedOrigins =
+        if (!sharedFile.isFile) SharedOrigins()
+        else runCatching { PackJson.json.decodeFromString(SharedOrigins.serializer(), sharedFile.readText()) }.getOrDefault(SharedOrigins())
+
+    private fun changeOrigins(transform: (SharedOrigins) -> SharedOrigins) {
+        val before = readOrigins()
+        val after = transform(before)
+        if (after != before) write(sharedFile, PackJson.json.encodeToString(SharedOrigins.serializer(), after))
+    }
+
+    private fun write(file: File, pack: Pack) = write(file, PackJson.encode(pack))
+
+    private fun write(file: File, text: String) {
         file.parentFile?.mkdirs()
         val tmp = File(file.parentFile, file.name + ".tmp")
-        tmp.writeText(PackJson.encode(pack))
+        tmp.writeText(text)
         if (!tmp.renameTo(file)) {
             file.delete()
             check(tmp.renameTo(file)) { "Could not save ${file.name}" }
@@ -145,33 +241,78 @@ class PackRepository(
 object PackMerge {
     /**
      * Bundled themes first (in the order given), each with its on-device additions merged in, then
-     * user themes by name. Unplayable questions are dropped; a user file that reuses a bundled id is ignored.
+     * user themes by name. Unplayable questions are dropped; a user file that reuses a bundled id is ignored
+     * (the repository moves such a file to a free id before it gets here).
      */
-    fun combine(bundled: List<Pack>, additions: List<Pack>, user: List<Pack>): List<LoadedPack> {
+    fun combine(
+        bundled: List<Pack>,
+        additions: List<Pack>,
+        user: List<Pack>,
+        origins: SharedOrigins = SharedOrigins(),
+    ): List<LoadedPack> {
         val additionsById = additions.associateBy { it.id }
         val bundledIds = bundled.map { it.id }.toSet()
         val merged = bundled.distinctBy { it.id }.map { base ->
             val clean = PackValidator.sanitize(base).first
-            mergeAdditions(clean, additionsById[base.id])
+            mergeAdditions(clean, additionsById[base.id], origins.questions[base.id].orEmpty())
         }
         val own = user
             .filter { it.id !in bundledIds && PackValidator.isValidPackId(it.id) }
             .distinctBy { it.id }
-            .map { LoadedPack(PackValidator.sanitize(it).first, PackOrigin.USER) }
+            .map { LoadedPack(PackValidator.sanitize(it).first, PackOrigin.USER, sharedFrom = origins.themes[it.id]) }
             .filter { it.pack.questions.isNotEmpty() }
             .sortedBy { it.name.lowercase() }
         return merged + own
     }
 
-    /** Appends [extra]'s questions to [base], skipping any that repeat an id or a prompt already there. */
-    fun mergeAdditions(base: Pack, extra: Pack?): LoadedPack {
+    /**
+     * Appends [extra]'s questions to [base], skipping any that repeat an id or a prompt already there.
+     * @param friends who questions came from, by id, for those that came from a friend
+     */
+    fun mergeAdditions(base: Pack, extra: Pack?, friends: Map<String, String> = emptyMap()): LoadedPack {
         if (extra == null) return LoadedPack(base, PackOrigin.BUNDLED)
         val (fresh, _) = PackValidator.sanitize(extra, alreadyHave = base)
+        val addedIds = fresh.questions.map { it.id }.toSet()
         return LoadedPack(
             pack = base.copy(questions = base.questions + fresh.questions),
             origin = PackOrigin.BUNDLED,
-            addedIds = fresh.questions.map { it.id }.toSet(),
+            addedIds = addedIds,
+            sharedFrom = addedIds.map { friends[it] }.distinct().singleOrNull(),
+            sharedIds = addedIds.filter { it in friends }.toSet(),
         )
+    }
+
+    /** What the host may pass on of a theme: all of its own, or its additions to a bundled one. Null if that is nothing. */
+    fun shareable(pack: LoadedPack): Pack? = when (pack.origin) {
+        PackOrigin.USER -> pack.pack
+        PackOrigin.BUNDLED -> pack.pack.copy(questions = pack.pack.questions.filter { it.id in pack.addedIds })
+    }.takeIf { it.questions.isNotEmpty() }
+
+    /**
+     * The theme here that a friend's theme belongs to, or null if it is new. Ids are made from names, so two different
+     * themes can share an id: a user theme has to have the same name as well.
+     */
+    fun sharedTarget(installed: List<LoadedPack>, id: String, name: String, added: Boolean): LoadedPack? {
+        if (added) installed.firstOrNull { it.origin == PackOrigin.BUNDLED && it.id == id }?.let { return it }
+        val named = installed.filter { it.origin == PackOrigin.USER && it.name.trim().equals(name.trim(), ignoreCase = true) }
+        return named.firstOrNull { it.id == id } ?: named.firstOrNull()
+    }
+
+    /**
+     * The questions of [incoming] that [local] does not have. The app numbers questions, so two people who each add some
+     * to the same theme end up with the same ids for different questions; the one already here keeps its id and the
+     * newcomer gets another.
+     */
+    fun newQuestions(local: Pack?, incoming: Pack): List<Question> {
+        val ids = local?.questions.orEmpty().map { it.id }.toMutableSet()
+        val prompts = local?.questions.orEmpty().map { PackValidator.normalize(it.prompt) }.toMutableSet()
+        return incoming.questions.mapNotNull { q ->
+            val prompt = PackValidator.normalize(q.prompt)
+            if (PackValidator.check(q).isNotEmpty() || !prompts.add(prompt)) return@mapNotNull null
+            if (ids.add(q.id)) return@mapNotNull q
+            val hash = MessageDigest.getInstance("SHA-256").digest(prompt.toByteArray()).copyOf(4).joinToString("") { "%02x".format(it) }
+            q.copy(id = "${q.id.take(50)}-$hash").takeIf { ids.add(it.id) }
+        }
     }
 
     /** "Studio Ghibli films!" -> "studio-ghibli-films"; never empty. */

@@ -2,6 +2,7 @@ package io.github.huh12312.travelingtrivia.core.net
 
 import io.github.huh12312.travelingtrivia.core.engine.RoomEngine
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import io.github.huh12312.travelingtrivia.core.share.ThemeReply
 import io.ktor.server.application.Application
 import io.ktor.server.application.install
 import io.ktor.server.cio.CIO
@@ -245,6 +246,15 @@ class RoomServer(
                 outbox.trySend(ServerMessage.Snapshot(room))
             }
 
+            override fun theme(id: String, reply: ThemeReply) {
+                outbox.trySend(
+                    when (reply) {
+                        is ThemeReply.Content -> ServerMessage.Theme(id, pack = reply.pack)
+                        is ThemeReply.Refused -> ServerMessage.Theme(id, refusal = reply.reason)
+                    },
+                )
+            }
+
             override fun closed(message: String?) {
                 outbox.trySend(ServerMessage.Closed(message))
                 outbox.close()
@@ -316,6 +326,9 @@ class RoomServer(
             ClientMessage.Next -> room.next(playerId)
             ClientMessage.BackToLobby -> room.backToLobby(playerId)
             is ClientMessage.RemovePlayer -> room.removePlayer(playerId, message.playerId)
+            is ClientMessage.ShareTheme -> room.shareTheme(playerId, message.id, message.name, message.questionCount, message.added, message.pack)
+            is ClientMessage.KeepShared -> room.keepShared(playerId, message.ids)
+            is ClientMessage.RequestTheme -> room.requestTheme(playerId, message.id)
             ClientMessage.Leave -> room.leave(playerId)
             is ClientMessage.CreateRoom, is ClientMessage.JoinRoom, null -> Unit
         }

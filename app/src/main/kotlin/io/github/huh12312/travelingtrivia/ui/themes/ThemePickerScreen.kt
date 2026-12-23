@@ -261,7 +261,9 @@ private fun ThemeCard(
     val count = pack.pack.questions.size
     val countText = pluralStringResource(R.plurals.questions, count, count)
     val manageLabel = stringResource(R.string.theme_manage, pack.name)
-    val spoken = stringResource(R.string.theme_card_spoken, pack.name, countText)
+    val sharedBy = pack.sharedFrom?.takeIf { pack.origin == PackOrigin.USER }
+    val spoken = stringResource(R.string.theme_card_spoken, pack.name, countText) +
+        sharedBy?.let { ". " + stringResource(R.string.theme_tag_shared, it) }.orEmpty()
     Surface(
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.surface,
@@ -298,7 +300,11 @@ private fun ThemeCard(
             Column(Modifier.padding(horizontal = 14.dp, vertical = 12.dp).clearAndSetSemantics { }, verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(pack.name, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 Text(countText, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                val friend = pack.sharedFrom
                 val tag = when {
+                    friend != null && pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_shared, friend)
+                    friend != null -> stringResource(R.string.theme_tag_added_shared, pack.addedIds.size, friend)
+                    pack.sharedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added_mixed, pack.addedIds.size)
                     pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_yours)
                     pack.addedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added, pack.addedIds.size)
                     else -> null
@@ -349,7 +355,11 @@ private fun ThemeDetails(
             Column(Modifier.weight(1f)) {
                 Text(pack.name, style = MaterialTheme.typography.headlineSmall, modifier = Modifier.semantics { heading() })
                 Text(
-                    stringResource(if (pack.origin == PackOrigin.USER) R.string.theme_origin_user else R.string.theme_origin_bundled),
+                    when {
+                        pack.origin == PackOrigin.BUNDLED -> stringResource(R.string.theme_origin_bundled)
+                        pack.sharedFrom != null -> stringResource(R.string.theme_origin_shared, pack.sharedFrom)
+                        else -> stringResource(R.string.theme_origin_user)
+                    },
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -370,7 +380,11 @@ private fun ThemeDetails(
         }
         if (pack.origin == PackOrigin.BUNDLED && pack.addedIds.isNotEmpty()) {
             Text(
-                pluralStringResource(R.plurals.theme_added_here, pack.addedIds.size, pack.addedIds.size),
+                when {
+                    pack.sharedIds.isEmpty() -> pluralStringResource(R.plurals.theme_added_here, pack.addedIds.size, pack.addedIds.size)
+                    pack.sharedFrom != null -> pluralStringResource(R.plurals.theme_added_shared, pack.addedIds.size, pack.addedIds.size, pack.sharedFrom)
+                    else -> pluralStringResource(R.plurals.theme_added_mixed, pack.addedIds.size, pack.addedIds.size, pack.sharedIds.size)
+                },
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

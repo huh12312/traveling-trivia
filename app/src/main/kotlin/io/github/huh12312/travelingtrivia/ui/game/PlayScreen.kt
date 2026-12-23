@@ -44,6 +44,7 @@ import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardActions
@@ -146,6 +147,8 @@ fun PlayScreen(
     /** Host: choose someone to remove. Offered with the scores only. */
     onRemovePlayer: () -> Unit,
     onClose: () -> Unit,
+    /** For guests: a note below the scores about themes they may keep after the game. */
+    sharingNote: String? = null,
 ) {
     val room = active.room
     val round = room.round ?: return
@@ -312,6 +315,7 @@ fun PlayScreen(
                         if (multiplayer) {
                             item(key = "header") { ScoreboardHeader(room, onRemovePlayer) }
                             scoreboardRows(room, stage, tall = false)
+                            sharingNote(sharingNote)
                         }
                     }
                 }
@@ -328,7 +332,10 @@ fun PlayScreen(
                 }
                 Column(Modifier.widthIn(max = 560.dp).weight(0.8f).fillMaxHeight()) {
                     ScoreboardHeader(room, onRemovePlayer)
-                    LazyColumn(Modifier.fillMaxSize()) { scoreboardRows(room, stage, tall = true) }
+                    LazyColumn(Modifier.fillMaxSize()) {
+                        scoreboardRows(room, stage, tall = true)
+                        sharingNote(sharingNote)
+                    }
                 }
             }
 
@@ -383,7 +390,10 @@ fun PlayScreen(
                     }
                     if (multiplayer && shown != null && tab == 1) {
                         ScoreboardHeader(room, onRemovePlayer, Modifier.padding(top = 8.dp))
-                        LazyColumn(Modifier.weight(1f).fillMaxWidth()) { scoreboardRows(room, stage, tall = layout.wide) }
+                        LazyColumn(Modifier.weight(1f).fillMaxWidth()) {
+                            scoreboardRows(room, stage, tall = layout.wide)
+                            sharingNote(sharingNote)
+                        }
                     } else {
                         QuestionAndAnswers(pinned = round.kind == QuestionKind.FILL_IN && shown == null, question, answers, Modifier.weight(1f))
                     }
@@ -396,6 +406,18 @@ fun PlayScreen(
                 }
             }
         }
+    }
+}
+
+private fun LazyListScope.sharingNote(text: String?) {
+    if (text == null) return
+    item(key = "sharing") {
+        Text(
+            text,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(vertical = 12.dp),
+        )
     }
 }
 

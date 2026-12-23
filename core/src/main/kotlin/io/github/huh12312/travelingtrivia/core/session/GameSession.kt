@@ -2,6 +2,9 @@ package io.github.huh12312.travelingtrivia.core.session
 
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
+import io.github.huh12312.travelingtrivia.core.share.OutgoingTheme
+import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
+import io.github.huh12312.travelingtrivia.core.share.ThemeReply
 import kotlinx.coroutines.flow.StateFlow
 
 /**
@@ -53,6 +56,19 @@ interface GameSession {
      * @param playerId the player's [PlayerState.id]
      */
     fun removePlayer(playerId: String) {}
+
+    /**
+     * Host only, in any phase: the complete list of themes that friends may keep; an empty one stops sharing. They
+     * appear as [RoomSnapshot.sharedThemes]. Does nothing in solo games.
+     */
+    fun shareThemes(themes: List<OutgoingTheme>) {}
+
+    /**
+     * Fetches one of [RoomSnapshot.sharedThemes]. Suspends until it is here, was refused or did not come. Only
+     * possible in the LOBBY and when FINISHED: during a game it would give the answers away. The content is from
+     * another device, so check it with `ThemeSharing.problem` before keeping it.
+     */
+    suspend fun requestTheme(id: String): ThemeReply = ThemeReply.Refused(ThemeRefusal.NO_ANSWER)
 
     /** Leave the room and release all resources. If the host leaves, the room closes for everyone. */
     fun leave()

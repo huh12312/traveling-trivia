@@ -599,4 +599,54 @@
     <string name="remove_player_named">Remove %1$s</string>
     <string name="remove_player_title">Remove %1$s from the game?</string>
     <string name="remove_player_body">They won\'t be able to rejoin this game.</string>
+
+    <!-- Letting friends keep the host's themes -->
+    <string name="share_themes_title">Let friends keep my themes</string>
+    <string name="share_themes_hint">Friends in this room can save the themes and questions you made. They stay on their devices for good.</string>
+    <string name="share_themes_list">Sharing %1$s</string>
+    <string name="share_themes_too_large">Too large to share: %1$s</string>
+    <string name="share_themes_too_many">Only the first %1$d themes can be shared.</string>
+    <string name="share_themes_old_server">This room server can\'t pass on themes until it\'s updated.</string>
+    <string name="theme_with_count">%1$s (%2$s)</string>
+    <plurals name="added_questions">
+        <item quantity="one">%d added question</item>
+        <item quantity="other">%d added questions</item>
+    </plurals>
+    <plurals name="new_questions">
+        <item quantity="one">%d new question</item>
+        <item quantity="other">%d new questions</item>
+    </plurals>
+    <string name="offer_title">%1$s is sharing</string>
+    <string name="offer_hint">Saved themes are yours to play any time, even offline.</string>
+    <string name="offer_save">Save</string>
+    <string name="offer_save_all">Save all</string>
+    <string name="offer_save_named">Save %1$s</string>
+    <string name="offer_retry">Try again</string>
+    <string name="offer_retry_named">Try again to save %1$s</string>
+    <string name="offer_saving">Saving…</string>
+    <string name="offer_saved">Saved to your themes</string>
+    <string name="offer_have">You already have this</string>
+    <string name="offer_more_unknown">You have this theme. Saving adds any questions you don\'t have.</string>
+    <string name="offer_too_large">Too large to share</string>
+    <string name="offer_failed">That didn\'t come through. Try again.</string>
+    <string name="offer_too_soon">Too many tries. Wait a minute, then try again.</string>
+    <string name="offer_unusable">Something is wrong with this theme, so it wasn\'t saved.</string>
+    <string name="offer_storage">Couldn\'t save it. This device may be out of space.</string>
+    <string name="offer_after_game">%1$s is sharing %2$s. You can save it when the game ends.</string>
+    <plurals name="offer_after_game_several">
+        <item quantity="one">%2$s is sharing %1$d theme. You can save it when the game ends.</item>
+        <item quantity="other">%2$s is sharing %1$d themes. You can save them when the game ends.</item>
+    </plurals>
+    <string name="theme_tag_shared">From %1$s</string>
+    <string name="theme_tag_added_shared">+%1$d from %2$s</string>
+    <string name="theme_tag_added_mixed">+%1$d added</string>
+    <string name="theme_origin_shared">Shared by %1$s</string>
+    <plurals name="theme_added_shared">
+        <item quantity="one">Includes %1$d question from %2$s.</item>
+        <item quantity="other">Includes %1$d questions from %2$s.</item>
+    </plurals>
+    <plurals name="theme_added_mixed">
+        <item quantity="one">Includes %1$d added question, %2$d of them from friends.</item>
+        <item quantity="other">Includes %1$d added questions, %2$d of them from friends.</item>
+    </plurals>
 </resources>

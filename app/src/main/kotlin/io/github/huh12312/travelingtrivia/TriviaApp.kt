@@ -13,6 +13,7 @@ import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.game.GameHolder
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.GenerationHolder
+import io.github.huh12312.travelingtrivia.game.ThemeExchange
 import io.github.huh12312.travelingtrivia.llm.LlmClient
 import io.github.huh12312.travelingtrivia.llm.QuestionGenerators
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
@@ -28,6 +29,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.mapNotNull
 import kotlinx.coroutines.launch
 import java.io.File
 import java.util.concurrent.Executors
@@ -72,7 +74,8 @@ class AppContainer(private val app: Application) {
         setEnabled = { on -> scope.launch { settings.setBluetoothHosting(on) } },
         scope = scope,
     )
-    val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth)
+    val themeExchange = ThemeExchange(scope, packs, sharing = settings.settings.mapNotNull { it?.shareThemes })
+    val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth, themeExchange)
 
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }

@@ -8,10 +8,14 @@ import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.RoundState
 import io.github.huh12312.travelingtrivia.core.session.SessionState
+import io.github.huh12312.travelingtrivia.core.share.OutgoingTheme
+import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
+import io.github.huh12312.travelingtrivia.core.share.ThemeReply
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.websocket.WebSockets
 import io.ktor.client.plugins.websocket.webSocketSession
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -28,6 +32,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 
@@ -149,6 +154,21 @@ class RemoteGameSession private constructor(
     @Volatile
     private var plan: GameSummary? = null
 
+    /** Guards the three below, which are used from the caller's thread and from [job]. */
+    private val shareLock = Any()
+
+    /** The latest from [shareThemes]; null until the first call. */
+    private var shares: List<OutgoingTheme>? = null
+
+    /** The themes the server holds, or will once it has read what is in [outbox], by id. */
+    private val uploaded = HashMap<String, String>()
+
+    /** True while [uploaded] can be trusted: from the first snapshot of a connection until it ends. */
+    private var sharingOpen = false
+
+    /** Requests for a theme that the server has not answered yet, by theme id. */
+    private val themeRequests = ConcurrentHashMap<String, CompletableDeferred<ThemeReply>>()
+
     /** An answer given while connected that no snapshot has shown as [RoundState.yourAnswer] yet, and its question. */
     private class Unconfirmed(val message: ClientMessage.SubmitAnswer, val round: RoundState)
 
@@ -172,6 +192,48 @@ class RemoteGameSession private constructor(
     override fun planGame(planned: GameSummary) {
         plan = planned
         send(ClientMessage.PlanGame(planned))
+    }
+
+    override fun shareThemes(themes: List<OutgoingTheme>) = synchronized(shareLock) {
+        shares = themes
+        if (sharingOpen) uploadShares()
+    }
+
+    /** Starts from what the server says it holds, so a reconnecting host uploads only what got lost. */
+    private fun openSharing(room: RoomSnapshot): Unit = synchronized(shareLock) {
+        val held = room.sharedThemes
+        if (!room.isHost || held == null) return
+        uploaded.clear()
+        held.associateTo(uploaded) { it.id to it.fingerprint }
+        sharingOpen = true
+        uploadShares()
+    }
+
+    /** With [shareLock] held. */
+    private fun uploadShares() {
+        val wanted = shares ?: return
+        val ids = wanted.map { it.summary.id }
+        if (uploaded.keys.retainAll(ids.toSet())) send(ClientMessage.KeepShared(ids))
+        for (theme in wanted) {
+            val summary = theme.summary
+            if (uploaded.put(summary.id, summary.fingerprint) == summary.fingerprint) continue
+            send(ClientMessage.ShareTheme(summary.id, summary.name, summary.questionCount, summary.added, theme.pack))
+        }
+    }
+
+    override suspend fun requestTheme(id: String): ThemeReply {
+        val lost = ThemeReply.Refused(ThemeRefusal.NO_ANSWER)
+        if (!connected) return lost
+        val mine = CompletableDeferred<ThemeReply>()
+        val waiting = themeRequests.putIfAbsent(id, mine) ?: mine
+        if (waiting === mine) send(ClientMessage.RequestTheme(id))
+        // The connection may have ended between the check and the request.
+        if (!connected) waiting.complete(lost)
+        try {
+            return withTimeoutOrNull(THEME_TIMEOUT_MS) { waiting.await() } ?: lost
+        } finally {
+            themeRequests.remove(id, waiting)
+        }
     }
 
     override fun startGame(config: GameConfig, questions: List<GameQuestion>) = send(ClientMessage.StartGame(config, questions))
@@ -320,7 +382,13 @@ class RemoteGameSession private constructor(
                                     _state.update { if (it is SessionState.Closed) it else SessionState.Active(room) }
                                     // After the state change: from here on planGame() sends for itself.
                                     if (first && room.isHost && room.phase == RoomPhase.LOBBY) plan?.let { send(ClientMessage.PlanGame(it)) }
+                                    if (first) openSharing(room)
                                     lostAnswer?.let(::send)
+                                }
+                                is ServerMessage.Theme -> {
+                                    val pack = message.pack
+                                    val reply = if (pack != null) ThemeReply.Content(pack) else ThemeReply.Refused(message.refusal ?: ThemeRefusal.NO_ANSWER)
+                                    themeRequests.remove(message.id)?.complete(reply)
                                 }
                                 is ServerMessage.Closed -> {
                                     // Coming back to find the room gone is, to the player, a lost game, and so is
@@ -340,6 +408,8 @@ class RemoteGameSession private constructor(
                 }
             } finally {
                 connected = false
+                synchronized(shareLock) { sharingOpen = false }
+                themeRequests.values.forEach { it.complete(ThemeReply.Refused(ThemeRefusal.NO_ANSWER)) }
                 withContext(NonCancellable) { withTimeoutOrNull(CLOSE_TIMEOUT_MS) { runCatching { opened?.close() } } }
             }
         } catch (_: Exception) {
@@ -408,6 +478,8 @@ class RemoteGameSession private constructor(
 
         /** How long a lost connection has to be gone before a link that was not in use is tried in its place. */
         private const val LINK_PATIENCE_MS = 5_000L
+        /** Everything ahead of a theme has to get through too, and the largest takes a while over Bluetooth. */
+        private const val THEME_TIMEOUT_MS = 40_000L
         private const val LEAVE_FLUSH_MS = 500L
         private const val CLOSE_TIMEOUT_MS = 500L
     }

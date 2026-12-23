@@ -3,6 +3,7 @@ package io.github.huh12312.travelingtrivia.core.engine
 import io.github.huh12312.travelingtrivia.core.match.AnswerMatcher
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
+import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.model.QuestionKind
 import io.github.huh12312.travelingtrivia.core.score.Scoring
 import io.github.huh12312.travelingtrivia.core.session.GameSummary
@@ -12,6 +13,11 @@ import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.core.session.RoundResult
 import io.github.huh12312.travelingtrivia.core.session.RoundState
+import io.github.huh12312.travelingtrivia.core.share.OutgoingTheme
+import io.github.huh12312.travelingtrivia.core.share.SharedTheme
+import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
+import io.github.huh12312.travelingtrivia.core.share.ThemeReply
+import io.github.huh12312.travelingtrivia.core.share.ThemeSharing
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -50,6 +56,9 @@ class RoomEngine(
     interface Sink {
         fun snapshot(room: RoomSnapshot)
 
+        /** The answer to this player's [requestTheme]. */
+        fun theme(id: String, reply: ThemeReply) {}
+
         /** Terminal: this sink will not be called again. [message] is for the player, null for a normal leave. */
         fun closed(message: String?)
     }
@@ -67,6 +76,9 @@ class RoomEngine(
         var answer: String? = null
         var answerMs: Long? = null
         var lastRound: RoundResult? = null
+
+        /** When this player last asked for shared themes; at most [THEME_REQUESTS] entries. */
+        val themeRequests = ArrayDeque<Long>()
         val connected: Boolean get() = sink != null
     }
 
@@ -77,6 +89,9 @@ class RoomEngine(
     private var summary: GameSummary? = null
     private var config: GameConfig? = null
     private var planned: GameSummary? = null
+
+    /** What the host lets friends keep, by theme id. */
+    private val shared = LinkedHashMap<String, OutgoingTheme>()
 
     /** The regular questions, then the tie-break reserves. */
     private var questions: List<GameQuestion> = emptyList()
@@ -204,6 +219,59 @@ class RoomEngine(
         if (settled == this.planned) return
         this.planned = settled
         broadcast()
+    }
+
+    /**
+     * Host only, in any phase: lets the others keep a theme. A null [pack] lists it as too large to share, and so does
+     * one that would take the room over [ThemeSharing.MAX_ROOM_BYTES]. Themes beyond [ThemeSharing.MAX_THEMES] and
+     * anything malformed are ignored.
+     */
+    fun shareTheme(playerId: String, id: String, name: String, questionCount: Int, added: Boolean, pack: Pack?) {
+        // Checking a theme takes a while: not with the lock held, and not for someone who may not share.
+        if (solo || synchronized(lock) { closed || playerId != hostId }) return
+        if (!ThemeSharing.isValidLabel(id, name)) return
+        val listing = OutgoingTheme(SharedTheme(id, name, questionCount.coerceIn(0, MAX_LISTED_QUESTIONS), added = added, available = false), null)
+        var theme = if (pack == null) listing else ThemeSharing.outgoing(pack, added)
+        if (pack != null && (pack.id != id || theme.pack == null)) return
+        synchronized(lock) {
+            if (closed || playerId != hostId) return
+            val others = shared.values.filter { it.summary.id != id }
+            if (others.size >= ThemeSharing.MAX_THEMES) return
+            if (others.sumOf { it.summary.bytes } + theme.summary.bytes > ThemeSharing.MAX_ROOM_BYTES) theme = listing
+            lastActivityAt = clock()
+            if (shared[id]?.summary == theme.summary) return
+            shared[id] = theme
+            broadcast()
+        }
+    }
+
+    /** Host only, in any phase: stops sharing every theme but [ids]. */
+    fun keepShared(playerId: String, ids: List<String>): Unit = synchronized(lock) {
+        if (closed || playerId != hostId) return
+        lastActivityAt = clock()
+        if (shared.keys.retainAll(ids.toSet())) broadcast()
+    }
+
+    /**
+     * Sends a shared theme to the player who asks, through [Sink.theme]. Not while a game is on: the theme holds its
+     * answers.
+     */
+    fun requestTheme(playerId: String, id: String): Unit = synchronized(lock) {
+        val player = players[playerId] ?: return
+        val sink = player.sink ?: return
+        if (closed) return
+        val now = clock()
+        val recent = player.themeRequests
+        while (recent.isNotEmpty() && now - recent.first() >= THEME_REQUEST_WINDOW_MS) recent.removeFirst()
+        val pack = shared[id]?.pack
+        val refusal = when {
+            recent.size >= THEME_REQUESTS -> ThemeRefusal.TOO_SOON
+            phase == RoomPhase.QUESTION || phase == RoomPhase.REVEAL -> ThemeRefusal.IN_GAME
+            pack == null -> ThemeRefusal.NOT_SHARED
+            else -> null
+        }
+        if (refusal != ThemeRefusal.TOO_SOON) recent.addLast(now)
+        sink.theme(id, if (refusal == null && pack != null) ThemeReply.Content(pack) else ThemeReply.Refused(refusal ?: ThemeRefusal.NOT_SHARED))
     }
 
     /** Host only, from LOBBY. Questions beyond the configured count are tie-break reserves; see `GameSession.startGame`. */
@@ -517,6 +585,7 @@ class RoomEngine(
             )
         }
         val round = if (inRound) roundState(now) else null
+        val sharing = if (solo) null else shared.values.map { it.summary }
         val game = if (inRound && inTieBreak) summary?.copy(totalQuestions = index + 1) else summary
         for (p in players.values) {
             val sink = p.sink ?: continue
@@ -531,6 +600,7 @@ class RoomEngine(
                     round = round?.copy(yourAnswer = p.answer),
                     solo = solo,
                     planned = if (phase == RoomPhase.LOBBY) planned else null,
+                    sharedThemes = sharing,
                 ),
             )
         }
@@ -583,6 +653,11 @@ class RoomEngine(
 
         const val REMOVED = "The host removed you from the game"
         internal const val MAX_REMOVED = 32
+
+        /** Each player may ask for this many themes per [THEME_REQUEST_WINDOW_MS]: all of them, and a few again. */
+        internal const val THEME_REQUESTS = ThemeSharing.MAX_THEMES + 5
+        internal const val THEME_REQUEST_WINDOW_MS = 60_000L
+        private const val MAX_LISTED_QUESTIONS = 100_000
 
         /** Zero-width and text-direction characters: a name made of these looks blank or garbles the scoreboard. */
         private val invisible = ('\u200B'..'\u200C') + ('\u200E'..'\u200F') + ('\u202A'..'\u202E') + ('\u2060'..'\u2069') + '\uFEFF'

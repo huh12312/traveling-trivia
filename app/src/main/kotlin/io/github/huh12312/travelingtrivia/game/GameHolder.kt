@@ -107,6 +107,7 @@ class GameHolder(
     private val discovery: LanDiscovery,
     private val clock: () -> Long,
     private val bluetooth: BluetoothPlay,
+    private val themes: ThemeExchange,
 ) {
     private val _ui = MutableStateFlow<GameUi>(GameUi.Idle)
     val ui: StateFlow<GameUi> = _ui.asStateFlow()
@@ -221,6 +222,7 @@ class GameHolder(
         _config.value = if (mode == PlayMode.SOLO) config else config.forMultiplayer()
         advertise()
         publishPlan()
+        themes.hosting(_config.value?.packIds.orEmpty())
     }
 
     /** Host, in the lobby: let everyone see the settings being lined up. Does nothing when they already do. */
@@ -358,6 +360,7 @@ class GameHolder(
         _hostInfo.value = null
         discovery.stopAdvertising()
         bluetooth.roomClosed()
+        themes.closed()
     }
 
     // ---- observing ----
@@ -373,10 +376,12 @@ class GameHolder(
                 record(room)
                 advertise()
                 publishPlan()
+                themes.onRoom(s, room, _config.value?.packIds.orEmpty())
             }
             is SessionState.Closed -> {
                 discovery.stopAdvertising()
                 bluetooth.roomClosed()
+                themes.closed()
                 _hostInfo.value = null
                 _ui.value = GameUi.Closed(state.message, mode, wasConnected)
             }

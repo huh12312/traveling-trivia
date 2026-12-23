@@ -87,6 +87,8 @@ fun ResultsScreen(
     onReview: (index: Int?) -> Unit,
     onRemovePlayer: () -> Unit,
     onLeave: () -> Unit,
+    /** For guests: the host's themes they may keep. */
+    sharing: @Composable () -> Unit = {},
 ) {
     val layout = Trivia.layout
     val total = room.game?.totalQuestions ?: 0
@@ -205,6 +207,7 @@ fun ResultsScreen(
                 }
                 Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 20.dp), verticalArrangement = Arrangement.spacedBy(20.dp)) {
                     if (room.solo) extras()
+                    sharing()
                     list()
                     if (!room.solo) actions()
                 }
@@ -215,6 +218,7 @@ fun ResultsScreen(
                 verticalArrangement = Arrangement.spacedBy(24.dp),
             ) {
                 headline()
+                sharing()
                 extras()
                 list()
                 actions()

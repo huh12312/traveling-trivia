@@ -41,6 +41,13 @@ and then over Bluetooth if it was found that way too, so a VPN or a guest Wi-Fi 
 
 The host's phone is the game server, so the host should keep the app open until the game ends.
 
+### Keeping a friend's themes
+
+If the host plays with themes they made, or questions they added to a bundled one, friends in the room can
+tap **Save** in the lobby or on the final scores to keep them for good, play them offline and pass them on in
+their own games. The host can turn this off with **Let friends keep my themes** in the lobby. A theme can't be
+saved while a game is on, since it holds the answers.
+
 ### Without Wi-Fi
 
 Playing with no network uses Bluetooth, through Google's Nearby Connections. Wi-Fi and Bluetooth

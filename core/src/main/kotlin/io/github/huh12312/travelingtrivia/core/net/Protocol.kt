@@ -2,8 +2,10 @@ package io.github.huh12312.travelingtrivia.core.net
 
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.GameQuestion
+import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.session.GameSummary
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
+import io.github.huh12312.travelingtrivia.core.share.ThemeRefusal
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -83,6 +85,24 @@ sealed interface ClientMessage {
     @SerialName("remove")
     data class RemovePlayer(val playerId: String) : ClientMessage
 
+    /**
+     * Host only: friends may keep this theme. Replaces an earlier one with the same id. [pack] is null for a theme
+     * that is too large to share. Like the two messages below, older servers ignore it.
+     */
+    @Serializable
+    @SerialName("share")
+    data class ShareTheme(val id: String, val name: String, val questionCount: Int, val added: Boolean = false, val pack: Pack? = null) : ClientMessage
+
+    /** Host only: stop sharing every theme but these. */
+    @Serializable
+    @SerialName("keepShared")
+    data class KeepShared(val ids: List<String>) : ClientMessage
+
+    /** Anyone in the room. Answered with [ServerMessage.Theme]. */
+    @Serializable
+    @SerialName("getTheme")
+    data class RequestTheme(val id: String) : ClientMessage
+
     @Serializable
     @SerialName("leave")
     data object Leave : ClientMessage
@@ -93,6 +113,11 @@ sealed interface ServerMessage {
     @Serializable
     @SerialName("snapshot")
     data class Snapshot(val room: RoomSnapshot) : ServerMessage
+
+    /** The answer to [ClientMessage.RequestTheme], for the player who asked: either [pack] or a [refusal]. */
+    @Serializable
+    @SerialName("theme")
+    data class Theme(val id: String, val pack: Pack? = null, val refusal: ThemeRefusal? = null) : ServerMessage
 
     /**
      * Terminal. [message] is shown to the player; null means an ordinary goodbye. [unknownRoom] says there is

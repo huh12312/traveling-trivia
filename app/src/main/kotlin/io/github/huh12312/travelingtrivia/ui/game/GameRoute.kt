@@ -50,6 +50,7 @@ import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.PlayMode
+import io.github.huh12312.travelingtrivia.game.ThemeExchange
 import io.github.huh12312.travelingtrivia.game.availableQuestions
 import io.github.huh12312.travelingtrivia.ui.components.LocalPlayerLooks
 import io.github.huh12312.travelingtrivia.ui.components.PlayerLooks
@@ -57,7 +58,10 @@ import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
+import io.github.huh12312.travelingtrivia.ui.multiplayer.HostSharingCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
+import io.github.huh12312.travelingtrivia.ui.multiplayer.ThemeOffersCard
+import io.github.huh12312.travelingtrivia.ui.multiplayer.sharingNote
 import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
 
 /**
@@ -83,6 +87,7 @@ fun GameRoute(
     val config by holder.config.collectAsStateWithLifecycle()
     val hostInfo by holder.hostInfo.collectAsStateWithLifecycle()
     val packs by container.packs.packs.collectAsStateWithLifecycle()
+    val offers by container.themeExchange.offers.collectAsStateWithLifecycle()
     val notice by holder.notice.collectAsStateWithLifecycle()
     // Silent until the stored choice is known, so a muted device never beeps at launch.
     val feedback = rememberFeedback(container.sounds, haptics = settings?.haptics ?: false, sound = settings?.sound ?: false)
@@ -116,6 +121,10 @@ fun GameRoute(
             BackHandler { confirmLeave = true }
             val seats = room.players.map { it.id to it.name }
             val looks = remember(seats) { PlayerLooks.assign(seats) }
+            val hostName = room.players.firstOrNull { it.id == room.hostId }?.name.orEmpty()
+            val offersCard: @Composable () -> Unit = {
+                if (offers.isNotEmpty()) ThemeOffersCard(hostName, offers, onSave = container.themeExchange::save)
+            }
             CompositionLocalProvider(LocalPlayerLooks provides looks) {
                 when (room.phase) {
                     RoomPhase.LOBBY -> if (room.solo) {
@@ -139,6 +148,16 @@ fun GameRoute(
                             onRemovePlayer = { removing = it },
                             onClose = { confirmLeave = true },
                             bluetooth = container.bluetooth,
+                            sharing = {
+                                val own = chosen.count(ThemeExchange::isShareable)
+                                if (!room.isHost) {
+                                    offersCard()
+                                } else if (own > 0) {
+                                    HostSharingCard(settings?.shareThemes ?: true, room.sharedThemes, own) { on ->
+                                        container.scope.launch { container.settings.setShareThemes(on) }
+                                    }
+                                }
+                            },
                         )
                     }
 
@@ -169,6 +188,7 @@ fun GameRoute(
                             onNext = holder::next,
                             onRemovePlayer = { choosingRemoval = true },
                             onClose = { confirmLeave = true },
+                            sharingNote = sharingNote(hostName, offers),
                         )
                     }
 
@@ -188,6 +208,7 @@ fun GameRoute(
                         onReview = onReview,
                         onRemovePlayer = { choosingRemoval = true },
                         onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
+                        sharing = offersCard,
                     )
                 }
 

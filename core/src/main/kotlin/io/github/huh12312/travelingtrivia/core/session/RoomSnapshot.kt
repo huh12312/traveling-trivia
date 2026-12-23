@@ -3,6 +3,7 @@ package io.github.huh12312.travelingtrivia.core.session
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.QuestionKind
+import io.github.huh12312.travelingtrivia.core.share.SharedTheme
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -38,6 +39,8 @@ data class RoomSnapshot(
     val solo: Boolean = false,
     /** Only in the LOBBY: the settings the host is lining up, once it has published any with `GameSession.planGame`. */
     val planned: GameSummary? = null,
+    /** The host's own themes that friends may keep. Null in solo games and from a server too old to pass themes on. */
+    val sharedThemes: List<SharedTheme>? = null,
 ) {
     val isHost: Boolean get() = youId == hostId
     val you: PlayerState? get() = players.firstOrNull { it.id == youId }

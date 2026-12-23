@@ -47,6 +47,8 @@ data class AppSettings(
     val hintsSeen: Set<String> = emptySet(),
     /** Hosting: also let friends join over Bluetooth. */
     val bluetoothHosting: Boolean = false,
+    /** Hosting: let friends keep the themes made on this device. */
+    val shareThemes: Boolean = true,
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
 }
@@ -71,6 +73,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val serverAddress = stringPreferencesKey("server_address")
         val hints = stringSetPreferencesKey("hints_seen")
         val bluetoothHosting = booleanPreferencesKey("bluetooth_hosting")
+        val shareThemes = booleanPreferencesKey("share_themes")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
@@ -107,6 +110,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         lastServerAddress = p[Keys.serverAddress].orEmpty(),
         hintsSeen = p[Keys.hints].orEmpty(),
         bluetoothHosting = p[Keys.bluetoothHosting] ?: false,
+        shareThemes = p[Keys.shareThemes] ?: true,
     )
 
     suspend fun setPlayerName(name: String) {
@@ -135,6 +139,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
     suspend fun setLastServerAddress(address: String) = store.edit { it[Keys.serverAddress] = address.trim() }.let { }
 
     suspend fun setBluetoothHosting(on: Boolean) = store.edit { it[Keys.bluetoothHosting] = on }.let { }
+    suspend fun setShareThemes(on: Boolean) = store.edit { it[Keys.shareThemes] = on }.let { }
 
     suspend fun setModel(provider: LlmProvider, model: String) {
         store.edit { p ->
