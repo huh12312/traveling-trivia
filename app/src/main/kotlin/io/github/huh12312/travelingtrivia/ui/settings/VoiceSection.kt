@@ -35,6 +35,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
@@ -51,6 +52,7 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.voice.SpeakingStyle
 import io.github.huh12312.travelingtrivia.voice.VoiceList
 import io.github.huh12312.travelingtrivia.voice.VoiceOption
+import io.github.huh12312.travelingtrivia.voice.VoicePack
 import io.github.huh12312.travelingtrivia.voice.VoiceProblem
 import io.github.huh12312.travelingtrivia.voice.VoiceTest
 import kotlinx.coroutines.launch
@@ -64,6 +66,7 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
     val voice = container.voice
     val list by voice.voices.collectAsStateWithLifecycle()
     val test by voice.test.collectAsStateWithLifecycle()
+    val tooSlow by voice.tooSlow.collectAsStateWithLifecycle()
     var choosing by rememberSaveable { mutableStateOf(false) }
     val options = (list as? VoiceList.Loaded)?.options.orEmpty()
     fun save(block: suspend () -> Unit) {
@@ -72,7 +75,7 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
 
     // Also when coming back from installing a voice.
     LifecycleResumeEffect(Unit) {
-        voice.refresh()
+        container.voicePack.refresh()
         onPauseOrDispose { voice.stopTest() }
     }
 
@@ -125,6 +128,13 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
                             modifier = Modifier.padding(top = 8.dp).semantics { liveRegion = LiveRegionMode.Polite },
                         )
                     }
+                    if (tooSlow != null && tooSlow == settings.voice) {
+                        Text(
+                            stringResource(R.string.voice_too_slow),
+                            style = MaterialTheme.typography.bodyMedium,
+                            modifier = Modifier.padding(top = 8.dp).semantics { liveRegion = LiveRegionMode.Polite },
+                        )
+                    }
                 }
             }
             Spacer(Modifier.height(16.dp))
@@ -135,6 +145,11 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
                     ChoiceChip(stringResource(label), selected = settings.voiceSpeed == speed) { save { container.settings.setVoiceSpeed(speed) } }
                 }
             }
+        }
+
+        BetterVoiceCard(container.voicePack, inUse = settings.voice.startsWith(VoicePack.ENGINE_ID + "/")) {
+            save { container.settings.setVoice(VoicePack.FIRST_VOICE) }
+            voice.test(SpeakingStyle(VoicePack.FIRST_VOICE, settings.voiceSpeed))
         }
     }
 
@@ -150,14 +165,26 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
 
 @Composable
 private fun VoicePickerDialog(options: List<VoiceOption>, current: String, onDismiss: () -> Unit, onPick: (String) -> Unit) {
-    val all = listOf("" to stringResource(R.string.voice_automatic)) + options.map { it.ref.toString() to it.name }
-    val selected = current.takeIf { id -> all.any { it.first == id } }.orEmpty()
+    val (better, own) = options.partition { it.better }
+    val selected = current.takeIf { id -> options.any { it.ref.toString() == id } }.orEmpty()
+    // A row without an id is a heading. There is no need for any while there is only one kind of voice.
+    val rows = buildList {
+        add("" to stringResource(R.string.voice_automatic))
+        if (better.isNotEmpty()) add(null to stringResource(R.string.better_voice_title))
+        better.forEach { add(it.ref.toString() to it.name) }
+        if (better.isNotEmpty() && own.isNotEmpty()) add(null to stringResource(R.string.voice_own))
+        own.forEach { add(it.ref.toString() to it.name) }
+    }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.voice_choose)) },
         text = {
             LazyColumn(Modifier.heightIn(max = 400.dp)) {
-                items(all, key = { it.first }) { (id, name) ->
+                items(rows, key = { it.first ?: "heading ${it.second}" }) { (id, name) ->
+                    if (id == null) {
+                        Text(name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(top = 14.dp, bottom = 4.dp).semantics { heading() })
+                        return@items
+                    }
                     Row(
                         Modifier.fillMaxWidth().heightIn(min = 48.dp).selectable(selected = id == selected, role = Role.RadioButton) { onPick(id) },
                         verticalAlignment = Alignment.CenterVertically,

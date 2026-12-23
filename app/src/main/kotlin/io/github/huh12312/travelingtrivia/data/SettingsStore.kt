@@ -97,6 +97,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val updateAuto = booleanPreferencesKey("update_auto_check")
         val updateLastCheck = longPreferencesKey("update_last_check")
         val updateKnown = stringPreferencesKey("update_known")
+        val voicePackKnown = stringPreferencesKey("voice_pack_known")
         val readAloud = booleanPreferencesKey("voice_on")
         val voice = stringPreferencesKey("voice")
         val voiceSpeed = floatPreferencesKey("voice_speed")
@@ -191,6 +192,20 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         store.edit { p ->
             p[Keys.updateLastCheck] = at
             if (release == null) p.remove(Keys.updateKnown) else p[Keys.updateKnown] = json.encodeToString(Release.serializer(), release)
+        }
+    }
+
+    /** The same for the voice pack, which is only looked for when the player asks. */
+    val voicePackMemory = object : UpdateMemory {
+        override suspend fun load(): UpdateMemory.Saved {
+            val known = store.data.catch { if (it is IOException) emit(emptyPreferences()) else throw it }.first()[Keys.voicePackKnown]
+            return UpdateMemory.Saved(automatic = false, lastCheck = 0, known?.let { runCatching { json.decodeFromString(Release.serializer(), it) }.getOrNull() })
+        }
+
+        override suspend fun saveCheck(at: Long, release: Release?) {
+            store.edit { p ->
+                if (release == null) p.remove(Keys.voicePackKnown) else p[Keys.voicePackKnown] = json.encodeToString(Release.serializer(), release)
+            }
         }
     }
 

@@ -21,7 +21,7 @@ val testLines = SpokenLines(
 )
 
 /** Takes [workMs] per clip; a clip lasts [msPerCharacter] per character. */
-class FakeEngine(override val id: String = "fake") : VoiceEngine {
+class FakeEngine(override val id: String = "fake", override val clipTimeoutMs: Long = VoiceEngine.CLIP_TIMEOUT_MS) : VoiceEngine {
     var workMs = 100L
     var msPerCharacter = 50L
     var broken: VoiceProblem? = null

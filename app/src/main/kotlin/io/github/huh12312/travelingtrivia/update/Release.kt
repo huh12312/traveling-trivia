@@ -1,8 +1,10 @@
 package io.github.huh12312.travelingtrivia.update
 
+import kotlinx.serialization.DeserializationStrategy
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.SerializationException
+import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.json.Json
 
 /** Where updates come from. A fork only has to change [REPO]. */
@@ -10,6 +12,22 @@ object UpdateSource {
     const val REPO = "huh12312/traveling-trivia"
     const val LATEST_API = "https://api.github.com/repos/$REPO/releases/latest"
     const val RELEASE_PAGE = "https://github.com/$REPO/releases/latest"
+
+    /** Every release, newest first, [PAGE_SIZE] at a time; add the number of the page, from 1. */
+    const val PAGE_SIZE = 100
+    const val ALL_API = "https://api.github.com/repos/$REPO/releases?per_page=$PAGE_SIZE&page="
+}
+
+/** What is published in the repository. */
+enum class Product {
+    /** Traveling Trivia itself: the release GitHub calls the latest. */
+    APP,
+
+    /**
+     * The voice pack, a separate app: releases tagged "voice-v1.0.0". They are never the repository's latest release, because
+     * version 0.4.0 of the app takes its own updates from there without looking at what it gets.
+     */
+    VOICE_PACK,
 }
 
 /** A published version that can be downloaded. Stored between launches, so an update found once stays found. */
@@ -26,14 +44,17 @@ data class Release(
     val sha256: String? = null,
 )
 
-/** Turns GitHub's "latest release" answer into a [Release]. */
+/** Turns GitHub's answers into a [Release]. */
 object ReleaseJson {
+    private const val VOICE_TAG = "voice-"
+    private const val VOICE_FILE = "TravelingTriviaVoice-"
     private val json = Json { ignoreUnknownKeys = true }
 
     @Serializable
     private data class Dto(
         @SerialName("tag_name") val tag: String,
         val body: String? = null,
+        val draft: Boolean = false,
         @SerialName("html_url") val page: String? = null,
         val assets: List<Asset> = emptyList(),
     )
@@ -46,20 +67,42 @@ object ReleaseJson {
         val digest: String? = null,
     )
 
-    /** @throws UpdateException when the answer cannot be read or has no app file in it. */
+    /**
+     * The app's own release.
+     * @throws UpdateException when the answer cannot be read or has no app file in it.
+     */
     fun parse(text: String): Release {
-        val dto = try {
-            json.decodeFromString(Dto.serializer(), text)
-        } catch (e: SerializationException) {
-            throw UpdateException(UpdateProblem.BAD_ANSWER, e)
-        } catch (e: IllegalArgumentException) {
-            throw UpdateException(UpdateProblem.BAD_ANSWER, e)
-        }
+        val dto = decode(Dto.serializer(), text)
         if (AppVersion.parse(dto.tag) == null) throw UpdateException(UpdateProblem.BAD_ANSWER)
-        val apk = dto.assets.firstOrNull { it.name.endsWith(".apk", ignoreCase = true) && it.size > 0 }
-            ?: throw UpdateException(UpdateProblem.NO_APK)
+        return release(dto, dto.tag) { !it.startsWith(VOICE_FILE) } ?: throw UpdateException(UpdateProblem.NO_APK)
+    }
+
+    /** A page of all releases. [voicePack] is the newest voice pack on it that can be downloaded; [size] counts every release. */
+    data class Page(val size: Int, val voicePack: Release?)
+
+    /** @throws UpdateException when the answer cannot be read. */
+    fun parsePage(text: String): Page {
+        val all = decode(ListSerializer(Dto.serializer()), text)
+        val voicePacks = all.filter { !it.draft && it.tag.startsWith(VOICE_TAG) }.mapNotNull { dto ->
+            val version = dto.tag.removePrefix(VOICE_TAG)
+            AppVersion.parse(version)?.let { number -> release(dto, version) { it.startsWith(VOICE_FILE) }?.let { number to it } }
+        }
+        return Page(all.size, voicePacks.maxByOrNull { it.first }?.second)
+    }
+
+    private fun <T> decode(serializer: DeserializationStrategy<T>, text: String): T = try {
+        json.decodeFromString(serializer, text)
+    } catch (e: SerializationException) {
+        throw UpdateException(UpdateProblem.BAD_ANSWER, e)
+    } catch (e: IllegalArgumentException) {
+        throw UpdateException(UpdateProblem.BAD_ANSWER, e)
+    }
+
+    /** Null when there is no app file whose name is [wanted]. */
+    private fun release(dto: Dto, version: String, wanted: (String) -> Boolean): Release? {
+        val apk = dto.assets.firstOrNull { it.name.endsWith(".apk", ignoreCase = true) && it.size > 0 && wanted(it.name) } ?: return null
         return Release(
-            version = dto.tag.trim().removePrefix("v").removePrefix("V"),
+            version = version.trim().removePrefix("v").removePrefix("V"),
             notes = ReleaseNotes.plain(dto.body.orEmpty()),
             pageUrl = dto.page?.takeIf(UpdateUrls::isReleasePage) ?: UpdateSource.RELEASE_PAGE,
             apkUrl = apk.url,

@@ -82,7 +82,7 @@ class ClipShelf(
 
     /** Finds out whether [style] can be spoken at all, and gets the engine going. */
     suspend fun check(style: SpeakingStyle): VoiceProblem? {
-        _problem.value = attempt("check") { voiceFor(style) }.second
+        _problem.value = attempt("check", VoiceEngine.CLIP_TIMEOUT_MS) { voiceFor(style) }.second
         return _problem.value
     }
 
@@ -94,7 +94,9 @@ class ClipShelf(
     }
 
     private suspend fun make(text: String, style: SpeakingStyle, file: File): SpokenClip? {
-        val (clip, problem) = attempt("${text.length} characters") {
+        val asked = VoiceRef.parse(style.voice)?.engineId
+        val timeout = engines.firstOrNull { it.id == asked }?.clipTimeoutMs ?: VoiceEngine.CLIP_TIMEOUT_MS
+        val (clip, problem) = attempt("${text.length} characters", timeout) {
             withContext(files) { dir.mkdirs() }
             val (engine, voice) = voiceFor(style)
             engine.synthesize(text, voice, style.speed, file).also {
@@ -106,17 +108,26 @@ class ClipShelf(
         return clip
     }
 
-    /** A voice that has gone, or whose engine has, gives way to the best one left. */
+    /** A voice that has gone, or whose engine has, gives way to the best one left: the first engine's that has any. */
     private suspend fun voiceFor(style: SpeakingStyle): Pair<VoiceEngine, VoiceInfo?> {
         val ref = VoiceRef.parse(style.voice)
-        val engine = engines.firstOrNull { it.id == ref?.engineId } ?: engines.first()
-        // Also finds out whether the engine works at all.
-        return engine to engine.voices().firstOrNull { engine.id == ref?.engineId && it.id == ref.voiceId }
+        var failure: VoiceException? = null
+        for (engine in engines.sortedByDescending { it.id == ref?.engineId }) {
+            try {
+                // Also finds out whether the engine works at all.
+                return engine to engine.voices().firstOrNull { engine.id == ref?.engineId && it.id == ref.voiceId }
+            } catch (e: VoiceException) {
+                log("not ${engine.id}: ${e.message}")
+                // What is wrong with the phone's own voice is what the player can do something about.
+                if (failure == null || engine === engines.first()) failure = e
+            }
+        }
+        throw failure!!
     }
 
-    private suspend fun <T : Any> attempt(what: String, block: suspend () -> T): Pair<T?, VoiceProblem?> {
+    private suspend fun <T : Any> attempt(what: String, timeoutMs: Long, block: suspend () -> T): Pair<T?, VoiceProblem?> {
         val failure = try {
-            withTimeoutOrNull(TIMEOUT_MS) { block() }?.let { return it to null } ?: VoiceException(VoiceProblem.FAILED, "Took too long")
+            withTimeoutOrNull(timeoutMs) { block() }?.let { return it to null } ?: VoiceException(VoiceProblem.FAILED, "Took too long")
         } catch (e: Exception) {
             currentCoroutineContext().ensureActive()
             e
@@ -128,8 +139,5 @@ class ClipShelf(
     private companion object {
         /** Tells this run's files from those of the last. */
         val STAMP = System.currentTimeMillis().toString(36)
-
-        /** The first clip after a phone has started can take a few seconds. */
-        const val TIMEOUT_MS = 10_000L
     }
 }

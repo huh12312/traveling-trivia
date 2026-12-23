@@ -1,0 +1,80 @@
+Traveling Trivia Voice: third-party notices
+
+Traveling Trivia Voice is Copyright 2026 huh12312 and licensed under the GNU
+General Public License, version 3 (the LICENSE file). It is that licence, and
+not a more permissive one, because the app includes espeak-ng. Its source is at
+https://github.com/huh12312/traveling-trivia/tree/main/voicepack
+and each release of it comes with the source of the parts marked [S] below, as
+"TravelingTriviaVoice-<version>-sources.tar".
+
+It is made of the following. Where a licence text is named, it is in the
+licenses folder and can be read in the app under "Third-party notices".
+
+
+SPEECH
+
+Kokoro 82M v1.0, the model and its voices
+  By hexgrad. Apache License 2.0 (Apache-2.0.txt).
+  https://huggingface.co/hexgrad/Kokoro-82M
+  Taken as "kokoro-multi-lang-v1_0", converted to ONNX by the sherpa-onnx
+  project, from
+  https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+  Changed for this app: the weights are stored as 16-bit floating-point
+  numbers instead of 32-bit ones, and all but eight of the 54 voices are
+  blanked out. voicepack/build.gradle.kts makes both changes.
+  According to its authors, Kokoro v1.0 was trained in part on two recordings
+  under Creative Commons licences:
+    Koniwa "tnc", CC BY 3.0, https://github.com/koniwa/koniwa
+    SIWIS, CC BY 4.0, https://datashare.ed.ac.uk/handle/10283/2353
+
+Misaki, the table that turns espeak-ng's phonemes into Kokoro's
+  By hexgrad. Apache License 2.0 (Apache-2.0.txt).
+  https://github.com/hexgrad/misaki
+  Rewritten in Kotlin, with additions, in Phonemes.kt.
+
+
+PRONUNCIATION
+
+espeak-ng 1.52.0.1 and its English data  [S]
+  Copyright (C) 2005-2015 Jonathan Duddington, 2015- Reece H. Dunn and
+  contributors. GNU General Public License, version 3 or later (LICENSE).
+  The exact source of the program that is included:
+  https://github.com/csukuangfj/espeak-ng/tree/ed530aa113046142eb5115cf2fc9157854d0ffe1
+  The project: https://github.com/espeak-ng/espeak-ng
+  The compiled data files come with the model, above. Their sources are
+  dictsource, phsource and espeak-ng-data/lang in the same place.
+  Contains data from the Unicode Character Database (Unicode.txt).
+
+piper-phonemize 1.6.1  [S]
+  By Michael Hansen and contributors; this version by Xiaomi Corporation.
+  GNU General Public License, version 3 (LICENSE).
+  https://github.com/csukuangfj/piper-phonemize/tree/v1.6.1
+  Contains uni-algo, public domain (uni-algo.txt), and JSON for Modern C++ (below).
+
+
+RUNTIME
+
+sherpa-onnx 2.0.4  [S]
+  Copyright Xiaomi Corporation and contributors.
+  Apache License 2.0 (Apache-2.0.txt).
+  https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.4
+  Built with these, each in the version its cmake folder names:
+    kaldi-native-fbank 1.23.3, kaldi-native-io 1.23.2, kaldi-decoder 0.6.5,
+    kaldi-hmm-gmm 1.4.0, kaldifst 1.9.2, OpenFst 1.8.5 (Copyright 2005-2026
+    Google LLC), simple-sentencepiece 0.7: Apache License 2.0 (Apache-2.0.txt)
+    Eigen 5.0.1: Mozilla Public License 2.0 (MPL-2.0.txt),
+      source at https://gitlab.com/libeigen/eigen/-/tree/5.0.1
+    KISS FFT: BSD 3-Clause (KISS_FFT.txt)
+    hclust-cpp: BSD 2-Clause (hclust-cpp.txt)
+    utf8proc 2.12.0: MIT and Unicode (utf8proc.txt)
+    JSON for Modern C++ 3.12.0: MIT (nlohmann_json.txt)
+
+ONNX Runtime 1.28.2
+  Copyright (c) Microsoft Corporation. MIT License (ONNX_Runtime.txt).
+  https://github.com/microsoft/onnxruntime/tree/v1.28.2
+  Compiled for Android at https://github.com/csukuangfj/onnxruntime-libs
+  Contains work of others: ONNX_Runtime_third_party.txt.
+
+Kotlin standard library
+  Copyright JetBrains s.r.o. and contributors.
+  Apache License 2.0 (Apache-2.0.txt). https://github.com/JetBrains/kotlin

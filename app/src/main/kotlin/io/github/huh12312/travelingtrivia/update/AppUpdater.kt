@@ -74,14 +74,15 @@ object CheckGate {
 }
 
 /**
- * Finds, downloads and installs new versions. Lives as long as the app, so leaving the screen or turning the
+ * Finds, downloads and installs new versions, of this app or of its voice pack. Lives as long as the app, so leaving the screen or turning the
  * device interrupts nothing. Nothing is downloaded or installed without a tap.
  *
  * Call everything from the thread [scope] runs on.
  */
 class AppUpdater(
     private val scope: CoroutineScope,
-    private val installedVersion: String,
+    /** Empty when it is not installed. */
+    private val installedVersion: () -> String,
     private val server: UpdateServer,
     private val files: UpdateFiles,
     private val reader: ApkReader,
@@ -91,6 +92,8 @@ class AppUpdater(
     private val busy: () -> Boolean,
     private val now: () -> Long = System::currentTimeMillis,
     private val io: CoroutineDispatcher = Dispatchers.IO,
+    /** Called when an install has gone through and this app is still running: then it was another app. */
+    private val onDone: () -> Unit = {},
 ) {
     private val _state = MutableStateFlow<UpdateState>(UpdateState.Idle)
     val state: StateFlow<UpdateState> = _state.asStateFlow()
@@ -242,11 +245,18 @@ class AppUpdater(
         job = scope.launch { failed(s.release, problem) }
     }
 
-    /** Normally Android has closed the app by now, and the new version starts afresh. */
+    /** If this app was installed, Android has normally closed it by now, and the new version starts afresh. */
     fun onInstalled(sessionId: Int) {
         installing(sessionId) ?: return
         _state.value = UpdateState.Idle
+        job = scope.launch {
+            withContext(io) { files.prune(keep = null) }
+            remember(now(), null)
+        }
+        onDone()
     }
+
+    fun isInstalling(sessionId: Int) = installing(sessionId) != null
 
     private suspend fun failed(release: Release, problem: UpdateProblem) {
         val keep = when (problem) {
@@ -280,7 +290,7 @@ class AppUpdater(
 
     private fun installing(sessionId: Int) = (_state.value as? UpdateState.Installing)?.takeIf { it.sessionId == sessionId }
 
-    private fun isNewer(release: Release) = AppVersion.isNewer(release.version, installedVersion)
+    private fun isNewer(release: Release) = AppVersion.isNewer(release.version, installedVersion())
 
     private fun working() = when (_state.value) {
         is UpdateState.Checking, is UpdateState.Downloading, is UpdateState.Preparing, is UpdateState.Installing -> true

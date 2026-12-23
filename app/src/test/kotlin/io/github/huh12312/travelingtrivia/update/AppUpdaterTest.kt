@@ -87,7 +87,7 @@ class AppUpdaterTest {
     }
 
     private fun TestScope.updater(installed: String = "0.3.0"): AppUpdater = AppUpdater(
-        backgroundScope, installed, server, UpdateFiles(dir), reader, installer, memory, { busy }, { time }, StandardTestDispatcher(testScheduler),
+        backgroundScope, { installed }, server, UpdateFiles(dir), reader, installer, memory, { busy }, { time }, StandardTestDispatcher(testScheduler),
     ).also { runCurrent() }
 
     private fun TestScope.found() = updater().also {
@@ -339,5 +339,34 @@ class AppUpdaterTest {
         server.checkGate!!.complete(Unit)
         runCurrent()
         assertEquals(UpdateState.Available(release()), u.state.value)
+    }
+
+    @Test
+    fun `another app, such as the voice pack, is installed while this one runs on`() = runTest {
+        var installed = ""
+        var done = 0
+        val u = AppUpdater(
+            backgroundScope, { installed }, server, UpdateFiles(dir), reader, installer, memory, { busy }, { time },
+            StandardTestDispatcher(testScheduler), onDone = { done++ },
+        )
+        u.onForeground()
+        u.check()
+        runCurrent()
+        assertEquals(UpdateState.Available(release()), u.state.value, "not installed yet, so any version is newer")
+        u.update()
+        runCurrent()
+        assertEquals(false, u.isInstalling(2))
+        assertTrue(u.isInstalling(1))
+        assertEquals(1, downloads().size)
+        installed = "0.4.0"
+        u.onInstalled(1)
+        runCurrent()
+        assertEquals(UpdateState.Idle, u.state.value)
+        assertEquals(1, done)
+        assertEquals(emptyList(), downloads(), "it is large, and no longer needed")
+        assertEquals(null, memory.saved.release)
+        u.check()
+        runCurrent()
+        assertEquals(UpdateState.UpToDate, u.state.value)
     }
 }

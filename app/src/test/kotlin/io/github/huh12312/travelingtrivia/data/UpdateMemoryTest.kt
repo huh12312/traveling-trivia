@@ -47,4 +47,15 @@ class UpdateMemoryTest {
         store.saveCheck(at = 8, release = null)
         assertNull(await { it.lastUpdateCheck == 8L }.knownUpdate)
     }
+
+    @Test
+    fun `the voice pack's update is remembered apart from the app's`() = runBlocking {
+        val voice = release.copy(version = "1.0.0")
+        store.voicePackMemory.saveCheck(at = 7, release = voice)
+        assertEquals(voice, store.voicePackMemory.load().release)
+        assertEquals(false, store.voicePackMemory.load().automatic)
+        assertNull(store.load().release)
+        store.voicePackMemory.saveCheck(at = 8, release = null)
+        assertNull(store.voicePackMemory.load().release)
+    }
 }

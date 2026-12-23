@@ -16,6 +16,7 @@ import java.util.Locale
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
+import kotlin.test.assertNotNull
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
 
@@ -166,6 +167,41 @@ class VoicePartsTest {
         for (voice in listOf("", "kokoro/bella", "kokoro/gone", "removed/one", "android/one")) shelf.get("Hi", SpeakingStyle(voice)).await()
         assertEquals(listOf<String?>("bella", null), kokoro.voicesUsed)
         assertEquals(listOf<String?>(null, null, "one"), android.voicesUsed)
+    }
+
+    @Test
+    fun `without the voice pack the phone's own voice speaks, and the other way round`() = runTest {
+        val android = FakeEngine("android")
+        val kokoro = FakeEngine("kokoro").apply { broken = VoiceProblem.NO_ENGINE }
+        val shelf = shelf(android, kokoro, capacity = 9)
+        val chosen = SpeakingStyle("kokoro/af_heart")
+        assertEquals(3L * 50, shelf.get("one", chosen).await()?.durationMs)
+        assertEquals(listOf<String?>(null), android.voicesUsed)
+        assertNull(shelf.problem.value)
+        android.broken = VoiceProblem.NO_VOICE
+        assertNull(shelf.get("two", chosen).await())
+        assertEquals(VoiceProblem.NO_VOICE, shelf.problem.value, "the one that can be put right in Android's settings")
+        kokoro.broken = null
+        shelf.get("three", SpeakingStyle()).await()
+        assertEquals(listOf("three"), kokoro.made)
+    }
+
+    @Test
+    fun `an engine that needs longer gets it`() = runTest {
+        val android = FakeEngine("android").apply { workMs = 20_000 }
+        val kokoro = FakeEngine("kokoro", clipTimeoutMs = 30_000).apply { workMs = 20_000 }
+        val shelf = shelf(android, kokoro, capacity = 9)
+        assertNotNull(shelf.get("one", SpeakingStyle("kokoro/one")).await())
+        assertNull(shelf.get("one", SpeakingStyle("android/one")).await())
+    }
+
+    @Test
+    fun `voices of the pack go by their own names`() {
+        assertEquals("Heart", VoicePack.nameOf("af_heart"))
+        assertEquals("George", VoicePack.nameOf("bm_george"))
+        for (other in listOf("en-us-x-tpf-local", "af_heart2", "xx_heart", "")) assertNull(VoicePack.nameOf(other))
+        assertEquals("Heart", VoicePack.nameOf(VoiceRef.parse(VoicePack.FIRST_VOICE)!!.voiceId))
+        assertEquals(VoicePack.ENGINE_ID, VoiceRef.parse(VoicePack.FIRST_VOICE)!!.engineId)
     }
 
     @Test

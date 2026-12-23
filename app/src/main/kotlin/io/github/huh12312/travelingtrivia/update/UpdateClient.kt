@@ -32,7 +32,7 @@ interface UpdateServer {
     suspend fun download(release: Release, target: File, onProgress: (Long) -> Unit)
 }
 
-class GitHubClient(base: () -> OkHttpClient = ::OkHttpClient) : UpdateServer {
+class GitHubClient(private val product: Product = Product.APP, base: () -> OkHttpClient = ::OkHttpClient) : UpdateServer {
     // Lazy, because setting up HTTPS takes a moment and most launches do not need it.
     // Redirects are followed by hand, so that each hop is checked before anything is sent to it.
     private val http by lazy {
@@ -44,16 +44,31 @@ class GitHubClient(base: () -> OkHttpClient = ::OkHttpClient) : UpdateServer {
             .build()
     }
 
-    override suspend fun latest(): Release = request(
-        start = UpdateSource.LATEST_API,
+    override suspend fun latest(): Release = when (product) {
+        Product.APP -> ReleaseJson.parse(ask(UpdateSource.LATEST_API, MAX_ANSWER_BYTES))
+        Product.VOICE_PACK -> latestVoicePack()
+    }
+
+    /** The first page nearly always has it. Releases come newest first, so the newest voice pack is on the first page that has any. */
+    private suspend fun latestVoicePack(): Release {
+        for (number in 1..MAX_PAGES) {
+            val page = ReleaseJson.parsePage(ask(UpdateSource.ALL_API + number, MAX_LIST_BYTES))
+            page.voicePack?.let { return it }
+            if (page.size < UpdateSource.PAGE_SIZE) break
+        }
+        throw UpdateException(UpdateProblem.NO_RELEASES)
+    }
+
+    private suspend fun ask(address: String, limit: Long): String = request(
+        start = address,
         accept = "application/vnd.github+json",
         startAllowed = UpdateUrls::api,
         redirectAllowed = UpdateUrls::api,
         missing = UpdateProblem.NO_RELEASES,
     ) { response ->
         val source = response.body.source()
-        if (source.request(MAX_ANSWER_BYTES + 1)) throw UpdateException(UpdateProblem.BAD_ANSWER)
-        ReleaseJson.parse(source.readUtf8())
+        if (source.request(limit + 1)) throw UpdateException(UpdateProblem.BAD_ANSWER)
+        source.readUtf8()
     }
 
     override suspend fun download(release: Release, target: File, onProgress: (Long) -> Unit) = request(
@@ -156,5 +171,7 @@ class GitHubClient(base: () -> OkHttpClient = ::OkHttpClient) : UpdateServer {
         const val USER_AGENT = "TravelingTrivia"
         const val MAX_REDIRECTS = 5
         const val MAX_ANSWER_BYTES = 1L shl 20
+        const val MAX_LIST_BYTES = 4L shl 20
+        const val MAX_PAGES = 5
     }
 }

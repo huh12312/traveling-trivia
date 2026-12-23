@@ -47,7 +47,8 @@ it is 0.
 
 ## Adding an engine
 
-Such as Kokoro, a neural voice that runs on the device.
+An engine in the app itself has to be under a licence that goes with Apache-2.0 and Google's Play services. Kokoro's
+pronunciation is not, which is why it is an app of its own: see [the better voice](#the-better-voice).
 
 1. Implement `VoiceEngine`:
    - `id`: short, constant, without a slash. Settings stores a voice as `id/voice`.
@@ -55,13 +56,14 @@ Such as Kokoro, a neural voice that runs on the device.
      `VoiceException(NO_VOICE)` while the model has not been downloaded.
    - `synthesize(text, voice, speed, into)`: write a complete file to `into` and return a `SpokenClip` with its exact length.
      For PCM, write a WAV and return `WavFile.read(into)`. Work off the main thread, stop when cancelled, and
-     throw `VoiceException` on failure. It is never called twice at once, and gets 10 seconds.
+     throw `VoiceException` on failure. It is never called twice at once, and gets
+     `clipTimeoutMs`, 10 seconds unless you say otherwise.
    - `release()`: called when a game has ended. Unload the model.
-2. Add it to `engines` in `HostVoice`, **after** `AndroidVoiceEngine`: the first is the one used for "Automatic", and when the
-   engine that was chosen no longer exists.
+2. Add it to `engines` in `HostVoice`, **after** the first `AndroidVoiceEngine`. That one is used for "Automatic", and when the
+   engine that was chosen no longer exists or says it has no voice.
 3. It is now in the voice picker, with its voices. A download screen of its own can call `HostVoice.refresh()` when it is done.
-4. When its download is deleted, set the stored voice back to empty. An engine that is there but throws is reported to the host and the
-   game goes on in silence; the narrator does not change to another engine by itself.
+4. When its download is deleted, set the stored voice back to empty. An engine whose `voices()` works but whose
+   `synthesize` fails is reported to the host and the game goes on in silence.
 
 If it is slower than real time, the clips still have the whole reveal to be made in. The first question has only the time
 since the host tapped Start.
@@ -96,3 +98,70 @@ elsewhere. It offers the installed English voices that need no network. The mani
 or Android 11 and later say there is no engine.
 
 To follow what it does: `adb logcat -s Voice`. It logs lengths and times, never the text.
+
+## The better voice
+
+`voicepack/` is a second Android app, **Traveling Trivia Voice**: eight English voices of
+[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a neural network that runs on the device. It is a text-to-speech engine like
+any other, so other apps can use it too. It has no launcher icon and no permissions, not even for the network.
+
+**It is a separate program under the GPL-3.0**, because it includes espeak-ng. The trivia app is Apache-2.0 and links Google's
+closed Play services, which GPL code may not be combined with. So keep them apart: no shared code, no library from one in the
+other, no contact but Android's public `TextToSpeech` API.
+
+### How it plugs in
+
+- `HostVoice` has a second `AndroidVoiceEngine`, tied to the voice pack's package. Its id is `kokoro`; a voice is stored as `kokoro/af_heart`.
+- `VoicePack` in the app knows whether it is installed. When it has gone, the stored voice goes back to Automatic. It downloads and
+  installs with the classes of the app's own updater (`update/`), which want the voice pack's package name and **the same signing key as
+  the app's**. A debug app therefore only installs a debug voice pack.
+- It is looked for only when the player asks, in the list of releases, by its tag: `voice-v1.2.3`, with a file called
+  `TravelingTriviaVoice-*.apk`.
+- The model takes 2 to 5 seconds to load and about 500 MB of memory. It is loaded for the first clip, normally in the lobby, and let go
+  of after 3 minutes of silence, when nobody is connected, or when Android runs short. Below 3 GB of memory it does not start.
+- A clip in the making cannot be interrupted, only the next piece of it (up to 180 characters). That is why this engine gets 30 seconds:
+  giving up sooner only makes the next clip late as well.
+- "Test voice" measures. If a second sentence takes longer to make than to say, Settings says this voice may be too slow.
+
+### What it is made of
+
+| Part | Version | Licence |
+|---|---|---|
+| [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M), as exported by sherpa-onnx (`kokoro-multi-lang-v1_0`) | 1.0 | Apache-2.0 |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), with ONNX Runtime 1.28.2 (MIT) | 2.0.4 | Apache-2.0 |
+| [piper-phonemize](https://github.com/csukuangfj/piper-phonemize), with espeak-ng 1.52.0.1 | 1.6.1 | GPL-3.0 |
+
+The full list is `voicepack/THIRD_PARTY.txt`, which the app shows as well.
+
+Why it is like this, as measured in December 2026:
+
+- **espeak-ng.** sherpa-onnx 2 no longer contains it and looks words up in a list instead, leaving out those it does not find. 61% of our
+  prompts have such a word (Shrek, Pokémon). A speech recogniser got 8.8% of the words wrong that way, 3.4% with espeak-ng's
+  pronunciation. A replacement under a permissive licence would let all this move into the app.
+- **16-bit weights.** The build stores the 326 MB of weights as 16-bit numbers, 163 MB, and the runtime widens them again on loading.
+  Speed and recognition errors stayed the same. The project's 8-bit model is 114 MB but took more than twice as long.
+- **Speed**, as time to make a clip divided by its length: 0.8 on a 2019 laptop (Ryzen 5 3501U), 0.95 to 1.15 in an emulator on it. **No
+  phone has been measured.** Others report 1.1 for an earlier Kokoro on a Galaxy S10. In an emulated game, which also has to
+  draw the screen without a graphics chip, the first two prompts came too late and the rest were read.
+- **Threads.** As many as there are fast cores, 2 to 4, with one core left for the screen.
+
+### Bumping versions
+
+The build downloads the parts from their projects' GitHub releases into Gradle's cache, and stops if a file's SHA-256 is not the
+one in `voicepack/build.gradle.kts`. A mismatch without a version change means that somebody replaced the file: find out why before
+you accept it. The model's release is one that its project does add to and correct.
+
+1. Change the version and the checksum of the `Part` in `voicepack/build.gradle.kts` (`sha256sum` of the file, or `digest` in GitHub's API).
+2. For piper-phonemize, look up in its `CMakeLists.txt` which espeak-ng commit it builds.
+3. Put the same commits in `voicepack/sources.sh`, and versions and licences in `voicepack/THIRD_PARTY.txt` and `voicepack/licenses/`.
+4. A new model may number its voices or phonemes differently: check `KokoroVoices` and `Phonemes`.
+5. `./gradlew :voicepack:testDebugUnitTest :voicepack:lintDebug :voicepack:assembleDebug`, install it, and listen to every voice.
+
+### Releasing it
+
+Push a tag such as `voice-v1.0.0`, each number below 100. `.github/workflows/voice.yml` tests, builds and signs it, and publishes
+`TravelingTriviaVoice-1.0.0.apk` with the source of its GPL parts, which must stay there for as long as the APK does.
+
+It is published as a **pre-release, so that it never becomes the repository's latest release**: that is where the trivia app looks for
+its own updates. Leave it a pre-release. The workflow checks, and turns it into a draft if it did become the latest. App releases
+(`v0.5.0`, `build.yml`) must not carry the voice pack's APK.

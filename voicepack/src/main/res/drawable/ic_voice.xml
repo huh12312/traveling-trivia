@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sound waves on the main app's indigo: original artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#3F3CBB"
+        android:pathData="M24,2 a22,22 0 1 1 0,44 a22,22 0 1 1 0,-44" />
+    <path
+        android:pathData="M12,20 v8 M18,15 v18 M24,10 v28 M30,16 v16 M36,21 v6"
+        android:strokeColor="#F2A900"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round" />
+</vector>

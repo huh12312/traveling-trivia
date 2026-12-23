@@ -59,10 +59,14 @@ class MainActivity : ComponentActivity() {
     override fun onStart() {
         super.onStart()
         appContainer.updater.onForeground()
+        appContainer.voicePack.updater.onForeground()
     }
 
     override fun onStop() {
-        if (!isChangingConfigurations) appContainer.updater.onBackground()
+        if (!isChangingConfigurations) {
+            appContainer.updater.onBackground()
+            appContainer.voicePack.updater.onBackground()
+        }
         super.onStop()
     }
 

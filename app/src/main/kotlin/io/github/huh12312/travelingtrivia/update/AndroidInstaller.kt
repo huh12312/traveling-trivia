@@ -20,16 +20,16 @@ import java.io.File
 import java.io.IOException
 import java.security.MessageDigest
 
-/** [ApkInstaller] on top of `PackageInstaller` sessions. Outcomes come back through [InstallResultReceiver]. */
-class SessionInstaller(private val context: Context) : ApkInstaller {
+/** [ApkInstaller] for [packageName] on top of `PackageInstaller` sessions. Outcomes come back through [InstallResultReceiver]. */
+class SessionInstaller(private val context: Context, private val packageName: String = context.packageName) : ApkInstaller {
     private val installer get() = context.packageManager.packageInstaller
 
     override suspend fun stage(apk: File): Int = withContext(Dispatchers.IO) {
         try {
             // A session left over from a run that was cut short still takes up the space of a whole app.
-            installer.mySessions.forEach { abandon(it.sessionId) }
+            installer.mySessions.forEach { if (it.appPackageName == packageName) abandon(it.sessionId) }
             val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL).apply {
-                setAppPackageName(context.packageName)
+                setAppPackageName(packageName)
                 setSize(apk.length())
                 setInstallReason(PackageManager.INSTALL_REASON_USER)
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
@@ -94,8 +94,8 @@ class SessionInstaller(private val context: Context) : ApkInstaller {
 /** Hears from Android how an install is going. Not exported: only the system holds the intent that reaches it. */
 class InstallResultReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        val updater = context.appContainer.updater
         val sessionId = intent.getIntExtra(PackageInstaller.EXTRA_SESSION_ID, -1)
+        val updater = context.appContainer.run { listOf(updater, voicePack.updater) }.firstOrNull { it.isInstalling(sessionId) } ?: return
         when (val status = intent.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)) {
             PackageInstaller.STATUS_SUCCESS -> updater.onInstalled(sessionId)
             PackageInstaller.STATUS_PENDING_USER_ACTION -> {
@@ -114,6 +114,13 @@ class InstallResultReceiver : BroadcastReceiver() {
     }
 }
 
+/** Null when there is no such app, or it is hidden from this one. */
+fun PackageManager.installed(packageName: String): PackageInfo? = try {
+    getPackageInfo(packageName, 0)
+} catch (_: PackageManager.NameNotFoundException) {
+    null
+}
+
 /** What a `PackageInstaller.STATUS_FAILURE…` code means to the player. */
 internal fun installProblem(status: Int, developerCheckFailed: Boolean = false): UpdateProblem = when {
     developerCheckFailed -> UpdateProblem.INSTALL_UNVERIFIED
@@ -126,11 +133,16 @@ internal fun installProblem(status: Int, developerCheckFailed: Boolean = false):
     else -> UpdateProblem.INSTALL_FAILED
 }
 
-/** [ApkReader] on top of `PackageManager`. */
-class PackageReader(private val context: Context) : ApkReader {
+/** [ApkReader] for [packageName] on top of `PackageManager`. */
+class PackageReader(private val context: Context, private val packageName: String = context.packageName) : ApkReader {
     private val packages get() = context.packageManager
 
-    override fun installed(): ApkFacts = facts { packages.getPackageInfo(context.packageName, it) }!!
+    /** Whatever goes on this device has to be signed like this app, no matter what is installed under [packageName] now. */
+    override fun installed(): ApkFacts {
+        val own = facts { packages.getPackageInfo(context.packageName, it) }!!
+        if (packageName == context.packageName) return own
+        return ApkFacts(packageName, packages.installed(packageName)?.let(PackageInfoCompat::getLongVersionCode) ?: 0, own.signers)
+    }
 
     override fun read(file: File): ApkFacts? = facts { packages.getPackageArchiveInfo(file.path, it) }
 

@@ -30,6 +30,7 @@ import io.github.huh12312.travelingtrivia.update.PackageReader
 import io.github.huh12312.travelingtrivia.update.SessionInstaller
 import io.github.huh12312.travelingtrivia.update.UpdateFiles
 import io.github.huh12312.travelingtrivia.voice.HostVoice
+import io.github.huh12312.travelingtrivia.voice.VoicePack
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -98,7 +99,7 @@ class AppContainer(private val app: Application) {
     val installedVersion: String = app.packageManager.getPackageInfo(app.packageName, 0).versionName.orEmpty()
     val updater = AppUpdater(
         scope = scope,
-        installedVersion = installedVersion,
+        installedVersion = { installedVersion },
         server = GitHubClient(),
         files = UpdateFiles(File(app.cacheDir, "updates")),
         reader = PackageReader(app),
@@ -106,6 +107,9 @@ class AppContainer(private val app: Application) {
         memory = settings,
         busy = { game.ui.value !is GameUi.Idle || generation.ui.value is GenerationUi.Running },
     )
+
+    /** The better voice, an app of its own. */
+    val voicePack = VoicePack(app, scope, settings, voice, busy = { game.ui.value !is GameUi.Idle || generation.ui.value is GenerationUi.Running })
 
     /** The game being set up on the theme-picker and setup screens; shared so both edit the same draft. */
     val setupDraft = MutableStateFlow(GameConfig(packIds = emptyList()))

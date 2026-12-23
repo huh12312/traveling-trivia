@@ -81,13 +81,7 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
                 }
                 is UpdateState.Downloading -> {
                     ReleaseSummary(s.release)
-                    // Not a live region: TalkBack would read every step.
-                    Text(
-                        stringResource(R.string.update_downloading, size(context, s.received), size(context, s.release.apkSize)),
-                        style = MaterialTheme.typography.bodyMedium,
-                    )
-                    LinearProgressIndicator(progress = { (s.received.toFloat() / s.release.apkSize).coerceIn(0f, 1f) }, modifier = Modifier.fillMaxWidth())
-                    TextButton(onClick = updater::cancel, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
+                    DownloadProgress(s, updater::cancel)
                 }
                 is UpdateState.Preparing -> {
                     ReleaseSummary(s.release)
@@ -147,6 +141,18 @@ private fun CheckButton(onClick: () -> Unit, @StringRes label: Int = R.string.up
 }
 
 @Composable
+internal fun DownloadProgress(state: UpdateState.Downloading, onCancel: () -> Unit) {
+    val context = LocalContext.current
+    // Not a live region: TalkBack would read every step.
+    Text(
+        stringResource(R.string.update_downloading, size(context, state.received), size(context, state.release.apkSize)),
+        style = MaterialTheme.typography.bodyMedium,
+    )
+    LinearProgressIndicator(progress = { (state.received.toFloat() / state.release.apkSize).coerceIn(0f, 1f) }, modifier = Modifier.fillMaxWidth())
+    TextButton(onClick = onCancel, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
+}
+
+@Composable
 private fun CheckAgain(onClick: () -> Unit) {
     TextButton(onClick = onClick, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.update_check)) }
 }
@@ -177,7 +183,7 @@ private fun BeforeInstalling() {
 }
 
 @Composable
-private fun Busy(text: String) {
+internal fun Busy(text: String) {
     Row(
         Modifier.semantics { liveRegion = LiveRegionMode.Polite },
         verticalAlignment = Alignment.CenterVertically,
@@ -189,7 +195,7 @@ private fun Busy(text: String) {
 }
 
 @Composable
-private fun Outcome(text: String, good: Boolean) {
+internal fun Outcome(text: String, good: Boolean) {
     Row(
         Modifier.semantics { liveRegion = LiveRegionMode.Polite },
         verticalAlignment = Alignment.CenterVertically,
@@ -206,9 +212,9 @@ private fun Outcome(text: String, good: Boolean) {
 }
 
 /** Trying again cannot change who signed the installed app, or which release is the newest. */
-private fun canRetry(problem: UpdateProblem) = problem != UpdateProblem.OTHER_SIGNER && problem != UpdateProblem.NOT_NEWER
+internal fun canRetry(problem: UpdateProblem) = problem != UpdateProblem.OTHER_SIGNER && problem != UpdateProblem.NOT_NEWER
 
-private fun size(context: Context, bytes: Long): String = Formatter.formatShortFileSize(context, bytes)
+internal fun size(context: Context, bytes: Long): String = Formatter.formatShortFileSize(context, bytes)
 
 private fun openPage(context: Context, url: String) {
     runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) }
@@ -216,7 +222,7 @@ private fun openPage(context: Context, url: String) {
 }
 
 @StringRes
-private fun problemText(problem: UpdateProblem): Int = when (problem) {
+internal fun problemText(problem: UpdateProblem): Int = when (problem) {
     UpdateProblem.OFFLINE -> R.string.update_problem_offline
     UpdateProblem.TIMEOUT -> R.string.update_problem_timeout
     UpdateProblem.CONNECTION_LOST -> R.string.update_problem_connection

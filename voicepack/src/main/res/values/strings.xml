@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Traveling Trivia Voice</string>
+    <string name="about">Voices for reading questions aloud in Traveling Trivia. The speech is made on this device by Kokoro, a small neural network. This app has no permission to use the internet.</string>
+    <string name="about_system">Other apps that read aloud can use these voices too. Choose Traveling Trivia Voice in Android\'s text-to-speech settings.</string>
+    <string name="version">Version %1$s</string>
+    <string name="parts">Kokoro 82M v1.0, sherpa-onnx %1$s, piper-phonemize %2$s with espeak-ng</string>
+    <string name="voice_heading">Hear a voice</string>
+    <string name="voice_american">%1$s (United States)</string>
+    <string name="voice_british">%1$s (United Kingdom)</string>
+    <string name="voice_label">Voice</string>
+    <string name="test">Test voice</string>
+    <string name="stop">Stop</string>
+    <string name="preparing">Preparing…</string>
+    <string name="sample">Which planet is known as the red planet? A: Venus. B: Mars.</string>
+    <string name="speed">%1$.1f seconds of speech took %2$.1f seconds to make.</string>
+    <string name="slow">That is slower than it is spoken, so this voice may be too slow on this device.</string>
+    <string name="test_failed">The voice didn\'t work. It needs a device with at least 3 GB of memory. If yours has that, closing other apps may help.</string>
+    <string name="licence_heading">Licences</string>
+    <string name="licence_about">This app is free software under the GNU General Public License, version 3. It comes with no warranty. It is a separate program from Traveling Trivia, which has a different licence.</string>
+    <string name="licence">Licence</string>
+    <string name="notices">Third-party notices</string>
+    <string name="source">Source code</string>
+    <string name="source_url" translatable="false">https://github.com/huh12312/traveling-trivia/tree/main/voicepack</string>
+    <string name="close">Close</string>
+</resources>

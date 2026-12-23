@@ -12,6 +12,7 @@ data class ApkFacts(
 
 /** Reads [ApkFacts] from the installed app and from a file. */
 interface ApkReader {
+    /** What an update has to go with. For an app that is not installed yet: its name, this app's signers and version 0. */
     fun installed(): ApkFacts
 
     /** Null when [file] is not a readable app package. */

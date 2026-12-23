@@ -198,6 +198,10 @@ at the top during a game. It reads each question and its options, then the answe
   turn that off in **Settings → Voice**.
 - It uses the voice already on your phone: free, offline, and nothing is sent anywhere by this app. Pick another voice, try it out,
   change its speed or have the explanations read too in the same place.
+- **A better voice**, if you want one: **Settings → Voice → Get the better voice** downloads eight American and British voices made by
+  [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a neural network that runs on your phone. It is about 180 MB, installs as a
+  separate app (Traveling Trivia Voice, under the GPL-3.0) and needs no internet afterwards. It wants a 64-bit phone with at least 3 GB
+  of memory, and a fairly fast one: press **Test voice** before a game, which tells you if it is too slow.
 - Only the host's phone speaks, at its media volume. Music from other apps is turned down meanwhile. Connect a Bluetooth speaker
   to fill a room.
 - If you are [showing the game on a TV](#show-the-game-on-a-tv), the voice comes out of the TV instead: always on a
@@ -245,6 +249,9 @@ Pushing a tag such as `v0.2.0` makes GitHub Actions build a signed APK and attac
 Signing needs the `TT_KEYSTORE_BASE64`, `TT_KEYSTORE_PASSWORD`, `TT_KEY_ALIAS` and `TT_KEY_PASSWORD`
 repository secrets; without them CI still builds an unsigned APK.
 
+The [voice pack](docs/VOICE.md#the-better-voice) is built by `./gradlew :voicepack:assembleDebug`, which first downloads some 400 MB. It has
+releases of its own, from tags such as `voice-v1.0.0`.
+
 ## Project layout
 
 | Path | What it is |
@@ -253,11 +260,12 @@ repository secrets; without them CI still builds an unsigned APK.
 | `core/` | Pure-Kotlin game rules, the room engine, the embedded WebSocket room server and client. |
 | `llm/` | Question generation through Claude, OpenAI and OpenRouter. |
 | `server/` | A small launcher and Dockerfile that run the room server on its own. |
+| `voicepack/` | The optional better voice: a separate Android app, under the GPL-3.0. |
 | `content/packs/` | The bundled question packs. Format: [`content/SCHEMA.md`](content/SCHEMA.md). |
 | `web/` | The project's web pages, with the Chromecast receiver. `web/assemble.sh` puts the site together. |
 | `docs/TV.md` | How the TV view and Chromecast work. |
 | `docs/DESIGN.md` | The visual and interaction design reference. |
-| `docs/VOICE.md` | How questions are read aloud, and how to add another voice. |
+| `docs/VOICE.md` | How questions are read aloud, and how to add another voice, and the voice pack. |
 | `tools/validate_packs.py` | Structural checks for question packs. |
 | `tools/make_sounds.py` | Synthesises the app's sound effects from scratch. |
 
@@ -284,6 +292,10 @@ redistribute the app, the room server and the question packs, including in your 
 In return you must acknowledge where it came from: keep the [`NOTICE`](NOTICE) file and the copyright
 and licence notices, show the NOTICE text wherever your product lists its credits, and say which files
 you changed.
+
+**The optional voice pack is the exception.** Everything in [`voicepack/`](voicepack/) is a separate program under the
+[GNU General Public License 3.0](voicepack/LICENSE), because it includes espeak-ng. The app doesn't contain any of it and works
+without it; they only talk through Android's text-to-speech interface.
 
 The licence covers this project's own code and questions. It gives no rights in the franchise names
 used as themes, which belong to their owners.

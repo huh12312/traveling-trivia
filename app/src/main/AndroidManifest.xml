@@ -31,6 +31,8 @@
     -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+    <!-- Settings > Voice > Remove: opens Android's own question whether to uninstall the voice pack. -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
 
     <!-- All optional: without them the app just does not offer Bluetooth. -->
     <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
@@ -45,6 +47,8 @@
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
+        <!-- The voice pack, a separate app: whether it is installed, and in which version. -->
+        <package android:name="io.github.huh12312.travelingtrivia.voice" />
     </queries>
 
     <!-- Multiplayer runs over plain ws:// between devices on the same network. -->

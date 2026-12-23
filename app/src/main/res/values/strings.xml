@@ -783,7 +783,32 @@
     <string name="voice_problem_failed">The voice didn\'t work just now. The game goes on without it.</string>
     <string name="voice_install">Get voices</string>
     <string name="voice_system_settings">Voice settings</string>
+    <string name="voice_named">%1$s (%2$s)</string>
+    <string name="voice_own">This device\'s own voices</string>
+    <string name="voice_too_slow">This voice takes longer to make than to say on this device, so questions may start late or go unread. One of the device\'s own voices is quicker.</string>
+    <!-- The voice pack -->
+    <string name="better_voice_title">Better voice</string>
+    <string name="better_voice_about">Eight American and British voices from Kokoro, a neural network that runs on this device. No internet needed once installed.</string>
+    <string name="better_voice_app">It is a separate app, Traveling Trivia Voice, of about 180 MB. It takes a fairly fast phone: test it before a game.</string>
+    <string name="better_voice_get">Get the better voice</string>
+    <string name="better_voice_checking">Asking GitHub for the newest version…</string>
+    <string name="better_voice_found">Version %1$s, %2$s to download</string>
+    <string name="better_voice_update">Version %1$s is available, %2$s to download</string>
+    <string name="better_voice_metered">You seem to be on mobile data or another connection with a limit. This will use %1$s of it.</string>
+    <string name="better_voice_installed">Version %1$s is installed. Its voices are under “Choose a voice”.</string>
+    <string name="better_voice_use">Use it</string>
+    <string name="better_voice_check">Check for an update</string>
+    <string name="better_voice_up_to_date">You have the latest version.</string>
+    <string name="better_voice_remove">Remove</string>
+    <string name="better_voice_problem_none">There is no voice to download yet. Try again later.</string>
+    <string name="better_voice_problem_not_ours">The downloaded file isn\'t Traveling Trivia Voice, so it was deleted.</string>
+    <string name="better_voice_problem_not_newer">The download isn\'t newer than the voice you have, so there is nothing to install.</string>
+    <string name="better_voice_problem_signer">The download wasn\'t signed with the same key as this copy of Traveling Trivia, so it was deleted. This happens with development builds: use the app from our release page.</string>
+    <string name="better_voice_problem_cancelled">The voice wasn\'t installed. Install it whenever you\'re ready.</string>
+    <string name="better_voice_problem_conflict">Another copy of Traveling Trivia Voice is in the way. Remove it, then try again.</string>
+    <string name="better_voice_problem_incompatible">The better voice doesn\'t work on this device. It needs a 64-bit ARM processor.</string>
     <!-- Spoken, not shown -->
+    <string name="voice_speed_sample">The answer is Mars, the fourth planet from the sun.</string>
     <string name="voice_says_option">%1$s: %2$s.</string>
     <string name="voice_says_answer">The answer is %1$s.</string>
     <string name="voice_says_nameless_winner">We have a winner!</string>

@@ -43,6 +43,9 @@ interface VoiceEngine {
     /** Short and stable: Settings remembers a voice as "engine/voice". No slash. */
     val id: String
 
+    /** When to give up on a clip. Longer for an engine that cannot be interrupted: what it was working on would hold up the next one. */
+    val clipTimeoutMs: Long get() = CLIP_TIMEOUT_MS
+
     /**
      * The voices that can speak English on this device right now, without a network. May be empty if the engine works
      * but only with a voice of its own choosing.
@@ -62,6 +65,11 @@ interface VoiceEngine {
 
     /** Nothing more to say for now: let go of memory and services. It may be used again later. */
     fun release() {}
+
+    companion object {
+        /** The first clip after a phone has started can take a few seconds. */
+        const val CLIP_TIMEOUT_MS = 10_000L
+    }
 }
 
 /** The voice Settings remembers, as "engine/voice". Empty: the first engine's best. */
