@@ -1,8 +1,7 @@
 package io.github.huh12312.travelingtrivia.ui.themes
 
-import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.collectIsDraggedAsState
@@ -10,8 +9,10 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
@@ -29,24 +30,27 @@ import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectableGroup
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.AutoAwesome
-import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.ExpandLess
+import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.OutlinedFlag
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.SearchOff
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
@@ -54,6 +58,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -68,17 +73,21 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.CustomAccessibilityAction
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.semantics.toggleableState
+import androidx.compose.ui.state.ToggleableState
 import androidx.compose.ui.text.input.ImeAction
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -97,12 +106,11 @@ import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
-import io.github.huh12312.travelingtrivia.ui.components.ThemeGlyph
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
-import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
+import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
 import io.github.huh12312.travelingtrivia.ui.theme.ThemePalette
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.flow.update
@@ -122,9 +130,10 @@ enum class PickerPurpose {
 }
 
 /**
- * Theme cards in an adaptive 160dp grid (two columns on phones, four or five on tablets), under a search field and
- * category chips that stay put. All themes show under category headings; a chip or a search narrows that to one
- * alphabetical list. Multi-select with check badges, a sticky "3 themes · Next" bar, and "Create theme" as the last card.
+ * Themes as compact rows (one column on phones, two or three on tablets), under a search field and category chips that
+ * stay put. All themes show under category headings that stick while their themes scroll and fold away when tapped; a
+ * chip or a search narrows that to one alphabetical list. Multi-select with checkboxes, a sticky "3 themes · Next"
+ * bar, and "Create theme" as the last row.
  */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
@@ -145,17 +154,11 @@ fun ThemePickerScreen(
     var query by rememberSaveable { mutableStateOf("") }
     var pickedGroup by rememberSaveable { mutableStateOf<ThemeGroup?>(null) }
     var pickedSelection by rememberSaveable { mutableStateOf(false) }
+    var collapsed by rememberSaveable { mutableStateOf(emptySet<ThemeGroup>()) }
 
     val layout = LocalWindowLayout.current
-    // 160dp gives two columns on phones and four on an upright tablet; a wide tablet would get seven, so its cells grow
-    // to keep the four or five the design asks for. A 360dp phone just misses two, unless large text needs the width.
-    val columns = GridCells.Adaptive(
-        when {
-            layout.expanded -> 220.dp
-            layout.wide || LocalDensity.current.fontScale > 1.3f -> 160.dp
-            else -> 150.dp
-        },
-    )
+    // One column on phones, two on their side or on an upright tablet, three on a wide one; large text needs wider rows.
+    val columns = GridCells.Adaptive(if (LocalDensity.current.fontScale > 1.3f) 440.dp else 320.dp)
     val focus = LocalFocusManager.current
     val grid = rememberLazyGridState()
     val installed = packs
@@ -179,6 +182,12 @@ fun ThemePickerScreen(
     fun search(text: String) {
         query = text
         grid.requestScrollToItem(0)
+    }
+    fun fold(group: ThemeGroup) {
+        // Folding a section from its stuck header would otherwise leave the list somewhere below it.
+        val header = ThemeCatalog.headerIndex(sections, collapsed, group)
+        if (group !in collapsed && grid.firstVisibleItemIndex > header) grid.requestScrollToItem(header)
+        collapsed = if (group in collapsed) collapsed - group else collapsed + group
     }
     fun setSelected(ids: List<String>, on: Boolean) = container.setupDraft.update { c ->
         c.copy(packIds = if (on) (c.packIds + ids).distinct() else c.packIds - ids.toSet())
@@ -236,10 +245,10 @@ fun ThemePickerScreen(
                 modifier = Modifier.fillMaxSize().padding(padding).clearAndSetSemantics { contentDescription = loading },
                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
                 userScrollEnabled = false,
             ) {
-                items(6) { SkeletonBlock(Modifier.fillMaxWidth().height(176.dp)) }
+                items(24) { SkeletonBlock(Modifier.fillMaxWidth().height(56.dp), MaterialTheme.shapes.small) }
             }
             return@TriviaScaffold
         }
@@ -255,8 +264,8 @@ fun ThemePickerScreen(
                 selectionOnly = selectionOnly,
                 onShow = ::show,
             )
-            val card: @Composable (LoadedPack) -> Unit = { pack ->
-                ThemeCard(
+            val row: @Composable (LoadedPack) -> Unit = { pack ->
+                ThemeRow(
                     pack = pack,
                     palette = palettes[pack.id, pack.name],
                     selected = selecting && pack.id in selectedIds,
@@ -278,17 +287,18 @@ fun ThemePickerScreen(
                     ) { setSelected(ids, !all) }
                 }
             }
+            // Rows carry 8dp of their own, so badges and headings line up with the search field's 16dp.
             LazyVerticalGrid(
                 columns = columns,
                 state = grid,
                 modifier = Modifier.fillMaxWidth().weight(1f),
-                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 12.dp),
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
+                contentPadding = PaddingValues(start = 8.dp, end = 8.dp, bottom = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(2.dp),
             ) {
                 // Theme ids hold no colons, so these keys never clash with a theme's.
                 fun header(key: String, content: @Composable () -> Unit) =
-                    item(key = "header:$key", span = { GridItemSpan(maxLineSpan) }) { content() }
+                    stickyHeader(key = "header:$key", contentType = "header") { content() }
 
                 if (searching || selectionOnly) {
                     val within = installed.filter { (group == null || ThemeCatalog.groupOf(it) == group) && (!selectionOnly || it.id in selectedIds) }
@@ -310,15 +320,27 @@ fun ThemePickerScreen(
                                 }
                             }
                         }
-                        items(found, key = { it.id }) { card(it) }
+                        items(found, key = { it.id }, contentType = { "theme" }) { row(it) }
                     }
                 } else {
                     val shown = sections.filter { group == null || it.group == group }
                     shown.forEach { section ->
-                        header(section.group.name) { ThemesHeader(labels.getValue(section.group)) { selectAll(section) } }
-                        items(section.packs, key = { it.id }) { card(it) }
+                        // A chip asks for its themes, so they show even when their section is folded away.
+                        val folded = group == null && section.group in collapsed
+                        header(section.group.name) {
+                            ThemesHeader(
+                                title = labels.getValue(section.group),
+                                count = section.packs.size,
+                                selected = if (selecting) section.packs.count { it.id in selectedIds } else 0,
+                                expanded = if (group == null) !folded else null,
+                                onFold = { fold(section.group) },
+                            ) { selectAll(section) }
+                        }
+                        if (!folded) items(section.packs, key = { it.id }, contentType = { "theme" }) { row(it) }
                     }
-                    if (group == null || group == ThemeGroup.MINE) item(key = "card:create") { CreateThemeCard { onCreate(null) } }
+                    if (group == null || group == ThemeGroup.MINE) {
+                        item(key = "row:create", span = { GridItemSpan(maxLineSpan) }) { CreateThemeRow { onCreate(null) } }
+                    }
                 }
             }
         }
@@ -428,7 +450,7 @@ private fun ThemeFilters(
             @Composable
             fun chip(label: String, count: Int, on: Boolean, onClick: () -> Unit) = ChoiceChip(
                 label, on,
-                spoken = stringResource(R.string.theme_card_spoken, label, pluralStringResource(R.plurals.themes_selected, count, count)),
+                spoken = stringResource(R.string.theme_spoken, label, pluralStringResource(R.plurals.themes_selected, count, count)),
                 onClick = onClick,
             )
             chip(stringResource(R.string.theme_group_all), total, group == null && !selectionOnly) { onShow(null, false) }
@@ -452,11 +474,78 @@ private fun ThemeFilters(
     }
 }
 
-/** A heading across the whole grid, with room for one action. [live]: TalkBack announces it when it changes. */
+/**
+ * A heading across the whole grid that stays at the top while its themes scroll, with room for one action.
+ * [live]: TalkBack announces it when it changes.
+ */
 @Composable
-private fun ThemesHeader(title: String, live: Boolean = false, action: @Composable () -> Unit = {}) {
-    Row(Modifier.fillMaxWidth().heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically) {
-        SectionTitle(title, Modifier.weight(1f).then(if (live) Modifier.semantics { liveRegion = LiveRegionMode.Polite } else Modifier))
+private fun ThemesHeader(
+    title: String,
+    live: Boolean = false,
+    /** How many themes are under it; null when the title already says. */
+    count: Int? = null,
+    /** How many of those are selected, so a folded section still shows that something in it is. */
+    selected: Int = 0,
+    /** Null for a heading that does not fold. */
+    expanded: Boolean? = null,
+    onFold: () -> Unit = {},
+    action: @Composable () -> Unit = {},
+) {
+    val spoken = when {
+        count == null -> title
+        selected > 0 -> stringResource(R.string.themes_header_spoken, title, selected, pluralStringResource(R.plurals.themes_selected, count, count))
+        else -> stringResource(R.string.theme_spoken, title, pluralStringResource(R.plurals.themes_selected, count, count))
+    }
+    val foldable = if (expanded == null) {
+        Modifier
+    } else {
+        val state = stringResource(if (expanded) R.string.themes_expanded else R.string.themes_collapsed)
+        Modifier
+            .clip(MaterialTheme.shapes.small)
+            .clickable(
+                onClickLabel = stringResource(if (expanded) R.string.themes_collapse else R.string.themes_expand),
+                role = Role.Button,
+                onClick = onFold,
+            )
+            .semantics { stateDescription = state }
+    }
+    Row(
+        Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background).heightIn(min = 48.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Row(
+            Modifier
+                .weight(1f)
+                .then(foldable)
+                .heightIn(min = 48.dp)
+                .clearAndSetSemantics {
+                    heading()
+                    contentDescription = spoken
+                    if (live) liveRegion = LiveRegionMode.Polite
+                }
+                .padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            if (expanded != null) {
+                Icon(
+                    if (expanded) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            // With large text the count goes below the title instead of squeezing it.
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), itemVerticalAlignment = Alignment.CenterVertically) {
+                SectionTitle(title)
+                if (count != null) {
+                    Text(
+                        if (selected > 0) stringResource(R.string.themes_header_selected, selected, count) else count.toString(),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
         action()
     }
 }
@@ -479,9 +568,9 @@ private fun NoMatches(query: String, onClear: () -> Unit, /** Null when no other
     }
 }
 
-@OptIn(ExperimentalFoundationApi::class)
+/** One theme. When choosing, the row is a checkbox with a button for the details; otherwise the row opens them. */
 @Composable
-private fun ThemeCard(
+private fun ThemeRow(
     pack: LoadedPack,
     palette: ThemePalette,
     selected: Boolean,
@@ -492,82 +581,107 @@ private fun ThemeCard(
     val count = pack.pack.questions.size
     val countText = pluralStringResource(R.plurals.questions, count, count)
     val manageLabel = stringResource(R.string.theme_manage, pack.name)
-    val sharedBy = pack.sharedFrom?.takeIf { pack.origin == PackOrigin.USER }
-    val spoken = stringResource(R.string.theme_card_spoken, pack.name, countText) +
-        sharedBy?.let { ". " + stringResource(R.string.theme_tag_shared, it) }.orEmpty()
-    Surface(
-        shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surface,
-        border = if (selected) BorderStroke(3.dp, MaterialTheme.colorScheme.primary) else BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+    val friend = pack.sharedFrom
+    val tag = when {
+        friend != null && pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_shared, friend)
+        friend != null -> stringResource(R.string.theme_tag_added_shared, pack.addedIds.size, friend)
+        pack.sharedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added_mixed, pack.addedIds.size)
+        pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_yours)
+        pack.addedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added, pack.addedIds.size)
+        else -> null
+    }
+    ThemeRowLayout(
+        title = pack.name,
+        detail = listOfNotNull(countText, tag).joinToString(" · "),
+        spoken = stringResource(R.string.theme_spoken, pack.name, listOfNotNull(countText, tag).joinToString(", ")),
+        badge = { ThemeBadge(palette, size = 40.dp) },
+        highlighted = selected,
         modifier = Modifier
-            .fillMaxWidth()
-            .clip(MaterialTheme.shapes.medium)
             .combinedClickable(
                 onClick = onClick,
                 onLongClick = onManage,
                 onLongClickLabel = manageLabel,
                 role = if (selectable) Role.Checkbox else Role.Button,
             )
+            // The layout hides the details button from TalkBack; it is an action of the row instead of a stop of its own.
             .semantics {
-                contentDescription = spoken
-                if (selectable) this.selected = selected
+                if (selectable) {
+                    toggleableState = ToggleableState(selected)
+                    customActions = listOf(CustomAccessibilityAction(manageLabel) { onManage(); true })
+                }
             },
     ) {
-        Column {
-            Box(Modifier.fillMaxWidth().height(96.dp).background(palette.primary)) {
-                ThemeGlyph(palette, 52.dp, Modifier.align(Alignment.Center).clearAndSetSemantics { })
-                if (selected) {
-                    Box(
-                        Modifier.align(Alignment.TopStart).padding(10.dp).size(28.dp).clip(CircleShape).background(Color.White),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Icon(Icons.Rounded.Check, contentDescription = null, tint = palette.primary, modifier = Modifier.size(20.dp))
-                    }
-                }
-                IconButton(onClick = onManage, modifier = Modifier.align(Alignment.TopEnd)) {
-                    Icon(Icons.Rounded.MoreVert, contentDescription = manageLabel, tint = Color.White)
-                }
+        if (selectable) {
+            IconButton(onClick = onManage) {
+                Icon(Icons.Rounded.MoreVert, contentDescription = null)
             }
-            Column(Modifier.padding(horizontal = 14.dp, vertical = 12.dp).clearAndSetSemantics { }, verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text(pack.name, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                Text(countText, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                val friend = pack.sharedFrom
-                val tag = when {
-                    friend != null && pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_shared, friend)
-                    friend != null -> stringResource(R.string.theme_tag_added_shared, pack.addedIds.size, friend)
-                    pack.sharedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added_mixed, pack.addedIds.size)
-                    pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_yours)
-                    pack.addedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added, pack.addedIds.size)
-                    else -> null
-                }
-                if (tag != null) Text(tag, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
-            }
+            Checkbox(checked = selected, onCheckedChange = null, modifier = Modifier.padding(horizontal = 8.dp))
+        } else {
+            Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, contentDescription = null, modifier = Modifier.padding(horizontal = 8.dp))
         }
     }
 }
 
 @Composable
-private fun CreateThemeCard(onClick: () -> Unit) {
-    Surface(
-        onClick = onClick,
-        shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.primaryContainer,
-        contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-        modifier = Modifier.fillMaxWidth().heightIn(min = 176.dp),
+private fun CreateThemeRow(onClick: () -> Unit) {
+    val title = stringResource(R.string.theme_create)
+    val hint = stringResource(R.string.theme_create_hint)
+    ThemeRowLayout(
+        title = title,
+        detail = hint,
+        spoken = stringResource(R.string.theme_spoken, title, hint),
+        badge = {
+            Box(
+                Modifier.size(40.dp).clip(MaterialTheme.shapes.small).background(MaterialTheme.colorScheme.primaryContainer),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(Icons.Rounded.Add, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer)
+            }
+        },
+        modifier = Modifier.clickable(role = Role.Button, onClick = onClick),
+    )
+}
+
+/** Badge, name and a quiet line below it. 60dp tall, more when the text needs it. TalkBack reads it all as [spoken]. */
+@Composable
+private fun ThemeRowLayout(
+    title: String,
+    detail: String,
+    spoken: String,
+    badge: @Composable () -> Unit,
+    modifier: Modifier = Modifier,
+    highlighted: Boolean = false,
+    trailing: @Composable RowScope.() -> Unit = {},
+) {
+    val colors = MaterialTheme.colorScheme
+    val quiet = if (highlighted) colors.onPrimaryContainer else colors.onSurfaceVariant
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(MaterialTheme.shapes.small)
+            .background(if (highlighted) colors.primaryContainer else Color.Transparent)
+            .then(modifier)
+            .clearAndSetSemantics { contentDescription = spoken }
+            .heightIn(min = 60.dp)
+            .padding(horizontal = 8.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(
-            Modifier.padding(16.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterVertically),
-        ) {
-            Icon(Icons.Rounded.Add, contentDescription = null, modifier = Modifier.size(40.dp))
-            Text(stringResource(R.string.theme_create), style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
-            Text(stringResource(R.string.theme_create_hint), style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center)
+        badge()
+        Column(Modifier.weight(1f).padding(start = 12.dp)) {
+            Text(
+                title,
+                style = MaterialTheme.typography.titleMedium,
+                color = if (highlighted) colors.onPrimaryContainer else colors.onBackground,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(detail, style = MaterialTheme.typography.bodyMedium, color = quiet)
         }
+        CompositionLocalProvider(LocalContentColor provides quiet) { trailing() }
     }
 }
 
-/** The sheet behind a theme's overflow button or long-press: what is in it and what can be done to it. */
+/** The sheet behind a theme's row, its overflow button or a long-press: what is in it and what can be done to it. */
 @Composable
 private fun ThemeDetails(
     pack: LoadedPack,

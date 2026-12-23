@@ -84,7 +84,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.ui.theme.Fredoka
 import io.github.huh12312.travelingtrivia.ui.theme.PaletteMath
@@ -240,8 +239,8 @@ fun ThemeBadge(palette: ThemePalette, modifier: Modifier = Modifier, size: Dp = 
 
 /** A theme's icon (with its small accent glyph, if it has one), or its initial letter for generated themes. */
 @Composable
-fun ThemeGlyph(palette: ThemePalette, size: Dp, modifier: Modifier = Modifier) {
-    Box(modifier.size(size), contentAlignment = Alignment.Center) {
+private fun ThemeGlyph(palette: ThemePalette, size: Dp) {
+    Box(Modifier.size(size), contentAlignment = Alignment.Center) {
         if (palette.icon != null) {
             Icon(palette.icon, contentDescription = null, tint = palette.highlight, modifier = Modifier.fillMaxSize())
             if (palette.accentIcon != null) {
@@ -258,7 +257,9 @@ fun ThemeGlyph(palette: ThemePalette, size: Dp, modifier: Modifier = Modifier) {
                 color = Color.White,
                 fontFamily = Fredoka,
                 fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
-                fontSize = (size.value * 0.86f).sp,
+                // The badge is a fixed size, so the letter must not grow with the system font scale.
+                fontSize = with(LocalDensity.current) { (size * 0.86f).toSp() },
+                lineHeight = with(LocalDensity.current) { size.toSp() },
             )
         }
     }

@@ -13,8 +13,9 @@ you have to set up.
   - *Knowledge:* American History, World History, Geography, Science & Nature, Arts & Literature,
     Sports & Leisure, Artificial Intelligence, International Cuisines
   - *Business & money:* Financial Services, Corporate America
-- **Easy to find**: themes are grouped into categories such as Animation, TV shows and Knowledge. Tap a
-  category or search by name; themes you made are listed first.
+- **Easy to find**: themes are a compact list, grouped into categories such as Animation, TV shows and
+  Knowledge that fold away with a tap. Jump to one category or search by name; themes you made are
+  listed first.
 - **Your game, your rules**: 5–30 questions, easy to expert, one theme or several, multiple choice,
   typed answers, or a mix.
 - **Play with friends**: live rooms, a timer, a speed bonus, a scoreboard after every question, a
@@ -31,7 +32,7 @@ by the owners of any franchise its questions are about, and it contains no franc
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="24%" alt="Home screen with Play solo, Host a game and Join a game">
-  <img src="docs/screenshots/themes.png" width="24%" alt="Theme list with a search box and category chips">
+  <img src="docs/screenshots/themes.png" width="24%" alt="Compact theme list grouped by category, with a search box and category chips">
   <img src="docs/screenshots/setup.png" width="24%" alt="Game setup: themes, number of questions, difficulty and answer style">
   <img src="docs/screenshots/question.png" width="24%" alt="A multiple-choice question with the timer running">
 </p>

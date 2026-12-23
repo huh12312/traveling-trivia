@@ -115,16 +115,20 @@ Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns
 up before; hidden until then. Hosted games keep their own settings and never change it. Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
 Settings. Tablet: actions left, nearby games right so joining is one tap.
 
-**Theme picker** — `GridCells.Adaptive(160.dp)` cards (two columns on phones, 360dp ones included unless the
-font is large; four or five on tablets), as pulsing outlines while themes load. Multi-select with check badges; sticky
-"3 themes · Next" bar; "Create theme" as the last card of the full list and of "My themes", and as a + in the top bar. A search field and one row of chips stay put above the grid
-(side by side on tablets and in landscape):
+**Theme picker** — One theme per row, 60dp or taller: a 40dp badge, the name (up to two lines) and a quiet line with the
+question count and where an own, saved or extended theme came from. One column on phones, two on their side or on an upright
+tablet, three on a wide one (`GridCells.Adaptive(320.dp)`, 440dp when the font is large); pulsing outlines while themes load.
+When choosing, the whole row is a checkbox: a tick and a tinted row show it is on, and the overflow button or a long-press
+opens the theme's details. From Home a tap opens them. TalkBack stops once per row, with the details as an action. Sticky
+"3 themes · Next" bar; "Create theme" as the last row of the full list and of "My themes", and as a + in the top bar. A search
+field and one row of chips stay put above the list (side by side on tablets and in landscape):
 
 - **Chips:** All, "Selected (3)" once anything is, then the categories that have themes: My themes, Animation, Movies & pop culture,
   TV shows, Video games, Knowledge, Business & money. One at a time; the row scrolls sideways. A theme made or saved here is always
   under My themes. TalkBack reads "Animation, 8 themes".
-- **All, no search:** the same categories as headings, each list by name, ignoring a leading "The". When choosing, a heading has
-  "Select all" / "Clear".
+- **All, no search:** the same categories as headings, each list by name, ignoring a leading "The". A heading shows
+  how many themes it has ("2 of 8" once some are selected), stays at the top while they scroll, and folds them away when
+  tapped. All start unfolded; a chip or a search shows its themes either way. When choosing, a heading has "Select all" / "Clear".
 - **Searching:** one list by name, with the number found. Each word typed has to start a word of the theme's name or category, or be
   the name's initials ("ai"); case and accents do not matter. It searches within the chip that is on. Nothing found offers "Clear
   search", and "Search all themes" if a chip is what hides the matches.

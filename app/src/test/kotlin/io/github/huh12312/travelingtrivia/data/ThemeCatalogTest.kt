@@ -64,6 +64,19 @@ class ThemeCatalogTest {
     }
 
     @Test
+    fun `a heading comes after the headings and unfolded themes before it`() {
+        val sections = ThemeCatalog.sections(installed)
+        fun index(group: ThemeGroup, vararg collapsed: ThemeGroup) = ThemeCatalog.headerIndex(sections, collapsed.toSet(), group)
+        assertEquals(0, index(ThemeGroup.MINE))
+        assertEquals(3, index(ThemeGroup.ANIMATION))
+        assertEquals(5, index(ThemeGroup.MOVIES))
+        assertEquals(3, index(ThemeGroup.MOVIES, ThemeGroup.MINE))
+        // Its own state and that of later sections make no difference.
+        assertEquals(5, index(ThemeGroup.MOVIES, ThemeGroup.MOVIES, ThemeGroup.GAMES))
+        assertEquals(sections.size - 1, index(ThemeGroup.BUSINESS, *ThemeGroup.entries.toTypedArray()))
+    }
+
+    @Test
     fun `search ignores case and accents and finds any word`() {
         assertEquals(listOf("Pokémon"), search("POKEMON"))
         assertEquals(listOf("Pokémon"), search("poké"))

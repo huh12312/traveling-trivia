@@ -39,6 +39,10 @@ object ThemeCatalog {
     fun sections(packs: List<LoadedPack>): List<ThemeSection> =
         packs.groupBy(::groupOf).toSortedMap().map { (group, themes) -> ThemeSection(group, themes.sortedWith(byName)) }
 
+    /** Where [group]'s heading is in a list of every section's heading and themes, when [collapsed] ones show no themes. */
+    fun headerIndex(sections: List<ThemeSection>, collapsed: Set<ThemeGroup>, group: ThemeGroup): Int =
+        sections.takeWhile { it.group != group }.sumOf { 1 + if (it.group in collapsed) 0 else it.packs.size }
+
     /** False for a query with nothing to look for in it, such as spaces. */
     fun isSearch(query: String): Boolean = words(query).isNotEmpty()
 
