@@ -18,6 +18,8 @@ import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue
+import kotlin.time.Duration.Companion.milliseconds
+import kotlin.time.measureTimedValue
 
 class SupportTest {
     private val settings = LlmSettings(LlmProvider.OPENROUTER, TEST_KEY)
@@ -175,5 +177,36 @@ class SupportTest {
         listOf("theme", "player_notes", "fact_sheet").forEach {
             assertEquals(1, Regex("</$it>").findAll(user).count(), it)
         }
+    }
+
+    @Test
+    fun `an endless prompt does not hold up the check`() {
+        assertFalse(PackAssembly.isStale("What was the latest one called when the very first film of them all was released?"))
+        // Quadratic: 10,000 characters used to take a second, 80,000 half a minute.
+        val endless = "Who is the latest " + "when ".repeat(16_000) + "?"
+        PackAssembly.isStale(endless.take(1_000)) // Loads the classes.
+        val (stale, looked) = measureTimedValue { PackAssembly.isStale(endless) }
+        assertTrue(stale)
+        assertTrue(looked < 100.milliseconds, "$looked")
+
+        val shell = Pack("p", "P", questions = emptyList())
+        val (kept, screened) = measureTimedValue { PackAssembly.screen(shell, List(50) { question("$it", prompt = endless) } + question("fine"), null) }
+        assertEquals(1, kept.size)
+        assertTrue(screened < 100.milliseconds, "$screened")
+    }
+
+    @Test
+    fun `nothing over-long gets out of a reply`() {
+        fun item(prompt: String = "Who is the owl?", answer: String = "Hedwig", alias: String = "The owl", distractor: String = "A") =
+            """{"prompt": "$prompt", "answer": "$answer", "aliases": ["$alias", "Snowy"], "distractors": ["$distractor", "B", "C"], "tags": ["$alias", "birds"]}"""
+        val long = "x".repeat(2_000_000)
+        val many = List(5_000) { "\"alias $it\"" }.joinToString()
+        val reply = "[${item(prompt = long)}, ${item(answer = long)}, ${item(distractor = long)}, ${item(alias = long)}, ${item().replace("\"Snowy\"", many)}]"
+        val batch = PackAssembly.parseBatch(reply, Difficulty.EASY, context)
+        assertEquals(3, batch.malformed)
+        val (longAlias, manyAliases) = batch.questions
+        assertEquals(listOf("Snowy"), longAlias.aliases)
+        assertEquals(listOf("birds"), longAlias.tags)
+        assertEquals(PackValidator.MAX_ALIASES, manyAliases.aliases.size)
     }
 }

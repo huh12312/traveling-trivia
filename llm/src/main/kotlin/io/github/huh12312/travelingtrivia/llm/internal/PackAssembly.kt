@@ -67,12 +67,16 @@ internal object PackAssembly {
         val prompt = o.string("prompt") ?: return null
         val answer = o.string("answer") ?: return null
         val distractors = o.strings("distractors") ?: return null
+        // Too long to be kept, so nothing further needs to look at them, or the next request to repeat them.
+        if (prompt.length > PackValidator.MAX_PROMPT || (distractors + answer).any { it.length > PackValidator.MAX_ANSWER }) return null
         val answerKey = PackValidator.normalize(answer)
         if (givesAwayAnswer(prompt, answerKey)) return null
         val aliases = o.strings("aliases").orEmpty()
-            .filter { it.isNotBlank() && PackValidator.normalize(it) != answerKey }
+            .filter { it.isNotBlank() && it.length <= PackValidator.MAX_ENTRY && PackValidator.normalize(it) != answerKey }
             .distinctBy(PackValidator::normalize)
-        val tags = o.strings("tags").orEmpty().map { it.lowercase() }.filter { it.isNotBlank() }.distinct().take(2)
+            .take(PackValidator.MAX_ALIASES)
+        val tags = o.strings("tags").orEmpty().filter { it.isNotBlank() && it.length <= PackValidator.MAX_ENTRY }
+            .map { it.lowercase() }.distinct().take(2)
         val fillIn = (o["fillIn"] as? JsonPrimitive)?.booleanOrNull ?: true
         return Question(
             id = "",
@@ -143,26 +147,34 @@ internal object PackAssembly {
 
     private const val UNIT = "(season|series|book|film|movie|game|episode|chapter|volume|part|generation|arc)"
 
-    /** Wording that fixes a question to one moment: a year, "as of X", or a numbered instalment. */
+    /**
+     * Wording that fixes a question to one moment: a year, "as of X", or a numbered instalment. The gap after "when" has a
+     * limit, or a text with many of them would take time in the square of its length.
+     */
     private val pin = Regex(
         """\b(19|20)\d{2}\b|\bas of\b|\bat the (time|end|start|beginning|close) of\b|""" +
-            """\bwhen\b.*\b(released|launched|published|premiered|aired)\b|""" +
+            """\bwhen\b.{0,${PackValidator.MAX_PROMPT}}\b(released|launched|published|premiered|aired)\b|""" +
             """\b$UNIT (\d+|[ivx]+|one|two|three|four|five|six|seven|eight|nine|ten)\b|""" +
             """\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|final|original|\d+(st|nd|rd|th)) $UNIT\b""",
         RegexOption.IGNORE_CASE,
     )
 
-    /** True when the answer to [prompt] may change over time and nothing in it says as of when. */
-    fun isStale(prompt: String): Boolean =
-        asOfToday.containsMatchIn(prompt) || (stalePhrase.containsMatchIn(prompt) && !pin.containsMatchIn(prompt))
+    /**
+     * True when the answer to [prompt] may change over time and nothing in it says as of when. Looks no further than a
+     * prompt may go: it can be anything that a model came up with.
+     */
+    fun isStale(prompt: String): Boolean {
+        val text = prompt.take(PackValidator.MAX_PROMPT)
+        return asOfToday.containsMatchIn(text) || (stalePhrase.containsMatchIn(text) && !pin.containsMatchIn(text))
+    }
 
     /**
-     * The structural check: drops stale prompts, questions that fail [PackValidator] and repeats of
+     * The structural check: drops over-long and stale prompts, questions that fail [PackValidator] and repeats of
      * each other or of [existing]. The survivors carry placeholder ids.
      */
     fun screen(shell: Pack, drafts: List<Question>, existing: Pack?): List<Question> {
         // Placeholder ids only need to be unique.
-        val placeholders = drafts.filterNot { isStale(it.prompt) }.mapIndexed { i, q -> q.copy(id = "~draft-$i") }
+        val placeholders = drafts.filterNot { it.prompt.length > PackValidator.MAX_PROMPT || isStale(it.prompt) }.mapIndexed { i, q -> q.copy(id = "~draft-$i") }
         return PackValidator.sanitize(shell.copy(questions = placeholders), existing).first.questions
     }
 
