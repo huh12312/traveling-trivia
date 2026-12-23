@@ -277,6 +277,8 @@ class RemoteGameSession private constructor(
     private fun RoundState.isSameQuestion(other: RoundState): Boolean =
         index == other.index && packId == other.packId && questionId == other.questionId && prompt == other.prompt
 
+    override fun setLeadIn(questionIndex: Int, ms: Long) = send(ClientMessage.SetLeadIn(questionIndex, ms))
+
     override fun next() = send(ClientMessage.Next)
 
     override fun backToLobby() = send(ClientMessage.BackToLobby)

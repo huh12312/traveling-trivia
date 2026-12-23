@@ -59,6 +59,7 @@ import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostSharingCard
+import io.github.huh12312.travelingtrivia.ui.multiplayer.HostVoiceCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
 import io.github.huh12312.travelingtrivia.ui.multiplayer.ThemeOffersCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.sharingNote
@@ -91,6 +92,9 @@ fun GameRoute(
     val notice by holder.notice.collectAsStateWithLifecycle()
     // Silent until the stored choice is known, so a muted device never beeps at launch.
     val feedback = rememberFeedback(container.sounds, haptics = settings?.haptics ?: false, sound = settings?.sound ?: false)
+
+    val readAloud = settings?.readAloud ?: false
+    val setReadAloud: (Boolean) -> Unit = { on -> container.scope.launch { container.settings.setReadAloud(on) } }
 
     var confirmLeave by rememberSaveable { mutableStateOf(false) }
 
@@ -148,6 +152,12 @@ fun GameRoute(
                             onRemovePlayer = { removing = it },
                             onClose = { confirmLeave = true },
                             bluetooth = container.bluetooth,
+                            voice = {
+                                if (room.isHost) {
+                                    val problem by container.voice.problem.collectAsStateWithLifecycle()
+                                    HostVoiceCard(readAloud, problem, setReadAloud)
+                                }
+                            },
                             sharing = {
                                 val own = chosen.count(ThemeExchange::isShareable)
                                 if (!room.isHost) {
@@ -183,6 +193,8 @@ fun GameRoute(
                                     if (on) container.sounds.play(Sfx.TAP)
                                 }
                             },
+                            readAloud = readAloud.takeIf { room.isHost && !room.solo },
+                            onToggleReadAloud = { setReadAloud(!readAloud) },
                             feedback = feedback,
                             onAnswer = holder::submitAnswer,
                             onNext = holder::next,

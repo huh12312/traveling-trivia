@@ -38,6 +38,7 @@ import androidx.compose.material.icons.rounded.Casino
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material.icons.rounded.Visibility
@@ -102,6 +103,7 @@ import kotlin.random.Random
 enum class SettingsSection(val title: Int, val icon: ImageVector) {
     PLAYER(R.string.settings_player, Icons.Rounded.Person),
     PLAY(R.string.settings_play, Icons.Rounded.SportsEsports),
+    VOICE(R.string.settings_voice, Icons.Rounded.RecordVoiceOver),
     AI(R.string.settings_ai, Icons.Rounded.AutoAwesome),
     HELP(R.string.settings_help, Icons.AutoMirrored.Rounded.HelpOutline),
     UPDATES(R.string.settings_updates, Icons.Rounded.SystemUpdate),
@@ -137,6 +139,7 @@ fun SettingsScreen(
             when (which) {
                 SettingsSection.PLAYER -> PlayerSection(container, current)
                 SettingsSection.PLAY -> PlaySection(container, current)
+                SettingsSection.VOICE -> VoiceSection(container, current)
                 SettingsSection.AI -> AiSection(ai, current)
                 SettingsSection.HELP -> HelpSection(progress.flagged.size, onHowToPlay, onFlagged)
                 SettingsSection.UPDATES -> UpdatesSection(container, current.automaticUpdateCheck)

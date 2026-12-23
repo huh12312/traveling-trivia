@@ -42,6 +42,10 @@ class SoundEffects(context: Context) {
     var inFront = false
         private set
 
+    /** Someone is speaking: play more softly, under the voice. */
+    @Volatile
+    var underVoice = false
+
     fun resume() {
         inFront = true
     }
@@ -80,7 +84,8 @@ class SoundEffects(context: Context) {
         // Checked here, last thing, so a sound asked for just before the app was left stays silent too.
         if (!inFront) return@onWorker
         val id = ids[sfx] ?: return@onWorker
-        val stream = pool?.play(id, sfx.volume, sfx.volume, 1, 0, 1f) ?: return@onWorker
+        val volume = if (underVoice) sfx.volume * UNDER_VOICE else sfx.volume
+        val stream = pool?.play(id, volume, volume, 1, 0, 1f) ?: return@onWorker
         if (streams.size == MAX_STREAMS) streams.removeFirst()
         streams.addLast(stream)
     }
@@ -99,5 +104,6 @@ class SoundEffects(context: Context) {
     private companion object {
         const val TAG = "SoundEffects"
         const val MAX_STREAMS = 4
+        const val UNDER_VOICE = 0.35f
     }
 }

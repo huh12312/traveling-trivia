@@ -6,6 +6,7 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
+import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
@@ -59,6 +60,15 @@ data class AppSettings(
     val lastUpdateCheck: Long = 0,
     /** The newer version found by the last check, if there was one. */
     val knownUpdate: Release? = null,
+    /** Hosting: read the questions aloud on this device. */
+    val readAloud: Boolean = false,
+    /** The chosen voice, as `VoiceRef` writes it; empty for the best there is. */
+    val voice: String = "",
+    val voiceSpeed: Float = 1f,
+    /** Also read the explanation after the answer. */
+    val readExplanations: Boolean = false,
+    /** Start the clock of a question only once it has been read. */
+    val clockWaitsForVoice: Boolean = true,
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
 }
@@ -87,6 +97,11 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val updateAuto = booleanPreferencesKey("update_auto_check")
         val updateLastCheck = longPreferencesKey("update_last_check")
         val updateKnown = stringPreferencesKey("update_known")
+        val readAloud = booleanPreferencesKey("voice_on")
+        val voice = stringPreferencesKey("voice")
+        val voiceSpeed = floatPreferencesKey("voice_speed")
+        val readExplanations = booleanPreferencesKey("voice_explanations")
+        val clockWaits = booleanPreferencesKey("voice_clock_waits")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
@@ -127,6 +142,11 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         automaticUpdateCheck = p[Keys.updateAuto] ?: true,
         lastUpdateCheck = p[Keys.updateLastCheck] ?: 0,
         knownUpdate = p[Keys.updateKnown]?.let { runCatching { json.decodeFromString(Release.serializer(), it) }.getOrNull() },
+        readAloud = p[Keys.readAloud] ?: false,
+        voice = p[Keys.voice].orEmpty(),
+        voiceSpeed = p[Keys.voiceSpeed] ?: 1f,
+        readExplanations = p[Keys.readExplanations] ?: false,
+        clockWaitsForVoice = p[Keys.clockWaits] ?: true,
     )
 
     suspend fun setPlayerName(name: String) {
@@ -157,6 +177,12 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
     suspend fun setBluetoothHosting(on: Boolean) = store.edit { it[Keys.bluetoothHosting] = on }.let { }
     suspend fun setShareThemes(on: Boolean) = store.edit { it[Keys.shareThemes] = on }.let { }
     suspend fun setAutomaticUpdateCheck(on: Boolean) = store.edit { it[Keys.updateAuto] = on }.let { }
+
+    suspend fun setReadAloud(on: Boolean) = store.edit { it[Keys.readAloud] = on }.let { }
+    suspend fun setVoice(voice: String) = store.edit { it[Keys.voice] = voice }.let { }
+    suspend fun setVoiceSpeed(speed: Float) = store.edit { it[Keys.voiceSpeed] = speed }.let { }
+    suspend fun setReadExplanations(on: Boolean) = store.edit { it[Keys.readExplanations] = on }.let { }
+    suspend fun setClockWaitsForVoice(on: Boolean) = store.edit { it[Keys.clockWaits] = on }.let { }
 
     override suspend fun load(): UpdateMemory.Saved =
         settings.filterNotNull().first().let { UpdateMemory.Saved(it.automaticUpdateCheck, it.lastUpdateCheck, it.knownUpdate) }

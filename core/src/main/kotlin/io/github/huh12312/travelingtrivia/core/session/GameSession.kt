@@ -47,6 +47,18 @@ interface GameSession {
      */
     fun submitAnswer(answer: String)
 
+    /**
+     * Host only: makes the clock of a timed question wait [ms] instead of its usual lead-in, because the host's device
+     * is reading the question aloud. For a question still to come (also in the LOBBY, for the next game) [ms] is the
+     * whole lead-in, and 0 takes a request back. For one in its lead-in it is the time left as of now, so it can be
+     * made longer or shorter, and 0 ends it. Ignored once the clock runs.
+     *
+     * The lead-in is never shorter than the usual one, nor longer than `Pacing.MAX_SPOKEN_LEAD_IN_MS` in all. Everyone
+     * sees it as [RoundState.leadInMs]. Servers from before this existed ignore it and keep to the usual lead-in.
+     * @param questionIndex as in [RoundState.index]; tie-break questions follow the last regular one
+     */
+    fun setLeadIn(questionIndex: Int, ms: Long) {}
+
     /** Host only, during REVEAL: move to the next question (or tie-break), or to FINISHED after the last one. */
     fun next()
 

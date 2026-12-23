@@ -27,6 +27,7 @@ import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.HostRoom
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyAdvert
+import io.github.huh12312.travelingtrivia.voice.Narrator
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -109,6 +110,7 @@ class GameHolder(
     private val clock: () -> Long,
     private val bluetooth: BluetoothPlay,
     private val themes: ThemeExchange,
+    private val narrator: Narrator,
 ) {
     private val _ui = MutableStateFlow<GameUi>(GameUi.Idle)
     val ui: StateFlow<GameUi> = _ui.asStateFlow()
@@ -283,6 +285,7 @@ class GameHolder(
         }
         if (session !== s) return
         settings.rememberSetup(config, solo = mode == PlayMode.SOLO)
+        if (mode == PlayMode.HOST) narrator.gameStarting(s, picked)
         s.startGame(config, picked)
     }
 
@@ -362,6 +365,7 @@ class GameHolder(
         discovery.stopAdvertising()
         bluetooth.roomClosed()
         themes.closed()
+        narrator.closed()
     }
 
     // ---- observing ----
@@ -378,11 +382,13 @@ class GameHolder(
                 advertise()
                 publishPlan()
                 themes.onRoom(s, room, _config.value?.packIds.orEmpty())
+                narrator.onRoom(s, room)
             }
             is SessionState.Closed -> {
                 discovery.stopAdvertising()
                 bluetooth.roomClosed()
                 themes.closed()
+                narrator.closed()
                 _hostInfo.value = null
                 _ui.value = GameUi.Closed(state.message, mode, wasConnected)
             }

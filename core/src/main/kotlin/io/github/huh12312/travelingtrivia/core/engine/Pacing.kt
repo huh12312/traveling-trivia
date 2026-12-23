@@ -10,11 +10,16 @@ import io.github.huh12312.travelingtrivia.core.model.QuestionKind
  * [SHORT_PROMPT] characters or fewer to [MAX_LEAD_IN_MS] at [LONG_PROMPT] (the longest a pack may hold).
  * Then the clock runs for the configured time, or 1.5 times that when the answer has to be typed.
  *
+ * A host whose device reads questions aloud can ask for more, up to [MAX_SPOKEN_LEAD_IN_MS] in all, so that the clock
+ * waits for the voice: see `GameSession.setLeadIn`.
+ *
  * Untimed games have neither a lead-in nor a clock.
  */
 object Pacing {
     const val MIN_LEAD_IN_MS = 1_200L
     const val MAX_LEAD_IN_MS = 3_500L
+    /** The longest prompt, read slowly, and no more: whatever a host asks for, the game goes on after this. */
+    const val MAX_SPOKEN_LEAD_IN_MS = 20_000L
     const val SHORT_PROMPT = 30
     const val LONG_PROMPT = 160
     const val FILL_IN_TIME_PERCENT = 150

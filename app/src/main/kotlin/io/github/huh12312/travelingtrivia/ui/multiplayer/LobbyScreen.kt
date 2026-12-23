@@ -99,6 +99,8 @@ fun LobbyScreen(
     bluetooth: BluetoothPlay? = null,
     /** The host's switch for sharing themes, or a guest's chance to keep them. */
     sharing: @Composable () -> Unit = {},
+    /** The host's switch for reading the questions aloud. */
+    voice: @Composable () -> Unit = {},
 ) {
     val layout = Trivia.layout
     val hostName = room.players.firstOrNull { it.id == room.hostId }?.name.orEmpty()
@@ -197,6 +199,7 @@ fun LobbyScreen(
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
                     codeCard()
+                    voice()
                     sharing()
                     settings()
                 }
@@ -212,6 +215,7 @@ fun LobbyScreen(
                 ) {
                     codeCard()
                     players(false)
+                    voice()
                     sharing()
                     settings()
                 }

@@ -410,6 +410,7 @@ class RoomServer(
             is ClientMessage.KeepShared -> room.keepShared(playerId, message.ids)
             is ClientMessage.RequestTheme -> room.requestTheme(playerId, message.id)
             is ClientMessage.SetTvView -> room.setTvView(playerId, message.on)
+            is ClientMessage.SetLeadIn -> room.setLeadIn(playerId, message.questionIndex, message.ms)
             ClientMessage.Leave -> room.leave(playerId)
             is ClientMessage.CreateRoom, is ClientMessage.JoinRoom, null -> Unit
         }

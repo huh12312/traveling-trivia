@@ -123,6 +123,12 @@ class RoomEngine(
     private var durationMs = 0L
     private var advanceAt = 0L
 
+    /** Lead-ins the host asked for, by question index; see [setLeadIn]. Of the next or current game only. */
+    private val requestedLeadIns = HashMap<Int, Long>()
+
+    /** When the current question appeared. */
+    private var openedAt = 0L
+
     /** Ids of the players still in the running for first place. Only meaningful once a tie-break has begun. */
     private var contenders: Set<String> = emptySet()
 
@@ -366,6 +372,28 @@ class RoomEngine(
         if (everyoneConnectedAnswered()) endRound() else broadcast()
     }
 
+    /** Host only: how long the clock of a timed question should wait. See `GameSession.setLeadIn`. */
+    fun setLeadIn(playerId: String, questionIndex: Int, ms: Long): Unit = synchronized(lock) {
+        if (closed || solo || playerId != hostId) return
+        val inGame = phase == RoomPhase.QUESTION || phase == RoomPhase.REVEAL
+        if (phase == RoomPhase.QUESTION && questionIndex == index) {
+            if (accepting) return
+            val now = clock()
+            val usual = leadIn(questions[index].question.prompt)
+            val due = (now + ms.coerceIn(0, Pacing.MAX_SPOKEN_LEAD_IN_MS))
+                .coerceIn(openedAt + usual, openedAt + maxOf(usual, Pacing.MAX_SPOKEN_LEAD_IN_MS))
+            if (due <= now) {
+                startClock()
+            } else if (due != startedAt) {
+                startedAt = due
+                schedule(due - now) { startClock() }
+                broadcast()
+            }
+        } else if (questionIndex in (if (inGame) index + 1 else 0) until GameConfig.MAX_QUESTIONS + GameConfig.MAX_TIE_BREAKS) {
+            if (ms > 0) requestedLeadIns[questionIndex] = ms else requestedLeadIns -= questionIndex
+        }
+    }
+
     /** Host only, during REVEAL: the next question (or tie-break), or FINISHED after the last. */
     fun next(playerId: String): Unit = synchronized(lock) {
         if (closed || playerId != hostId || phase != RoomPhase.REVEAL) return
@@ -380,6 +408,7 @@ class RoomEngine(
         cancelTimer()
         phase = RoomPhase.LOBBY
         questions = emptyList()
+        requestedLeadIns.clear()
         players.values.removeAll { !it.connected && it.id != hostId }
         for (p in players.values) {
             p.answer = null
@@ -457,7 +486,10 @@ class RoomEngine(
         eligible = if (inTieBreak) contenders else emptySet()
         durationMs = Pacing.durationMs(config?.secondsPerQuestion ?: 0, questions[i].kind)
         advanceAt = 0
-        val readingMs = if (durationMs > 0) leadIn(questions[i].question.prompt) else 0
+        openedAt = clock()
+        val usual = leadIn(questions[i].question.prompt)
+        val requested = requestedLeadIns.remove(i)?.coerceAtMost(Pacing.MAX_SPOKEN_LEAD_IN_MS) ?: 0
+        val readingMs = if (durationMs > 0) maxOf(usual, requested) else 0
         if (readingMs > 0) {
             accepting = false
             startedAt = clock() + readingMs

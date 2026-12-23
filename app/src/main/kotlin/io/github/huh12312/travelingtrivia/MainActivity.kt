@@ -69,10 +69,12 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         appContainer.sounds.resume()
+        appContainer.voice.phone.setInFront(true)
     }
 
     override fun onPause() {
         appContainer.sounds.pause(cutOff = !isChangingConfigurations)
+        if (!isChangingConfigurations) appContainer.voice.phone.setInFront(false)
         super.onPause()
     }
 }

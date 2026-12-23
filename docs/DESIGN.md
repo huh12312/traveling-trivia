@@ -211,9 +211,14 @@ answer type and timer, updating as the host changes them, with a friendly placeh
 live status; cancellable. "Double-check questions" (on by default) has a second pass re-answer every question;
 the cost confirmation includes it; survives leaving the screen. Then a review list before saving.
 
-**Settings** — List on phones; list-detail on expanded. Groups: Player; Play (timer, sound, haptics);
+**Settings** — List on phones; list-detail on expanded. Groups: Player; Play (timer, sound, haptics); Voice;
 AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model); Help and feedback (How to play,
 Flagged questions); App updates; About. Removing a key asks first.
+
+**Voice** — In Settings: "Read questions aloud" (off until first turned on, then remembered), "Wait for the voice before
+starting the clock" (on), "Read explanations too" (off), the voice with "Test voice", and three speeds. Picking a voice plays it. The host's lobby has the
+same switch, with what is in the way under it; during a game it is a button beside the sound toggle, for the host only.
+What is said and when is in [VOICE.md](VOICE.md).
 
 **App updates** — Installed version, "Check for updates", and one outcome in the same card: up to date, a newer
 version (size, plain-text notes, "Download and install"), or what went wrong and a way on. A download shows a bar

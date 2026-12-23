@@ -56,6 +56,8 @@ import androidx.compose.material.icons.rounded.Cancel
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.rounded.RecordVoiceOver
+import androidx.compose.material.icons.rounded.VoiceOverOff
 import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
@@ -141,6 +143,9 @@ fun PlayScreen(
     onHintSeen: (Hint) -> Unit,
     soundOn: Boolean,
     onToggleSound: () -> Unit,
+    /** Host: whether this device reads the questions aloud. Null for everyone else. */
+    readAloud: Boolean?,
+    onToggleReadAloud: () -> Unit,
     feedback: Feedback,
     onAnswer: (String) -> Unit,
     onNext: () -> Unit,
@@ -286,7 +291,7 @@ fun PlayScreen(
         val progress: @Composable (Modifier) -> Unit = { modifier -> QuestionProgressBar(round, room.game, outcomes, modifier) }
         // A phone held upright is too narrow for thirty segments beside the score, so they get their own row there.
         val inline = layout.wide || layout.short
-        GameTopBar(room, scoreSettled = reveal == null || shown != null, soundOn, onToggleSound, onClose, progress = if (inline) progress else null)
+        GameTopBar(room, scoreSettled = reveal == null || shown != null, soundOn, onToggleSound, readAloud, onToggleReadAloud, onClose, progress = if (inline) progress else null)
         if (!inline) progress(Modifier.padding(horizontal = 20.dp))
         Box(Modifier.padding(horizontal = 20.dp).heightIn(min = 28.dp), contentAlignment = Alignment.Center) {
             if (timed && reveal == null) TimerBar(remaining, round.durationMs, urgent = undecided && remaining <= Urgency.SECONDS * 1000L)
@@ -512,6 +517,8 @@ private fun GameTopBar(
     scoreSettled: Boolean,
     soundOn: Boolean,
     onToggleSound: () -> Unit,
+    readAloud: Boolean?,
+    onToggleReadAloud: () -> Unit,
     onClose: () -> Unit,
     /** The progress bar, when it fits between the buttons. */
     progress: (@Composable (Modifier) -> Unit)?,
@@ -540,6 +547,16 @@ private fun GameTopBar(
                     Icon(Icons.Rounded.Whatshot, contentDescription = null, modifier = Modifier.size(18.dp))
                     Text(streak.toString(), style = TriviaType.scoreNumber)
                 }
+            }
+        }
+        if (readAloud != null) {
+            val state = stringResource(if (readAloud) R.string.setting_on else R.string.setting_off)
+            IconToggleButton(checked = readAloud, onCheckedChange = { onToggleReadAloud() }, modifier = Modifier.semantics { stateDescription = state }) {
+                Icon(
+                    if (readAloud) Icons.Rounded.RecordVoiceOver else Icons.Rounded.VoiceOverOff,
+                    contentDescription = stringResource(R.string.read_aloud_title),
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
         }
         val soundLabel = stringResource(R.string.sound_toggle)

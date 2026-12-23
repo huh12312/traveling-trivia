@@ -27,6 +27,7 @@ import io.github.huh12312.travelingtrivia.update.GitHubClient
 import io.github.huh12312.travelingtrivia.update.PackageReader
 import io.github.huh12312.travelingtrivia.update.SessionInstaller
 import io.github.huh12312.travelingtrivia.update.UpdateFiles
+import io.github.huh12312.travelingtrivia.voice.HostVoice
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -81,7 +82,9 @@ class AppContainer(private val app: Application) {
         scope = scope,
     )
     val themeExchange = ThemeExchange(scope, packs, sharing = settings.settings.mapNotNull { it?.shareThemes })
-    val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth, themeExchange)
+    /** Reading hosted games aloud. */
+    val voice = HostVoice(app, scope, settings)
+    val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth, themeExchange, voice.narrator)
 
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }
@@ -107,12 +110,14 @@ class AppContainer(private val app: Application) {
 
     init {
         scope.launch { packs.reload() }
+        scope.launch { voice.narrator.speaking.collect { sounds.underVoice = it } }
         scope.launch {
             // collectLatest: starting another game right away cancels the release instead of racing it.
             game.ui.map { it is GameUi.Idle }.distinctUntilChanged().collectLatest { idle ->
                 if (idle) {
                     delay(SOUND_TAIL_MS)
                     sounds.release()
+                    voice.rest()
                 } else {
                     sounds.load()
                 }

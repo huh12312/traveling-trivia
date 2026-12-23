@@ -168,6 +168,20 @@ type the same address and the room code.
 The server has no accounts and no rate limiting. A room code is all it takes to join a game, so share
 the address only with people you want to play with.
 
+## Reading questions aloud
+
+When you host, your phone can be the quizmaster. Turn on **Read questions aloud** in the lobby, or with the speaking-head button
+at the top during a game. It reads each question and its options, then the answer, and names the winner at the end.
+
+- The clock starts once the question has been read, at the same moment for everyone, so nobody loses speed bonus by listening. You can
+  turn that off in **Settings → Voice**.
+- It uses the voice already on your phone: free, offline, and nothing is sent anywhere by this app. Pick another voice, try it out,
+  change its speed or have the explanations read too in the same place.
+- Only the host's phone speaks, at its media volume. Music from other apps is turned down meanwhile. Connect a Bluetooth speaker
+  to fill a room.
+- It goes quiet while you are on a call or in another app, and the game carries on.
+- Friends on older versions of the app can join as usual. On a room server that has not been updated, the clock does not wait.
+
 ## Keeping a friend's themes
 
 If the host plays with themes they made, or questions they added to a bundled one, friends in the room can
@@ -218,6 +232,7 @@ repository secrets; without them CI still builds an unsigned APK.
 | `server/` | A small launcher and Dockerfile that run the room server on its own. |
 | `content/packs/` | The bundled question packs. Format: [`content/SCHEMA.md`](content/SCHEMA.md). |
 | `docs/DESIGN.md` | The visual and interaction design reference. |
+| `docs/VOICE.md` | How questions are read aloud, and how to add another voice. |
 | `tools/validate_packs.py` | Structural checks for question packs. |
 | `tools/make_sounds.py` | Synthesises the app's sound effects from scratch. |
 

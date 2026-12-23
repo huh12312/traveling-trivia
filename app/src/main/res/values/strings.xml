@@ -727,4 +727,35 @@
         <item quantity="one">Includes %1$d added question, %2$d of them from friends.</item>
         <item quantity="other">Includes %1$d added questions, %2$d of them from friends.</item>
     </plurals>
+
+    <!-- Reading questions aloud -->
+    <string name="settings_voice">Voice</string>
+    <string name="read_aloud_title">Read questions aloud</string>
+    <string name="read_aloud_hint">In games you host, this device speaks each question, then the answer.</string>
+    <string name="voice_title">Voice</string>
+    <string name="voice_automatic">Automatic</string>
+    <string name="voice_automatic_hint">The best English voice on this device</string>
+    <string name="voice_choose">Choose a voice</string>
+    <string name="voice_only_one">This device has one voice.</string>
+    <string name="voice_test">Test voice</string>
+    <string name="voice_test_stop">Stop</string>
+    <string name="voice_test_failed">The voice couldn\'t be played. Try again, or choose another one.</string>
+    <string name="voice_sample">Which planet is known as the red planet? A: Venus. B: Mars.</string>
+    <string name="voice_speed">Speed</string>
+    <string name="voice_speed_slow">Slow</string>
+    <string name="voice_speed_normal">Normal</string>
+    <string name="voice_speed_fast">Fast</string>
+    <string name="voice_clock_title">Wait for the voice before starting the clock</string>
+    <string name="voice_clock_hint">Answers open once the question has been read, for everyone at the same time.</string>
+    <string name="voice_explanation_title">Read explanations too</string>
+    <string name="voice_explanation_hint">After the answer, also read why. Stops when the game moves on.</string>
+    <string name="voice_problem_engine">Nothing on this device can speak yet. Install or turn on a text-to-speech app.</string>
+    <string name="voice_problem_voice">There is no English voice on this device yet.</string>
+    <string name="voice_problem_failed">The voice didn\'t work just now. The game goes on without it.</string>
+    <string name="voice_install">Get voices</string>
+    <string name="voice_system_settings">Voice settings</string>
+    <!-- Spoken, not shown -->
+    <string name="voice_says_option">%1$s: %2$s.</string>
+    <string name="voice_says_answer">The answer is %1$s.</string>
+    <string name="voice_says_nameless_winner">We have a winner!</string>
 </resources>

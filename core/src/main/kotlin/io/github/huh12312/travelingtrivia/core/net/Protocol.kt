@@ -110,6 +110,11 @@ sealed interface ClientMessage {
     @SerialName("tvView")
     data class SetTvView(val on: Boolean) : ClientMessage
 
+    /** Host only: how long a question's clock should wait. See `GameSession.setLeadIn`. Older servers ignore it. */
+    @Serializable
+    @SerialName("leadIn")
+    data class SetLeadIn(val questionIndex: Int, val ms: Long) : ClientMessage
+
     @Serializable
     @SerialName("leave")
     data object Leave : ClientMessage
