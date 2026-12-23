@@ -354,7 +354,13 @@ private fun RoomServerCard(draft: HostServerDraft, valid: Boolean, onChange: (Ho
                         placeholder = { Text(stringResource(R.string.setup_server_placeholder)) },
                         isError = showError,
                         supportingText = {
-                            Text(stringResource(if (showError) R.string.setup_server_error else R.string.setup_server_support))
+                            Text(stringResource(
+                                when {
+                                    showError -> R.string.setup_server_error
+                                    Net.parseAddress(draft.address)?.isExposed == true -> R.string.address_not_encrypted
+                                    else -> R.string.setup_server_support
+                                },
+                            ))
                         },
                         keyboardOptions = KeyboardOptions(
                             capitalization = KeyboardCapitalization.None,

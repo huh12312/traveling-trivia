@@ -520,6 +520,7 @@
     <string name="reconnecting">Reconnecting…</string>
     <string name="closed_title_join_failed">Couldn\'t join the game</string>
     <string name="closed_title_host_failed">Couldn\'t open a room</string>
+    <string name="address_not_encrypted">This connection won\'t be encrypted. If the server has an https:// address, use that.</string>
 
     <!-- Verdict phrases: each must make the outcome plain by itself. Warm, never mocking. -->
     <string-array name="phrases_correct">

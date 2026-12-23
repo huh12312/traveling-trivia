@@ -4,6 +4,8 @@ import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.multipleChoice
 import io.github.huh12312.travelingtrivia.core.question
 import io.github.huh12312.travelingtrivia.core.session.GameSummary
+import io.github.huh12312.travelingtrivia.core.session.SessionState
+import kotlinx.coroutines.flow.first
 import java.net.Inet4Address
 import java.net.InetAddress
 import kotlin.random.Random
@@ -44,6 +46,47 @@ class NetTest {
         )
         val wrong = cases.filter { (input, expected) -> Net.parseAddress(input)?.url != expected }
         if (wrong.isNotEmpty()) fail(wrong.joinToString("\n") { (i, e) -> "'$i' -> ${Net.parseAddress(i)?.url}, expected $e" })
+    }
+
+    @Test
+    fun `an address on the internet without encryption is recognised as such`() {
+        val exposed = listOf(
+            "trivia.example.com", "trivia.example.com:5000", "http://trivia.example.com", "ws://trivia.example.com:443", "8.8.4.4", "172.32.0.1", "100.128.0.1",
+            "192.169.1.1", "2001:db8::1", "::ffff:8.8.4.4", "ts.net.example.com",
+        )
+        val fine = listOf(
+            "https://trivia.example.com", "wss://8.8.4.4", "192.168.1.20", "10.1.2.3", "172.16.0.9", "172.31.255.1", "127.0.0.1", "169.254.3.3", "100.64.0.1",
+            "100.127.1.1", "phone.tailnet.ts.net", "my-pc", "my-pc.local", "localhost", "::1", "fe80::1", "fd7a:115c:a1e0::1", "::ffff:192.168.1.20",
+        )
+        assertEquals(exposed, (exposed + fine).filter { Net.parseAddress(it)!!.isExposed })
+    }
+
+    @Test
+    fun `the usual port for encryption means encryption, but only on the internet and unless told otherwise`() {
+        assertEquals("wss://trivia.example.com:443/ws", Net.parseAddress("trivia.example.com:443")?.url)
+        assertEquals("ws://trivia.example.com:443/ws", Net.parseAddress("ws://trivia.example.com:443")?.url)
+        assertEquals("ws://192.168.1.20:443/ws", Net.parseAddress("192.168.1.20:443")?.url)
+        // Working today without a scheme, through a forwarded port, so left alone.
+        assertEquals("ws://trivia.example.com:47600/ws", Net.parseAddress("trivia.example.com")?.url)
+    }
+
+    @Test
+    fun `nothing is ever sent unencrypted to an address that asks for encryption`() {
+        java.net.ServerSocket(0, 5, InetAddress.getLoopbackAddress()).use { listener ->
+            val firstBytes = java.util.concurrent.CopyOnWriteArrayList<Int>()
+            kotlin.concurrent.thread(isDaemon = true) {
+                try {
+                    while (true) listener.accept().use { firstBytes += it.getInputStream().read() }
+                } catch (_: java.io.IOException) {
+                    // The listener is closed.
+                }
+            }
+            val scope = kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Default)
+            val session = RemoteGameSession(scope, Net.parseAddress("https://127.0.0.1:${listener.localPort}"), "BCDF", "Ann", "ann")
+            val end = kotlinx.coroutines.runBlocking { session.state.first { it is SessionState.Closed } as SessionState.Closed }
+            assertTrue("Couldn't reach" in end.message.orEmpty())
+            assertTrue(firstBytes.isNotEmpty() && firstBytes.all { it == 0x16 }, "expected only TLS handshakes, got $firstBytes")
+        }
     }
 
     @Test

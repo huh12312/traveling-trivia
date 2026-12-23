@@ -171,7 +171,13 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
                         placeholder = { Text(stringResource(R.string.join_address_placeholder)) },
                         isError = addressError,
                         supportingText = {
-                            Text(stringResource(if (addressError) R.string.join_address_error else R.string.join_address_support))
+                            Text(stringResource(
+                                when {
+                                    addressError -> R.string.join_address_error
+                                    Net.parseAddress(address)?.isExposed == true -> R.string.address_not_encrypted
+                                    else -> R.string.join_address_support
+                                },
+                            ))
                         },
                         keyboardOptions = KeyboardOptions(
                             capitalization = KeyboardCapitalization.None,
