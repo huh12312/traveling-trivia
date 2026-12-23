@@ -61,6 +61,12 @@ Options are in the same order for every player, so the TV's A to D are the phone
 - The protocol version stays 2. Older servers ignore the command, and send no `tvView`, by which an app can tell. Older apps
   ignore the field, and get no message they do not know: TVs have their own endpoint and message types.
 
+- Only the page itself may connect to `/tv/ws`: a WebSocket with the `Origin` of another site gets a 403. So does any request, for the
+  page too, whose `Host` is a name that somebody on the internet could have pointed here (DNS rebinding). IP addresses, `*.ts.net` and
+  local names are fine; a room server with a public name of its own needs `PUBLIC_HOST` (README). `WebGuard` has the rules. The
+  Cast receiver never connects to a room server, so none of this concerns it.
+- After many wrong codes in a short time a TV may have to wait for its turn, or is hung up on without a message. The page tries again by itself.
+
 As for joining, the code is all it takes to watch, and on plain `http` anyone on the same network could listen in.
 
 ## In the app

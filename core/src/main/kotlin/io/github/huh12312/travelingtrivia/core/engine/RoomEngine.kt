@@ -146,6 +146,17 @@ class RoomEngine(
     private val removed = LinkedHashSet<String>()
     private var closed = false
     private var lastActivityAt = clock()
+    private val createdAt = clock()
+
+    /** Whether anyone but the host has ever been in here. */
+    @Volatile
+    var hadCompany: Boolean = false
+        private set
+
+    /** Whether a game was ever started in here. */
+    @Volatile
+    var wasPlayed: Boolean = false
+        private set
 
     /** Once closed: what the players were told. */
     @Volatile
@@ -162,6 +173,15 @@ class RoomEngine(
 
     /** Milliseconds since a player last did anything in this room. */
     fun idleMs(): Long = synchronized(lock) { clock() - lastActivityAt }
+
+    /** Milliseconds since this room was opened. */
+    fun ageMs(): Long = clock() - createdAt
+
+    /**
+     * Whether [playerId] has had to do with this room before: they have a seat, have just lost it to a dropped
+     * connection, or were removed. Nobody can know such an id by guessing.
+     */
+    fun knows(playerId: String): Boolean = synchronized(lock) { playerId in players || playerId in droppedAt || playerId in removed }
 
     /**
      * Adds a player, or reattaches one who was here before (same [playerId]): their score is restored,
@@ -192,7 +212,7 @@ class RoomEngine(
 
         val player = Player(playerId, uniqueName(name), sink)
         players[playerId] = player
-        if (hostId.isEmpty()) hostId = playerId
+        if (hostId.isEmpty()) hostId = playerId else hadCompany = true
         broadcast()
         JoinResult.Joined(playerId, player.name)
     }
@@ -334,6 +354,7 @@ class RoomEngine(
     fun startGame(playerId: String, config: GameConfig, questions: List<GameQuestion>): Unit = synchronized(lock) {
         if (closed || playerId != hostId || phase != RoomPhase.LOBBY || questions.isEmpty()) return
         lastActivityAt = clock()
+        wasPlayed = true
         val settled = settle(config)
         this.config = settled
         val regular = questions.take(config.questionCount.coerceIn(1, GameConfig.MAX_QUESTIONS))

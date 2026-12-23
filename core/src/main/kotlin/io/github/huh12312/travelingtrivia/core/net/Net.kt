@@ -28,7 +28,10 @@ data class Endpoint(
     val port: Int,
     /** True for `wss`. */
     val secure: Boolean,
-)
+) {
+    /** True if this goes over the internet without encryption, so that others on the way can read along and interfere. */
+    val isExposed: Boolean get() = !secure && Net.isPublic(host)
+}
 
 object Net {
     const val DEFAULT_PORT = 47600
@@ -61,6 +64,11 @@ object Net {
      * | `http://host`                | `ws://host:47600/ws`                  |
      * | `wss://host/path`            | `wss://host:443/path`                 |
      * | `https://host`               | `wss://host:443/ws`                   |
+     * | `trivia.example.com:443`     | `wss://trivia.example.com:443/ws`     |
+     *
+     * An address given as `wss` or `https` is only ever connected to with TLS. One without a scheme means plain `ws`, also when
+     * it is on the internet (see [Endpoint.isExposed]), because servers reached through a forwarded port have no TLS.
+     * Port 443 of a public host is the exception: nothing there would understand plain `ws`.
      *
      * Returns null when the text cannot be an address.
      */
@@ -118,9 +126,34 @@ object Net {
             null -> if (secure) SECURE_PORT else DEFAULT_PORT
             else -> portText.toIntOrNull()?.takeIf { portText.length <= 5 && it in 1..65535 } ?: return null
         }
+        if (schemeEnd < 0 && port == SECURE_PORT && isPublic(host)) secure = true
         val urlHost = if (':' in host) "[$host]" else host.lowercase()
         val scheme = if (secure) "wss" else "ws"
         return Endpoint(url = "$scheme://$urlHost:$port$path", host = host.lowercase(), port = port, secure = secure)
+    }
+
+    private val ipv4Pattern = Regex("""(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})""")
+
+    private fun ipv4(host: String): List<Int>? =
+        ipv4Pattern.matchEntire(host)?.groupValues?.drop(1)?.map { it.toInt() }?.takeIf { parts -> parts.all { it <= 255 } }
+
+    internal fun isIpAddress(host: String): Boolean = ipv4(host) != null || ':' in host
+
+    internal fun isLoopback(address: String): Boolean =
+        ipv4(address.removePrefix("::ffff:"))?.first() == 127 || address.substringBefore('%') in setOf("::1", "0:0:0:0:0:0:0:1") || address == "localhost"
+
+    /**
+     * True for a host out on the internet: not a private, loopback, link-local or Tailscale address, nor a name that only means
+     * something locally. A `*.ts.net` name counts as Tailscale, which encrypts by itself.
+     */
+    internal fun isPublic(host: String): Boolean {
+        val name = host.lowercase().removeSuffix(".").removePrefix("::ffff:")
+        ipv4(name)?.let { (a, b) ->
+            return !(a == 0 || a == 10 || a == 127 || a == 192 && b == 168 || a == 172 && b in 16..31 || a == 169 && b == 254 || a == 100 && b in 64..127)
+        }
+        // fc00::/7 is private and fe80::/10 link-local.
+        if (':' in name) return !isLoopback(name) && !Regex("^(f[cd][0-9a-f]{2}|fe[89ab][0-9a-f]):.*").matches(name)
+        return !WebGuard.isUnclaimable(name)
     }
 
     /**

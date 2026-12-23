@@ -226,8 +226,37 @@ Then in the app choose **Host a game → Friends on a different network? → Hos
 and enter the address the tunnel printed (for example `https://my-pc.tailnet-name.ts.net`). Friends
 type the same address and the room code.
 
-The server has no accounts and no rate limiting. A room code is all it takes to join a game, so share
-the address only with people you want to play with.
+Use the `https://` address. Without it (say, `my-server.example.com` through a port forwarded on your router) the
+connection is not encrypted, which the app points out below the address.
+
+| Setting (environment variable) | Default | What it does |
+|---|---|---|
+| `PORT` | `47600` | Port to listen on. If it is busy the next nine are tried. |
+| `MAX_ROOMS` | `100` | How many games may run at once. |
+| `PUBLIC_HOST` | none | The public name of your server, such as `trivia.example.com`; several with commas between them. The [TV page](#show-the-game-on-a-tv) only opens under names the server knows. IP addresses, `*.ts.net` and local names such as `my-pc` or `my-pc.local` always work, so with Tailscale Funnel you don't need this. With a domain of your own you do, for example behind a Cloudflare Tunnel. Playing works either way. |
+| `TRUSTED_PROXY` | `false` | Set it to `true` if every connection comes through a tunnel or proxy that adds the visitor's address to `X-Forwarded-For`, as Tailscale Funnel and Cloudflare Tunnel do. The limits below then also apply to each visitor. |
+
+With Funnel, for example, let only the tunnel reach the port and switch the limits per visitor on:
+
+```sh
+docker run -d --restart unless-stopped -p 127.0.0.1:47600:47600 -e TRUSTED_PROXY=true traveling-trivia-server
+```
+
+Leave `TRUSTED_PROXY` off if the port can be reached in any other way: anyone could then make up an address.
+
+The server has no accounts. A room code is all it takes to join a game, so share the address only with
+people you want to play with. To keep strangers from spoiling it for everyone, the server limits:
+
+- **Opening rooms:** ten at once and then six a minute, on a server of 100 rooms. With `TRUSTED_PROXY`, each visitor can have
+  five rooms open.
+- **Unused rooms:** a room nobody joins closes after an hour, or after ten minutes when the server is half full. A room
+  where nothing happens closes after three hours, or two if no game was started; sooner when the server is half full.
+- **Guessing codes:** after 30 wrong codes in quick succession, everyone who is new gets a turn only every half second, so
+  trying them all takes most of a day. Players who lose their connection get back in without waiting.
+- **Web pages:** other websites cannot connect to it through a visitor's browser.
+
+These limits are for all visitors together unless `TRUSTED_PROXY` is on. Somebody determined can then still keep
+newcomers out for as long as they keep trying, though not disturb games that are on.
 
 ## Reading questions aloud
 

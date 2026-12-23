@@ -37,14 +37,15 @@ internal object TvPage {
     private const val POLICY = "default-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self'; font-src 'self'; media-src blob:; " +
         "connect-src 'self' ws: wss:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
 
+    /** Below [Net.TV_PATH]. */
     fun Route.serve() {
-        get(Net.TV_PATH) { call.file(PAGE, ContentType.Text.Html) }
+        get { call.file(PAGE, ContentType.Text.Html) }
         // The page's own links are relative to /tv, so that it also works below another path behind a proxy.
-        get("${Net.TV_PATH}/") {
+        get("/") {
             val query = call.request.local.uri.substringAfter('?', "")
             call.respondRedirect("..${Net.TV_PATH}" + if (query.isEmpty()) "" else "?$query")
         }
-        for ((name, type) in files) get("${Net.TV_PATH}/$name") { call.file("tv/$name", type) }
+        for ((name, type) in files) get(name) { call.file("tv/$name", type) }
     }
 
     private suspend fun ApplicationCall.file(name: String, type: ContentType) {
