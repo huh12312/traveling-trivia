@@ -293,6 +293,9 @@ class TvViewTest {
             val urls = Regex("""(?:https?:)?//[a-z0-9.-]+\.[a-z]+""").findAll(text).map { it.value }.toList()
             assertTrue(urls.all { it == "http://www.w3.org" }, urls.toString()) // the SVG namespace, which is only a name
         }
+        val logo = get("/tv/logo.jpg") // put on the page by render.js, so not linked above
+        assertEquals("image/jpeg", logo.headers().firstValue("Content-Type").get())
+        assertTrue("logo.jpg" in get("/tv/render.js").body())
         assertEquals(302, get("${Net.TV_PATH}/?code=BCDF").statusCode())
         assertEquals(404, get("/tv/tv.html").statusCode())
         assertEquals("ok", get("/health").body())

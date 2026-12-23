@@ -1,6 +1,6 @@
 <resources>
-    <!-- Only what shows before Compose draws its first frame; everything else is themed in ui/theme. -->
-    <style name="Theme.TravelingTrivia" parent="android:Theme.Material.Light.NoActionBar">
+    <!-- Only what shows before Compose draws its first frame; everything else is themed in ui/theme. Dark in every setting. -->
+    <style name="Theme.TravelingTrivia" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/window_background</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>

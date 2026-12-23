@@ -69,9 +69,13 @@ data class AppSettings(
     val readExplanations: Boolean = false,
     /** Start the clock of a question only once it has been read. */
     val clockWaitsForVoice: Boolean = true,
+    val appearance: Appearance = Appearance.NEON,
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
 }
+
+/** Dark neon unless the player says otherwise, whatever the system is set to. */
+enum class Appearance { NEON, LIGHT, SYSTEM }
 
 /** Tips shown once each, at the moment they first matter. */
 enum class Hint { SPEED_BONUS, STREAK_BONUS, TYPED_ANSWERS, JOINING }
@@ -103,6 +107,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val voiceSpeed = floatPreferencesKey("voice_speed")
         val readExplanations = booleanPreferencesKey("voice_explanations")
         val clockWaits = booleanPreferencesKey("voice_clock_waits")
+        val appearance = stringPreferencesKey("appearance")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
@@ -148,6 +153,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         voiceSpeed = p[Keys.voiceSpeed] ?: 1f,
         readExplanations = p[Keys.readExplanations] ?: false,
         clockWaitsForVoice = p[Keys.clockWaits] ?: true,
+        appearance = Appearance.entries.firstOrNull { it.name == p[Keys.appearance] } ?: Appearance.NEON,
     )
 
     suspend fun setPlayerName(name: String) {
@@ -171,6 +177,7 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
     suspend fun setHaptics(on: Boolean) = store.edit { it[Keys.haptics] = on }.let { }
     suspend fun setSound(on: Boolean) = store.edit { it[Keys.sound] = on }.let { }
     suspend fun markHintSeen(hint: Hint) = store.edit { it[Keys.hints] = it[Keys.hints].orEmpty() + hint.name }.let { }
+    suspend fun setAppearance(appearance: Appearance) = store.edit { it[Keys.appearance] = appearance.name }.let { }
     suspend fun setProvider(provider: LlmProvider) = store.edit { it[Keys.provider] = provider.name }.let { }
     suspend fun setLastJoinAddress(address: String) = store.edit { it[Keys.joinAddress] = address.trim() }.let { }
     suspend fun setLastServerAddress(address: String) = store.edit { it[Keys.serverAddress] = address.trim() }.let { }

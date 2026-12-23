@@ -45,8 +45,8 @@ import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -79,8 +79,12 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -105,6 +109,7 @@ import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
 import io.github.huh12312.travelingtrivia.ui.components.TickBadge
 import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
+import io.github.huh12312.travelingtrivia.ui.theme.TagShape
 import io.github.huh12312.travelingtrivia.ui.theme.TileShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
@@ -472,7 +477,7 @@ private fun RevealTabs(selected: Int, onSelect: (Int) -> Unit) {
             SegmentedButton(
                 selected = selected == index,
                 onClick = { onSelect(index) },
-                shape = SegmentedButtonDefaults.itemShape(index, labels.size),
+                shape = SegmentedButtonDefaults.itemShape(index, labels.size, baseShape = TagShape),
                 modifier = Modifier.heightIn(min = 48.dp),
             ) { Text(label, style = MaterialTheme.typography.labelLarge) }
         }
@@ -498,8 +503,9 @@ private fun QuestionAndAnswers(
         }
     } else {
         BoxWithConstraints(modifier.fillMaxWidth()) {
+            val scroll = rememberScrollState()
             Column(
-                Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = maxHeight).padding(bottom = 12.dp),
+                Modifier.fillMaxWidth().fadeAtTop(scroll, MaterialTheme.colorScheme.background).verticalScroll(scroll).heightIn(min = maxHeight).padding(bottom = 12.dp),
                 verticalArrangement = Arrangement.SpaceBetween,
             ) {
                 question()
@@ -510,6 +516,13 @@ private fun QuestionAndAnswers(
             }
         }
     }
+}
+
+/** Once scrolled, what slides away at the top fades into [ground], so a cut line reads as more to see and not as an overlap. */
+private fun Modifier.fadeAtTop(scroll: ScrollState, ground: Color): Modifier = drawWithContent {
+    drawContent()
+    val height = minOf(scroll.value.toFloat(), 28.dp.toPx())
+    if (height > 0f) drawRect(Brush.verticalGradient(listOf(ground, ground.copy(alpha = 0f)), endY = height), size = Size(size.width, height))
 }
 
 @Composable
@@ -541,7 +554,7 @@ private fun GameTopBar(
         if (progress != null) progress(Modifier.weight(1f)) else Spacer(Modifier.weight(1f))
         if (streak >= STREAK_FROM) {
             val streakText = stringResource(R.string.streak_in_a_row, streak)
-            Surface(shape = CircleShape, color = MaterialTheme.colorScheme.secondary, contentColor = MaterialTheme.colorScheme.onSecondary) {
+            Surface(shape = TagShape, color = MaterialTheme.colorScheme.secondary, contentColor = MaterialTheme.colorScheme.onSecondary) {
                 Row(
                     Modifier.padding(horizontal = 10.dp, vertical = 6.dp).clearAndSetSemantics { contentDescription = streakText },
                     verticalAlignment = Alignment.CenterVertically,
@@ -577,7 +590,12 @@ private fun GameTopBar(
             )
         }
         val scoreText = pluralStringResource(R.plurals.points_spoken, total, total)
-        Surface(shape = CircleShape, color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer) {
+        Surface(
+            shape = TagShape,
+            color = MaterialTheme.colorScheme.primaryContainer,
+            contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary),
+        ) {
             Text(
                 score.toString(),
                 style = TriviaType.scoreNumber,
@@ -611,13 +629,19 @@ private fun PresenceStrip(room: RoomSnapshot, round: RoundState, modifier: Modif
 private fun QuestionBlock(round: RoundState, wide: Boolean) {
     val palette = LocalThemePalettes.current[round.packId, round.packName]
     Column(Modifier.fillMaxWidth().padding(top = 4.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Surface(shape = CircleShape, color = palette.primary, contentColor = androidx.compose.ui.graphics.Color.White) {
+        val dark = Trivia.colors.isDark
+        Surface(
+            shape = TagShape,
+            color = if (dark) palette.unlit else palette.primary,
+            contentColor = if (dark) MaterialTheme.colorScheme.onSurface else Color.White,
+            border = if (dark) BorderStroke(1.dp, palette.neon) else null,
+        ) {
             Row(
-                Modifier.padding(start = 4.dp, end = 14.dp, top = 4.dp, bottom = 4.dp),
+                Modifier.padding(start = 10.dp, end = 14.dp, top = 4.dp, bottom = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                ThemeBadge(palette.copy(primary = androidx.compose.ui.graphics.Color.Transparent), size = 28.dp)
+                ThemeBadge(palette, size = 28.dp, bare = true)
                 Text(
                     stringResource(R.string.ticket_label, round.packName, difficultyLabel(round.difficulty)),
                     style = MaterialTheme.typography.labelLarge,

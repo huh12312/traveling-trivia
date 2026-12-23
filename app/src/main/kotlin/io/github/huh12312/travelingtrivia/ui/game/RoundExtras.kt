@@ -1,7 +1,9 @@
 package io.github.huh12312.travelingtrivia.ui.game
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -12,7 +14,6 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Balance
 import androidx.compose.material.icons.rounded.Cancel
@@ -25,8 +26,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.res.pluralStringResource
@@ -103,12 +102,10 @@ fun QuestionProgressBar(round: RoundState, game: GameSummary?, outcomes: Map<Int
                     ProgressSegment.UPCOMING -> scheme.outlineVariant to 0.6f
                 }
                 val height = size.height * share
-                val radius = minOf(height, slot - gap) / 2
-                drawRoundRect(
+                drawRect(
                     color,
                     topLeft = Offset(i * slot + gap / 2, (size.height - height) / 2),
                     size = Size(slot - gap, height),
-                    cornerRadius = CornerRadius(radius, radius),
                 )
             }
         }
@@ -133,6 +130,7 @@ fun TieBreakBanner(room: RoomSnapshot, round: RoundState, modifier: Modifier = M
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.secondaryContainer,
         contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary),
         modifier = modifier.fillMaxWidth().semantics(mergeDescendants = true) { liveRegion = LiveRegionMode.Polite },
     ) {
         Row(
@@ -163,15 +161,15 @@ fun SkeletonTile(style: AnswerTileStyle, modifier: Modifier = Modifier, minHeigh
         modifier
             .heightIn(min = minHeight)
             .skeletonPulse()
-            .clip(TileShape)
-            .background(Trivia.colors.neutralTile)
+            .background(Trivia.colors.neutralTile, TileShape)
+            .border(1.dp, MaterialTheme.colorScheme.outlineVariant, TileShape)
             .padding(horizontal = 14.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         LetterBadge(style, onTile = Trivia.colors.onNeutralTile, tile = Trivia.colors.neutralTile, outlined = true)
         Box(Modifier.weight(1f)) {
-            Box(Modifier.fillMaxWidth(if (style.ordinal % 2 == 0) 0.6f else 0.45f).height(14.dp).clip(CircleShape).background(MaterialTheme.colorScheme.outlineVariant))
+            Box(Modifier.fillMaxWidth(if (style.ordinal % 2 == 0) 0.6f else 0.45f).height(14.dp).background(MaterialTheme.colorScheme.outlineVariant, MaterialTheme.shapes.extraSmall))
         }
     }
 }

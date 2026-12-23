@@ -1,31 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    The logo in one colour, for themed icons: its frame, globe, pin, banner and road. The words would be mush at this size, so
+    the banner stands for them. Drawn after the owner's artwork (docs/brand); the frame is the same 52 of 108 dp.
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <group
-        android:pivotX="54"
-        android:pivotY="54"
-        android:rotation="-12">
-        <path
-            android:pathData="M54,38 C50,24 37,22 34,31"
-            android:strokeColor="#FFFFFF"
-            android:strokeWidth="2.6"
-            android:strokeLineCap="round" />
-        <path
-            android:pathData="M45,29 L63,29 L72,40 L72,76 A5,5 0 0 1 67,81 L41,81 A5,5 0 0 1 36,76 L36,40 Z"
-            android:strokeColor="#FFFFFF"
-            android:strokeWidth="3.4"
-            android:strokeLineJoin="round" />
-        <path
-            android:pathData="M47.5,54 A6.8,6.8 0 1 1 57.6,59.9 C55,61.4 54,62.8 54,66"
-            android:strokeColor="#FFFFFF"
-            android:strokeWidth="5"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round" />
-        <path
-            android:fillColor="#FFFFFF"
-            android:pathData="M54,73.6 m-3,0 a3,3 0 1 1 6,0 a3,3 0 1 1 -6,0" />
-    </group>
+    <!-- frame -->
+    <path
+        android:pathData="M38,28.8 H70 A9.2,9.2 0 0 1 79.2,38 V70 A9.2,9.2 0 0 1 70,79.2 H38 A9.2,9.2 0 0 1 28.8,70 V38 A9.2,9.2 0 0 1 38,28.8 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2" />
+    <!-- globe above the banner, with one parallel and two meridians -->
+    <path
+        android:pathData="M37.6,51.5 A16.6,16.6 0 0 1 61.4,35.9 M69.2,45.2 A16.6,16.6 0 0 1 70.4,51.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M40.4,43.8 H60.6 M53.6,34.6 V51.4 M47.4,51.4 C47.4,44.6 49.2,38.6 53.6,34.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+    <!-- pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M67.4,46.2 C63.6,41.6 62.2,39.6 62.2,37.2 A5.2,5.2 0 0 1 72.6,37.2 C72.6,39.6 71.2,41.6 67.4,46.2 Z M67.4,35.1 A2.1,2.1 0 1 0 67.4,39.3 A2.1,2.1 0 1 0 67.4,35.1 Z" />
+    <!-- banner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,53.6 H71 L74.6,57.4 L71.8,60.2 L74.6,63 L71,66.6 H37 L33.4,62.8 L36.2,60 L33.4,57.2 Z" />
+    <!-- road -->
+    <path
+        android:pathData="M35.4,76.4 C48,73.8 56,72.6 58.4,69.4 M54.6,76.4 C61.6,73.2 64,71.4 64.6,69.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
 </vector>

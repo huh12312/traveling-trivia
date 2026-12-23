@@ -35,13 +35,16 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.shape.CornerSize
+import androidx.compose.foundation.shape.CutCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.BottomSheetDefaults
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -69,9 +72,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -85,10 +90,14 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import io.github.huh12312.travelingtrivia.R
-import io.github.huh12312.travelingtrivia.ui.theme.Fredoka
+import io.github.huh12312.travelingtrivia.ui.theme.ButtonShape
+import io.github.huh12312.travelingtrivia.ui.theme.LightLine
+import io.github.huh12312.travelingtrivia.ui.theme.Oxanium
 import io.github.huh12312.travelingtrivia.ui.theme.PaletteMath
 import io.github.huh12312.travelingtrivia.ui.theme.ThemePalette
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
+import io.github.huh12312.travelingtrivia.ui.theme.neonGlow
+import io.github.huh12312.travelingtrivia.ui.theme.neonHorizon
 
 /** Reading columns cap at 640dp (docs/DESIGN.md section 4). */
 val ReadingWidth = 640.dp
@@ -106,7 +115,7 @@ fun Modifier.pressScale(interactionSource: InteractionSource): Modifier {
 
 enum class ButtonKind { FILLED, TONAL, OUTLINED }
 
-/** The app's pill button: 56dp tall, optional leading icon, press-scale. */
+/** The app's button: 56dp tall, cut corners, optional leading icon, press-scale. The filled one is lit. */
 @Composable
 fun TriviaButton(
     text: String,
@@ -118,7 +127,11 @@ fun TriviaButton(
     minHeight: Dp = 56.dp,
 ) {
     val interaction = remember { MutableInteractionSource() }
-    val sized = modifier.heightIn(min = minHeight).pressScale(interaction)
+    val scheme = MaterialTheme.colorScheme
+    val sized = modifier
+        .heightIn(min = minHeight)
+        .pressScale(interaction)
+        .then(if (kind == ButtonKind.FILLED && enabled) Modifier.neonGlow(ButtonShape, scheme.primary) else Modifier)
     val padding = PaddingValues(horizontal = 24.dp, vertical = 12.dp)
     val content: @Composable RowScope.() -> Unit = {
         if (icon != null) {
@@ -128,24 +141,27 @@ fun TriviaButton(
         Text(text, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
     }
     when (kind) {
-        ButtonKind.FILLED -> Button(onClick, sized, enabled, interactionSource = interaction, contentPadding = padding, content = content)
+        ButtonKind.FILLED -> Button(onClick, sized, enabled, shape = ButtonShape, interactionSource = interaction, contentPadding = padding, content = content)
         ButtonKind.TONAL -> FilledTonalButton(
-            onClick, sized, enabled, interactionSource = interaction, contentPadding = padding,
+            onClick, sized, enabled, shape = ButtonShape, interactionSource = interaction, contentPadding = padding,
+            border = if (enabled) BorderStroke(1.dp, scheme.primary) else null,
             colors = ButtonDefaults.filledTonalButtonColors(
-                containerColor = MaterialTheme.colorScheme.primaryContainer,
-                contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                containerColor = scheme.primaryContainer,
+                contentColor = scheme.onPrimaryContainer,
             ),
             content = content,
         )
         ButtonKind.OUTLINED -> OutlinedButton(
-            onClick, sized, enabled, interactionSource = interaction, contentPadding = padding,
-            border = BorderStroke(1.5.dp, if (enabled) MaterialTheme.colorScheme.outline else MaterialTheme.colorScheme.outlineVariant),
+            onClick, sized, enabled, shape = ButtonShape, interactionSource = interaction, contentPadding = padding,
+            border = BorderStroke(1.dp, if (enabled) scheme.outline else scheme.outlineVariant),
+            // Mostly opaque, so that nothing drawn behind the screen runs through the words.
+            colors = ButtonDefaults.outlinedButtonColors(containerColor = scheme.background.copy(alpha = 0.75f), contentColor = scheme.onSurface),
             content = content,
         )
     }
 }
 
-/** A tonal card: 24dp corners, no shadow, a hairline edge so white cards hold on the paper background. */
+/** A card: two cut corners and a hairline edge, no shadow. [litEdge] marks the one that matters most on a screen. */
 @Composable
 fun TriviaCard(
     modifier: Modifier = Modifier,
@@ -170,7 +186,47 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
     )
 }
 
-/** A standard screen: back arrow, title, optional pinned bottom bar; content gets the scaffold padding. */
+/** The edge of a card that matters most on its screen. */
+@Composable
+fun litEdge(): BorderStroke = BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary)
+
+/** A bottom sheet's drag handle, with the lit edge along the sheet's top. It is part of the handle so that it moves with the sheet. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SheetHandle() {
+    val top = MaterialTheme.shapes.extraLarge.copy(bottomStart = CornerSize(0.dp), bottomEnd = CornerSize(0.dp))
+    val light = Brush.verticalGradient(listOf(MaterialTheme.colorScheme.primary, Color.Transparent))
+    Box(Modifier.fillMaxWidth().border(1.5.dp, light, top), contentAlignment = Alignment.Center) { BottomSheetDefaults.DragHandle() }
+}
+
+/** Material's dialog with a lit edge, which sets it off from the dark behind it. */
+@Composable
+fun TriviaDialog(
+    onDismissRequest: () -> Unit,
+    confirmButton: @Composable () -> Unit,
+    dismissButton: (@Composable () -> Unit)? = null,
+    icon: (@Composable () -> Unit)? = null,
+    title: @Composable () -> Unit,
+    text: @Composable () -> Unit,
+) {
+    val shape = MaterialTheme.shapes.extraLarge
+    AlertDialog(
+        onDismissRequest = onDismissRequest,
+        confirmButton = confirmButton,
+        modifier = Modifier.border(1.dp, MaterialTheme.colorScheme.primary, shape),
+        dismissButton = dismissButton,
+        icon = icon,
+        title = title,
+        text = text,
+        shape = shape,
+        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+    )
+}
+
+/**
+ * A standard screen: back arrow, title, optional pinned bottom bar; content gets the scaffold padding. [horizon] draws the
+ * night drive behind it all, for the few screens where people wait rather than read.
+ */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TriviaScaffold(
@@ -180,29 +236,35 @@ fun TriviaScaffold(
     actions: @Composable RowScope.() -> Unit = {},
     bottomBar: @Composable () -> Unit = {},
     snackbarHost: @Composable () -> Unit = {},
+    horizon: Boolean = false,
     content: @Composable (PaddingValues) -> Unit,
 ) {
+    val ground = if (horizon) Color.Transparent else MaterialTheme.colorScheme.background
+    if (horizon) Box(Modifier.fillMaxSize().neonHorizon())
     Scaffold(
         modifier = modifier,
-        containerColor = MaterialTheme.colorScheme.background,
+        containerColor = ground,
         contentWindowInsets = WindowInsets.safeDrawing,
         snackbarHost = snackbarHost,
         topBar = {
-            TopAppBar(
-                title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.semantics { heading() }) },
-                navigationIcon = {
-                    if (onBack != null) {
-                        IconButton(onClick = onBack) {
-                            Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.back))
+            Column {
+                TopAppBar(
+                    title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.semantics { heading() }) },
+                    navigationIcon = {
+                        if (onBack != null) {
+                            IconButton(onClick = onBack) {
+                                Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.back))
+                            }
                         }
-                    }
-                },
-                actions = actions,
-                colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.background,
-                    scrolledContainerColor = MaterialTheme.colorScheme.background,
-                ),
-            )
+                    },
+                    actions = actions,
+                    colors = TopAppBarDefaults.topAppBarColors(
+                        containerColor = ground,
+                        scrolledContainerColor = ground,
+                    ),
+                )
+                LightLine()
+            }
         },
         bottomBar = bottomBar,
         content = content,
@@ -222,14 +284,23 @@ fun CenteredColumn(
     }
 }
 
-/** A theme's badge: its icon (or initial letter for generated themes) on its own colour. */
+/**
+ * A theme's badge: its icon (or initial letter for generated themes) as a neon sign in its own colour, or on that colour in
+ * the light scheme. [bare] leaves only the icon, for a label that already has the theme's colours.
+ */
 @Composable
-fun ThemeBadge(palette: ThemePalette, modifier: Modifier = Modifier, size: Dp = 48.dp) {
+fun ThemeBadge(palette: ThemePalette, modifier: Modifier = Modifier, size: Dp = 48.dp, bare: Boolean = false) {
+    val shape = CutCornerShape(topStart = size * 0.26f, topEnd = size * 0.07f, bottomEnd = size * 0.26f, bottomStart = size * 0.07f)
     Box(
         modifier
             .size(size)
-            .clip(RoundedCornerShape(size * 0.3f))
-            .background(palette.primary)
+            .then(
+                when {
+                    bare -> Modifier
+                    Trivia.colors.isDark -> Modifier.background(palette.unlit, shape).border(1.25.dp, palette.neon, shape)
+                    else -> Modifier.background(palette.primary, shape)
+                },
+            )
             .clearAndSetSemantics { },
         contentAlignment = Alignment.Center,
     ) {
@@ -240,22 +311,24 @@ fun ThemeBadge(palette: ThemePalette, modifier: Modifier = Modifier, size: Dp = 
 /** A theme's icon (with its small accent glyph, if it has one), or its initial letter for generated themes. */
 @Composable
 private fun ThemeGlyph(palette: ThemePalette, size: Dp) {
+    val dark = Trivia.colors.isDark
+    val tint = if (dark) palette.neon else palette.highlight
     Box(Modifier.size(size), contentAlignment = Alignment.Center) {
         if (palette.icon != null) {
-            Icon(palette.icon, contentDescription = null, tint = palette.highlight, modifier = Modifier.fillMaxSize())
+            Icon(palette.icon, contentDescription = null, tint = tint, modifier = Modifier.fillMaxSize())
             if (palette.accentIcon != null) {
                 Icon(
                     palette.accentIcon,
                     contentDescription = null,
-                    tint = palette.highlight,
+                    tint = tint,
                     modifier = Modifier.align(Alignment.TopEnd).size(size * 0.38f),
                 )
             }
         } else {
             Text(
                 palette.initial,
-                color = Color.White,
-                fontFamily = Fredoka,
+                color = if (dark) palette.neon else Color.White,
+                fontFamily = Oxanium,
                 fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
                 // The badge is a fixed size, so the letter must not grow with the system font scale.
                 fontSize = with(LocalDensity.current) { (size * 0.86f).toSp() },
@@ -279,19 +352,21 @@ fun Avatar(
     val look = remember(seed, name, room) {
         room ?: PlayerLook(PaletteMath.paletteFor(PaletteMath.baseHue(seed)).primary, PlayerLooks.letters(name, 1))
     }
+    val color = Color(0xFF000000 or look.rgb.toLong())
     Box(modifier.size(size).clearAndSetSemantics { }) {
         Box(
             Modifier
                 .fillMaxSize()
                 .graphicsLayer { alpha = if (dimmed) 0.45f else 1f }
                 .clip(CircleShape)
-                .background(Color(0xFF000000 or look.rgb.toLong())),
+                .background(color)
+                .then(if (Trivia.colors.isDark) Modifier.border(1.dp, lerp(color, Color.White, 0.45f), CircleShape) else Modifier),
             contentAlignment = Alignment.Center,
         ) {
             Text(
                 look.letters,
                 color = Color.White,
-                fontFamily = Fredoka,
+                fontFamily = Oxanium,
                 fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
                 // The circle is a fixed size, so the letter must not grow with the system font scale.
                 fontSize = with(LocalDensity.current) { (size * if (look.letters.length > 1) 0.4f else 0.46f).toSp() },
@@ -357,8 +432,13 @@ fun MessageBox(
 
 /** A pinned bar for a screen's main action, kept clear of the navigation bar and display cutouts. */
 @Composable
-fun BottomActionBar(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
-    Surface(modifier = modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.background) {
+fun BottomActionBar(
+    modifier: Modifier = Modifier,
+    color: Color = MaterialTheme.colorScheme.background,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    Surface(modifier = modifier.fillMaxWidth(), color = color, contentColor = MaterialTheme.colorScheme.onBackground) {
+        LightLine()
         Column(
             Modifier
                 .fillMaxWidth()
@@ -393,6 +473,7 @@ fun HintCard(text: String, onDismiss: () -> Unit, modifier: Modifier = Modifier)
         shape = MaterialTheme.shapes.small,
         color = MaterialTheme.colorScheme.secondaryContainer,
         contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary),
     ) {
         Row(Modifier.padding(start = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Icon(Icons.Rounded.Lightbulb, contentDescription = null, modifier = Modifier.size(20.dp))
@@ -451,6 +532,12 @@ fun ChoiceChip(
             selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
             selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
             selectedLeadingIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
+        ),
+        border = FilterChipDefaults.filterChipBorder(
+            enabled = true, selected = selected,
+            borderColor = MaterialTheme.colorScheme.outline,
+            selectedBorderColor = MaterialTheme.colorScheme.primary,
+            selectedBorderWidth = 1.5.dp,
         ),
         modifier = Modifier.heightIn(min = 48.dp).then(if (spoken == null) Modifier else Modifier.semantics { contentDescription = spoken }),
     )

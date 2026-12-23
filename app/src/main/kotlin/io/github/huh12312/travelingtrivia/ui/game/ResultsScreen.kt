@@ -6,6 +6,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.slideInVertically
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -22,7 +23,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.shape.CutCornerShape
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -43,7 +44,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.pluralStringResource
@@ -69,6 +70,9 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
+import io.github.huh12312.travelingtrivia.ui.theme.neonGlow
+import io.github.huh12312.travelingtrivia.ui.theme.neonHorizon
+import io.github.huh12312.travelingtrivia.ui.theme.neonShadow
 import kotlinx.coroutines.delay
 
 /**
@@ -131,7 +135,8 @@ fun ResultsScreen(
                     androidx.compose.animation.AnimatedVisibility(visible = podiumStep >= 3, enter = fadeIn(tween(300))) {
                         Text(
                             title,
-                            style = if (layout.short) MaterialTheme.typography.headlineMedium else TriviaType.winner,
+                            style = (if (layout.short) MaterialTheme.typography.headlineMedium else TriviaType.winner)
+                                .copy(shadow = neonShadow(MaterialTheme.colorScheme.secondary)),
                             // A long name at a large font size shrinks to fit rather than losing its end.
                             autoSize = TextAutoSize.StepBased(
                                 minFontSize = 14.sp,
@@ -199,7 +204,7 @@ fun ResultsScreen(
     }
 
     Box(
-        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing),
+        Modifier.fillMaxSize().neonHorizon().windowInsetsPadding(WindowInsets.safeDrawing),
         contentAlignment = Alignment.TopCenter,
     ) {
         if (sideBySide) {
@@ -283,11 +288,8 @@ private fun PodiumStep(entry: Pair<PlayerState, Int>?, scale: Float, visible: Bo
     Box(modifier.widthIn(max = 150.dp).fillMaxHeight(), contentAlignment = Alignment.BottomCenter) {
         val (player, place) = entry ?: return@Box
         val height = when (place) { 1 -> 116.dp; 2 -> 84.dp; else -> 60.dp } * scale
-        val (color, onColor) = when (place) {
-            1 -> scheme.secondary to scheme.onSecondary
-            2 -> scheme.primaryContainer to scheme.onPrimaryContainer
-            else -> scheme.surfaceVariant to scheme.onSurface
-        }
+        val light = when (place) { 1 -> scheme.secondary; 2 -> scheme.primary; else -> scheme.tertiary }
+        val block = CutCornerShape(topStart = 14.dp, topEnd = 14.dp)
         val spoken = pluralStringResource(R.plurals.podium_spoken, player.score, place, player.name, player.score)
         AnimatedVisibility(
             visible = visible,
@@ -302,10 +304,17 @@ private fun PodiumStep(entry: Pair<PlayerState, Int>?, scale: Float, visible: Bo
                 Text(player.score.toString(), style = TriviaType.scoreNumber, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(4.dp))
                 Box(
-                    Modifier.fillMaxWidth().height(height).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp)).background(color),
+                    Modifier
+                        .fillMaxWidth()
+                        .height(height)
+                        .then(if (place == 1) Modifier.neonGlow(block, light) else Modifier)
+                        .background(scheme.surface, block)
+                        // Lit from the top edge down.
+                        .background(Brush.verticalGradient(listOf(light.copy(alpha = 0.42f), light.copy(alpha = 0.06f))), block)
+                        .border(1.5.dp, light, block),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text(place.toString(), style = MaterialTheme.typography.headlineMedium, color = onColor)
+                    Text(place.toString(), style = MaterialTheme.typography.headlineLarge, color = scheme.onSurface)
                 }
             }
         }

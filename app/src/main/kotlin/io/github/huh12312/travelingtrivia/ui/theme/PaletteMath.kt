@@ -14,7 +14,11 @@ object PaletteMath {
     private const val MIN_CONTRAST = 4.5
     private const val WHITE = 0xFFFFFF
 
-    data class Generated(val hue: Int, val primary: Int, val dark: Int, val accent: Int)
+    /** The dark scheme's cards, and what a neon colour is seen against at worst: a highlighted row. */
+    const val NIGHT = 0x0A1424
+    private const val NIGHT_BRIGHTEST = 0x073B4F
+
+    data class Generated(val hue: Int, val primary: Int, val dark: Int, val accent: Int, val neon: Int)
 
     /** The slot a pack id hashes to, before avoiding its neighbours: a multiple of 30 in 0..330. */
     fun baseHue(packId: String): Int = Math.floorMod(packId.hashCode(), HUE_SLOTS) * HUE_STEP
@@ -62,8 +66,31 @@ object PaletteMath {
             primary = primary,
             dark = hslToRgb(hue.toDouble(), 0.45, 0.16),
             accent = hslToRgb((hue + 40.0) % 360.0, 0.80, 0.80),
+            neon = neonFor(hue),
         )
     }
+
+    /** [hue] as light in the dark: as strong as it can be while it still reads at 4.5:1 on every dark surface. */
+    private fun neonFor(hue: Int): Int {
+        var lightness = 0.60
+        while (contrast(hslToRgb(hue.toDouble(), 0.90, lightness), NIGHT_BRIGHTEST) < MIN_CONTRAST && lightness < 0.95) lightness += 0.01
+        return hslToRgb(hue.toDouble(), 0.90, lightness)
+    }
+
+    /** [share] of [color] over [ground]. */
+    fun mix(ground: Int, color: Int, share: Double): Int {
+        fun channel(shift: Int): Int {
+            val g = ground shr shift and 0xFF
+            return (g + ((color shr shift and 0xFF) - g) * share).roundToInt() shl shift
+        }
+        return channel(16) or channel(8) or channel(0)
+    }
+
+    /** What a neon outline or icon encloses on a dark ground: the night with a breath of [neon] in it. */
+    fun unlit(neon: Int): Int = mix(NIGHT, neon, 0.16)
+
+    /** The same on a light ground. */
+    fun tinted(color: Int): Int = mix(WHITE, color, 0.09)
 
     fun hueOf(rgb: Int): Int {
         val r = (rgb shr 16 and 0xFF) / 255.0

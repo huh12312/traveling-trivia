@@ -11,10 +11,10 @@ import io.github.huh12312.travelingtrivia.R
 
 // Both fonts are bundled variable fonts (SIL OFL 1.1, see /licenses), so no Play services are needed.
 
-private fun fredoka(weight: FontWeight) = Font(
-    R.font.fredoka,
+private fun oxanium(weight: FontWeight) = Font(
+    R.font.oxanium,
     weight = weight,
-    variationSettings = FontVariation.Settings(FontVariation.weight(weight.weight), FontVariation.width(100f)),
+    variationSettings = FontVariation.Settings(FontVariation.weight(weight.weight)),
 )
 
 private fun atkinson(weight: FontWeight) = Font(
@@ -24,7 +24,7 @@ private fun atkinson(weight: FontWeight) = Font(
 )
 
 /** Display text and numerals. */
-val Fredoka = FontFamily(fredoka(FontWeight.Medium), fredoka(FontWeight.SemiBold), fredoka(FontWeight.Bold))
+val Oxanium = FontFamily(oxanium(FontWeight.Medium), oxanium(FontWeight.SemiBold), oxanium(FontWeight.Bold))
 
 /** Questions and body text. */
 val Atkinson = FontFamily(
@@ -37,7 +37,7 @@ val Atkinson = FontFamily(
 private const val TABULAR = "tnum"
 
 private fun display(size: Int, line: Int) = TextStyle(
-    fontFamily = Fredoka, fontWeight = FontWeight.SemiBold, fontSize = size.sp, lineHeight = line.sp,
+    fontFamily = Oxanium, fontWeight = FontWeight.SemiBold, fontSize = size.sp, lineHeight = line.sp,
 )
 
 private fun body(size: Int, line: Int, weight: FontWeight = FontWeight.Normal) = TextStyle(

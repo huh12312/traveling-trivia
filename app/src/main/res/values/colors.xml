@@ -1,3 +1,6 @@
 <resources>
-    <color name="window_background">#FBF8F3</color>
+    <!-- The neon background of ui/theme/Color.kt, which the app opens with whatever the system is set to. -->
+    <color name="window_background">#050A14</color>
+    <!-- The black the logo is painted on. -->
+    <color name="logo_ground">#00040C</color>
 </resources>

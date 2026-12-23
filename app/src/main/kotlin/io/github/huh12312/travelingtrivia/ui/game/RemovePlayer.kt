@@ -10,7 +10,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.PersonRemove
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -30,6 +29,7 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.session.PlayerState
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 
 /**
  * Who this player may remove: for the host everyone else, including those who lost their connection; for others nobody.
@@ -53,7 +53,7 @@ fun RemovePlayerButton(room: RoomSnapshot, onClick: () -> Unit) {
 
 @Composable
 fun ChoosePlayerToRemoveDialog(players: List<PlayerState>, onDismiss: () -> Unit, onChoose: (PlayerState) -> Unit) {
-    AlertDialog(
+    TriviaDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.remove_player)) },
         text = {
@@ -85,7 +85,7 @@ fun ChoosePlayerToRemoveDialog(players: List<PlayerState>, onDismiss: () -> Unit
 
 @Composable
 fun ConfirmRemovePlayerDialog(player: PlayerState, onDismiss: () -> Unit, onConfirm: () -> Unit) {
-    AlertDialog(
+    TriviaDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.remove_player_title, player.name)) },
         text = { Text(stringResource(R.string.remove_player_body)) },

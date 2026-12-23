@@ -76,6 +76,7 @@ import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.components.litEdge
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 import io.github.huh12312.travelingtrivia.ui.game.hintText
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
@@ -297,7 +298,7 @@ fun GameSetupScreen(
             Row(Modifier.fillMaxSize().padding(padding).padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
                 Column(Modifier.weight(0.7f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp)) { controls() }
                 Column(Modifier.weight(0.3f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                    TriviaCard(Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer, border = null) {
+                    TriviaCard(Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer, border = litEdge()) {
                         Text(stringResource(R.string.setup_summary), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
                         Spacer(Modifier.height(12.dp))
                         ConfigSummary(draft, named.map { it.name }, multiplayer, actualQuestions = actual.takeIf { canStart })

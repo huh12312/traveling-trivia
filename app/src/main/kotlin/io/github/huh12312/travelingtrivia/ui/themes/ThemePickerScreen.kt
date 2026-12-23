@@ -1,6 +1,8 @@
 package io.github.huh12312.travelingtrivia.ui.themes
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.horizontalScroll
@@ -45,7 +47,6 @@ import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.OutlinedFlag
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.SearchOff
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -107,7 +108,9 @@ import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
@@ -348,7 +351,7 @@ fun ThemePickerScreen(
 
     val managed = installed?.firstOrNull { it.id == manageId }
     if (managed != null) {
-        ModalBottomSheet(onDismissRequest = { manageId = null }, containerColor = MaterialTheme.colorScheme.surface) {
+        ModalBottomSheet(onDismissRequest = { manageId = null }, containerColor = MaterialTheme.colorScheme.surface, dragHandle = { SheetHandle() }) {
             ThemeDetails(
                 pack = managed,
                 palette = palettes[managed.id, managed.name],
@@ -366,7 +369,7 @@ fun ThemePickerScreen(
     val deleting = installed?.firstOrNull { it.id == confirmDelete }
     if (deleting != null) {
         val user = deleting.origin == PackOrigin.USER
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { confirmDelete = null },
             title = { Text(stringResource(if (user) R.string.theme_delete_title else R.string.theme_remove_added_title, deleting.name)) },
             text = {
@@ -632,7 +635,7 @@ private fun CreateThemeRow(onClick: () -> Unit) {
         spoken = stringResource(R.string.theme_spoken, title, hint),
         badge = {
             Box(
-                Modifier.size(40.dp).clip(MaterialTheme.shapes.small).background(MaterialTheme.colorScheme.primaryContainer),
+                Modifier.size(40.dp).clip(MaterialTheme.shapes.small).background(MaterialTheme.colorScheme.primaryContainer).border(1.25.dp, MaterialTheme.colorScheme.primary, MaterialTheme.shapes.small),
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(Icons.Rounded.Add, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer)
@@ -660,6 +663,7 @@ private fun ThemeRowLayout(
             .fillMaxWidth()
             .clip(MaterialTheme.shapes.small)
             .background(if (highlighted) colors.primaryContainer else Color.Transparent)
+            .then(if (highlighted) Modifier.border(1.dp, colors.primary, MaterialTheme.shapes.small) else Modifier)
             .then(modifier)
             .clearAndSetSemantics { contentDescription = spoken }
             .heightIn(min = 60.dp)
@@ -715,7 +719,7 @@ private fun ThemeDetails(
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Difficulty.entries.forEach { level ->
                 val n = pack.pack.questions.count { it.difficulty == level }
-                Surface(shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceVariant, modifier = Modifier.weight(1f)) {
+                Surface(shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceVariant, border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.weight(1f)) {
                     Column(Modifier.padding(vertical = 10.dp, horizontal = 4.dp).semantics(mergeDescendants = true) { }, horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(n.toString(), style = TriviaType.scoreNumber.copy(fontSize = MaterialTheme.typography.titleLarge.fontSize))
                         Text(difficultyLabel(level), style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)

@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.ui.multiplayer
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -32,6 +33,7 @@ import io.github.huh12312.travelingtrivia.core.share.ThemeSharing
 import io.github.huh12312.travelingtrivia.game.ThemeOffer
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.theme.ButtonShape
 
 /** "20 questions", or "5 added questions" for what the host put into a theme that everyone has. */
 @Composable
@@ -93,7 +95,7 @@ private fun OfferRow(offer: ThemeOffer, onSave: () -> Unit) {
     val button: @Composable () -> Unit = {
         if (offer.canSave) {
             val spoken = stringResource(if (failed) R.string.offer_retry_named else R.string.offer_save_named, name)
-            FilledTonalButton(onClick = onSave, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = spoken }) {
+            FilledTonalButton(onClick = onSave, shape = ButtonShape, border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary), modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = spoken }) {
                 Text(stringResource(if (failed) R.string.offer_retry else R.string.offer_save))
             }
         }

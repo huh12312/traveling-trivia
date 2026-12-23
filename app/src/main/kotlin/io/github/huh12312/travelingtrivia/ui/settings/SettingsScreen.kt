@@ -1,6 +1,8 @@
 package io.github.huh12312.travelingtrivia.ui.settings
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -24,6 +26,7 @@ import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.input.TextFieldState
 import androidx.compose.foundation.text.input.TextObfuscationMode
@@ -36,6 +39,7 @@ import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Cancel
 import androidx.compose.material.icons.rounded.Casino
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Contrast
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.RecordVoiceOver
@@ -43,9 +47,7 @@ import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.VisibilityOff
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -67,6 +69,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
@@ -84,14 +87,17 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.data.AppSettings
+import io.github.huh12312.travelingtrivia.data.Appearance
 import io.github.huh12312.travelingtrivia.data.NameGenerator
 import io.github.huh12312.travelingtrivia.llm.LlmDefaults
 import io.github.huh12312.travelingtrivia.llm.LlmProvider
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.setup.timerLabel
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
@@ -102,6 +108,7 @@ import kotlin.random.Random
 
 enum class SettingsSection(val title: Int, val icon: ImageVector) {
     PLAYER(R.string.settings_player, Icons.Rounded.Person),
+    APPEARANCE(R.string.settings_appearance, Icons.Rounded.Contrast),
     PLAY(R.string.settings_play, Icons.Rounded.SportsEsports),
     VOICE(R.string.settings_voice, Icons.Rounded.RecordVoiceOver),
     AI(R.string.settings_ai, Icons.Rounded.AutoAwesome),
@@ -138,6 +145,7 @@ fun SettingsScreen(
         val section: @Composable (SettingsSection) -> Unit = { which ->
             when (which) {
                 SettingsSection.PLAYER -> PlayerSection(container, current)
+                SettingsSection.APPEARANCE -> AppearanceSection(container, current)
                 SettingsSection.PLAY -> PlaySection(container, current)
                 SettingsSection.VOICE -> VoiceSection(container, current)
                 SettingsSection.AI -> AiSection(ai, current)
@@ -159,6 +167,7 @@ fun SettingsScreen(
                             shape = MaterialTheme.shapes.medium,
                             color = if (on) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.background,
                             contentColor = if (on) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onBackground,
+                            border = if (on) BorderStroke(1.dp, MaterialTheme.colorScheme.primary) else null,
                             modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).selectable(selected = on, role = Role.Tab) { selected = s },
                         ) {
                             Row(Modifier.padding(horizontal = 16.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -250,6 +259,31 @@ private fun PlayerSection(container: AppContainer, settings: AppSettings) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
+private fun AppearanceSection(container: AppContainer, settings: AppSettings) {
+    TriviaCard(Modifier.fillMaxWidth()) {
+        Text(stringResource(R.string.appearance_hint), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Spacer(Modifier.height(8.dp))
+        FlowRow(
+            Modifier.selectableGroup(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            Appearance.entries.forEach { choice ->
+                val label = when (choice) {
+                    Appearance.NEON -> R.string.appearance_neon
+                    Appearance.LIGHT -> R.string.appearance_light
+                    Appearance.SYSTEM -> R.string.appearance_system
+                }
+                ChoiceChip(stringResource(label), settings.appearance == choice) {
+                    container.scope.launch { container.settings.setAppearance(choice) }
+                }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
 private fun PlaySection(container: AppContainer, settings: AppSettings) {
     TriviaCard(Modifier.fillMaxWidth()) {
         Text(stringResource(R.string.settings_timer), style = MaterialTheme.typography.titleMedium)
@@ -258,13 +292,7 @@ private fun PlaySection(container: AppContainer, settings: AppSettings) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             TimerChoices.forEach { seconds ->
                 val on = settings.lastSetup.secondsPerQuestion == seconds || (seconds == 0 && settings.lastSetup.secondsPerQuestion < 0)
-                FilterChip(
-                    selected = on,
-                    onClick = { container.scope.launch { container.settings.setSecondsPerQuestion(seconds) } },
-                    label = { Text(timerLabel(seconds), style = MaterialTheme.typography.labelLarge) },
-                    leadingIcon = if (on) ({ Icon(Icons.Rounded.CheckCircle, contentDescription = null, modifier = Modifier.size(18.dp)) }) else null,
-                    modifier = Modifier.heightIn(min = 48.dp),
-                )
+                ChoiceChip(timerLabel(seconds), on) { container.scope.launch { container.settings.setSecondsPerQuestion(seconds) } }
             }
         }
         Spacer(Modifier.height(12.dp))
@@ -424,7 +452,7 @@ private fun AiSection(vm: AiSettingsViewModel, settings: AppSettings) {
     }
 
     if (confirmRemove) {
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { confirmRemove = false },
             title = { Text(stringResource(R.string.settings_ai_remove_title, provider.displayName)) },
             text = { Text(stringResource(R.string.settings_ai_remove_body)) },
@@ -481,7 +509,7 @@ private fun KeyTestResult(test: KeyTest) {
 @Composable
 private fun ModelPickerDialog(state: ModelList, current: String, onPick: (String) -> Unit, onDismiss: () -> Unit) {
     var filter by rememberSaveable { mutableStateOf("") }
-    AlertDialog(
+    TriviaDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.settings_ai_choose_model)) },
         text = {
@@ -533,12 +561,13 @@ private fun AboutSection() {
     var licence by rememberSaveable { mutableStateOf<String?>(null) }
     TriviaCard(Modifier.fillMaxWidth()) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Image(painterResource(R.drawable.logo), contentDescription = stringResource(R.string.app_name), modifier = Modifier.size(144.dp).align(Alignment.CenterHorizontally))
             Text(stringResource(R.string.about_version, version), style = MaterialTheme.typography.titleMedium)
             Text(stringResource(R.string.about_disclaimer), style = MaterialTheme.typography.bodyLarge)
             Text(stringResource(R.string.about_privacy), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Text(stringResource(R.string.about_fonts), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                TextButton(onClick = { licence = "Fredoka-OFL.txt" }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.about_licence_fredoka)) }
+                TextButton(onClick = { licence = "Oxanium-OFL.txt" }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.about_licence_oxanium)) }
                 TextButton(onClick = { licence = "AtkinsonHyperlegibleNext-OFL.txt" }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.about_licence_atkinson)) }
             }
             Text(stringResource(R.string.about_libraries), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -551,7 +580,7 @@ private fun AboutSection() {
                 runCatching { context.assets.open(file).bufferedReader().use { it.readText() } }.getOrDefault("")
             }
         }
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { licence = null },
             title = { Text(stringResource(R.string.about_licence_title)) },
             text = {

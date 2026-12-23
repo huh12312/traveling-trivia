@@ -30,6 +30,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -48,6 +49,7 @@ import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
 import io.github.huh12312.travelingtrivia.ui.theme.TileShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
+import io.github.huh12312.travelingtrivia.ui.theme.neonGlow
 
 enum class TileState {
     /** Open for a tap. */
@@ -59,7 +61,7 @@ enum class TileState {
     /** The player's locked-in pick, before the reveal. */
     CHOSEN,
 
-    /** Not picked; fades to 40% once the player has locked in. */
+    /** Not picked; fades once the player has locked in, but stays readable. */
     FADED,
 
     /** Reveal: the right answer. */
@@ -77,6 +79,7 @@ data class TilePicker(val name: String, val id: String, val isYou: Boolean)
 
 private const val MAX_PICKERS = 5
 private const val MAX_BADGE_GROWTH = 1.5f
+private const val FADED_ALPHA = 0.55f
 
 /**
  * One multiple-choice answer. Colour is never the only cue: the tile always shows its letter in its own
@@ -101,16 +104,18 @@ fun AnswerTile(
     val container: Color
     val content: Color
     val border: BorderStroke
+    val own = if (colors.isDark) style.dark else style.light
     when (state) {
         TileState.OPEN, TileState.FADED -> {
-            container = style.color
-            content = style.onColor
-            border = BorderStroke(2.dp, scheme.outline)
+            container = own.fill
+            content = scheme.onSurface
+            border = BorderStroke(2.dp, own.edge)
         }
+        // Picked: the outline's colour floods the tile.
         TileState.SENDING, TileState.CHOSEN -> {
-            container = style.color
-            content = style.onColor
-            border = BorderStroke(4.dp, scheme.onBackground)
+            container = own.edge
+            content = own.ink
+            border = BorderStroke(3.dp, scheme.onBackground)
         }
         TileState.CORRECT -> {
             container = colors.success
@@ -178,12 +183,21 @@ fun AnswerTile(
         modifier = modifier
             .heightIn(min = minHeight)
             .graphicsLayer {
-                alpha = if (state == TileState.FADED) 0.4f else 1f
+                alpha = if (state == TileState.FADED) FADED_ALPHA else 1f
                 scaleX = scale.value
                 scaleY = scale.value
                 translationX = shake.value * shakePx
+                // Kept as a picture while the clock runs next to it: cut corners cost more to draw than round ones.
+                if (state == TileState.OPEN) compositingStrategy = CompositingStrategy.Offscreen
             }
             .pressScale(interaction)
+            .then(
+                when (state) {
+                    TileState.CHOSEN -> Modifier.neonGlow(TileShape, own.edge)
+                    TileState.CORRECT -> Modifier.neonGlow(TileShape, colors.success)
+                    else -> Modifier
+                },
+            )
             .semantics(mergeDescendants = true) {
                 contentDescription = label
                 role = Role.Button
@@ -200,7 +214,13 @@ fun AnswerTile(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            LetterBadge(style, onTile = content, tile = container, outlined = state == TileState.NEUTRAL || state == TileState.WRONG_PICK)
+            val lit = state == TileState.OPEN || state == TileState.FADED
+            LetterBadge(
+                style,
+                onTile = if (lit) own.edge else content,
+                tile = if (lit) own.ink else container,
+                outlined = state == TileState.NEUTRAL || state == TileState.WRONG_PICK,
+            )
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(text, style = TriviaType.answer)
                 if (pickers.isNotEmpty()) Pickers(pickers, ring = content)

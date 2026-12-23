@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Those of the main app's neon look, which is dark whatever the system is set to. -->
 <resources>
-    <color name="background">#FBF8F3</color>
-    <color name="accent">#3F3CBB</color>
+    <color name="background">#050A14</color>
+    <color name="surface">#12233A</color>
+    <color name="text">#E6F6FF</color>
+    <color name="quiet_text">#A8C3D8</color>
+    <color name="accent">#35E0FF</color>
 </resources>

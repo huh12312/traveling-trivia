@@ -345,6 +345,11 @@
 
     <!-- Settings -->
     <string name="settings_player">Player</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="appearance_hint">Light is easier to read in bright sunlight. Follow system is Neon whenever this device is in dark mode.</string>
+    <string name="appearance_neon">Neon</string>
+    <string name="appearance_light">Light</string>
+    <string name="appearance_system">Follow system</string>
     <string name="settings_play">Play</string>
     <string name="settings_ai">AI question writer</string>
     <string name="settings_about">About</string>
@@ -379,8 +384,8 @@
     <string name="about_version">Traveling Trivia %1$s</string>
     <string name="about_disclaimer">An unofficial, fan-made trivia game. It is not affiliated with, endorsed by or sponsored by the owners of any franchise its questions are about. All names belong to their respective owners.</string>
     <string name="about_privacy">No accounts, no ads, no analytics. Games run on your own devices.</string>
-    <string name="about_fonts">Set in Fredoka and Atkinson Hyperlegible Next, both under the SIL Open Font License 1.1.</string>
-    <string name="about_licence_fredoka">Fredoka licence</string>
+    <string name="about_fonts">Set in Oxanium and Atkinson Hyperlegible Next, both under the SIL Open Font License 1.1.</string>
+    <string name="about_licence_oxanium">Oxanium licence</string>
     <string name="about_licence_atkinson">Atkinson licence</string>
     <string name="about_licence_title">Font licence</string>
     <string name="about_libraries">Built with Kotlin, Jetpack Compose, kotlinx.coroutines, kotlinx.serialization, Ktor and OkHttp (Apache License 2.0).</string>

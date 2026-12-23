@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.ui.home
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -14,14 +15,12 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -37,7 +36,6 @@ import androidx.compose.material.icons.rounded.Groups
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material.icons.rounded.Wifi
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -78,14 +76,17 @@ import io.github.huh12312.travelingtrivia.game.GenerationUi
 import io.github.huh12312.travelingtrivia.game.QuickPlay
 import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
-import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.multiplayer.NearbyGamesPanel
 import io.github.huh12312.travelingtrivia.ui.setup.answerModeLabel
 import io.github.huh12312.travelingtrivia.ui.setup.difficultiesLabel
 import io.github.huh12312.travelingtrivia.ui.setup.timerLabel
+import io.github.huh12312.travelingtrivia.ui.theme.TagShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
+import io.github.huh12312.travelingtrivia.ui.theme.neonGlow
+import io.github.huh12312.travelingtrivia.ui.theme.neonHorizon
 import kotlinx.coroutines.launch
 import kotlin.random.Random
 
@@ -121,7 +122,7 @@ fun HomeScreen(
             when {
                 quick != null -> QuickPlayButton(quick) { onQuickPlay(quick.config) }
                 // Hold its place while the themes load, so the buttons below do not jump.
-                packs == null && lastSetup?.packIds?.isNotEmpty() == true -> SkeletonBlock(Modifier.fillMaxWidth().height(76.dp))
+                packs == null && lastSetup?.packIds?.isNotEmpty() == true -> Spacer(Modifier.height(76.dp))
             }
             TriviaButton(stringResource(R.string.home_play_solo), onSolo, Modifier.fillMaxWidth(), icon = Icons.Rounded.Person, minHeight = 64.dp)
             TriviaButton(stringResource(R.string.home_host), onHost, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL, icon = Icons.Rounded.Groups, minHeight = 64.dp)
@@ -140,21 +141,13 @@ fun HomeScreen(
     }
     val header: @Composable () -> Unit = {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            val markSize = if (layout.short) 64.dp else 104.dp
-            Box(
-                Modifier.size(markSize).clip(RoundedCornerShape(28)).background(MaterialTheme.colorScheme.primary),
-                contentAlignment = Alignment.Center,
-            ) {
-                // The launcher foreground keeps its art in the middle two thirds, so draw it oversized.
-                Image(painterResource(R.drawable.ic_launcher_foreground), contentDescription = null, modifier = Modifier.requiredSize(markSize * 1.5f))
-            }
-            Spacer(Modifier.height(16.dp))
-            Text(
-                stringResource(R.string.app_name),
-                style = if (layout.short) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.displaySmall,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.semantics { heading() },
+            // The logo is the app's name as well, so it is the heading.
+            Image(
+                painterResource(R.drawable.logo),
+                contentDescription = stringResource(R.string.app_name),
+                modifier = Modifier.size(if (layout.short) 132.dp else 208.dp).semantics { heading() },
             )
+            Spacer(Modifier.height(8.dp))
             Text(
                 stringResource(R.string.home_tagline),
                 style = MaterialTheme.typography.bodyLarge,
@@ -168,7 +161,7 @@ fun HomeScreen(
     val generationBanner: @Composable () -> Unit = { GenerationBanner(generation, onOpenGeneration) }
 
     Box(
-        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing),
+        Modifier.fillMaxSize().neonHorizon().windowInsetsPadding(WindowInsets.safeDrawing),
         contentAlignment = Alignment.TopCenter,
     ) {
         if (layout.expanded) {
@@ -243,7 +236,7 @@ private fun QuickPlayButton(quick: QuickPlay, onClick: () -> Unit) {
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.secondary,
         contentColor = MaterialTheme.colorScheme.onSecondary,
-        modifier = Modifier.fillMaxWidth().heightIn(min = 76.dp).semantics(mergeDescendants = true) { role = Role.Button },
+        modifier = Modifier.fillMaxWidth().heightIn(min = 76.dp).neonGlow(MaterialTheme.shapes.medium, MaterialTheme.colorScheme.secondary).semantics(mergeDescendants = true) { role = Role.Button },
     ) {
         Row(Modifier.padding(horizontal = 20.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
             Icon(Icons.Rounded.Bolt, contentDescription = null, modifier = Modifier.size(28.dp))
@@ -283,9 +276,10 @@ private fun PlayerChip(name: String, onEdit: () -> Unit) {
     val label = stringResource(R.string.home_playing_as_edit, name)
     Surface(
         onClick = onEdit,
-        shape = CircleShape,
-        color = MaterialTheme.colorScheme.surfaceVariant,
+        shape = TagShape,
+        color = MaterialTheme.colorScheme.surfaceContainer,
         contentColor = MaterialTheme.colorScheme.onSurface,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
         modifier = Modifier.heightIn(min = 48.dp).semantics(mergeDescendants = true) {
             contentDescription = label
             role = Role.Button
@@ -312,6 +306,7 @@ private fun GenerationBanner(state: GenerationUi, onOpen: () -> Unit) {
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.secondaryContainer,
         contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary),
         modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
     ) {
         Row(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -327,7 +322,7 @@ private fun GenerationBanner(state: GenerationUi, onOpen: () -> Unit) {
 fun NameDialog(current: String, onDismiss: () -> Unit, onSave: (String) -> Unit) {
     var name by rememberSaveable { mutableStateOf(current) }
     val clean = NameGenerator.clean(name)
-    AlertDialog(
+    TriviaDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.name_dialog_title)) },
         text = {

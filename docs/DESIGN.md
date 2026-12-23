@@ -10,83 +10,106 @@ No franchise artwork, logos or trade dress anywhere: each theme gets an original
 
 ## 1. Direction
 
-A quiz night that fits in a backpack: warm paper-and-ink neutrals, one indigo accent, each theme's
-colour tinting its game like a ticket.
+Night drive: light on a dark road. The look is drawn from the owner's logo (`docs/brand/traveling-trivia-logo.png`): a deep navy
+ground, cyan light for what is there, orange for what matters now, thin luminous lines and cut corners like the logo's banner.
+Beyond the logo, only the general vocabulary of neon science fiction is used (outlines, a horizon, a grid, light trails). No film's
+lettering, vehicles, characters or suits, and no other quiz product's look.
 
 1. **One task per screen.** A phone screen asks the player to pick, or to type, never both.
 2. **Read first, then race.** Never make the player fight an animation while the clock runs.
 3. **Never colour alone.** Every state also has a letter, icon or word.
 4. **Pace over spectacle.** Interstitials are short and skippable by the host.
+5. **Legibility beats atmosphere.** Text sits on a flat surface. Glow and grid stay behind it or outside its edges.
+
+**The logo** is on Home, in Settings under About, on the TV page's waiting screens, on the web page and in the README. The launcher icon is
+the same artwork: its neon frame is 52 of the adaptive icon's 108 dp, inside the 66 dp circle every mask leaves alone, on the artwork's own
+near-black. A drawn outline version (`ic_launcher_monochrome.xml`) serves themed icons. `tools/make_logo.sh` makes every size from the
+original; never edit those by hand, and never recolour, crop into or redraw the logo.
 
 ## 2. Colour
 
-| Role | Light | Dark |
-|---|---|---|
-| background | #FBF8F3 | #14131A |
-| surface | #FFFFFF | #1E1D26 |
-| surfaceVariant | #EFE9E0 | #2B2A36 |
-| primary / on | #3F3CBB / #FFFFFF | #B9B6FF / #1A1766 |
-| secondary / on | #F2A900 / #1F1400 | #FFC54D / #2B1D00 |
-| success / on | #1B7F4B / #FFFFFF | #5FD696 / #00391C |
-| error / on | #B3261E / #FFFFFF | #FFB4AB / #690005 |
-| onBackground | #1C1B22 | #E7E4EE |
-| onSurfaceVariant | #55525F | #C5C2D0 |
-| outline | #6F6B7A | #938F9E |
+Settings has **Appearance**: Neon (the default, whatever the system says), Light, and Follow system (Neon when the system is dark). Light
+is for bright sunlight and for eyes that prefer dark on light. It has the same shapes and the same accents, deep enough to be text on white, and no glow.
 
-Amber (secondary) is a fill, never text on a light background.
-
-**Answer tiles** (same in light and dark):
-
-| Tile | Colour | Text | Badge shape |
+| Role | Neon | Light | Used for |
 |---|---|---|---|
-| A | Cobalt #1447C8 | white | circle |
-| B | Sun #F7CB2D | #1B1B1F | hexagon |
-| C | Garnet #A3172E | white | square |
-| D | Aqua #6FD6E8 | #1B1B1F | four-point star |
+| background | #050A14 | #EFF6FB | every screen |
+| surface | #0A1424 | #FFFFFF | cards, sheets |
+| surfaceContainer / High / Highest | #0E1B2E / #12233A / #182C46 | #E6F0F7 / #DCE9F2 / #D0E0EB | dialogs, menus, neutral tiles, tracks |
+| primary / on | #35E0FF / #002530 | #006880 / #FFFFFF | the main button, the clock, selection, links |
+| primaryContainer / on | #073B4F / #C4F4FF | #C2EEFA / #002C38 | second-rank buttons, own row, selected rows, room code |
+| secondary / on | #FFA62B / #261300 | #9A4A00 / #FFFFFF | what matters now: Quick play, current segment, last seconds, winner, tie-break |
+| secondaryContainer / on | #4A2800 / #FFDDB3 | #FFDDB8 / #341700 | hints, update banner, chosen tab |
+| tertiary / on | #7DB2FF / #00214D | #1D55B8 / #FFFFFF | the logo's blue, third place |
+| tertiaryContainer / on | #123A73 / #D6E5FF | #D8E4FF / #001A47 | the glow on the horizon |
+| success / on | #5CE68A / #00301A | #0B6B3A / #FFFFFF | right |
+| successContainer / on | #083722 / #C6F9D6 | #C3F0D2 / #00391C | the banner for right |
+| error / on | #FF8A94 / #48000D | #B3142D / #FFFFFF | wrong, errors |
+| errorContainer / on | #4E0A18 / #FFDADD | #FFDADD / #41000A | the banner for wrong |
+| onBackground, onSurface | #E6F6FF | #071523 | text |
+| onSurfaceVariant | #A8C3D8 | #3A5266 | quiet text |
+| outline | #5A87A8 | #54738B | edges of things to press, 3:1 |
+| outlineVariant | #21405C | #B5CBDA | edges of cards, decorative |
 
-- Each tile shows its letter inside its badge shape, so colour is never the only cue.
-- Two dark and two light tiles stay distinct under simulated colour-vision deficiencies.
-- Give tiles a 2dp `outline` border (light tiles are low-contrast on the light background, dark tiles on dark).
-- No tile is green, so none reads as "correct" before the reveal.
+`Color.kt` fills every Material role. `ColorSchemeTest` holds each text role to 4.5:1 on every surface it can land on, and `outline` to 3:1.
 
-**Bundled themes [J]:**
+**More contrast:** with the system's contrast at medium or above (Android 14 and later), Neon gets a black ground, white text and brighter
+lines, Light gets black text and darker lines, and nothing glows.
 
-| Theme | Palette (primary, dark, accent) | Icon |
-|---|---|---|
-| Harry Potter | ink #1E2A4A, gold #D9A441, parchment #EBDDB8 | wand with sparkles (`AutoFixHigh`) |
-| Sailor Moon | rose #C73A7C, midnight #1B1F5E, cream #FFE9A8 | crescent (`Bedtime`) and star |
-| Lord of the Rings | moss #4F6B3A, slate #2E3436, bronze #D9953F | mountain range (`Landscape`) |
-| Pokémon | meadow #2A7D3C, spark #F6C945, pond #1F7A99 | paw print (`Pets`) |
-| Disney | twilight #5B3FA8, night #1D1B4C, starlight #F4D58D | wishing-star sparkles (`AutoAwesome`) |
-| Cars | asphalt #3A3F47, signal red #D9412B, lane yellow #F4C542 | finish flag (`SportsScore`) |
-| Shrek | swamp #5F7318, mud #3A2E1E, lily #E9D97A | fairy-tale castle (`Castle`) |
-| Frozen | glacier #1F6CA6, fjord #14284B, frost #DDF1FA | snowflake (`AcUnit`) |
-| Pixar | lagoon #0E7C86, dusk #17324A, sunbeam #FFD166 | friendly robot (`SmartToy`) |
-| Super Mario | brick red #B52B2B, soil #5A3A22, coin #F7C948 | gamepad (`SportsEsports`) |
-| The Legend of Zelda | bronze #8A5A1C, deep wood #1F3A2E, glade #BFE3D0 | shield (`Shield`) |
-| Futurama | ember #D3340A, plum #3B1D4A, mint #C9F2E7 | rocket (`RocketLaunch`) |
-| Rick and Morty | orchid #B21FA6, aubergine #2A1540, apricot #FFD9A0 | spiral (`Cyclone`) |
-| The Matrix | petrol #054E4E, ink #1B1F24, linen #E8D9B5 | terminal prompt (`Terminal`) |
-| Marvel Movies | wine #6E0C1E, damson #2B1626, peach #FFCF99 | lightning bolt (`Bolt`) |
-| DC Movies | moss gold #7E6B00, night #1C2230, cream #F3EBC8 | city skyline (`LocationCity`) |
-| 2000s Movies | lavender #7166B3, night #23233F, apricot #FFE0B8 | clapperboard (`Movie`) |
-| Entertainment | terracotta #AD5837, maroon #3B1A22, butter #FFE9B0 | theatre masks (`TheaterComedy`) |
-| Pop Culture | raspberry #B21B52, plum #3A1230, lemon #FFE27A | flame (`Whatshot`) |
-| The Big Bang Theory | rosewood #9E4C5C, navy #2C2A4A, custard #FFE3A3 | linked nodes (`Hub`) |
-| Battlestar Galactica | gunmetal #646B87, midnight #1A2130, peach #F7D3A6 | satellite (`SatelliteAlt`) |
-| Breaking Bad | sand #7D6946, cactus #2F3B1F, straw #F5E08A | microscope (`Biotech`) |
-| American History | chestnut #6F3A24, navy #22304F, parchment #F0DFC0 | columned building (`AccountBalance`) |
-| World History | mulberry #4F1F48, dusk #2A1D2E, vellum #E9D3A8 | quill and scroll (`HistoryEdu`) |
-| Geography | fern #397E0C, pine #1D3322, sand #F6E3A1 | globe (`Public`) |
-| Science & Nature | petrol blue #0B5270, ink #10314A, lime #D4F27A | flask (`Science`) |
-| Artificial Intelligence | ultramarine #4030DC, midnight #1A1A55, mint #A8F0E0 | chip (`Memory`) |
-| Arts & Literature | crimson #CE2149, ink #2B2238, blush #FFE6C7 | painter's palette (`Palette`) |
-| Sports & Leisure | cobalt #1767D4, navy #14264F, lime #D9F36B | soccer ball (`SportsSoccer`) |
-| International Cuisines | paprika #B45400, cocoa #3D2314, saffron #FFE08A | fork and knife (`Restaurant`) |
-| Financial Services | bottle green #08421C, spruce #12302A, gold #F2D479 | piggy bank (`Savings`) |
-| Corporate America | mauve #94498A, aubergine #241C33, peach #FFD3B0 | briefcase (`BusinessCenter`) |
+**Answer tiles.** An open tile is outlined in its colour over a breath of it, with the answer in ordinary text colour. The picked tile fills with the
+colour. The badge is always filled.
 
-Each first colour takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
+| Tile | Neon edge / inside | Light edge / inside | Badge shape |
+|---|---|---|---|
+| A | Blue #2E9BFF / #102A47 | #1533C9 / #EAEDFA | circle |
+| B | Yellow #FFD61F / #313323 | #7D5C00 / #F3F0E8 | hexagon |
+| C | Magenta #FF35A8 / #311939 | #7A0550 / #F3E8EF | square |
+| D | Ice #BCF8FF / #263847 | #007894 / #E8F3F5 | four-point star |
+
+- Text on a tile, open or picked, is at least 4.5:1, and an edge at least 3:1 against both sides.
+- Each tile shows its letter inside its badge shape, so colour is never the only cue. The four also differ in brightness, and stay
+  apart under simulated colour-vision deficiencies (`PaletteMathTest`).
+- No tile is green, so none reads as "correct" before the reveal. None is orange, which means "now".
+
+**Bundled themes [J].** On dark surfaces a theme is its neon colour: icon and thin outline over a breath of the same. On light ones the badge is
+filled with the palette's first colour and the icon takes its lightest.
+
+| Theme | Neon | Light palette (primary, dark, accent) | Icon |
+|---|---|---|---|
+| Harry Potter | candlelight #FEDB74 | ink #1E2A4A, gold #D9A441, parchment #EBDDB8 | wand with sparkles (`AutoFixHigh`) |
+| Sailor Moon | petal #FFA8D0 | rose #C73A7C, midnight #1B1F5E, cream #FFE9A8 | crescent (`Bedtime`) and star |
+| Lord of the Rings | moss #71AB57 | moss #4F6B3A, slate #2E3436, bronze #D9953F | mountain range (`Landscape`) |
+| Pokémon | meadow #35BB6E | meadow #2A7D3C, spark #F6C945, pond #1F7A99 | paw print (`Pets`) |
+| Disney | twilight #9F99FE | twilight #5B3FA8, night #1D1B4C, starlight #F4D58D | wishing-star sparkles (`AutoAwesome`) |
+| Cars | brake light #FB6106 | asphalt #3A3F47, signal red #D9412B, lane yellow #F4C542 | finish flag (`SportsScore`) |
+| Shrek | swamp lily #ADC806 | swamp #5F7318, mud #3A2E1E, lily #E9D97A | fairy-tale castle (`Castle`) |
+| Frozen | glacier #09BBCF | glacier #1F6CA6, fjord #14284B, frost #DDF1FA | snowflake (`AcUnit`) |
+| Pixar | lagoon #33E9D9 | lagoon #0E7C86, dusk #17324A, sunbeam #FFD166 | friendly robot (`SmartToy`) |
+| Super Mario | coral #FF9083 | brick red #B52B2B, soil #5A3A22, coin #F7C948 | gamepad (`SportsEsports`) |
+| The Legend of Zelda | glade #80E8C1 | bronze #8A5A1C, deep wood #1F3A2E, glade #BFE3D0 | shield (`Shield`) |
+| Futurama | apricot #FFAF73 | ember #D3340A, plum #3B1D4A, mint #C9F2E7 | rocket (`RocketLaunch`) |
+| Rick and Morty | orchid #E06ACF | orchid #B21FA6, aubergine #2A1540, apricot #FFD9A0 | spiral (`Cyclone`) |
+| The Matrix | aqua #52FBF0 | petrol #054E4E, ink #1B1F24, linen #E8D9B5 | terminal prompt (`Terminal`) |
+| Marvel Movies | cherry #FF6B7E | wine #6E0C1E, damson #2B1626, peach #FFCF99 | lightning bolt (`Bolt`) |
+| DC Movies | dusk blue #599DE2 | harbour #2F5F9E, night #1C2230, cream #F3EBC8 | city skyline (`LocationCity`) |
+| 2000s Movies | lavender #B7A9FE | lavender #7166B3, night #23233F, apricot #FFE0B8 | clapperboard (`Movie`) |
+| Entertainment | copper #E58F3C | terracotta #AD5837, maroon #3B1A22, butter #FFE9B0 | theatre masks (`TheaterComedy`) |
+| Pop Culture | bubblegum #F888D7 | raspberry #B21B52, plum #3A1230, lemon #FFE27A | flame (`Whatshot`) |
+| The Big Bang Theory | rosewood #E989A7 | rosewood #9E4C5C, navy #2C2A4A, custard #FFE3A3 | linked nodes (`Hub`) |
+| Battlestar Galactica | steel #97AFE3 | gunmetal #646B87, midnight #1A2130, peach #F7D3A6 | satellite (`SatelliteAlt`) |
+| Breaking Bad | straw #DAD154 | sand #7D6946, cactus #2F3B1F, straw #F5E08A | microscope (`Biotech`) |
+| American History | chestnut #C88761 | chestnut #6F3A24, navy #22304F, parchment #F0DFC0 | columned building (`AccountBalance`) |
+| World History | mulberry #F0B4F0 | mulberry #4F1F48, dusk #2A1D2E, vellum #E9D3A8 | quill and scroll (`HistoryEdu`) |
+| Geography | fern #7FF18F | fern #397E0C, pine #1D3322, sand #F6E3A1 | globe (`Public`) |
+| Science & Nature | ice #A3EBFF | petrol blue #0B5270, ink #10314A, lime #D4F27A | flask (`Science`) |
+| Artificial Intelligence | ultramarine #8788FC | ultramarine #4030DC, midnight #1A1A55, mint #A8F0E0 | chip (`Memory`) |
+| Arts & Literature | crimson #F25D88 | crimson #CE2149, ink #2B2238, blush #FFE6C7 | painter's palette (`Palette`) |
+| Sports & Leisure | sky #7EB7FE | cobalt #1767D4, navy #14264F, lime #D9F36B | soccer ball (`SportsSoccer`) |
+| International Cuisines | mustard #CCAA05 | paprika #B45400, cocoa #3D2314, saffron #FFE08A | fork and knife (`Restaurant`) |
+| Financial Services | mint #62D28A | bottle green #08421C, spruce #12302A, gold #F2D479 | piggy bank (`Savings`) |
+| Corporate America | mauve #CC83D2 | mauve #94498A, aubergine #241C33, peach #FFD3B0 | briefcase (`BusinessCenter`) |
+
+Each neon colour is at least 4.5:1 on every dark surface, so it can also be text. Each light primary takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
 red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp, a
 bat or a lettered shield, green code rain, a green portal, periodic-table tiles). The general-knowledge themes stay clear of
 board games too: no wedges or pies, and none of them has the colour a well-known trivia game gives its subject. An icon is used
@@ -96,23 +119,40 @@ once. Themes under the same heading have clearly different first colours.
 within 30° (once the bundled themes fill the wheel, only past other generated ones); derive the theme colour from that hue at a saturation/lightness that takes white text at
 4.5:1 or better; the icon is the theme's initial letter.
 
-## 3. Type and shape
+## 3. Type, shape and light
 
-- **Fonts:** Fredoka SemiBold for display text and numerals; Atkinson Hyperlegible Next for questions
-  and body. Both are bundled in `res/font` (downloadable fonts need Play services). Keep each font's
-  licence file in the repo.
+- **Fonts:** Oxanium for display text, headings, buttons and numerals; Atkinson Hyperlegible Next for questions, answers
+  and body. Oxanium's cut corners match the logo's banner, its letters stay open at small sizes, and its digits are truly tabular. It is never used for a
+  question, an explanation or a paragraph. Both are bundled in `res/font` (downloadable fonts need Play services), and again for
+  the TV page. Keep each font's licence file in the repo.
 - **Sizes [J]:** question 22/28sp, 28/36sp from 600dp width, 18sp beyond 140 characters; answers 18sp
   SemiBold; timer numeral 20sp; score rows 16sp; points delta 28sp; winner 45sp. Use tabular
   (fixed-width) digits wherever a number counts up or down.
-- **Shape [J]:** tiles 20dp, cards 24dp, sheets 28dp, chips 12dp, pill buttons. Tonal surfaces, no
-  shadows; pressed state scales to 0.97.
+- **Shape [J]:** corners are cut, not rounded. Things to press are cut at all four corners (buttons 14dp, chips and list rows 8dp, text fields 6dp).
+  Things that hold content take the logo's banner: deep cuts at the top start and bottom end, small ones at the others (cards 16/3dp, tiles
+  18/4dp, dialogs and sheets 22/6dp). Podium blocks are cut at the top. Avatars, switches, radio buttons and the four answer badges keep their own shapes.
+- **Lines:** 1dp `outlineVariant` around a card, 1.5dp `outline` around what can be pressed, 1.5dp primary around what is selected or most important, 2dp around tiles.
+- **Glow:** light spills only from what the player should look at first: the main button, the locked-in answer, the correct answer, the room code, the
+  winner. At most two or three on a screen, never on body text. It is a few translucent strokes outside the shape (`Modifier.neonGlow`) or a text shadow
+  (`neonShadow`), never a blur, so it costs the same on Android 8 as on 16.
+- **Horizon:** Home, the lobby, the final scores and the TV's waiting screens have a grid running to a horizon with two light trails (`Modifier.neonHorizon`).
+  It is drawn once, stands still, and is faint enough that a heading over it loses nothing. No question screen has it.
+
+| Do | Don't |
+|---|---|
+| Put text on a flat surface | Put body text on the grid, a gradient or a glow |
+| Keep orange for what matters now | Use orange to decorate |
+| Let one thing on a screen glow the most | Outline everything in full cyan |
+| Pair every colour with a letter, icon or word | Tell right from wrong by colour |
+| Take colours from the scheme | Write a hex value in a screen |
+| Pressed state scales to 0.97 | Animate a glow |
 
 ## 4. Screens
 
 Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns cap at 640dp.
 
-**Home** — "Quick play" (amber, with a one-line summary of what it starts) once a solo game has been set
-up before; hidden until then. Hosted games keep their own settings and never change it. Phone: three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
+**Home** — "Quick play" (orange, with a one-line summary of what it starts) once a solo game has been set
+up before; hidden until then. Hosted games keep their own settings and never change it. Phone: the logo, then three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
 Settings. Tablet: actions left, nearby games right so joining is one tap.
 
 **Theme picker** — One theme per row, 60dp or taller: a 40dp badge, the name (up to two lines) and a quiet line with the
@@ -147,13 +187,13 @@ long again, so the timer always uses the round's own length.
 
 **Progress** — One segment per question, up to 30 in one row (its own row on an upright phone, inside the
 top bar elsewhere), with "4 / 10" beside it and "Question 4 of 10" for TalkBack. The current segment is
-amber and taller. Solo colours the past ones: right is tall green, wrong is a thinner red line, missed is a
+orange and taller. Solo colours the past ones: right is tall green, wrong is a thinner red line, missed is a
 hairline, so height says it too. Multiplayer only fills them. Tie-breaks add no segment; the label becomes
 "Tie-break 1". The top bar also has a one-tap sound toggle.
 
 **Question, multiple choice** — Phone: progress and timer bar on top, question in the top third, four
 stacked tiles (64dp minimum, 12dp gaps). Tablet and landscape: 2×2 grid, 88dp tiles. One tap locks
-in; unchosen tiles fade to 40%.
+in; unchosen tiles fade to 55%.
 
 **Question, typed** — Question pinned on top; one 56dp auto-focused field (480dp wide on tablets),
 `imePadding`, keyboard action submits, autocorrect off. Near-miss spellings are accepted and the
@@ -161,7 +201,7 @@ reveal says "Accepted as …".
 
 **Answer reveal** — Same layout restyled so it looks clearly different from the question: the correct
 tile turns success with a tick, a wrong pick gets an error outline and a cross, the rest go neutral. Where the
-tiles scroll, the correct one is brought into view, along with the player's own pick if both fit.
+tiles scroll, the correct one is brought into view, along with the player's own pick if both fit; the question then slides up and fades out under the tabs.
 Bottom banner: verdict word, points (with the speed/streak split), canonical answer, explanation, and
 "Flag question". The
 button to move on is pinned; at large font sizes the text above it scrolls. Verdicts come from small pools
@@ -179,7 +219,7 @@ on sooner. Touching or scrolling holds it; a tap skips ahead; the tabs switch ba
 both at once.
 
 **Tie-break** — When first place is shared, the reveal says a tie-break is next. The round opens under an
-amber "Tie-break!" banner that names who is playing off. Everyone else sees the same question with inert,
+orange "Tie-break!" banner that names who is playing off. Everyone else sees the same question with inert,
 neutral tiles and "You're watching".
 
 **Flagging** — Asks why: wrong answer, more than one right answer, unclear wording, out of date, or (typed
@@ -211,7 +251,7 @@ answer type and timer, updating as the host changes them, with a friendly placeh
 live status; cancellable. "Double-check questions" (on by default) has a second pass re-answer every question;
 the cost confirmation includes it; survives leaving the screen. Then a review list before saving.
 
-**Settings** — List on phones; list-detail on expanded. Groups: Player; Play (timer, sound, haptics); Voice;
+**Settings** — List on phones; list-detail on expanded. Groups: Player; Appearance (Neon, Light, Follow system); Play (timer, sound, haptics); Voice;
 AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model); Help and feedback (How to play,
 Flagged questions); App updates; About. Removing a key asks first.
 
@@ -232,7 +272,7 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 
 ## 5. Motion and feedback
 
-- **Timer [J]:** a 6dp bar drains in primary, turning amber with a numeral for the last 5 s; no red,
+- **Timer [J]:** a 6dp trail of light with a bright tip drains in primary, turning orange with a numeral for the last 5 s; no red,
   no flashing. Those seconds also tick (light haptic and sound, once a second) and the numeral pulses, only
   for a player who has not answered yet. Reduced motion stops the pulse, not the ticks. Solo offers "no timer".
 - **Reveal [J]:** 400 ms hold; the correct tile pops to 1.05 and back over 300 ms; a wrong pick shakes
@@ -295,7 +335,7 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   most 10 themes, 256 KB each and 1 MB together, 15 requests per player per minute. Host, room and guest each check them with
   `ThemeSharing` and `PackValidator`. The protocol version stays 2: older builds ignore all of this and offer nothing.
 
-- **On a TV:** a read-only page for the whole room, in the app's dark theme with the same tiles and shapes, set in very
+- **On a TV:** a read-only page for the whole room, in the app's neon look (always, whatever the host's Appearance) with the same tiles and shapes, set in very
   large type and clear of the 5% a TV may cut off. It shows the answer for 5 to 9 seconds and then the scores.
   What it may show, and when, is in [TV.md](TV.md).
 - **Show on a TV:** host only. A row in the lobby, and one icon button in the top bar during the game and beside the

@@ -1,9 +1,11 @@
 package io.github.huh12312.travelingtrivia
 
+import android.graphics.Color
 import android.media.AudioManager
 import android.os.Bundle
 import android.view.WindowManager
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
@@ -17,12 +19,14 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.huh12312.travelingtrivia.data.Appearance
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.ui.nav.AppNav
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.ThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.TravelingTriviaTheme
 import io.github.huh12312.travelingtrivia.ui.theme.WindowLayout
+import io.github.huh12312.travelingtrivia.ui.theme.isDark
 
 class MainActivity : ComponentActivity() {
     @OptIn(ExperimentalMaterial3WindowSizeClassApi::class)
@@ -45,7 +49,17 @@ class MainActivity : ComponentActivity() {
                 onDispose { window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) }
             }
 
-            TravelingTriviaTheme(layout = layout) {
+            val settings by container.settings.settings.collectAsStateWithLifecycle()
+            val appearance = settings?.appearance ?: Appearance.NEON
+            // The icons in the system bars follow the app's colours, not the system's.
+            val dark = appearance.isDark()
+            DisposableEffect(dark) {
+                val bars = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark }
+                enableEdgeToEdge(bars, bars)
+                onDispose { }
+            }
+
+            TravelingTriviaTheme(layout = layout, appearance = appearance) {
                 CompositionLocalProvider(LocalThemePalettes provides palettes) {
                     // The Surface sets the default content colour, so bare text and icons are legible in dark theme too.
                     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {

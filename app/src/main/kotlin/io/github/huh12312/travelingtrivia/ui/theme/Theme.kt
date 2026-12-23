@@ -1,8 +1,11 @@
 package io.github.huh12312.travelingtrivia.ui.theme
 
+import android.app.UiModeManager
+import android.content.Context
+import android.os.Build
 import android.provider.Settings
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.shape.CutCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.windowsizeclass.WindowHeightSizeClass
@@ -18,19 +21,31 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import io.github.huh12312.travelingtrivia.data.Appearance
 
-/** Tiles 20dp, cards 24dp, sheets 28dp, chips 12dp; buttons keep Material's pill default. */
+/** Corners are cut, like the banner in the logo: two opposite ones deeply, the other two just enough not to be sharp. */
+private fun banner(deep: Dp, slight: Dp = 3.dp) = CutCornerShape(topStart = deep, topEnd = slight, bottomEnd = deep, bottomStart = slight)
+
+/** Fields 6dp, chips and rows 8dp, cards 16dp, sheets and dialogs 22dp. */
 internal val TriviaShapes = Shapes(
-    extraSmall = RoundedCornerShape(8.dp),
-    small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(24.dp),
-    large = RoundedCornerShape(24.dp),
-    extraLarge = RoundedCornerShape(28.dp),
+    extraSmall = CutCornerShape(6.dp),
+    small = CutCornerShape(8.dp),
+    medium = banner(16.dp),
+    large = banner(16.dp),
+    extraLarge = banner(22.dp, 6.dp),
 )
 
-val TileShape = RoundedCornerShape(20.dp)
+/** Answer tiles. */
+val TileShape = banner(18.dp, 4.dp)
+
+/** Buttons: all four corners alike, so the ends come to a blunt point. */
+val ButtonShape = CutCornerShape(14.dp)
+
+/** Small labels and players: a button in miniature. */
+val TagShape = CutCornerShape(10.dp)
 
 /** Where the window falls in the compact / medium / expanded breakpoints (docs/DESIGN.md section 4). */
 @Immutable
@@ -69,26 +84,46 @@ object Trivia {
 }
 
 @Composable
+fun Appearance.isDark(): Boolean = when (this) {
+    Appearance.NEON -> true
+    Appearance.LIGHT -> false
+    Appearance.SYSTEM -> isSystemInDarkTheme()
+}
+
+/** Whether the system's contrast setting (Android 14 and later) is at medium or above. */
+private fun wantsContrast(context: Context): Boolean =
+    Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE &&
+        (context.getSystemService(Context.UI_MODE_SERVICE) as UiModeManager).contrast >= 0.5f
+
+@Composable
 fun TravelingTriviaTheme(
     layout: WindowLayout = LocalWindowLayout.current,
-    darkTheme: Boolean = isSystemInDarkTheme(),
+    appearance: Appearance = Appearance.NEON,
     content: @Composable () -> Unit,
 ) {
+    val darkTheme = appearance.isDark()
     val context = LocalContext.current
     fun animationsOff() = Settings.Global.getFloat(context.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
     var reducedMotion by remember(context) { mutableStateOf(animationsOff()) }
-    // The player can only change it outside the app.
+    var moreContrast by remember(context) { mutableStateOf(wantsContrast(context)) }
+    // The player can only change these outside the app.
     LifecycleResumeEffect(context) {
         reducedMotion = animationsOff()
+        moreContrast = wantsContrast(context)
         onPauseOrDispose { }
     }
+    val colors = remember(darkTheme, moreContrast) {
+        val scheme = if (darkTheme) NeonColors else DaylightColors
+        val extra = if (darkTheme) NeonTriviaColors else DaylightTriviaColors
+        if (moreContrast) scheme.moreContrast(darkTheme) to extra.copy(glows = false, onNeutralTile = scheme.moreContrast(darkTheme).onSurfaceVariant) else scheme to extra
+    }
     CompositionLocalProvider(
-        LocalTriviaColors provides if (darkTheme) DarkTriviaColors else LightTriviaColors,
+        LocalTriviaColors provides colors.second,
         LocalWindowLayout provides layout,
         LocalReducedMotion provides reducedMotion,
     ) {
         MaterialTheme(
-            colorScheme = if (darkTheme) DarkColors else LightColors,
+            colorScheme = colors.first,
             typography = TriviaTypography,
             shapes = TriviaShapes,
             content = content,

@@ -9,7 +9,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
@@ -28,6 +27,7 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.model.QuestionKind
 import io.github.huh12312.travelingtrivia.data.FlagReason
 import io.github.huh12312.travelingtrivia.game.ReviewEntry
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 
 fun flagReasonLabel(reason: FlagReason): Int = when (reason) {
     FlagReason.WRONG_ANSWER -> R.string.flag_reason_wrong
@@ -46,7 +46,7 @@ fun flagReasonsFor(entry: ReviewEntry): List<FlagReason> = FlagReason.entries.fi
 @Composable
 fun FlagDialog(entry: ReviewEntry, onDismiss: () -> Unit, onFlag: (FlagReason) -> Unit) {
     var picked by rememberSaveable(entry.index) { mutableStateOf<FlagReason?>(null) }
-    AlertDialog(
+    TriviaDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.flag_dialog_title)) },
         text = {

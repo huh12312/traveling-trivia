@@ -16,11 +16,9 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.SentimentDissatisfied
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -58,6 +56,7 @@ import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostSharingCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostVoiceCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
@@ -67,6 +66,7 @@ import io.github.huh12312.travelingtrivia.ui.multiplayer.TvButton
 import io.github.huh12312.travelingtrivia.ui.multiplayer.TvCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.sharingNote
 import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
+import io.github.huh12312.travelingtrivia.ui.theme.TagShape
 
 /**
  * The whole game, from "connecting" to the podium, as one destination. What it draws is decided only by
@@ -273,7 +273,7 @@ fun GameRoute(
                     room.isHost -> Triple(R.string.leave_host_title, R.string.leave_host_body, R.string.end_game)
                     else -> Triple(R.string.leave_joiner_title, R.string.leave_joiner_body, R.string.leave_game)
                 }
-                AlertDialog(
+                TriviaDialog(
                     onDismissRequest = { confirmLeave = false },
                     title = { Text(stringResource(title)) },
                     text = { Text(stringResource(body)) },
@@ -290,7 +290,7 @@ fun GameRoute(
     }
 
     notice?.let { message ->
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = holder::clearNotice,
             title = { Text(stringResource(R.string.notice_title)) },
             text = { Text(message) },
@@ -307,7 +307,7 @@ fun GameRoute(
 private fun ReconnectingBanner() {
     Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(top = 4.dp), contentAlignment = Alignment.TopCenter) {
         Surface(
-            shape = CircleShape,
+            shape = TagShape,
             color = MaterialTheme.colorScheme.inverseSurface,
             contentColor = MaterialTheme.colorScheme.inverseOnSurface,
             modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
@@ -369,14 +369,14 @@ private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit, anotherRoute:
                 )
             }
             if (mode == PlayMode.SOLO) {
-                SkeletonBlock(Modifier.fillMaxWidth(0.55f).height(36.dp), CircleShape)
-                SkeletonBlock(Modifier.fillMaxWidth().height(24.dp), CircleShape)
-                SkeletonBlock(Modifier.fillMaxWidth(0.7f).height(24.dp), CircleShape)
+                SkeletonBlock(Modifier.fillMaxWidth(0.55f).height(36.dp), TagShape)
+                SkeletonBlock(Modifier.fillMaxWidth().height(24.dp), TagShape)
+                SkeletonBlock(Modifier.fillMaxWidth(0.7f).height(24.dp), TagShape)
                 AnswerTileStyle.entries.forEach { SkeletonTile(it, Modifier.fillMaxWidth()) }
             } else {
                 SkeletonBlock(Modifier.fillMaxWidth().height(150.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    repeat(3) { SkeletonBlock(Modifier.weight(1f).height(48.dp), CircleShape) }
+                    repeat(3) { SkeletonBlock(Modifier.weight(1f).height(48.dp), TagShape) }
                 }
                 SkeletonBlock(Modifier.fillMaxWidth().height(180.dp))
                 if (mode == PlayMode.JOIN) {

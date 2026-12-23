@@ -18,7 +18,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.selection.selectable
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
@@ -49,6 +48,7 @@ import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.voice.SpeakingStyle
 import io.github.huh12312.travelingtrivia.voice.VoiceList
 import io.github.huh12312.travelingtrivia.voice.VoiceOption
@@ -175,7 +175,7 @@ private fun VoicePickerDialog(options: List<VoiceOption>, current: String, onDis
         if (better.isNotEmpty() && own.isNotEmpty()) add(null to stringResource(R.string.voice_own))
         own.forEach { add(it.ref.toString() to it.name) }
     }
-    AlertDialog(
+    TriviaDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.voice_choose)) },
         text = {

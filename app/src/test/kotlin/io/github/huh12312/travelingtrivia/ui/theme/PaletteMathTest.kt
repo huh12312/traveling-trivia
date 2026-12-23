@@ -2,6 +2,8 @@ package io.github.huh12312.travelingtrivia.ui.theme
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
+import kotlin.math.pow
+import kotlin.math.sqrt
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -36,6 +38,28 @@ class PaletteMathTest {
     }
 
     @Test
+    fun `every generated neon reads on every dark surface`() {
+        for (hue in 0 until 360 step 5) assertReadsInTheDark("hue $hue", PaletteMath.paletteFor(hue).neon)
+    }
+
+    @Test
+    fun `every bundled neon reads on every dark surface`() {
+        val palettes = ThemePalettes.of(bundled.map { it to it })
+        for (id in bundled) assertReadsInTheDark(id, rgb(palettes[id].neon))
+    }
+
+    /** As text on every surface and on a breath of its own colour, and as an icon (3:1) on a selected row. */
+    private fun assertReadsInTheDark(what: String, neon: Int) {
+        val c = NeonColors
+        val grounds = listOf(c.background, c.surface, c.surfaceContainer, c.surfaceContainerHigh, c.surfaceContainerHighest).map { rgb(it) }
+        for (ground in grounds + PaletteMath.unlit(neon)) {
+            val contrast = PaletteMath.contrast(neon, ground)
+            assertTrue(contrast >= 4.5, "$what on ${ground.toString(16)}: $contrast")
+        }
+        assertTrue(PaletteMath.contrast(neon, rgb(c.primaryContainer)) >= 3.0, "$what on a selected row")
+    }
+
+    @Test
     fun `every curated palette takes white text and shows its icon`() {
         val palettes = ThemePalettes.of(ThemePalettes.curatedIds.map { it to it })
         for (id in bundled) {
@@ -52,17 +76,98 @@ class PaletteMathTest {
     fun `no two bundled themes share a colour or an icon`() {
         val palettes = ThemePalettes.of(bundled.map { it to it })
         assertEquals(bundled.size, bundled.map { palettes[it].primary }.toSet().size)
+        assertEquals(bundled.size, bundled.map { palettes[it].neon }.toSet().size)
         assertEquals(bundled.size, bundled.map { palettes[it].icon?.name }.toSet().size)
     }
 
+    @Test
+    fun `themes listed next to each other are easy to tell apart in the dark`() {
+        val palettes = ThemePalettes.of(bundled.map { it to it })
+        val closest = shelves.flatMap { shelf -> shelf.flatMapIndexed { i, a -> shelf.drop(i + 1).map { b -> Triple(a, b, difference(rgb(palettes[a].neon), rgb(palettes[b].neon))) } } }
+            .minBy { it.third }
+        assertTrue(closest.third >= 0.12, "$closest")
+        val any = bundled.flatMapIndexed { i, a -> bundled.drop(i + 1).map { b -> Triple(a, b, difference(rgb(palettes[a].neon), rgb(palettes[b].neon))) } }.minBy { it.third }
+        assertTrue(any.third >= 0.045, "$any")
+    }
+
+    @Test
+    fun `answer tiles read in both schemes`() {
+        for (tile in AnswerTileStyle.entries) {
+            for ((scheme, colors) in listOf(NeonColors to tile.dark, DaylightColors to tile.light)) {
+                val what = "$tile, ${if (scheme === NeonColors) "neon" else "light"}"
+                assertTrue(PaletteMath.contrast(rgb(scheme.onSurface), rgb(colors.fill)) >= 7.0, "$what: answer on the open tile")
+                assertTrue(PaletteMath.contrast(rgb(colors.ink), rgb(colors.edge)) >= 4.5, "$what: answer on the chosen tile, letter in the badge")
+                for (ground in listOf(rgb(colors.fill), rgb(scheme.background))) {
+                    assertTrue(PaletteMath.contrast(rgb(colors.edge), ground) >= 3.0, "$what: outline")
+                }
+            }
+        }
+    }
+
+    @Test
+    fun `answer colours stay apart, also for the colour blind`() {
+        for (scheme in listOf(AnswerTileStyle::dark, AnswerTileStyle::light)) {
+            val edges = AnswerTileStyle.entries.map { rgb(scheme.get(it).edge) }
+            for ((sight, matrix) in colourVision) {
+                val seen = edges.map { through(matrix, it) }
+                val closest = seen.flatMapIndexed { i, a -> seen.drop(i + 1).map { b -> difference(a, b) } }.min()
+                // Tritanopia is some hundred times rarer than the other two, and there are letters and shapes as well.
+                assertTrue(closest >= if (sight == "tritanopia") 0.10 else 0.14, "${scheme.name}, $sight: $closest")
+            }
+        }
+    }
+
+    private fun linear(rgb: Int): List<Double> = listOf(16, 8, 0).map { shift ->
+        val v = (rgb shr shift and 0xFF) / 255.0
+        if (v <= 0.04045) v / 12.92 else ((v + 0.055) / 1.055).pow(2.4)
+    }
+
+    /** How different two colours look: the distance between them in OKLab, where black and white are 1 apart. */
+    private fun difference(a: List<Double>, b: List<Double>): Double = sqrt(oklab(a).zip(oklab(b)) { x, y -> (x - y).pow(2) }.sum())
+
+    private fun difference(a: Int, b: Int): Double = difference(linear(a), linear(b))
+
+    private fun oklab(c: List<Double>): List<Double> {
+        val (l, m, s) = listOf(
+            0.4122214708 * c[0] + 0.5363325363 * c[1] + 0.0514459929 * c[2],
+            0.2119034982 * c[0] + 0.6806995451 * c[1] + 0.1073969566 * c[2],
+            0.0883024619 * c[0] + 0.2817188376 * c[1] + 0.6299787005 * c[2],
+        ).map { Math.cbrt(it) }
+        return listOf(
+            0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+            1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+            0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s,
+        )
+    }
+
+    private fun through(matrix: List<Double>, rgb: Int): List<Double> {
+        val c = linear(rgb)
+        return (0..2).map { row -> (0..2).sumOf { matrix[row * 3 + it] * c[it] }.coerceIn(0.0, 1.0) }
+    }
+
+    /** Full-strength simulations by Machado, Oliveira and Fernandes (2009), for linear RGB. */
+    private val colourVision = mapOf(
+        "typical" to listOf(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0),
+        "deuteranopia" to listOf(0.367322, 0.860646, -0.227968, 0.280085, 0.672501, 0.047413, -0.011820, 0.042940, 0.968881),
+        "protanopia" to listOf(0.152286, 1.052583, -0.204868, 0.114503, 0.786281, 0.099216, -0.003882, -0.048116, 1.051998),
+        "tritanopia" to listOf(1.255528, -0.076749, -0.178779, -0.078411, 0.930809, 0.147602, 0.004733, 0.691367, 0.303900),
+    )
+
     private fun rgb(color: Color): Int = color.toArgb() and 0xFFFFFF
 
-    private val bundled = listOf(
-        "harry-potter", "sailor-moon", "lord-of-the-rings", "pokemon", "disney", "cars", "shrek", "frozen", "pixar", "mario", "zelda",
-        "futurama", "rick-and-morty", "the-matrix", "marvel", "dc", "big-bang-theory", "battlestar-galactica", "breaking-bad",
-        "american-history", "science", "artificial-intelligence", "international-cuisines", "financial-services", "corporate-america",
-        "pop-culture", "movies-2000s", "entertainment", "geography", "world-history", "arts-and-literature", "sports-and-leisure",
+    /** The bundled themes by the section of the theme list they appear in. */
+    private val shelves = listOf(
+        listOf("cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek"),
+        listOf("dc", "entertainment", "harry-potter", "lord-of-the-rings", "marvel", "movies-2000s", "pop-culture", "the-matrix"),
+        listOf("battlestar-galactica", "big-bang-theory", "breaking-bad"),
+        listOf("mario", "pokemon", "zelda"),
+        listOf(
+            "american-history", "artificial-intelligence", "arts-and-literature", "geography", "international-cuisines", "science",
+            "sports-and-leisure", "world-history",
+        ),
+        listOf("corporate-america", "financial-services"),
     )
+    private val bundled = shelves.flatten()
 
     @Test
     fun `a new theme steps past hues that are already taken`() {

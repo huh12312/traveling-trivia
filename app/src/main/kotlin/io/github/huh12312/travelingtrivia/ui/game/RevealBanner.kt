@@ -2,6 +2,7 @@ package io.github.huh12312.travelingtrivia.ui.game
 
 import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -150,7 +151,7 @@ fun RevealBanner(
     LaunchedEffect(roundIndex) { counted = true }
     val shownPoints by animateIntAsState(if (counted) points else 0, tween(if (Trivia.reducedMotion) 0 else 600), label = "points")
 
-    Surface(modifier = modifier.fillMaxWidth(), shape = MaterialTheme.shapes.extraLarge, color = container, contentColor = content) {
+    Surface(modifier = modifier.fillMaxWidth(), shape = MaterialTheme.shapes.extraLarge, color = container, contentColor = content, border = BorderStroke(1.dp, verdictColor(verdict))) {
         Column(Modifier.padding(horizontal = 20.dp, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val text = if (capped) Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()) else Modifier
             Column(text, verticalArrangement = Arrangement.spacedBy(8.dp)) {

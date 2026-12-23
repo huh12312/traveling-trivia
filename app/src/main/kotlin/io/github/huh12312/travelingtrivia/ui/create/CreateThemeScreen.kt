@@ -32,9 +32,7 @@ import androidx.compose.material.icons.rounded.ErrorOutline
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.RadioButtonUnchecked
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -71,11 +69,13 @@ import io.github.huh12312.travelingtrivia.llm.GenerationRequest
 import io.github.huh12312.travelingtrivia.llm.LlmDefaults
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 
@@ -221,7 +221,7 @@ fun CreateThemeScreen(
 
     if (confirm) {
         val s = settings
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { confirm = false },
             icon = { Icon(Icons.Rounded.AutoAwesome, contentDescription = null) },
             title = { Text(stringResource(R.string.create_confirm_title)) },
@@ -244,7 +244,7 @@ fun CreateThemeScreen(
         )
     }
     if (needKey) {
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { needKey = false },
             title = { Text(stringResource(R.string.create_need_key_title)) },
             text = { Text(stringResource(R.string.create_need_key_body, settings?.provider?.displayName.orEmpty())) },
@@ -258,7 +258,7 @@ fun CreateThemeScreen(
         )
     }
     if (confirmCancel) {
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { confirmCancel = false },
             title = { Text(stringResource(R.string.create_cancel_title)) },
             text = { Text(stringResource(R.string.create_cancel_body)) },
@@ -272,7 +272,7 @@ fun CreateThemeScreen(
         )
     }
     if (confirmDiscard) {
-        AlertDialog(
+        TriviaDialog(
             onDismissRequest = { confirmDiscard = false },
             title = { Text(stringResource(R.string.create_discard_title)) },
             text = { Text(stringResource(R.string.create_discard_body)) },
@@ -353,13 +353,7 @@ private fun RequestForm(
             Spacer(Modifier.height(10.dp))
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 PerDifficultyChoices.forEach { n ->
-                    FilterChip(
-                        selected = perDifficulty == n,
-                        onClick = { onPerDifficulty(n) },
-                        label = { Text(n.toString(), style = MaterialTheme.typography.labelLarge) },
-                        leadingIcon = if (perDifficulty == n) ({ Icon(Icons.Rounded.Check, contentDescription = null, modifier = Modifier.size(18.dp)) }) else null,
-                        modifier = Modifier.heightIn(min = 48.dp).widthIn(min = 64.dp),
-                    )
+                    ChoiceChip(n.toString(), selected = perDifficulty == n) { onPerDifficulty(n) }
                 }
             }
             Spacer(Modifier.height(8.dp))

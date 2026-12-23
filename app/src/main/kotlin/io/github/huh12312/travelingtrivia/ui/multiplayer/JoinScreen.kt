@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.input.TextFieldLineLimits
@@ -58,6 +57,7 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.game.hintText
+import io.github.huh12312.travelingtrivia.ui.theme.TagShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.launch
@@ -256,7 +256,7 @@ private fun CodeBoxes(code: String, onChange: (String) -> Unit, onDone: () -> Un
                     repeat(CODE_LENGTH) { index ->
                         val active = focused && index == code.length.coerceAtMost(CODE_LENGTH - 1)
                         Surface(
-                            shape = RoundedCornerShape(16.dp),
+                            shape = TagShape,
                             color = MaterialTheme.colorScheme.surface,
                             border = BorderStroke(
                                 if (active) 3.dp else 1.5.dp,

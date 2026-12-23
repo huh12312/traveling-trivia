@@ -1,16 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Sound waves on the main app's indigo: original artwork. -->
+<!-- Sound waves in the main app's neon frame: original artwork. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="48dp"
     android:height="48dp"
     android:viewportWidth="48"
     android:viewportHeight="48">
+    <!-- the frame, on the logo's black, with two wider strokes for its glow -->
     <path
-        android:fillColor="#3F3CBB"
-        android:pathData="M24,2 a22,22 0 1 1 0,44 a22,22 0 1 1 0,-44" />
+        android:fillColor="#00040C"
+        android:pathData="M12,4 H36 A8,8 0 0 1 44,12 V36 A8,8 0 0 1 36,44 H12 A8,8 0 0 1 4,36 V12 A8,8 0 0 1 12,4 Z"
+        android:strokeColor="#331482FF"
+        android:strokeWidth="6" />
     <path
-        android:pathData="M12,20 v8 M18,15 v18 M24,10 v28 M30,16 v16 M36,21 v6"
-        android:strokeColor="#F2A900"
-        android:strokeWidth="3.4"
+        android:pathData="M12,4 H36 A8,8 0 0 1 44,12 V36 A8,8 0 0 1 36,44 H12 A8,8 0 0 1 4,36 V12 A8,8 0 0 1 12,4 Z"
+        android:strokeColor="#661482FF"
+        android:strokeWidth="3.6" />
+    <path
+        android:pathData="M12,4 H36 A8,8 0 0 1 44,12 V36 A8,8 0 0 1 36,44 H12 A8,8 0 0 1 4,36 V12 A8,8 0 0 1 12,4 Z"
+        android:strokeColor="#35E0FF"
+        android:strokeWidth="1.6" />
+    <path
+        android:pathData="M12,21 v6 M18,17 v14 M30,17.5 v13 M36,21.5 v5"
+        android:strokeColor="#35E0FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M24,12 v24"
+        android:strokeColor="#FFA62B"
+        android:strokeWidth="3"
         android:strokeLineCap="round" />
 </vector>

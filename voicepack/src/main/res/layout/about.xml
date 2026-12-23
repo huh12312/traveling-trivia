@@ -13,6 +13,13 @@
         android:paddingHorizontal="@dimen/side"
         android:paddingVertical="24dp">
 
+        <ImageView
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginBottom="16dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_voice" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

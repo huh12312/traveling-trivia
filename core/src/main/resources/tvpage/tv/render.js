@@ -116,6 +116,14 @@
     Array.from(box.querySelectorAll('.one-line')).forEach((n) => fit([n], null, max, 1));
   }
 
+  /** The app's logo, beside this file on every server that has it. */
+  function logo() {
+    const img = el('img', 'logo');
+    img.src = 'tv/logo.jpg';
+    img.alt = 'Traveling Trivia';
+    return img;
+  }
+
   function names(players) {
     const list = players.map((p) => p.name);
     if (list.length < 2) return list.join('');
@@ -175,7 +183,7 @@
     const grid = el('div', 'grid');
     const next = el('div', 'next');
     const node = el('div', 'screen lobby', [
-      el('div', 'cols', [el('div', 'join', [el('h1', '', 'Join the game'), code, how]), el('div', 'who', [title, grid])]),
+      el('div', 'cols', [el('div', 'join', [el('div', 'brand', [logo(), el('h1', '', 'Join the game')]), code, how]), el('div', 'who', [title, grid])]),
       next,
     ]);
     const known = {};
@@ -518,7 +526,7 @@
     notice: function (title, text, options) {
       frame = null;
       const ask = options && options.askCode;
-      const parts = [el('h1', '', title), el('p', '', text)];
+      const parts = [logo(), el('h1', '', title), el('p', '', text)];
       if (ask) {
         const input = el('input');
         input.name = 'code';
@@ -549,7 +557,7 @@
   resize();
   if (document.fonts && document.fonts.load) {
     // Text is measured to make it fit, so it has to be measured again once it is in the right font.
-    Promise.all([document.fonts.load('600 1em Fredoka'), document.fonts.load('500 1em "Atkinson Hyperlegible Next"')]).then(resize, resize);
+    Promise.all([document.fonts.load('600 1em Oxanium'), document.fonts.load('500 1em "Atkinson Hyperlegible Next"')]).then(resize, resize);
   }
   (function loop() {
     draw();
