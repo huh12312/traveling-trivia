@@ -27,6 +27,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.ArrowDownward
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Casino
@@ -62,6 +63,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
@@ -108,6 +110,8 @@ fun HomeScreen(
     val generation by container.generation.ui.collectAsStateWithLifecycle()
     val packs by container.packs.packs.collectAsStateWithLifecycle()
     val progress by container.progress.state.collectAsStateWithLifecycle()
+    val update by container.updater.state.collectAsStateWithLifecycle()
+    val updateKnown = update.release != null
     val lastSetup = settings?.lastSetup
     val quick = remember(lastSetup, packs, progress.flagged) { QuickPlay.from(lastSetup, packs, progress.flagged) }
     var editName by rememberSaveable { mutableStateOf(false) }
@@ -125,11 +129,11 @@ fun HomeScreen(
             // Side by side normally; at large font sizes half a row is too narrow for one word, so they stack.
             if (LocalDensity.current.fontScale > 1.3f) {
                 TriviaButton(stringResource(R.string.home_themes), onThemes, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.Category)
-                TriviaButton(stringResource(R.string.home_settings), onSettings, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.Settings)
+                SettingsButton(updateKnown, onSettings, Modifier.fillMaxWidth())
             } else {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     TriviaButton(stringResource(R.string.home_themes), onThemes, Modifier.weight(1f), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.Category)
-                    TriviaButton(stringResource(R.string.home_settings), onSettings, Modifier.weight(1f), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.Settings)
+                    SettingsButton(updateKnown, onSettings, Modifier.weight(1f))
                 }
             }
         }
@@ -246,6 +250,29 @@ private fun QuickPlayButton(quick: QuickPlay, onClick: () -> Unit) {
             Column(Modifier.weight(1f)) {
                 Text(stringResource(R.string.home_quick_play), style = MaterialTheme.typography.titleMedium)
                 Text(summary, style = MaterialTheme.typography.bodyMedium, maxLines = 3, overflow = TextOverflow.Ellipsis)
+            }
+        }
+    }
+}
+
+/** Carries a small download mark while a newer version of the app is waiting. */
+@Composable
+private fun SettingsButton(updateKnown: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val note = stringResource(R.string.update_badge)
+    Box(modifier) {
+        TriviaButton(
+            stringResource(R.string.home_settings),
+            onClick,
+            Modifier.fillMaxWidth().then(if (updateKnown) Modifier.semantics { stateDescription = note } else Modifier),
+            kind = ButtonKind.OUTLINED,
+            icon = Icons.Rounded.Settings,
+        )
+        if (updateKnown) {
+            Box(
+                Modifier.align(Alignment.TopEnd).size(22.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primary),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(Icons.Rounded.ArrowDownward, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimary, modifier = Modifier.size(14.dp))
             }
         }
     }

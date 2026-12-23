@@ -356,6 +356,52 @@
     <string name="about_licence_title">Font licence</string>
     <string name="about_libraries">Built with Kotlin, Jetpack Compose, kotlinx.coroutines, kotlinx.serialization, Ktor and OkHttp (Apache License 2.0).</string>
 
+    <!-- App updates -->
+    <string name="settings_updates">App updates</string>
+    <string name="update_badge">Update available</string>
+    <string name="update_banner">Version %1$s is available</string>
+    <string name="update_installed">You have version %1$s</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Looking for a newer version…</string>
+    <string name="update_up_to_date">You have the latest version.</string>
+    <string name="update_available">Version %1$s is available</string>
+    <string name="update_size">%1$s to download</string>
+    <string name="update_notes">What\'s new</string>
+    <string name="update_closes">The app will close to finish updating. Open it again afterwards; your themes and settings stay.</string>
+    <string name="update_first_time">The first time, Android may ask you to allow Traveling Trivia to install apps. If the app closes, come back here and tap the button again.</string>
+    <string name="update_download_install">Download and install</string>
+    <string name="update_install">Install now</string>
+    <string name="update_downloading">Downloading: %1$s of %2$s</string>
+    <string name="update_preparing">Checking the download…</string>
+    <string name="update_ready">Downloaded and ready to install.</string>
+    <string name="update_installing">Waiting for Android to install it. Confirm if it asks.</string>
+    <string name="update_stop_waiting">Stop waiting</string>
+    <string name="update_release_page">Open the release page</string>
+    <string name="update_no_browser">No app on this device can open the page.</string>
+    <string name="update_auto">Check for updates automatically</string>
+    <string name="update_auto_hint">Asks GitHub about once a day whether there is a newer version. Nothing is downloaded until you say so.</string>
+    <string name="update_problem_offline">Can\'t reach GitHub. Check your internet connection and try again.</string>
+    <string name="update_problem_timeout">GitHub took too long to answer. Try again in a moment.</string>
+    <string name="update_problem_connection">The connection was interrupted. Try again.</string>
+    <string name="update_problem_rate_limited">GitHub is getting too many requests from your network. Try again in an hour.</string>
+    <string name="update_problem_server">GitHub is having trouble right now. Try again later.</string>
+    <string name="update_problem_no_releases">No published version was found.</string>
+    <string name="update_problem_bad_answer">GitHub\'s answer didn\'t make sense. Try again later, or look at the release page.</string>
+    <string name="update_problem_no_apk">The newest version has no app to download yet. Try again later.</string>
+    <string name="update_problem_untrusted">The download pointed somewhere other than GitHub, so it was stopped.</string>
+    <string name="update_problem_damaged">The download was incomplete or damaged, so it was deleted. Try again.</string>
+    <string name="update_problem_storage">There isn\'t enough free space on this device. Make some room and try again.</string>
+    <string name="update_problem_not_ours">The downloaded file isn\'t Traveling Trivia, so it was deleted.</string>
+    <string name="update_problem_not_newer">The download isn\'t newer than the app you have, so there is nothing to install.</string>
+    <string name="update_problem_other_signer">This copy of the app was installed from a development build, or from somewhere other than our release page, so it can\'t update itself. To switch, remove the app and install it from the release page. That also deletes the themes and settings on this device.</string>
+    <string name="update_problem_cancelled">The update wasn\'t installed. Install it whenever you\'re ready.</string>
+    <string name="update_problem_blocked">This device didn\'t allow the install. Check that Traveling Trivia is allowed to install apps, or use the release page.</string>
+    <string name="update_problem_conflict">The update clashes with another app or copy on this device. Try the release page.</string>
+    <string name="update_problem_incompatible">This version doesn\'t work on your device.</string>
+    <string name="update_problem_invalid">Android couldn\'t read the update, so it was deleted. Try again.</string>
+    <string name="update_problem_unverified">Android couldn\'t confirm who made this update, so it wasn\'t installed. Check your internet connection and try again, or use the release page.</string>
+    <string name="update_problem_install_failed">Android couldn\'t install the update. Try again, or use the release page.</string>
+
     <!-- Create a theme -->
     <string name="create_title">Create a theme</string>
     <string name="create_title_add">Add to %1$s</string>

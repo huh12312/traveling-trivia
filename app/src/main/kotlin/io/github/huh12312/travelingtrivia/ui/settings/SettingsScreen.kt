@@ -39,6 +39,7 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.SportsEsports
+import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.VisibilityOff
 import androidx.compose.material3.AlertDialog
@@ -58,6 +59,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -102,6 +104,7 @@ enum class SettingsSection(val title: Int, val icon: ImageVector) {
     PLAY(R.string.settings_play, Icons.Rounded.SportsEsports),
     AI(R.string.settings_ai, Icons.Rounded.AutoAwesome),
     HELP(R.string.settings_help, Icons.AutoMirrored.Rounded.HelpOutline),
+    UPDATES(R.string.settings_updates, Icons.Rounded.SystemUpdate),
     ABOUT(R.string.settings_about, Icons.Rounded.Info),
 }
 
@@ -119,6 +122,7 @@ fun SettingsScreen(
 ) {
     val progress by container.progress.state.collectAsStateWithLifecycle()
     val settings by container.settings.settings.collectAsStateWithLifecycle()
+    val update by container.updater.state.collectAsStateWithLifecycle()
     val ai: AiSettingsViewModel = viewModel()
     val layout = Trivia.layout
     var selected by rememberSaveable { mutableStateOf(initialSection ?: SettingsSection.PLAYER) }
@@ -135,12 +139,17 @@ fun SettingsScreen(
                 SettingsSection.PLAY -> PlaySection(container, current)
                 SettingsSection.AI -> AiSection(ai, current)
                 SettingsSection.HELP -> HelpSection(progress.flagged.size, onHowToPlay, onFlagged)
+                SettingsSection.UPDATES -> UpdatesSection(container, current.automaticUpdateCheck)
                 SettingsSection.ABOUT -> AboutSection()
             }
         }
         if (layout.expanded) {
             Row(Modifier.fillMaxSize().padding(padding).padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
                 Column(Modifier.widthIn(max = 320.dp).weight(0.35f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    update.release?.takeIf { selected != SettingsSection.UPDATES }?.let { release ->
+                        UpdateBanner(release.version) { selected = SettingsSection.UPDATES }
+                        Spacer(Modifier.height(6.dp))
+                    }
                     SettingsSection.entries.forEach { s ->
                         val on = s == selected
                         Surface(
@@ -165,6 +174,8 @@ fun SettingsScreen(
             }
         } else {
             val aiAnchor = remember { BringIntoViewRequester() }
+            val updatesAnchor = remember { BringIntoViewRequester() }
+            val scope = rememberCoroutineScope()
             LaunchedEffect(initialSection) {
                 if (initialSection == SettingsSection.AI) aiAnchor.bringIntoView()
             }
@@ -173,8 +184,17 @@ fun SettingsScreen(
                     Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
+                    update.release?.let { release ->
+                        UpdateBanner(release.version) { scope.launch { updatesAnchor.bringIntoView() } }
+                        Spacer(Modifier.height(4.dp))
+                    }
                     SettingsSection.entries.forEach { s ->
-                        Column(if (s == SettingsSection.AI) Modifier.bringIntoViewRequester(aiAnchor) else Modifier) {
+                        val anchor = when (s) {
+                            SettingsSection.AI -> Modifier.bringIntoViewRequester(aiAnchor)
+                            SettingsSection.UPDATES -> Modifier.bringIntoViewRequester(updatesAnchor)
+                            else -> Modifier
+                        }
+                        Column(anchor) {
                             SectionHeader(s)
                             section(s)
                         }

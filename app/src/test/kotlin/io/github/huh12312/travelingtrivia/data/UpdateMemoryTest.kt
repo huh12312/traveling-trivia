@@ -1,0 +1,50 @@
+package io.github.huh12312.travelingtrivia.data
+
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import io.github.huh12312.travelingtrivia.update.Release
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
+import org.junit.Rule
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import kotlin.test.AfterTest
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
+
+/** What is remembered about app updates between launches. */
+class UpdateMemoryTest {
+    @get:Rule
+    val tmp = TemporaryFolder()
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+    private val store by lazy { SettingsStore(PreferenceDataStoreFactory.create(scope = scope) { File(tmp.root, "s.preferences_pb") }, scope) }
+    private val release = Release("0.4.0", "Faster.", "https://github.com/a", "https://github.com/a.apk", 5, null)
+
+    @AfterTest
+    fun tearDown() = scope.cancel()
+
+    private suspend fun await(predicate: (AppSettings) -> Boolean) = withTimeout(5_000) { store.settings.filterNotNull().first(predicate) }
+
+    @Test
+    fun `automatic checks are on until turned off`() = runBlocking {
+        assertTrue(store.load().automatic)
+        store.setAutomaticUpdateCheck(false)
+        assertTrue(!await { !it.automaticUpdateCheck }.automaticUpdateCheck)
+    }
+
+    @Test
+    fun `a found update is kept until a check finds none`() = runBlocking {
+        store.saveCheck(at = 7, release = release)
+        assertEquals(release, await { it.lastUpdateCheck == 7L }.knownUpdate)
+        store.saveCheck(at = 8, release = null)
+        assertNull(await { it.lastUpdateCheck == 8L }.knownUpdate)
+    }
+}

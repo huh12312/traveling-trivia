@@ -13,6 +13,7 @@ import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.game.GameHolder
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.GenerationHolder
+import io.github.huh12312.travelingtrivia.game.GenerationUi
 import io.github.huh12312.travelingtrivia.game.ThemeExchange
 import io.github.huh12312.travelingtrivia.llm.LlmClient
 import io.github.huh12312.travelingtrivia.llm.QuestionGenerators
@@ -21,6 +22,11 @@ import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.GmsNearbyRadio
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyAccess
 import io.github.huh12312.travelingtrivia.ui.game.SoundEffects
+import io.github.huh12312.travelingtrivia.update.AppUpdater
+import io.github.huh12312.travelingtrivia.update.GitHubClient
+import io.github.huh12312.travelingtrivia.update.PackageReader
+import io.github.huh12312.travelingtrivia.update.SessionInstaller
+import io.github.huh12312.travelingtrivia.update.UpdateFiles
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -80,6 +86,18 @@ class AppContainer(private val app: Application) {
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }
     val generation = GenerationHolder(scope, { generator }, settings, { apiKeys }, packs)
+
+    val installedVersion: String = app.packageManager.getPackageInfo(app.packageName, 0).versionName.orEmpty()
+    val updater = AppUpdater(
+        scope = scope,
+        installedVersion = installedVersion,
+        server = GitHubClient(),
+        files = UpdateFiles(File(app.cacheDir, "updates")),
+        reader = PackageReader(app),
+        installer = SessionInstaller(app),
+        memory = settings,
+        busy = { game.ui.value !is GameUi.Idle || generation.ui.value is GenerationUi.Running },
+    )
 
     /** The game being set up on the theme-picker and setup screens; shared so both edit the same draft. */
     val setupDraft = MutableStateFlow(GameConfig(packIds = emptyList()))

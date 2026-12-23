@@ -6,15 +6,19 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.llm.LlmProvider
+import io.github.huh12312.travelingtrivia.update.Release
+import io.github.huh12312.travelingtrivia.update.UpdateMemory
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
@@ -49,6 +53,12 @@ data class AppSettings(
     val bluetoothHosting: Boolean = false,
     /** Hosting: let friends keep the themes made on this device. */
     val shareThemes: Boolean = true,
+    /** Look for a new version of the app once a day. */
+    val automaticUpdateCheck: Boolean = true,
+    /** Wall-clock time of the last update check; 0 before the first. */
+    val lastUpdateCheck: Long = 0,
+    /** The newer version found by the last check, if there was one. */
+    val knownUpdate: Release? = null,
 ) {
     fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
 }
@@ -56,7 +66,7 @@ data class AppSettings(
 /** Tips shown once each, at the moment they first matter. */
 enum class Hint { SPEED_BONUS, STREAK_BONUS, TYPED_ANSWERS, JOINING }
 
-class SettingsStore internal constructor(private val store: DataStore<Preferences>, scope: CoroutineScope) {
+class SettingsStore internal constructor(private val store: DataStore<Preferences>, scope: CoroutineScope) : UpdateMemory {
     constructor(context: Context, scope: CoroutineScope) : this(context.applicationContext.settingsDataStore, scope)
 
     private val json = Json { ignoreUnknownKeys = true }
@@ -74,6 +84,9 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         val hints = stringSetPreferencesKey("hints_seen")
         val bluetoothHosting = booleanPreferencesKey("bluetooth_hosting")
         val shareThemes = booleanPreferencesKey("share_themes")
+        val updateAuto = booleanPreferencesKey("update_auto_check")
+        val updateLastCheck = longPreferencesKey("update_last_check")
+        val updateKnown = stringPreferencesKey("update_known")
         fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
@@ -111,6 +124,9 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
         hintsSeen = p[Keys.hints].orEmpty(),
         bluetoothHosting = p[Keys.bluetoothHosting] ?: false,
         shareThemes = p[Keys.shareThemes] ?: true,
+        automaticUpdateCheck = p[Keys.updateAuto] ?: true,
+        lastUpdateCheck = p[Keys.updateLastCheck] ?: 0,
+        knownUpdate = p[Keys.updateKnown]?.let { runCatching { json.decodeFromString(Release.serializer(), it) }.getOrNull() },
     )
 
     suspend fun setPlayerName(name: String) {
@@ -140,6 +156,17 @@ class SettingsStore internal constructor(private val store: DataStore<Preference
 
     suspend fun setBluetoothHosting(on: Boolean) = store.edit { it[Keys.bluetoothHosting] = on }.let { }
     suspend fun setShareThemes(on: Boolean) = store.edit { it[Keys.shareThemes] = on }.let { }
+    suspend fun setAutomaticUpdateCheck(on: Boolean) = store.edit { it[Keys.updateAuto] = on }.let { }
+
+    override suspend fun load(): UpdateMemory.Saved =
+        settings.filterNotNull().first().let { UpdateMemory.Saved(it.automaticUpdateCheck, it.lastUpdateCheck, it.knownUpdate) }
+
+    override suspend fun saveCheck(at: Long, release: Release?) {
+        store.edit { p ->
+            p[Keys.updateLastCheck] = at
+            if (release == null) p.remove(Keys.updateKnown) else p[Keys.updateKnown] = json.encodeToString(Release.serializer(), release)
+        }
+    }
 
     suspend fun setModel(provider: LlmProvider, model: String) {
         store.edit { p ->

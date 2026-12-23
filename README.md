@@ -54,6 +54,21 @@ Download the latest `TravelingTrivia-<version>.apk` from the
 it. Android will ask you to allow installs from your browser or file manager the first time.
 Requires Android 8.0 or newer.
 
+### Updating
+
+**Settings → App updates** shows the version you have and lets you check for a newer one. If there is one,
+**Download and install** fetches it from this repository's Releases page, checks it, and hands it to
+Android, which asks you to confirm. The first time, Android also asks you to allow Traveling Trivia to install
+apps. The app closes to finish; open it again afterwards. Your themes and settings are kept.
+
+- About once a day, when you open the app, it asks GitHub's public API which version is the latest. That
+  request goes to GitHub and nowhere else, and says nothing about you or your device beyond what any web
+  request reveals, such as your IP address. Nothing is downloaded until you tap the button.
+- To stop the daily check, turn off **Check for updates automatically** in the same place. You can still
+  check by hand.
+- A copy you built yourself is signed with a different key, so it can't update itself to a release. Remove it and
+  install the release instead; that deletes its themes and settings.
+
 ## Playing with friends
 
 One person taps **Host a game**, picks the settings, and gets a four-letter room code. Up to eight

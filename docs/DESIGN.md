@@ -213,7 +213,13 @@ the cost confirmation includes it; survives leaving the screen. Then a review li
 
 **Settings** — List on phones; list-detail on expanded. Groups: Player; Play (timer, sound, haptics);
 AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model); Help and feedback (How to play,
-Flagged questions). Removing a key asks first.
+Flagged questions); App updates; About. Removing a key asks first.
+
+**App updates** — Installed version, "Check for updates", and one outcome in the same card: up to date, a newer
+version (size, plain-text notes, "Download and install"), or what went wrong and a way on. A download shows a bar
+and Cancel. If the player has left the app or started a game or an AI request meanwhile, it waits at "Install now" instead of closing the app
+under them. A known update puts a small download mark on Home's Settings button and a banner at the top of
+Settings; the daily check is otherwise silent, failures included. "Open the release page" is always there.
 
 **Hints and How to play** — Four one-time, dismissible hints where they matter: speed bonus and streak
 bonus on the first reveal that earns one, typed answers in setup, joining on the join screen. "How to play"

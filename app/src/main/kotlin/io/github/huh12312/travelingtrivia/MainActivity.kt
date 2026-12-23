@@ -56,6 +56,16 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        appContainer.updater.onForeground()
+    }
+
+    override fun onStop() {
+        if (!isChangingConfigurations) appContainer.updater.onBackground()
+        super.onStop()
+    }
+
     override fun onResume() {
         super.onResume()
         appContainer.sounds.resume()
