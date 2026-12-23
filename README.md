@@ -59,7 +59,8 @@ Requires Android 8.0 or newer.
 **Settings → App updates** shows the version you have and lets you check for a newer one. If there is one,
 **Download and install** fetches it from this repository's Releases page, checks it, and hands it to
 Android, which asks you to confirm. The first time, Android also asks you to allow Traveling Trivia to install
-apps. The app closes to finish; open it again afterwards. Your themes and settings are kept.
+apps. Once the app has updated itself, newer Android versions may stop asking you to confirm later updates.
+The app closes to finish; open it again afterwards. Your themes and settings are kept.
 
 - About once a day, when you open the app, it asks GitHub's public API which version is the latest. That
   request goes to GitHub and nowhere else, and says nothing about you or your device beyond what any web

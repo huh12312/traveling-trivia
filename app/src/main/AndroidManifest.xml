@@ -24,8 +24,13 @@
     <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:minSdkVersion="31" android:usesPermissionFlags="neverForLocation" />
     <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:minSdkVersion="33" android:usesPermissionFlags="neverForLocation" />
 
-    <!-- Updating itself from GitHub (Settings > App updates). Android still asks the player before installing. -->
+    <!--
+        Updating itself from GitHub (Settings > App updates), always started by the player. Android asks them to
+        confirm the install. With the second permission, Android 12 and later may skip that question once the app
+        has updated itself before; Android decides, and still refuses anything not signed with the same key.
+    -->
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
 
     <!-- All optional: without them the app just does not offer Bluetooth. -->
     <uses-feature android:name="android.hardware.bluetooth" android:required="false" />

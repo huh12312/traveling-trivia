@@ -44,6 +44,12 @@ class JoinRoutesTest {
     private val opened = CopyOnWriteArrayList<String>()
     private val timings = RemoteGameSession.Timings(connectTimeoutMs = 500, reconnectWindowMs = 2_000, firstBackoffMs = 50)
 
+    /**
+     * For tests where the real server has to answer: on a busy machine a first connection can take longer than
+     * half a second, and a route that runs out of time is rightly passed over.
+     */
+    private val patient = timings.copy(connectTimeoutMs = 10_000)
+
     @AfterTest
     fun tearDown() {
         scope.cancel()
@@ -79,7 +85,7 @@ class JoinRoutesTest {
 
     @Test
     fun `when the first route works the others are never opened`() {
-        val ann = join(real, link("bluetooth") { attach() })
+        val ann = join(real, link("bluetooth") { attach() }, timings = patient)
         room(ann) { it.players.size == 2 }
         assertEquals(emptyList(), opened)
         assertFalse(ann.tryingAnotherRoute.value)
@@ -87,7 +93,7 @@ class JoinRoutesTest {
 
     @Test
     fun `a dead address is followed by one that works`() {
-        room(join(dead, real, link("bluetooth") { attach() })) { it.players.size == 2 }
+        room(join(dead, real, link("bluetooth") { attach() }, timings = patient)) { it.players.size == 2 }
         assertEquals(emptyList(), opened)
     }
 
@@ -135,7 +141,7 @@ class JoinRoutesTest {
     @Test
     fun `an answer from the host is final`() {
         val bluetooth = link("bluetooth") { attach() }
-        assertTrue("ZZZZ" in closed(join(dead, real, bluetooth, roomCode = "ZZZZ")).orEmpty())
+        assertTrue("ZZZZ" in closed(join(dead, real, bluetooth, roomCode = "ZZZZ", timings = patient)).orEmpty())
 
         val outdated = link("outdated") {
             val (mine, theirs) = MessageLinks.pair()
@@ -144,14 +150,14 @@ class JoinRoutesTest {
         }
         assertEquals(Protocol.UPDATE_APP, closed(join(outdated, bluetooth)))
 
-        val ann = join(real, bluetooth)
+        val ann = join(real, bluetooth, timings = patient)
         room(ann) { it.players.size == 2 }
         host.removePlayer(room(host) { it.players.size == 2 }.players.last().id)
         assertEquals(RoomEngine.REMOVED, closed(ann))
-        assertEquals(RoomEngine.REMOVED, closed(join(real, bluetooth)))
+        assertEquals(RoomEngine.REMOVED, closed(join(real, bluetooth, timings = patient)))
 
         val others = (2..8).map { n -> RemoteGameSession(scope, { attach() }, code, "G$n", "g$n-id").also { s -> room(s) { it.players.size == n } } }
-        val late = Sessions.join(scope, listOf(real, bluetooth), code, "Late", "late-id", timings)
+        val late = Sessions.join(scope, listOf(real, bluetooth), code, "Late", "late-id", patient)
         assertEquals("This room is full (8 players)", closed(late))
         assertEquals(7, others.size)
         assertEquals(listOf("outdated"), opened)
