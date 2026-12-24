@@ -28,6 +28,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Bluetooth
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.Share
@@ -100,6 +101,8 @@ fun LobbyScreen(
     bluetooth: BluetoothPlay? = null,
     /** Host only: the way to show the game on a TV. */
     tv: @Composable () -> Unit = {},
+    /** Host only: the way in for friends without the app. */
+    invite: @Composable () -> Unit = {},
     /** The host's switch for sharing themes, or a guest's chance to keep them. */
     sharing: @Composable () -> Unit = {},
     /** The host's switch for reading the questions aloud. */
@@ -157,6 +160,7 @@ fun LobbyScreen(
                 val canUseBluetooth = bluetooth != null && hostInfo != null && hostInfo.serverAddress == null
                 HostCodeCard(room.roomCode, hostInfo, if (canUseBluetooth) bluetoothHint(bluetooth) else null)
                 if (canUseBluetooth) BluetoothHostCard(bluetooth)
+                invite()
                 tv()
             } else {
                 JoinerCodeCard(room.roomCode, hostName)
@@ -384,6 +388,7 @@ private fun PlayersSection(room: RoomSnapshot, grid: Boolean, onRemovePlayer: (S
 
 @Composable
 private fun playerLabel(p: PlayerState, room: RoomSnapshot): String = when {
+    p.web && p.id != room.youId -> stringResource(R.string.player_in_browser, p.name)
     p.id == room.youId && p.id == room.hostId -> stringResource(R.string.player_you_host, p.name)
     p.id == room.youId -> stringResource(R.string.player_you, p.name)
     p.id == room.hostId -> stringResource(R.string.player_host, p.name)
@@ -423,6 +428,7 @@ private fun PlayerChip(p: PlayerState, room: RoomSnapshot, onRemove: (() -> Unit
                 Avatar(p.name, p.id, size = 32.dp, dimmed = !p.connected)
                 Text(p.name, style = TriviaType.scoreRow, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.widthIn(max = 180.dp))
                 if (p.id == room.hostId) Icon(Icons.Rounded.Star, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
+                if (p.web) Icon(Icons.Rounded.Language, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(18.dp))
             }
             if (onRemove != null) RemoveButton(p, onRemove)
         }
@@ -459,8 +465,8 @@ private fun Seat(p: PlayerState?, room: RoomSnapshot, onRemove: (() -> Unit)?, m
                     Avatar(p.name, p.id, size = 48.dp, dimmed = !p.connected)
                     Spacer(Modifier.height(8.dp))
                     Text(p.name, style = TriviaType.scoreRow, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
-                    if (p.id == room.hostId) {
-                        Text(stringResource(R.string.lobby_host_tag), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    if (p.id == room.hostId || p.web) {
+                        Text(stringResource(if (p.web) R.string.lobby_browser_tag else R.string.lobby_host_tag), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
                 if (onRemove != null) RemoveButton(p, onRemove)

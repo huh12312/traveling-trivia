@@ -60,6 +60,8 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostSharingCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostVoiceCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
+import io.github.huh12312.travelingtrivia.ui.multiplayer.InviteCard
+import io.github.huh12312.travelingtrivia.ui.multiplayer.InviteSheet
 import io.github.huh12312.travelingtrivia.ui.multiplayer.ShowOnTvSheet
 import io.github.huh12312.travelingtrivia.ui.multiplayer.ThemeOffersCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.TvButton
@@ -106,6 +108,10 @@ fun GameRoute(
     var removing by rememberSaveable { mutableStateOf<String?>(null) }
 
     var choosingTv by rememberSaveable { mutableStateOf(false) }
+
+    var inviting by rememberSaveable { mutableStateOf(false) }
+    /** The room whose entrance for browsers this has opened by itself. After that the switch is the host's alone. */
+    var openedRoom by rememberSaveable { mutableStateOf<String?>(null) }
 
     /** Index of the question being flagged, while the "why?" dialog is up. */
     var flagging by rememberSaveable { mutableStateOf<Int?>(null) }
@@ -165,6 +171,7 @@ fun GameRoute(
                                 }
                             },
                             tv = { TvCard(container.tv.radio, room) { choosingTv = true } },
+                            invite = { InviteCard(room) { inviting = true } },
                             sharing = {
                                 val own = chosen.count(ThemeExchange::isShareable)
                                 if (!room.isHost) {
@@ -255,6 +262,20 @@ fun GameRoute(
 
             if (choosingTv && room.isHost) {
                 ShowOnTvSheet(container.tv.radio, room, hostInfo, holder::refreshAddresses, onTvView = holder::setTvView, onDismiss = { choosingTv = false })
+            }
+
+            if (inviting && room.isHost && room.phase == RoomPhase.LOBBY) {
+                InviteSheet(
+                    room = room,
+                    hostInfo = hostInfo,
+                    openAtOnce = openedRoom != room.roomCode,
+                    onRefreshAddresses = holder::refreshAddresses,
+                    onWebPlay = { on ->
+                        openedRoom = room.roomCode
+                        holder.setWebPlay(on)
+                    },
+                    onDismiss = { inviting = false },
+                )
             }
 
             if (room.you?.connected == false) ReconnectingBanner()

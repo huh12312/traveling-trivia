@@ -355,6 +355,11 @@ class GameHolder(
         session?.setTvView(on)
     }
 
+    /** Host: lets friends play from a web browser, or sends those who do away. */
+    fun setWebPlay(on: Boolean) {
+        session?.setWebPlay(on)
+    }
+
     /** Leaves the game. If this device is the host, the room closes for everyone. */
     fun leave() {
         val s = session

@@ -297,6 +297,26 @@
     <string name="lobby_waiting_for_host">Waiting for %1$s to start…</string>
 
     <!-- Show on a TV -->
+    <!-- Playing from a web browser. The name of the switch is also in RoomEngine.WEB_CLOSED. -->
+    <string name="invite_title">Invite by link or QR code</string>
+    <string name="invite_card_hint">For iPhones and anyone without the app</string>
+    <string name="invite_card_on">Friends can join in a web browser</string>
+    <string name="invite_what">Friends without the app can play in the web browser of their phone, tablet or laptop. They point the camera at the code or open the link, then type a name.</string>
+    <string name="invite_switch">Play in a browser</string>
+    <string name="invite_switch_hint">Anyone with the link can join. Turning this off sends browser players away.</string>
+    <string name="invite_old_server">This room server is too old for playing in a browser. Update it to use this.</string>
+    <string name="invite_no_network">There is no address to share yet. Browsers can\'t join over Bluetooth, only over a network. Connect this device and your friends\' to the same Wi-Fi, or turn on this phone\'s hotspot and let them connect to that.</string>
+    <string name="invite_lan">Wi-Fi or hotspot</string>
+    <string name="invite_lan_more">Other network %1$d</string>
+    <string name="invite_tailscale">Tailscale</string>
+    <string name="invite_reach_lan">Friends need to be on the same Wi-Fi as this device, or on its hotspot.</string>
+    <string name="invite_reach_lan_more">Use this if the first one doesn\'t open. Friends need to be on the same network.</string>
+    <string name="invite_reach_tailscale">Works from anywhere, for friends who are on your Tailscale network.</string>
+    <string name="invite_reach_server">Works wherever the room server can be reached.</string>
+    <string name="invite_qr">QR code with the link to this game</string>
+    <string name="invite_text">Play Traveling Trivia with me in your browser: %1$s</string>
+    <string name="player_in_browser">%1$s, in a browser</string>
+    <string name="lobby_browser_tag">Browser</string>
     <string name="tv_title">Show on a TV</string>
     <string name="tv_card_hint">Questions and scores on a big screen</string>
     <string name="tv_what">The TV shows the question, the clock and who has answered, then the answer and the scores. It never shows anyone\'s pick, yours included, before the answer is up.</string>
@@ -390,7 +410,7 @@
     <string name="about_licence_oxanium">Oxanium licence</string>
     <string name="about_licence_atkinson">Atkinson licence</string>
     <string name="about_licence_title">Font licence</string>
-    <string name="about_libraries">Built with Kotlin, Jetpack Compose, kotlinx.coroutines, kotlinx.serialization, Ktor and OkHttp (Apache License 2.0).</string>
+    <string name="about_libraries">Built with Kotlin, Jetpack Compose, kotlinx.coroutines, kotlinx.serialization, Ktor, OkHttp and ZXing (Apache License 2.0).</string>
 
     <!-- App updates -->
     <string name="settings_updates">App updates</string>
@@ -631,6 +651,7 @@
     <string name="how_typed_body">Capitals and punctuation don\'t matter, and small spelling slips and other common names still count. You get %1$d%% more time than for multiple choice.</string>
     <string name="how_friends_title">Playing with friends</string>
     <string name="how_friends_body">One person taps “Host a game” and up to %1$d can play, each on their own device. On the same Wi-Fi the game shows up under “Join a game”. On other networks, use Tailscale or a room server, then type the address and room code from the host\'s screen.</string>
+    <string name="how_friends_browser">Friends with an iPhone, or without the app, can play in a web browser. The host taps “Invite by link or QR code” in the lobby and shows them the code or sends the link.</string>
     <string name="how_friends_bluetooth">No Wi-Fi at all, say in a car or on a plane? The host turns on “Let friends join without Wi-Fi” in the lobby, and friends sitting close by find the game under “Join a game”. This uses Bluetooth and needs Google Play services on every device; where that\'s missing, the option isn\'t shown.</string>
     <string name="how_tie_title">Tie-breaks</string>
     <string name="how_tie_body">If players finish level in first place, only they get up to %1$d more questions. Miss one that another player gets right and you\'re out. If that doesn\'t settle it, first place is shared.</string>

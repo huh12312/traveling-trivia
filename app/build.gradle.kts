@@ -90,6 +90,8 @@ dependencies {
     // Showing the game on a Chromecast.
     implementation(libs.play.services.cast.framework)
     implementation(libs.androidx.mediarouter)
+    // Draws the QR code of the invitation. Nothing leaves the device for it.
+    implementation(libs.zxing.core)
     // The app's own updates; the same OkHttp that :core and :llm already bring in.
     implementation(libs.okhttp)
 

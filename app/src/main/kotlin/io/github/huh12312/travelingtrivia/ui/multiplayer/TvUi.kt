@@ -255,20 +255,14 @@ private fun Address(label: String, address: TvAddress) {
         Text(address.typed, style = MaterialTheme.typography.titleLarge)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             TextButton(
-                onClick = {
-                    val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
-                    clipboard?.setPrimaryClip(ClipData.newPlainText(title, address.link))
-                },
+                onClick = { copyLink(context, title, address.link) },
                 modifier = Modifier.heightIn(min = 48.dp),
             ) {
                 Icon(Icons.Rounded.ContentCopy, contentDescription = null, modifier = Modifier.size(18.dp))
                 Text(stringResource(R.string.tv_browser_copy), modifier = Modifier.padding(start = 6.dp))
             }
             TextButton(
-                onClick = {
-                    val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, address.link)
-                    try { context.startActivity(Intent.createChooser(send, null)) } catch (_: ActivityNotFoundException) {}
-                },
+                onClick = { shareText(context, address.link) },
                 modifier = Modifier.heightIn(min = 48.dp),
             ) {
                 Icon(Icons.Rounded.Share, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -278,8 +272,18 @@ private fun Address(label: String, address: TvAddress) {
     }
 }
 
+internal fun copyLink(context: Context, label: String, link: String) {
+    val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+    clipboard?.setPrimaryClip(ClipData.newPlainText(label, link))
+}
+
+internal fun shareText(context: Context, text: String) {
+    val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
+    try { context.startActivity(Intent.createChooser(send, null)) } catch (_: ActivityNotFoundException) {}
+}
+
 @Composable
-private fun Quiet(text: String) = Text(
+internal fun Quiet(text: String) = Text(
     text,
     style = MaterialTheme.typography.bodyMedium,
     color = MaterialTheme.colorScheme.onSurfaceVariant,
