@@ -1,0 +1,3930 @@
+{
+  "id": "human-body",
+  "name": "The Human Body",
+  "category": "knowledge",
+  "description": "Bones, muscles, organs and senses, plus the people who first worked out how they fit together.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "body-e-001",
+      "difficulty": "easy",
+      "prompt": "How many bones does the typical adult human skeleton have?",
+      "answer": "206",
+      "aliases": [],
+      "distractors": [
+        "106",
+        "306",
+        "406"
+      ],
+      "fillIn": true,
+      "explanation": "Newborns have more separate bones than adults, because many bones fuse together during growth.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-e-002",
+      "difficulty": "easy",
+      "prompt": "What is the common name for the patella?",
+      "answer": "Kneecap",
+      "aliases": [
+        "Knee cap"
+      ],
+      "distractors": [
+        "Shinbone",
+        "Collarbone",
+        "Heel bone"
+      ],
+      "fillIn": true,
+      "explanation": "It is a roughly triangular bone that sits in front of the knee joint.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the common name for the clavicle?",
+      "answer": "Collarbone",
+      "aliases": [
+        "Collar bone"
+      ],
+      "distractors": [
+        "Breastbone",
+        "Cheekbone",
+        "Shoulder blade"
+      ],
+      "fillIn": true,
+      "explanation": "The name clavicle comes from a Latin word meaning \"little key\".",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the common name for the sternum?",
+      "answer": "Breastbone",
+      "aliases": [
+        "Breast bone"
+      ],
+      "distractors": [
+        "Collarbone",
+        "Tailbone",
+        "Backbone"
+      ],
+      "fillIn": true,
+      "explanation": "This flat bone runs down the front of the chest.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-005",
+      "difficulty": "easy",
+      "prompt": "Which cage of bones in the chest surrounds the heart and lungs?",
+      "answer": "Rib cage",
+      "aliases": [
+        "Ribs",
+        "Thoracic cage"
+      ],
+      "distractors": [
+        "Pelvis",
+        "Skull",
+        "Spine"
+      ],
+      "fillIn": true,
+      "explanation": "It moves up and outward as you breathe in.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-e-006",
+      "difficulty": "easy",
+      "prompt": "Which bony structure encloses and protects the brain?",
+      "answer": "Skull",
+      "aliases": [
+        "Cranium"
+      ],
+      "distractors": [
+        "Pelvis",
+        "Spine",
+        "Rib cage"
+      ],
+      "fillIn": true,
+      "explanation": "Most of its bones are locked together, but the lower jaw can move.",
+      "tags": [
+        "skeleton",
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the common name for the vertebral column?",
+      "answer": "Backbone",
+      "aliases": [
+        "Spine",
+        "Spinal column",
+        "Back bone"
+      ],
+      "distractors": [
+        "Breastbone",
+        "Hip bone",
+        "Thigh bone"
+      ],
+      "fillIn": true,
+      "explanation": "It is a stack of bones called vertebrae, most of them separated by discs.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-008",
+      "difficulty": "easy",
+      "prompt": "Which joint connects the upper arm to the forearm?",
+      "answer": "Elbow",
+      "aliases": [
+        "Elbow joint"
+      ],
+      "distractors": [
+        "Wrist",
+        "Shoulder",
+        "Knuckle"
+      ],
+      "fillIn": true,
+      "explanation": "It works mainly as a hinge, bending and straightening the arm.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-e-009",
+      "difficulty": "easy",
+      "prompt": "Hips and shoulders, which can move in almost any direction, are examples of which type of joint?",
+      "answer": "Ball-and-socket joint",
+      "aliases": [
+        "Ball and socket"
+      ],
+      "distractors": [
+        "Hinge joint",
+        "Pivot joint",
+        "Saddle joint"
+      ],
+      "fillIn": false,
+      "explanation": "The rounded end of one bone fits into a cup-shaped hollow in another.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-e-010",
+      "difficulty": "easy",
+      "prompt": "In which part of the body are the three smallest bones found?",
+      "answer": "The ear",
+      "aliases": [
+        "Middle ear",
+        "Ears"
+      ],
+      "distractors": [
+        "The nose",
+        "The wrist",
+        "The little toe"
+      ],
+      "fillIn": true,
+      "explanation": "They pass vibrations along to the inner part that senses sound.",
+      "tags": [
+        "skeleton",
+        "senses"
+      ]
+    },
+    {
+      "id": "body-e-011",
+      "difficulty": "easy",
+      "prompt": "Which mineral, stored mainly in the bones and teeth, helps make them hard?",
+      "answer": "Calcium",
+      "aliases": [],
+      "distractors": [
+        "Iodine",
+        "Sodium",
+        "Iron"
+      ],
+      "fillIn": true,
+      "explanation": "The body also uses it to make muscles contract and to help blood clot.",
+      "tags": [
+        "skeleton",
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-e-012",
+      "difficulty": "easy",
+      "prompt": "Which digit of the human hand can swing across to touch the tips of the other fingers?",
+      "answer": "Thumb",
+      "aliases": [],
+      "distractors": [
+        "Index finger",
+        "Ring finger",
+        "Little finger"
+      ],
+      "fillIn": true,
+      "explanation": "A digit that can do this is described as opposable.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-e-013",
+      "difficulty": "easy",
+      "prompt": "What tough cords of tissue attach muscles to bones?",
+      "answer": "Tendons",
+      "aliases": [
+        "Tendon",
+        "Sinews"
+      ],
+      "distractors": [
+        "Arteries",
+        "Nerves",
+        "Capillaries"
+      ],
+      "fillIn": true,
+      "explanation": "When a muscle shortens, these cords pull on the bone and move it.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-e-014",
+      "difficulty": "easy",
+      "prompt": "Which dome-shaped muscle beneath the lungs flattens to draw air in?",
+      "answer": "Diaphragm",
+      "aliases": [
+        "The diaphragm muscle",
+        "Thoracic diaphragm"
+      ],
+      "distractors": [
+        "Deltoid",
+        "Hamstring",
+        "Trapezius"
+      ],
+      "fillIn": true,
+      "explanation": "It separates the chest from the abdomen.",
+      "tags": [
+        "muscles",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-015",
+      "difficulty": "easy",
+      "prompt": "Which muscle at the front of the upper arm bulges when you bend your elbow?",
+      "answer": "Biceps",
+      "aliases": [
+        "Biceps brachii",
+        "Bicep"
+      ],
+      "distractors": [
+        "Calf",
+        "Hamstring",
+        "Deltoid"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"two heads\", because it starts at the shoulder as two separate parts.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-e-016",
+      "difficulty": "easy",
+      "prompt": "Which muscles bulge at the back of the lower leg, below the knee?",
+      "answer": "Calf muscles",
+      "aliases": [
+        "Calf",
+        "Calves"
+      ],
+      "distractors": [
+        "Biceps",
+        "Abdominals",
+        "Glutes"
+      ],
+      "fillIn": true,
+      "explanation": "They pull the heel up when you stand on tiptoe.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-e-017",
+      "difficulty": "easy",
+      "prompt": "Which hero of Greek myth gives his name to the tendon at the back of the heel?",
+      "answer": "Achilles",
+      "aliases": [],
+      "distractors": [
+        "Hercules",
+        "Odysseus",
+        "Perseus"
+      ],
+      "fillIn": true,
+      "explanation": "The tendon joins the muscles at the back of the lower leg to the heel bone.",
+      "tags": [
+        "word-origins",
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-e-018",
+      "difficulty": "easy",
+      "prompt": "What appears on your skin when tiny muscles pull the hairs upright?",
+      "answer": "Goosebumps",
+      "aliases": [
+        "Goose bumps",
+        "Goose pimples",
+        "Goose flesh"
+      ],
+      "distractors": [
+        "Freckles",
+        "Blisters",
+        "Dimples"
+      ],
+      "fillIn": true,
+      "explanation": "Cold and strong emotions such as fear can both set them off.",
+      "tags": [
+        "skin-and-teeth",
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-e-019",
+      "difficulty": "easy",
+      "prompt": "Which organ does the word part \"cardio-\" refer to?",
+      "answer": "The heart",
+      "aliases": [],
+      "distractors": [
+        "The lungs",
+        "The brain",
+        "The stomach"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from kardia, the Greek name for the organ.",
+      "tags": [
+        "word-origins",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-020",
+      "difficulty": "easy",
+      "prompt": "Which blood vessels carry blood away from the heart?",
+      "answer": "Arteries",
+      "aliases": [
+        "Artery"
+      ],
+      "distractors": [
+        "Veins",
+        "Nerves",
+        "Ligaments"
+      ],
+      "fillIn": false,
+      "explanation": "Their thick, muscular walls withstand the pressure of each heartbeat.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-021",
+      "difficulty": "easy",
+      "prompt": "Which blood vessels carry blood back to the heart?",
+      "answer": "Veins",
+      "aliases": [
+        "Vein"
+      ],
+      "distractors": [
+        "Tendons",
+        "Nerves",
+        "Ligaments"
+      ],
+      "fillIn": true,
+      "explanation": "Many of them, especially in the legs, contain valves that keep blood from flowing backward.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-022",
+      "difficulty": "easy",
+      "prompt": "Which pair of organs in the chest takes oxygen from the air?",
+      "answer": "Lungs",
+      "aliases": [
+        "The lungs",
+        "Lung"
+      ],
+      "distractors": [
+        "Kidneys",
+        "Tonsils",
+        "Adrenal glands"
+      ],
+      "fillIn": true,
+      "explanation": "The left one is a little smaller, leaving room for the heart.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-023",
+      "difficulty": "easy",
+      "prompt": "What is the common name for the trachea?",
+      "answer": "Windpipe",
+      "aliases": [
+        "Wind pipe"
+      ],
+      "distractors": [
+        "Voice box",
+        "Food pipe",
+        "Eardrum"
+      ],
+      "fillIn": true,
+      "explanation": "Stiff C-shaped rings of cartilage hold it open.",
+      "tags": [
+        "heart-and-lungs",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-024",
+      "difficulty": "easy",
+      "prompt": "Which waste gas does the blood carry to the lungs to be breathed out?",
+      "answer": "Carbon dioxide",
+      "aliases": [
+        "CO2"
+      ],
+      "distractors": [
+        "Hydrogen",
+        "Helium",
+        "Methane"
+      ],
+      "fillIn": true,
+      "explanation": "Cells produce it as they release energy from food.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-025",
+      "difficulty": "easy",
+      "prompt": "What instrument does a doctor use to listen to the sounds of the heart and breathing?",
+      "answer": "Stethoscope",
+      "aliases": [],
+      "distractors": [
+        "Microscope",
+        "Thermometer",
+        "Otoscope"
+      ],
+      "fillIn": true,
+      "explanation": "Its name combines Greek words for \"chest\" and \"look at\".",
+      "tags": [
+        "medical-history",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-026",
+      "difficulty": "easy",
+      "prompt": "Which of these is NOT a blood group in the ABO system?",
+      "answer": "C",
+      "aliases": [],
+      "distractors": [
+        "A",
+        "B",
+        "AB"
+      ],
+      "fillIn": false,
+      "explanation": "The four main ABO groups are A, B, AB and O.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-027",
+      "difficulty": "easy",
+      "prompt": "Which type of blood cell helps the body fight infection?",
+      "answer": "White blood cells",
+      "aliases": [
+        "White cells",
+        "Leukocytes",
+        "Leucocytes",
+        "White blood cell"
+      ],
+      "distractors": [
+        "Red blood cells",
+        "Nerve cells",
+        "Fat cells"
+      ],
+      "fillIn": true,
+      "explanation": "There are several kinds, and some of them swallow up invading germs.",
+      "tags": [
+        "cells-and-genes",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-028",
+      "difficulty": "easy",
+      "prompt": "What crust forms over a cut while the skin heals underneath?",
+      "answer": "Scab",
+      "aliases": [],
+      "distractors": [
+        "Freckle",
+        "Mole",
+        "Callus"
+      ],
+      "fillIn": false,
+      "explanation": "It is made largely of dried, clotted blood.",
+      "tags": [
+        "skin-and-teeth",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-029",
+      "difficulty": "easy",
+      "prompt": "Which thick bundle of nerve tissue runs down from the brain inside the backbone?",
+      "answer": "Spinal cord",
+      "aliases": [],
+      "distractors": [
+        "Vocal cord",
+        "Optic nerve",
+        "Windpipe"
+      ],
+      "fillIn": true,
+      "explanation": "It carries messages between the brain and much of the rest of the body.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-e-030",
+      "difficulty": "easy",
+      "prompt": "What name is given to a quick, automatic response, such as pulling your hand from a hot pan?",
+      "answer": "Reflex",
+      "aliases": [
+        "Reflex action",
+        "Reflex response"
+      ],
+      "distractors": [
+        "Memory",
+        "Habit",
+        "Dream"
+      ],
+      "fillIn": false,
+      "explanation": "The signal can loop through the spinal cord without waiting for the brain to decide.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-e-031",
+      "difficulty": "easy",
+      "prompt": "What is the colored ring around the pupil of the eye called?",
+      "answer": "Iris",
+      "aliases": [],
+      "distractors": [
+        "Eyelid",
+        "Eyebrow",
+        "Tear duct"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the Greek word for a rainbow, which was also the name of a rainbow goddess.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-e-032",
+      "difficulty": "easy",
+      "prompt": "Which opening in the eye looks black and grows wider in dim light?",
+      "answer": "Pupil",
+      "aliases": [],
+      "distractors": [
+        "Tear duct",
+        "Eyelid",
+        "Eyelash"
+      ],
+      "fillIn": true,
+      "explanation": "Widening it lets in more light, and bright light makes it shrink.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-e-033",
+      "difficulty": "easy",
+      "prompt": "What is the common name for the tympanic membrane?",
+      "answer": "Eardrum",
+      "aliases": [
+        "Ear drum"
+      ],
+      "distractors": [
+        "Earlobe",
+        "Eyelid",
+        "Voice box"
+      ],
+      "fillIn": true,
+      "explanation": "Sound waves make this thin sheet of tissue vibrate.",
+      "tags": [
+        "senses",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-034",
+      "difficulty": "easy",
+      "prompt": "What are the clusters of flavor-sensing cells on the tongue called?",
+      "answer": "Taste buds",
+      "aliases": [
+        "Taste bud"
+      ],
+      "distractors": [
+        "Hair follicles",
+        "Tonsils",
+        "Sweat glands"
+      ],
+      "fillIn": true,
+      "explanation": "Many of them are housed in small bumps on the tongue called papillae.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-e-035",
+      "difficulty": "easy",
+      "prompt": "Which organ picks up smells and warms and moistens the air you breathe in?",
+      "answer": "The nose",
+      "aliases": [],
+      "distractors": [
+        "The tongue",
+        "The stomach",
+        "The ear"
+      ],
+      "fillIn": true,
+      "explanation": "Its smell receptors sit high up inside, in the roof of the cavity.",
+      "tags": [
+        "senses",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-e-036",
+      "difficulty": "easy",
+      "prompt": "Which watery fluid is spread across the surface of the eye by each blink?",
+      "answer": "Tears",
+      "aliases": [
+        "Tear fluid"
+      ],
+      "distractors": [
+        "Saliva",
+        "Sweat",
+        "Mucus"
+      ],
+      "fillIn": true,
+      "explanation": "It is made by the lacrimal glands, above the outer corner of each eye.",
+      "tags": [
+        "senses",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-e-037",
+      "difficulty": "easy",
+      "prompt": "What is the largest organ of the human body overall, inside or out?",
+      "answer": "Skin",
+      "aliases": [
+        "The skin"
+      ],
+      "distractors": [
+        "Brain",
+        "Lungs",
+        "Stomach"
+      ],
+      "fillIn": true,
+      "explanation": "It keeps water in and germs out, and it lets us feel touch and temperature.",
+      "tags": [
+        "skin-and-teeth",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-e-038",
+      "difficulty": "easy",
+      "prompt": "Which patterns of ridges on the hands are different even in identical twins?",
+      "answer": "Fingerprints",
+      "aliases": [
+        "Finger prints",
+        "Fingerprint"
+      ],
+      "distractors": [
+        "Freckles",
+        "Knuckles",
+        "Cuticles"
+      ],
+      "fillIn": true,
+      "explanation": "They form before birth.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-e-039",
+      "difficulty": "easy",
+      "prompt": "What salty liquid does the skin release to help cool the body?",
+      "answer": "Sweat",
+      "aliases": [
+        "Perspiration"
+      ],
+      "distractors": [
+        "Saliva",
+        "Tears",
+        "Bile"
+      ],
+      "fillIn": true,
+      "explanation": "It cools the skin as it evaporates.",
+      "tags": [
+        "skin-and-teeth",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-e-040",
+      "difficulty": "easy",
+      "prompt": "What are the small, flat brown spots that often darken on fair skin in sunlight called?",
+      "answer": "Freckles",
+      "aliases": [
+        "Freckle"
+      ],
+      "distractors": [
+        "Blisters",
+        "Goosebumps",
+        "Dimples"
+      ],
+      "fillIn": true,
+      "explanation": "They are patches with extra pigment, and people can inherit a tendency to have them.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-e-041",
+      "difficulty": "easy",
+      "prompt": "How many teeth are in a full set of adult human teeth, wisdom teeth included?",
+      "answer": "32",
+      "aliases": [],
+      "distractors": [
+        "12",
+        "22",
+        "42"
+      ],
+      "fillIn": true,
+      "explanation": "A full set has 8 in each quarter of the mouth.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-e-042",
+      "difficulty": "easy",
+      "prompt": "What is the usual name for the first set of teeth that children grow and later lose?",
+      "answer": "Milk teeth",
+      "aliases": [
+        "Baby teeth",
+        "Primary teeth",
+        "Deciduous teeth"
+      ],
+      "distractors": [
+        "Wisdom teeth",
+        "False teeth",
+        "Eye teeth"
+      ],
+      "fillIn": true,
+      "explanation": "There are 20 in a complete set.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-e-043",
+      "difficulty": "easy",
+      "prompt": "What are the third molars, usually the last teeth to come through, commonly called?",
+      "answer": "Wisdom teeth",
+      "aliases": [
+        "Wisdom tooth"
+      ],
+      "distractors": [
+        "Milk teeth",
+        "Eye teeth",
+        "Buck teeth"
+      ],
+      "fillIn": true,
+      "explanation": "Some people never develop one or more of them.",
+      "tags": [
+        "skin-and-teeth",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-044",
+      "difficulty": "easy",
+      "prompt": "Which pointed teeth sit next to the incisors and are used for tearing food?",
+      "answer": "Canines",
+      "aliases": [
+        "Canine teeth",
+        "Canine",
+        "Eye teeth",
+        "Cuspids"
+      ],
+      "distractors": [
+        "Molars",
+        "Premolars",
+        "Wisdom teeth"
+      ],
+      "fillIn": true,
+      "explanation": "Their name comes from the Latin word for \"dog\".",
+      "tags": [
+        "skin-and-teeth",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-e-045",
+      "difficulty": "easy",
+      "prompt": "Which muscular tube carries food from the throat to the stomach?",
+      "answer": "Esophagus",
+      "aliases": [
+        "Oesophagus",
+        "Food pipe",
+        "Gullet",
+        "Foodpipe"
+      ],
+      "distractors": [
+        "Windpipe",
+        "Small intestine",
+        "Appendix"
+      ],
+      "fillIn": true,
+      "explanation": "Its muscles push food along, so swallowing works even upside down.",
+      "tags": [
+        "digestion"
+      ]
+    },
+    {
+      "id": "body-e-046",
+      "difficulty": "easy",
+      "prompt": "Which stretchy, J-shaped organ churns swallowed food into a thick liquid?",
+      "answer": "Stomach",
+      "aliases": [
+        "The stomach"
+      ],
+      "distractors": [
+        "Bladder",
+        "Spleen",
+        "Kidney"
+      ],
+      "fillIn": true,
+      "explanation": "Folds in its lining let it expand during a meal.",
+      "tags": [
+        "digestion",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-e-047",
+      "difficulty": "easy",
+      "prompt": "Which long, coiled tube absorbs most of the nutrients from food?",
+      "answer": "Small intestine",
+      "aliases": [
+        "Small bowel"
+      ],
+      "distractors": [
+        "Large intestine",
+        "Esophagus",
+        "Windpipe"
+      ],
+      "fillIn": true,
+      "explanation": "It is called \"small\" because it is narrow, although it is longer than the next stretch of gut.",
+      "tags": [
+        "digestion"
+      ]
+    },
+    {
+      "id": "body-e-048",
+      "difficulty": "easy",
+      "prompt": "Which narrow, worm-shaped pouch hangs from the start of the large intestine?",
+      "answer": "Appendix",
+      "aliases": [
+        "Vermiform appendix"
+      ],
+      "distractors": [
+        "Tonsil",
+        "Gallbladder",
+        "Spleen"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually found in the lower right part of the abdomen.",
+      "tags": [
+        "digestion",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-e-049",
+      "difficulty": "easy",
+      "prompt": "Which molecule in our cells carries the inherited instructions for building the body?",
+      "answer": "DNA",
+      "aliases": [
+        "Deoxyribonucleic acid"
+      ],
+      "distractors": [
+        "Glucose",
+        "Hemoglobin",
+        "Collagen"
+      ],
+      "fillIn": true,
+      "explanation": "Apart from identical twins, almost everyone's version is unique.",
+      "tags": [
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-e-050",
+      "difficulty": "easy",
+      "prompt": "Which ancient Greek physician gives his name to an oath traditionally linked with doctors?",
+      "answer": "Hippocrates",
+      "aliases": [],
+      "distractors": [
+        "Archimedes",
+        "Pythagoras",
+        "Euclid"
+      ],
+      "fillIn": true,
+      "explanation": "He is linked with the island of Kos and is often called the father of medicine.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the smallest bone in the human body?",
+      "answer": "Stapes",
+      "aliases": [
+        "Stirrup",
+        "Stirrup bone",
+        "Stapes bone"
+      ],
+      "distractors": [
+        "Patella",
+        "Coccyx",
+        "Nasal bone"
+      ],
+      "fillIn": true,
+      "explanation": "It is part of a chain of three tiny bones that carries sound, and its name is Latin for \"stirrup\".",
+      "tags": [
+        "skeleton",
+        "senses"
+      ]
+    },
+    {
+      "id": "body-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the technical name for the shoulder blade?",
+      "answer": "Scapula",
+      "aliases": [],
+      "distractors": [
+        "Sternum",
+        "Patella",
+        "Clavicle"
+      ],
+      "fillIn": true,
+      "explanation": "This flat, triangular bone lies at the back of the upper ribs.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-003",
+      "difficulty": "medium",
+      "prompt": "What is the technical name for the lower jawbone?",
+      "answer": "Mandible",
+      "aliases": [],
+      "distractors": [
+        "Maxilla",
+        "Clavicle",
+        "Sternum"
+      ],
+      "fillIn": true,
+      "explanation": "It holds the lower teeth and hinges just in front of the ears.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-004",
+      "difficulty": "medium",
+      "prompt": "What are the bones of the fingers and toes called?",
+      "answer": "Phalanges",
+      "aliases": [
+        "Phalanx",
+        "Phalanxes"
+      ],
+      "distractors": [
+        "Vertebrae",
+        "Carpals",
+        "Tarsals"
+      ],
+      "fillIn": true,
+      "explanation": "Each finger normally has three of them, while the thumb has two.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-005",
+      "difficulty": "medium",
+      "prompt": "How many vertebrae are there in the typical human neck?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "12",
+        "20"
+      ],
+      "fillIn": true,
+      "explanation": "Nearly all mammals have the same number, including giraffes.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-006",
+      "difficulty": "medium",
+      "prompt": "How many pairs of ribs does a typical human skeleton have?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "9",
+        "18"
+      ],
+      "fillIn": true,
+      "explanation": "The top seven pairs join the front of the chest directly through their own cartilage.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the technical name for the tailbone?",
+      "answer": "Coccyx",
+      "aliases": [],
+      "distractors": [
+        "Sternum",
+        "Fibula",
+        "Atlas"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the Greek word for \"cuckoo\", because its shape was compared to the bird's beak.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the technical name for the bone of the upper arm?",
+      "answer": "Humerus",
+      "aliases": [],
+      "distractors": [
+        "Femur",
+        "Tibia",
+        "Clavicle"
+      ],
+      "fillIn": true,
+      "explanation": "It runs from the shoulder to the elbow.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-009",
+      "difficulty": "medium",
+      "prompt": "Which French chemist's new rabies vaccine was given to a nine-year-old boy bitten by a dog in July 1885?",
+      "answer": "Louis Pasteur",
+      "aliases": [
+        "Pasteur"
+      ],
+      "distractors": [
+        "Antoine Lavoisier",
+        "Pierre Curie",
+        "René Laennec"
+      ],
+      "fillIn": true,
+      "explanation": "The institute in Paris that bears his name opened in 1888.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-m-010",
+      "difficulty": "medium",
+      "prompt": "Which German physicist discovered X-rays in 1895?",
+      "answer": "Wilhelm Röntgen",
+      "aliases": [
+        "Röntgen",
+        "Roentgen",
+        "Wilhelm Roentgen",
+        "Wilhelm Conrad Röntgen",
+        "Wilhelm Conrad Roentgen"
+      ],
+      "distractors": [
+        "Max Planck",
+        "Heinrich Hertz",
+        "Robert Koch"
+      ],
+      "fillIn": true,
+      "explanation": "He received the first Nobel Prize in Physics in 1901, and one of his early images showed his wife's hand.",
+      "tags": [
+        "medical-history",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-011",
+      "difficulty": "medium",
+      "prompt": "What bands of tough tissue connect bones to other bones at a joint?",
+      "answer": "Ligaments",
+      "aliases": [
+        "Ligament"
+      ],
+      "distractors": [
+        "Tendons",
+        "Nerves",
+        "Alveoli"
+      ],
+      "fillIn": true,
+      "explanation": "The cruciate pair inside the knee cross over each other like an X.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-012",
+      "difficulty": "medium",
+      "prompt": "Which soft tissue inside bones makes new blood cells?",
+      "answer": "Bone marrow",
+      "aliases": [
+        "Marrow",
+        "Red marrow",
+        "Red bone marrow"
+      ],
+      "distractors": [
+        "Cartilage",
+        "Enamel",
+        "Bile"
+      ],
+      "fillIn": true,
+      "explanation": "In adults the blood-making kind is found mainly in bones such as the hip bones, breastbone, ribs and vertebrae.",
+      "tags": [
+        "skeleton",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-013",
+      "difficulty": "medium",
+      "prompt": "What are the soft spots between the skull bones of a baby called?",
+      "answer": "Fontanelles",
+      "aliases": [
+        "Fontanels",
+        "Fontanelle",
+        "Fontanel"
+      ],
+      "distractors": [
+        "Sinuses",
+        "Dimples",
+        "Follicles"
+      ],
+      "fillIn": true,
+      "explanation": "They let the skull change shape at birth and leave room for the growing brain.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-m-014",
+      "difficulty": "medium",
+      "prompt": "Which muscle forms the rounded cap of the shoulder?",
+      "answer": "Deltoid",
+      "aliases": [
+        "Deltoids"
+      ],
+      "distractors": [
+        "Trapezius",
+        "Masseter",
+        "Gluteus maximus"
+      ],
+      "fillIn": true,
+      "explanation": "It is named for its triangular shape, like the Greek letter delta.",
+      "tags": [
+        "muscles",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the group of four large muscles at the front of the thigh called?",
+      "answer": "Quadriceps",
+      "aliases": [
+        "Quads",
+        "Quadriceps femoris"
+      ],
+      "distractors": [
+        "Hamstrings",
+        "Glutes",
+        "Abdominals"
+      ],
+      "fillIn": true,
+      "explanation": "The group straightens the knee.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-m-016",
+      "difficulty": "medium",
+      "prompt": "Which muscles at the back of the thigh bend the knee?",
+      "answer": "Hamstrings",
+      "aliases": [
+        "Hamstring",
+        "Hamstring muscles"
+      ],
+      "distractors": [
+        "Quadriceps",
+        "Biceps",
+        "Deltoids"
+      ],
+      "fillIn": true,
+      "explanation": "You can feel their tendons on either side of the hollow behind the knee.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-m-017",
+      "difficulty": "medium",
+      "prompt": "Which muscle, the largest in the human body, forms most of the buttock?",
+      "answer": "Gluteus maximus",
+      "aliases": [
+        "Glute max"
+      ],
+      "distractors": [
+        "Latissimus dorsi",
+        "Pectoralis major",
+        "Deltoid"
+      ],
+      "fillIn": true,
+      "explanation": "It helps straighten the hip when you stand up or climb stairs.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-m-018",
+      "difficulty": "medium",
+      "prompt": "Which type of muscle is found only in the heart?",
+      "answer": "Cardiac muscle",
+      "aliases": [
+        "Cardiac"
+      ],
+      "distractors": [
+        "Smooth muscle",
+        "Skeletal muscle",
+        "Voluntary muscle"
+      ],
+      "fillIn": true,
+      "explanation": "Its branching cells are linked by junctions that let them contract together.",
+      "tags": [
+        "muscles",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-019",
+      "difficulty": "medium",
+      "prompt": "Which is the largest artery in the human body?",
+      "answer": "Aorta",
+      "aliases": [
+        "The aorta"
+      ],
+      "distractors": [
+        "Carotid artery",
+        "Femoral artery",
+        "Vena cava"
+      ],
+      "fillIn": true,
+      "explanation": "It leaves the left side of the heart and arches over before running down the body.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-020",
+      "difficulty": "medium",
+      "prompt": "What are the smallest blood vessels in the body called?",
+      "answer": "Capillaries",
+      "aliases": [
+        "Capillary"
+      ],
+      "distractors": [
+        "Arterioles",
+        "Venules",
+        "Veins"
+      ],
+      "fillIn": false,
+      "explanation": "Their walls are only one cell thick, so oxygen and nutrients can pass through.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-021",
+      "difficulty": "medium",
+      "prompt": "What are the two upper chambers of the heart called?",
+      "answer": "Atria",
+      "aliases": [
+        "Atrium",
+        "Atriums"
+      ],
+      "distractors": [
+        "Ventricles",
+        "Valves",
+        "Alveoli"
+      ],
+      "fillIn": true,
+      "explanation": "They receive blood and pass it down to the more powerful lower chambers.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-022",
+      "difficulty": "medium",
+      "prompt": "Which iron-containing protein gives blood its red color?",
+      "answer": "Hemoglobin",
+      "aliases": [
+        "Haemoglobin"
+      ],
+      "distractors": [
+        "Keratin",
+        "Insulin",
+        "Collagen"
+      ],
+      "fillIn": true,
+      "explanation": "It picks up oxygen in the lungs and releases it in the tissues.",
+      "tags": [
+        "heart-and-lungs",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-m-023",
+      "difficulty": "medium",
+      "prompt": "Which tiny cell fragments help blood to clot?",
+      "answer": "Platelets",
+      "aliases": [
+        "Platelet",
+        "Thrombocytes",
+        "Blood platelets"
+      ],
+      "distractors": [
+        "Alveoli",
+        "Antibodies",
+        "Neurons"
+      ],
+      "fillIn": true,
+      "explanation": "They break off from very large cells called megakaryocytes.",
+      "tags": [
+        "heart-and-lungs",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-m-024",
+      "difficulty": "medium",
+      "prompt": "What is the pale yellow liquid part of blood called?",
+      "answer": "Plasma",
+      "aliases": [
+        "Blood plasma"
+      ],
+      "distractors": [
+        "Lymph",
+        "Bile",
+        "Marrow"
+      ],
+      "fillIn": true,
+      "explanation": "It is mostly water and makes up a little over half of the blood by volume.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-025",
+      "difficulty": "medium",
+      "prompt": "What are the tiny air sacs in the lungs called?",
+      "answer": "Alveoli",
+      "aliases": [
+        "Alveolus",
+        "Alveolar sacs"
+      ],
+      "distractors": [
+        "Capillaries",
+        "Atria",
+        "Villi"
+      ],
+      "fillIn": false,
+      "explanation": "Oxygen passes through their thin walls into the blood.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the technical name for the voice box?",
+      "answer": "Larynx",
+      "aliases": [],
+      "distractors": [
+        "Pharynx",
+        "Trachea",
+        "Epiglottis"
+      ],
+      "fillIn": false,
+      "explanation": "It sits at the top of the windpipe and holds the vocal cords.",
+      "tags": [
+        "heart-and-lungs",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-027",
+      "difficulty": "medium",
+      "prompt": "Which flap of cartilage folds down over the airway when you swallow?",
+      "answer": "Epiglottis",
+      "aliases": [],
+      "distractors": [
+        "Uvula",
+        "Tonsil",
+        "Eardrum"
+      ],
+      "fillIn": true,
+      "explanation": "It helps steer food toward the esophagus.",
+      "tags": [
+        "heart-and-lungs",
+        "digestion"
+      ]
+    },
+    {
+      "id": "body-m-028",
+      "difficulty": "medium",
+      "prompt": "The Rh in blood types such as Rh positive is short for the name of which animal?",
+      "answer": "Rhesus monkey",
+      "aliases": [
+        "Rhesus macaque",
+        "Rhesus"
+      ],
+      "distractors": [
+        "Rhinoceros",
+        "White rat",
+        "Rock hyrax"
+      ],
+      "fillIn": true,
+      "explanation": "The name goes back to experiments with the animal's blood reported in 1940.",
+      "tags": [
+        "heart-and-lungs",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-029",
+      "difficulty": "medium",
+      "prompt": "Which wrinkled part at the back of the brain fine-tunes balance and coordination?",
+      "answer": "Cerebellum",
+      "aliases": [],
+      "distractors": [
+        "Hypothalamus",
+        "Pituitary",
+        "Medulla"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is Latin for \"little brain\".",
+      "tags": [
+        "brain-and-nerves",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the tiny gap across which one nerve cell signals another called?",
+      "answer": "Synapse",
+      "aliases": [
+        "Synaptic gap",
+        "Synaptic cleft"
+      ],
+      "distractors": [
+        "Follicle",
+        "Capillary",
+        "Suture"
+      ],
+      "fillIn": true,
+      "explanation": "At most of them, chemicals called neurotransmitters carry the signal across.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-m-031",
+      "difficulty": "medium",
+      "prompt": "Which nerve tingles when you bump your \"funny bone\"?",
+      "answer": "Ulnar nerve",
+      "aliases": [
+        "Ulnar"
+      ],
+      "distractors": [
+        "Sciatic nerve",
+        "Optic nerve",
+        "Vagus nerve"
+      ],
+      "fillIn": true,
+      "explanation": "It passes close to the skin behind the inner side of the elbow.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-m-032",
+      "difficulty": "medium",
+      "prompt": "Which nerve, the largest in the body, runs from the lower back down the leg?",
+      "answer": "Sciatic nerve",
+      "aliases": [
+        "Sciatic"
+      ],
+      "distractors": [
+        "Optic nerve",
+        "Ulnar nerve",
+        "Median nerve"
+      ],
+      "fillIn": true,
+      "explanation": "It splits into two main branches, usually near the back of the knee.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-m-033",
+      "difficulty": "medium",
+      "prompt": "What does the ending \"-ectomy\" mean in medical words such as tonsillectomy?",
+      "answer": "Surgical removal",
+      "aliases": [
+        "Removal",
+        "Cutting out",
+        "Removal by surgery",
+        "Excision"
+      ],
+      "distractors": [
+        "Inflammation",
+        "Stitching",
+        "Examination"
+      ],
+      "fillIn": false,
+      "explanation": "It comes from a Greek word meaning \"a cutting out\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-034",
+      "difficulty": "medium",
+      "prompt": "Which light-sensitive layer lines the back of the eye?",
+      "answer": "Retina",
+      "aliases": [],
+      "distractors": [
+        "Cornea",
+        "Iris",
+        "Eardrum"
+      ],
+      "fillIn": true,
+      "explanation": "The lens focuses an upside-down image onto it.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-m-035",
+      "difficulty": "medium",
+      "prompt": "What is the clear, curved window at the very front of the eye called?",
+      "answer": "Cornea",
+      "aliases": [],
+      "distractors": [
+        "Retina",
+        "Pupil",
+        "Iris"
+      ],
+      "fillIn": true,
+      "explanation": "It does most of the bending that focuses light entering the eye.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-m-036",
+      "difficulty": "medium",
+      "prompt": "Which light-detecting cells of the eye give us color vision?",
+      "answer": "Cones",
+      "aliases": [
+        "Cone cells",
+        "Cone"
+      ],
+      "distractors": [
+        "Rods",
+        "Platelets",
+        "Neurons"
+      ],
+      "fillIn": true,
+      "explanation": "Most people have three types, each tuned to a different range of wavelengths.",
+      "tags": [
+        "senses",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-m-037",
+      "difficulty": "medium",
+      "prompt": "Which snail-shaped part of the inner ear turns vibrations into nerve signals?",
+      "answer": "Cochlea",
+      "aliases": [],
+      "distractors": [
+        "Eardrum",
+        "Earlobe",
+        "Stirrup"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the Latin for \"snail shell\".",
+      "tags": [
+        "senses",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-038",
+      "difficulty": "medium",
+      "prompt": "What is the outer layer of the skin called?",
+      "answer": "Epidermis",
+      "aliases": [],
+      "distractors": [
+        "Dermis",
+        "Retina",
+        "Enamel"
+      ],
+      "fillIn": true,
+      "explanation": "Cells made at its base move upward and are finally shed from the surface.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-m-039",
+      "difficulty": "medium",
+      "prompt": "Which pigment gives skin and hair most of their color?",
+      "answer": "Melanin",
+      "aliases": [],
+      "distractors": [
+        "Keratin",
+        "Collagen",
+        "Chlorophyll"
+      ],
+      "fillIn": false,
+      "explanation": "It also helps shield skin cells from ultraviolet light.",
+      "tags": [
+        "skin-and-teeth",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-m-040",
+      "difficulty": "medium",
+      "prompt": "What is the small pit in the skin from which a hair grows called?",
+      "answer": "Follicle",
+      "aliases": [
+        "Hair follicle",
+        "Follicles"
+      ],
+      "distractors": [
+        "Cuticle",
+        "Pupil",
+        "Dimple"
+      ],
+      "fillIn": true,
+      "explanation": "A small gland beside it usually releases oil that coats the hair.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-m-041",
+      "difficulty": "medium",
+      "prompt": "Which hard tissue lies just beneath the outer layer of a tooth and forms most of its bulk?",
+      "answer": "Dentin",
+      "aliases": [
+        "Dentine"
+      ],
+      "distractors": [
+        "Enamel",
+        "Cartilage",
+        "Cementum"
+      ],
+      "fillIn": true,
+      "explanation": "Microscopic tubes run through it from the soft pulp at the center.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-m-042",
+      "difficulty": "medium",
+      "prompt": "Which fluid, made by the liver, helps to break up fats in the small intestine?",
+      "answer": "Bile",
+      "aliases": [
+        "Gall"
+      ],
+      "distractors": [
+        "Saliva",
+        "Lymph",
+        "Plasma"
+      ],
+      "fillIn": true,
+      "explanation": "It splits fat into tiny droplets so that enzymes can get to work on it.",
+      "tags": [
+        "digestion",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-m-043",
+      "difficulty": "medium",
+      "prompt": "Which small, pear-shaped sac is tucked beneath the liver?",
+      "answer": "Gallbladder",
+      "aliases": [
+        "Gall bladder"
+      ],
+      "distractors": [
+        "Spleen",
+        "Appendix",
+        "Thymus"
+      ],
+      "fillIn": true,
+      "explanation": "It stores and concentrates a digestive fluid between meals.",
+      "tags": [
+        "digestion",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-m-044",
+      "difficulty": "medium",
+      "prompt": "Which organ in the upper left of the abdomen filters blood and removes worn-out red cells?",
+      "answer": "Spleen",
+      "aliases": [],
+      "distractors": [
+        "Appendix",
+        "Gallbladder",
+        "Thyroid"
+      ],
+      "fillIn": true,
+      "explanation": "It also contains immune cells that respond to germs in the blood.",
+      "tags": [
+        "organs-and-glands",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-m-045",
+      "difficulty": "medium",
+      "prompt": "Which pair of glands sits on top of the kidneys?",
+      "answer": "Adrenal glands",
+      "aliases": [
+        "Adrenals",
+        "Suprarenal glands",
+        "Adrenal"
+      ],
+      "distractors": [
+        "Salivary glands",
+        "Thyroid glands",
+        "Sweat glands"
+      ],
+      "fillIn": true,
+      "explanation": "Their name comes from Latin words meaning \"near the kidneys\".",
+      "tags": [
+        "organs-and-glands",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-046",
+      "difficulty": "medium",
+      "prompt": "Which pea-sized gland at the base of the brain is often called the \"master gland\"?",
+      "answer": "Pituitary gland",
+      "aliases": [
+        "Pituitary",
+        "Hypophysis"
+      ],
+      "distractors": [
+        "Thyroid gland",
+        "Pineal gland",
+        "Thymus"
+      ],
+      "fillIn": true,
+      "explanation": "Several of its hormones control the activity of other glands.",
+      "tags": [
+        "organs-and-glands",
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-m-047",
+      "difficulty": "medium",
+      "prompt": "Which butterfly-shaped gland lies at the front of the neck?",
+      "answer": "Thyroid",
+      "aliases": [
+        "Thyroid gland"
+      ],
+      "distractors": [
+        "Pancreas",
+        "Pituitary",
+        "Spleen"
+      ],
+      "fillIn": false,
+      "explanation": "It needs iodine to make its main hormones.",
+      "tags": [
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-m-048",
+      "difficulty": "medium",
+      "prompt": "Which parts of a cell are nicknamed its \"powerhouses\"?",
+      "answer": "Mitochondria",
+      "aliases": [
+        "Mitochondrion"
+      ],
+      "distractors": [
+        "Ribosomes",
+        "Chromosomes",
+        "Vacuoles"
+      ],
+      "fillIn": true,
+      "explanation": "They supply most of the cell's ATP, and they contain a little DNA of their own.",
+      "tags": [
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-m-049",
+      "difficulty": "medium",
+      "prompt": "What does the ending \"-itis\" mean in medical words such as tonsillitis?",
+      "answer": "Inflammation",
+      "aliases": [],
+      "distractors": [
+        "Paralysis",
+        "Bleeding",
+        "Enlargement"
+      ],
+      "fillIn": true,
+      "explanation": "Laryngitis and appendicitis are built in the same way.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-m-050",
+      "difficulty": "medium",
+      "prompt": "Fluid from a sore of which mild disease did Edward Jenner use in his 1796 vaccination experiment?",
+      "answer": "Cowpox",
+      "aliases": [
+        "Cow pox"
+      ],
+      "distractors": [
+        "Chickenpox",
+        "Measles",
+        "Anthrax"
+      ],
+      "fillIn": true,
+      "explanation": "The word vaccine comes from vacca, the Latin for \"cow\".",
+      "tags": [
+        "medical-history",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-001",
+      "difficulty": "hard",
+      "prompt": "Which U-shaped bone in the neck does not directly touch any other bone?",
+      "answer": "Hyoid bone",
+      "aliases": [
+        "Hyoid"
+      ],
+      "distractors": [
+        "Atlas",
+        "Manubrium",
+        "Vomer"
+      ],
+      "fillIn": false,
+      "explanation": "It is held in place by muscles and ligaments and anchors the tongue.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the technical name for the heel bone?",
+      "answer": "Calcaneus",
+      "aliases": [
+        "Calcaneum",
+        "Os calcis"
+      ],
+      "distractors": [
+        "Talus",
+        "Patella",
+        "Navicular"
+      ],
+      "fillIn": true,
+      "explanation": "It is the largest bone of the foot.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-h-003",
+      "difficulty": "hard",
+      "prompt": "What is the name of the topmost vertebra, which supports the skull?",
+      "answer": "Atlas",
+      "aliases": [
+        "C1"
+      ],
+      "distractors": [
+        "Axis",
+        "Sacrum",
+        "Coccyx"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the Titan of Greek myth who held up the heavens.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-004",
+      "difficulty": "hard",
+      "prompt": "What is the technical name for the cheekbone?",
+      "answer": "Zygomatic bone",
+      "aliases": [
+        "Zygomatic",
+        "Zygoma",
+        "Malar bone"
+      ],
+      "distractors": [
+        "Maxilla",
+        "Mandible",
+        "Occipital bone"
+      ],
+      "fillIn": true,
+      "explanation": "It also forms part of the outer wall and floor of the eye socket.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-h-005",
+      "difficulty": "hard",
+      "prompt": "The patella is the largest example of which type of bone, embedded within a tendon?",
+      "answer": "Sesamoid bone",
+      "aliases": [
+        "Sesamoid"
+      ],
+      "distractors": [
+        "Long bone",
+        "Irregular bone",
+        "Sutural bone"
+      ],
+      "fillIn": true,
+      "explanation": "The name refers to a supposed likeness to sesame seeds.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-006",
+      "difficulty": "hard",
+      "prompt": "What are the immovable, seam-like joints between the bones of the skull called?",
+      "answer": "Sutures",
+      "aliases": [
+        "Suture",
+        "Cranial sutures"
+      ],
+      "distractors": [
+        "Symphyses",
+        "Condyles",
+        "Sinuses"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from the Latin for \"seam\".",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-007",
+      "difficulty": "hard",
+      "prompt": "What thick liquid lubricates freely movable joints such as the knee?",
+      "answer": "Synovial fluid",
+      "aliases": [
+        "Synovia"
+      ],
+      "distractors": [
+        "Cerebrospinal fluid",
+        "Amniotic fluid",
+        "Vitreous humor"
+      ],
+      "fillIn": true,
+      "explanation": "The lining of the joint capsule produces it.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-h-008",
+      "difficulty": "hard",
+      "prompt": "Which cells build new bone?",
+      "answer": "Osteoblasts",
+      "aliases": [
+        "Osteoblast"
+      ],
+      "distractors": [
+        "Osteoclasts",
+        "Chondrocytes",
+        "Fibroblasts"
+      ],
+      "fillIn": false,
+      "explanation": "Some of them become trapped in the hard material they lay down and mature into osteocytes.",
+      "tags": [
+        "skeleton",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-h-009",
+      "difficulty": "hard",
+      "prompt": "Which British surgeon pioneered antiseptic surgery in the 1860s using carbolic acid?",
+      "answer": "Joseph Lister",
+      "aliases": [
+        "Lister"
+      ],
+      "distractors": [
+        "James Simpson",
+        "Edward Jenner",
+        "John Hunter"
+      ],
+      "fillIn": false,
+      "explanation": "He published his results in The Lancet in 1867, while working in Glasgow.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-h-010",
+      "difficulty": "hard",
+      "prompt": "The rotator cuff is a group of muscles and tendons that steadies which joint?",
+      "answer": "The shoulder",
+      "aliases": [
+        "Shoulder joint",
+        "Glenohumeral joint"
+      ],
+      "distractors": [
+        "The hip",
+        "The knee",
+        "The wrist"
+      ],
+      "fillIn": true,
+      "explanation": "It has four muscles, all of which start on the shoulder blade.",
+      "tags": [
+        "muscles",
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-h-011",
+      "difficulty": "hard",
+      "prompt": "Which muscle, the longest in the human body, crosses the front of the thigh?",
+      "answer": "Sartorius",
+      "aliases": [
+        "Sartorius muscle"
+      ],
+      "distractors": [
+        "Gracilis",
+        "Soleus",
+        "Trapezius"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from sartor, the Latin for \"tailor\", after the cross-legged way tailors sat.",
+      "tags": [
+        "muscles",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-012",
+      "difficulty": "hard",
+      "prompt": "Which jaw-closing muscle can be felt bulging near the back of the cheek when you clench your teeth?",
+      "answer": "Masseter",
+      "aliases": [
+        "Masseter muscle"
+      ],
+      "distractors": [
+        "Deltoid",
+        "Platysma",
+        "Frontalis"
+      ],
+      "fillIn": true,
+      "explanation": "It runs from the cheekbone to the lower jaw.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-h-013",
+      "difficulty": "hard",
+      "prompt": "Which two-headed calf muscle lies over the flatter soleus?",
+      "answer": "Gastrocnemius",
+      "aliases": [
+        "Gastrocnemius muscle"
+      ],
+      "distractors": [
+        "Tibialis anterior",
+        "Vastus lateralis",
+        "Popliteus"
+      ],
+      "fillIn": true,
+      "explanation": "It crosses two joints, so it can help bend the knee as well as point the foot.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-h-014",
+      "difficulty": "hard",
+      "prompt": "Which broad, kite-shaped muscle spreads from the back of the skull across the upper back?",
+      "answer": "Trapezius",
+      "aliases": [
+        "Traps"
+      ],
+      "distractors": [
+        "Latissimus dorsi",
+        "Rhomboid major",
+        "Deltoid"
+      ],
+      "fillIn": false,
+      "explanation": "Its upper fibers help you shrug your shoulders.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-h-015",
+      "difficulty": "hard",
+      "prompt": "Which protein forms the thick filaments in muscle fibers?",
+      "answer": "Myosin",
+      "aliases": [],
+      "distractors": [
+        "Actin",
+        "Titin",
+        "Troponin"
+      ],
+      "fillIn": false,
+      "explanation": "Its heads grab and pull on the thin filaments when a muscle contracts.",
+      "tags": [
+        "muscles",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-h-016",
+      "difficulty": "hard",
+      "prompt": "Which Hungarian-born doctor introduced handwashing with a chlorine solution at a Vienna hospital in 1847?",
+      "answer": "Ignaz Semmelweis",
+      "aliases": [
+        "Semmelweis",
+        "Ignac Semmelweis"
+      ],
+      "distractors": [
+        "Theodor Billroth",
+        "Karl Landsteiner",
+        "Rudolf Virchow"
+      ],
+      "fillIn": true,
+      "explanation": "Deaths fell sharply on his ward, but many doctors of the day did not accept his ideas.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-h-017",
+      "difficulty": "hard",
+      "prompt": "Which heart valve lies between the left atrium and the left ventricle?",
+      "answer": "Mitral valve",
+      "aliases": [
+        "Bicuspid valve",
+        "Mitral",
+        "Left atrioventricular valve"
+      ],
+      "distractors": [
+        "Tricuspid valve",
+        "Aortic valve",
+        "Pulmonary valve"
+      ],
+      "fillIn": false,
+      "explanation": "It was named for its likeness to a miter, a bishop's headdress.",
+      "tags": [
+        "heart-and-lungs",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-018",
+      "difficulty": "hard",
+      "prompt": "After birth, which veins are the only ones to carry oxygen-rich blood to the heart?",
+      "answer": "Pulmonary veins",
+      "aliases": [
+        "Pulmonary vein"
+      ],
+      "distractors": [
+        "Jugular veins",
+        "Coronary veins",
+        "Renal veins"
+      ],
+      "fillIn": true,
+      "explanation": "There are typically four of them, two from each lung.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-h-019",
+      "difficulty": "hard",
+      "prompt": "Which arteries branch from the base of the aorta to supply the heart muscle itself?",
+      "answer": "Coronary arteries",
+      "aliases": [
+        "Coronary artery",
+        "Coronaries"
+      ],
+      "distractors": [
+        "Carotid arteries",
+        "Subclavian arteries",
+        "Renal arteries"
+      ],
+      "fillIn": true,
+      "explanation": "They encircle the heart, and their name comes from the Latin for \"crown\".",
+      "tags": [
+        "heart-and-lungs",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-020",
+      "difficulty": "hard",
+      "prompt": "What is the double-walled sac that encloses the heart called?",
+      "answer": "Pericardium",
+      "aliases": [
+        "Pericardial sac"
+      ],
+      "distractors": [
+        "Peritoneum",
+        "Periosteum",
+        "Myocardium"
+      ],
+      "fillIn": false,
+      "explanation": "A thin film of fluid between its layers lets the heart beat with little friction.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-h-021",
+      "difficulty": "hard",
+      "prompt": "What are the two-layered membranes that cover the lungs and line the chest wall called?",
+      "answer": "Pleurae",
+      "aliases": [
+        "Pleura",
+        "Pleural membranes"
+      ],
+      "distractors": [
+        "Meninges",
+        "Peritoneum",
+        "Bronchi"
+      ],
+      "fillIn": true,
+      "explanation": "The narrow space between the layers contains a little lubricating fluid.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the thick band of nerve fibers joining the two halves of the brain called?",
+      "answer": "Corpus callosum",
+      "aliases": [],
+      "distractors": [
+        "Brainstem",
+        "Basal ganglia",
+        "Hippocampus"
+      ],
+      "fillIn": true,
+      "explanation": "Its Latin name means \"tough body\".",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-h-023",
+      "difficulty": "hard",
+      "prompt": "Which lobe at the back of the brain is chiefly concerned with vision?",
+      "answer": "Occipital lobe",
+      "aliases": [
+        "Occipital"
+      ],
+      "distractors": [
+        "Frontal lobe",
+        "Temporal lobe",
+        "Parietal lobe"
+      ],
+      "fillIn": true,
+      "explanation": "It is the smallest of the four main lobes.",
+      "tags": [
+        "brain-and-nerves",
+        "senses"
+      ]
+    },
+    {
+      "id": "body-h-024",
+      "difficulty": "hard",
+      "prompt": "Which speech area of the brain is named after a French surgeon who described it in the 1860s?",
+      "answer": "Broca's area",
+      "aliases": [
+        "Broca area",
+        "Broca"
+      ],
+      "distractors": [
+        "Wernicke's area",
+        "Visual cortex",
+        "Motor cortex"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually found in the left frontal lobe and helps with producing speech.",
+      "tags": [
+        "brain-and-nerves",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-h-025",
+      "difficulty": "hard",
+      "prompt": "Which lowest part of the brainstem joins the spinal cord?",
+      "answer": "Medulla oblongata",
+      "aliases": [
+        "Medulla"
+      ],
+      "distractors": [
+        "Pons",
+        "Midbrain",
+        "Thalamus"
+      ],
+      "fillIn": true,
+      "explanation": "It contains centers that help control heartbeat and breathing.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-h-026",
+      "difficulty": "hard",
+      "prompt": "What are the three protective membranes around the brain and spinal cord called?",
+      "answer": "Meninges",
+      "aliases": [
+        "Meninx"
+      ],
+      "distractors": [
+        "Pleurae",
+        "Ganglia",
+        "Sutures"
+      ],
+      "fillIn": true,
+      "explanation": "From outside to inside, they are the dura mater, arachnoid mater and pia mater.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-h-027",
+      "difficulty": "hard",
+      "prompt": "How many pairs of cranial nerves do humans have, by the standard count?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "8",
+        "20",
+        "31"
+      ],
+      "fillIn": true,
+      "explanation": "They are traditionally numbered with Roman numerals.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-h-028",
+      "difficulty": "hard",
+      "prompt": "Which almond-shaped part of the brain, involved in emotions such as fear, takes its name from the Greek for \"almond\"?",
+      "answer": "Amygdala",
+      "aliases": [],
+      "distractors": [
+        "Hypothalamus",
+        "Cerebellum",
+        "Pineal gland"
+      ],
+      "fillIn": true,
+      "explanation": "There is one deep in each temporal lobe.",
+      "tags": [
+        "brain-and-nerves",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-029",
+      "difficulty": "hard",
+      "prompt": "Which brain region links the nervous system to hormones by controlling the pituitary gland?",
+      "answer": "Hypothalamus",
+      "aliases": [],
+      "distractors": [
+        "Hippocampus",
+        "Cerebellum",
+        "Medulla oblongata"
+      ],
+      "fillIn": true,
+      "explanation": "It also has roles in thirst, hunger and the sleep-wake cycle.",
+      "tags": [
+        "brain-and-nerves",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-h-030",
+      "difficulty": "hard",
+      "prompt": "Which small pit in the retina gives the sharpest vision?",
+      "answer": "Fovea",
+      "aliases": [
+        "Fovea centralis"
+      ],
+      "distractors": [
+        "Blind spot",
+        "Sclera",
+        "Choroid"
+      ],
+      "fillIn": true,
+      "explanation": "It is packed with color-sensing cells and has virtually no rods at its center.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-h-031",
+      "difficulty": "hard",
+      "prompt": "What watery fluid fills the space between the cornea and the lens?",
+      "answer": "Aqueous humor",
+      "aliases": [
+        "Aqueous humour",
+        "Aqueous",
+        "Aqueous fluid"
+      ],
+      "distractors": [
+        "Vitreous humor",
+        "Synovial fluid",
+        "Cerebrospinal fluid"
+      ],
+      "fillIn": true,
+      "explanation": "It nourishes nearby eye tissues that lack their own blood supply.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-h-032",
+      "difficulty": "hard",
+      "prompt": "Which three looped tubes in the inner ear sense turning movements of the head?",
+      "answer": "Semicircular canals",
+      "aliases": [
+        "Semicircular ducts",
+        "Semi-circular canals",
+        "Semicircular canal"
+      ],
+      "distractors": [
+        "Eustachian tubes",
+        "Ear canals",
+        "Bronchial tubes"
+      ],
+      "fillIn": true,
+      "explanation": "They lie roughly at right angles to one another.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-h-033",
+      "difficulty": "hard",
+      "prompt": "What is the vertical groove between the nose and the upper lip called?",
+      "answer": "Philtrum",
+      "aliases": [],
+      "distractors": [
+        "Glabella",
+        "Septum",
+        "Uvula"
+      ],
+      "fillIn": true,
+      "explanation": "It marks where parts of the face joined together before birth.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-h-034",
+      "difficulty": "hard",
+      "prompt": "What is the pale, crescent-shaped area at the base of a fingernail called?",
+      "answer": "Lunula",
+      "aliases": [],
+      "distractors": [
+        "Cuticle",
+        "Nail bed",
+        "Hyponychium"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"little moon\" in Latin.",
+      "tags": [
+        "skin-and-teeth",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-035",
+      "difficulty": "hard",
+      "prompt": "Which hard, bone-like tissue covers the roots of the teeth?",
+      "answer": "Cementum",
+      "aliases": [
+        "Cement"
+      ],
+      "distractors": [
+        "Enamel",
+        "Dentin",
+        "Pulp"
+      ],
+      "fillIn": false,
+      "explanation": "Fibers anchored in it help hold each tooth in its socket.",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the technical name for the big toe?",
+      "answer": "Hallux",
+      "aliases": [],
+      "distractors": [
+        "Pollex",
+        "Talus",
+        "Plantar"
+      ],
+      "fillIn": true,
+      "explanation": "The matching term for the thumb is pollex.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-037",
+      "difficulty": "hard",
+      "prompt": "What is the middle section of the small intestine called?",
+      "answer": "Jejunum",
+      "aliases": [],
+      "distractors": [
+        "Duodenum",
+        "Ileum",
+        "Cecum"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the Latin for \"fasting\", because it was often found empty.",
+      "tags": [
+        "digestion",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-h-038",
+      "difficulty": "hard",
+      "prompt": "What are the tiny finger-like projections lining the small intestine called?",
+      "answer": "Villi",
+      "aliases": [
+        "Villus",
+        "Intestinal villi"
+      ],
+      "distractors": [
+        "Alveoli",
+        "Papillae",
+        "Rugae"
+      ],
+      "fillIn": true,
+      "explanation": "They greatly increase the surface available for absorbing nutrients.",
+      "tags": [
+        "digestion"
+      ]
+    },
+    {
+      "id": "body-h-039",
+      "difficulty": "hard",
+      "prompt": "Which stomach enzyme starts the digestion of proteins?",
+      "answer": "Pepsin",
+      "aliases": [],
+      "distractors": [
+        "Amylase",
+        "Lipase",
+        "Lactase"
+      ],
+      "fillIn": true,
+      "explanation": "It works best in strongly acidic conditions.",
+      "tags": [
+        "digestion",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-h-040",
+      "difficulty": "hard",
+      "prompt": "What are the microscopic filtering units of the kidney called?",
+      "answer": "Nephrons",
+      "aliases": [
+        "Nephron"
+      ],
+      "distractors": [
+        "Osteons",
+        "Lobules",
+        "Villi"
+      ],
+      "fillIn": false,
+      "explanation": "Each kidney contains roughly a million of them.",
+      "tags": [
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-h-041",
+      "difficulty": "hard",
+      "prompt": "Which tubes carry urine from the kidneys to the bladder?",
+      "answer": "Ureters",
+      "aliases": [
+        "Ureter"
+      ],
+      "distractors": [
+        "Urethras",
+        "Fallopian tubes",
+        "Renal arteries"
+      ],
+      "fillIn": false,
+      "explanation": "Waves of muscle contraction push the liquid along them.",
+      "tags": [
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-h-042",
+      "difficulty": "hard",
+      "prompt": "Which small glands in the neck, usually four in number, release a hormone that raises blood calcium?",
+      "answer": "Parathyroid glands",
+      "aliases": [
+        "Parathyroids",
+        "Parathyroid"
+      ],
+      "distractors": [
+        "Salivary glands",
+        "Adrenal glands",
+        "Lacrimal glands"
+      ],
+      "fillIn": true,
+      "explanation": "They usually sit on the back of a larger gland that is shaped like a butterfly.",
+      "tags": [
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-h-043",
+      "difficulty": "hard",
+      "prompt": "In which gland behind the breastbone do T cells mature?",
+      "answer": "Thymus",
+      "aliases": [
+        "Thymus gland"
+      ],
+      "distractors": [
+        "Spleen",
+        "Pancreas",
+        "Pineal gland"
+      ],
+      "fillIn": true,
+      "explanation": "It is large in childhood and gradually shrinks from the teenage years on.",
+      "tags": [
+        "organs-and-glands",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-h-044",
+      "difficulty": "hard",
+      "prompt": "Which gland in the brain releases melatonin at night?",
+      "answer": "Pineal gland",
+      "aliases": [
+        "Pineal",
+        "Pineal body"
+      ],
+      "distractors": [
+        "Pituitary gland",
+        "Thymus gland",
+        "Parotid gland"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from its likeness to a pine cone.",
+      "tags": [
+        "organs-and-glands",
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-h-045",
+      "difficulty": "hard",
+      "prompt": "Which tiny structures in a cell assemble proteins from amino acids?",
+      "answer": "Ribosomes",
+      "aliases": [
+        "Ribosome"
+      ],
+      "distractors": [
+        "Vacuoles",
+        "Centrioles",
+        "Peroxisomes"
+      ],
+      "fillIn": true,
+      "explanation": "They read the instructions carried by messenger RNA.",
+      "tags": [
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-h-046",
+      "difficulty": "hard",
+      "prompt": "Which base takes the place of thymine in RNA?",
+      "answer": "Uracil",
+      "aliases": [],
+      "distractors": [
+        "Adenine",
+        "Cytosine",
+        "Guanine"
+      ],
+      "fillIn": true,
+      "explanation": "It pairs with adenine.",
+      "tags": [
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-h-047",
+      "difficulty": "hard",
+      "prompt": "Which Brussels-born anatomist published On the Fabric of the Human Body in 1543?",
+      "answer": "Andreas Vesalius",
+      "aliases": [
+        "Vesalius",
+        "Andries van Wesel"
+      ],
+      "distractors": [
+        "William Harvey",
+        "Marcello Malpighi",
+        "Ambroise Paré"
+      ],
+      "fillIn": true,
+      "explanation": "He taught at the University of Padua and corrected many ideas that had been accepted since ancient times.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-h-048",
+      "difficulty": "hard",
+      "prompt": "Which English physician described the circulation of the blood in a book published in 1628?",
+      "answer": "William Harvey",
+      "aliases": [
+        "Harvey"
+      ],
+      "distractors": [
+        "Edward Jenner",
+        "Thomas Willis",
+        "Robert Hooke"
+      ],
+      "fillIn": true,
+      "explanation": "He argued that the heart pumps the same blood round the body again and again.",
+      "tags": [
+        "medical-history",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-h-049",
+      "difficulty": "hard",
+      "prompt": "Which physician, born in Pergamon, served the Roman emperor Marcus Aurelius?",
+      "answer": "Galen",
+      "aliases": [
+        "Galen of Pergamon",
+        "Claudius Galenus",
+        "Aelius Galenus"
+      ],
+      "distractors": [
+        "Hippocrates",
+        "Celsus",
+        "Dioscorides"
+      ],
+      "fillIn": true,
+      "explanation": "His writings shaped European medicine for well over a thousand years.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-h-050",
+      "difficulty": "hard",
+      "prompt": "Which French physician invented the stethoscope in 1816?",
+      "answer": "René Laennec",
+      "aliases": [
+        "Laennec",
+        "Laënnec",
+        "Rene Laennec"
+      ],
+      "distractors": [
+        "Louis Pasteur",
+        "Paul Broca",
+        "Claude Bernard"
+      ],
+      "fillIn": true,
+      "explanation": "His first version was a rolled-up sheet of paper, which he followed with a wooden tube.",
+      "tags": [
+        "medical-history",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-001",
+      "difficulty": "expert",
+      "prompt": "Which small wrist bone takes its name from the Latin for \"pea\"?",
+      "answer": "Pisiform",
+      "aliases": [
+        "Pisiform bone"
+      ],
+      "distractors": [
+        "Lunate",
+        "Hamate",
+        "Capitate"
+      ],
+      "fillIn": true,
+      "explanation": "It can be felt as a small bump on the little-finger side of the palm, by the wrist crease.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-x-002",
+      "difficulty": "expert",
+      "prompt": "Which ankle bone, sitting between the heel bone and the shinbone, has no muscles attached to it?",
+      "answer": "Talus",
+      "aliases": [
+        "Astragalus"
+      ],
+      "distractors": [
+        "Navicular",
+        "Cuboid",
+        "Calcaneus"
+      ],
+      "fillIn": false,
+      "explanation": "It passes the weight of the body from the leg to the foot.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-x-003",
+      "difficulty": "expert",
+      "prompt": "Which thin bone of the nasal septum has a name meaning \"plowshare\" in Latin?",
+      "answer": "Vomer",
+      "aliases": [],
+      "distractors": [
+        "Ethmoid",
+        "Palatine",
+        "Lacrimal"
+      ],
+      "fillIn": true,
+      "explanation": "It is one of the unpaired bones of the face.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-x-004",
+      "difficulty": "expert",
+      "prompt": "The cribriform plate, whose holes let the smell nerves through, is part of which skull bone?",
+      "answer": "Ethmoid bone",
+      "aliases": [
+        "Ethmoid"
+      ],
+      "distractors": [
+        "Temporal bone",
+        "Parietal bone",
+        "Occipital bone"
+      ],
+      "fillIn": true,
+      "explanation": "The name of the bone comes from a Greek word for \"sieve\".",
+      "tags": [
+        "skeleton",
+        "senses"
+      ]
+    },
+    {
+      "id": "body-x-005",
+      "difficulty": "expert",
+      "prompt": "Which skull bone has the saddle-shaped hollow, the sella turcica, that holds the pituitary gland?",
+      "answer": "Sphenoid bone",
+      "aliases": [
+        "Sphenoid"
+      ],
+      "distractors": [
+        "Occipital bone",
+        "Frontal bone",
+        "Temporal bone"
+      ],
+      "fillIn": true,
+      "explanation": "Sella turcica is Latin for \"Turkish saddle\".",
+      "tags": [
+        "skeleton",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the large opening in the base of the skull through which the spinal cord passes called?",
+      "answer": "Foramen magnum",
+      "aliases": [],
+      "distractors": [
+        "Foramen ovale",
+        "Jugular foramen",
+        "Optic canal"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in the occipital bone, and its name is Latin for \"great hole\".",
+      "tags": [
+        "skeleton",
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the cup-shaped socket of the hip bone that holds the head of the femur called?",
+      "answer": "Acetabulum",
+      "aliases": [],
+      "distractors": [
+        "Glenoid cavity",
+        "Olecranon",
+        "Obturator foramen"
+      ],
+      "fillIn": true,
+      "explanation": "The Romans used the same word for a small vinegar cup.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-x-008",
+      "difficulty": "expert",
+      "prompt": "The olecranon, the bony point of the elbow, is part of which bone?",
+      "answer": "Ulna",
+      "aliases": [
+        "The ulna"
+      ],
+      "distractors": [
+        "Radius",
+        "Humerus",
+        "Scapula"
+      ],
+      "fillIn": true,
+      "explanation": "It fits into a hollow at the back of the upper arm bone when the arm is straight.",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    {
+      "id": "body-x-009",
+      "difficulty": "expert",
+      "prompt": "Which suture joins the occipital bone to the two parietal bones?",
+      "answer": "Lambdoid suture",
+      "aliases": [
+        "Lambdoid",
+        "Lambdoidal suture"
+      ],
+      "distractors": [
+        "Coronal suture",
+        "Sagittal suture",
+        "Squamous suture"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the Greek letter whose shape it resembles.",
+      "tags": [
+        "skeleton",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-x-010",
+      "difficulty": "expert",
+      "prompt": "Extra bones found within the seams of some skulls are named after which 17th-century Danish scholar?",
+      "answer": "Ole Worm",
+      "aliases": [
+        "Worm",
+        "Olaus Wormius"
+      ],
+      "distractors": [
+        "Nicolas Steno",
+        "Thomas Bartholin",
+        "Tycho Brahe"
+      ],
+      "fillIn": true,
+      "explanation": "They are known as Wormian bones, or sutural bones.",
+      "tags": [
+        "skeleton",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-011",
+      "difficulty": "expert",
+      "prompt": "The laryngeal prominence, or Adam's apple, is formed by which cartilage?",
+      "answer": "Thyroid cartilage",
+      "aliases": [
+        "Thyroid"
+      ],
+      "distractors": [
+        "Cricoid cartilage",
+        "Arytenoid cartilage",
+        "Epiglottic cartilage"
+      ],
+      "fillIn": true,
+      "explanation": "It is the largest cartilage of the larynx.",
+      "tags": [
+        "skeleton",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-012",
+      "difficulty": "expert",
+      "prompt": "Which tiny muscle of the middle ear is the smallest skeletal muscle in the human body?",
+      "answer": "Stapedius",
+      "aliases": [
+        "Stapedius muscle"
+      ],
+      "distractors": [
+        "Tensor tympani",
+        "Procerus",
+        "Popliteus"
+      ],
+      "fillIn": true,
+      "explanation": "It pulls on the innermost of the three ear bones and helps dampen loud sounds.",
+      "tags": [
+        "muscles",
+        "senses"
+      ]
+    },
+    {
+      "id": "body-x-013",
+      "difficulty": "expert",
+      "prompt": "Which slender forearm muscle, whose tendon stands out at the wrist in many people, is absent in others?",
+      "answer": "Palmaris longus",
+      "aliases": [],
+      "distractors": [
+        "Brachioradialis",
+        "Pronator teres",
+        "Supinator"
+      ],
+      "fillIn": true,
+      "explanation": "People who lack it generally grip just as strongly as people who have it.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-x-014",
+      "difficulty": "expert",
+      "prompt": "Which muscle behind the knee is said to \"unlock\" the joint when the straightened leg begins to bend?",
+      "answer": "Popliteus",
+      "aliases": [
+        "Popliteus muscle"
+      ],
+      "distractors": [
+        "Soleus",
+        "Plantaris",
+        "Gracilis"
+      ],
+      "fillIn": false,
+      "explanation": "It does this by slightly rotating the thigh bone or the shinbone.",
+      "tags": [
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-x-015",
+      "difficulty": "expert",
+      "prompt": "Which cheek muscle has a Latin name meaning \"trumpeter\"?",
+      "answer": "Buccinator",
+      "aliases": [
+        "Buccinator muscle"
+      ],
+      "distractors": [
+        "Masseter",
+        "Risorius",
+        "Mentalis"
+      ],
+      "fillIn": true,
+      "explanation": "It presses the cheek against the teeth, which helps with chewing and blowing.",
+      "tags": [
+        "muscles",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-x-016",
+      "difficulty": "expert",
+      "prompt": "What is the repeating contractile unit of a skeletal muscle fiber called?",
+      "answer": "Sarcomere",
+      "aliases": [
+        "Sarcomeres"
+      ],
+      "distractors": [
+        "Fascicle",
+        "Osteon",
+        "Lobule"
+      ],
+      "fillIn": true,
+      "explanation": "Each unit runs from one Z disc to the next.",
+      "tags": [
+        "muscles",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-017",
+      "difficulty": "expert",
+      "prompt": "Which nerve arises in the neck and drives the diaphragm?",
+      "answer": "Phrenic nerve",
+      "aliases": [
+        "Phrenic"
+      ],
+      "distractors": [
+        "Vagus nerve",
+        "Accessory nerve",
+        "Median nerve"
+      ],
+      "fillIn": true,
+      "explanation": "It arises from the third, fourth and fifth cervical spinal nerves.",
+      "tags": [
+        "brain-and-nerves",
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-x-018",
+      "difficulty": "expert",
+      "prompt": "Which fibers spread the electrical signal through the ventricles and are named after a Czech scientist?",
+      "answer": "Purkinje fibers",
+      "aliases": [
+        "Purkinje fibres",
+        "Purkinje"
+      ],
+      "distractors": [
+        "Bundle of His",
+        "Sharpey's fibers",
+        "Müller fibers"
+      ],
+      "fillIn": true,
+      "explanation": "The same scientist also gave his name to large branching cells in the cerebellum.",
+      "tags": [
+        "heart-and-lungs",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-019",
+      "difficulty": "expert",
+      "prompt": "What are the string-like tendons that anchor the flaps of the heart's atrioventricular valves called?",
+      "answer": "Chordae tendineae",
+      "aliases": [
+        "Heart strings",
+        "Tendinous cords",
+        "Heartstrings"
+      ],
+      "distractors": [
+        "Papillary muscles",
+        "Trabeculae carneae",
+        "Aortic cusps"
+      ],
+      "fillIn": false,
+      "explanation": "They stop the flaps from turning inside out when the ventricles contract.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-020",
+      "difficulty": "expert",
+      "prompt": "Before birth, which opening lets blood pass directly between the two atria of the heart?",
+      "answer": "Foramen ovale",
+      "aliases": [
+        "Oval foramen"
+      ],
+      "distractors": [
+        "Ductus arteriosus",
+        "Ductus venosus",
+        "Coronary sinus"
+      ],
+      "fillIn": true,
+      "explanation": "After birth it normally closes, leaving a shallow dip called the fossa ovalis.",
+      "tags": [
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-021",
+      "difficulty": "expert",
+      "prompt": "The ring of arteries at the base of the brain is named after which 17th-century English physician?",
+      "answer": "Thomas Willis",
+      "aliases": [
+        "Willis"
+      ],
+      "distractors": [
+        "William Harvey",
+        "Thomas Sydenham",
+        "Richard Lower"
+      ],
+      "fillIn": true,
+      "explanation": "The ring appeared in his book Cerebri Anatome of 1664, which Christopher Wren helped to illustrate.",
+      "tags": [
+        "brain-and-nerves",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-022",
+      "difficulty": "expert",
+      "prompt": "Which soapy substance keeps the air sacs of the lungs from collapsing by lowering surface tension?",
+      "answer": "Surfactant",
+      "aliases": [
+        "Pulmonary surfactant",
+        "Lung surfactant"
+      ],
+      "distractors": [
+        "Mucin",
+        "Synovial fluid",
+        "Lymph"
+      ],
+      "fillIn": true,
+      "explanation": "It is a mixture of lipids and proteins made by type II alveolar cells.",
+      "tags": [
+        "heart-and-lungs",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-023",
+      "difficulty": "expert",
+      "prompt": "Which hormone, made mainly by the kidneys, stimulates the production of red blood cells?",
+      "answer": "Erythropoietin",
+      "aliases": [
+        "EPO",
+        "Erythropoetin"
+      ],
+      "distractors": [
+        "Aldosterone",
+        "Calcitonin",
+        "Secretin"
+      ],
+      "fillIn": true,
+      "explanation": "The kidneys release more of it when they sense that oxygen is low.",
+      "tags": [
+        "organs-and-glands",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-024",
+      "difficulty": "expert",
+      "prompt": "What is the largest vessel of the lymphatic system called?",
+      "answer": "Thoracic duct",
+      "aliases": [
+        "Left lymphatic duct"
+      ],
+      "distractors": [
+        "Right lymphatic duct",
+        "Cystic duct",
+        "Parotid duct"
+      ],
+      "fillIn": true,
+      "explanation": "It normally empties into the veins near the left side of the base of the neck.",
+      "tags": [
+        "heart-and-lungs",
+        "organs-and-glands"
+      ]
+    },
+    {
+      "id": "body-x-025",
+      "difficulty": "expert",
+      "prompt": "The gaps in the myelin sheath along a nerve fiber are named after which French scientist?",
+      "answer": "Louis-Antoine Ranvier",
+      "aliases": [
+        "Ranvier",
+        "Louis Ranvier"
+      ],
+      "distractors": [
+        "Claude Bernard",
+        "Paul Broca",
+        "Jean-Martin Charcot"
+      ],
+      "fillIn": true,
+      "explanation": "Nerve signals seem to jump from one gap to the next, which speeds them up.",
+      "tags": [
+        "brain-and-nerves",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-026",
+      "difficulty": "expert",
+      "prompt": "Which star-shaped cells support neurons in the brain and spinal cord?",
+      "answer": "Astrocytes",
+      "aliases": [
+        "Astrocyte",
+        "Astroglia"
+      ],
+      "distractors": [
+        "Microglia",
+        "Schwann cells",
+        "Melanocytes"
+      ],
+      "fillIn": false,
+      "explanation": "Their extensions reach blood vessels and help maintain the blood-brain barrier.",
+      "tags": [
+        "brain-and-nerves",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-027",
+      "difficulty": "expert",
+      "prompt": "Which groove separates the frontal lobe of the brain from the parietal lobe?",
+      "answer": "Central sulcus",
+      "aliases": [
+        "Fissure of Rolando",
+        "Rolandic fissure",
+        "Central fissure"
+      ],
+      "distractors": [
+        "Lateral sulcus",
+        "Longitudinal fissure",
+        "Calcarine sulcus"
+      ],
+      "fillIn": true,
+      "explanation": "The main motor area lies just in front of it, and the main touch area just behind.",
+      "tags": [
+        "brain-and-nerves"
+      ]
+    },
+    {
+      "id": "body-x-028",
+      "difficulty": "expert",
+      "prompt": "Which cranial nerve, the fourth, controls the superior oblique muscle of the eye?",
+      "answer": "Trochlear nerve",
+      "aliases": [
+        "Trochlear"
+      ],
+      "distractors": [
+        "Abducens nerve",
+        "Oculomotor nerve",
+        "Trigeminal nerve"
+      ],
+      "fillIn": false,
+      "explanation": "Its name comes from the pulley-like loop that the muscle's tendon passes through.",
+      "tags": [
+        "brain-and-nerves",
+        "senses"
+      ]
+    },
+    {
+      "id": "body-x-029",
+      "difficulty": "expert",
+      "prompt": "Which onion-like sensors deep in the skin detect vibration and deep pressure?",
+      "answer": "Pacinian corpuscles",
+      "aliases": [
+        "Lamellar corpuscles",
+        "Lamellated corpuscles",
+        "Pacinian corpuscle"
+      ],
+      "distractors": [
+        "Merkel cells",
+        "Ruffini endings",
+        "Krause end bulbs"
+      ],
+      "fillIn": true,
+      "explanation": "They are named after the Italian anatomist Filippo Pacini.",
+      "tags": [
+        "senses",
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-x-030",
+      "difficulty": "expert",
+      "prompt": "Which sound-sensing structure of the cochlea is named after an Italian anatomist?",
+      "answer": "Organ of Corti",
+      "aliases": [
+        "Corti's organ",
+        "Corti",
+        "Spiral organ"
+      ],
+      "distractors": [
+        "Bowman's capsule",
+        "Canal of Schlemm",
+        "Broca's area"
+      ],
+      "fillIn": true,
+      "explanation": "Alfonso Corti described it in 1851, and its hair cells turn vibrations into nerve signals.",
+      "tags": [
+        "senses",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-031",
+      "difficulty": "expert",
+      "prompt": "What are the tiny calcium carbonate crystals of the inner ear that help sense gravity called?",
+      "answer": "Otoliths",
+      "aliases": [
+        "Otoconia",
+        "Otolith",
+        "Statoconia"
+      ],
+      "distractors": [
+        "Osteons",
+        "Ossicles",
+        "Cupulae"
+      ],
+      "fillIn": true,
+      "explanation": "They rest on a jelly-like layer and shift when the head tilts.",
+      "tags": [
+        "senses"
+      ]
+    },
+    {
+      "id": "body-x-032",
+      "difficulty": "expert",
+      "prompt": "Which light-sensitive pigment is found in the rod cells of the retina?",
+      "answer": "Rhodopsin",
+      "aliases": [
+        "Visual purple"
+      ],
+      "distractors": [
+        "Hemoglobin",
+        "Myoglobin",
+        "Carotene"
+      ],
+      "fillIn": true,
+      "explanation": "It is made of a protein called opsin and retinal, a form of vitamin A.",
+      "tags": [
+        "senses",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-033",
+      "difficulty": "expert",
+      "prompt": "Which muscle changes the shape of the eye's lens for near focus?",
+      "answer": "Ciliary muscle",
+      "aliases": [
+        "Ciliary",
+        "Ciliary muscles"
+      ],
+      "distractors": [
+        "Levator palpebrae",
+        "Lateral rectus",
+        "Iris dilator"
+      ],
+      "fillIn": true,
+      "explanation": "When it contracts, the lens is released from tension and becomes rounder.",
+      "tags": [
+        "senses",
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the name of the tiny muscles that pull body hairs upright?",
+      "answer": "Arrector pili",
+      "aliases": [
+        "Arrector pili muscles",
+        "Arrectores pilorum",
+        "Arrector pili muscle"
+      ],
+      "distractors": [
+        "Orbicularis oris",
+        "Levator scapulae",
+        "Erector spinae"
+      ],
+      "fillIn": true,
+      "explanation": "They are smooth muscles, so they cannot be moved at will.",
+      "tags": [
+        "skin-and-teeth",
+        "muscles"
+      ]
+    },
+    {
+      "id": "body-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the outermost layer of the epidermis, made of dead, flattened cells, called?",
+      "answer": "Stratum corneum",
+      "aliases": [
+        "Horny layer",
+        "Cornified layer"
+      ],
+      "distractors": [
+        "Stratum basale",
+        "Stratum spinosum",
+        "Stratum granulosum"
+      ],
+      "fillIn": true,
+      "explanation": "Its Latin name means \"horny layer\".",
+      "tags": [
+        "skin-and-teeth"
+      ]
+    },
+    {
+      "id": "body-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the smooth area of the forehead between the eyebrows called?",
+      "answer": "Glabella",
+      "aliases": [],
+      "distractors": [
+        "Philtrum",
+        "Tragus",
+        "Columella"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from the Latin glaber, meaning \"smooth\" or \"hairless\".",
+      "tags": [
+        "skin-and-teeth",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "body-x-037",
+      "difficulty": "expert",
+      "prompt": "Which muscular valve controls the flow of bile into the duodenum and is named after an Italian anatomist?",
+      "answer": "Sphincter of Oddi",
+      "aliases": [
+        "Oddi's sphincter",
+        "Hepatopancreatic sphincter",
+        "Oddi"
+      ],
+      "distractors": [
+        "Pyloric sphincter",
+        "Ileocecal valve",
+        "Cardiac sphincter"
+      ],
+      "fillIn": true,
+      "explanation": "Ruggero Oddi described it in 1887.",
+      "tags": [
+        "digestion",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-038",
+      "difficulty": "expert",
+      "prompt": "The immune cells known as Kupffer cells are found in which organ?",
+      "answer": "The liver",
+      "aliases": [],
+      "distractors": [
+        "The brain",
+        "The spleen",
+        "The pancreas"
+      ],
+      "fillIn": true,
+      "explanation": "They are resident macrophages, named after the anatomist Karl Wilhelm von Kupffer.",
+      "tags": [
+        "organs-and-glands",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-039",
+      "difficulty": "expert",
+      "prompt": "Which clusters of lymph tissue in the wall of the ileum are named after a Swiss anatomist?",
+      "answer": "Peyer's patches",
+      "aliases": [
+        "Peyer patches",
+        "Peyer's patch"
+      ],
+      "distractors": [
+        "Islets of Langerhans",
+        "Brunner's glands",
+        "Crypts of Lieberkühn"
+      ],
+      "fillIn": true,
+      "explanation": "Johann Conrad Peyer described them in 1677.",
+      "tags": [
+        "digestion",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-040",
+      "difficulty": "expert",
+      "prompt": "Which cells in the stomach lining secrete hydrochloric acid?",
+      "answer": "Parietal cells",
+      "aliases": [
+        "Oxyntic cells",
+        "Parietal cell"
+      ],
+      "distractors": [
+        "Chief cells",
+        "Goblet cells",
+        "Mucous neck cells"
+      ],
+      "fillIn": true,
+      "explanation": "They also make intrinsic factor, which the body needs in order to absorb vitamin B12.",
+      "tags": [
+        "digestion",
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-041",
+      "difficulty": "expert",
+      "prompt": "Which cup-shaped structure around the kidney's filtering capillaries is named after an English surgeon?",
+      "answer": "Bowman's capsule",
+      "aliases": [
+        "Bowman capsule",
+        "Glomerular capsule"
+      ],
+      "distractors": [
+        "Loop of Henle",
+        "Organ of Corti",
+        "Haversian canal"
+      ],
+      "fillIn": true,
+      "explanation": "William Bowman described it in 1842.",
+      "tags": [
+        "organs-and-glands",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-042",
+      "difficulty": "expert",
+      "prompt": "The hairpin-shaped loop in the kidney's tubules is named after which German anatomist?",
+      "answer": "Jakob Henle",
+      "aliases": [
+        "Henle",
+        "Friedrich Gustav Jakob Henle",
+        "Friedrich Henle",
+        "Jacob Henle"
+      ],
+      "distractors": [
+        "Paul Langerhans",
+        "Theodor Schwann",
+        "Rudolf Virchow"
+      ],
+      "fillIn": true,
+      "explanation": "The loop helps the kidney to produce concentrated urine.",
+      "tags": [
+        "organs-and-glands",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-043",
+      "difficulty": "expert",
+      "prompt": "Which German described the pancreatic cell clusters now named after him in his 1869 thesis?",
+      "answer": "Paul Langerhans",
+      "aliases": [
+        "Langerhans"
+      ],
+      "distractors": [
+        "Robert Koch",
+        "Theodor Schwann",
+        "Paul Ehrlich"
+      ],
+      "fillIn": true,
+      "explanation": "He was still a student at the time, and the clusters were later found to make insulin.",
+      "tags": [
+        "organs-and-glands",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-044",
+      "difficulty": "expert",
+      "prompt": "Which proteins does DNA wrap around to form nucleosomes?",
+      "answer": "Histones",
+      "aliases": [
+        "Histone",
+        "Histone proteins"
+      ],
+      "distractors": [
+        "Keratins",
+        "Actins",
+        "Globulins"
+      ],
+      "fillIn": true,
+      "explanation": "Each bead-like nucleosome has eight of these proteins at its core.",
+      "tags": [
+        "cells-and-genes"
+      ]
+    },
+    {
+      "id": "body-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Swiss scientist isolated the substance now called DNA in 1869, naming it \"nuclein\"?",
+      "answer": "Friedrich Miescher",
+      "aliases": [
+        "Miescher",
+        "Johann Friedrich Miescher"
+      ],
+      "distractors": [
+        "Emil Fischer",
+        "Albrecht Kossel",
+        "Oswald Avery"
+      ],
+      "fillIn": true,
+      "explanation": "He extracted it from white blood cells collected from used bandages.",
+      "tags": [
+        "cells-and-genes",
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-046",
+      "difficulty": "expert",
+      "prompt": "Which Italian physician first described blood capillaries, in the lungs of frogs, in 1661?",
+      "answer": "Marcello Malpighi",
+      "aliases": [
+        "Malpighi"
+      ],
+      "distractors": [
+        "Andreas Vesalius",
+        "Gabriele Falloppio",
+        "Luigi Galvani"
+      ],
+      "fillIn": true,
+      "explanation": "His microscope revealed the missing link between arteries and veins.",
+      "tags": [
+        "medical-history",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-047",
+      "difficulty": "expert",
+      "prompt": "Which 13th-century physician described how blood passes from the right side of the heart to the left through the lungs?",
+      "answer": "Ibn al-Nafis",
+      "aliases": [
+        "Ibn an-Nafis",
+        "Al-Nafis"
+      ],
+      "distractors": [
+        "Avicenna",
+        "Averroes",
+        "Al-Razi"
+      ],
+      "fillIn": true,
+      "explanation": "He studied in Damascus, worked in Egypt and rejected the idea of holes in the wall between the ventricles.",
+      "tags": [
+        "medical-history",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-048",
+      "difficulty": "expert",
+      "prompt": "Who won the 1930 Nobel Prize in Physiology or Medicine for discovering human blood groups?",
+      "answer": "Karl Landsteiner",
+      "aliases": [
+        "Landsteiner"
+      ],
+      "distractors": [
+        "Paul Ehrlich",
+        "Robert Koch",
+        "Willem Einthoven"
+      ],
+      "fillIn": true,
+      "explanation": "He had reported the first groups in Vienna in 1901.",
+      "tags": [
+        "medical-history",
+        "heart-and-lungs"
+      ]
+    },
+    {
+      "id": "body-x-049",
+      "difficulty": "expert",
+      "prompt": "Who drew the illustrations for the first edition of Gray's Anatomy, published in 1858?",
+      "answer": "Henry Vandyke Carter",
+      "aliases": [
+        "Carter",
+        "H. V. Carter",
+        "Henry Carter"
+      ],
+      "distractors": [
+        "John Tenniel",
+        "Max Brödel",
+        "Frank Netter"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked with the author, Henry Gray, at St George's Hospital in London.",
+      "tags": [
+        "medical-history"
+      ]
+    },
+    {
+      "id": "body-x-050",
+      "difficulty": "expert",
+      "prompt": "What does the medical word part \"blephar-\" refer to, as in blepharoplasty?",
+      "answer": "Eyelid",
+      "aliases": [
+        "Eyelids",
+        "The eyelid"
+      ],
+      "distractors": [
+        "Eardrum",
+        "Nostril",
+        "Lip"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from blepharon, the Greek name for the same part.",
+      "tags": [
+        "word-origins",
+        "senses"
+      ]
+    }
+  ]
+}

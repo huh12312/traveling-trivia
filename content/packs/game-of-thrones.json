@@ -1,0 +1,3805 @@
+{
+  "id": "game-of-thrones",
+  "name": "Game of Thrones",
+  "category": "tv",
+  "description": "Houses, dragons, direwolves and the Wall: all eight seasons of the HBO fantasy series.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "got-e-001",
+      "difficulty": "easy",
+      "prompt": "Which animal is shown on the banner of House Lannister?",
+      "answer": "Lion",
+      "aliases": [
+        "Golden lion"
+      ],
+      "distractors": [
+        "Stag",
+        "Kraken",
+        "Falcon"
+      ],
+      "fillIn": true,
+      "explanation": "The Lannisters fly a golden lion on a red field.",
+      "tags": [
+        "houses",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-002",
+      "difficulty": "easy",
+      "prompt": "Which creature appears on the banner of House Stark?",
+      "answer": "Direwolf",
+      "aliases": [
+        "Dire wolf",
+        "Wolf",
+        "Grey direwolf"
+      ],
+      "distractors": [
+        "Bear",
+        "Lion",
+        "Stag"
+      ],
+      "fillIn": true,
+      "explanation": "In the first episode, each of the Stark children takes in an orphaned pup of the same kind.",
+      "tags": [
+        "houses",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-003",
+      "difficulty": "easy",
+      "prompt": "Which house has a red three-headed dragon as its sigil?",
+      "answer": "Targaryen",
+      "aliases": [
+        "House Targaryen"
+      ],
+      "distractors": [
+        "Baratheon",
+        "Martell",
+        "Tyrell"
+      ],
+      "fillIn": true,
+      "explanation": "Its founder conquered Westeros with the help of dragons.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-e-004",
+      "difficulty": "easy",
+      "prompt": "Which animal is the sigil of House Baratheon?",
+      "answer": "Stag",
+      "aliases": [
+        "Crowned stag",
+        "Black stag"
+      ],
+      "distractors": [
+        "Boar",
+        "Lion",
+        "Horse"
+      ],
+      "fillIn": true,
+      "explanation": "King Robert's family uses a crowned black stag.",
+      "tags": [
+        "houses",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-005",
+      "difficulty": "easy",
+      "prompt": "Which sea monster is the sigil of House Greyjoy?",
+      "answer": "Kraken",
+      "aliases": [
+        "Golden kraken"
+      ],
+      "distractors": [
+        "Leviathan",
+        "Sea serpent",
+        "Giant crab"
+      ],
+      "fillIn": true,
+      "explanation": "It is a fitting badge for the seafaring family that rules the Iron Islands.",
+      "tags": [
+        "houses",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-006",
+      "difficulty": "easy",
+      "prompt": "Which flower does House Tyrell use as its sigil?",
+      "answer": "Rose",
+      "aliases": [
+        "Golden rose"
+      ],
+      "distractors": [
+        "Lily",
+        "Sunflower",
+        "Tulip"
+      ],
+      "fillIn": true,
+      "explanation": "The Tyrells display a golden rose on a green field.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the capital city of the Seven Kingdoms?",
+      "answer": "King's Landing",
+      "aliases": [],
+      "distractors": [
+        "Winterfell",
+        "Oldtown",
+        "Highgarden"
+      ],
+      "fillIn": true,
+      "explanation": "Viewers see it from the first season to the last.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-e-008",
+      "difficulty": "easy",
+      "prompt": "What is the name of the seat, made from the swords of defeated enemies, that so many characters fight to win?",
+      "answer": "Iron Throne",
+      "aliases": [],
+      "distractors": [
+        "Salt Throne",
+        "Driftwood Throne",
+        "Weirwood Throne"
+      ],
+      "fillIn": true,
+      "explanation": "Aegon the Conqueror had it forged with dragonfire.",
+      "tags": [
+        "objects",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the gigantic Wall at the northern edge of the Seven Kingdoms made of?",
+      "answer": "Ice",
+      "aliases": [
+        "Solid ice"
+      ],
+      "distractors": [
+        "Granite",
+        "Iron",
+        "Dragonglass"
+      ],
+      "fillIn": true,
+      "explanation": "It was raised long ago to keep out what lives in the far north.",
+      "tags": [
+        "places",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-010",
+      "difficulty": "easy",
+      "prompt": "What does Arya name the slim sword that Jon Snow gives her?",
+      "answer": "Needle",
+      "aliases": [],
+      "distractors": [
+        "Thorn",
+        "Splinter",
+        "Pin"
+      ],
+      "fillIn": true,
+      "explanation": "Jon has it made for her at Winterfell before he leaves for the Wall.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the name of Jon Snow's white direwolf?",
+      "answer": "Ghost",
+      "aliases": [],
+      "distractors": [
+        "Summer",
+        "Shaggydog",
+        "Grey Wind"
+      ],
+      "fillIn": true,
+      "explanation": "He is the only one of the litter with white fur.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-012",
+      "difficulty": "easy",
+      "prompt": "How many dragons hatch for Daenerys in the season 1 finale?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Four",
+        "Seven"
+      ],
+      "fillIn": true,
+      "explanation": "Their eggs had been a wedding present, turned to stone by age.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the name of the sworn brotherhood that guards the Wall?",
+      "answer": "Night's Watch",
+      "aliases": [],
+      "distractors": [
+        "Kingsguard",
+        "Unsullied",
+        "Second Sons"
+      ],
+      "fillIn": true,
+      "explanation": "Its members swear to serve for life.",
+      "tags": [
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-014",
+      "difficulty": "easy",
+      "prompt": "Which gentle giant of a stableman says nothing but his own name?",
+      "answer": "Hodor",
+      "aliases": [],
+      "distractors": [
+        "Hot Pie",
+        "Podrick",
+        "Gendry"
+      ],
+      "fillIn": true,
+      "explanation": "He carries Bran on his back for much of the story.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-015",
+      "difficulty": "easy",
+      "prompt": "Which nomadic horse-riding warriors does Daenerys join by marriage in season 1?",
+      "answer": "Dothraki",
+      "aliases": [],
+      "distractors": [
+        "Ironborn",
+        "Wildlings",
+        "Unsullied"
+      ],
+      "fillIn": true,
+      "explanation": "They live on the grasslands of Essos and measure a leader by his riders.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "got-e-016",
+      "difficulty": "easy",
+      "prompt": "Which knight is known throughout Westeros as the Kingslayer?",
+      "answer": "Jaime Lannister",
+      "aliases": [
+        "Jaime",
+        "Ser Jaime",
+        "Ser Jaime Lannister"
+      ],
+      "distractors": [
+        "Loras Tyrell",
+        "Barristan Selmy",
+        "Jorah Mormont"
+      ],
+      "fillIn": true,
+      "explanation": "As a member of the Kingsguard, he had sworn to protect the very king he turned against.",
+      "tags": [
+        "characters",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-e-017",
+      "difficulty": "easy",
+      "prompt": "What is the name of Daenerys's demanding older brother in season 1?",
+      "answer": "Viserys",
+      "aliases": [
+        "Viserys Targaryen"
+      ],
+      "distractors": [
+        "Illyrio",
+        "Daario",
+        "Hizdahr"
+      ],
+      "fillIn": false,
+      "explanation": "He arranges her marriage in the hope of gaining an army.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-018",
+      "difficulty": "easy",
+      "prompt": "Who sits on the Iron Throne when the series begins?",
+      "answer": "Robert Baratheon",
+      "aliases": [
+        "Robert",
+        "King Robert"
+      ],
+      "distractors": [
+        "Tywin Lannister",
+        "Stannis Baratheon",
+        "Balon Greyjoy"
+      ],
+      "fillIn": true,
+      "explanation": "He won the crown by leading a rebellion against House Targaryen.",
+      "tags": [
+        "titles",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-019",
+      "difficulty": "easy",
+      "prompt": "What does Khal Drogo give Daenerys as a wedding present in the first episode?",
+      "answer": "A horse",
+      "aliases": [
+        "White horse",
+        "Silver horse",
+        "Mare"
+      ],
+      "distractors": [
+        "A falcon",
+        "A sword",
+        "A ship"
+      ],
+      "fillIn": true,
+      "explanation": "In season 2 she remembers the mare as Drogo's first gift to her.",
+      "tags": [
+        "customs",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-020",
+      "difficulty": "easy",
+      "prompt": "What color are the eyes of the White Walkers?",
+      "answer": "Blue",
+      "aliases": [
+        "Bright blue",
+        "Ice blue"
+      ],
+      "distractors": [
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "The dead that they raise have the same glowing eyes.",
+      "tags": [
+        "beyond-the-wall",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-021",
+      "difficulty": "easy",
+      "prompt": "On which continent are Winterfell and the Wall found?",
+      "answer": "Westeros",
+      "aliases": [],
+      "distractors": [
+        "Essos",
+        "Sothoryos",
+        "Ulthos"
+      ],
+      "fillIn": true,
+      "explanation": "The Narrow Sea separates it from the lands to the east.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-e-022",
+      "difficulty": "easy",
+      "prompt": "What High Valyrian word does Daenerys use to tell her dragons to breathe fire?",
+      "answer": "Dracarys",
+      "aliases": [],
+      "distractors": [
+        "Valar",
+        "Dohaeris",
+        "Mhysa"
+      ],
+      "fillIn": true,
+      "explanation": "In season 3 she gives the word at a key moment, as she takes command of the Unsullied.",
+      "tags": [
+        "customs",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-023",
+      "difficulty": "easy",
+      "prompt": "What title is given to the leader of a Dothraki horde?",
+      "answer": "Khal",
+      "aliases": [],
+      "distractors": [
+        "Maester",
+        "Sealord",
+        "Septon"
+      ],
+      "fillIn": true,
+      "explanation": "His wife is called the khaleesi.",
+      "tags": [
+        "titles",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-e-024",
+      "difficulty": "easy",
+      "prompt": "Which of Daenerys's dragons is black and red and the largest of the three?",
+      "answer": "Drogon",
+      "aliases": [],
+      "distractors": [
+        "Rhaegal",
+        "Viserion",
+        "Balerion"
+      ],
+      "fillIn": false,
+      "explanation": "She named him after her late husband, and he is the one she rides.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-e-025",
+      "difficulty": "easy",
+      "prompt": "Which tall woman warrior serves Renly Baratheon, then Catelyn Stark, and later Sansa?",
+      "answer": "Brienne of Tarth",
+      "aliases": [
+        "Brienne",
+        "Lady Brienne",
+        "Ser Brienne",
+        "Ser Brienne of Tarth"
+      ],
+      "distractors": [
+        "Yara Greyjoy",
+        "Meera Reed",
+        "Obara Sand"
+      ],
+      "fillIn": true,
+      "explanation": "She joins Renly's Kingsguard after winning a tournament.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-026",
+      "difficulty": "easy",
+      "prompt": "By what animal nickname is Sandor Clegane known?",
+      "answer": "The Hound",
+      "aliases": [],
+      "distractors": [
+        "The Bear",
+        "The Boar",
+        "The Lion"
+      ],
+      "fillIn": true,
+      "explanation": "Dogs appear on the Clegane family's banner.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-027",
+      "difficulty": "easy",
+      "prompt": "What is the nickname of the enormous knight Ser Gregor Clegane?",
+      "answer": "The Mountain",
+      "aliases": [
+        "The Mountain That Rides"
+      ],
+      "distractors": [
+        "The Giant",
+        "The Tower",
+        "The Bull"
+      ],
+      "fillIn": true,
+      "explanation": "He is the older brother of Sandor Clegane.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-028",
+      "difficulty": "easy",
+      "prompt": "What is the nickname of the schemer Petyr Baelish?",
+      "answer": "Littlefinger",
+      "aliases": [
+        "Little finger"
+      ],
+      "distractors": [
+        "The Spider",
+        "The Imp",
+        "The Blackfish"
+      ],
+      "fillIn": true,
+      "explanation": "He serves as Master of Coin on King Robert's small council.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-029",
+      "difficulty": "easy",
+      "prompt": "Which bookish recruit becomes Jon Snow's best friend at Castle Black?",
+      "answer": "Samwell Tarly",
+      "aliases": [
+        "Sam",
+        "Samwell",
+        "Sam Tarly"
+      ],
+      "distractors": [
+        "Alliser Thorne",
+        "Janos Slynt",
+        "Jaqen H'ghar"
+      ],
+      "fillIn": true,
+      "explanation": "His father had forced him to join the Night's Watch.",
+      "tags": [
+        "characters",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-030",
+      "difficulty": "easy",
+      "prompt": "Which red-haired wildling often reminds Jon Snow that he knows nothing?",
+      "answer": "Ygritte",
+      "aliases": [],
+      "distractors": [
+        "Gilly",
+        "Osha",
+        "Meera Reed"
+      ],
+      "fillIn": true,
+      "explanation": "Jon meets her when he travels beyond the Wall in season 2.",
+      "tags": [
+        "characters",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-031",
+      "difficulty": "easy",
+      "prompt": "Which red priestess advises Stannis Baratheon?",
+      "answer": "Melisandre",
+      "aliases": [
+        "Lady Melisandre"
+      ],
+      "distractors": [
+        "Selyse",
+        "Ellaria",
+        "Kinvara"
+      ],
+      "fillIn": true,
+      "explanation": "She serves the Lord of Light and wears a red jewel at her throat.",
+      "tags": [
+        "characters",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-e-032",
+      "difficulty": "easy",
+      "prompt": "Which birds carry written messages between the castles of Westeros?",
+      "answer": "Ravens",
+      "aliases": [
+        "Raven"
+      ],
+      "distractors": [
+        "Doves",
+        "Eagles",
+        "Falcons"
+      ],
+      "fillIn": true,
+      "explanation": "The maesters look after the birds and the letters.",
+      "tags": [
+        "creatures",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-e-033",
+      "difficulty": "easy",
+      "prompt": "Who wrote the A Song of Ice and Fire novels on which the series is based?",
+      "answer": "George R. R. Martin",
+      "aliases": [
+        "George Martin",
+        "GRRM",
+        "Martin"
+      ],
+      "distractors": [
+        "J. R. R. Tolkien",
+        "Robert Jordan",
+        "Terry Pratchett"
+      ],
+      "fillIn": true,
+      "explanation": "The first book, A Game of Thrones, was published in 1996.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-e-034",
+      "difficulty": "easy",
+      "prompt": "Which actor played Tyrion Lannister?",
+      "answer": "Peter Dinklage",
+      "aliases": [
+        "Dinklage"
+      ],
+      "distractors": [
+        "Aidan Gillen",
+        "Jerome Flynn",
+        "Conleth Hill"
+      ],
+      "fillIn": true,
+      "explanation": "The character is the youngest of Tywin Lannister's three children.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-e-035",
+      "difficulty": "easy",
+      "prompt": "Which actress played Daenerys Targaryen?",
+      "answer": "Emilia Clarke",
+      "aliases": [
+        "Clarke"
+      ],
+      "distractors": [
+        "Lena Headey",
+        "Natalie Dormer",
+        "Sophie Turner"
+      ],
+      "fillIn": true,
+      "explanation": "She appeared in all eight seasons.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-e-036",
+      "difficulty": "easy",
+      "prompt": "Who is chosen as king by the lords and ladies of Westeros in the final episode?",
+      "answer": "Bran Stark",
+      "aliases": [
+        "Bran",
+        "Bran the Broken",
+        "Brandon Stark"
+      ],
+      "distractors": [
+        "Jon Snow",
+        "Tyrion Lannister",
+        "Gendry"
+      ],
+      "fillIn": false,
+      "explanation": "Tyrion puts his name forward, saying that nobody has a better story.",
+      "tags": [
+        "titles",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-e-037",
+      "difficulty": "easy",
+      "prompt": "Who leads the White Walkers and their army of the dead?",
+      "answer": "The Night King",
+      "aliases": [],
+      "distractors": [
+        "The Three-Eyed Raven",
+        "The High Sparrow",
+        "The King-Beyond-the-Wall"
+      ],
+      "fillIn": true,
+      "explanation": "His first appearance on screen came in season 4.",
+      "tags": [
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-038",
+      "difficulty": "easy",
+      "prompt": "What is the name of the royal castle in King's Landing?",
+      "answer": "Red Keep",
+      "aliases": [],
+      "distractors": [
+        "Harrenhal",
+        "Storm's End",
+        "The Dreadfort"
+      ],
+      "fillIn": true,
+      "explanation": "The Iron Throne stands in its great hall.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-e-039",
+      "difficulty": "easy",
+      "prompt": "According to a well-known saying, what does a Lannister always pay?",
+      "answer": "Debts",
+      "aliases": [
+        "His debts",
+        "Their debts",
+        "Debt",
+        "A debt"
+      ],
+      "distractors": [
+        "Taxes",
+        "Soldiers",
+        "Ransoms"
+      ],
+      "fillIn": true,
+      "explanation": "It is a common saying about the family, although not its official motto.",
+      "tags": [
+        "houses",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-e-040",
+      "difficulty": "easy",
+      "prompt": "What color do the men of the Night's Watch wear?",
+      "answer": "Black",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Red",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "Joining the order is known as taking that color.",
+      "tags": [
+        "beyond-the-wall",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-e-041",
+      "difficulty": "easy",
+      "prompt": "Which castle on the Wall is Jon Snow sent to when he joins up in season 1?",
+      "answer": "Castle Black",
+      "aliases": [],
+      "distractors": [
+        "Eastwatch-by-the-Sea",
+        "The Shadow Tower",
+        "The Nightfort"
+      ],
+      "fillIn": true,
+      "explanation": "It is the headquarters of the order that he swears to serve.",
+      "tags": [
+        "places",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-042",
+      "difficulty": "easy",
+      "prompt": "What do people south of the Wall usually call the Free Folk who live beyond it?",
+      "answer": "Wildlings",
+      "aliases": [
+        "Wildling"
+      ],
+      "distractors": [
+        "Ironborn",
+        "Sellswords",
+        "Sand Snakes"
+      ],
+      "fillIn": true,
+      "explanation": "Mance Rayder, their King-Beyond-the-Wall, unites many of their clans.",
+      "tags": [
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-043",
+      "difficulty": "easy",
+      "prompt": "From which group of islands do the Greyjoys come?",
+      "answer": "Iron Islands",
+      "aliases": [],
+      "distractors": [
+        "Summer Isles",
+        "Stepstones",
+        "Basilisk Isles"
+      ],
+      "fillIn": true,
+      "explanation": "The people who live there are called the Ironborn.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-e-044",
+      "difficulty": "easy",
+      "prompt": "Which teenager becomes king straight after Robert Baratheon?",
+      "answer": "Joffrey Baratheon",
+      "aliases": [
+        "Joffrey",
+        "King Joffrey"
+      ],
+      "distractors": [
+        "Tommen Baratheon",
+        "Robb Stark",
+        "Renly Baratheon"
+      ],
+      "fillIn": true,
+      "explanation": "He is Cersei's eldest child.",
+      "tags": [
+        "titles"
+      ]
+    },
+    {
+      "id": "got-e-045",
+      "difficulty": "easy",
+      "prompt": "How many seasons did Game of Thrones run for?",
+      "answer": "Eight",
+      "aliases": [],
+      "distractors": [
+        "Six",
+        "Seven",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "The show began in April 2011 and ended in May 2019.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-e-046",
+      "difficulty": "easy",
+      "prompt": "What title does Sansa Stark hold at the end of the series?",
+      "answer": "Queen in the North",
+      "aliases": [
+        "Queen of the North"
+      ],
+      "distractors": [
+        "Hand of the King",
+        "Lady of the Vale",
+        "Warden of the East"
+      ],
+      "fillIn": true,
+      "explanation": "Her brother grants the region its independence in the final episode.",
+      "tags": [
+        "titles"
+      ]
+    },
+    {
+      "id": "got-e-047",
+      "difficulty": "easy",
+      "prompt": "Which rare kind of metal, prized for making swords, can destroy a White Walker?",
+      "answer": "Valyrian steel",
+      "aliases": [],
+      "distractors": [
+        "Castle-forged steel",
+        "Bronze",
+        "Silver"
+      ],
+      "fillIn": true,
+      "explanation": "The secret of making it was lost, so the few surviving blades are treasured.",
+      "tags": [
+        "objects",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-048",
+      "difficulty": "easy",
+      "prompt": "What is the common name in Westeros for the volcanic glass that can destroy White Walkers?",
+      "answer": "Dragonglass",
+      "aliases": [
+        "Dragon glass"
+      ],
+      "distractors": [
+        "Moonstone",
+        "Wildfire",
+        "Weirwood"
+      ],
+      "fillIn": true,
+      "explanation": "Maesters call it obsidian.",
+      "tags": [
+        "objects",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-e-049",
+      "difficulty": "easy",
+      "prompt": "Which huge, shaggy animals do the giants bring when they attack Castle Black?",
+      "answer": "Mammoths",
+      "aliases": [
+        "Mammoth",
+        "Woolly mammoths"
+      ],
+      "distractors": [
+        "Elephants",
+        "Bears",
+        "Aurochs"
+      ],
+      "fillIn": true,
+      "explanation": "The wildling army uses one to pull at the gate in season 4.",
+      "tags": [
+        "creatures",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-e-050",
+      "difficulty": "easy",
+      "prompt": "What does the camera fly over in the opening titles of the show?",
+      "answer": "A map",
+      "aliases": [
+        "A moving map"
+      ],
+      "distractors": [
+        "A family tree",
+        "A chessboard",
+        "A field of battle"
+      ],
+      "fillIn": false,
+      "explanation": "Clockwork models of cities and castles rise out of it, and the places shown vary by episode.",
+      "tags": [
+        "production",
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-001",
+      "difficulty": "medium",
+      "prompt": "Which great house has the words \"Ours Is the Fury\"?",
+      "answer": "Baratheon",
+      "aliases": [
+        "House Baratheon"
+      ],
+      "distractors": [
+        "Greyjoy",
+        "Bolton",
+        "Martell"
+      ],
+      "fillIn": true,
+      "explanation": "King Robert and his brothers Stannis and Renly all belonged to it.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-002",
+      "difficulty": "medium",
+      "prompt": "Which great house has the words \"Growing Strong\"?",
+      "answer": "Tyrell",
+      "aliases": [
+        "House Tyrell"
+      ],
+      "distractors": [
+        "Arryn",
+        "Frey",
+        "Tully"
+      ],
+      "fillIn": true,
+      "explanation": "Margaery and Loras are the family's younger generation in the series.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-003",
+      "difficulty": "medium",
+      "prompt": "Which great house has the words \"Unbowed, Unbent, Unbroken\"?",
+      "answer": "Martell",
+      "aliases": [
+        "House Martell"
+      ],
+      "distractors": [
+        "Greyjoy",
+        "Mormont",
+        "Lannister"
+      ],
+      "fillIn": true,
+      "explanation": "The family rules from Sunspear.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-004",
+      "difficulty": "medium",
+      "prompt": "Which red-bearded wildling leader becomes one of Jon Snow's most loyal friends?",
+      "answer": "Tormund Giantsbane",
+      "aliases": [
+        "Tormund"
+      ],
+      "distractors": [
+        "Mance Rayder",
+        "Orell",
+        "Rattleshirt"
+      ],
+      "fillIn": true,
+      "explanation": "He takes Jon's direwolf north with him in season 8.",
+      "tags": [
+        "beyond-the-wall",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-005",
+      "difficulty": "medium",
+      "prompt": "What is the ancestral seat of House Lannister?",
+      "answer": "Casterly Rock",
+      "aliases": [
+        "The Rock"
+      ],
+      "distractors": [
+        "Storm's End",
+        "Highgarden",
+        "Harrenhal"
+      ],
+      "fillIn": true,
+      "explanation": "It stands in the Westerlands, whose gold mines made the family rich.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the name of House Tyrell's castle in the Reach?",
+      "answer": "Highgarden",
+      "aliases": [
+        "High Garden"
+      ],
+      "distractors": [
+        "Horn Hill",
+        "Sunspear",
+        "Riverrun"
+      ],
+      "fillIn": true,
+      "explanation": "Bronn is made its lord by the end of the series.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-007",
+      "difficulty": "medium",
+      "prompt": "Which mountain castle is the seat of House Arryn?",
+      "answer": "The Eyrie",
+      "aliases": [],
+      "distractors": [
+        "Pyke",
+        "The Dreadfort",
+        "Riverrun"
+      ],
+      "fillIn": true,
+      "explanation": "Tyrion is held prisoner there in season 1, in a cell open to the sky.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-008",
+      "difficulty": "medium",
+      "prompt": "Which castle is the seat of House Tully, the family of Catelyn Stark?",
+      "answer": "Riverrun",
+      "aliases": [
+        "River run"
+      ],
+      "distractors": [
+        "The Twins",
+        "Harrenhal",
+        "Karhold"
+      ],
+      "fillIn": true,
+      "explanation": "Her uncle Brynden holds it against a siege in season 6.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the name of House Frey's pair of castles, joined by a bridge?",
+      "answer": "The Twins",
+      "aliases": [
+        "The Crossing"
+      ],
+      "distractors": [
+        "The Gates",
+        "The Sisters",
+        "The Fingers"
+      ],
+      "fillIn": true,
+      "explanation": "Robb Stark must bargain with Walder Frey to cross there in season 1.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-010",
+      "difficulty": "medium",
+      "prompt": "On which island does Daenerys land when she reaches Westeros in season 7?",
+      "answer": "Dragonstone",
+      "aliases": [
+        "Dragon stone"
+      ],
+      "distractors": [
+        "Tarth",
+        "Pyke",
+        "Bear Island"
+      ],
+      "fillIn": true,
+      "explanation": "She was born there, and Stannis had used it as his base.",
+      "tags": [
+        "places",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-m-011",
+      "difficulty": "medium",
+      "prompt": "What is the name of the Valyrian steel sword that Jeor Mormont gives to Jon Snow?",
+      "answer": "Longclaw",
+      "aliases": [
+        "Long claw"
+      ],
+      "distractors": [
+        "Heartsbane",
+        "Oathkeeper",
+        "Lightbringer"
+      ],
+      "fillIn": true,
+      "explanation": "Its pommel was changed from a bear's head to a wolf's head for Jon.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-m-012",
+      "difficulty": "medium",
+      "prompt": "What is the name of Ned Stark's huge ceremonial greatsword?",
+      "answer": "Ice",
+      "aliases": [],
+      "distractors": [
+        "Longclaw",
+        "Heartsbane",
+        "Widow's Wail"
+      ],
+      "fillIn": true,
+      "explanation": "Tywin Lannister has it melted down to make two new swords in season 4.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-m-013",
+      "difficulty": "medium",
+      "prompt": "What does Brienne name the sword that Jaime Lannister gives her in season 4?",
+      "answer": "Oathkeeper",
+      "aliases": [
+        "Oath keeper"
+      ],
+      "distractors": [
+        "Hearteater",
+        "Lightbringer",
+        "Heartsbane"
+      ],
+      "fillIn": true,
+      "explanation": "The name refers to the promise they had both made to Catelyn Stark.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-m-014",
+      "difficulty": "medium",
+      "prompt": "What name does Arya give to her direwolf?",
+      "answer": "Nymeria",
+      "aliases": [],
+      "distractors": [
+        "Lady",
+        "Summer",
+        "Grey Wind"
+      ],
+      "fillIn": true,
+      "explanation": "Arya names her after a legendary warrior queen, and meets her again in season 7.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-m-015",
+      "difficulty": "medium",
+      "prompt": "Which post on the small council does Varys hold in King's Landing?",
+      "answer": "Master of Whisperers",
+      "aliases": [
+        "Master of Whispers"
+      ],
+      "distractors": [
+        "Master of Coin",
+        "Master of Ships",
+        "Master of Laws"
+      ],
+      "fillIn": true,
+      "explanation": "His informants are known as his little birds.",
+      "tags": [
+        "titles"
+      ]
+    },
+    {
+      "id": "got-m-016",
+      "difficulty": "medium",
+      "prompt": "Which young squire travels with Brienne from season 4 onward?",
+      "answer": "Podrick Payne",
+      "aliases": [
+        "Podrick",
+        "Pod"
+      ],
+      "distractors": [
+        "Lancel Lannister",
+        "Dickon Tarly",
+        "Olly"
+      ],
+      "fillIn": true,
+      "explanation": "He had served Tyrion before that, and is a knight by the final episode.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-017",
+      "difficulty": "medium",
+      "prompt": "Who is Arya's sword-fighting teacher in King's Landing?",
+      "answer": "Syrio Forel",
+      "aliases": [
+        "Syrio"
+      ],
+      "distractors": [
+        "Jory Cassel",
+        "Meryn Trant",
+        "Rodrik Cassel"
+      ],
+      "fillIn": false,
+      "explanation": "He calls his graceful style the water dance.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-018",
+      "difficulty": "medium",
+      "prompt": "Which mysterious prisoner grants Arya three favors at Harrenhal in season 2?",
+      "answer": "Jaqen H'ghar",
+      "aliases": [
+        "Jaqen"
+      ],
+      "distractors": [
+        "Beric Dondarrion",
+        "Salladhor Saan",
+        "Hizdahr zo Loraq"
+      ],
+      "fillIn": true,
+      "explanation": "He later gives her an iron coin and changes his face.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-019",
+      "difficulty": "medium",
+      "prompt": "What does the High Valyrian saying \"Valar morghulis\" mean?",
+      "answer": "All men must die",
+      "aliases": [],
+      "distractors": [
+        "All men must serve",
+        "Winter is here",
+        "The night is dark"
+      ],
+      "fillIn": false,
+      "explanation": "The customary reply is \"Valar dohaeris\".",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "got-m-020",
+      "difficulty": "medium",
+      "prompt": "Which powerful lender is the crown of Westeros deeply in debt to in season 3 and after?",
+      "answer": "Iron Bank of Braavos",
+      "aliases": [
+        "Iron Bank",
+        "The Iron Bank"
+      ],
+      "distractors": [
+        "The Golden Company",
+        "The Thirteen",
+        "The Citadel"
+      ],
+      "fillIn": true,
+      "explanation": "It lends money to Stannis in season 4 after a visit from Davos.",
+      "tags": [
+        "customs",
+        "objects"
+      ]
+    },
+    {
+      "id": "got-m-021",
+      "difficulty": "medium",
+      "prompt": "Which Free City has a gigantic stone warrior called the Titan standing over its harbor?",
+      "answer": "Braavos",
+      "aliases": [],
+      "distractors": [
+        "Pentos",
+        "Volantis",
+        "Myr"
+      ],
+      "fillIn": true,
+      "explanation": "Arya sails under it when she arrives early in season 5.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-022",
+      "difficulty": "medium",
+      "prompt": "Which walled city takes in Daenerys after she crosses the Red Waste in season 2?",
+      "answer": "Qarth",
+      "aliases": [],
+      "distractors": [
+        "Astapor",
+        "Pentos",
+        "Yunkai"
+      ],
+      "fillIn": false,
+      "explanation": "Its rulers become curious about her when they hear of her dragons.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-023",
+      "difficulty": "medium",
+      "prompt": "Which city does Daenerys rule from a great pyramid in seasons 4 to 6?",
+      "answer": "Meereen",
+      "aliases": [
+        "Mereen"
+      ],
+      "distractors": [
+        "Yunkai",
+        "Astapor",
+        "Qarth"
+      ],
+      "fillIn": true,
+      "explanation": "She leaves Daario behind there to keep the peace when she sails west.",
+      "tags": [
+        "places",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-m-024",
+      "difficulty": "medium",
+      "prompt": "Which interpreter becomes Daenerys's close friend and adviser?",
+      "answer": "Missandei",
+      "aliases": [],
+      "distractors": [
+        "Talisa",
+        "Myranda",
+        "Irri"
+      ],
+      "fillIn": true,
+      "explanation": "She first appears in season 3, translating for the master who sells the Unsullied.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-025",
+      "difficulty": "medium",
+      "prompt": "Which disease leaves Shireen Baratheon's face scarred and later infects Jorah Mormont?",
+      "answer": "Greyscale",
+      "aliases": [
+        "Grayscale",
+        "Grey scale"
+      ],
+      "distractors": [
+        "The plague",
+        "The pox",
+        "Bloody flux"
+      ],
+      "fillIn": true,
+      "explanation": "Samwell Tarly cures Jorah of it in season 7.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-026",
+      "difficulty": "medium",
+      "prompt": "What bright green, highly explosive substance does Tyrion use in the Battle of the Blackwater?",
+      "answer": "Wildfire",
+      "aliases": [
+        "Wild fire"
+      ],
+      "distractors": [
+        "Dragonfire",
+        "Dragonglass",
+        "Milk of the poppy"
+      ],
+      "fillIn": true,
+      "explanation": "The Alchemists' Guild makes it in King's Landing.",
+      "tags": [
+        "objects",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-m-027",
+      "difficulty": "medium",
+      "prompt": "Who leads the fleet and army that attack King's Landing in the Battle of the Blackwater?",
+      "answer": "Stannis Baratheon",
+      "aliases": [
+        "Stannis"
+      ],
+      "distractors": [
+        "Robb Stark",
+        "Renly Baratheon",
+        "Balon Greyjoy"
+      ],
+      "fillIn": true,
+      "explanation": "Lannister and Tyrell reinforcements arrive in time to defeat him.",
+      "tags": [
+        "battles"
+      ]
+    },
+    {
+      "id": "got-m-028",
+      "difficulty": "medium",
+      "prompt": "Knights from which region turn the tide for Jon Snow in the season 6 battle to retake Winterfell?",
+      "answer": "The Vale",
+      "aliases": [
+        "Vale of Arryn"
+      ],
+      "distractors": [
+        "The Reach",
+        "Dorne",
+        "The Stormlands"
+      ],
+      "fillIn": true,
+      "explanation": "Sansa had written to Littlefinger to ask for their help.",
+      "tags": [
+        "battles",
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-029",
+      "difficulty": "medium",
+      "prompt": "What insulting name do wildlings use for the men of the Night's Watch?",
+      "answer": "Crows",
+      "aliases": [
+        "Crow"
+      ],
+      "distractors": [
+        "Ravens",
+        "Dogs",
+        "Rats"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from their black clothes.",
+      "tags": [
+        "beyond-the-wall",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-m-030",
+      "difficulty": "medium",
+      "prompt": "In which city does Samwell Tarly go to study at the Citadel?",
+      "answer": "Oldtown",
+      "aliases": [
+        "Old town"
+      ],
+      "distractors": [
+        "White Harbor",
+        "Lannisport",
+        "King's Landing"
+      ],
+      "fillIn": true,
+      "explanation": "He arrives with Gilly and her baby in the season 6 finale.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-031",
+      "difficulty": "medium",
+      "prompt": "Which blacksmith's apprentice is secretly a son of King Robert?",
+      "answer": "Gendry",
+      "aliases": [
+        "Gendry Baratheon"
+      ],
+      "distractors": [
+        "Pyp",
+        "Lommy",
+        "Locke"
+      ],
+      "fillIn": true,
+      "explanation": "Daenerys makes him a true Baratheon in season 8.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-032",
+      "difficulty": "medium",
+      "prompt": "Which friend does Arya leave at a country inn, where he stays on to bake?",
+      "answer": "Hot Pie",
+      "aliases": [],
+      "distractors": [
+        "Grenn",
+        "Lommy",
+        "Podrick"
+      ],
+      "fillIn": true,
+      "explanation": "They meet again in season 7, when he tells her that Jon is king in the North.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-033",
+      "difficulty": "medium",
+      "prompt": "Which sharp-tongued Tyrell matriarch is nicknamed the Queen of Thorns?",
+      "answer": "Olenna Tyrell",
+      "aliases": [
+        "Olenna",
+        "Lady Olenna"
+      ],
+      "distractors": [
+        "Margaery Tyrell",
+        "Selyse Baratheon",
+        "Lysa Arryn"
+      ],
+      "fillIn": true,
+      "explanation": "She is the grandmother of Margaery and Loras.",
+      "tags": [
+        "characters",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-m-034",
+      "difficulty": "medium",
+      "prompt": "Which Dornish prince, nicknamed the Red Viper, comes to King's Landing in season 4?",
+      "answer": "Oberyn Martell",
+      "aliases": [
+        "Oberyn",
+        "Prince Oberyn"
+      ],
+      "distractors": [
+        "Doran Martell",
+        "Trystane Martell",
+        "Areo Hotah"
+      ],
+      "fillIn": true,
+      "explanation": "He attends the royal wedding in place of his brother Doran.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-m-035",
+      "difficulty": "medium",
+      "prompt": "What surname is given to noble-born children of unmarried parents in Dorne?",
+      "answer": "Sand",
+      "aliases": [],
+      "distractors": [
+        "Storm",
+        "Rivers",
+        "Waters"
+      ],
+      "fillIn": true,
+      "explanation": "Oberyn's daughters, known as the Sand Snakes, all use it.",
+      "tags": [
+        "customs",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the name of Theon Greyjoy's sister in the series?",
+      "answer": "Yara",
+      "aliases": [
+        "Yara Greyjoy"
+      ],
+      "distractors": [
+        "Osha",
+        "Alys",
+        "Myranda"
+      ],
+      "fillIn": false,
+      "explanation": "She commands ships of her own and tries to win their father's crown.",
+      "tags": [
+        "characters",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-037",
+      "difficulty": "medium",
+      "prompt": "Which very young lady of Bear Island pledges her soldiers to Jon Snow in season 6?",
+      "answer": "Lyanna Mormont",
+      "aliases": [
+        "Lyanna",
+        "Lady Mormont"
+      ],
+      "distractors": [
+        "Shireen Baratheon",
+        "Alys Karstark",
+        "Myrcella Baratheon"
+      ],
+      "fillIn": true,
+      "explanation": "She is also the first to call for him to be king in the season finale.",
+      "tags": [
+        "characters",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-038",
+      "difficulty": "medium",
+      "prompt": "What vegetable gives Ser Davos Seaworth his nickname?",
+      "answer": "Onion",
+      "aliases": [
+        "Onions"
+      ],
+      "distractors": [
+        "Turnip",
+        "Leek",
+        "Cabbage"
+      ],
+      "fillIn": true,
+      "explanation": "He once smuggled a cargo of them to Stannis, whose castle was under siege.",
+      "tags": [
+        "characters",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-m-039",
+      "difficulty": "medium",
+      "prompt": "Which treat does Sansa name as her favorite when she meets Olenna Tyrell in season 3?",
+      "answer": "Lemon cakes",
+      "aliases": [
+        "Lemon cake"
+      ],
+      "distractors": [
+        "Honey biscuits",
+        "Apple tarts",
+        "Blackberry pie"
+      ],
+      "fillIn": true,
+      "explanation": "Olenna offers her some while asking what Joffrey is really like.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "got-m-040",
+      "difficulty": "medium",
+      "prompt": "What is Jon Snow's birth name, as revealed in the season 7 finale?",
+      "answer": "Aegon Targaryen",
+      "aliases": [
+        "Aegon"
+      ],
+      "distractors": [
+        "Rhaegar Targaryen",
+        "Aemon Targaryen",
+        "Daeron Targaryen"
+      ],
+      "fillIn": false,
+      "explanation": "Bran and Sam work out that his parents had been lawfully married.",
+      "tags": [
+        "characters",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-m-041",
+      "difficulty": "medium",
+      "prompt": "Which ancient people created the first White Walker, as Bran learns in season 6?",
+      "answer": "Children of the Forest",
+      "aliases": [
+        "The Children"
+      ],
+      "distractors": [
+        "The First Men",
+        "The Andals",
+        "The Valyrians"
+      ],
+      "fillIn": true,
+      "explanation": "They made him as a weapon in their war against humans.",
+      "tags": [
+        "beyond-the-wall",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-m-042",
+      "difficulty": "medium",
+      "prompt": "What nickname is given to King Aerys II, the last Targaryen on the throne before Robert?",
+      "answer": "The Mad King",
+      "aliases": [],
+      "distractors": [
+        "The Conqueror",
+        "The Unlikely",
+        "The Cruel"
+      ],
+      "fillIn": true,
+      "explanation": "Jaime Lannister had been a member of his Kingsguard.",
+      "tags": [
+        "titles"
+      ]
+    },
+    {
+      "id": "got-m-043",
+      "difficulty": "medium",
+      "prompt": "Whose place does Bran take after training in a cave beyond the Wall?",
+      "answer": "The Three-Eyed Raven",
+      "aliases": [
+        "Three Eyed Raven",
+        "Three-Eyed Crow"
+      ],
+      "distractors": [
+        "The Night King",
+        "The High Septon",
+        "The Lord Commander"
+      ],
+      "fillIn": true,
+      "explanation": "The position lets him see events of the past and the present.",
+      "tags": [
+        "titles",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-m-044",
+      "difficulty": "medium",
+      "prompt": "How many aspects does the god of the main faith of Westeros have?",
+      "answer": "Seven",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "They include the Mother, the Warrior and the Stranger.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "got-m-045",
+      "difficulty": "medium",
+      "prompt": "On which continent are the Free Cities found?",
+      "answer": "Essos",
+      "aliases": [],
+      "distractors": [
+        "Westeros",
+        "Sothoryos",
+        "Ulthos"
+      ],
+      "fillIn": true,
+      "explanation": "Daenerys spends the first six seasons there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-046",
+      "difficulty": "medium",
+      "prompt": "Which direction does Arya sail in at the end of the series, to find what lies off the maps?",
+      "answer": "West",
+      "aliases": [
+        "Westward"
+      ],
+      "distractors": [
+        "East",
+        "North",
+        "South"
+      ],
+      "fillIn": true,
+      "explanation": "She had talked about the idea with an actress in season 6.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-047",
+      "difficulty": "medium",
+      "prompt": "Who composed the theme music and score for Game of Thrones?",
+      "answer": "Ramin Djawadi",
+      "aliases": [
+        "Djawadi"
+      ],
+      "distractors": [
+        "Hans Zimmer",
+        "Bear McCreary",
+        "Howard Shore"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote the music for House of the Dragon.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-m-048",
+      "difficulty": "medium",
+      "prompt": "Which walled Croatian city stood in for King's Landing from season 2 onward?",
+      "answer": "Dubrovnik",
+      "aliases": [],
+      "distractors": [
+        "Split",
+        "Zadar",
+        "Pula"
+      ],
+      "fillIn": true,
+      "explanation": "Malta had been used for the city in season 1.",
+      "tags": [
+        "production",
+        "places"
+      ]
+    },
+    {
+      "id": "got-m-049",
+      "difficulty": "medium",
+      "prompt": "Which part of the United Kingdom was home to the show's main studio?",
+      "answer": "Northern Ireland",
+      "aliases": [
+        "N Ireland"
+      ],
+      "distractors": [
+        "Scotland",
+        "Wales",
+        "Cornwall"
+      ],
+      "fillIn": true,
+      "explanation": "Interiors were filmed at the Paint Hall in Belfast's Titanic Quarter.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-m-050",
+      "difficulty": "medium",
+      "prompt": "Which actress played Cersei Lannister?",
+      "answer": "Lena Headey",
+      "aliases": [
+        "Headey"
+      ],
+      "distractors": [
+        "Michelle Fairley",
+        "Carice van Houten",
+        "Natalie Dormer"
+      ],
+      "fillIn": true,
+      "explanation": "She appeared in every season of the show.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the name of Rickon Stark's black direwolf?",
+      "answer": "Shaggydog",
+      "aliases": [
+        "Shaggy"
+      ],
+      "distractors": [
+        "Grey Wind",
+        "Lady",
+        "Nymeria"
+      ],
+      "fillIn": true,
+      "explanation": "Rickon is the youngest of the Stark children, and travels with Osha from season 2.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-h-002",
+      "difficulty": "hard",
+      "prompt": "Which house has the words \"Family, Duty, Honor\"?",
+      "answer": "Tully",
+      "aliases": [
+        "House Tully"
+      ],
+      "distractors": [
+        "Arryn",
+        "Tyrell",
+        "Hornwood"
+      ],
+      "fillIn": false,
+      "explanation": "Bran recites them for Maester Luwin in season 1.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-h-003",
+      "difficulty": "hard",
+      "prompt": "What is the name of House Tarly's ancestral sword, which Samwell takes from his father's hall?",
+      "answer": "Heartsbane",
+      "aliases": [
+        "Heart's Bane"
+      ],
+      "distractors": [
+        "Hearteater",
+        "Widow's Wail",
+        "Longclaw"
+      ],
+      "fillIn": true,
+      "explanation": "He passes it to Jorah Mormont before the battle at Winterfell in season 8.",
+      "tags": [
+        "objects",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-h-004",
+      "difficulty": "hard",
+      "prompt": "What name does Joffrey choose for the Valyrian steel sword given to him on his wedding day?",
+      "answer": "Widow's Wail",
+      "aliases": [],
+      "distractors": [
+        "Oathkeeper",
+        "Heartsbane",
+        "Lightbringer"
+      ],
+      "fillIn": true,
+      "explanation": "A guest calls out the name, and Joffrey takes a liking to it.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-h-005",
+      "difficulty": "hard",
+      "prompt": "From which island does Missandei come?",
+      "answer": "Naath",
+      "aliases": [
+        "Island of Naath"
+      ],
+      "distractors": [
+        "Tarth",
+        "Lys",
+        "Skagos"
+      ],
+      "fillIn": false,
+      "explanation": "Grey Worm sets sail for it at the end of the series.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-006",
+      "difficulty": "hard",
+      "prompt": "Which group of mercenaries does Daario Naharis bring over to Daenerys's side in season 3?",
+      "answer": "Second Sons",
+      "aliases": [],
+      "distractors": [
+        "Golden Company",
+        "Brave Companions",
+        "Sons of the Harpy"
+      ],
+      "fillIn": true,
+      "explanation": "The city of Yunkai had hired them to fight against her.",
+      "tags": [
+        "battles",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-007",
+      "difficulty": "hard",
+      "prompt": "Which company of sellswords does Euron Greyjoy bring across the sea for Cersei in season 8?",
+      "answer": "Golden Company",
+      "aliases": [],
+      "distractors": [
+        "Second Sons",
+        "Brave Companions",
+        "Stormcrows"
+      ],
+      "fillIn": true,
+      "explanation": "Cersei is disappointed that they arrive without their elephants.",
+      "tags": [
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-008",
+      "difficulty": "hard",
+      "prompt": "At which wildling settlement on the coast do Jon Snow and Tormund face the army of the dead in season 5?",
+      "answer": "Hardhome",
+      "aliases": [
+        "Hard home"
+      ],
+      "distractors": [
+        "Craster's Keep",
+        "Mole's Town",
+        "Eastwatch-by-the-Sea"
+      ],
+      "fillIn": true,
+      "explanation": "Jon had sailed there to bring the people south of the Wall.",
+      "tags": [
+        "battles",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-h-009",
+      "difficulty": "hard",
+      "prompt": "Which drowned, ruined city do Tyrion and Jorah pass through by boat in season 5?",
+      "answer": "Valyria",
+      "aliases": [
+        "Old Valyria"
+      ],
+      "distractors": [
+        "Asshai",
+        "Astapor",
+        "Volantis"
+      ],
+      "fillIn": true,
+      "explanation": "The ruins are now home to the Stone Men.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-010",
+      "difficulty": "hard",
+      "prompt": "Which castle is the seat of House Umber?",
+      "answer": "Last Hearth",
+      "aliases": [],
+      "distractors": [
+        "Karhold",
+        "Deepwood Motte",
+        "The Dreadfort"
+      ],
+      "fillIn": true,
+      "explanation": "It lies far in the north, in the path of the army that breaks through the Wall.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-h-011",
+      "difficulty": "hard",
+      "prompt": "Which castle is the seat of House Bolton, before the family takes over Winterfell?",
+      "answer": "The Dreadfort",
+      "aliases": [],
+      "distractors": [
+        "Karhold",
+        "Moat Cailin",
+        "Last Hearth"
+      ],
+      "fillIn": true,
+      "explanation": "Yara leads a raid on it in season 4 to look for Theon.",
+      "tags": [
+        "places",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-h-012",
+      "difficulty": "hard",
+      "prompt": "Which Glover castle does Balon Greyjoy send Yara to capture in season 2?",
+      "answer": "Deepwood Motte",
+      "aliases": [
+        "Deepwood"
+      ],
+      "distractors": [
+        "Torrhen's Square",
+        "Moat Cailin",
+        "Last Hearth"
+      ],
+      "fillIn": true,
+      "explanation": "The Glovers win it back by season 6.",
+      "tags": [
+        "places",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-013",
+      "difficulty": "hard",
+      "prompt": "Which ruined stronghold guards the way into the North, and is held by the Ironborn until season 4?",
+      "answer": "Moat Cailin",
+      "aliases": [],
+      "distractors": [
+        "The Twins",
+        "Harrenhal",
+        "Deepwood Motte"
+      ],
+      "fillIn": true,
+      "explanation": "Roose Bolton cannot bring his army home until it is cleared.",
+      "tags": [
+        "places",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-014",
+      "difficulty": "hard",
+      "prompt": "Which famous ranger does Jon Snow join for a scouting mission in the season 2 snows?",
+      "answer": "Qhorin Halfhand",
+      "aliases": [
+        "Qhorin",
+        "Halfhand",
+        "The Halfhand"
+      ],
+      "distractors": [
+        "Benjen Stark",
+        "Alliser Thorne",
+        "Yoren"
+      ],
+      "fillIn": true,
+      "explanation": "They set out from the Fist of the First Men.",
+      "tags": [
+        "characters",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-h-015",
+      "difficulty": "hard",
+      "prompt": "Which castle stands where the Wall meets the sea at its eastern end?",
+      "answer": "Eastwatch-by-the-Sea",
+      "aliases": [
+        "Eastwatch"
+      ],
+      "distractors": [
+        "The Shadow Tower",
+        "The Nightfort",
+        "Castle Black"
+      ],
+      "fillIn": true,
+      "explanation": "Jon's party leaves from there in season 7 to capture a wight.",
+      "tags": [
+        "places",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-h-016",
+      "difficulty": "hard",
+      "prompt": "What do the Ironborn call the assembly at which they choose their ruler?",
+      "answer": "Kingsmoot",
+      "aliases": [
+        "King's moot"
+      ],
+      "distractors": [
+        "Great Council",
+        "Dosh khaleen",
+        "Conclave"
+      ],
+      "fillIn": true,
+      "explanation": "Euron wins the one held in season 6.",
+      "tags": [
+        "customs",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the name of the giant crossbow that Qyburn builds to use against dragons?",
+      "answer": "Scorpion",
+      "aliases": [],
+      "distractors": [
+        "Mangonel",
+        "Trebuchet",
+        "Manticore"
+      ],
+      "fillIn": true,
+      "explanation": "Bronn fires one at Drogon in season 7.",
+      "tags": [
+        "objects",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-018",
+      "difficulty": "hard",
+      "prompt": "Which knight of the Mad King's Kingsguard is known as the Sword of the Morning?",
+      "answer": "Arthur Dayne",
+      "aliases": [
+        "Ser Arthur Dayne"
+      ],
+      "distractors": [
+        "Barristan Selmy",
+        "Gerold Hightower",
+        "Duncan the Tall"
+      ],
+      "fillIn": true,
+      "explanation": "Bran watches him in a vision of the Tower of Joy.",
+      "tags": [
+        "titles",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-019",
+      "difficulty": "hard",
+      "prompt": "Which friend of Ned Stark is the father of Meera and Jojen?",
+      "answer": "Howland Reed",
+      "aliases": [
+        "Howland"
+      ],
+      "distractors": [
+        "Rodrik Cassel",
+        "Rickard Karstark",
+        "Wyman Manderly"
+      ],
+      "fillIn": true,
+      "explanation": "Bran sees him as a young man in a vision of the past in season 6.",
+      "tags": [
+        "characters",
+        "houses"
+      ]
+    },
+    {
+      "id": "got-h-020",
+      "difficulty": "hard",
+      "prompt": "What is the name of King Tommen's pet cat?",
+      "answer": "Ser Pounce",
+      "aliases": [
+        "Pounce"
+      ],
+      "distractors": [
+        "Balerion",
+        "Boots",
+        "Lady Whiskers"
+      ],
+      "fillIn": true,
+      "explanation": "He hops up during a visit that Margaery pays to Tommen in season 4.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-h-021",
+      "difficulty": "hard",
+      "prompt": "Which merchant from the Summer Isles sponsors Daenerys's entry to Qarth?",
+      "answer": "Xaro Xhoan Daxos",
+      "aliases": [
+        "Xaro"
+      ],
+      "distractors": [
+        "Hizdahr zo Loraq",
+        "Salladhor Saan",
+        "Kraznys mo Nakloz"
+      ],
+      "fillIn": true,
+      "explanation": "He shows her a great vault that he claims is full of riches.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-022",
+      "difficulty": "hard",
+      "prompt": "Which Meereenese nobleman persuades Daenerys to reopen the fighting pits in season 5?",
+      "answer": "Hizdahr zo Loraq",
+      "aliases": [
+        "Hizdahr"
+      ],
+      "distractors": [
+        "Razdal mo Eraz",
+        "Yezzan zo Qaggaz",
+        "Xaro Xhoan Daxos"
+      ],
+      "fillIn": true,
+      "explanation": "She agrees to marry him to make peace in the city.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-023",
+      "difficulty": "hard",
+      "prompt": "How many fighting men does Bear Island send to help Jon Snow in season 6?",
+      "answer": "62",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "143",
+        "200"
+      ],
+      "fillIn": false,
+      "explanation": "Their young lady says that each of them fights with the strength of ten mainlanders.",
+      "tags": [
+        "houses",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-024",
+      "difficulty": "hard",
+      "prompt": "What does \"Mhysa\", the word shouted by the freed people of Yunkai, mean?",
+      "answer": "Mother",
+      "aliases": [
+        "Mom"
+      ],
+      "distractors": [
+        "Queen",
+        "Dragon",
+        "Freedom"
+      ],
+      "fillIn": true,
+      "explanation": "The crowd lifts Daenerys into the air in the closing scene of season 3.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-025",
+      "difficulty": "hard",
+      "prompt": "Which bird did Petyr Baelish choose for his personal sigil?",
+      "answer": "Mockingbird",
+      "aliases": [],
+      "distractors": [
+        "Magpie",
+        "Raven",
+        "Falcon"
+      ],
+      "fillIn": true,
+      "explanation": "In season 2, Cersei points out that he made up a sigil of his own.",
+      "tags": [
+        "houses",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the name of the guarded gate on the road into the Vale?",
+      "answer": "The Bloody Gate",
+      "aliases": [],
+      "distractors": [
+        "The Mud Gate",
+        "The Moon Door",
+        "The Iron Gate"
+      ],
+      "fillIn": true,
+      "explanation": "Its guards ask who would pass as each traveler comes near.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-027",
+      "difficulty": "hard",
+      "prompt": "Which weak gate of King's Landing does Stannis choose to attack in season 2?",
+      "answer": "The Mud Gate",
+      "aliases": [],
+      "distractors": [
+        "The Lion Gate",
+        "The Gate of the Gods",
+        "The Bloody Gate"
+      ],
+      "fillIn": true,
+      "explanation": "It stands only a short way from the water.",
+      "tags": [
+        "battles",
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the name of the poorest district of King's Landing, where Davos and Gendry grew up?",
+      "answer": "Flea Bottom",
+      "aliases": [],
+      "distractors": [
+        "Street of Steel",
+        "Mole's Town",
+        "Street of Silk"
+      ],
+      "fillIn": true,
+      "explanation": "Its cheap stew is known as a bowl of brown.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-029",
+      "difficulty": "hard",
+      "prompt": "What color is the raven that tells the Starks winter has come, in the season 6 finale?",
+      "answer": "White",
+      "aliases": [],
+      "distractors": [
+        "Grey",
+        "Red",
+        "Blue"
+      ],
+      "fillIn": true,
+      "explanation": "The Citadel sends out such birds to announce a change of season.",
+      "tags": [
+        "customs",
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-h-030",
+      "difficulty": "hard",
+      "prompt": "By what nickname is Catelyn Stark's uncle Brynden Tully known?",
+      "answer": "Blackfish",
+      "aliases": [],
+      "distractors": [
+        "Onion Knight",
+        "Red Viper",
+        "Halfhand"
+      ],
+      "fillIn": true,
+      "explanation": "The sigil of House Tully is a silver trout.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-031",
+      "difficulty": "hard",
+      "prompt": "To whom does Jon Snow hand command of Castle Black when he leaves in season 6?",
+      "answer": "Eddison Tollett",
+      "aliases": [
+        "Dolorous Edd",
+        "Edd Tollett"
+      ],
+      "distractors": [
+        "Alliser Thorne",
+        "Tormund Giantsbane",
+        "Bowen Marsh"
+      ],
+      "fillIn": false,
+      "explanation": "He is known to his friends as Dolorous Edd because of his gloomy wit.",
+      "tags": [
+        "beyond-the-wall",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-h-032",
+      "difficulty": "hard",
+      "prompt": "Which bird does the wildling Orell see through as a skinchanger?",
+      "answer": "Eagle",
+      "aliases": [],
+      "distractors": [
+        "Raven",
+        "Owl",
+        "Hawk"
+      ],
+      "fillIn": true,
+      "explanation": "He uses it to scout for Mance Rayder's people in season 3.",
+      "tags": [
+        "creatures",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-h-033",
+      "difficulty": "hard",
+      "prompt": "Which lord makes Arya his cupbearer at Harrenhal without knowing who she is?",
+      "answer": "Tywin Lannister",
+      "aliases": [
+        "Tywin",
+        "Lord Tywin"
+      ],
+      "distractors": [
+        "Roose Bolton",
+        "Petyr Baelish",
+        "Kevan Lannister"
+      ],
+      "fillIn": false,
+      "explanation": "He guesses that she is from the North, but not that she is a Stark.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-034",
+      "difficulty": "hard",
+      "prompt": "Which weapon did Robert Baratheon use to defeat Rhaegar Targaryen at the Trident?",
+      "answer": "Warhammer",
+      "aliases": [
+        "War hammer",
+        "Hammer"
+      ],
+      "distractors": [
+        "Longsword",
+        "Spear",
+        "Battle-axe"
+      ],
+      "fillIn": true,
+      "explanation": "The victory won him the war, and with it the throne.",
+      "tags": [
+        "objects",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-035",
+      "difficulty": "hard",
+      "prompt": "At which ancient hill camp does the Night's Watch find a buried cache of dragonglass in season 2?",
+      "answer": "Fist of the First Men",
+      "aliases": [
+        "The Fist"
+      ],
+      "distractors": [
+        "Craster's Keep",
+        "Hardhome",
+        "The Frostfangs"
+      ],
+      "fillIn": true,
+      "explanation": "Samwell Tarly is one of the brothers who come across the hidden bundle.",
+      "tags": [
+        "beyond-the-wall",
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-036",
+      "difficulty": "hard",
+      "prompt": "What new name does Daenerys give Slaver's Bay in season 6?",
+      "answer": "Bay of Dragons",
+      "aliases": [
+        "Dragons Bay",
+        "Dragon's Bay"
+      ],
+      "distractors": [
+        "Blackwater Bay",
+        "Bay of Seals",
+        "Bay of Ice"
+      ],
+      "fillIn": true,
+      "explanation": "She announces it to Daario as she gets ready to leave for Westeros.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-037",
+      "difficulty": "hard",
+      "prompt": "Which princess teaches Davos Seaworth to read?",
+      "answer": "Shireen Baratheon",
+      "aliases": [
+        "Shireen",
+        "Princess Shireen"
+      ],
+      "distractors": [
+        "Myrcella Baratheon",
+        "Sansa Stark",
+        "Margaery Tyrell"
+      ],
+      "fillIn": true,
+      "explanation": "Their lessons begin in the cells of Dragonstone in season 3.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-038",
+      "difficulty": "hard",
+      "prompt": "Which castle does Daenerys grant to Gendry in season 8?",
+      "answer": "Storm's End",
+      "aliases": [],
+      "distractors": [
+        "Harrenhal",
+        "Riverrun",
+        "Highgarden"
+      ],
+      "fillIn": true,
+      "explanation": "It is the old seat of his father's family.",
+      "tags": [
+        "places",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-h-039",
+      "difficulty": "hard",
+      "prompt": "How many castles were built along the Wall?",
+      "answer": "Nineteen",
+      "aliases": [],
+      "distractors": [
+        "Seven",
+        "Ten",
+        "Thirty"
+      ],
+      "fillIn": true,
+      "explanation": "Only three of them have a garrison when the series begins.",
+      "tags": [
+        "beyond-the-wall",
+        "places"
+      ]
+    },
+    {
+      "id": "got-h-040",
+      "difficulty": "hard",
+      "prompt": "Which branch of the Night's Watch is Jon Snow disappointed to be placed in?",
+      "answer": "The stewards",
+      "aliases": [
+        "Steward"
+      ],
+      "distractors": [
+        "The rangers",
+        "The builders",
+        "The maesters"
+      ],
+      "fillIn": true,
+      "explanation": "Sam points out that serving the Lord Commander could prepare him for leadership.",
+      "tags": [
+        "beyond-the-wall",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-041",
+      "difficulty": "hard",
+      "prompt": "What is the only permanent city of the Dothraki?",
+      "answer": "Vaes Dothrak",
+      "aliases": [],
+      "distractors": [
+        "Vaes Tolorro",
+        "Astapor",
+        "Lhazar"
+      ],
+      "fillIn": true,
+      "explanation": "It is against Dothraki law to carry a sword there.",
+      "tags": [
+        "places",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-042",
+      "difficulty": "hard",
+      "prompt": "What do the Dothraki call their curved sword?",
+      "answer": "Arakh",
+      "aliases": [],
+      "distractors": [
+        "Khalasar",
+        "Khopesh",
+        "Scimitar"
+      ],
+      "fillIn": true,
+      "explanation": "In season 1, Jorah and Rakharo compare it with the straight swords of Westeros.",
+      "tags": [
+        "objects",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-043",
+      "difficulty": "hard",
+      "prompt": "What is the name of the armed order that Cersei allows the High Sparrow to revive in season 5?",
+      "answer": "Faith Militant",
+      "aliases": [],
+      "distractors": [
+        "Gold Cloaks",
+        "Kingsguard",
+        "Sons of the Harpy"
+      ],
+      "fillIn": true,
+      "explanation": "It had been disarmed more than two centuries earlier.",
+      "tags": [
+        "customs",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-h-044",
+      "difficulty": "hard",
+      "prompt": "Which red priest travels with Beric Dondarrion in the Brotherhood Without Banners?",
+      "answer": "Thoros of Myr",
+      "aliases": [
+        "Thoros"
+      ],
+      "distractors": [
+        "Jaqen H'ghar",
+        "Salladhor Saan",
+        "Brother Ray"
+      ],
+      "fillIn": true,
+      "explanation": "He once fought alongside King Robert's men with a flaming sword.",
+      "tags": [
+        "characters",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-045",
+      "difficulty": "hard",
+      "prompt": "Which god do the Ironborn worship?",
+      "answer": "The Drowned God",
+      "aliases": [],
+      "distractors": [
+        "The Lord of Light",
+        "The Great Stallion",
+        "The Many-Faced God"
+      ],
+      "fillIn": true,
+      "explanation": "Their baptism takes place in the sea.",
+      "tags": [
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-046",
+      "difficulty": "hard",
+      "prompt": "Which linguist created the Dothraki and High Valyrian languages for the show?",
+      "answer": "David J. Peterson",
+      "aliases": [
+        "David Peterson",
+        "Peterson"
+      ],
+      "distractors": [
+        "Marc Okrand",
+        "Paul Frommer",
+        "Jane Espenson"
+      ],
+      "fillIn": true,
+      "explanation": "He was picked through a contest among language inventors.",
+      "tags": [
+        "production",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-h-047",
+      "difficulty": "hard",
+      "prompt": "Which indie band recorded The Rains of Castamere for season 2?",
+      "answer": "The National",
+      "aliases": [],
+      "distractors": [
+        "Sigur Rós",
+        "The Hold Steady",
+        "Mastodon"
+      ],
+      "fillIn": true,
+      "explanation": "It plays over the end credits of the episode Blackwater.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "got-h-048",
+      "difficulty": "hard",
+      "prompt": "Which knight is dismissed as Lord Commander of the Kingsguard in season 1, and later serves Daenerys?",
+      "answer": "Barristan Selmy",
+      "aliases": [
+        "Ser Barristan",
+        "Barristan",
+        "Ser Barristan Selmy"
+      ],
+      "distractors": [
+        "Jorah Mormont",
+        "Meryn Trant",
+        "Arys Oakheart"
+      ],
+      "fillIn": true,
+      "explanation": "The council gives his post to Jaime Lannister.",
+      "tags": [
+        "titles",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-h-049",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Targaryen civil war at the heart of the prequel House of the Dragon?",
+      "answer": "Dance of the Dragons",
+      "aliases": [
+        "The Dance"
+      ],
+      "distractors": [
+        "Robert's Rebellion",
+        "War of the Five Kings",
+        "Blackfyre Rebellion"
+      ],
+      "fillIn": true,
+      "explanation": "It is fought over who should follow Viserys I on the throne.",
+      "tags": [
+        "battles"
+      ]
+    },
+    {
+      "id": "got-h-050",
+      "difficulty": "hard",
+      "prompt": "In House of the Dragon, what is the name of Rhaenyra Targaryen's yellow dragon?",
+      "answer": "Syrax",
+      "aliases": [],
+      "distractors": [
+        "Caraxes",
+        "Meleys",
+        "Sunfyre"
+      ],
+      "fillIn": false,
+      "explanation": "She already rides her as a teenager in the first episode.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-x-001",
+      "difficulty": "expert",
+      "prompt": "What is the name of the seat claimed by the rulers of the Iron Islands in the series?",
+      "answer": "Salt Throne",
+      "aliases": [],
+      "distractors": [
+        "Iron Throne",
+        "Driftwood Throne",
+        "Weirwood Throne"
+      ],
+      "fillIn": false,
+      "explanation": "Yara swears an oath by it at her father's funeral in season 6.",
+      "tags": [
+        "titles",
+        "objects"
+      ]
+    },
+    {
+      "id": "got-x-002",
+      "difficulty": "expert",
+      "prompt": "What is the name of Euron Greyjoy's flagship?",
+      "answer": "Silence",
+      "aliases": [],
+      "distractors": [
+        "Black Wind",
+        "Sea Snake",
+        "Black Betha"
+      ],
+      "fillIn": true,
+      "explanation": "He rams Yara's ship with it during a sea battle in season 7.",
+      "tags": [
+        "objects",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-x-003",
+      "difficulty": "expert",
+      "prompt": "Jon Snow is elected as which number Lord Commander of the Night's Watch?",
+      "answer": "998th",
+      "aliases": [
+        "998"
+      ],
+      "distractors": [
+        "499th",
+        "776th",
+        "1,000th"
+      ],
+      "fillIn": false,
+      "explanation": "Maester Aemon's vote breaks a tie between Jon and Alliser Thorne.",
+      "tags": [
+        "titles",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Iron Bank representative do Stannis and Davos meet in season 4?",
+      "answer": "Tycho Nestoris",
+      "aliases": [
+        "Tycho"
+      ],
+      "distractors": [
+        "Illyrio Mopatis",
+        "Salladhor Saan",
+        "Syrio Forel"
+      ],
+      "fillIn": true,
+      "explanation": "He turns up again in King's Landing in season 7 to deal with Cersei.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-005",
+      "difficulty": "expert",
+      "prompt": "The song The Rains of Castamere recalls Tywin Lannister's victory over which rebellious house?",
+      "answer": "Reyne",
+      "aliases": [
+        "House Reyne",
+        "The Reynes"
+      ],
+      "distractors": [
+        "Clegane",
+        "Westerling",
+        "Marbrand"
+      ],
+      "fillIn": false,
+      "explanation": "Cersei tells Margaery the family's story in season 3.",
+      "tags": [
+        "houses",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-x-006",
+      "difficulty": "expert",
+      "prompt": "Which Braavosi sellsword captain is rude to Daenerys when they meet in her camp in season 3?",
+      "answer": "Mero",
+      "aliases": [
+        "Mero of Braavos"
+      ],
+      "distractors": [
+        "Prendahl na Ghezn",
+        "Daario Naharis",
+        "Harry Strickland"
+      ],
+      "fillIn": false,
+      "explanation": "He is nicknamed for the Titan of Braavos, and is one of three officers who come to the meeting.",
+      "tags": [
+        "characters",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-x-007",
+      "difficulty": "expert",
+      "prompt": "Shagga son of Dolf, who meets Tyrion in season 1, is chieftain of which hill tribe?",
+      "answer": "Stone Crows",
+      "aliases": [],
+      "distractors": [
+        "Black Ears",
+        "Moon Brothers",
+        "Burned Men"
+      ],
+      "fillIn": true,
+      "explanation": "Tyrion wins the tribesmen over with a promise of better weapons and the Vale.",
+      "tags": [
+        "characters",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-x-008",
+      "difficulty": "expert",
+      "prompt": "In which abandoned castle on the Wall do Samwell and Bran meet in the season 3 finale?",
+      "answer": "The Nightfort",
+      "aliases": [
+        "Night Fort"
+      ],
+      "distractors": [
+        "The Shadow Tower",
+        "Eastwatch-by-the-Sea",
+        "Craster's Keep"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first castle built on the Wall.",
+      "tags": [
+        "places",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-x-009",
+      "difficulty": "expert",
+      "prompt": "Which castle do Theon's men threaten in season 2 to draw soldiers away from Winterfell?",
+      "answer": "Torrhen's Square",
+      "aliases": [],
+      "distractors": [
+        "Deepwood Motte",
+        "Moat Cailin",
+        "White Harbor"
+      ],
+      "fillIn": true,
+      "explanation": "His first mate Dagmer helps him to come up with the plan.",
+      "tags": [
+        "battles",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-010",
+      "difficulty": "expert",
+      "prompt": "Which archmaester's history of the wars does Samwell present to the small council in the last episode?",
+      "answer": "Ebrose",
+      "aliases": [
+        "Archmaester Ebrose"
+      ],
+      "distractors": [
+        "Pycelle",
+        "Wolkan",
+        "Luwin"
+      ],
+      "fillIn": true,
+      "explanation": "Sam says that he helped to choose the title, A Song of Ice and Fire.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "got-x-011",
+      "difficulty": "expert",
+      "prompt": "What false name does Littlefinger give Sansa when they travel to the Vale in season 4?",
+      "answer": "Alayne",
+      "aliases": [
+        "Alayne Stone"
+      ],
+      "distractors": [
+        "Jeyne",
+        "Roslin",
+        "Arya"
+      ],
+      "fillIn": false,
+      "explanation": "He introduces her as his niece.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-012",
+      "difficulty": "expert",
+      "prompt": "What name does Arya use while posing as an oyster seller in Braavos in season 5?",
+      "answer": "Lanna",
+      "aliases": [
+        "Lana"
+      ],
+      "distractors": [
+        "Mercy",
+        "Myranda",
+        "Nymeria"
+      ],
+      "fillIn": false,
+      "explanation": "Her cart is loaded with oysters, clams and cockles.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-013",
+      "difficulty": "expert",
+      "prompt": "What does Joffrey call the new sword that he asks Sansa to kiss before the Battle of the Blackwater?",
+      "answer": "Hearteater",
+      "aliases": [
+        "Heart Eater",
+        "Heart-Eater"
+      ],
+      "distractors": [
+        "Lightbringer",
+        "Heartsbane",
+        "Oathkeeper"
+      ],
+      "fillIn": true,
+      "explanation": "The name is heard in the season 2 episode Blackwater.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-x-014",
+      "difficulty": "expert",
+      "prompt": "At Harrenhal, Arya tells Tywin about Visenya Targaryen's Valyrian steel sword. What was it called?",
+      "answer": "Dark Sister",
+      "aliases": [],
+      "distractors": [
+        "Blackfyre",
+        "Lightbringer",
+        "Brightroar"
+      ],
+      "fillIn": true,
+      "explanation": "Daemon Targaryen carries the same sword in House of the Dragon.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-x-015",
+      "difficulty": "expert",
+      "prompt": "Which dragon was ridden by Rhaenys, sister of Aegon the Conqueror?",
+      "answer": "Meraxes",
+      "aliases": [],
+      "distractors": [
+        "Balerion",
+        "Vhagar",
+        "Vermithrax"
+      ],
+      "fillIn": false,
+      "explanation": "Arya shows off this piece of history to Tywin Lannister in season 2.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-x-016",
+      "difficulty": "expert",
+      "prompt": "Which knight fights as Lysa Arryn's champion at Tyrion's trial by combat in season 1?",
+      "answer": "Vardis Egen",
+      "aliases": [
+        "Ser Vardis Egen",
+        "Ser Vardis",
+        "Vardis"
+      ],
+      "distractors": [
+        "Lyn Corbray",
+        "Hugh of the Vale",
+        "Yohn Royce"
+      ],
+      "fillIn": false,
+      "explanation": "Bronn steps forward to fight on Tyrion's behalf.",
+      "tags": [
+        "characters",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-x-017",
+      "difficulty": "expert",
+      "prompt": "Which castle on the Wall is commanded by Ser Denys Mallister, a candidate in the season 5 election?",
+      "answer": "The Shadow Tower",
+      "aliases": [],
+      "distractors": [
+        "Eastwatch-by-the-Sea",
+        "The Nightfort",
+        "Castle Black"
+      ],
+      "fillIn": true,
+      "explanation": "Sam mentions that he has held the post for twenty years.",
+      "tags": [
+        "beyond-the-wall",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-018",
+      "difficulty": "expert",
+      "prompt": "In which part of the Red Keep do Cersei and the noblewomen shelter during the Battle of the Blackwater?",
+      "answer": "Maegor's Holdfast",
+      "aliases": [],
+      "distractors": [
+        "The Tower of the Hand",
+        "The Black Cells",
+        "The White Sword Tower"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a Targaryen king remembered as the Cruel.",
+      "tags": [
+        "places",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-x-019",
+      "difficulty": "expert",
+      "prompt": "What is the name of the High Priestess of Volantis who visits Tyrion and Varys in season 6?",
+      "answer": "Kinvara",
+      "aliases": [],
+      "distractors": [
+        "Quaithe",
+        "Melisandre",
+        "Selyse"
+      ],
+      "fillIn": true,
+      "explanation": "She unsettles Varys by bringing up a voice that he once heard in the flames.",
+      "tags": [
+        "characters",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-x-020",
+      "difficulty": "expert",
+      "prompt": "The rulers of which city are known as the Wise Masters?",
+      "answer": "Yunkai",
+      "aliases": [],
+      "distractors": [
+        "Astapor",
+        "Meereen",
+        "Qarth"
+      ],
+      "fillIn": true,
+      "explanation": "In its neighboring cities, they are the Good Masters and the Great Masters.",
+      "tags": [
+        "titles",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-021",
+      "difficulty": "expert",
+      "prompt": "Which khal takes Daenerys to Vaes Dothrak in season 6?",
+      "answer": "Khal Moro",
+      "aliases": [
+        "Moro"
+      ],
+      "distractors": [
+        "Khal Forzo",
+        "Khal Drogo",
+        "Khal Jhaqo"
+      ],
+      "fillIn": false,
+      "explanation": "He treats her differently on learning that she is a khal's widow.",
+      "tags": [
+        "characters",
+        "titles"
+      ]
+    },
+    {
+      "id": "got-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Free City does Jaqen H'ghar claim to come from when he first speaks to Arya?",
+      "answer": "Lorath",
+      "aliases": [],
+      "distractors": [
+        "Lys",
+        "Norvos",
+        "Tyrosh"
+      ],
+      "fillIn": true,
+      "explanation": "He is locked in a cage on the Night's Watch wagon at the time.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-023",
+      "difficulty": "expert",
+      "prompt": "Which slave trader agrees to sell the Unsullied to Daenerys in exchange for a dragon?",
+      "answer": "Kraznys mo Nakloz",
+      "aliases": [
+        "Kraznys",
+        "Master Kraznys"
+      ],
+      "distractors": [
+        "Razdal mo Eraz",
+        "Hizdahr zo Loraq",
+        "Yezzan zo Qaggaz"
+      ],
+      "fillIn": true,
+      "explanation": "He insults her in Valyrian, not knowing that it is her mother tongue.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-024",
+      "difficulty": "expert",
+      "prompt": "Bran is quizzed on house words in season 1. Whose words are \"Righteous in Wrath\"?",
+      "answer": "Hornwood",
+      "aliases": [
+        "House Hornwood"
+      ],
+      "distractors": [
+        "Karstark",
+        "Umber",
+        "Manderly"
+      ],
+      "fillIn": true,
+      "explanation": "Maester Luwin is testing him, and Bran gets this one right.",
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "got-x-025",
+      "difficulty": "expert",
+      "prompt": "What book does Tyrion give Joffrey as a wedding present in season 4?",
+      "answer": "The Lives of Four Kings",
+      "aliases": [],
+      "distractors": [
+        "The Seven-Pointed Star",
+        "The Book of Brothers",
+        "A Song of Ice and Fire"
+      ],
+      "fillIn": false,
+      "explanation": "Tyrion says that every king should read it.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "got-x-026",
+      "difficulty": "expert",
+      "prompt": "What name do the Dothraki give to the peaceful herding people of Lhazar?",
+      "answer": "Lamb Men",
+      "aliases": [
+        "Lamb People"
+      ],
+      "distractors": [
+        "Goat Men",
+        "Milk Men",
+        "Sheep Folk"
+      ],
+      "fillIn": true,
+      "explanation": "The healer Mirri Maz Duur is one of them.",
+      "tags": [
+        "customs",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Winterfell smith made the slim sword that Arya carries?",
+      "answer": "Mikken",
+      "aliases": [],
+      "distractors": [
+        "Tobho Mott",
+        "Farlen",
+        "Donal Noye"
+      ],
+      "fillIn": true,
+      "explanation": "Ned recognizes his maker's mark when he finds the blade in King's Landing.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "got-x-028",
+      "difficulty": "expert",
+      "prompt": "In which armorer's shop in King's Landing was Gendry an apprentice?",
+      "answer": "Tobho Mott",
+      "aliases": [
+        "Tobho Mott's",
+        "Mott"
+      ],
+      "distractors": [
+        "Mikken",
+        "Hallyne",
+        "Donal Noye"
+      ],
+      "fillIn": true,
+      "explanation": "The shop is on the Street of Steel.",
+      "tags": [
+        "characters",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-029",
+      "difficulty": "expert",
+      "prompt": "What was Hodor's real name when he was a boy?",
+      "answer": "Wylis",
+      "aliases": [
+        "Willis",
+        "Wyllis"
+      ],
+      "distractors": [
+        "Rodrik",
+        "Benjen",
+        "Rickard"
+      ],
+      "fillIn": true,
+      "explanation": "Bran hears it in a vision of Winterfell in season 6.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-030",
+      "difficulty": "expert",
+      "prompt": "Which girl does Jon Snow confirm as the head of House Karstark in the season 7 premiere?",
+      "answer": "Alys",
+      "aliases": [
+        "Alys Karstark"
+      ],
+      "distractors": [
+        "Lyanna",
+        "Talla",
+        "Meera"
+      ],
+      "fillIn": false,
+      "explanation": "He refuses to take away her castle for what her family did in the last war.",
+      "tags": [
+        "houses",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-031",
+      "difficulty": "expert",
+      "prompt": "Which giant is called king of the giants, and storms the tunnel at Castle Black in season 4?",
+      "answer": "Mag the Mighty",
+      "aliases": [
+        "Mag"
+      ],
+      "distractors": [
+        "Wun Wun",
+        "Dongo",
+        "Tormund Giantsbane"
+      ],
+      "fillIn": true,
+      "explanation": "Mance Rayder and Jon raise a toast to him and to Jon's friend Grenn after the battle.",
+      "tags": [
+        "battles",
+        "beyond-the-wall"
+      ]
+    },
+    {
+      "id": "got-x-032",
+      "difficulty": "expert",
+      "prompt": "Whose men make a chilling discovery outside Eastwatch, as Jeor Mormont tells Jon in season 1?",
+      "answer": "Cotter Pyke",
+      "aliases": [
+        "Pyke"
+      ],
+      "distractors": [
+        "Denys Mallister",
+        "Bowen Marsh",
+        "Janos Slynt"
+      ],
+      "fillIn": true,
+      "explanation": "Jeor lists the find among his reasons for marching beyond the Wall.",
+      "tags": [
+        "beyond-the-wall",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-033",
+      "difficulty": "expert",
+      "prompt": "What name is used for the council of merchants that rules Qarth?",
+      "answer": "The Thirteen",
+      "aliases": [],
+      "distractors": [
+        "The Dosh Khaleen",
+        "The Wise Masters",
+        "The Conclave"
+      ],
+      "fillIn": true,
+      "explanation": "The Spice King and Pyat Pree are both members.",
+      "tags": [
+        "titles",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the desert around the walls of Qarth called?",
+      "answer": "Garden of Bones",
+      "aliases": [],
+      "distractors": [
+        "Dothraki Sea",
+        "The Smoking Sea",
+        "The Shadow Lands"
+      ],
+      "fillIn": true,
+      "explanation": "It takes its name from the travelers whom the city has turned away.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-035",
+      "difficulty": "expert",
+      "prompt": "Which actress in Braavos plays Cersei in a stage play that Arya watches?",
+      "answer": "Lady Crane",
+      "aliases": [
+        "Crane"
+      ],
+      "distractors": [
+        "Bianca",
+        "The Waif",
+        "Talisa"
+      ],
+      "fillIn": true,
+      "explanation": "Arya follows the performances of her troupe in season 6.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Spanish islet, joined to the mainland by a stone bridge, was used for Dragonstone in season 7?",
+      "answer": "Gaztelugatxe",
+      "aliases": [
+        "San Juan de Gaztelugatxe"
+      ],
+      "distractors": [
+        "Lanzarote",
+        "Cies Islands",
+        "Peniscola"
+      ],
+      "fillIn": false,
+      "explanation": "It lies off the coast of the Basque Country, near Bermeo.",
+      "tags": [
+        "production",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-037",
+      "difficulty": "expert",
+      "prompt": "Who directed the battle episodes Blackwater and The Watchers on the Wall?",
+      "answer": "Neil Marshall",
+      "aliases": [
+        "Marshall"
+      ],
+      "distractors": [
+        "Miguel Sapochnik",
+        "Alan Taylor",
+        "Michelle MacLaren"
+      ],
+      "fillIn": true,
+      "explanation": "They aired in seasons 2 and 4, each as the ninth episode.",
+      "tags": [
+        "production",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-x-038",
+      "difficulty": "expert",
+      "prompt": "In House of the Dragon, by what nickname is the seafarer Lord Corlys Velaryon known?",
+      "answer": "The Sea Snake",
+      "aliases": [],
+      "distractors": [
+        "The Crab Feeder",
+        "The Old Lion",
+        "The Onion Knight"
+      ],
+      "fillIn": true,
+      "explanation": "He is head of one of the realm's richest houses, and served as Master of Ships.",
+      "tags": [
+        "titles",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-039",
+      "difficulty": "expert",
+      "prompt": "Which dragon does Daemon Targaryen ride in House of the Dragon?",
+      "answer": "Caraxes",
+      "aliases": [],
+      "distractors": [
+        "Syrax",
+        "Seasmoke",
+        "Vermithor"
+      ],
+      "fillIn": false,
+      "explanation": "The red beast is also called the Blood Wyrm.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-x-040",
+      "difficulty": "expert",
+      "prompt": "Which huge old dragon does the boy Aemond claim in season 1 of House of the Dragon?",
+      "answer": "Vhagar",
+      "aliases": [],
+      "distractors": [
+        "Meleys",
+        "Balerion",
+        "Vermithor"
+      ],
+      "fillIn": false,
+      "explanation": "In the days of Aegon's conquest, she had been Queen Visenya's mount.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "got-x-041",
+      "difficulty": "expert",
+      "prompt": "Who is the archer of the Brotherhood Without Banners who catches Arya's group in season 3?",
+      "answer": "Anguy",
+      "aliases": [],
+      "distractors": [
+        "Lem",
+        "Locke",
+        "Polliver"
+      ],
+      "fillIn": true,
+      "explanation": "He shoots an arrow high into the air and warns Hot Pie about where it will land.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-042",
+      "difficulty": "expert",
+      "prompt": "Which bloodrider returns to Daenerys with the news that Qarth will welcome her?",
+      "answer": "Kovarro",
+      "aliases": [],
+      "distractors": [
+        "Rakharo",
+        "Aggo",
+        "Qotho"
+      ],
+      "fillIn": true,
+      "explanation": "He comes back on a fresh horse given to him by the city's elders.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-043",
+      "difficulty": "expert",
+      "prompt": "At the siege of which castle did Thoros of Myr charge through the breach with a burning sword?",
+      "answer": "Pyke",
+      "aliases": [],
+      "distractors": [
+        "Riverrun",
+        "Storm's End",
+        "Dragonstone"
+      ],
+      "fillIn": true,
+      "explanation": "It ended Balon Greyjoy's first rebellion, years before the series begins.",
+      "tags": [
+        "battles",
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-044",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Brienne's father, the lord of Tarth?",
+      "answer": "Selwyn",
+      "aliases": [
+        "Lord Selwyn",
+        "Selwyn Tarth"
+      ],
+      "distractors": [
+        "Randyll",
+        "Rickard",
+        "Medger"
+      ],
+      "fillIn": true,
+      "explanation": "Jaime mentions him to their captors in season 3 as a man who would pay a ransom.",
+      "tags": [
+        "houses",
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-045",
+      "difficulty": "expert",
+      "prompt": "What gem is linked to the nickname of the isle of Tarth?",
+      "answer": "Sapphire",
+      "aliases": [
+        "Sapphires"
+      ],
+      "distractors": [
+        "Emerald",
+        "Ruby",
+        "Pearl"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the color of the water, although Jaime pretends there are mines.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "got-x-046",
+      "difficulty": "expert",
+      "prompt": "Which maester serves the Boltons at Winterfell, and stays on when the Starks return?",
+      "answer": "Wolkan",
+      "aliases": [
+        "Maester Wolkan"
+      ],
+      "distractors": [
+        "Luwin",
+        "Pycelle",
+        "Cressen"
+      ],
+      "fillIn": true,
+      "explanation": "He sends out ravens about the army of the dead for Bran in season 7.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "got-x-047",
+      "difficulty": "expert",
+      "prompt": "Which sellsword captain arrives in King's Landing with Euron's fleet in season 8?",
+      "answer": "Harry Strickland",
+      "aliases": [
+        "Strickland",
+        "Captain Strickland"
+      ],
+      "distractors": [
+        "Daario Naharis",
+        "Tycho Nestoris",
+        "Bronn"
+      ],
+      "fillIn": true,
+      "explanation": "Cersei receives him in the throne room of the Red Keep.",
+      "tags": [
+        "characters",
+        "battles"
+      ]
+    },
+    {
+      "id": "got-x-048",
+      "difficulty": "expert",
+      "prompt": "Which dragon name spoken by Viserys in season 1 was borrowed from the 1981 film Dragonslayer?",
+      "answer": "Vermithrax",
+      "aliases": [],
+      "distractors": [
+        "Balerion",
+        "Meraxes",
+        "Vhagar"
+      ],
+      "fillIn": true,
+      "explanation": "The film's creature is called Vermithrax Pejorative.",
+      "tags": [
+        "creatures",
+        "production"
+      ]
+    },
+    {
+      "id": "got-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the name of the septon, played by Ian McShane, who rescues the Hound?",
+      "answer": "Brother Ray",
+      "aliases": [
+        "Ray",
+        "Septon Ray"
+      ],
+      "distractors": [
+        "Brother Lem",
+        "Septon Chayle",
+        "Thoros"
+      ],
+      "fillIn": true,
+      "explanation": "In season 6, the Hound is helping his followers to build a small sept.",
+      "tags": [
+        "characters",
+        "customs"
+      ]
+    },
+    {
+      "id": "got-x-050",
+      "difficulty": "expert",
+      "prompt": "Which Dornish palace is the home of Prince Doran Martell when Jaime arrives in season 5?",
+      "answer": "Water Gardens",
+      "aliases": [],
+      "distractors": [
+        "Sunspear",
+        "Starfall",
+        "Highgarden"
+      ],
+      "fillIn": true,
+      "explanation": "The Alcázar of Seville was used as the filming location.",
+      "tags": [
+        "places"
+      ]
+    }
+  ]
+}

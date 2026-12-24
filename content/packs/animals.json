@@ -1,0 +1,3823 @@
+{
+  "id": "animals",
+  "name": "Animals",
+  "category": "knowledge",
+  "description": "Mammals, birds, reptiles, sea life, insects, dinosaurs, pets and their surprising habits.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ani-e-001",
+      "difficulty": "easy",
+      "prompt": "What is a baby kangaroo called?",
+      "answer": "Joey",
+      "aliases": [],
+      "distractors": [
+        "Cub",
+        "Kid",
+        "Whelp"
+      ],
+      "fillIn": true,
+      "explanation": "A newborn is only about the size of a jellybean and finishes growing in its mother's pouch.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-002",
+      "difficulty": "easy",
+      "prompt": "What is a group of lions living together called?",
+      "answer": "Pride",
+      "aliases": [],
+      "distractors": [
+        "Pack",
+        "Gaggle",
+        "Pod"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually built around related lionesses and their young.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-003",
+      "difficulty": "easy",
+      "prompt": "Which plant makes up nearly all of a giant panda's diet?",
+      "answer": "Bamboo",
+      "aliases": [],
+      "distractors": [
+        "Wild ginger",
+        "Sugarcane",
+        "Moss"
+      ],
+      "fillIn": true,
+      "explanation": "Giant pandas grip the stems with an enlarged wrist bone that works like a thumb.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-004",
+      "difficulty": "easy",
+      "prompt": "Which trees provide the leaves that koalas mainly eat?",
+      "answer": "Eucalyptus",
+      "aliases": [
+        "Gum",
+        "Gum trees",
+        "Eucalypts"
+      ],
+      "distractors": [
+        "Bamboo",
+        "Acacia",
+        "Willow"
+      ],
+      "fillIn": true,
+      "explanation": "The leaves are tough, low in nutrients and toxic to most other animals.",
+      "tags": [
+        "habitats",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-005",
+      "difficulty": "easy",
+      "prompt": "Which wild African member of the horse family has black and white stripes?",
+      "answer": "Zebra",
+      "aliases": [],
+      "distractors": [
+        "Okapi",
+        "Bongo",
+        "Oryx"
+      ],
+      "fillIn": true,
+      "explanation": "No two of these animals have exactly the same stripe pattern.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-006",
+      "difficulty": "easy",
+      "prompt": "What is an adult female chicken called?",
+      "answer": "Hen",
+      "aliases": [
+        "Hens"
+      ],
+      "distractors": [
+        "Ewe",
+        "Sow",
+        "Mare"
+      ],
+      "fillIn": true,
+      "explanation": "She can lay eggs without a male around, but those eggs will not hatch.",
+      "tags": [
+        "pets-and-farm",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-e-007",
+      "difficulty": "easy",
+      "prompt": "Which long-legged wading bird gets its pink color from pigments in its food?",
+      "answer": "Flamingo",
+      "aliases": [],
+      "distractors": [
+        "Heron",
+        "Stork",
+        "Crane"
+      ],
+      "fillIn": true,
+      "explanation": "The pigments, called carotenoids, come from the algae and small crustaceans it eats.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-e-008",
+      "difficulty": "easy",
+      "prompt": "Which large, flat-tailed rodent fells trees with its teeth and builds dams?",
+      "answer": "Beaver",
+      "aliases": [],
+      "distractors": [
+        "Porcupine",
+        "Muskrat",
+        "Marmot"
+      ],
+      "fillIn": true,
+      "explanation": "Its front teeth never stop growing, so constant gnawing keeps them worn down.",
+      "tags": [
+        "behavior",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-009",
+      "difficulty": "easy",
+      "prompt": "What is a baby horse of either sex called?",
+      "answer": "Foal",
+      "aliases": [
+        "Foals"
+      ],
+      "distractors": [
+        "Lamb",
+        "Fawn",
+        "Piglet"
+      ],
+      "fillIn": true,
+      "explanation": "It can usually stand and walk within a few hours of birth.",
+      "tags": [
+        "names",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-e-010",
+      "difficulty": "easy",
+      "prompt": "How many legs does an adult insect typically have?",
+      "answer": "6",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "8",
+        "10"
+      ],
+      "fillIn": true,
+      "explanation": "They are attached to the thorax, the middle of the insect's three body sections.",
+      "tags": [
+        "invertebrates",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-e-011",
+      "difficulty": "easy",
+      "prompt": "Which beetle flashes a light from its abdomen on summer nights?",
+      "answer": "Firefly",
+      "aliases": [
+        "Lightning bug",
+        "Fireflies"
+      ],
+      "distractors": [
+        "Stag beetle",
+        "Weevil",
+        "Water beetle"
+      ],
+      "fillIn": true,
+      "explanation": "The light comes from a chemical reaction that gives off almost no heat.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-e-012",
+      "difficulty": "easy",
+      "prompt": "Which slow-moving rainforest mammal of the Americas hangs upside down by its long, curved claws?",
+      "answer": "Sloth",
+      "aliases": [],
+      "distractors": [
+        "Anteater",
+        "Raccoon",
+        "Porcupine"
+      ],
+      "fillIn": true,
+      "explanation": "Green algae often grow in its fur, which helps it blend in with the trees.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-e-013",
+      "difficulty": "easy",
+      "prompt": "Which black-and-white North American mammal is famous for its foul-smelling spray?",
+      "answer": "Skunk",
+      "aliases": [],
+      "distractors": [
+        "Badger",
+        "Opossum",
+        "Raccoon"
+      ],
+      "fillIn": false,
+      "explanation": "It often stamps its feet or raises its tail as a warning first.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-014",
+      "difficulty": "easy",
+      "prompt": "Which large mammal's name comes from Greek words meaning \"nose\" and \"horn\"?",
+      "answer": "Rhinoceros",
+      "aliases": [
+        "Rhino"
+      ],
+      "distractors": [
+        "Hippopotamus",
+        "Elephant",
+        "Moose"
+      ],
+      "fillIn": true,
+      "explanation": "Depending on the species, it carries either one horn or two.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-015",
+      "difficulty": "easy",
+      "prompt": "What are an elephant's long, protruding ivory teeth called?",
+      "answer": "Tusks",
+      "aliases": [],
+      "distractors": [
+        "Antlers",
+        "Fangs",
+        "Spurs"
+      ],
+      "fillIn": true,
+      "explanation": "They are enlarged incisors that keep growing throughout the animal's life.",
+      "tags": [
+        "anatomy",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-016",
+      "difficulty": "easy",
+      "prompt": "Which lizard is best known for changing color and catching insects with a long, sticky tongue?",
+      "answer": "Chameleon",
+      "aliases": [],
+      "distractors": [
+        "Gecko",
+        "Iguana",
+        "Skink"
+      ],
+      "fillIn": true,
+      "explanation": "Its eyes can move separately, letting it look in two directions at once.",
+      "tags": [
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-e-017",
+      "difficulty": "easy",
+      "prompt": "What does a camel mainly store in its hump?",
+      "answer": "Fat",
+      "aliases": [
+        "Body fat"
+      ],
+      "distractors": [
+        "Water",
+        "Milk",
+        "Air"
+      ],
+      "fillIn": true,
+      "explanation": "The hump can shrink and flop over when food has been scarce for a long time.",
+      "tags": [
+        "anatomy",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-018",
+      "difficulty": "easy",
+      "prompt": "Domestic dogs are descended from which wild animal?",
+      "answer": "Wolf",
+      "aliases": [
+        "Gray wolf",
+        "Grey wolf",
+        "Wolves"
+      ],
+      "distractors": [
+        "Red fox",
+        "Hyena",
+        "Coyote"
+      ],
+      "fillIn": true,
+      "explanation": "Dogs were the first animals to be domesticated by people.",
+      "tags": [
+        "pets-and-farm",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-019",
+      "difficulty": "easy",
+      "prompt": "Which big-eyed birds of prey can turn their heads about 270 degrees?",
+      "answer": "Owls",
+      "aliases": [
+        "Owl"
+      ],
+      "distractors": [
+        "Eagles",
+        "Falcons",
+        "Vultures"
+      ],
+      "fillIn": true,
+      "explanation": "Their eyes are fixed in place, so they must swivel the whole head to look around.",
+      "tags": [
+        "birds",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-e-020",
+      "difficulty": "easy",
+      "prompt": "Which bear has black skin beneath fur that looks white?",
+      "answer": "Polar bear",
+      "aliases": [],
+      "distractors": [
+        "Sun bear",
+        "Sloth bear",
+        "Grizzly bear"
+      ],
+      "fillIn": true,
+      "explanation": "Its hairs are actually transparent and look white because they scatter light.",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-e-021",
+      "difficulty": "easy",
+      "prompt": "Which farm animal is raised for merino wool?",
+      "answer": "Sheep",
+      "aliases": [],
+      "distractors": [
+        "Goat",
+        "Llama",
+        "Rabbit"
+      ],
+      "fillIn": true,
+      "explanation": "The Merino is a breed prized for its very fine, soft fleece.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-e-022",
+      "difficulty": "easy",
+      "prompt": "What is the largest living land animal?",
+      "answer": "African elephant",
+      "aliases": [
+        "Elephant",
+        "African bush elephant",
+        "African savanna elephant"
+      ],
+      "distractors": [
+        "White rhinoceros",
+        "Hippopotamus",
+        "Giraffe"
+      ],
+      "fillIn": true,
+      "explanation": "Its large ears are full of blood vessels that help it lose heat.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-023",
+      "difficulty": "easy",
+      "prompt": "Which giant meat-eating dinosaur had a huge skull and tiny arms with two fingers each?",
+      "answer": "Tyrannosaurus rex",
+      "aliases": [
+        "T. rex",
+        "Tyrannosaurus"
+      ],
+      "distractors": [
+        "Velociraptor",
+        "Allosaurus",
+        "Spinosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "It lived in western North America at the very end of the Cretaceous period.",
+      "tags": [
+        "extinct"
+      ]
+    },
+    {
+      "id": "ani-e-024",
+      "difficulty": "easy",
+      "prompt": "Which plant-eating dinosaur's name means \"three-horned face\"?",
+      "answer": "Triceratops",
+      "aliases": [],
+      "distractors": [
+        "Stegosaurus",
+        "Brachiosaurus",
+        "Iguanodon"
+      ],
+      "fillIn": true,
+      "explanation": "A large bony frill rose from the back of its skull.",
+      "tags": [
+        "extinct",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-e-025",
+      "difficulty": "easy",
+      "prompt": "Which extinct flightless bird lived only on the island of Mauritius?",
+      "answer": "Dodo",
+      "aliases": [],
+      "distractors": [
+        "Great auk",
+        "Moa",
+        "Kiwi"
+      ],
+      "fillIn": true,
+      "explanation": "It was a relative of pigeons and had died out by the end of the 17th century.",
+      "tags": [
+        "extinct",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-e-026",
+      "difficulty": "easy",
+      "prompt": "Which shaggy Ice Age giant with a trunk once roamed the cold plains of Siberia and North America?",
+      "answer": "Woolly mammoth",
+      "aliases": [
+        "Mammoth"
+      ],
+      "distractors": [
+        "Giant ground sloth",
+        "Woolly rhinoceros",
+        "Cave bear"
+      ],
+      "fillIn": true,
+      "explanation": "A small population survived on Wrangel Island in the Arctic until about 4,000 years ago.",
+      "tags": [
+        "extinct",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-027",
+      "difficulty": "easy",
+      "prompt": "How many arms does an octopus have?",
+      "answer": "8",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "10",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "Most of its nerve cells are found in its arms rather than its brain.",
+      "tags": [
+        "sea-life",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-e-028",
+      "difficulty": "easy",
+      "prompt": "Which fish swallows water to swell into a ball when it is threatened?",
+      "answer": "Pufferfish",
+      "aliases": [
+        "Puffer",
+        "Blowfish"
+      ],
+      "distractors": [
+        "Swordfish",
+        "Barracuda",
+        "Goldfish"
+      ],
+      "fillIn": true,
+      "explanation": "Many species also contain tetrodotoxin, a powerful poison.",
+      "tags": [
+        "sea-life",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-029",
+      "difficulty": "easy",
+      "prompt": "In which small, upright-swimming fish does the male carry the developing young in a pouch?",
+      "answer": "Seahorse",
+      "aliases": [],
+      "distractors": [
+        "Clownfish",
+        "Stingray",
+        "Pufferfish"
+      ],
+      "fillIn": true,
+      "explanation": "The female places her eggs in his pouch, and he later gives birth to tiny young.",
+      "tags": [
+        "sea-life",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-030",
+      "difficulty": "easy",
+      "prompt": "Clownfish live safely among the stinging tentacles of which sea animal?",
+      "answer": "Sea anemone",
+      "aliases": [
+        "Anemone"
+      ],
+      "distractors": [
+        "Sea urchin",
+        "Starfish",
+        "Giant clam"
+      ],
+      "fillIn": true,
+      "explanation": "A layer of mucus helps protect the fish from the stings.",
+      "tags": [
+        "sea-life",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-e-031",
+      "difficulty": "easy",
+      "prompt": "Which soft, bell-shaped sea animal drifts along trailing tentacles and has no brain?",
+      "answer": "Jellyfish",
+      "aliases": [
+        "Jelly"
+      ],
+      "distractors": [
+        "Squid",
+        "Sea cucumber",
+        "Seahorse"
+      ],
+      "fillIn": true,
+      "explanation": "Its relatives include corals, and its body is mostly water.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-e-032",
+      "difficulty": "easy",
+      "prompt": "What is a group of whales or dolphins called?",
+      "answer": "Pod",
+      "aliases": [],
+      "distractors": [
+        "Pride",
+        "Flock",
+        "Litter"
+      ],
+      "fillIn": true,
+      "explanation": "Members may cooperate to herd fish or to help an injured companion.",
+      "tags": [
+        "names",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-e-033",
+      "difficulty": "easy",
+      "prompt": "What are the branched bony growths on a male deer's head called?",
+      "answer": "Antlers",
+      "aliases": [],
+      "distractors": [
+        "Tusks",
+        "Hooves",
+        "Quills"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike horns, they are normally shed and regrown every year.",
+      "tags": [
+        "anatomy",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-034",
+      "difficulty": "easy",
+      "prompt": "What is an adult male chicken called?",
+      "answer": "Rooster",
+      "aliases": [
+        "Cock"
+      ],
+      "distractors": [
+        "Gander",
+        "Drake",
+        "Ram"
+      ],
+      "fillIn": true,
+      "explanation": "The red, fleshy crest on top of its head is called a comb.",
+      "tags": [
+        "pets-and-farm",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-e-035",
+      "difficulty": "easy",
+      "prompt": "Which big cat has an orange coat marked with dark stripes?",
+      "answer": "Tiger",
+      "aliases": [],
+      "distractors": [
+        "Lion",
+        "Jaguar",
+        "Leopard"
+      ],
+      "fillIn": true,
+      "explanation": "Every tiger's stripe pattern is unique, and the stripes help it hide among reeds and tall grass.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-036",
+      "difficulty": "easy",
+      "prompt": "Which tiny, nectar-sipping birds can hover in place and fly backward?",
+      "answer": "Hummingbirds",
+      "aliases": [],
+      "distractors": [
+        "Swallows",
+        "Wrens",
+        "Finches"
+      ],
+      "fillIn": true,
+      "explanation": "They live only in the Americas and can beat their wings dozens of times a second.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-037",
+      "difficulty": "easy",
+      "prompt": "Macaws, cockatoos and budgerigars all belong to which group of birds?",
+      "answer": "Parrots",
+      "aliases": [],
+      "distractors": [
+        "Finches",
+        "Pigeons",
+        "Crows"
+      ],
+      "fillIn": true,
+      "explanation": "They have strong curved bills, and two toes on each foot point backward.",
+      "tags": [
+        "birds",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-e-038",
+      "difficulty": "easy",
+      "prompt": "Which bird drums on tree trunks with its beak to find insects and carve out nest holes?",
+      "answer": "Woodpecker",
+      "aliases": [],
+      "distractors": [
+        "Nightingale",
+        "Pelican",
+        "Robin"
+      ],
+      "fillIn": true,
+      "explanation": "Many species use stiff tail feathers as a prop against the trunk.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-039",
+      "difficulty": "easy",
+      "prompt": "What is the long, inactive winter state of animals such as groundhogs called?",
+      "answer": "Hibernation",
+      "aliases": [
+        "Hibernating",
+        "Hibernate"
+      ],
+      "distractors": [
+        "Migration",
+        "Molting",
+        "Camouflage"
+      ],
+      "fillIn": true,
+      "explanation": "Heart rate and body temperature drop sharply, which saves energy.",
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-040",
+      "difficulty": "easy",
+      "prompt": "What word describes an animal that is mainly active at night?",
+      "answer": "Nocturnal",
+      "aliases": [],
+      "distractors": [
+        "Diurnal",
+        "Aquatic",
+        "Extinct"
+      ],
+      "fillIn": true,
+      "explanation": "Large eyes or keen hearing help many such animals find their way in the dark.",
+      "tags": [
+        "behavior",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-e-041",
+      "difficulty": "easy",
+      "prompt": "What is an animal that eats only plants called?",
+      "answer": "Herbivore",
+      "aliases": [
+        "Herbivorous"
+      ],
+      "distractors": [
+        "Carnivore",
+        "Omnivore",
+        "Scavenger"
+      ],
+      "fillIn": false,
+      "explanation": "Such animals often have broad, flat teeth for grinding tough food.",
+      "tags": [
+        "names",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-042",
+      "difficulty": "easy",
+      "prompt": "What small, dome-shaped beetle is often red with black spots?",
+      "answer": "Ladybug",
+      "aliases": [
+        "Ladybird",
+        "Lady beetle"
+      ],
+      "distractors": [
+        "Cockroach",
+        "Cricket",
+        "Earwig"
+      ],
+      "fillIn": true,
+      "explanation": "Many kinds are welcome in gardens because they eat aphids.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-e-043",
+      "difficulty": "easy",
+      "prompt": "Which white-headed bird of prey appears on the Great Seal of the United States?",
+      "answer": "Bald eagle",
+      "aliases": [],
+      "distractors": [
+        "Golden eagle",
+        "Osprey",
+        "Snowy owl"
+      ],
+      "fillIn": true,
+      "explanation": "Young birds are mostly brown and gain the white head at about five years old.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-e-044",
+      "difficulty": "easy",
+      "prompt": "Which male bird shows off by fanning out a train of long feathers with colorful eyespots?",
+      "answer": "Peacock",
+      "aliases": [
+        "Peafowl",
+        "Indian peafowl"
+      ],
+      "distractors": [
+        "Turkey",
+        "Pheasant",
+        "Swan"
+      ],
+      "fillIn": true,
+      "explanation": "The female is called a peahen, and the species in general is the peafowl.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-045",
+      "difficulty": "easy",
+      "prompt": "Which small European mammal rolls into a prickly ball when it is frightened?",
+      "answer": "Hedgehog",
+      "aliases": [],
+      "distractors": [
+        "Mole",
+        "Badger",
+        "Dormouse"
+      ],
+      "fillIn": true,
+      "explanation": "Its spines are stiff, hollow hairs made of keratin.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-046",
+      "difficulty": "easy",
+      "prompt": "Which ring-tailed North American mammal has a black \"mask\" around its eyes?",
+      "answer": "Raccoon",
+      "aliases": [
+        "Racoon"
+      ],
+      "distractors": [
+        "Skunk",
+        "Chipmunk",
+        "Gopher"
+      ],
+      "fillIn": true,
+      "explanation": "It has very sensitive front paws, which it uses to feel for food.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-e-047",
+      "difficulty": "easy",
+      "prompt": "Which venomous snakes shake the tip of the tail to make a warning buzz?",
+      "answer": "Rattlesnakes",
+      "aliases": [
+        "Rattler",
+        "Rattlers"
+      ],
+      "distractors": [
+        "Cobras",
+        "Mambas",
+        "Coral snakes"
+      ],
+      "fillIn": true,
+      "explanation": "The noise comes from loosely linked segments that knock together.",
+      "tags": [
+        "reptiles-amphibians",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-e-048",
+      "difficulty": "easy",
+      "prompt": "Which dog breed is known for its white coat with black or brown spots?",
+      "answer": "Dalmatian",
+      "aliases": [],
+      "distractors": [
+        "Beagle",
+        "Boxer",
+        "Poodle"
+      ],
+      "fillIn": true,
+      "explanation": "Puppies are born with plain white coats, and the spots usually start to show within two weeks.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-e-049",
+      "difficulty": "easy",
+      "prompt": "What organs do fish use to take oxygen from water?",
+      "answer": "Gills",
+      "aliases": [],
+      "distractors": [
+        "Fins",
+        "Scales",
+        "Whiskers"
+      ],
+      "fillIn": true,
+      "explanation": "Water flows over thin, blood-filled filaments that absorb the dissolved oxygen.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-e-050",
+      "difficulty": "easy",
+      "prompt": "Which garden animal glides on slime and carries a coiled shell on its back?",
+      "answer": "Snail",
+      "aliases": [],
+      "distractors": [
+        "Slug",
+        "Earthworm",
+        "Woodlouse"
+      ],
+      "fillIn": true,
+      "explanation": "It belongs to the same large group, the mollusks, as clams and squid.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-m-001",
+      "difficulty": "medium",
+      "prompt": "What is a young swan called?",
+      "answer": "Cygnet",
+      "aliases": [],
+      "distractors": [
+        "Gosling",
+        "Owlet",
+        "Squab"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually gray or brown before growing its adult plumage.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-m-002",
+      "difficulty": "medium",
+      "prompt": "What is a female fox called?",
+      "answer": "Vixen",
+      "aliases": [],
+      "distractors": [
+        "Doe",
+        "Jill",
+        "Hind"
+      ],
+      "fillIn": true,
+      "explanation": "A male is known as a dog or a tod.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-003",
+      "difficulty": "medium",
+      "prompt": "A group of which birds is traditionally called a murder?",
+      "answer": "Crows",
+      "aliases": [
+        "Crow"
+      ],
+      "distractors": [
+        "Owls",
+        "Geese",
+        "Larks"
+      ],
+      "fillIn": true,
+      "explanation": "Many such group names go back to lists printed in 15th-century England.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-m-004",
+      "difficulty": "medium",
+      "prompt": "A group of which birds is called a parliament?",
+      "answer": "Owls",
+      "aliases": [
+        "Owl"
+      ],
+      "distractors": [
+        "Crows",
+        "Penguins",
+        "Starlings"
+      ],
+      "fillIn": true,
+      "explanation": "Most owl species are solitary, so these birds are not often seen in groups.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-m-005",
+      "difficulty": "medium",
+      "prompt": "What is a badger's burrow called?",
+      "answer": "Sett",
+      "aliases": [
+        "Set"
+      ],
+      "distractors": [
+        "Lodge",
+        "Drey",
+        "Eyrie"
+      ],
+      "fillIn": true,
+      "explanation": "Large ones have many entrances and can be used by generation after generation.",
+      "tags": [
+        "habitats",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the dome-shaped home that beavers build in water called?",
+      "answer": "Lodge",
+      "aliases": [],
+      "distractors": [
+        "Sett",
+        "Warren",
+        "Drey"
+      ],
+      "fillIn": true,
+      "explanation": "It is made of sticks and mud, and its entrances are underwater.",
+      "tags": [
+        "habitats",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-m-007",
+      "difficulty": "medium",
+      "prompt": "Which forest animal with striped legs is the closest living relative of the giraffe?",
+      "answer": "Okapi",
+      "aliases": [],
+      "distractors": [
+        "Bongo",
+        "Zebra",
+        "Gerenuk"
+      ],
+      "fillIn": true,
+      "explanation": "It lives in the Democratic Republic of the Congo and became known to Western science in 1901.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-008",
+      "difficulty": "medium",
+      "prompt": "Which camel species has two humps?",
+      "answer": "Bactrian camel",
+      "aliases": [
+        "Bactrian"
+      ],
+      "distractors": [
+        "Dromedary",
+        "Arabian camel",
+        "Guanaco"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after an ancient region of Central Asia.",
+      "tags": [
+        "mammals",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the largest living species of penguin?",
+      "answer": "Emperor penguin",
+      "aliases": [
+        "Emperor"
+      ],
+      "distractors": [
+        "King penguin",
+        "Gentoo penguin",
+        "Adélie penguin"
+      ],
+      "fillIn": true,
+      "explanation": "Males keep a single egg warm on their feet through the Antarctic winter.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the largest living rodent?",
+      "answer": "Capybara",
+      "aliases": [],
+      "distractors": [
+        "Beaver",
+        "Nutria",
+        "Porcupine"
+      ],
+      "fillIn": true,
+      "explanation": "It lives near water in South America and has partly webbed feet.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-011",
+      "difficulty": "medium",
+      "prompt": "What is the largest living reptile?",
+      "answer": "Saltwater crocodile",
+      "aliases": [
+        "Estuarine crocodile",
+        "Saltie"
+      ],
+      "distractors": [
+        "American alligator",
+        "Komodo dragon",
+        "Green anaconda"
+      ],
+      "fillIn": true,
+      "explanation": "It ranges from eastern India through Southeast Asia to northern Australia.",
+      "tags": [
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-m-012",
+      "difficulty": "medium",
+      "prompt": "Which snake is the longest venomous snake in the world?",
+      "answer": "King cobra",
+      "aliases": [],
+      "distractors": [
+        "Black mamba",
+        "Inland taipan",
+        "Gaboon viper"
+      ],
+      "fillIn": true,
+      "explanation": "It feeds mainly on other snakes, and the female builds a nest for her eggs.",
+      "tags": [
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-m-013",
+      "difficulty": "medium",
+      "prompt": "Which South American snake is the heaviest living snake?",
+      "answer": "Green anaconda",
+      "aliases": [
+        "Anaconda"
+      ],
+      "distractors": [
+        "Boa constrictor",
+        "Bushmaster",
+        "Emerald tree boa"
+      ],
+      "fillIn": true,
+      "explanation": "It spends much of its time in water, and its eyes and nostrils sit on top of its head.",
+      "tags": [
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-m-014",
+      "difficulty": "medium",
+      "prompt": "What flexible tissue, rather than bone, makes up a shark's skeleton?",
+      "answer": "Cartilage",
+      "aliases": [],
+      "distractors": [
+        "Ivory",
+        "Tendon",
+        "Enamel"
+      ],
+      "fillIn": true,
+      "explanation": "Rays and skates have skeletons made of the same material.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-m-015",
+      "difficulty": "medium",
+      "prompt": "Which Arctic whale is known for its long, spiraling tusk?",
+      "answer": "Narwhal",
+      "aliases": [],
+      "distractors": [
+        "Beluga",
+        "Minke whale",
+        "Bowhead whale"
+      ],
+      "fillIn": true,
+      "explanation": "The tusk is a tooth, usually the left canine, that grows out through the upper lip.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-m-016",
+      "difficulty": "medium",
+      "prompt": "Despite its name, what kind of animal is a flying fox?",
+      "answer": "Bat",
+      "aliases": [
+        "Fruit bat",
+        "Bats",
+        "Megabat"
+      ],
+      "distractors": [
+        "Squirrel",
+        "Lemur",
+        "Glider"
+      ],
+      "fillIn": true,
+      "explanation": "These animals find fruit and flowers by sight and smell rather than by echolocation.",
+      "tags": [
+        "mammals",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-m-017",
+      "difficulty": "medium",
+      "prompt": "Llamas and alpacas belong to the same family as which desert animal?",
+      "answer": "Camel",
+      "aliases": [
+        "Camels",
+        "Dromedary",
+        "Bactrian camel"
+      ],
+      "distractors": [
+        "Gazelle",
+        "Donkey",
+        "Oryx"
+      ],
+      "fillIn": true,
+      "explanation": "The family began in North America, where it later died out.",
+      "tags": [
+        "mammals",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-m-018",
+      "difficulty": "medium",
+      "prompt": "Which bird has the largest wingspan of any living bird?",
+      "answer": "Wandering albatross",
+      "aliases": [
+        "Albatross",
+        "Snowy albatross"
+      ],
+      "distractors": [
+        "Andean condor",
+        "Mute swan",
+        "Marabou stork"
+      ],
+      "fillIn": true,
+      "explanation": "Its wings can span more than 11 feet and let it glide for hours over the ocean.",
+      "tags": [
+        "birds",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-m-019",
+      "difficulty": "medium",
+      "prompt": "Which small seabird migrates between the far north and the Antarctic each year?",
+      "answer": "Arctic tern",
+      "aliases": [
+        "Tern"
+      ],
+      "distractors": [
+        "Atlantic puffin",
+        "Herring gull",
+        "Northern gannet"
+      ],
+      "fillIn": true,
+      "explanation": "It breeds during the northern summer, then flies south to spend the southern summer near the ice.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-m-020",
+      "difficulty": "medium",
+      "prompt": "Which New Zealand bird has nostrils near the tip of its long bill?",
+      "answer": "Kiwi",
+      "aliases": [],
+      "distractors": [
+        "Kea",
+        "Weka",
+        "Takahe"
+      ],
+      "fillIn": true,
+      "explanation": "It cannot fly, and it sniffs out worms and insects at night.",
+      "tags": [
+        "birds",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-m-021",
+      "difficulty": "medium",
+      "prompt": "Which flightless bird of Australia and New Guinea has a helmet-like casque and a dagger-like claw?",
+      "answer": "Cassowary",
+      "aliases": [],
+      "distractors": [
+        "Emu",
+        "Rhea",
+        "Takahe"
+      ],
+      "fillIn": true,
+      "explanation": "It eats fallen fruit and spreads rainforest seeds in its droppings.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-m-022",
+      "difficulty": "medium",
+      "prompt": "Which bird with a famous two-note call lays its eggs in the nests of other birds?",
+      "answer": "Cuckoo",
+      "aliases": [
+        "Common cuckoo"
+      ],
+      "distractors": [
+        "Magpie",
+        "Jackdaw",
+        "Swift"
+      ],
+      "fillIn": true,
+      "explanation": "Its chick often pushes the host's own eggs out of the nest.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-m-023",
+      "difficulty": "medium",
+      "prompt": "Which Australian bird is known for a call that sounds like human laughter?",
+      "answer": "Kookaburra",
+      "aliases": [
+        "Laughing kookaburra"
+      ],
+      "distractors": [
+        "Galah",
+        "Cockatoo",
+        "Currawong"
+      ],
+      "fillIn": true,
+      "explanation": "It belongs to the kingfisher family, and groups call together at dawn and dusk to mark their territory.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-m-024",
+      "difficulty": "medium",
+      "prompt": "Which stout seabird is known for its brightly colored, triangular bill?",
+      "answer": "Puffin",
+      "aliases": [
+        "Atlantic puffin"
+      ],
+      "distractors": [
+        "Cormorant",
+        "Gannet",
+        "Albatross"
+      ],
+      "fillIn": true,
+      "explanation": "It can hold a row of small fish crosswise in its bill.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-m-025",
+      "difficulty": "medium",
+      "prompt": "Which venomous lizard lives in the deserts of the southwestern United States?",
+      "answer": "Gila monster",
+      "aliases": [],
+      "distractors": [
+        "Horned lizard",
+        "Chuckwalla",
+        "Green iguana"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the Gila River and stores fat in its thick tail.",
+      "tags": [
+        "reptiles-amphibians",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-m-026",
+      "difficulty": "medium",
+      "prompt": "On which Pacific islands do the world's only sea-feeding iguanas live?",
+      "answer": "Galápagos Islands",
+      "aliases": [
+        "Galapagos"
+      ],
+      "distractors": [
+        "Hawaiian Islands",
+        "Fiji",
+        "Easter Island"
+      ],
+      "fillIn": true,
+      "explanation": "These lizards graze on seaweed and sneeze out extra salt.",
+      "tags": [
+        "habitats",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-m-027",
+      "difficulty": "medium",
+      "prompt": "What is the largest living species of turtle?",
+      "answer": "Leatherback",
+      "aliases": [
+        "Leatherback sea turtle",
+        "Leatherback turtle"
+      ],
+      "distractors": [
+        "Green sea turtle",
+        "Loggerhead",
+        "Hawksbill"
+      ],
+      "fillIn": true,
+      "explanation": "It has leathery skin over its back instead of hard, scaly plates.",
+      "tags": [
+        "reptiles-amphibians",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-m-028",
+      "difficulty": "medium",
+      "prompt": "What is the scientific study of insects called?",
+      "answer": "Entomology",
+      "aliases": [],
+      "distractors": [
+        "Ornithology",
+        "Herpetology",
+        "Botany"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the Greek word \"entomon\", which means insect.",
+      "tags": [
+        "names",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-m-029",
+      "difficulty": "medium",
+      "prompt": "What is the study of reptiles and amphibians called?",
+      "answer": "Herpetology",
+      "aliases": [],
+      "distractors": [
+        "Entomology",
+        "Ichthyology",
+        "Ecology"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from a Greek word for a creeping animal.",
+      "tags": [
+        "names",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-m-030",
+      "difficulty": "medium",
+      "prompt": "Which insects include broods that spend 13 or 17 years underground before emerging together?",
+      "answer": "Cicadas",
+      "aliases": [
+        "Cicada"
+      ],
+      "distractors": [
+        "Locusts",
+        "Termites",
+        "Mayflies"
+      ],
+      "fillIn": true,
+      "explanation": "The males \"sing\" by vibrating drum-like membranes on their abdomens.",
+      "tags": [
+        "invertebrates",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-m-031",
+      "difficulty": "medium",
+      "prompt": "Which insect holds its folded front legs as if in prayer?",
+      "answer": "Praying mantis",
+      "aliases": [
+        "Mantis",
+        "Mantid"
+      ],
+      "distractors": [
+        "Stick insect",
+        "Grasshopper",
+        "Water strider"
+      ],
+      "fillIn": true,
+      "explanation": "It can turn its triangular head to look over its shoulder.",
+      "tags": [
+        "invertebrates",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-m-032",
+      "difficulty": "medium",
+      "prompt": "Which spider is known for a red hourglass on the underside of the female's round abdomen?",
+      "answer": "Black widow",
+      "aliases": [],
+      "distractors": [
+        "Brown recluse",
+        "Tarantula",
+        "Wolf spider"
+      ],
+      "fillIn": true,
+      "explanation": "Its venom acts on the nerves, but bites are rarely fatal to people.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-m-033",
+      "difficulty": "medium",
+      "prompt": "Which kind of insect has the most described species?",
+      "answer": "Beetles",
+      "aliases": [],
+      "distractors": [
+        "Butterflies",
+        "Ants",
+        "Flies"
+      ],
+      "fillIn": true,
+      "explanation": "They make up the order Coleoptera, with hundreds of thousands of named species.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-m-034",
+      "difficulty": "medium",
+      "prompt": "What are the silk-producing organs of a spider called?",
+      "answer": "Spinnerets",
+      "aliases": [],
+      "distractors": [
+        "Pincers",
+        "Antennae",
+        "Feelers"
+      ],
+      "fillIn": true,
+      "explanation": "They sit at the rear of the abdomen, and most spiders have six of them.",
+      "tags": [
+        "invertebrates",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-m-035",
+      "difficulty": "medium",
+      "prompt": "Which deep-sea fish lures prey with a glowing rod that grows from its head?",
+      "answer": "Anglerfish",
+      "aliases": [
+        "Angler fish"
+      ],
+      "distractors": [
+        "Lanternfish",
+        "Barracuda",
+        "Sunfish"
+      ],
+      "fillIn": true,
+      "explanation": "Only the females carry the lure, which glows thanks to bacteria.",
+      "tags": [
+        "sea-life",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-m-036",
+      "difficulty": "medium",
+      "prompt": "The best-known caviar is the salted eggs of which fish?",
+      "answer": "Sturgeon",
+      "aliases": [],
+      "distractors": [
+        "Salmon",
+        "Herring",
+        "Carp"
+      ],
+      "fillIn": true,
+      "explanation": "These long-lived fish have rows of bony plates, called scutes, along the body.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-m-037",
+      "difficulty": "medium",
+      "prompt": "Which stinging sea animal looks like a jellyfish but is really a colony of many linked bodies?",
+      "answer": "Portuguese man o' war",
+      "aliases": [
+        "Man o' war",
+        "Portuguese man of war",
+        "Man of war"
+      ],
+      "distractors": [
+        "Box jellyfish",
+        "Sea nettle",
+        "Moon jelly"
+      ],
+      "fillIn": false,
+      "explanation": "It is a siphonophore, and its gas-filled float works like a sail.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-m-038",
+      "difficulty": "medium",
+      "prompt": "Which marine mammal has the densest fur of any animal?",
+      "answer": "Sea otter",
+      "aliases": [
+        "Otter"
+      ],
+      "distractors": [
+        "Harp seal",
+        "Walrus",
+        "Sea lion"
+      ],
+      "fillIn": true,
+      "explanation": "It lacks blubber, so the air trapped in its coat keeps it warm.",
+      "tags": [
+        "sea-life",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-039",
+      "difficulty": "medium",
+      "prompt": "Which whale, the largest of the toothed whales, has the biggest brain of any living animal?",
+      "answer": "Sperm whale",
+      "aliases": [
+        "Cachalot"
+      ],
+      "distractors": [
+        "Killer whale",
+        "Humpback whale",
+        "Beluga"
+      ],
+      "fillIn": true,
+      "explanation": "It can dive more than 3,000 feet deep to hunt squid.",
+      "tags": [
+        "sea-life",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-040",
+      "difficulty": "medium",
+      "prompt": "What are the comb-like plates that some whales use to filter food from seawater called?",
+      "answer": "Baleen",
+      "aliases": [
+        "Whalebone",
+        "Baleen plates"
+      ],
+      "distractors": [
+        "Blubber",
+        "Flukes",
+        "Dorsal fins"
+      ],
+      "fillIn": true,
+      "explanation": "Right whales and humpbacks have these plates in place of teeth.",
+      "tags": [
+        "sea-life",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-m-041",
+      "difficulty": "medium",
+      "prompt": "The largest living meat-eating marsupial is named after which Australian island?",
+      "answer": "Tasmania",
+      "aliases": [],
+      "distractors": [
+        "Kangaroo Island",
+        "Fraser Island",
+        "Norfolk Island"
+      ],
+      "fillIn": true,
+      "explanation": "The Tasmanian devil, about the size of a small dog, is known for its loud screeches.",
+      "tags": [
+        "habitats",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-042",
+      "difficulty": "medium",
+      "prompt": "Which small marsupial lives on Rottnest Island in Western Australia, which a Dutch explorer named after mistaking the animals for rats?",
+      "answer": "Quokka",
+      "aliases": [
+        "Quokkas"
+      ],
+      "distractors": [
+        "Bilby",
+        "Numbat",
+        "Wombat"
+      ],
+      "fillIn": true,
+      "explanation": "Willem de Vlamingh called the island 'Rotte nest', Dutch for rat's nest, in 1696.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-m-043",
+      "difficulty": "medium",
+      "prompt": "Which mammal is the only marsupial native to the United States?",
+      "answer": "Virginia opossum",
+      "aliases": [
+        "Opossum",
+        "Possum"
+      ],
+      "distractors": [
+        "Armadillo",
+        "Raccoon",
+        "Nutria"
+      ],
+      "fillIn": true,
+      "explanation": "It may go limp and appear dead when it is threatened.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-m-044",
+      "difficulty": "medium",
+      "prompt": "Which ant-eating mammal's name comes from Afrikaans words meaning \"earth pig\"?",
+      "answer": "Aardvark",
+      "aliases": [],
+      "distractors": [
+        "Warthog",
+        "Meerkat",
+        "Wildebeest"
+      ],
+      "fillIn": true,
+      "explanation": "It digs fast with spade-like claws and feeds mostly at night.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-m-045",
+      "difficulty": "medium",
+      "prompt": "Which insect-eating mammal is covered in overlapping scales and curls into a ball for protection?",
+      "answer": "Pangolin",
+      "aliases": [
+        "Scaly anteater"
+      ],
+      "distractors": [
+        "Armadillo",
+        "Porcupine",
+        "Hedgehog"
+      ],
+      "fillIn": true,
+      "explanation": "It has no teeth and licks up ants and termites with a very long tongue.",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-m-046",
+      "difficulty": "medium",
+      "prompt": "Which small, big-eared desert animal is the smallest member of the dog family?",
+      "answer": "Fennec fox",
+      "aliases": [
+        "Fennec"
+      ],
+      "distractors": [
+        "Arctic fox",
+        "Jackal",
+        "Dingo"
+      ],
+      "fillIn": true,
+      "explanation": "Its huge ears give off heat and help it hear prey under the sand.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-m-047",
+      "difficulty": "medium",
+      "prompt": "What animal results from crossing a male donkey with a female horse?",
+      "answer": "Mule",
+      "aliases": [],
+      "distractors": [
+        "Hinny",
+        "Pony",
+        "Zorse"
+      ],
+      "fillIn": false,
+      "explanation": "It nearly always is sterile, because its parents have different chromosome numbers.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-m-048",
+      "difficulty": "medium",
+      "prompt": "In what unit is the height of a horse traditionally measured?",
+      "answer": "Hands",
+      "aliases": [
+        "Hand"
+      ],
+      "distractors": [
+        "Links",
+        "Paces",
+        "Stones"
+      ],
+      "fillIn": true,
+      "explanation": "One of these units equals four inches, and the height is taken at the withers.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-m-049",
+      "difficulty": "medium",
+      "prompt": "Which cat breed from an island in the Irish Sea is known for having no tail?",
+      "answer": "Manx",
+      "aliases": [],
+      "distractors": [
+        "Siamese",
+        "Persian",
+        "Ragdoll"
+      ],
+      "fillIn": true,
+      "explanation": "Not every kitten is tailless; some are born with a stub or a full tail.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-m-050",
+      "difficulty": "medium",
+      "prompt": "Which feathered animal of the Late Jurassic, first found in Germany, had teeth and a bony tail?",
+      "answer": "Archaeopteryx",
+      "aliases": [],
+      "distractors": [
+        "Pteranodon",
+        "Dimetrodon",
+        "Ichthyosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "The first skeleton was found in the early 1860s, soon after Darwin's famous book.",
+      "tags": [
+        "extinct",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-h-001",
+      "difficulty": "hard",
+      "prompt": "What is a young hare called?",
+      "answer": "Leveret",
+      "aliases": [],
+      "distractors": [
+        "Kit",
+        "Cygnet",
+        "Whelp"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike a baby rabbit, it is born furry and with its eyes open.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-002",
+      "difficulty": "hard",
+      "prompt": "What is a baby llama or alpaca called?",
+      "answer": "Cria",
+      "aliases": [],
+      "distractors": [
+        "Foal",
+        "Kid",
+        "Calf"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from Spanish.",
+      "tags": [
+        "names",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-h-003",
+      "difficulty": "hard",
+      "prompt": "What is a squirrel's nest of twigs and leaves called?",
+      "answer": "Drey",
+      "aliases": [
+        "Dray"
+      ],
+      "distractors": [
+        "Sett",
+        "Holt",
+        "Eyrie"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually built in the fork of a tree.",
+      "tags": [
+        "habitats",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-h-004",
+      "difficulty": "hard",
+      "prompt": "What is a female swan called?",
+      "answer": "Pen",
+      "aliases": [],
+      "distractors": [
+        "Cob",
+        "Goose",
+        "Duck"
+      ],
+      "fillIn": true,
+      "explanation": "The male is usually a little larger.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-h-005",
+      "difficulty": "hard",
+      "prompt": "What is the offspring of a male horse and a female donkey called?",
+      "answer": "Hinny",
+      "aliases": [],
+      "distractors": [
+        "Mule",
+        "Zorse",
+        "Foal"
+      ],
+      "fillIn": true,
+      "explanation": "This cross is less common than the reverse pairing.",
+      "tags": [
+        "pets-and-farm",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-h-006",
+      "difficulty": "hard",
+      "prompt": "A group of which birds is called an exaltation?",
+      "answer": "Larks",
+      "aliases": [
+        "Lark",
+        "Skylarks"
+      ],
+      "distractors": [
+        "Swans",
+        "Ravens",
+        "Finches"
+      ],
+      "fillIn": true,
+      "explanation": "The term appears in English lists of group names from the 15th century.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-h-007",
+      "difficulty": "hard",
+      "prompt": "Which small, stout African and Middle Eastern mammal is a close living relative of elephants?",
+      "answer": "Hyrax",
+      "aliases": [
+        "Rock hyrax",
+        "Dassie",
+        "Rock badger"
+      ],
+      "distractors": [
+        "Meerkat",
+        "Marmot",
+        "Dormouse"
+      ],
+      "fillIn": true,
+      "explanation": "It looks like a rodent but has small tusk-like incisors and hoof-like nails.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-008",
+      "difficulty": "hard",
+      "prompt": "Which wild South American animal is the ancestor of the llama?",
+      "answer": "Guanaco",
+      "aliases": [],
+      "distractors": [
+        "Vicuña",
+        "Pudu",
+        "Tapir"
+      ],
+      "fillIn": true,
+      "explanation": "DNA studies point to a different wild species as the main ancestor of the alpaca.",
+      "tags": [
+        "pets-and-farm",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-009",
+      "difficulty": "hard",
+      "prompt": "Which long-legged African bird of prey hunts on foot and stamps on snakes?",
+      "answer": "Secretary bird",
+      "aliases": [],
+      "distractors": [
+        "Marabou stork",
+        "Lammergeier",
+        "Kori bustard"
+      ],
+      "fillIn": true,
+      "explanation": "It appears on the coat of arms of South Africa.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-010",
+      "difficulty": "hard",
+      "prompt": "Which South American bird's chicks have claws on their wings for climbing?",
+      "answer": "Hoatzin",
+      "aliases": [
+        "Hoazin"
+      ],
+      "distractors": [
+        "Toucan",
+        "Screamer",
+        "Trumpeter"
+      ],
+      "fillIn": true,
+      "explanation": "It digests leaves by fermentation, much as a cow does, and has a manure-like smell.",
+      "tags": [
+        "birds",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-h-011",
+      "difficulty": "hard",
+      "prompt": "Which Australian bird is famous for mimicking other birds and even mechanical sounds?",
+      "answer": "Lyrebird",
+      "aliases": [
+        "Superb lyrebird"
+      ],
+      "distractors": [
+        "Emu",
+        "Cassowary",
+        "Brolga"
+      ],
+      "fillIn": true,
+      "explanation": "The male spreads his long, ornate tail feathers forward over his head in display.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-012",
+      "difficulty": "hard",
+      "prompt": "Which flightless, green New Zealand bird is the world's heaviest parrot?",
+      "answer": "Kakapo",
+      "aliases": [],
+      "distractors": [
+        "Kea",
+        "Kaka",
+        "Hyacinth macaw"
+      ],
+      "fillIn": false,
+      "explanation": "Males make deep booming calls from bowl-shaped hollows in the ground.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-h-013",
+      "difficulty": "hard",
+      "prompt": "Which birds build and decorate a special structure of sticks purely to attract a mate?",
+      "answer": "Bowerbirds",
+      "aliases": [],
+      "distractors": [
+        "Weaverbirds",
+        "Ovenbirds",
+        "Lyrebirds"
+      ],
+      "fillIn": true,
+      "explanation": "Male satin bowerbirds, for example, decorate theirs with blue objects such as flowers, berries and bottle caps.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-014",
+      "difficulty": "hard",
+      "prompt": "The axolotl comes from lakes in the area of which modern capital city?",
+      "answer": "Mexico City",
+      "aliases": [],
+      "distractors": [
+        "Lima",
+        "Quito",
+        "Bogotá"
+      ],
+      "fillIn": true,
+      "explanation": "It is known for its ability to regrow lost limbs.",
+      "tags": [
+        "habitats",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-h-015",
+      "difficulty": "hard",
+      "prompt": "What are the legless, worm-like, burrowing amphibians called?",
+      "answer": "Caecilians",
+      "aliases": [],
+      "distractors": [
+        "Newts",
+        "Sirens",
+        "Mudpuppies"
+      ],
+      "fillIn": false,
+      "explanation": "Along with frogs and salamanders, they form one of the three living groups of amphibians.",
+      "tags": [
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-h-016",
+      "difficulty": "hard",
+      "prompt": "Which crocodilian of South Asia has a very long, thin snout for catching fish?",
+      "answer": "Gharial",
+      "aliases": [
+        "Gavial"
+      ],
+      "distractors": [
+        "Mugger crocodile",
+        "Black caiman",
+        "Chinese alligator"
+      ],
+      "fillIn": true,
+      "explanation": "Adult males grow a knob on the snout that is named after a kind of clay pot.",
+      "tags": [
+        "reptiles-amphibians",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-h-017",
+      "difficulty": "hard",
+      "prompt": "What is the name for the lower, belly side of a turtle's shell?",
+      "answer": "Plastron",
+      "aliases": [],
+      "distractors": [
+        "Carapace",
+        "Scute",
+        "Sternum"
+      ],
+      "fillIn": true,
+      "explanation": "It is joined to the upper shell by a bony bridge on each side.",
+      "tags": [
+        "anatomy",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-h-018",
+      "difficulty": "hard",
+      "prompt": "Which organ in the roof of a snake's mouth analyzes scent particles collected by its tongue?",
+      "answer": "Jacobson's organ",
+      "aliases": [
+        "Vomeronasal organ"
+      ],
+      "distractors": [
+        "Ampullae of Lorenzini",
+        "Pit organ",
+        "Organ of Corti"
+      ],
+      "fillIn": false,
+      "explanation": "A forked tongue lets the snake compare smells from its left and right.",
+      "tags": [
+        "anatomy",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-h-019",
+      "difficulty": "hard",
+      "prompt": "What is the voice-producing organ of a bird called?",
+      "answer": "Syrinx",
+      "aliases": [],
+      "distractors": [
+        "Larynx",
+        "Crop",
+        "Gizzard"
+      ],
+      "fillIn": true,
+      "explanation": "It sits where the windpipe divides, and some songbirds can use it to produce more than one sound at once.",
+      "tags": [
+        "anatomy",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-h-020",
+      "difficulty": "hard",
+      "prompt": "What is the reflective layer behind the retina that makes a cat's eyes shine at night?",
+      "answer": "Tapetum lucidum",
+      "aliases": [
+        "Tapetum"
+      ],
+      "distractors": [
+        "Nictitating membrane",
+        "Optic disc",
+        "Vitreous humor"
+      ],
+      "fillIn": false,
+      "explanation": "It sends light back through the retina, giving the eye a second chance to detect it.",
+      "tags": [
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-h-021",
+      "difficulty": "hard",
+      "prompt": "What are the electricity-sensing organs in a shark's snout called?",
+      "answer": "Ampullae of Lorenzini",
+      "aliases": [],
+      "distractors": [
+        "Nematocysts",
+        "Lateral lines",
+        "Statocysts"
+      ],
+      "fillIn": false,
+      "explanation": "These gel-filled pores can detect the weak electric fields made by living prey.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-h-022",
+      "difficulty": "hard",
+      "prompt": "What are the tiny breathing holes along the sides of an insect's body called?",
+      "answer": "Spiracles",
+      "aliases": [
+        "Spiracle"
+      ],
+      "distractors": [
+        "Ommatidia",
+        "Gill slits",
+        "Stomata"
+      ],
+      "fillIn": true,
+      "explanation": "They open into a network of air tubes that carries oxygen straight to the tissues.",
+      "tags": [
+        "anatomy",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-023",
+      "difficulty": "hard",
+      "prompt": "What are the hardened front wings that cover a beetle's flying wings called?",
+      "answer": "Elytra",
+      "aliases": [
+        "Elytron"
+      ],
+      "distractors": [
+        "Halteres",
+        "Mandibles",
+        "Palps"
+      ],
+      "fillIn": true,
+      "explanation": "The name of the beetle order, Coleoptera, means \"sheathed wings\".",
+      "tags": [
+        "anatomy",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-024",
+      "difficulty": "hard",
+      "prompt": "Which gas-filled organ lets most bony fish control their depth in the water?",
+      "answer": "Swim bladder",
+      "aliases": [
+        "Air bladder",
+        "Gas bladder"
+      ],
+      "distractors": [
+        "Gill arch",
+        "Lateral line",
+        "Spleen"
+      ],
+      "fillIn": true,
+      "explanation": "Sharks lack one and rely partly on a large, oily liver for buoyancy.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-h-025",
+      "difficulty": "hard",
+      "prompt": "What word describes animals that are most active at dawn and dusk?",
+      "answer": "Crepuscular",
+      "aliases": [],
+      "distractors": [
+        "Diurnal",
+        "Nocturnal",
+        "Arboreal"
+      ],
+      "fillIn": true,
+      "explanation": "The term comes from the Latin word for twilight.",
+      "tags": [
+        "behavior",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-h-026",
+      "difficulty": "hard",
+      "prompt": "What is dormancy during hot, dry periods called?",
+      "answer": "Estivation",
+      "aliases": [
+        "Aestivation"
+      ],
+      "distractors": [
+        "Hibernation",
+        "Brumation",
+        "Diapause"
+      ],
+      "fillIn": false,
+      "explanation": "Some lungfish do it in dried mud, inside a cocoon of hardened mucus.",
+      "tags": [
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-027",
+      "difficulty": "hard",
+      "prompt": "What is a lizard's ability to shed its own tail to escape a predator called?",
+      "answer": "Autotomy",
+      "aliases": [
+        "Caudal autotomy"
+      ],
+      "distractors": [
+        "Ecdysis",
+        "Mimicry",
+        "Parthenogenesis"
+      ],
+      "fillIn": true,
+      "explanation": "The cast-off tail often keeps wriggling and distracts the attacker.",
+      "tags": [
+        "behavior",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the high, stiff-legged leaping of gazelles and springboks called?",
+      "answer": "Stotting",
+      "aliases": [
+        "Pronking",
+        "Pronging"
+      ],
+      "distractors": [
+        "Trotting",
+        "Lekking",
+        "Brachiating"
+      ],
+      "fillIn": false,
+      "explanation": "One leading idea is that it shows predators the animal is fit and hard to catch.",
+      "tags": [
+        "behavior",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-029",
+      "difficulty": "hard",
+      "prompt": "Which shark is the longest-lived vertebrate known, with a life span of at least 250 years?",
+      "answer": "Greenland shark",
+      "aliases": [],
+      "distractors": [
+        "Great white shark",
+        "Basking shark",
+        "Tiger shark"
+      ],
+      "fillIn": true,
+      "explanation": "A 2016 study estimated ages by radiocarbon dating proteins in the lens of the eye.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-h-030",
+      "difficulty": "hard",
+      "prompt": "Which fish knocks insects off overhanging plants by spitting jets of water?",
+      "answer": "Archerfish",
+      "aliases": [
+        "Archer fish"
+      ],
+      "distractors": [
+        "Mudskipper",
+        "Anglerfish",
+        "Lungfish"
+      ],
+      "fillIn": true,
+      "explanation": "It can allow for the bending of light at the surface when it takes aim.",
+      "tags": [
+        "sea-life",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-031",
+      "difficulty": "hard",
+      "prompt": "Which fish uses a sucker on top of its head to hitch rides on sharks and whales?",
+      "answer": "Remora",
+      "aliases": [
+        "Suckerfish",
+        "Sharksucker"
+      ],
+      "distractors": [
+        "Lamprey",
+        "Pilot fish",
+        "Moray eel"
+      ],
+      "fillIn": true,
+      "explanation": "The sucker is a highly modified dorsal fin.",
+      "tags": [
+        "sea-life",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-032",
+      "difficulty": "hard",
+      "prompt": "Which crustaceans strike with club or spear-like limbs and have some of the most complex eyes known?",
+      "answer": "Mantis shrimp",
+      "aliases": [
+        "Mantis shrimps",
+        "Stomatopods"
+      ],
+      "distractors": [
+        "Pistol shrimp",
+        "Hermit crabs",
+        "Krill"
+      ],
+      "fillIn": true,
+      "explanation": "Some species strike so fast that the water around the blow briefly forms bubbles of vapor.",
+      "tags": [
+        "sea-life",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-033",
+      "difficulty": "hard",
+      "prompt": "What is the largest living land arthropod?",
+      "answer": "Coconut crab",
+      "aliases": [
+        "Robber crab"
+      ],
+      "distractors": [
+        "Goliath birdeater",
+        "Giant centipede",
+        "Emperor scorpion"
+      ],
+      "fillIn": true,
+      "explanation": "It is a relative of hermit crabs and can climb trees.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-034",
+      "difficulty": "hard",
+      "prompt": "Which living relative of squid has a coiled, chambered shell and dozens of tentacles?",
+      "answer": "Nautilus",
+      "aliases": [
+        "Chambered nautilus"
+      ],
+      "distractors": [
+        "Ammonite",
+        "Cuttlefish",
+        "Whelk"
+      ],
+      "fillIn": true,
+      "explanation": "It adjusts its buoyancy by moving gas and fluid in and out of the shell's chambers.",
+      "tags": [
+        "sea-life",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-035",
+      "difficulty": "hard",
+      "prompt": "What are the stinging capsules of jellyfish and corals called?",
+      "answer": "Nematocysts",
+      "aliases": [
+        "Nematocyst"
+      ],
+      "distractors": [
+        "Chromatophores",
+        "Spicules",
+        "Statocysts"
+      ],
+      "fillIn": false,
+      "explanation": "Each one holds a coiled thread that shoots out when it is triggered.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-h-036",
+      "difficulty": "hard",
+      "prompt": "Which spider lives almost entirely underwater, breathing from a silk-held air bubble?",
+      "answer": "Diving bell spider",
+      "aliases": [
+        "Water spider"
+      ],
+      "distractors": [
+        "Trapdoor spider",
+        "Raft spider",
+        "Huntsman spider"
+      ],
+      "fillIn": false,
+      "explanation": "It carries air down from the surface on hairs covering its abdomen and legs.",
+      "tags": [
+        "invertebrates",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-h-037",
+      "difficulty": "hard",
+      "prompt": "Which beetle defends itself with a boiling chemical spray fired from its abdomen?",
+      "answer": "Bombardier beetle",
+      "aliases": [
+        "Bombardier"
+      ],
+      "distractors": [
+        "Stag beetle",
+        "Click beetle",
+        "Blister beetle"
+      ],
+      "fillIn": true,
+      "explanation": "Two stored chemicals react inside the body, creating heat and pressure.",
+      "tags": [
+        "invertebrates",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-038",
+      "difficulty": "hard",
+      "prompt": "Which insect order's name means \"scale wing\" and includes butterflies and moths?",
+      "answer": "Lepidoptera",
+      "aliases": [],
+      "distractors": [
+        "Coleoptera",
+        "Hymenoptera",
+        "Diptera"
+      ],
+      "fillIn": true,
+      "explanation": "The tiny scales on the wings create their colors and patterns.",
+      "tags": [
+        "names",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the scientific study of ants called?",
+      "answer": "Myrmecology",
+      "aliases": [],
+      "distractors": [
+        "Mycology",
+        "Arachnology",
+        "Apiology"
+      ],
+      "fillIn": true,
+      "explanation": "E. O. Wilson, a leading expert in the field, shared a 1991 Pulitzer Prize for a book about them.",
+      "tags": [
+        "names",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-h-040",
+      "difficulty": "hard",
+      "prompt": "Which great ape lives in the wild only south of the Congo River?",
+      "answer": "Bonobo",
+      "aliases": [
+        "Pygmy chimpanzee"
+      ],
+      "distractors": [
+        "Western gorilla",
+        "Chimpanzee",
+        "Bornean orangutan"
+      ],
+      "fillIn": true,
+      "explanation": "Females often have high status in its social groups.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-h-041",
+      "difficulty": "hard",
+      "prompt": "Which nocturnal Madagascar primate taps on wood and hooks out grubs with a long, thin finger?",
+      "answer": "Aye-aye",
+      "aliases": [],
+      "distractors": [
+        "Indri",
+        "Slow loris",
+        "Tarsier"
+      ],
+      "fillIn": true,
+      "explanation": "Its front teeth keep growing, which led some early naturalists to class it as a rodent.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-h-042",
+      "difficulty": "hard",
+      "prompt": "Which is Madagascar's largest living native meat-eating mammal?",
+      "answer": "Fossa",
+      "aliases": [],
+      "distractors": [
+        "Civet",
+        "Genet",
+        "Tenrec"
+      ],
+      "fillIn": false,
+      "explanation": "This cat-like hunter is a relative of mongooses and preys on lemurs.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Southeast Asian mammal, also called the bearcat, smells like buttered popcorn?",
+      "answer": "Binturong",
+      "aliases": [],
+      "distractors": [
+        "Sun bear",
+        "Pangolin",
+        "Linsang"
+      ],
+      "fillIn": true,
+      "explanation": "The scent is likely due to the same compound that gives popcorn its aroma.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-044",
+      "difficulty": "hard",
+      "prompt": "Which big cat, a member of the genus Panthera, cannot roar?",
+      "answer": "Snow leopard",
+      "aliases": [],
+      "distractors": [
+        "Jaguar",
+        "Cougar",
+        "Cheetah"
+      ],
+      "fillIn": true,
+      "explanation": "It uses its thick, very long tail for balance on steep mountain slopes.",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-h-045",
+      "difficulty": "hard",
+      "prompt": "Nine-banded armadillos usually give birth to how many identical young at a time?",
+      "answer": "4",
+      "aliases": [
+        "Quadruplets"
+      ],
+      "distractors": [
+        "2",
+        "3",
+        "6"
+      ],
+      "fillIn": false,
+      "explanation": "A single fertilized egg splits to form the whole litter.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-046",
+      "difficulty": "hard",
+      "prompt": "Which antelope of the Central Asian steppe has a large, drooping, tube-like nose?",
+      "answer": "Saiga",
+      "aliases": [
+        "Saiga antelope"
+      ],
+      "distractors": [
+        "Chamois",
+        "Gerenuk",
+        "Blackbuck"
+      ],
+      "fillIn": true,
+      "explanation": "The nose is thought to filter out dust and to warm cold winter air.",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-h-047",
+      "difficulty": "hard",
+      "prompt": "Which extinct wild ox was the ancestor of domestic cattle?",
+      "answer": "Aurochs",
+      "aliases": [
+        "Auroch"
+      ],
+      "distractors": [
+        "Gaur",
+        "Wisent",
+        "Banteng"
+      ],
+      "fillIn": true,
+      "explanation": "The last known one died in Poland in 1627.",
+      "tags": [
+        "extinct",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-h-048",
+      "difficulty": "hard",
+      "prompt": "Which dog breed from central Africa is known for yodeling instead of barking?",
+      "answer": "Basenji",
+      "aliases": [],
+      "distractors": [
+        "Saluki",
+        "Pharaoh Hound",
+        "Whippet"
+      ],
+      "fillIn": true,
+      "explanation": "Its unusually shaped larynx gives it a yodel-like voice in place of a typical bark.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-h-049",
+      "difficulty": "hard",
+      "prompt": "Which extinct South African zebra had stripes mainly on the front of its body?",
+      "answer": "Quagga",
+      "aliases": [],
+      "distractors": [
+        "Bluebuck",
+        "Tarpan",
+        "Cape mountain zebra"
+      ],
+      "fillIn": true,
+      "explanation": "In 1984 it became the first extinct animal to have some of its DNA sequenced.",
+      "tags": [
+        "extinct",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-h-050",
+      "difficulty": "hard",
+      "prompt": "Which British anatomist coined the word \"dinosaur\" in the 1840s?",
+      "answer": "Richard Owen",
+      "aliases": [
+        "Owen"
+      ],
+      "distractors": [
+        "Gideon Mantell",
+        "William Buckland",
+        "Thomas Huxley"
+      ],
+      "fillIn": true,
+      "explanation": "He also played a leading part in creating London's Natural History Museum.",
+      "tags": [
+        "extinct",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-x-001",
+      "difficulty": "expert",
+      "prompt": "What is a young eel called once it turns dark and moves into fresh water?",
+      "answer": "Elver",
+      "aliases": [
+        "Elvers"
+      ],
+      "distractors": [
+        "Smolt",
+        "Parr",
+        "Fry"
+      ],
+      "fillIn": true,
+      "explanation": "Before that it is transparent and is known as a glass eel.",
+      "tags": [
+        "names",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-x-002",
+      "difficulty": "expert",
+      "prompt": "In falconry, what is a young hawk or falcon taken from the nest called?",
+      "answer": "Eyas",
+      "aliases": [
+        "Eyass"
+      ],
+      "distractors": [
+        "Tiercel",
+        "Haggard",
+        "Passager"
+      ],
+      "fillIn": false,
+      "explanation": "The word grew out of an older form, \"a nyas\", when the \"n\" shifted across.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-003",
+      "difficulty": "expert",
+      "prompt": "What is an adult female ferret called?",
+      "answer": "Jill",
+      "aliases": [],
+      "distractors": [
+        "Hob",
+        "Jenny",
+        "Queen"
+      ],
+      "fillIn": true,
+      "explanation": "Young ferrets are called kits, and a group of ferrets is traditionally called a business.",
+      "tags": [
+        "names",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-x-004",
+      "difficulty": "expert",
+      "prompt": "Which animals does the adjective \"leporine\" describe?",
+      "answer": "Hares",
+      "aliases": [
+        "Hare",
+        "Rabbits",
+        "Rabbit"
+      ],
+      "distractors": [
+        "Leopards",
+        "Weasels",
+        "Squirrels"
+      ],
+      "fillIn": false,
+      "explanation": "It comes from the Latin name for the animal, lepus.",
+      "tags": [
+        "names",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-x-005",
+      "difficulty": "expert",
+      "prompt": "Which animals does the adjective \"anserine\" describe?",
+      "answer": "Geese",
+      "aliases": [
+        "Goose"
+      ],
+      "distractors": [
+        "Ducks",
+        "Snakes",
+        "Pigs"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from anser, the Latin word for the bird.",
+      "tags": [
+        "names",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-006",
+      "difficulty": "expert",
+      "prompt": "What are the small, club-shaped organs that flies have in place of hind wings called?",
+      "answer": "Halteres",
+      "aliases": [
+        "Haltere"
+      ],
+      "distractors": [
+        "Elytra",
+        "Cerci",
+        "Ocelli"
+      ],
+      "fillIn": true,
+      "explanation": "They beat along with the wings and sense rotation, keeping the insect stable in flight.",
+      "tags": [
+        "anatomy",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the ribbon-like, toothed feeding organ of snails called?",
+      "answer": "Radula",
+      "aliases": [],
+      "distractors": [
+        "Mantle",
+        "Operculum",
+        "Byssus"
+      ],
+      "fillIn": true,
+      "explanation": "Snails rasp food with it, and bivalves such as clams lack one entirely.",
+      "tags": [
+        "anatomy",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-x-008",
+      "difficulty": "expert",
+      "prompt": "What are the strong threads that mussels use to anchor themselves to rocks called?",
+      "answer": "Byssus",
+      "aliases": [
+        "Byssal threads",
+        "Beard"
+      ],
+      "distractors": [
+        "Radula",
+        "Setae",
+        "Cilia"
+      ],
+      "fillIn": false,
+      "explanation": "Threads from a large Mediterranean clam were once woven into a cloth known as sea silk.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-x-009",
+      "difficulty": "expert",
+      "prompt": "What is the fatty, sound-focusing organ in a dolphin's forehead called?",
+      "answer": "Melon",
+      "aliases": [],
+      "distractors": [
+        "Rostrum",
+        "Cere",
+        "Case"
+      ],
+      "fillIn": false,
+      "explanation": "It directs the clicks that the animal uses for echolocation.",
+      "tags": [
+        "anatomy",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-x-010",
+      "difficulty": "expert",
+      "prompt": "What term describes a foot with two toes facing forward and two back, as in parrots?",
+      "answer": "Zygodactyl",
+      "aliases": [
+        "Zygodactyly"
+      ],
+      "distractors": [
+        "Anisodactyl",
+        "Syndactyl",
+        "Palmate"
+      ],
+      "fillIn": false,
+      "explanation": "The arrangement helps parrots grip branches and handle food.",
+      "tags": [
+        "anatomy",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-011",
+      "difficulty": "expert",
+      "prompt": "What is the fleshy area at the base of a parrot's or hawk's upper bill called?",
+      "answer": "Cere",
+      "aliases": [],
+      "distractors": [
+        "Wattle",
+        "Comb",
+        "Snood"
+      ],
+      "fillIn": true,
+      "explanation": "In budgerigars its color helps to tell adult males and females apart.",
+      "tags": [
+        "anatomy",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-012",
+      "difficulty": "expert",
+      "prompt": "What is the fleshy flap that hangs over a turkey's beak called?",
+      "answer": "Snood",
+      "aliases": [],
+      "distractors": [
+        "Cere",
+        "Comb",
+        "Dewlap"
+      ],
+      "fillIn": true,
+      "explanation": "It lengthens and reddens when the male is displaying.",
+      "tags": [
+        "anatomy",
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-x-013",
+      "difficulty": "expert",
+      "prompt": "What is winter dormancy in reptiles usually called?",
+      "answer": "Brumation",
+      "aliases": [],
+      "distractors": [
+        "Estivation",
+        "Diapause",
+        "Ecdysis"
+      ],
+      "fillIn": true,
+      "explanation": "It is the reptile counterpart of the deep winter sleep seen in some mammals.",
+      "tags": [
+        "behavior",
+        "reptiles-amphibians"
+      ]
+    },
+    {
+      "id": "ani-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the feeding strategy of stealing food that another animal has caught called?",
+      "answer": "Kleptoparasitism",
+      "aliases": [],
+      "distractors": [
+        "Commensalism",
+        "Trophallaxis",
+        "Coprophagy"
+      ],
+      "fillIn": false,
+      "explanation": "Frigatebirds and skuas are well known for chasing other birds to make them drop a meal.",
+      "tags": [
+        "behavior",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-015",
+      "difficulty": "expert",
+      "prompt": "What is the direct passing of food from one ant to another, mouth to mouth, called?",
+      "answer": "Trophallaxis",
+      "aliases": [],
+      "distractors": [
+        "Stridulation",
+        "Kleptoparasitism",
+        "Stigmergy"
+      ],
+      "fillIn": false,
+      "explanation": "It also spreads chemical signals through a colony.",
+      "tags": [
+        "behavior",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-x-016",
+      "difficulty": "expert",
+      "prompt": "Which bat of Thailand and Myanmar is often called the world's smallest mammal by body length?",
+      "answer": "Kitti's hog-nosed bat",
+      "aliases": [
+        "Bumblebee bat",
+        "Hog-nosed bat"
+      ],
+      "distractors": [
+        "Common pipistrelle",
+        "Lesser horseshoe bat",
+        "Honduran white bat"
+      ],
+      "fillIn": false,
+      "explanation": "It roosts in limestone caves and was first described in 1974.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the smallest living mammal by mass?",
+      "answer": "Etruscan shrew",
+      "aliases": [
+        "White-toothed pygmy shrew",
+        "Pygmy white-toothed shrew",
+        "Etruscan pygmy shrew"
+      ],
+      "distractors": [
+        "Harvest mouse",
+        "Pygmy jerboa",
+        "Water shrew"
+      ],
+      "fillIn": true,
+      "explanation": "It weighs only about 2 grams and must eat very often to stay alive.",
+      "tags": [
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-x-018",
+      "difficulty": "expert",
+      "prompt": "Which marsupial of Western Australia feeds almost entirely on termites?",
+      "answer": "Numbat",
+      "aliases": [
+        "Banded anteater"
+      ],
+      "distractors": [
+        "Bilby",
+        "Quoll",
+        "Bettong"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike most marsupials it is active by day, matching the movements of its prey.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-019",
+      "difficulty": "expert",
+      "prompt": "Which hoofed mammal of the Annamite Range was made known to science in 1992?",
+      "answer": "Saola",
+      "aliases": [
+        "Vu Quang ox"
+      ],
+      "distractors": [
+        "Gaur",
+        "Muntjac",
+        "Kouprey"
+      ],
+      "fillIn": true,
+      "explanation": "The first clue was a skull with long, straight horns found in a hunter's home in Vietnam.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-x-020",
+      "difficulty": "expert",
+      "prompt": "Which shaggy, goat-like mammal is the national animal of Bhutan?",
+      "answer": "Takin",
+      "aliases": [],
+      "distractors": [
+        "Yak",
+        "Markhor",
+        "Blue sheep"
+      ],
+      "fillIn": true,
+      "explanation": "A Bhutanese legend says a holy man made it by joining a goat's head to a cow's skeleton.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-x-021",
+      "difficulty": "expert",
+      "prompt": "Which wild goat with corkscrew horns is the national animal of Pakistan?",
+      "answer": "Markhor",
+      "aliases": [
+        "Screw-horned goat"
+      ],
+      "distractors": [
+        "Alpine ibex",
+        "Urial",
+        "Himalayan tahr"
+      ],
+      "fillIn": true,
+      "explanation": "It lives in the mountains of Central and South Asia.",
+      "tags": [
+        "mammals",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-x-022",
+      "difficulty": "expert",
+      "prompt": "Which East African antelope stands upright on its hind legs to browse high leaves?",
+      "answer": "Gerenuk",
+      "aliases": [
+        "Giraffe gazelle",
+        "Waller's gazelle"
+      ],
+      "distractors": [
+        "Dik-dik",
+        "Klipspringer",
+        "Kudu"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from a Somali word.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-023",
+      "difficulty": "expert",
+      "prompt": "Which Indonesian wild pig has upper tusks that grow up through the skin of the snout?",
+      "answer": "Babirusa",
+      "aliases": [
+        "Deer-pig",
+        "Pig-deer"
+      ],
+      "distractors": [
+        "Warthog",
+        "Peccary",
+        "Bearded pig"
+      ],
+      "fillIn": true,
+      "explanation": "Its name joins the Malay words for pig and deer.",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-x-024",
+      "difficulty": "expert",
+      "prompt": "The gelada, a grass-eating monkey, lives wild only in the highlands of which country?",
+      "answer": "Ethiopia",
+      "aliases": [],
+      "distractors": [
+        "Kenya",
+        "Rwanda",
+        "Cameroon"
+      ],
+      "fillIn": true,
+      "explanation": "Males have a patch of bare red skin on the chest.",
+      "tags": [
+        "habitats",
+        "mammals"
+      ]
+    },
+    {
+      "id": "ani-x-025",
+      "difficulty": "expert",
+      "prompt": "Which wild dog of Asia is also called the whistling dog?",
+      "answer": "Dhole",
+      "aliases": [],
+      "distractors": [
+        "Dingo",
+        "Jackal",
+        "Raccoon dog"
+      ],
+      "fillIn": true,
+      "explanation": "Members of a pack whistle to one another to keep in touch in thick forest.",
+      "tags": [
+        "mammals",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-026",
+      "difficulty": "expert",
+      "prompt": "Which cave-dwelling South American bird finds its way in the dark by echolocation?",
+      "answer": "Oilbird",
+      "aliases": [
+        "Guácharo",
+        "Guacharo"
+      ],
+      "distractors": [
+        "Potoo",
+        "Hoatzin",
+        "Cock-of-the-rock"
+      ],
+      "fillIn": true,
+      "explanation": "It flies out at night to eat fruit, and its clicks can be heard by people.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-027",
+      "difficulty": "expert",
+      "prompt": "Which large gray bird of African swamps is named for its clog-shaped bill?",
+      "answer": "Shoebill",
+      "aliases": [
+        "Whalehead",
+        "Shoebill stork"
+      ],
+      "distractors": [
+        "Hamerkop",
+        "Marabou stork",
+        "Spoonbill"
+      ],
+      "fillIn": true,
+      "explanation": "It stands motionless in shallow water and hunts lungfish and other prey.",
+      "tags": [
+        "birds",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-x-028",
+      "difficulty": "expert",
+      "prompt": "Which bird makes its nest by stitching leaves together with plant fiber or spider silk?",
+      "answer": "Tailorbird",
+      "aliases": [
+        "Common tailorbird"
+      ],
+      "distractors": [
+        "Weaverbird",
+        "Bowerbird",
+        "Nuthatch"
+      ],
+      "fillIn": true,
+      "explanation": "It punches holes along the leaf edges with its thin, sharp bill.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-029",
+      "difficulty": "expert",
+      "prompt": "Which spiny Australian desert lizard channels dew along its skin to its mouth?",
+      "answer": "Thorny devil",
+      "aliases": [
+        "Moloch",
+        "Thorny dragon"
+      ],
+      "distractors": [
+        "Frilled lizard",
+        "Bearded dragon",
+        "Shingleback"
+      ],
+      "fillIn": true,
+      "explanation": "Tiny grooves between its scales draw the water along by capillary action.",
+      "tags": [
+        "reptiles-amphibians",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-x-030",
+      "difficulty": "expert",
+      "prompt": "Which New Zealand plover has a bill that always bends to the right?",
+      "answer": "Wrybill",
+      "aliases": [
+        "Wry-billed plover"
+      ],
+      "distractors": [
+        "Dotterel",
+        "Killdeer",
+        "Lapwing"
+      ],
+      "fillIn": true,
+      "explanation": "It breeds on the wide, braided rivers of New Zealand's South Island.",
+      "tags": [
+        "birds",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-x-031",
+      "difficulty": "expert",
+      "prompt": "Which giant relative of the dugong was described from the Bering Sea in 1741 and soon died out?",
+      "answer": "Steller's sea cow",
+      "aliases": [
+        "Sea cow"
+      ],
+      "distractors": [
+        "Spectacled cormorant",
+        "Sea mink",
+        "Caribbean monk seal"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after the naturalist on Vitus Bering's expedition and was gone by about 1768.",
+      "tags": [
+        "extinct",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-x-032",
+      "difficulty": "expert",
+      "prompt": "Which extinct New Zealand bird, a hunter of moa, is the largest eagle known?",
+      "answer": "Haast's eagle",
+      "aliases": [
+        "Haast eagle"
+      ],
+      "distractors": [
+        "Harpy eagle",
+        "Steller's sea eagle",
+        "Philippine eagle"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the geologist who first described its bones in the 1870s.",
+      "tags": [
+        "extinct",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-033",
+      "difficulty": "expert",
+      "prompt": "Which sail-backed Permian predator was more closely related to mammals than to dinosaurs?",
+      "answer": "Dimetrodon",
+      "aliases": [],
+      "distractors": [
+        "Spinosaurus",
+        "Ouranosaurus",
+        "Ichthyosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Its name refers to its two different sizes of teeth.",
+      "tags": [
+        "extinct",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-x-034",
+      "difficulty": "expert",
+      "prompt": "Which dinosaur, described by William Buckland in 1824, was the first to be given a scientific name?",
+      "answer": "Megalosaurus",
+      "aliases": [],
+      "distractors": [
+        "Iguanodon",
+        "Hylaeosaurus",
+        "Allosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "This large meat-eater was described from fossils found in Oxfordshire, England.",
+      "tags": [
+        "extinct",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Devonian fish with limb-like fins was found on Canada's Ellesmere Island in 2004?",
+      "answer": "Tiktaalik",
+      "aliases": [],
+      "distractors": [
+        "Dunkleosteus",
+        "Ichthyostega",
+        "Eusthenopteron"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is an Inuktitut word for a large freshwater fish.",
+      "tags": [
+        "extinct",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "ani-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Cambrian sea predator's name means \"abnormal shrimp\"?",
+      "answer": "Anomalocaris",
+      "aliases": [],
+      "distractors": [
+        "Hallucigenia",
+        "Opabinia",
+        "Marrella"
+      ],
+      "fillIn": false,
+      "explanation": "Its grasping limbs, mouth and body were first mistaken for separate animals.",
+      "tags": [
+        "extinct",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-x-037",
+      "difficulty": "expert",
+      "prompt": "Which dinosaur from Mongolia had the longest known claws of any land animal?",
+      "answer": "Therizinosaurus",
+      "aliases": [],
+      "distractors": [
+        "Deinocheirus",
+        "Velociraptor",
+        "Oviraptor"
+      ],
+      "fillIn": false,
+      "explanation": "Its claw bones were first thought to belong to a giant turtle-like reptile.",
+      "tags": [
+        "extinct",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the scientific name of the so-called immortal jellyfish?",
+      "answer": "Turritopsis dohrnii",
+      "aliases": [],
+      "distractors": [
+        "Aurelia aurita",
+        "Cassiopea andromeda",
+        "Chrysaora fuscescens"
+      ],
+      "fillIn": false,
+      "explanation": "It can revert from an adult back into a polyp when it is injured or starved.",
+      "tags": [
+        "sea-life",
+        "names"
+      ]
+    },
+    {
+      "id": "ani-x-039",
+      "difficulty": "expert",
+      "prompt": "Which small, glowing shark is named for the round plugs of flesh it bites from larger animals?",
+      "answer": "Cookiecutter shark",
+      "aliases": [
+        "Cookiecutter",
+        "Cigar shark"
+      ],
+      "distractors": [
+        "Goblin shark",
+        "Lantern shark",
+        "Wobbegong"
+      ],
+      "fillIn": true,
+      "explanation": "Its bites have even damaged the rubber parts of submarines.",
+      "tags": [
+        "sea-life",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-040",
+      "difficulty": "expert",
+      "prompt": "Which marine snails hunt with a venomous, harpoon-like tooth?",
+      "answer": "Cone snails",
+      "aliases": [
+        "Cone snail",
+        "Cone shells"
+      ],
+      "distractors": [
+        "Whelks",
+        "Cowries",
+        "Limpets"
+      ],
+      "fillIn": true,
+      "explanation": "Some of the larger species catch fish, and their sting can be dangerous to people.",
+      "tags": [
+        "sea-life",
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-x-041",
+      "difficulty": "expert",
+      "prompt": "Which Norwegian dog breed normally has six toes on each foot?",
+      "answer": "Norwegian Lundehund",
+      "aliases": [
+        "Lundehund",
+        "Puffin dog"
+      ],
+      "distractors": [
+        "Norwegian Elkhound",
+        "Norwegian Buhund",
+        "Dunker"
+      ],
+      "fillIn": false,
+      "explanation": "It was bred to climb cliffs and catch puffins in their burrows.",
+      "tags": [
+        "pets-and-farm",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-x-042",
+      "difficulty": "expert",
+      "prompt": "Which breed of miniature horse was developed in Argentina and named after the family that bred it?",
+      "answer": "Falabella",
+      "aliases": [],
+      "distractors": [
+        "Shetland",
+        "Haflinger",
+        "Criollo"
+      ],
+      "fillIn": true,
+      "explanation": "It is among the smallest of all horse breeds.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-x-043",
+      "difficulty": "expert",
+      "prompt": "Which horse breed from Turkmenistan is famous for the metallic shine of its coat?",
+      "answer": "Akhal-Teke",
+      "aliases": [],
+      "distractors": [
+        "Arabian",
+        "Orlov Trotter",
+        "Lipizzaner"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after an oasis region and the Teke tribe of Turkmens.",
+      "tags": [
+        "pets-and-farm"
+      ]
+    },
+    {
+      "id": "ani-x-044",
+      "difficulty": "expert",
+      "prompt": "Which bird species was Betty, who bent a wire into a hook in a 2002 study?",
+      "answer": "New Caledonian crow",
+      "aliases": [],
+      "distractors": [
+        "African gray parrot",
+        "Common raven",
+        "Eurasian jay"
+      ],
+      "fillIn": true,
+      "explanation": "She used the hook to lift a small bucket of food out of a tube.",
+      "tags": [
+        "birds",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Austrian zoologist famously had newly hatched greylag geese follow him as if he were their mother?",
+      "answer": "Konrad Lorenz",
+      "aliases": [
+        "Lorenz"
+      ],
+      "distractors": [
+        "Karl von Frisch",
+        "Niko Tinbergen",
+        "Erwin Schrödinger"
+      ],
+      "fillIn": true,
+      "explanation": "His work made the idea of imprinting widely known, and he shared a Nobel Prize in 1973.",
+      "tags": [
+        "behavior",
+        "birds"
+      ]
+    },
+    {
+      "id": "ani-x-046",
+      "difficulty": "expert",
+      "prompt": "Which butterfly, found only in Papua New Guinea, has the largest wingspan of any butterfly?",
+      "answer": "Queen Alexandra's birdwing",
+      "aliases": [
+        "Queen Alexandra birdwing"
+      ],
+      "distractors": [
+        "Goliath birdwing",
+        "Blue morpho",
+        "African giant swallowtail"
+      ],
+      "fillIn": false,
+      "explanation": "Females are larger than males and can have wingspans of more than 25 centimetres.",
+      "tags": [
+        "invertebrates"
+      ]
+    },
+    {
+      "id": "ani-x-047",
+      "difficulty": "expert",
+      "prompt": "Which blind, pale salamander lives in the cave waters of the Balkans?",
+      "answer": "Olm",
+      "aliases": [
+        "Proteus",
+        "Human fish"
+      ],
+      "distractors": [
+        "Axolotl",
+        "Hellbender",
+        "Mudpuppy"
+      ],
+      "fillIn": true,
+      "explanation": "It keeps its external gills for life and can survive for years without food.",
+      "tags": [
+        "reptiles-amphibians",
+        "habitats"
+      ]
+    },
+    {
+      "id": "ani-x-048",
+      "difficulty": "expert",
+      "prompt": "In which Chilean and Argentine frog do tadpoles develop inside the male's vocal sac?",
+      "answer": "Darwin's frog",
+      "aliases": [
+        "Southern Darwin's frog"
+      ],
+      "distractors": [
+        "Glass frog",
+        "Surinam toad",
+        "Goliath frog"
+      ],
+      "fillIn": true,
+      "explanation": "The young leave through his mouth as tiny froglets.",
+      "tags": [
+        "reptiles-amphibians",
+        "behavior"
+      ]
+    },
+    {
+      "id": "ani-x-049",
+      "difficulty": "expert",
+      "prompt": "Which gelatinous sea animals swim by beating eight rows of tiny hair-like plates?",
+      "answer": "Comb jellies",
+      "aliases": [
+        "Comb jelly",
+        "Ctenophores",
+        "Ctenophore",
+        "Sea gooseberries"
+      ],
+      "distractors": [
+        "Box jellyfish",
+        "Salps",
+        "Siphonophores"
+      ],
+      "fillIn": false,
+      "explanation": "The moving rows scatter light and produce shimmering rainbow colors.",
+      "tags": [
+        "sea-life",
+        "anatomy"
+      ]
+    },
+    {
+      "id": "ani-x-050",
+      "difficulty": "expert",
+      "prompt": "Which shrew-like mammal of Cuba and Hispaniola injects venom through grooved lower teeth?",
+      "answer": "Solenodon",
+      "aliases": [],
+      "distractors": [
+        "Tenrec",
+        "Desman",
+        "Hutia"
+      ],
+      "fillIn": true,
+      "explanation": "Solenodons are nocturnal insect eaters with a long, flexible snout.",
+      "tags": [
+        "mammals",
+        "anatomy"
+      ]
+    }
+  ]
+}

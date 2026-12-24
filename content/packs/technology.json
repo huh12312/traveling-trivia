@@ -1,0 +1,3911 @@
+{
+  "id": "technology",
+  "name": "Technology & the Internet",
+  "category": "knowledge",
+  "description": "Early computers, the web, phones, gadgets and the people who built them.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tech-e-001",
+      "difficulty": "easy",
+      "prompt": "What do the three letters at the start of many web addresses, www, stand for?",
+      "answer": "World Wide Web",
+      "aliases": [],
+      "distractors": [
+        "Wireless Web Window",
+        "World Web Window",
+        "Wide Web Workspace"
+      ],
+      "fillIn": true,
+      "explanation": "Its inventor also considered the names Information Mesh and Mine of Information.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-002",
+      "difficulty": "easy",
+      "prompt": "How many bits make up one standard byte?",
+      "answer": "Eight",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Ten",
+        "Twelve"
+      ],
+      "fillIn": true,
+      "explanation": "One byte can represent 256 different values.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-003",
+      "difficulty": "easy",
+      "prompt": "In computing, what do the letters CPU stand for?",
+      "answer": "Central processing unit",
+      "aliases": [
+        "Central processor unit"
+      ],
+      "distractors": [
+        "Computer power unit",
+        "Core program utility",
+        "Central print unit"
+      ],
+      "fillIn": true,
+      "explanation": "It carries out the instructions of the programs a computer runs.",
+      "tags": [
+        "acronyms",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-004",
+      "difficulty": "easy",
+      "prompt": "How many different digits does the binary number system use?",
+      "answer": "Two",
+      "aliases": [],
+      "distractors": [
+        "Eight",
+        "Ten",
+        "Sixteen"
+      ],
+      "fillIn": true,
+      "explanation": "Every number is written with just 0s and 1s.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-005",
+      "difficulty": "easy",
+      "prompt": "Which symbol separates the user's name from the domain in an email address?",
+      "answer": "At sign",
+      "aliases": [
+        "At symbol",
+        "At"
+      ],
+      "distractors": [
+        "Ampersand",
+        "Asterisk",
+        "Forward slash"
+      ],
+      "fillIn": true,
+      "explanation": "Before email, the symbol was mostly used by merchants to mean 'at the rate of'.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-006",
+      "difficulty": "easy",
+      "prompt": "Which keyboard layout is named after the first six letters on its top row in English-speaking countries?",
+      "answer": "QWERTY",
+      "aliases": [],
+      "distractors": [
+        "AZERTY",
+        "Dvorak",
+        "Colemak"
+      ],
+      "fillIn": false,
+      "explanation": "The arrangement dates from typewriters of the 1870s.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-007",
+      "difficulty": "easy",
+      "prompt": "What kind of bird is Tux, the mascot of the Linux operating system?",
+      "answer": "Penguin",
+      "aliases": [],
+      "distractors": [
+        "Puffin",
+        "Toucan",
+        "Owl"
+      ],
+      "fillIn": true,
+      "explanation": "Larry Ewing drew the well-known version of the mascot in 1996.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-008",
+      "difficulty": "easy",
+      "prompt": "Which short-range wireless technology, often used by headphones, is named after a tenth-century Danish king?",
+      "answer": "Bluetooth",
+      "aliases": [],
+      "distractors": [
+        "Wi-Fi",
+        "Zigbee",
+        "Infrared"
+      ],
+      "fillIn": true,
+      "explanation": "Its logo combines two runes that stand for the king's initials.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-e-009",
+      "difficulty": "easy",
+      "prompt": "What do the letters USB stand for?",
+      "answer": "Universal Serial Bus",
+      "aliases": [],
+      "distractors": [
+        "Unified System Board",
+        "Universal Storage Base",
+        "United Signal Bridge"
+      ],
+      "fillIn": true,
+      "explanation": "It was created in the 1990s to replace a jumble of different computer ports.",
+      "tags": [
+        "acronyms",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-010",
+      "difficulty": "easy",
+      "prompt": "In computing, what do the letters PC stand for?",
+      "answer": "Personal computer",
+      "aliases": [],
+      "distractors": [
+        "Portable console",
+        "Primary circuit",
+        "Programmed calculator"
+      ],
+      "fillIn": true,
+      "explanation": "The term was in use before IBM gave it to a machine of its own in 1981.",
+      "tags": [
+        "acronyms",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-e-011",
+      "difficulty": "easy",
+      "prompt": "What do the letters GPS stand for?",
+      "answer": "Global Positioning System",
+      "aliases": [],
+      "distractors": [
+        "Ground Path Satellite",
+        "General Position Signal",
+        "Geographic Pointing Service"
+      ],
+      "fillIn": true,
+      "explanation": "It was developed by the United States Department of Defense.",
+      "tags": [
+        "acronyms",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-e-012",
+      "difficulty": "easy",
+      "prompt": "What kind of file usually has a name ending in .jpg?",
+      "answer": "An image",
+      "aliases": [
+        "Picture",
+        "Photo",
+        "Photograph",
+        "Image file"
+      ],
+      "distractors": [
+        "A spreadsheet",
+        "A song",
+        "A web page"
+      ],
+      "fillIn": true,
+      "explanation": "The format shrinks files by discarding detail that the eye is less likely to notice.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-013",
+      "difficulty": "easy",
+      "prompt": "What kind of file usually has a name ending in .mp3?",
+      "answer": "Audio",
+      "aliases": [
+        "Music",
+        "Sound",
+        "Song",
+        "Audio file",
+        "Music file",
+        "Sound file"
+      ],
+      "distractors": [
+        "Video",
+        "A spreadsheet",
+        "A photo"
+      ],
+      "fillIn": true,
+      "explanation": "The format makes sound files smaller by leaving out parts that people can hardly hear.",
+      "tags": [
+        "software",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-e-014",
+      "difficulty": "easy",
+      "prompt": "Which British computer scientist invented the web in 1989?",
+      "answer": "Tim Berners-Lee",
+      "aliases": [
+        "Berners-Lee",
+        "Sir Tim Berners-Lee"
+      ],
+      "distractors": [
+        "Alan Turing",
+        "Clive Sinclair",
+        "Charles Babbage"
+      ],
+      "fillIn": true,
+      "explanation": "He was knighted in 2004.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-015",
+      "difficulty": "easy",
+      "prompt": "On a Windows PC, what does the keyboard shortcut Ctrl+Z normally do?",
+      "answer": "Undo",
+      "aliases": [
+        "Undo the last action"
+      ],
+      "distractors": [
+        "Zoom",
+        "Close",
+        "Print"
+      ],
+      "fillIn": true,
+      "explanation": "The Mac equivalent uses the Command key and the same letter.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-016",
+      "difficulty": "easy",
+      "prompt": "On a Windows PC, which letter do you press with Ctrl to paste something you have copied?",
+      "answer": "V",
+      "aliases": [],
+      "distractors": [
+        "P",
+        "X",
+        "C"
+      ],
+      "fillIn": false,
+      "explanation": "It sits on the keyboard right next to the letter used for copying.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-017",
+      "difficulty": "easy",
+      "prompt": "Which obsolete storage item is pictured on the classic 'save' icon?",
+      "answer": "Floppy disk",
+      "aliases": [
+        "Floppy",
+        "Diskette",
+        "Floppy disc"
+      ],
+      "distractors": [
+        "Cassette tape",
+        "Compact disc",
+        "Memory card"
+      ],
+      "fillIn": true,
+      "explanation": "The icon usually shows the 3.5-inch version, with its sliding shutter.",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-e-018",
+      "difficulty": "easy",
+      "prompt": "Which Japanese word is used for the small picture characters, such as smiling faces, sent in messages?",
+      "answer": "Emoji",
+      "aliases": [
+        "Emojis"
+      ],
+      "distractors": [
+        "Manga",
+        "Origami",
+        "Kanji"
+      ],
+      "fillIn": true,
+      "explanation": "It joins the Japanese words for 'picture' and 'character'.",
+      "tags": [
+        "web-culture",
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-e-019",
+      "difficulty": "easy",
+      "prompt": "In online manners, what does TYPING A MESSAGE ENTIRELY IN CAPITALS suggest you are doing?",
+      "answer": "Shouting",
+      "aliases": [
+        "Yelling",
+        "Screaming"
+      ],
+      "distractors": [
+        "Whispering",
+        "Joking",
+        "Singing"
+      ],
+      "fillIn": true,
+      "explanation": "Guides to online manners, known as netiquette, were warning about it in the 1990s.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-e-020",
+      "difficulty": "easy",
+      "prompt": "In text messages and online chat, what does LOL stand for?",
+      "answer": "Laughing out loud",
+      "aliases": [
+        "Laugh out loud"
+      ],
+      "distractors": [
+        "Lots of links",
+        "Left on line",
+        "Living on laughter"
+      ],
+      "fillIn": true,
+      "explanation": "It was added to the Oxford English Dictionary in 2011.",
+      "tags": [
+        "web-culture",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "tech-e-021",
+      "difficulty": "easy",
+      "prompt": "Which Mozilla web browser, whose version 1.0 came out in 2004, has a logo showing an animal curled around a globe?",
+      "answer": "Firefox",
+      "aliases": [
+        "Mozilla Firefox"
+      ],
+      "distractors": [
+        "Safari",
+        "Opera",
+        "Netscape Navigator"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is also a nickname for the red panda.",
+      "tags": [
+        "software",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-022",
+      "difficulty": "easy",
+      "prompt": "Which web browser did Google release in 2008?",
+      "answer": "Chrome",
+      "aliases": [
+        "Google Chrome"
+      ],
+      "distractors": [
+        "Safari",
+        "Edge",
+        "Opera"
+      ],
+      "fillIn": true,
+      "explanation": "Google explained the new browser to the public with a comic book.",
+      "tags": [
+        "software",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-023",
+      "difficulty": "easy",
+      "prompt": "Which Microsoft program is used to make spreadsheets?",
+      "answer": "Excel",
+      "aliases": [
+        "Microsoft Excel"
+      ],
+      "distractors": [
+        "Word",
+        "Access",
+        "Outlook"
+      ],
+      "fillIn": true,
+      "explanation": "It was first released for the Macintosh in 1985.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-024",
+      "difficulty": "easy",
+      "prompt": "Which Microsoft program is known for making slide shows for talks and meetings?",
+      "answer": "PowerPoint",
+      "aliases": [
+        "Microsoft PowerPoint"
+      ],
+      "distractors": [
+        "Publisher",
+        "Excel",
+        "OneNote"
+      ],
+      "fillIn": true,
+      "explanation": "It was created by a company called Forethought and first ran on the Apple Macintosh in 1987.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-025",
+      "difficulty": "easy",
+      "prompt": "Which Adobe program, first released in 1990, became a verb meaning to alter a picture?",
+      "answer": "Photoshop",
+      "aliases": [
+        "Adobe Photoshop"
+      ],
+      "distractors": [
+        "Illustrator",
+        "Acrobat",
+        "Premiere"
+      ],
+      "fillIn": true,
+      "explanation": "Brothers Thomas and John Knoll created it.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-026",
+      "difficulty": "easy",
+      "prompt": "Which e-reader did Amazon launch in 2007?",
+      "answer": "Kindle",
+      "aliases": [
+        "Amazon Kindle"
+      ],
+      "distractors": [
+        "Nook",
+        "Kobo",
+        "Sony Reader"
+      ],
+      "fillIn": true,
+      "explanation": "The name was chosen to suggest lighting a fire.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-e-027",
+      "difficulty": "easy",
+      "prompt": "Which free online encyclopedia, launched in 2001, lets its readers edit the articles?",
+      "answer": "Wikipedia",
+      "aliases": [],
+      "distractors": [
+        "Britannica",
+        "Encarta",
+        "World Book"
+      ],
+      "fillIn": true,
+      "explanation": "Jimmy Wales and Larry Sanger launched it.",
+      "tags": [
+        "internet",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-e-028",
+      "difficulty": "easy",
+      "prompt": "Which widely used programming language shares its name with a large snake?",
+      "answer": "Python",
+      "aliases": [],
+      "distractors": [
+        "Ruby",
+        "Swift",
+        "Java"
+      ],
+      "fillIn": true,
+      "explanation": "It marks blocks of code by indentation, where many languages use brackets.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-e-029",
+      "difficulty": "easy",
+      "prompt": "Which kind of computer memory loses its contents when the power is switched off?",
+      "answer": "RAM",
+      "aliases": [
+        "Random access memory",
+        "Random-access memory"
+      ],
+      "distractors": [
+        "Hard disk",
+        "Flash drive",
+        "CD-ROM"
+      ],
+      "fillIn": false,
+      "explanation": "Programs and files are loaded into it while they are being used.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-030",
+      "difficulty": "easy",
+      "prompt": "Which unit of storage is roughly a thousand megabytes?",
+      "answer": "Gigabyte",
+      "aliases": [
+        "GB"
+      ],
+      "distractors": [
+        "Kilobyte",
+        "Terabyte",
+        "Petabyte"
+      ],
+      "fillIn": false,
+      "explanation": "Its prefix comes from the Greek word for 'giant'.",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-e-031",
+      "difficulty": "easy",
+      "prompt": "Which word for a mistake in a computer program is also a word for an insect?",
+      "answer": "Bug",
+      "aliases": [],
+      "distractors": [
+        "Moth",
+        "Fly",
+        "Tick"
+      ],
+      "fillIn": true,
+      "explanation": "Engineers such as Thomas Edison were using the word for faults in the 1800s.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-e-032",
+      "difficulty": "easy",
+      "prompt": "What do you call a spare copy of your files, kept in case the originals are lost?",
+      "answer": "A backup",
+      "aliases": [
+        "Back-up",
+        "Back up",
+        "Backup copy"
+      ],
+      "distractors": [
+        "A shortcut",
+        "A download",
+        "A bookmark"
+      ],
+      "fillIn": true,
+      "explanation": "A common rule of thumb is to keep three copies, with one in another place.",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-e-033",
+      "difficulty": "easy",
+      "prompt": "Which square, black-and-white pattern do people scan with a phone to open a web page?",
+      "answer": "QR code",
+      "aliases": [
+        "QR"
+      ],
+      "distractors": [
+        "Hologram",
+        "Watermark",
+        "Pixel"
+      ],
+      "fillIn": true,
+      "explanation": "The three large squares in its corners help the scanner to find it.",
+      "tags": [
+        "phones",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-e-034",
+      "difficulty": "easy",
+      "prompt": "On a computer keyboard, what is the key marked 'Esc' short for?",
+      "answer": "Escape",
+      "aliases": [],
+      "distractors": [
+        "Escalate",
+        "Essential",
+        "Establish"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually found in the top left corner of the keyboard.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-035",
+      "difficulty": "easy",
+      "prompt": "Which baked treat shares its name with the small files that websites store in your browser?",
+      "answer": "Cookies",
+      "aliases": [
+        "Cookie"
+      ],
+      "distractors": [
+        "Muffins",
+        "Crackers",
+        "Brownies"
+      ],
+      "fillIn": true,
+      "explanation": "They let a site remember things such as what is in your shopping cart.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-036",
+      "difficulty": "easy",
+      "prompt": "Which tablet computer did Apple launch in 2010?",
+      "answer": "iPad",
+      "aliases": [],
+      "distractors": [
+        "iBook",
+        "iPod",
+        "iMac"
+      ],
+      "fillIn": false,
+      "explanation": "Its screen measured 9.7 inches from corner to corner.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-e-037",
+      "difficulty": "easy",
+      "prompt": "What is the flat, touch-sensitive surface used to move the pointer on a laptop called?",
+      "answer": "Touchpad",
+      "aliases": [
+        "Trackpad",
+        "Touch pad",
+        "Track pad"
+      ],
+      "distractors": [
+        "Trackball",
+        "Joystick",
+        "Space bar"
+      ],
+      "fillIn": true,
+      "explanation": "Many of them let you scroll a page by dragging two fingers across the surface.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-038",
+      "difficulty": "easy",
+      "prompt": "Which word, also a fire-stopping barrier in a building, names software that blocks unwanted network traffic?",
+      "answer": "Firewall",
+      "aliases": [],
+      "distractors": [
+        "Gateway",
+        "Router",
+        "Bridge"
+      ],
+      "fillIn": true,
+      "explanation": "It allows or stops traffic according to a set of rules.",
+      "tags": [
+        "internet",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-039",
+      "difficulty": "easy",
+      "prompt": "What is the main circuit board of a personal computer called?",
+      "answer": "Motherboard",
+      "aliases": [
+        "Mainboard",
+        "Main board"
+      ],
+      "distractors": [
+        "Keyboard",
+        "Breadboard",
+        "Dashboard"
+      ],
+      "fillIn": true,
+      "explanation": "The processor, memory and other parts connect through it.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-e-040",
+      "difficulty": "easy",
+      "prompt": "Which word from the sky is used for storing files on internet servers instead of your own device?",
+      "answer": "Cloud",
+      "aliases": [
+        "The cloud"
+      ],
+      "distractors": [
+        "Star",
+        "Rainbow",
+        "Comet"
+      ],
+      "fillIn": true,
+      "explanation": "Engineers had long drawn the internet as this shape in network diagrams.",
+      "tags": [
+        "storage",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-041",
+      "difficulty": "easy",
+      "prompt": "What does the typed emoticon :-) show when you tilt your head to the left?",
+      "answer": "A smiling face",
+      "aliases": [
+        "Smile",
+        "Smiley",
+        "Smiley face",
+        "Happy face",
+        "Smiling"
+      ],
+      "distractors": [
+        "A broken heart",
+        "A thumbs up",
+        "A winking face"
+      ],
+      "fillIn": true,
+      "explanation": "The colon makes the eyes and the hyphen makes the nose.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-e-042",
+      "difficulty": "easy",
+      "prompt": "Which South Korean company launched the Galaxy S smartphone in 2010?",
+      "answer": "Samsung",
+      "aliases": [
+        "Samsung Electronics"
+      ],
+      "distractors": [
+        "LG",
+        "Sony",
+        "HTC"
+      ],
+      "fillIn": true,
+      "explanation": "The phone ran Google's Android software.",
+      "tags": [
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-e-043",
+      "difficulty": "easy",
+      "prompt": "Which Finnish company made the sturdy 3310 mobile phone, launched in 2000?",
+      "answer": "Nokia",
+      "aliases": [],
+      "distractors": [
+        "Ericsson",
+        "Motorola",
+        "Siemens"
+      ],
+      "fillIn": true,
+      "explanation": "The company started in 1865 as a wood pulp mill.",
+      "tags": [
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-e-044",
+      "difficulty": "easy",
+      "prompt": "In computing, what do the letters OS stand for?",
+      "answer": "Operating system",
+      "aliases": [],
+      "distractors": [
+        "Online service",
+        "Open source",
+        "Output signal"
+      ],
+      "fillIn": true,
+      "explanation": "Windows, macOS, Linux and Android are all examples.",
+      "tags": [
+        "acronyms",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-045",
+      "difficulty": "easy",
+      "prompt": "Which key completes the famous Windows key combination Ctrl + Alt + ...?",
+      "answer": "Delete",
+      "aliases": [
+        "Del"
+      ],
+      "distractors": [
+        "Escape",
+        "Enter",
+        "Shift"
+      ],
+      "fillIn": true,
+      "explanation": "On early IBM PCs, pressing the three keys together restarted the machine.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-e-046",
+      "difficulty": "easy",
+      "prompt": "What do the letters FAQ stand for on a website?",
+      "answer": "Frequently asked questions",
+      "aliases": [
+        "Frequently asked question"
+      ],
+      "distractors": [
+        "Fast answer queue",
+        "Find a quote",
+        "Files and queries"
+      ],
+      "fillIn": true,
+      "explanation": "Such lists became common on internet discussion groups in the 1980s.",
+      "tags": [
+        "acronyms",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-e-047",
+      "difficulty": "easy",
+      "prompt": "In the mobile network names 3G, 4G and 5G, what does the G stand for?",
+      "answer": "Generation",
+      "aliases": [],
+      "distractors": [
+        "Gigabyte",
+        "Global",
+        "Grid"
+      ],
+      "fillIn": true,
+      "explanation": "Networks of the second one, launched in the 1990s, switched voice calls to digital.",
+      "tags": [
+        "phones",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "tech-e-048",
+      "difficulty": "easy",
+      "prompt": "Which photo-sharing app did Kevin Systrom and Mike Krieger launch in October 2010?",
+      "answer": "Instagram",
+      "aliases": [],
+      "distractors": [
+        "Flickr",
+        "Pinterest",
+        "Snapchat"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a check-in app called Burbn.",
+      "tags": [
+        "web-culture",
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-e-049",
+      "difficulty": "easy",
+      "prompt": "Which three-digit error code does a website show when a page cannot be found?",
+      "answer": "404",
+      "aliases": [
+        "Four oh four",
+        "Error 404"
+      ],
+      "distractors": [
+        "101",
+        "200",
+        "911"
+      ],
+      "fillIn": true,
+      "explanation": "Codes beginning with 4, like this one, point to a problem with the request.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-e-050",
+      "difficulty": "easy",
+      "prompt": "In an email, what do the letters 'cc' traditionally stand for?",
+      "answer": "Carbon copy",
+      "aliases": [],
+      "distractors": [
+        "Common contact",
+        "Client code",
+        "Confirmed contents"
+      ],
+      "fillIn": true,
+      "explanation": "The term comes from copies of letters made with inked paper between sheets.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-001",
+      "difficulty": "medium",
+      "prompt": "At which European physics laboratory was the web invented in 1989?",
+      "answer": "CERN",
+      "aliases": [
+        "European Organization for Nuclear Research"
+      ],
+      "distractors": [
+        "DESY",
+        "Fermilab",
+        "European Southern Observatory"
+      ],
+      "fillIn": true,
+      "explanation": "The laboratory put the web's software into the public domain in 1993.",
+      "tags": [
+        "internet",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-002",
+      "difficulty": "medium",
+      "prompt": "What do the letters HTTP, seen at the start of web addresses, stand for?",
+      "answer": "Hypertext Transfer Protocol",
+      "aliases": [],
+      "distractors": [
+        "High Traffic Text Program",
+        "Home Terminal Transfer Path",
+        "Hosted Text Type Page"
+      ],
+      "fillIn": true,
+      "explanation": "The S in the secure version of the name stands for 'secure'.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-003",
+      "difficulty": "medium",
+      "prompt": "What does the M stand for in HTML, the language used to build web pages?",
+      "answer": "Markup",
+      "aliases": [
+        "Mark-up"
+      ],
+      "distractors": [
+        "Machine",
+        "Media",
+        "Module"
+      ],
+      "fillIn": true,
+      "explanation": "It uses tags to show which parts of a page are headings, links and so on.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-004",
+      "difficulty": "medium",
+      "prompt": "Which network funded by the US Department of Defense sent its first message in 1969 and grew into the internet?",
+      "answer": "ARPANET",
+      "aliases": [],
+      "distractors": [
+        "Usenet",
+        "Telnet",
+        "Ethernet"
+      ],
+      "fillIn": true,
+      "explanation": "It was formally shut down in 1990.",
+      "tags": [
+        "internet",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-005",
+      "difficulty": "medium",
+      "prompt": "Which countess and daughter of Lord Byron published notes in 1843 on a proposed mechanical computer, the Analytical Engine?",
+      "answer": "Ada Lovelace",
+      "aliases": [
+        "Lovelace",
+        "Augusta Ada King",
+        "Ada Byron"
+      ],
+      "distractors": [
+        "Mary Somerville",
+        "Mary Shelley",
+        "Caroline Herschel"
+      ],
+      "fillIn": true,
+      "explanation": "Her notes describe how the machine could work out a series called the Bernoulli numbers.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-006",
+      "difficulty": "medium",
+      "prompt": "Which English mathematician designed the Difference Engine, a mechanical calculator, in the 1820s?",
+      "answer": "Charles Babbage",
+      "aliases": [
+        "Babbage"
+      ],
+      "distractors": [
+        "George Boole",
+        "Isaac Newton",
+        "John Napier"
+      ],
+      "fillIn": true,
+      "explanation": "The Science Museum in London completed a working engine from his later plans in 1991.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-007",
+      "difficulty": "medium",
+      "prompt": "Whose 'law' grew out of a 1965 article about the rising number of components on a chip?",
+      "answer": "Gordon Moore",
+      "aliases": [
+        "Moore",
+        "Moore's"
+      ],
+      "distractors": [
+        "Robert Noyce",
+        "Andy Grove",
+        "William Shockley"
+      ],
+      "fillIn": false,
+      "explanation": "In 1975 he revised his forecast to a doubling every two years.",
+      "tags": [
+        "pioneers",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-m-008",
+      "difficulty": "medium",
+      "prompt": "In which laboratories was the first working transistor demonstrated in December 1947?",
+      "answer": "Bell Labs",
+      "aliases": [
+        "Bell Laboratories",
+        "Bell Telephone Laboratories"
+      ],
+      "distractors": [
+        "Los Alamos",
+        "Xerox PARC",
+        "IBM Research"
+      ],
+      "fillIn": true,
+      "explanation": "It was a point-contact device made with germanium.",
+      "tags": [
+        "computing-history",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-m-009",
+      "difficulty": "medium",
+      "prompt": "Which room-filling electronic computer was unveiled at the University of Pennsylvania in February 1946?",
+      "answer": "ENIAC",
+      "aliases": [],
+      "distractors": [
+        "EDSAC",
+        "Colossus",
+        "Harvard Mark I"
+      ],
+      "fillIn": false,
+      "explanation": "It contained about 18,000 vacuum tubes.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-010",
+      "difficulty": "medium",
+      "prompt": "Which Finnish student announced his free operating system project in a newsgroup message in August 1991?",
+      "answer": "Linus Torvalds",
+      "aliases": [
+        "Torvalds"
+      ],
+      "distractors": [
+        "Richard Stallman",
+        "Ken Thompson",
+        "Steve Wozniak"
+      ],
+      "fillIn": true,
+      "explanation": "He said the project was just a hobby and would not be big and professional.",
+      "tags": [
+        "pioneers",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-m-011",
+      "difficulty": "medium",
+      "prompt": "After which British comedy troupe did Guido van Rossum name his programming language, released in 1991?",
+      "answer": "Monty Python",
+      "aliases": [
+        "Monty Python's Flying Circus"
+      ],
+      "distractors": [
+        "The Goodies",
+        "The Young Ones",
+        "The Goons"
+      ],
+      "fillIn": true,
+      "explanation": "He was reading scripts of the troupe's television show at the time.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-m-012",
+      "difficulty": "medium",
+      "prompt": "Which company released the Java programming language in 1995?",
+      "answer": "Sun Microsystems",
+      "aliases": [
+        "Sun"
+      ],
+      "distractors": [
+        "Borland",
+        "Oracle",
+        "Novell"
+      ],
+      "fillIn": true,
+      "explanation": "Its promise to programmers was 'write once, run anywhere'.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-m-013",
+      "difficulty": "medium",
+      "prompt": "What do the letters PDF stand for in the name of the file format?",
+      "answer": "Portable Document Format",
+      "aliases": [],
+      "distractors": [
+        "Printed Data File",
+        "Public Document Form",
+        "Page Design Format"
+      ],
+      "fillIn": true,
+      "explanation": "Adobe introduced the format in 1993.",
+      "tags": [
+        "acronyms",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-m-014",
+      "difficulty": "medium",
+      "prompt": "What do the letters GIF stand for in the name of the image format?",
+      "answer": "Graphics Interchange Format",
+      "aliases": [
+        "Graphic Interchange Format"
+      ],
+      "distractors": [
+        "General Image File",
+        "Global Icon Format",
+        "Graphic Input Frame"
+      ],
+      "fillIn": false,
+      "explanation": "A file can hold several pictures shown in turn, which makes simple animations possible.",
+      "tags": [
+        "acronyms",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-015",
+      "difficulty": "medium",
+      "prompt": "What do the letters URL stand for?",
+      "answer": "Uniform Resource Locator",
+      "aliases": [
+        "Universal Resource Locator"
+      ],
+      "distractors": [
+        "Unified Routing Link",
+        "User Request Line",
+        "Universal Reference List"
+      ],
+      "fillIn": false,
+      "explanation": "It is the technical name for the kind of address that points to a web page.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-016",
+      "difficulty": "medium",
+      "prompt": "In computing, what do the letters ROM stand for?",
+      "answer": "Read-only memory",
+      "aliases": [
+        "Read only memory"
+      ],
+      "distractors": [
+        "Run-on module",
+        "Remote online mode",
+        "Rapid output memory"
+      ],
+      "fillIn": true,
+      "explanation": "It keeps its contents when the power is off.",
+      "tags": [
+        "acronyms",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-m-017",
+      "difficulty": "medium",
+      "prompt": "Which engineer conceived the computer mouse at Stanford Research Institute in the 1960s?",
+      "answer": "Douglas Engelbart",
+      "aliases": [
+        "Engelbart",
+        "Doug Engelbart"
+      ],
+      "distractors": [
+        "Alan Kay",
+        "Steve Jobs",
+        "John von Neumann"
+      ],
+      "fillIn": true,
+      "explanation": "The first prototype, a wooden block with wheels, was built by his colleague Bill English.",
+      "tags": [
+        "pioneers",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-m-018",
+      "difficulty": "medium",
+      "prompt": "Which Apple co-founder designed the Apple II computer, introduced in 1977?",
+      "answer": "Steve Wozniak",
+      "aliases": [
+        "Wozniak",
+        "Woz"
+      ],
+      "distractors": [
+        "Ronald Wayne",
+        "Steve Jobs",
+        "Mike Markkula"
+      ],
+      "fillIn": true,
+      "explanation": "The machine could show color graphics on a television set.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-019",
+      "difficulty": "medium",
+      "prompt": "What do the letters SMS stand for in mobile phone messaging?",
+      "answer": "Short Message Service",
+      "aliases": [
+        "Short Messaging Service"
+      ],
+      "distractors": [
+        "Simple Mobile Sender",
+        "Standard Mail System",
+        "Smart Message Signal"
+      ],
+      "fillIn": true,
+      "explanation": "Its messages were limited to 160 characters each.",
+      "tags": [
+        "phones",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "tech-m-020",
+      "difficulty": "medium",
+      "prompt": "What does the S stand for in SIM, the small card inside a mobile phone?",
+      "answer": "Subscriber",
+      "aliases": [],
+      "distractors": [
+        "Secure",
+        "Signal",
+        "Satellite"
+      ],
+      "fillIn": true,
+      "explanation": "The full name ends with the words 'identity module'.",
+      "tags": [
+        "phones",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "tech-m-021",
+      "difficulty": "medium",
+      "prompt": "What do the letters LCD stand for in the name of a type of screen?",
+      "answer": "Liquid crystal display",
+      "aliases": [],
+      "distractors": [
+        "Light control device",
+        "Laser color display",
+        "Low current diode"
+      ],
+      "fillIn": true,
+      "explanation": "Liquid crystals were first described after experiments by the botanist Friedrich Reinitzer in 1888.",
+      "tags": [
+        "acronyms",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-m-022",
+      "difficulty": "medium",
+      "prompt": "What does the first letter of HDMI, the connector on modern TVs, stand for?",
+      "answer": "High",
+      "aliases": [
+        "High-Definition",
+        "High definition"
+      ],
+      "distractors": [
+        "Home",
+        "Hybrid",
+        "Hardware"
+      ],
+      "fillIn": false,
+      "explanation": "The full name ends with the words 'Multimedia Interface'.",
+      "tags": [
+        "acronyms",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-m-023",
+      "difficulty": "medium",
+      "prompt": "What do the letters ISP stand for, for a company that connects homes to the internet?",
+      "answer": "Internet service provider",
+      "aliases": [],
+      "distractors": [
+        "Internal signal port",
+        "Integrated system program",
+        "Internet security protocol"
+      ],
+      "fillIn": true,
+      "explanation": "Many early ones offered connections by dial-up modem.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-024",
+      "difficulty": "medium",
+      "prompt": "What do the letters VPN stand for?",
+      "answer": "Virtual private network",
+      "aliases": [],
+      "distractors": [
+        "Verified public node",
+        "Visual page navigator",
+        "Variable port number"
+      ],
+      "fillIn": true,
+      "explanation": "It carries data through an encrypted tunnel across a public network.",
+      "tags": [
+        "acronyms",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-025",
+      "difficulty": "medium",
+      "prompt": "What is the phrase behind WYSIWYG, used for software whose screen matches the printed page?",
+      "answer": "What you see is what you get",
+      "aliases": [],
+      "distractors": [
+        "When you save it, will you go",
+        "Where your site is when you go",
+        "What you send is what you gain"
+      ],
+      "fillIn": false,
+      "explanation": "The acronym is usually pronounced 'wizzy-wig'.",
+      "tags": [
+        "acronyms",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-m-026",
+      "difficulty": "medium",
+      "prompt": "Which US Navy officer built an early compiler in the 1950s and helped to shape the COBOL language?",
+      "answer": "Grace Hopper",
+      "aliases": [
+        "Hopper"
+      ],
+      "distractors": [
+        "Margaret Hamilton",
+        "Jean Bartik",
+        "Hedy Lamarr"
+      ],
+      "fillIn": true,
+      "explanation": "She retired from the Navy as a rear admiral in 1986.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-m-027",
+      "difficulty": "medium",
+      "prompt": "Which insect was found in the Harvard Mark II computer in 1947 and taped into the logbook?",
+      "answer": "A moth",
+      "aliases": [],
+      "distractors": [
+        "A beetle",
+        "A cricket",
+        "A wasp"
+      ],
+      "fillIn": true,
+      "explanation": "The page is now in the collection of the Smithsonian.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-028",
+      "difficulty": "medium",
+      "prompt": "Which free, open-source media player uses an orange traffic cone as its icon?",
+      "answer": "VLC",
+      "aliases": [
+        "VLC media player",
+        "VLC player",
+        "VideoLAN Client"
+      ],
+      "distractors": [
+        "Winamp",
+        "RealPlayer",
+        "foobar2000"
+      ],
+      "fillIn": false,
+      "explanation": "It began as a project by students at the École Centrale Paris.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-m-029",
+      "difficulty": "medium",
+      "prompt": "Which web browser did Microsoft first release in August 1995?",
+      "answer": "Internet Explorer",
+      "aliases": [
+        "IE"
+      ],
+      "distractors": [
+        "Netscape Navigator",
+        "Opera",
+        "Mosaic"
+      ],
+      "fillIn": true,
+      "explanation": "It was released as part of an add-on package called Microsoft Plus!",
+      "tags": [
+        "internet",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the name of the Internet Archive's tool, opened to the public in 2001, for viewing old web pages?",
+      "answer": "Wayback Machine",
+      "aliases": [
+        "The Wayback Machine"
+      ],
+      "distractors": [
+        "Google Cache",
+        "Project Gutenberg",
+        "Time Machine"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from a time-travel device in a Rocky and Bullwinkle cartoon segment.",
+      "tags": [
+        "internet",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-031",
+      "difficulty": "medium",
+      "prompt": "From which language does the word 'wiki', meaning 'quick', come?",
+      "answer": "Hawaiian",
+      "aliases": [],
+      "distractors": [
+        "Swahili",
+        "Finnish",
+        "Maori"
+      ],
+      "fillIn": true,
+      "explanation": "The word was first used for the WikiWikiWeb site in 1995.",
+      "tags": [
+        "web-culture",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-032",
+      "difficulty": "medium",
+      "prompt": "Which social news website, launched in 2005, has a little alien called Snoo as its mascot?",
+      "answer": "Reddit",
+      "aliases": [],
+      "distractors": [
+        "Digg",
+        "Slashdot",
+        "Fark"
+      ],
+      "fillIn": true,
+      "explanation": "Its themed communities are known as subreddits.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-033",
+      "difficulty": "medium",
+      "prompt": "Which biologist coined the word 'meme' in his 1976 book The Selfish Gene?",
+      "answer": "Richard Dawkins",
+      "aliases": [
+        "Dawkins"
+      ],
+      "distractors": [
+        "Stephen Jay Gould",
+        "E. O. Wilson",
+        "Desmond Morris"
+      ],
+      "fillIn": true,
+      "explanation": "He shortened a Greek word for something imitated, wanting a short word that sounded a bit like 'gene'.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-034",
+      "difficulty": "medium",
+      "prompt": "Which toaster pastry forms the body of Nyan Cat, the animated star of a 2011 meme?",
+      "answer": "Pop-Tart",
+      "aliases": [
+        "Poptart",
+        "A Pop-Tart"
+      ],
+      "distractors": [
+        "Bagel",
+        "Waffle",
+        "Croissant"
+      ],
+      "fillIn": true,
+      "explanation": "The cat flies through space, trailing a rainbow.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-035",
+      "difficulty": "medium",
+      "prompt": "Which fast food did a gray cat ask for in misspelled English in a well-known 2007 'lolcat' picture?",
+      "answer": "Cheeseburger",
+      "aliases": [
+        "Cheezburger",
+        "A cheeseburger",
+        "Burger"
+      ],
+      "distractors": [
+        "Pizza",
+        "Hot dog",
+        "French fries"
+      ],
+      "fillIn": true,
+      "explanation": "The picture gave its name to a humor website founded that year.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-036",
+      "difficulty": "medium",
+      "prompt": "What was tipped over people's heads in a viral charity challenge of summer 2014?",
+      "answer": "Ice water",
+      "aliases": [
+        "Ice",
+        "Bucket of ice water",
+        "Iced water",
+        "Ice cold water"
+      ],
+      "distractors": [
+        "Green slime",
+        "Whipped cream",
+        "Confetti"
+      ],
+      "fillIn": true,
+      "explanation": "It raised money and awareness for research into the disease ALS.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-037",
+      "difficulty": "medium",
+      "prompt": "Which app is known in China as Douyin?",
+      "answer": "TikTok",
+      "aliases": [
+        "Tik Tok"
+      ],
+      "distractors": [
+        "WhatsApp",
+        "Snapchat",
+        "Pinterest"
+      ],
+      "fillIn": true,
+      "explanation": "The international version was launched in 2017.",
+      "tags": [
+        "phones",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-038",
+      "difficulty": "medium",
+      "prompt": "Which high-definition disc format lost a 2000s format war to Blu-ray?",
+      "answer": "HD DVD",
+      "aliases": [
+        "HD-DVD"
+      ],
+      "distractors": [
+        "Super Audio CD",
+        "LaserDisc",
+        "Video CD"
+      ],
+      "fillIn": true,
+      "explanation": "Toshiba, its main backer, gave it up in February 2008.",
+      "tags": [
+        "storage",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-m-039",
+      "difficulty": "medium",
+      "prompt": "How much data did the usual 'high-density' 3.5-inch floppy disk hold on a PC?",
+      "answer": "1.44 MB",
+      "aliases": [],
+      "distractors": [
+        "100 MB",
+        "144 KB",
+        "650 MB"
+      ],
+      "fillIn": false,
+      "explanation": "The size counts the space left after the disk is formatted.",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-m-040",
+      "difficulty": "medium",
+      "prompt": "Which Hollywood actress shared a 1942 patent for a radio system that hopped between frequencies?",
+      "answer": "Hedy Lamarr",
+      "aliases": [
+        "Lamarr"
+      ],
+      "distractors": [
+        "Greta Garbo",
+        "Marlene Dietrich",
+        "Ingrid Bergman"
+      ],
+      "fillIn": true,
+      "explanation": "Her co-inventor was the composer George Antheil.",
+      "tags": [
+        "pioneers",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-m-041",
+      "difficulty": "medium",
+      "prompt": "Which connector replaced the wide 30-pin dock connector on the iPhone 5 in 2012?",
+      "answer": "Lightning",
+      "aliases": [],
+      "distractors": [
+        "Thunderbolt",
+        "MagSafe",
+        "FireWire"
+      ],
+      "fillIn": false,
+      "explanation": "The small eight-pin plug could be inserted either way up.",
+      "tags": [
+        "phones",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-m-042",
+      "difficulty": "medium",
+      "prompt": "Which kind of factory machine was controlled by punched cards in a French invention of the early 1800s?",
+      "answer": "A loom",
+      "aliases": [
+        "Weaving loom",
+        "Power loom",
+        "Weaving machine"
+      ],
+      "distractors": [
+        "A printing press",
+        "A steam hammer",
+        "A spinning wheel"
+      ],
+      "fillIn": true,
+      "explanation": "Joseph Marie Jacquard used the cards to control woven patterns.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-m-043",
+      "difficulty": "medium",
+      "prompt": "Which chocolate bar gave its name to version 4.4 of Android in 2013?",
+      "answer": "KitKat",
+      "aliases": [
+        "Kit Kat"
+      ],
+      "distractors": [
+        "Twix",
+        "Milky Way",
+        "Snickers"
+      ],
+      "fillIn": true,
+      "explanation": "The version had been code-named Key Lime Pie before the chocolate bar's name was chosen.",
+      "tags": [
+        "phones",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-m-044",
+      "difficulty": "medium",
+      "prompt": "Which emoji did Oxford Dictionaries choose as its Word of the Year for 2015?",
+      "answer": "Face with tears of joy",
+      "aliases": [
+        "Tears of joy",
+        "Crying laughing",
+        "Laughing crying",
+        "Crying laughing face"
+      ],
+      "distractors": [
+        "Heart eyes",
+        "Thumbs up",
+        "Red heart"
+      ],
+      "fillIn": false,
+      "explanation": "It was the first time that a pictograph had been chosen.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-045",
+      "difficulty": "medium",
+      "prompt": "What two-word greeting does a beginner's first computer program traditionally display?",
+      "answer": "Hello, World",
+      "aliases": [],
+      "distractors": [
+        "Good Morning",
+        "Welcome Back",
+        "Hi There"
+      ],
+      "fillIn": true,
+      "explanation": "A 1978 book on the C language helped to make the tradition famous.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-m-046",
+      "difficulty": "medium",
+      "prompt": "Which animal gave its name to the drawing robot and screen cursor of the Logo programming language?",
+      "answer": "Turtle",
+      "aliases": [
+        "Tortoise"
+      ],
+      "distractors": [
+        "Rabbit",
+        "Beaver",
+        "Mouse"
+      ],
+      "fillIn": true,
+      "explanation": "Children gave it commands such as FORWARD and RIGHT to draw shapes.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-m-047",
+      "difficulty": "medium",
+      "prompt": "Which pocket-sized British computer, launched in 2012, was designed to help young people learn to code?",
+      "answer": "Raspberry Pi",
+      "aliases": [],
+      "distractors": [
+        "Arduino",
+        "BBC Micro",
+        "Acorn Archimedes"
+      ],
+      "fillIn": true,
+      "explanation": "The first model was a bare circuit board about as big as a bank card.",
+      "tags": [
+        "hardware",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-m-048",
+      "difficulty": "medium",
+      "prompt": "Which Pacific island nation was given the internet country code .tv?",
+      "answer": "Tuvalu",
+      "aliases": [],
+      "distractors": [
+        "Tonga",
+        "Vanuatu",
+        "Samoa"
+      ],
+      "fillIn": true,
+      "explanation": "Licensing the ending to websites around the world has earned money for its government.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-m-049",
+      "difficulty": "medium",
+      "prompt": "Which Adobe browser plug-in, once common for web animations, lost its support at the end of 2020?",
+      "answer": "Flash Player",
+      "aliases": [
+        "Flash",
+        "Adobe Flash",
+        "Adobe Flash Player"
+      ],
+      "distractors": [
+        "Acrobat Reader",
+        "Silverlight",
+        "QuickTime"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a program called FutureSplash Animator.",
+      "tags": [
+        "software",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-m-050",
+      "difficulty": "medium",
+      "prompt": "Which number system, often used by programmers, counts in sixteens with the digits 0 to 9 and A to F?",
+      "answer": "Hexadecimal",
+      "aliases": [
+        "Hex",
+        "Base 16"
+      ],
+      "distractors": [
+        "Octal",
+        "Binary",
+        "Roman numerals"
+      ],
+      "fillIn": true,
+      "explanation": "Web designers use it to write colors, such as FF0000 for pure red.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-001",
+      "difficulty": "hard",
+      "prompt": "Which German engineer completed the Z3, a program-controlled computer built with relays, in 1941?",
+      "answer": "Konrad Zuse",
+      "aliases": [
+        "Zuse"
+      ],
+      "distractors": [
+        "Herman Hollerith",
+        "Wernher von Braun",
+        "Ferdinand Braun"
+      ],
+      "fillIn": true,
+      "explanation": "The original was destroyed in a wartime air raid, and he later oversaw a replica.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-002",
+      "difficulty": "hard",
+      "prompt": "What was the name of the electronic machines Tommy Flowers designed for Bletchley Park codebreakers in 1943?",
+      "answer": "Colossus",
+      "aliases": [
+        "Colossi"
+      ],
+      "distractors": [
+        "Bombe",
+        "Pilot ACE",
+        "Ferranti Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "They helped to break messages enciphered by the German Lorenz machine.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-003",
+      "difficulty": "hard",
+      "prompt": "Which computer did CBS use on election night in 1952 to predict the presidential result?",
+      "answer": "UNIVAC",
+      "aliases": [
+        "UNIVAC I"
+      ],
+      "distractors": [
+        "ENIAC",
+        "EDVAC",
+        "ILLIAC"
+      ],
+      "fillIn": false,
+      "explanation": "Its early forecast of an Eisenhower landslide was at first held back from viewers.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-004",
+      "difficulty": "hard",
+      "prompt": "Whose punched-card machines were used to tabulate the 1890 United States census?",
+      "answer": "Herman Hollerith",
+      "aliases": [
+        "Hollerith"
+      ],
+      "distractors": [
+        "Charles Babbage",
+        "Vannevar Bush",
+        "William Burroughs"
+      ],
+      "fillIn": true,
+      "explanation": "His business was one of those merged in 1911 into the firm later renamed IBM.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-005",
+      "difficulty": "hard",
+      "prompt": "Which Texas Instruments engineer demonstrated an integrated circuit in September 1958?",
+      "answer": "Jack Kilby",
+      "aliases": [
+        "Kilby"
+      ],
+      "distractors": [
+        "Robert Noyce",
+        "Walter Brattain",
+        "John Bardeen"
+      ],
+      "fillIn": true,
+      "explanation": "He shared the Nobel Prize in Physics in 2000.",
+      "tags": [
+        "pioneers",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-h-006",
+      "difficulty": "hard",
+      "prompt": "What number was given to the microprocessor that Intel introduced in November 1971?",
+      "answer": "4004",
+      "aliases": [
+        "Intel 4004"
+      ],
+      "distractors": [
+        "8080",
+        "6502",
+        "8088"
+      ],
+      "fillIn": false,
+      "explanation": "The four-bit chip had about 2,300 transistors.",
+      "tags": [
+        "hardware",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-007",
+      "difficulty": "hard",
+      "prompt": "Which magazine put the Altair 8800 computer kit on its January 1975 cover?",
+      "answer": "Popular Electronics",
+      "aliases": [],
+      "distractors": [
+        "Popular Mechanics",
+        "Byte",
+        "Scientific American"
+      ],
+      "fillIn": true,
+      "explanation": "The machine shown on the cover was an empty mock-up, as the prototype had been lost in transit.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-008",
+      "difficulty": "hard",
+      "prompt": "What was the name of the spreadsheet program released for the Apple II in 1979?",
+      "answer": "VisiCalc",
+      "aliases": [
+        "Visi Calc"
+      ],
+      "distractors": [
+        "Lotus 1-2-3",
+        "Multiplan",
+        "WordStar"
+      ],
+      "fillIn": true,
+      "explanation": "Dan Bricklin and Bob Frankston created it.",
+      "tags": [
+        "software",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-009",
+      "difficulty": "hard",
+      "prompt": "Which computer, developed at Xerox PARC in 1973, had a mouse and a screen of overlapping windows?",
+      "answer": "Alto",
+      "aliases": [
+        "Xerox Alto"
+      ],
+      "distractors": [
+        "Lisa",
+        "Star",
+        "Lilith"
+      ],
+      "fillIn": true,
+      "explanation": "Its screen was taller than it was wide, like a printed page.",
+      "tags": [
+        "computing-history",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-h-010",
+      "difficulty": "hard",
+      "prompt": "Who chose the @ sign for addresses when he sent email between two networked computers in 1971?",
+      "answer": "Ray Tomlinson",
+      "aliases": [
+        "Tomlinson"
+      ],
+      "distractors": [
+        "Vint Cerf",
+        "Jon Postel",
+        "Larry Roberts"
+      ],
+      "fillIn": true,
+      "explanation": "He worked for the company Bolt Beranek and Newman.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-011",
+      "difficulty": "hard",
+      "prompt": "Who designed the TCP/IP protocols with Vint Cerf in the 1970s?",
+      "answer": "Bob Kahn",
+      "aliases": [
+        "Robert Kahn",
+        "Kahn",
+        "Robert E. Kahn"
+      ],
+      "distractors": [
+        "Paul Baran",
+        "Leonard Kleinrock",
+        "Bob Metcalfe"
+      ],
+      "fillIn": true,
+      "explanation": "The pair received the 2004 Turing Award for their work on networking.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-012",
+      "difficulty": "hard",
+      "prompt": "A computer made by which Steve Jobs company ran the web's original server in 1990?",
+      "answer": "NeXT",
+      "aliases": [
+        "NeXT Computer",
+        "NeXT Inc"
+      ],
+      "distractors": [
+        "Apple",
+        "Pixar",
+        "Silicon Graphics"
+      ],
+      "fillIn": true,
+      "explanation": "A handwritten label on the machine warned people not to power it down.",
+      "tags": [
+        "internet",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-013",
+      "difficulty": "hard",
+      "prompt": "Which computer scientist proposed :-) as a 'joke marker' on a Carnegie Mellon message board in 1982?",
+      "answer": "Scott Fahlman",
+      "aliases": [
+        "Fahlman"
+      ],
+      "distractors": [
+        "Alan Kay",
+        "Randy Pausch",
+        "Herbert Simon"
+      ],
+      "fillIn": true,
+      "explanation": "His message also suggested :-( for things that were not jokes.",
+      "tags": [
+        "web-culture",
+        "pioneers"
+      ]
+    },
+    {
+      "id": "tech-h-014",
+      "difficulty": "hard",
+      "prompt": "Which two letters got through when a 1969 attempt to send 'login' to a distant computer crashed the system?",
+      "answer": "LO",
+      "aliases": [
+        "L and O",
+        "L O"
+      ],
+      "distractors": [
+        "LG",
+        "IN",
+        "OK"
+      ],
+      "fillIn": false,
+      "explanation": "The message went from UCLA to the Stanford Research Institute.",
+      "tags": [
+        "internet",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-015",
+      "difficulty": "hard",
+      "prompt": "Who coined the word 'hypertext' in the 1960s and founded Project Xanadu?",
+      "answer": "Ted Nelson",
+      "aliases": [
+        "Theodor Nelson",
+        "Theodor Holm Nelson",
+        "Nelson"
+      ],
+      "distractors": [
+        "Vannevar Bush",
+        "J. C. R. Licklider",
+        "Alan Kay"
+      ],
+      "fillIn": true,
+      "explanation": "The word appeared in a paper he gave at a 1965 conference.",
+      "tags": [
+        "pioneers",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-h-016",
+      "difficulty": "hard",
+      "prompt": "Who led the IBM team that created the Fortran language, released in 1957?",
+      "answer": "John Backus",
+      "aliases": [
+        "Backus"
+      ],
+      "distractors": [
+        "John McCarthy",
+        "Alan Perlis",
+        "Peter Naur"
+      ],
+      "fillIn": true,
+      "explanation": "The language's name is short for 'formula translation'.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Bell Labs computer scientist created the C programming language in the early 1970s?",
+      "answer": "Dennis Ritchie",
+      "aliases": [
+        "Ritchie"
+      ],
+      "distractors": [
+        "Bjarne Stroustrup",
+        "John Backus",
+        "Niklaus Wirth"
+      ],
+      "fillIn": true,
+      "explanation": "He shared the 1983 Turing Award for his work on the Unix operating system.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Danish computer scientist created the C++ programming language?",
+      "answer": "Bjarne Stroustrup",
+      "aliases": [
+        "Stroustrup"
+      ],
+      "distractors": [
+        "Anders Hejlsberg",
+        "Niklaus Wirth",
+        "Peter Naur"
+      ],
+      "fillIn": true,
+      "explanation": "He first called it 'C with Classes'.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-019",
+      "difficulty": "hard",
+      "prompt": "Who created the first version of JavaScript in ten days at Netscape in May 1995?",
+      "answer": "Brendan Eich",
+      "aliases": [
+        "Eich"
+      ],
+      "distractors": [
+        "James Gosling",
+        "Marc Andreessen",
+        "Rasmus Lerdorf"
+      ],
+      "fillIn": true,
+      "explanation": "Early names for the language were Mocha and LiveScript.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-020",
+      "difficulty": "hard",
+      "prompt": "What was the Java programming language called in development, after a tree outside a developer's window?",
+      "answer": "Oak",
+      "aliases": [],
+      "distractors": [
+        "Elm",
+        "Maple",
+        "Cedar"
+      ],
+      "fillIn": true,
+      "explanation": "The name had to be changed because another company was already using it as a trademark.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-021",
+      "difficulty": "hard",
+      "prompt": "Which computer scientist created the TeX typesetting system and wrote The Art of Computer Programming?",
+      "answer": "Donald Knuth",
+      "aliases": [
+        "Knuth",
+        "Don Knuth"
+      ],
+      "distractors": [
+        "Edsger Dijkstra",
+        "Tony Hoare",
+        "Leslie Lamport"
+      ],
+      "fillIn": true,
+      "explanation": "He began the typesetting project after being unhappy with the proofs of one of his own books.",
+      "tags": [
+        "pioneers",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-h-022",
+      "difficulty": "hard",
+      "prompt": "Which free software project, announced in 1983, has a name that stands for a phrase ending 'Not Unix'?",
+      "answer": "GNU",
+      "aliases": [
+        "GNU Project"
+      ],
+      "distractors": [
+        "BSD",
+        "Apache",
+        "Debian"
+      ],
+      "fillIn": false,
+      "explanation": "Richard Stallman started it, and its mascot is the animal of the same name.",
+      "tags": [
+        "software",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "tech-h-023",
+      "difficulty": "hard",
+      "prompt": "Which programmer led the MIT team that wrote the onboard flight software for the Apollo missions?",
+      "answer": "Margaret Hamilton",
+      "aliases": [
+        "Hamilton"
+      ],
+      "distractors": [
+        "Grace Hopper",
+        "Barbara Liskov",
+        "Frances Allen"
+      ],
+      "fillIn": true,
+      "explanation": "A 1969 photograph shows her beside a stack of program listings almost as tall as she was.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-h-024",
+      "difficulty": "hard",
+      "prompt": "Which company made the BBC Micro, launched in 1981 for a British computer education project?",
+      "answer": "Acorn Computers",
+      "aliases": [
+        "Acorn"
+      ],
+      "distractors": [
+        "Sinclair Research",
+        "Amstrad",
+        "Dragon Data"
+      ],
+      "fillIn": true,
+      "explanation": "A version called the Model B had 32 kilobytes of memory.",
+      "tags": [
+        "computing-history",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-h-025",
+      "difficulty": "hard",
+      "prompt": "Which electronics store chain sold the TRS-80 home computer, introduced in 1977?",
+      "answer": "RadioShack",
+      "aliases": [
+        "Radio Shack",
+        "Tandy"
+      ],
+      "distractors": [
+        "Circuit City",
+        "Best Buy",
+        "Heathkit"
+      ],
+      "fillIn": true,
+      "explanation": "The T in the name came from the chain's parent company, Tandy.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-026",
+      "difficulty": "hard",
+      "prompt": "What was Apple's name for the IEEE 1394 connector, used on many digital video cameras?",
+      "answer": "FireWire",
+      "aliases": [
+        "Fire Wire"
+      ],
+      "distractors": [
+        "Thunderbolt",
+        "AirPort",
+        "Lightning"
+      ],
+      "fillIn": true,
+      "explanation": "Sony used the name i.LINK for the same standard.",
+      "tags": [
+        "storage",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-h-027",
+      "difficulty": "hard",
+      "prompt": "At which Swedish company did engineers begin the work that became Bluetooth?",
+      "answer": "Ericsson",
+      "aliases": [],
+      "distractors": [
+        "Nokia",
+        "Electrolux",
+        "Telia"
+      ],
+      "fillIn": true,
+      "explanation": "The aim was to replace cables with a short-range radio link.",
+      "tags": [
+        "gadgets",
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-h-028",
+      "difficulty": "hard",
+      "prompt": "Which number identifies the family of IEEE standards behind Wi-Fi?",
+      "answer": "802.11",
+      "aliases": [
+        "IEEE 802.11"
+      ],
+      "distractors": [
+        "802.3",
+        "1394",
+        "754"
+      ],
+      "fillIn": false,
+      "explanation": "The original version was published in 1997.",
+      "tags": [
+        "internet",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-h-029",
+      "difficulty": "hard",
+      "prompt": "Who co-invented Ethernet at Xerox PARC in 1973 and later co-founded the company 3Com?",
+      "answer": "Bob Metcalfe",
+      "aliases": [
+        "Robert Metcalfe",
+        "Metcalfe"
+      ],
+      "distractors": [
+        "Bob Kahn",
+        "Butler Lampson",
+        "Charles Thacker"
+      ],
+      "fillIn": true,
+      "explanation": "He received the 2022 Turing Award.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-030",
+      "difficulty": "hard",
+      "prompt": "How wide were the floppy disks that IBM introduced in 1971?",
+      "answer": "8 inches",
+      "aliases": [
+        "8 inch",
+        "8"
+      ],
+      "distractors": [
+        "12 inches",
+        "3.5 inches",
+        "5.25 inches"
+      ],
+      "fillIn": false,
+      "explanation": "They were first used to load instructions into mainframe computer equipment.",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-h-031",
+      "difficulty": "hard",
+      "prompt": "Which company launched the Zip drive in the mid-1990s?",
+      "answer": "Iomega",
+      "aliases": [],
+      "distractors": [
+        "SyQuest",
+        "Seagate",
+        "Imation"
+      ],
+      "fillIn": true,
+      "explanation": "The first disks for it held 100 megabytes.",
+      "tags": [
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-h-032",
+      "difficulty": "hard",
+      "prompt": "Which German research organization led the development of the MP3 audio format?",
+      "answer": "Fraunhofer Society",
+      "aliases": [
+        "Fraunhofer",
+        "Fraunhofer Institute",
+        "Fraunhofer-Gesellschaft",
+        "Fraunhofer IIS"
+      ],
+      "distractors": [
+        "Max Planck Society",
+        "Helmholtz Association",
+        "Leibniz Association"
+      ],
+      "fillIn": true,
+      "explanation": "Its researchers in Erlangen chose the .mp3 file extension in July 1995.",
+      "tags": [
+        "gadgets",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-h-033",
+      "difficulty": "hard",
+      "prompt": "Which Kodak engineer built a portable digital camera in 1975 that saved its pictures on a cassette tape?",
+      "answer": "Steven Sasson",
+      "aliases": [
+        "Steve Sasson",
+        "Sasson"
+      ],
+      "distractors": [
+        "George Smith",
+        "Willard Boyle",
+        "Edwin Land"
+      ],
+      "fillIn": true,
+      "explanation": "Its black-and-white images had a resolution of 0.01 megapixels.",
+      "tags": [
+        "pioneers",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-h-034",
+      "difficulty": "hard",
+      "prompt": "Which Taiwanese company made the T-Mobile G1, the phone that introduced Android to shoppers in 2008?",
+      "answer": "HTC",
+      "aliases": [],
+      "distractors": [
+        "Acer",
+        "Asus",
+        "BenQ"
+      ],
+      "fillIn": true,
+      "explanation": "It had a slide-out keyboard and was called the Dream in some countries.",
+      "tags": [
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-h-035",
+      "difficulty": "hard",
+      "prompt": "After which sweet treat was version 1.5 of Android named in 2009?",
+      "answer": "Cupcake",
+      "aliases": [
+        "Cup cake"
+      ],
+      "distractors": [
+        "Donut",
+        "Eclair",
+        "Gingerbread"
+      ],
+      "fillIn": true,
+      "explanation": "It added an on-screen keyboard to Google's phone software.",
+      "tags": [
+        "phones",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-h-036",
+      "difficulty": "hard",
+      "prompt": "What was the name of the simplified handwriting system used on early PalmPilot organizers?",
+      "answer": "Graffiti",
+      "aliases": [],
+      "distractors": [
+        "Swype",
+        "Jot",
+        "CalliGrapher"
+      ],
+      "fillIn": true,
+      "explanation": "Most letters were drawn with a single stroke of the stylus.",
+      "tags": [
+        "gadgets",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-h-037",
+      "difficulty": "hard",
+      "prompt": "Under what name was the Firefox browser first released in 2002?",
+      "answer": "Phoenix",
+      "aliases": [
+        "Mozilla Phoenix"
+      ],
+      "distractors": [
+        "Firebird",
+        "Camino",
+        "Konqueror"
+      ],
+      "fillIn": true,
+      "explanation": "It was renamed twice because of clashes with other names already in use.",
+      "tags": [
+        "software",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-038",
+      "difficulty": "hard",
+      "prompt": "Which search engine did Digital Equipment Corporation launch in December 1995?",
+      "answer": "AltaVista",
+      "aliases": [
+        "Alta Vista"
+      ],
+      "distractors": [
+        "Lycos",
+        "Excite",
+        "HotBot"
+      ],
+      "fillIn": true,
+      "explanation": "Its name can be translated from Spanish as 'high view'.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-039",
+      "difficulty": "hard",
+      "prompt": "Which festival in the Nevada desert was marked by Google's first doodle in 1998?",
+      "answer": "Burning Man",
+      "aliases": [],
+      "distractors": [
+        "Coachella",
+        "Electric Daisy Carnival",
+        "Lollapalooza"
+      ],
+      "fillIn": true,
+      "explanation": "The founders used it to show that they were away from the office.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-h-040",
+      "difficulty": "hard",
+      "prompt": "Which birds does an April Fools' Day internet standard of 1990 propose for carrying data packets?",
+      "answer": "Pigeons",
+      "aliases": [
+        "Pigeon",
+        "Carrier pigeons",
+        "Homing pigeons"
+      ],
+      "distractors": [
+        "Swallows",
+        "Ravens",
+        "Parrots"
+      ],
+      "fillIn": true,
+      "explanation": "A group in Bergen, Norway, really tried it in 2001, and most of the packets were lost.",
+      "tags": [
+        "internet",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-h-041",
+      "difficulty": "hard",
+      "prompt": "According to a 1998 April Fools' standard, what is a device that returns error code 418?",
+      "answer": "A teapot",
+      "aliases": [
+        "Tea pot"
+      ],
+      "distractors": [
+        "A toaster",
+        "A refrigerator",
+        "A microwave oven"
+      ],
+      "fillIn": true,
+      "explanation": "The joke document set out a way of controlling coffee makers over the internet.",
+      "tags": [
+        "internet",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-h-042",
+      "difficulty": "hard",
+      "prompt": "At which US university was Gopher, a menu-based rival of the early web, created in 1991?",
+      "answer": "University of Minnesota",
+      "aliases": [
+        "Minnesota"
+      ],
+      "distractors": [
+        "University of Illinois",
+        "University of Michigan",
+        "University of Wisconsin"
+      ],
+      "fillIn": true,
+      "explanation": "Its name matches the animal mascot of the university's sports teams.",
+      "tags": [
+        "internet",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-h-043",
+      "difficulty": "hard",
+      "prompt": "Which magazine ran the 1993 cartoon captioned 'On the Internet, nobody knows you're a dog'?",
+      "answer": "The New Yorker",
+      "aliases": [],
+      "distractors": [
+        "Punch",
+        "Time",
+        "Wired"
+      ],
+      "fillIn": true,
+      "explanation": "Peter Steiner drew the picture of two dogs, one of them seated at a computer.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-h-044",
+      "difficulty": "hard",
+      "prompt": "Which programmer launched WikiWikiWeb, a site that visitors could edit, in 1995?",
+      "answer": "Ward Cunningham",
+      "aliases": [
+        "Cunningham"
+      ],
+      "distractors": [
+        "Larry Sanger",
+        "Dave Winer",
+        "Jimmy Wales"
+      ],
+      "fillIn": true,
+      "explanation": "He built it so that programmers could swap ideas about software design patterns.",
+      "tags": [
+        "pioneers",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-h-045",
+      "difficulty": "hard",
+      "prompt": "Which expert-reviewed online encyclopedia did Jimmy Wales and Larry Sanger run before trying a wiki?",
+      "answer": "Nupedia",
+      "aliases": [],
+      "distractors": [
+        "Citizendium",
+        "Everything2",
+        "Scholarpedia"
+      ],
+      "fillIn": true,
+      "explanation": "Its articles had to pass a review process with seven steps.",
+      "tags": [
+        "web-culture",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the playful name for four bits, or half a byte?",
+      "answer": "Nibble",
+      "aliases": [
+        "Nybble",
+        "Nyble"
+      ],
+      "distractors": [
+        "Crumb",
+        "Morsel",
+        "Chunk"
+      ],
+      "fillIn": true,
+      "explanation": "Its value can be written as a single hexadecimal digit.",
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-h-047",
+      "difficulty": "hard",
+      "prompt": "Which internet worm of November 1988 is named after the graduate student who wrote it?",
+      "answer": "Morris worm",
+      "aliases": [
+        "Morris"
+      ],
+      "distractors": [
+        "Melissa",
+        "Code Red",
+        "Slammer"
+      ],
+      "fillIn": true,
+      "explanation": "It led to the creation of a computer emergency response team at Carnegie Mellon University.",
+      "tags": [
+        "computing-history",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-048",
+      "difficulty": "hard",
+      "prompt": "What does the B in BIOS, the program that starts up a PC, stand for?",
+      "answer": "Basic",
+      "aliases": [],
+      "distractors": [
+        "Binary",
+        "Boot",
+        "Built-in"
+      ],
+      "fillIn": true,
+      "explanation": "The full name is completed by the words 'input/output system'.",
+      "tags": [
+        "acronyms",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-h-049",
+      "difficulty": "hard",
+      "prompt": "How many bits long is an internet address in the IPv6 system?",
+      "answer": "128",
+      "aliases": [
+        "128 bits"
+      ],
+      "distractors": [
+        "32",
+        "64",
+        "256"
+      ],
+      "fillIn": false,
+      "explanation": "Such addresses are usually written as eight groups of hexadecimal digits.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-h-050",
+      "difficulty": "hard",
+      "prompt": "What was the name of the green hill photograph used as the default background of Windows XP?",
+      "answer": "Bliss",
+      "aliases": [],
+      "distractors": [
+        "Serenity",
+        "Meadow",
+        "Tranquility"
+      ],
+      "fillIn": true,
+      "explanation": "The photograph was taken in California's wine country in the 1990s.",
+      "tags": [
+        "software",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-x-001",
+      "difficulty": "expert",
+      "prompt": "What did Vannevar Bush call the desk-sized information machine he imagined in a 1945 magazine essay?",
+      "answer": "Memex",
+      "aliases": [
+        "The memex"
+      ],
+      "distractors": [
+        "Dynabook",
+        "Xanadu",
+        "Mundaneum"
+      ],
+      "fillIn": true,
+      "explanation": "The essay, 'As We May Think', appeared in The Atlantic.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-002",
+      "difficulty": "expert",
+      "prompt": "Which computer scientist invented the internet's Domain Name System in 1983?",
+      "answer": "Paul Mockapetris",
+      "aliases": [
+        "Mockapetris"
+      ],
+      "distractors": [
+        "Jon Postel",
+        "Steve Crocker",
+        "David Clark"
+      ],
+      "fillIn": true,
+      "explanation": "He was working at the University of Southern California's Information Sciences Institute.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-003",
+      "difficulty": "expert",
+      "prompt": "Which online service introduced the GIF image format in 1987?",
+      "answer": "CompuServe",
+      "aliases": [
+        "Compu Serve"
+      ],
+      "distractors": [
+        "Prodigy",
+        "GEnie",
+        "The WELL"
+      ],
+      "fillIn": true,
+      "explanation": "A team led by Steve Wilhite developed it.",
+      "tags": [
+        "internet",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-x-004",
+      "difficulty": "expert",
+      "prompt": "Which small New Mexico company made the Altair 8800?",
+      "answer": "MITS",
+      "aliases": [
+        "Micro Instrumentation and Telemetry Systems"
+      ],
+      "distractors": [
+        "IMSAI",
+        "Cromemco",
+        "Heathkit"
+      ],
+      "fillIn": false,
+      "explanation": "Ed Roberts had co-founded it to sell electronics for model rockets.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-005",
+      "difficulty": "expert",
+      "prompt": "Which Japanese calculator company commissioned the chips that led to the Intel 4004?",
+      "answer": "Busicom",
+      "aliases": [
+        "Nippon Calculating Machine Corporation"
+      ],
+      "distractors": [
+        "Casio",
+        "Canon",
+        "Sharp"
+      ],
+      "fillIn": true,
+      "explanation": "One of its engineers, Masatoshi Shima, worked on the design of the chip.",
+      "tags": [
+        "hardware",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-006",
+      "difficulty": "expert",
+      "prompt": "Which Italian-born engineer led the design of Intel's 4004 microprocessor and later co-founded Zilog?",
+      "answer": "Federico Faggin",
+      "aliases": [
+        "Faggin"
+      ],
+      "distractors": [
+        "Ted Hoff",
+        "Stan Mazor",
+        "Massimo Banzi"
+      ],
+      "fillIn": true,
+      "explanation": "He put his initials, F.F., on the design of the chip.",
+      "tags": [
+        "pioneers",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-x-007",
+      "difficulty": "expert",
+      "prompt": "Which operating system did Gary Kildall create in 1974, later the standard on many 8-bit computers?",
+      "answer": "CP/M",
+      "aliases": [
+        "CPM",
+        "Control Program for Microcomputers"
+      ],
+      "distractors": [
+        "TRSDOS",
+        "ProDOS",
+        "OS-9"
+      ],
+      "fillIn": true,
+      "explanation": "His company's first name was Intergalactic Digital Research.",
+      "tags": [
+        "software",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Seattle Computer Products programmer wrote 86-DOS, the basis of MS-DOS?",
+      "answer": "Tim Paterson",
+      "aliases": [
+        "Paterson"
+      ],
+      "distractors": [
+        "Gary Kildall",
+        "Dave Cutler",
+        "Bob O'Rear"
+      ],
+      "fillIn": false,
+      "explanation": "His system was at first called QDOS, for 'quick and dirty operating system'.",
+      "tags": [
+        "pioneers",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-x-009",
+      "difficulty": "expert",
+      "prompt": "Which Harvard scientist conceived the Mark I computer that IBM built and presented to the university in 1944?",
+      "answer": "Howard Aiken",
+      "aliases": [
+        "Aiken"
+      ],
+      "distractors": [
+        "Vannevar Bush",
+        "George Stibitz",
+        "John Mauchly"
+      ],
+      "fillIn": true,
+      "explanation": "The machine was about 51 feet long and was also known as the ASCC.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-010",
+      "difficulty": "expert",
+      "prompt": "What short nickname was given to the Manchester computer that ran a program stored in its memory in June 1948?",
+      "answer": "Baby",
+      "aliases": [
+        "Manchester Baby"
+      ],
+      "distractors": [
+        "Tiny",
+        "Minnie",
+        "Junior"
+      ],
+      "fillIn": true,
+      "explanation": "Tom Kilburn wrote the 17-instruction program, which looked for a number's highest factor.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-011",
+      "difficulty": "expert",
+      "prompt": "Who led the Cambridge team that built the EDSAC computer, which ran its first programs in May 1949?",
+      "answer": "Maurice Wilkes",
+      "aliases": [
+        "Wilkes"
+      ],
+      "distractors": [
+        "Freddie Williams",
+        "Tom Kilburn",
+        "Max Newman"
+      ],
+      "fillIn": true,
+      "explanation": "He received the second Turing Award, in 1967.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-012",
+      "difficulty": "expert",
+      "prompt": "Which British tea shop and catering company built its own office computer, LEO, in 1951?",
+      "answer": "J. Lyons and Co.",
+      "aliases": [
+        "Lyons",
+        "J Lyons",
+        "J. Lyons & Co",
+        "Lyons and Co",
+        "Joe Lyons"
+      ],
+      "distractors": [
+        "Twinings",
+        "Brooke Bond",
+        "Tetley"
+      ],
+      "fillIn": true,
+      "explanation": "Its first regular office job was working out the value of bakery goods.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-013",
+      "difficulty": "expert",
+      "prompt": "Which graduate student built an electronic computer with John Atanasoff at Iowa State College by 1942?",
+      "answer": "Clifford Berry",
+      "aliases": [
+        "Berry"
+      ],
+      "distractors": [
+        "Presper Eckert",
+        "Herman Goldstine",
+        "George Stibitz"
+      ],
+      "fillIn": false,
+      "explanation": "The machine used about 300 vacuum tubes and could solve sets of linear equations.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-014",
+      "difficulty": "expert",
+      "prompt": "Which German thinker designed the 'stepped reckoner', a calculating machine of the 1670s?",
+      "answer": "Gottfried Wilhelm Leibniz",
+      "aliases": [
+        "Leibniz",
+        "Leibnitz",
+        "Gottfried Leibniz"
+      ],
+      "distractors": [
+        "Wilhelm Schickard",
+        "Johannes Kepler",
+        "Leonhard Euler"
+      ],
+      "fillIn": true,
+      "explanation": "Its stepped drum was used in mechanical calculators into the twentieth century.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-015",
+      "difficulty": "expert",
+      "prompt": "What was the name of the hand-cranked, pepper mill-shaped pocket calculator designed by Curt Herzstark?",
+      "answer": "Curta",
+      "aliases": [],
+      "distractors": [
+        "Arithmometer",
+        "Comptometer",
+        "Addiator"
+      ],
+      "fillIn": false,
+      "explanation": "It was made in Liechtenstein from the late 1940s to the early 1970s.",
+      "tags": [
+        "gadgets",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Hewlett-Packard pocket calculator of 1972 could work out sines and logarithms at the press of a key?",
+      "answer": "HP-35",
+      "aliases": [
+        "HP 35",
+        "HP35"
+      ],
+      "distractors": [
+        "HP-12C",
+        "HP-65",
+        "HP-80"
+      ],
+      "fillIn": false,
+      "explanation": "It was named for its number of keys.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-x-017",
+      "difficulty": "expert",
+      "prompt": "Which IBM computer of 1956 introduced the moving-head hard disk drive?",
+      "answer": "IBM 305 RAMAC",
+      "aliases": [
+        "RAMAC",
+        "305 RAMAC",
+        "IBM RAMAC",
+        "IBM 305"
+      ],
+      "distractors": [
+        "IBM 701",
+        "IBM 1401",
+        "IBM 650"
+      ],
+      "fillIn": false,
+      "explanation": "Its disk unit used fifty 24-inch platters to store about five million characters.",
+      "tags": [
+        "storage",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-018",
+      "difficulty": "expert",
+      "prompt": "Which statistician did Claude Shannon credit in 1948 with suggesting the word 'bit' for a binary digit?",
+      "answer": "John Tukey",
+      "aliases": [
+        "Tukey",
+        "John W. Tukey"
+      ],
+      "distractors": [
+        "Harry Nyquist",
+        "Ralph Hartley",
+        "Richard Hamming"
+      ],
+      "fillIn": false,
+      "explanation": "He also helped to devise the fast Fourier transform algorithm published in 1965.",
+      "tags": [
+        "pioneers",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-019",
+      "difficulty": "expert",
+      "prompt": "Who coined the word 'byte' in 1956 while working on IBM's Stretch computer?",
+      "answer": "Werner Buchholz",
+      "aliases": [
+        "Buchholz"
+      ],
+      "distractors": [
+        "Gene Amdahl",
+        "Fred Brooks",
+        "Bob Bemer"
+      ],
+      "fillIn": true,
+      "explanation": "He changed the spelling from 'bite' to avoid confusion with 'bit'.",
+      "tags": [
+        "pioneers",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-x-020",
+      "difficulty": "expert",
+      "prompt": "Which 1726 novel gave computing the terms 'big-endian' and 'little-endian', for the order of bytes?",
+      "answer": "Gulliver's Travels",
+      "aliases": [
+        "Gullivers Travels"
+      ],
+      "distractors": [
+        "Robinson Crusoe",
+        "Moll Flanders",
+        "Tristram Shandy"
+      ],
+      "fillIn": true,
+      "explanation": "Danny Cohen borrowed the terms in a 1980 paper called 'On Holy Wars and a Plea for Peace'.",
+      "tags": [
+        "programming",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Bell Labs mathematician published a pioneering error-correcting code in 1950?",
+      "answer": "Richard Hamming",
+      "aliases": [
+        "Hamming"
+      ],
+      "distractors": [
+        "Claude Shannon",
+        "David Huffman",
+        "Irving Reed"
+      ],
+      "fillIn": true,
+      "explanation": "The number of positions at which two codes differ is a 'distance' named after him.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Welsh computer scientist gave 'packet switching' its name in the 1960s?",
+      "answer": "Donald Davies",
+      "aliases": [
+        "Davies"
+      ],
+      "distractors": [
+        "Peter Kirstein",
+        "Paul Baran",
+        "Roger Scantlebury"
+      ],
+      "fillIn": true,
+      "explanation": "He worked at Britain's National Physical Laboratory.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-023",
+      "difficulty": "expert",
+      "prompt": "What were the packet-switching computers, ancestors of routers, in the internet's 1969 forerunner network called?",
+      "answer": "Interface Message Processors",
+      "aliases": [
+        "IMPs",
+        "IMP",
+        "Interface Message Processor"
+      ],
+      "distractors": [
+        "Terminal Control Programs",
+        "Network Relay Units",
+        "Packet Gateway Servers"
+      ],
+      "fillIn": true,
+      "explanation": "The company Bolt Beranek and Newman built them from Honeywell minicomputers.",
+      "tags": [
+        "internet",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-x-024",
+      "difficulty": "expert",
+      "prompt": "Who wrote RFC 1, the first in the 'Request for Comments' series of internet documents, in 1969?",
+      "answer": "Steve Crocker",
+      "aliases": [
+        "Stephen Crocker",
+        "Crocker"
+      ],
+      "distractors": [
+        "Vint Cerf",
+        "Charley Kline",
+        "Larry Roberts"
+      ],
+      "fillIn": true,
+      "explanation": "He was a graduate student at UCLA, and the document was titled 'Host Software'.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-025",
+      "difficulty": "expert",
+      "prompt": "Which experimental program of 1971 hopped between computers, displaying the message 'Catch me if you can'?",
+      "answer": "Creeper",
+      "aliases": [
+        "The Creeper"
+      ],
+      "distractors": [
+        "Reaper",
+        "Elk Cloner",
+        "Brain"
+      ],
+      "fillIn": false,
+      "explanation": "Bob Thomas of Bolt Beranek and Newman wrote it.",
+      "tags": [
+        "computing-history",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-026",
+      "difficulty": "expert",
+      "prompt": "What was the name of the early search tool from McGill University that indexed files on FTP servers?",
+      "answer": "Archie",
+      "aliases": [],
+      "distractors": [
+        "Jughead",
+        "Veronica",
+        "WebCrawler"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is the word 'archive' without the V.",
+      "tags": [
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Israeli company launched the instant messenger ICQ in 1996?",
+      "answer": "Mirabilis",
+      "aliases": [],
+      "distractors": [
+        "Check Point",
+        "Babylon",
+        "Comverse"
+      ],
+      "fillIn": true,
+      "explanation": "The program's name is a play on the words 'I seek you'.",
+      "tags": [
+        "internet",
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-x-028",
+      "difficulty": "expert",
+      "prompt": "Which comedy singing group appeared in one of the first photographs ever put on the web, in 1992?",
+      "answer": "Les Horribles Cernettes",
+      "aliases": [
+        "The Horrible CERN Girls",
+        "Horribles Cernettes",
+        "Cernettes"
+      ],
+      "distractors": [
+        "Fascinating Aïda",
+        "The Chromatics",
+        "The Klein Four Group"
+      ],
+      "fillIn": false,
+      "explanation": "Its name has the same initials as the Large Hadron Collider.",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-x-029",
+      "difficulty": "expert",
+      "prompt": "Which Netscape programmer devised, in 1994, the small files that let websites remember their visitors?",
+      "answer": "Lou Montulli",
+      "aliases": [
+        "Montulli"
+      ],
+      "distractors": [
+        "Jamie Zawinski",
+        "Eric Bina",
+        "John Resig"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier co-written a text-only browser called Lynx.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Norwegian proposed Cascading Style Sheets, the web's design language, in 1994?",
+      "answer": "Håkon Wium Lie",
+      "aliases": [
+        "Hakon Wium Lie",
+        "Wium Lie",
+        "Lie"
+      ],
+      "distractors": [
+        "Bert Bos",
+        "Jon von Tetzchner",
+        "Trygve Reenskaug"
+      ],
+      "fillIn": false,
+      "explanation": "He was working at CERN and later became chief technology officer of Opera.",
+      "tags": [
+        "pioneers",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-031",
+      "difficulty": "expert",
+      "prompt": "Which online magazine ran a pioneering group of banner advertisements in October 1994?",
+      "answer": "HotWired",
+      "aliases": [
+        "Hot Wired"
+      ],
+      "distractors": [
+        "Salon",
+        "Slate",
+        "Suck"
+      ],
+      "fillIn": true,
+      "explanation": "One for AT&T asked, 'Have you ever clicked your mouse right here?'",
+      "tags": [
+        "web-culture"
+      ]
+    },
+    {
+      "id": "tech-x-032",
+      "difficulty": "expert",
+      "prompt": "From which Linux desktop project's browser engine, KHTML, did Apple develop WebKit?",
+      "answer": "KDE",
+      "aliases": [
+        "K Desktop Environment"
+      ],
+      "distractors": [
+        "GNOME",
+        "Xfce",
+        "Enlightenment"
+      ],
+      "fillIn": false,
+      "explanation": "Apple announced its choice when it introduced the Safari browser in January 2003.",
+      "tags": [
+        "software",
+        "internet"
+      ]
+    },
+    {
+      "id": "tech-x-033",
+      "difficulty": "expert",
+      "prompt": "What was the name of IBM's touchscreen phone, sold from August 1994, that could also send faxes and email?",
+      "answer": "Simon",
+      "aliases": [
+        "IBM Simon",
+        "Simon Personal Communicator"
+      ],
+      "distractors": [
+        "Watson",
+        "Newton",
+        "Communicator"
+      ],
+      "fillIn": true,
+      "explanation": "BellSouth sold it in the United States.",
+      "tags": [
+        "phones"
+      ]
+    },
+    {
+      "id": "tech-x-034",
+      "difficulty": "expert",
+      "prompt": "Which company made the Rio PMP300, a portable MP3 player launched in 1998?",
+      "answer": "Diamond Multimedia",
+      "aliases": [
+        "Diamond"
+      ],
+      "distractors": [
+        "Creative Labs",
+        "SaeHan",
+        "Archos"
+      ],
+      "fillIn": true,
+      "explanation": "It had 32 megabytes of memory built in.",
+      "tags": [
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Japanese company made the J-SH04 camera phone, sold by J-Phone from November 2000?",
+      "answer": "Sharp",
+      "aliases": [],
+      "distractors": [
+        "Kyocera",
+        "Toshiba",
+        "Sanyo"
+      ],
+      "fillIn": true,
+      "explanation": "Its camera had a resolution of about 0.11 megapixels.",
+      "tags": [
+        "phones",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-x-036",
+      "difficulty": "expert",
+      "prompt": "For which computer teaching system were plasma display panels invented at the University of Illinois in 1964?",
+      "answer": "PLATO",
+      "aliases": [],
+      "distractors": [
+        "Logo",
+        "TICCIT",
+        "Multics"
+      ],
+      "fillIn": true,
+      "explanation": "Donald Bitzer, Gene Slottow and Robert Willson invented the display.",
+      "tags": [
+        "hardware",
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-037",
+      "difficulty": "expert",
+      "prompt": "How many times a second is the sound sampled on a standard audio CD?",
+      "answer": "44,100",
+      "aliases": [
+        "44100",
+        "44.1 thousand"
+      ],
+      "distractors": [
+        "22,050",
+        "48,000",
+        "96,000"
+      ],
+      "fillIn": false,
+      "explanation": "Each sample is stored as a 16-bit number for each of the two stereo channels.",
+      "tags": [
+        "storage",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-x-038",
+      "difficulty": "expert",
+      "prompt": "Which Intel computer architect is known as a co-inventor of USB?",
+      "answer": "Ajay Bhatt",
+      "aliases": [
+        "Bhatt"
+      ],
+      "distractors": [
+        "Vinod Dham",
+        "Pat Gelsinger",
+        "Gordon Moore"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by an actor in a 2009 Intel commercial about 'rock stars'.",
+      "tags": [
+        "pioneers",
+        "hardware"
+      ]
+    },
+    {
+      "id": "tech-x-039",
+      "difficulty": "expert",
+      "prompt": "Under which code name did Intel develop the connection later sold as Thunderbolt?",
+      "answer": "Light Peak",
+      "aliases": [
+        "Lightpeak"
+      ],
+      "distractors": [
+        "Sandy Bridge",
+        "Tiger Lake",
+        "Ivy Bridge"
+      ],
+      "fillIn": true,
+      "explanation": "Apple's MacBook Pro was fitted with the finished version in February 2011.",
+      "tags": [
+        "hardware",
+        "storage"
+      ]
+    },
+    {
+      "id": "tech-x-040",
+      "difficulty": "expert",
+      "prompt": "Which IBM researcher set out the relational model for databases in a 1970 paper?",
+      "answer": "Edgar F. Codd",
+      "aliases": [
+        "Codd",
+        "E. F. Codd",
+        "Ted Codd",
+        "Edgar Codd"
+      ],
+      "distractors": [
+        "Donald Chamberlin",
+        "Charles Bachman",
+        "Jim Gray"
+      ],
+      "fillIn": false,
+      "explanation": "The paper was called 'A Relational Model of Data for Large Shared Data Banks'.",
+      "tags": [
+        "pioneers",
+        "software"
+      ]
+    },
+    {
+      "id": "tech-x-041",
+      "difficulty": "expert",
+      "prompt": "Which programmer and trained linguist created the Perl language in 1987?",
+      "answer": "Larry Wall",
+      "aliases": [
+        "Wall"
+      ],
+      "distractors": [
+        "Yukihiro Matsumoto",
+        "Brian Kernighan",
+        "John Ousterhout"
+      ],
+      "fillIn": false,
+      "explanation": "A camel became linked with the language through the cover of a book he co-wrote.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-042",
+      "difficulty": "expert",
+      "prompt": "What did the name of the web programming language PHP originally stand for?",
+      "answer": "Personal Home Page",
+      "aliases": [
+        "Personal Home Page Tools"
+      ],
+      "distractors": [
+        "Public Hosting Protocol",
+        "Page Handling Program",
+        "Parallel Host Processing"
+      ],
+      "fillIn": true,
+      "explanation": "Rasmus Lerdorf created it to manage his own site.",
+      "tags": [
+        "acronyms",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Japanese programmer, nicknamed 'Matz', created the Ruby language in the 1990s?",
+      "answer": "Yukihiro Matsumoto",
+      "aliases": [
+        "Matsumoto"
+      ],
+      "distractors": [
+        "Shigetaka Kurita",
+        "Ken Sakamura",
+        "Masahiro Hara"
+      ],
+      "fillIn": true,
+      "explanation": "He has said that Ruby is designed for programmer happiness.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Linux distribution, started by Ian Murdock in 1993, names its releases after Toy Story characters?",
+      "answer": "Debian",
+      "aliases": [],
+      "distractors": [
+        "Slackware",
+        "Ubuntu",
+        "Gentoo"
+      ],
+      "fillIn": true,
+      "explanation": "Its name includes the first name of its founder.",
+      "tags": [
+        "software"
+      ]
+    },
+    {
+      "id": "tech-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Dutch computer scientist wrote the 1968 letter published as 'Go To Statement Considered Harmful'?",
+      "answer": "Edsger Dijkstra",
+      "aliases": [
+        "Dijkstra",
+        "Edsger W. Dijkstra"
+      ],
+      "distractors": [
+        "Niklaus Wirth",
+        "Andrew Tanenbaum",
+        "Adriaan van Wijngaarden"
+      ],
+      "fillIn": true,
+      "explanation": "Niklaus Wirth, then an editor of the journal, supplied the famous title.",
+      "tags": [
+        "pioneers",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-046",
+      "difficulty": "expert",
+      "prompt": "Which 1960s language from the Norwegian Computing Center introduced classes and objects?",
+      "answer": "Simula",
+      "aliases": [
+        "Simula 67"
+      ],
+      "distractors": [
+        "Smalltalk",
+        "ALGOL",
+        "Modula"
+      ],
+      "fillIn": true,
+      "explanation": "Ole-Johan Dahl and Kristen Nygaard created it.",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-047",
+      "difficulty": "expert",
+      "prompt": "In which Italian town was the Arduino circuit board project born in 2005?",
+      "answer": "Ivrea",
+      "aliases": [],
+      "distractors": [
+        "Pavia",
+        "Cremona",
+        "Vicenza"
+      ],
+      "fillIn": true,
+      "explanation": "The board is named after a bar there, which in turn was named after a medieval king.",
+      "tags": [
+        "hardware",
+        "gadgets"
+      ]
+    },
+    {
+      "id": "tech-x-048",
+      "difficulty": "expert",
+      "prompt": "What was the smaller version of Alan Turing's computer design, which ran its first program in May 1950, called?",
+      "answer": "Pilot ACE",
+      "aliases": [
+        "Pilot Model ACE"
+      ],
+      "distractors": [
+        "Ferranti Mark 1",
+        "Harwell Dekatron",
+        "Elliott 152"
+      ],
+      "fillIn": true,
+      "explanation": "It was built at the National Physical Laboratory in England.",
+      "tags": [
+        "computing-history"
+      ]
+    },
+    {
+      "id": "tech-x-049",
+      "difficulty": "expert",
+      "prompt": "Which naval technology inspired the name of 'ping', the network testing program written in 1983?",
+      "answer": "Sonar",
+      "aliases": [],
+      "distractors": [
+        "Radar",
+        "Morse code",
+        "Depth charges"
+      ],
+      "fillIn": true,
+      "explanation": "Mike Muuss wrote it at the US Army's Ballistic Research Laboratory.",
+      "tags": [
+        "internet",
+        "programming"
+      ]
+    },
+    {
+      "id": "tech-x-050",
+      "difficulty": "expert",
+      "prompt": "Which Japanese designer created a set of 176 emoji for the phone company NTT DoCoMo in 1999?",
+      "answer": "Shigetaka Kurita",
+      "aliases": [
+        "Kurita"
+      ],
+      "distractors": [
+        "Susumu Kitagawa",
+        "Gunpei Yokoi",
+        "Naoto Fukasawa"
+      ],
+      "fillIn": true,
+      "explanation": "The Museum of Modern Art in New York added the set to its collection in 2016.",
+      "tags": [
+        "pioneers",
+        "phones"
+      ]
+    }
+  ]
+}

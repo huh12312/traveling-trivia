@@ -1,0 +1,3824 @@
+{
+  "id": "bluey",
+  "name": "Bluey",
+  "category": "animation",
+  "description": "Games, friends, family and favourite moments with the Heelers, from series 1 to 3.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "blu-e-001",
+      "difficulty": "easy",
+      "prompt": "What breed of dog is Bluey?",
+      "answer": "Blue Heeler",
+      "aliases": [
+        "Australian Cattle Dog",
+        "Cattle dog",
+        "Heeler"
+      ],
+      "distractors": [
+        "Border Collie",
+        "Kelpie",
+        "Beagle"
+      ],
+      "fillIn": true,
+      "explanation": "The breed is also called the Australian Cattle Dog, and it was bred to herd cattle.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-002",
+      "difficulty": "easy",
+      "prompt": "What is the name of Bluey's dad?",
+      "answer": "Bandit",
+      "aliases": [
+        "Bandit Heeler"
+      ],
+      "distractors": [
+        "Stripe",
+        "Frank",
+        "Pat"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Blue Heeler who often gets roped into his daughters' games.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the name of Bluey's mum?",
+      "answer": "Chilli",
+      "aliases": [
+        "Chilli Heeler",
+        "Chili"
+      ],
+      "distractors": [
+        "Trixie",
+        "Wendy",
+        "Brandy"
+      ],
+      "fillIn": true,
+      "explanation": "She plays along with the games, but she is usually the more level-headed parent.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the name of Bingo's favourite toy rabbit?",
+      "answer": "Floppy",
+      "aliases": [],
+      "distractors": [
+        "Polly Puppy",
+        "Bartlebee",
+        "Kimjim"
+      ],
+      "fillIn": false,
+      "explanation": "In 'Chickenrat', Bingo can't remember where she left this beloved toy at bedtime.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-e-005",
+      "difficulty": "easy",
+      "prompt": "In the game Keepy Uppy, which object must be kept off the ground?",
+      "answer": "A balloon",
+      "aliases": [],
+      "distractors": [
+        "A tennis ball",
+        "A pillow",
+        "A frisbee"
+      ],
+      "fillIn": true,
+      "explanation": "The girls ask their dad to make the game harder, and it ends in a chase outdoors.",
+      "tags": [
+        "games",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-e-006",
+      "difficulty": "easy",
+      "prompt": "What does the magic xylophone do to Bluey's dad when it is played?",
+      "answer": "It freezes him",
+      "aliases": [],
+      "distractors": [
+        "It makes him dance",
+        "It puts him to sleep",
+        "It turns him invisible"
+      ],
+      "fillIn": false,
+      "explanation": "The girls quarrel over whose turn it is, so the episode is about sharing and taking turns.",
+      "tags": [
+        "toys-and-objects",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-007",
+      "difficulty": "easy",
+      "prompt": "Which party game do the family play during Bluey's opening titles?",
+      "answer": "Musical statues",
+      "aliases": [
+        "Statues",
+        "Freeze dance",
+        "Musical freeze"
+      ],
+      "distractors": [
+        "Musical chairs",
+        "Pass the parcel",
+        "Hide and seek"
+      ],
+      "fillIn": true,
+      "explanation": "The theme tune stops and starts so that the dancers have to freeze.",
+      "tags": [
+        "music",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-008",
+      "difficulty": "easy",
+      "prompt": "In which Australian city do Bluey and her family live?",
+      "answer": "Brisbane",
+      "aliases": [
+        "Brisbane, Queensland"
+      ],
+      "distractors": [
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "fillIn": true,
+      "explanation": "It is the capital of Queensland, and real parks and landmarks there appear in the show.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-e-009",
+      "difficulty": "easy",
+      "prompt": "What is Bluey's dad's job?",
+      "answer": "Archaeologist",
+      "aliases": [
+        "Archeologist",
+        "Archaeology"
+      ],
+      "distractors": [
+        "Vet",
+        "Builder",
+        "Teacher"
+      ],
+      "fillIn": true,
+      "explanation": "In the short 'Archaeology', he gives a talk about a fossilised bone.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-010",
+      "difficulty": "easy",
+      "prompt": "In 'Taxi', Bluey drives her dad in a pretend taxi. Where is he in a rush to get to?",
+      "answer": "The airport",
+      "aliases": [
+        "An airport"
+      ],
+      "distractors": [
+        "The beach",
+        "The library",
+        "The hospital"
+      ],
+      "fillIn": true,
+      "explanation": "The trip keeps getting delayed, and when the car breaks down he has to run for his flight.",
+      "tags": [
+        "games",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the name of Muffin's little sister?",
+      "answer": "Socks",
+      "aliases": [
+        "Socks Heeler"
+      ],
+      "distractors": [
+        "Coco",
+        "Lulu",
+        "Dusty"
+      ],
+      "fillIn": true,
+      "explanation": "She walks on all fours and barks at first, then learns to walk and talk like her cousins.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-012",
+      "difficulty": "easy",
+      "prompt": "Which cheeky unicorn hand puppet keeps interrupting Bluey's bedtime story?",
+      "answer": "Unicorse",
+      "aliases": [],
+      "distractors": [
+        "Browny Bear",
+        "Shaun",
+        "Burger Dog"
+      ],
+      "fillIn": false,
+      "explanation": "Bluey's dad does the puppet's voice, and Bluey tries to teach it better manners.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-e-013",
+      "difficulty": "easy",
+      "prompt": "When Bluey and Bingo dress up as grannies, what is Bluey's granny called?",
+      "answer": "Janet",
+      "aliases": [
+        "Granny Janet"
+      ],
+      "distractors": [
+        "Rita",
+        "Gladys",
+        "Doreen"
+      ],
+      "fillIn": true,
+      "explanation": "Janet is a kind but forgetful granny, one of Bluey's best-known pretend characters.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-e-014",
+      "difficulty": "easy",
+      "prompt": "When Bluey and Bingo dress up as grannies, what is Bingo's granny called?",
+      "answer": "Rita",
+      "aliases": [
+        "Granny Rita"
+      ],
+      "distractors": [
+        "Janet",
+        "Gladys",
+        "Doreen"
+      ],
+      "fillIn": true,
+      "explanation": "She is mischievous and very hard of hearing.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-e-015",
+      "difficulty": "easy",
+      "prompt": "What is the name of Bluey's teacher at school?",
+      "answer": "Calypso",
+      "aliases": [],
+      "distractors": [
+        "Mrs Retriever",
+        "Wendy",
+        "Bella"
+      ],
+      "fillIn": true,
+      "explanation": "She is an Australian Shepherd who lets her class learn by playing.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "blu-e-016",
+      "difficulty": "easy",
+      "prompt": "What breed of dog is Bluey's friend Coco?",
+      "answer": "Poodle",
+      "aliases": [],
+      "distractors": [
+        "Dachshund",
+        "Beagle",
+        "Pug"
+      ],
+      "fillIn": true,
+      "explanation": "Her best friend is Indy.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-017",
+      "difficulty": "easy",
+      "prompt": "What breed of dog is Bluey's friend Chloe?",
+      "answer": "Dalmatian",
+      "aliases": [
+        "Dalmation"
+      ],
+      "distractors": [
+        "Beagle",
+        "Boxer",
+        "Poodle"
+      ],
+      "fillIn": true,
+      "explanation": "Chloe has a baby brother and loves tennis balls.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-018",
+      "difficulty": "easy",
+      "prompt": "Which of Bluey's school friends is a sausage dog?",
+      "answer": "Snickers",
+      "aliases": [],
+      "distractors": [
+        "Pretzel",
+        "Winton",
+        "Rusty"
+      ],
+      "fillIn": true,
+      "explanation": "Running is tricky on his short legs, but he is great at rolling.",
+      "tags": [
+        "friends",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-e-019",
+      "difficulty": "easy",
+      "prompt": "What is the name of Muffin's dad, who is Bluey's uncle?",
+      "answer": "Stripe",
+      "aliases": [
+        "Uncle Stripe",
+        "Stripe Heeler"
+      ],
+      "distractors": [
+        "Rad",
+        "Bob",
+        "Pat"
+      ],
+      "fillIn": true,
+      "explanation": "He is the youngest of three brothers.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-020",
+      "difficulty": "easy",
+      "prompt": "What kind of shop is Hammerbarn?",
+      "answer": "A hardware store",
+      "aliases": [
+        "Hardware shop",
+        "Home improvement store",
+        "DIY store"
+      ],
+      "distractors": [
+        "A toy shop",
+        "A supermarket",
+        "A bakery"
+      ],
+      "fillIn": true,
+      "explanation": "While they shop there, the girls build pretend homes in the huge trolley.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-e-021",
+      "difficulty": "easy",
+      "prompt": "In 'Sleepytime', where does Bingo travel in her dream?",
+      "answer": "Outer space",
+      "aliases": [
+        "Space",
+        "The solar system",
+        "Among the planets"
+      ],
+      "distractors": [
+        "The jungle",
+        "Under the sea",
+        "The desert"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo is trying to sleep all night in her own bed.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-022",
+      "difficulty": "easy",
+      "prompt": "Which flying animal does Bluey wish she could be when she doesn't want to go to bed?",
+      "answer": "A fruit bat",
+      "aliases": [
+        "Fruitbat",
+        "Bat",
+        "Flying fox"
+      ],
+      "distractors": [
+        "An owl",
+        "A moth",
+        "A firefly"
+      ],
+      "fillIn": true,
+      "explanation": "She likes the idea because the animal is awake all night.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-023",
+      "difficulty": "easy",
+      "prompt": "When Bluey's dad turns his hand into Shaun, what kind of bird is Shaun?",
+      "answer": "An emu",
+      "aliases": [],
+      "distractors": [
+        "A duck",
+        "A pelican",
+        "A kookaburra"
+      ],
+      "fillIn": true,
+      "explanation": "The girls want a pet, so their dad shows them how much work this one is.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-e-024",
+      "difficulty": "easy",
+      "prompt": "In 'Dance Mode', which last bite of Bingo's food does her dad eat?",
+      "answer": "A chip",
+      "aliases": [
+        "Hot chip",
+        "Chips",
+        "Fry",
+        "French fry",
+        "Fries"
+      ],
+      "distractors": [
+        "A sausage",
+        "A biscuit",
+        "A strawberry"
+      ],
+      "fillIn": true,
+      "explanation": "To make up for it, Bingo gets three turns at making her family dance.",
+      "tags": [
+        "food",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-025",
+      "difficulty": "easy",
+      "prompt": "In the episode 'Asparagus', what does Bluey's magic asparagus turn people into?",
+      "answer": "Animals",
+      "aliases": [
+        "Animal"
+      ],
+      "distractors": [
+        "Robots",
+        "Babies",
+        "Statues"
+      ],
+      "fillIn": true,
+      "explanation": "The episode begins with her dad trying to teach her table manners.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-026",
+      "difficulty": "easy",
+      "prompt": "In 'Shadowlands', which animals are said to be hiding in the sunny grass?",
+      "answer": "Crocodiles",
+      "aliases": [
+        "Crocodile",
+        "Crocs"
+      ],
+      "distractors": [
+        "Sharks",
+        "Snakes",
+        "Lions"
+      ],
+      "fillIn": true,
+      "explanation": "To stay safe, the players may only step on shadows.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-027",
+      "difficulty": "easy",
+      "prompt": "In 'Postman', what do the girls pretend the floor is made of?",
+      "answer": "Lava",
+      "aliases": [
+        "Hot lava"
+      ],
+      "distractors": [
+        "Ice",
+        "Quicksand",
+        "Water"
+      ],
+      "fillIn": true,
+      "explanation": "They have to cross the rooms without touching it while delivering a letter.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-028",
+      "difficulty": "easy",
+      "prompt": "In 'Pirates', which sea creature swallows Bluey and Bingo?",
+      "answer": "A whale",
+      "aliases": [],
+      "distractors": [
+        "A shark",
+        "An octopus",
+        "A crocodile"
+      ],
+      "fillIn": true,
+      "explanation": "Missy finds her courage and tickles it to rescue them.",
+      "tags": [
+        "games",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-029",
+      "difficulty": "easy",
+      "prompt": "In 'Muffin Cone', why does Muffin have to wear a cone?",
+      "answer": "To stop her sucking her thumb",
+      "aliases": [],
+      "distractors": [
+        "To stop her biting Socks",
+        "To keep the sun off",
+        "To stop her scratching"
+      ],
+      "fillIn": false,
+      "explanation": "While she wears it, the girls also use her cone as a traffic cone in their games.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-030",
+      "difficulty": "easy",
+      "prompt": "What is the name of the older of the two Labrador boys who live next door to Bluey?",
+      "answer": "Lucky",
+      "aliases": [],
+      "distractors": [
+        "Rusty",
+        "Jack",
+        "Winton"
+      ],
+      "fillIn": false,
+      "explanation": "He loves sport, and his dad often joins in the games next door.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-031",
+      "difficulty": "easy",
+      "prompt": "What breed of dog is Bluey's friend Mackenzie?",
+      "answer": "Border Collie",
+      "aliases": [
+        "Collie"
+      ],
+      "distractors": [
+        "Kelpie",
+        "German Shepherd",
+        "Beagle"
+      ],
+      "fillIn": true,
+      "explanation": "He is one of Bluey's friends from school.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-032",
+      "difficulty": "easy",
+      "prompt": "In 'Grannies', Bluey and Bingo disagree about whether grannies can do which dance?",
+      "answer": "The floss",
+      "aliases": [
+        "Flossing",
+        "Floss dance"
+      ],
+      "distractors": [
+        "The twist",
+        "The robot",
+        "The moonwalk"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey makes a video call to find out, then teaches the dance to a real granny.",
+      "tags": [
+        "story-moments",
+        "music"
+      ]
+    },
+    {
+      "id": "blu-e-033",
+      "difficulty": "easy",
+      "prompt": "In 'Daddy Robot', which job do the girls want the robot to do for them?",
+      "answer": "Tidy the playroom",
+      "aliases": [],
+      "distractors": [
+        "Cook the dinner",
+        "Wash the car",
+        "Mow the lawn"
+      ],
+      "fillIn": false,
+      "explanation": "When the robot goes wrong, they learn that they should clean up their own mess.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-e-034",
+      "difficulty": "easy",
+      "prompt": "In 'Hospital', which animal do Bluey and Bingo find inside their dad's tummy?",
+      "answer": "A cat",
+      "aliases": [],
+      "distractors": [
+        "A frog",
+        "A mouse",
+        "A duck"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey plays the doctor, and Bingo is the nurse.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-035",
+      "difficulty": "easy",
+      "prompt": "In 'The Sign', which two words are on the sign outside Bluey's house?",
+      "answer": "For Sale",
+      "aliases": [],
+      "distractors": [
+        "Garage Sale",
+        "No Parking",
+        "To Let"
+      ],
+      "fillIn": true,
+      "explanation": "The girls try to take it down because they think that will stop the family from moving.",
+      "tags": [
+        "places",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-036",
+      "difficulty": "easy",
+      "prompt": "What special event takes place in Bluey's backyard in 'The Sign'?",
+      "answer": "A wedding",
+      "aliases": [],
+      "distractors": [
+        "A birthday party",
+        "A school fair",
+        "A garage sale"
+      ],
+      "fillIn": true,
+      "explanation": "The bride drives away before it starts, so Bluey's mum and the girls go after her.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-e-037",
+      "difficulty": "easy",
+      "prompt": "What happens to the girls' desserts while they argue over fair licks in 'Ice Cream'?",
+      "answer": "They melt",
+      "aliases": [
+        "They melted",
+        "Melt",
+        "Melted"
+      ],
+      "distractors": [
+        "Seagulls take them",
+        "Their dad eats them",
+        "They fall in the sand"
+      ],
+      "fillIn": true,
+      "explanation": "Afterwards they agree on a more sensible way to share.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "blu-e-038",
+      "difficulty": "easy",
+      "prompt": "On which special night does the family play 'Verandah Santa'?",
+      "answer": "Christmas Eve",
+      "aliases": [
+        "The night before Christmas"
+      ],
+      "distractors": [
+        "New Year's Eve",
+        "Halloween",
+        "Boxing Day"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey gets cross and leaves Socks out of the game, then learns to be kind.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-039",
+      "difficulty": "easy",
+      "prompt": "In the episode 'Bob Bilby', what is Bob?",
+      "answer": "A puppet",
+      "aliases": [
+        "Hand puppet",
+        "Class puppet"
+      ],
+      "distractors": [
+        "A pet lizard",
+        "A robot",
+        "A balloon"
+      ],
+      "fillIn": true,
+      "explanation": "The children in Bingo's class take turns to bring him home for the weekend.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-e-040",
+      "difficulty": "easy",
+      "prompt": "What do Bluey and Bingo call their dad's mum?",
+      "answer": "Nana",
+      "aliases": [
+        "Nanna"
+      ],
+      "distractors": [
+        "Grandma",
+        "Granny",
+        "Oma"
+      ],
+      "fillIn": true,
+      "explanation": "When the girls visit her house, she lets them have what they want.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-041",
+      "difficulty": "easy",
+      "prompt": "In 'Tina', what is unusual about the girls' giant friend?",
+      "answer": "She is invisible",
+      "aliases": [
+        "Invisible",
+        "She is imaginary",
+        "Imaginary",
+        "She is not real"
+      ],
+      "distractors": [
+        "She can fly",
+        "She is a robot",
+        "She talks backwards"
+      ],
+      "fillIn": false,
+      "explanation": "The girls use her size to make their parents do as they are told.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-e-042",
+      "difficulty": "easy",
+      "prompt": "In 'Faceytalk', how do Bluey and Bingo talk to their cousins?",
+      "answer": "By video call",
+      "aliases": [],
+      "distractors": [
+        "By walkie-talkie",
+        "By letter",
+        "Through a tin-can phone"
+      ],
+      "fillIn": false,
+      "explanation": "Muffin hogs the drawing screen and won't give Socks a turn.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-e-043",
+      "difficulty": "easy",
+      "prompt": "In the episode 'Cricket', which friend of Bluey's can the dads not get out?",
+      "answer": "Rusty",
+      "aliases": [],
+      "distractors": [
+        "Jack",
+        "Mackenzie",
+        "Snickers"
+      ],
+      "fillIn": false,
+      "explanation": "He practises for hours at home, and with his big brother's friends.",
+      "tags": [
+        "games",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-044",
+      "difficulty": "easy",
+      "prompt": "In 'The Beach', what does Bluey find and take along the shore to show her mum?",
+      "answer": "A shell",
+      "aliases": [
+        "Seashell",
+        "Conch",
+        "Conch shell"
+      ],
+      "distractors": [
+        "A starfish",
+        "A crab",
+        "A message in a bottle"
+      ],
+      "fillIn": true,
+      "explanation": "She meets seagulls, crabs, a jellyfish and a pelican along the way.",
+      "tags": [
+        "story-moments",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-e-045",
+      "difficulty": "easy",
+      "prompt": "In 'Kids', where does the family go while Bluey pretends to be the mum?",
+      "answer": "The supermarket",
+      "aliases": [
+        "Grocery store",
+        "Grocery shop",
+        "Shops",
+        "Supermarket shopping"
+      ],
+      "distractors": [
+        "The beach",
+        "The library",
+        "The zoo"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo plays the baby, and their dad plays a very naughty son.",
+      "tags": [
+        "games",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-e-046",
+      "difficulty": "easy",
+      "prompt": "In 'Whale Watching', Bluey's mum plays the whale. What does her dad play?",
+      "answer": "The boat",
+      "aliases": [
+        "Ship"
+      ],
+      "distractors": [
+        "A submarine",
+        "A lighthouse",
+        "A shark"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey is the captain, and she promises Bingo the best tour ever.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-047",
+      "difficulty": "easy",
+      "prompt": "In 'Driving', what does Bluey's mum pretend to be while Bluey sits on her lap?",
+      "answer": "A car",
+      "aliases": [],
+      "distractors": [
+        "A horse",
+        "A bus",
+        "A plane"
+      ],
+      "fillIn": true,
+      "explanation": "Mum only has five minutes to spare for the game.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-e-048",
+      "difficulty": "easy",
+      "prompt": "In 'Pizza Girls', what are the girls' pretend pizzas made of?",
+      "answer": "Mud",
+      "aliases": [
+        "Dirt"
+      ],
+      "distractors": [
+        "Sand",
+        "Play dough",
+        "Cardboard"
+      ],
+      "fillIn": true,
+      "explanation": "They deliver them by pedal car, but its wheel keeps falling off.",
+      "tags": [
+        "games",
+        "food"
+      ]
+    },
+    {
+      "id": "blu-e-049",
+      "difficulty": "easy",
+      "prompt": "In 'Slide', what are Bingo and Lila careful not to squash on their water slide?",
+      "answer": "Bugs",
+      "aliases": [
+        "Insects",
+        "Bug",
+        "Insect"
+      ],
+      "distractors": [
+        "Flowers",
+        "Frogs",
+        "Toys"
+      ],
+      "fillIn": true,
+      "explanation": "They work together to help them cross the slide safely.",
+      "tags": [
+        "games",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-e-050",
+      "difficulty": "easy",
+      "prompt": "What kind of animal are Bluey and all of her family?",
+      "answer": "Dogs",
+      "aliases": [
+        "Dog"
+      ],
+      "distractors": [
+        "Bears",
+        "Cats",
+        "Rabbits"
+      ],
+      "fillIn": true,
+      "explanation": "Their friends and neighbours come in many different breeds.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of Bingo's kindy teacher?",
+      "answer": "Mrs Retriever",
+      "aliases": [
+        "Retriever"
+      ],
+      "distractors": [
+        "Pony Lady",
+        "Doreen",
+        "Wendy"
+      ],
+      "fillIn": true,
+      "explanation": "She is a Golden Retriever, and she taught Bluey too when Bluey was little.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "blu-m-002",
+      "difficulty": "medium",
+      "prompt": "What breed of dog is Bluey's friend Rusty?",
+      "answer": "Kelpie",
+      "aliases": [
+        "Australian Kelpie",
+        "Red Kelpie"
+      ],
+      "distractors": [
+        "Dingo",
+        "Boxer",
+        "Cocker Spaniel"
+      ],
+      "fillIn": true,
+      "explanation": "He enjoys Army games, using what he has learned from his soldier dad.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-003",
+      "difficulty": "medium",
+      "prompt": "What breed of dog is Bluey's friend Honey?",
+      "answer": "Beagle",
+      "aliases": [],
+      "distractors": [
+        "Basset Hound",
+        "Boxer",
+        "Corgi"
+      ],
+      "fillIn": true,
+      "explanation": "Honey wears round glasses, just like her parents.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-004",
+      "difficulty": "medium",
+      "prompt": "What breed of dog is Bluey's friend Indy?",
+      "answer": "Afghan Hound",
+      "aliases": [
+        "Afghan"
+      ],
+      "distractors": [
+        "Saluki",
+        "Greyhound",
+        "Borzoi"
+      ],
+      "fillIn": true,
+      "explanation": "Indy has a strict diet and helps at her mum's stall selling gluten-free treats.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-005",
+      "difficulty": "medium",
+      "prompt": "What breed of dog is Bluey's friend Winton?",
+      "answer": "Bulldog",
+      "aliases": [
+        "English Bulldog"
+      ],
+      "distractors": [
+        "Boxer",
+        "Pug",
+        "Mastiff"
+      ],
+      "fillIn": true,
+      "explanation": "He is learning about personal space, because he likes to stand very close to people.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-006",
+      "difficulty": "medium",
+      "prompt": "What breed of dog is Bluey's neighbour Judo?",
+      "answer": "Chow Chow",
+      "aliases": [
+        "Chow"
+      ],
+      "distractors": [
+        "Akita",
+        "Samoyed",
+        "Pomeranian"
+      ],
+      "fillIn": true,
+      "explanation": "In 'Dirt', she is not allowed to play in the soil because her coat must stay clean.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-007",
+      "difficulty": "medium",
+      "prompt": "Which shy Maltese becomes Bingo's best friend at kindy?",
+      "answer": "Lila",
+      "aliases": [],
+      "distractors": [
+        "Missy",
+        "Juniper",
+        "Zara"
+      ],
+      "fillIn": true,
+      "explanation": "They meet in 'Daddy Dropoff', and a glimpse of the future shows them still friends.",
+      "tags": [
+        "friends",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-m-008",
+      "difficulty": "medium",
+      "prompt": "Which noisy toy distracts Bluey in 'Hide and Seek'?",
+      "answer": "Chattermax",
+      "aliases": [],
+      "distractors": [
+        "Mr Monkeyjocks",
+        "Kimjim",
+        "Bartlebee"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey can't switch it off, and her family are left waiting in their hiding places.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-009",
+      "difficulty": "medium",
+      "prompt": "Which special toy of Bluey's does Socks chew in 'Horsey Ride'?",
+      "answer": "Polly Puppy",
+      "aliases": [
+        "Polly"
+      ],
+      "distractors": [
+        "Kimjim",
+        "Bartlebee",
+        "Mr Monkeyjocks"
+      ],
+      "fillIn": true,
+      "explanation": "The cousins stage a horsey wedding to distract Socks from chewing the toy.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the name of the big toy dog Bluey is given in 'Christmas Swim'?",
+      "answer": "Bartlebee",
+      "aliases": [
+        "Bartleby"
+      ],
+      "distractors": [
+        "Polly Puppy",
+        "Mr Monkeyjocks",
+        "Kimjim"
+      ],
+      "fillIn": true,
+      "explanation": "The family are too rough with him, and he ends up soaking wet with a broken arm.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-011",
+      "difficulty": "medium",
+      "prompt": "Which French-speaking boy does Bluey make friends with in 'Camping'?",
+      "answer": "Jean-Luc",
+      "aliases": [],
+      "distractors": [
+        "Dougie",
+        "Banjo",
+        "Hercules"
+      ],
+      "fillIn": true,
+      "explanation": "They can't understand each other's words, but they play together anyway.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-012",
+      "difficulty": "medium",
+      "prompt": "Which film do Bluey and Bingo go to see at the cinema in 'Movies'?",
+      "answer": "Chunky Chimp",
+      "aliases": [],
+      "distractors": [
+        "Burger Dog",
+        "Cat Squad",
+        "K9 News"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey is worried that it will be too scary, but Bingo is the one who causes trouble.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-m-013",
+      "difficulty": "medium",
+      "prompt": "Which missing part of the order does Bluey's dad have to wait for in 'Takeaway'?",
+      "answer": "Spring rolls",
+      "aliases": [
+        "Spring roll"
+      ],
+      "distractors": [
+        "Fried rice",
+        "Prawn crackers",
+        "Dumplings"
+      ],
+      "fillIn": true,
+      "explanation": "While he waits, the girls play with a tap outside the restaurant.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "blu-m-014",
+      "difficulty": "medium",
+      "prompt": "In 'Rug Island', which drawing things become bananas, a campfire and a snake?",
+      "answer": "Felt pens",
+      "aliases": [
+        "Felt tip pens",
+        "Pens",
+        "Markers",
+        "Felt tips",
+        "Marker pens",
+        "Textas",
+        "Coloured pens"
+      ],
+      "distractors": [
+        "Paintbrushes",
+        "Chalks",
+        "Crayons"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo gives one to her dad to keep when he has to leave the island for work.",
+      "tags": [
+        "games",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-015",
+      "difficulty": "medium",
+      "prompt": "In 'Duck Cake', which part of the birthday cake does Bluey's dad drop on the floor?",
+      "answer": "The duck's head",
+      "aliases": [
+        "Head",
+        "Duck head"
+      ],
+      "distractors": [
+        "The duck's tail",
+        "The duck's wing",
+        "The duck's feet"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey sees how defeated he looks, so she cleans up and helps him fix it.",
+      "tags": [
+        "food",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-016",
+      "difficulty": "medium",
+      "prompt": "In 'Ticklecrabs', which bird does Bluey's mum become to rescue Dad from the crabs?",
+      "answer": "A seagull",
+      "aliases": [
+        "Gull"
+      ],
+      "distractors": [
+        "A pelican",
+        "An eagle",
+        "A kookaburra"
+      ],
+      "fillIn": true,
+      "explanation": "Dad has brought the crabs home from a pretend beach, and they will not stop tickling him.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-m-017",
+      "difficulty": "medium",
+      "prompt": "What is the name of Muffin's mum, who is Bluey's aunt?",
+      "answer": "Trixie",
+      "aliases": [
+        "Aunt Trixie",
+        "Trixie Heeler",
+        "Auntie Trixie"
+      ],
+      "distractors": [
+        "Brandy",
+        "Wendy",
+        "Janelle"
+      ],
+      "fillIn": true,
+      "explanation": "She plays hockey with Bluey's mum.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the name of Bluey's godmother?",
+      "answer": "Frisky",
+      "aliases": [
+        "Aunt Frisky",
+        "Auntie Frisky"
+      ],
+      "distractors": [
+        "Trixie",
+        "Brandy",
+        "Wendy"
+      ],
+      "fillIn": true,
+      "explanation": "She is a cocker spaniel and an old friend of Bluey's mum.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-m-019",
+      "difficulty": "medium",
+      "prompt": "Which of Bluey's relatives gets married in 'The Sign'?",
+      "answer": "Uncle Rad",
+      "aliases": [
+        "Uncle Radley",
+        "Radley",
+        "Rad"
+      ],
+      "distractors": [
+        "Uncle Stripe",
+        "Aunt Brandy",
+        "Grandad"
+      ],
+      "fillIn": false,
+      "explanation": "He met his bride when they were both booked to babysit Bluey and Bingo on the same night.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-m-020",
+      "difficulty": "medium",
+      "prompt": "In 'Onesies', which animal does Bingo's outfit make her act like?",
+      "answer": "A cheetah",
+      "aliases": [],
+      "distractors": [
+        "A tiger",
+        "A crocodile",
+        "A monkey"
+      ],
+      "fillIn": true,
+      "explanation": "The outfits are presents from Bluey's aunt, who has come to visit.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-021",
+      "difficulty": "medium",
+      "prompt": "What is the name of Bluey's aunt who comes to visit in 'Onesies'?",
+      "answer": "Brandy",
+      "aliases": [
+        "Aunt Brandy",
+        "Auntie Brandy",
+        "Brandy Cattle"
+      ],
+      "distractors": [
+        "Trixie",
+        "Wendy",
+        "Janelle"
+      ],
+      "fillIn": true,
+      "explanation": "She is the sister of Bluey's mum, and they have not seen each other for four years.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-m-022",
+      "difficulty": "medium",
+      "prompt": "In 'Pass the Parcel', where does the dad next door say the prize should be?",
+      "answer": "Only in the middle",
+      "aliases": [],
+      "distractors": [
+        "In every layer",
+        "Under the table",
+        "In a party bag"
+      ],
+      "fillIn": false,
+      "explanation": "Those are the rules he grew up with, but the children are not used to them.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-m-023",
+      "difficulty": "medium",
+      "prompt": "What do Bluey and Bingo call their pretend money?",
+      "answer": "Dollarbucks",
+      "aliases": [
+        "Dollar bucks",
+        "Dollarbuck"
+      ],
+      "distractors": [
+        "Quid",
+        "Doubloons",
+        "Smackers"
+      ],
+      "fillIn": true,
+      "explanation": "In 2024 the Royal Australian Mint released collectable one-dollar coins under the same name.",
+      "tags": [
+        "games",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-024",
+      "difficulty": "medium",
+      "prompt": "Which tiny friend helps tip Bluey's dad off the seesaw in 'Seesaw'?",
+      "answer": "Pom Pom",
+      "aliases": [
+        "PomPom"
+      ],
+      "distractors": [
+        "Buddy",
+        "Lulu",
+        "Missy"
+      ],
+      "fillIn": true,
+      "explanation": "She is a Pomeranian, and the smallest of the friends at the park.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-025",
+      "difficulty": "medium",
+      "prompt": "In 'The Quiet Game', how do the girls tell their dad which toy to buy?",
+      "answer": "By miming",
+      "aliases": [],
+      "distractors": [
+        "By drawing a picture",
+        "By writing a note",
+        "By singing"
+      ],
+      "fillIn": false,
+      "explanation": "He invented a no-talking game to get some peace, and they refuse to stop playing it.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-m-026",
+      "difficulty": "medium",
+      "prompt": "In the minisode 'Burger Dog', what does Dad say has happened to his phone?",
+      "answer": "The battery has run out",
+      "aliases": [],
+      "distractors": [
+        "He has lost it",
+        "The screen is broken",
+        "He left it at work"
+      ],
+      "fillIn": false,
+      "explanation": "He finds the song annoying, but a call from Mum gives him away.",
+      "tags": [
+        "music",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-027",
+      "difficulty": "medium",
+      "prompt": "What name does Bluey give the troublesome balloon in 'Mum School'?",
+      "answer": "Greeny",
+      "aliases": [
+        "Greenie"
+      ],
+      "distractors": [
+        "Flappy",
+        "Kimjim",
+        "Chattermax"
+      ],
+      "fillIn": true,
+      "explanation": "A hair dryer accidentally sends this balloon floating away outside.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-028",
+      "difficulty": "medium",
+      "prompt": "Which swooping bird do Bingo and her dad have to get past in 'Curry Quest'?",
+      "answer": "A magpie",
+      "aliases": [],
+      "distractors": [
+        "A kookaburra",
+        "An ibis",
+        "A cockatoo"
+      ],
+      "fillIn": true,
+      "explanation": "It is guarding its nest in the park.",
+      "tags": [
+        "story-moments",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-m-029",
+      "difficulty": "medium",
+      "prompt": "In 'Markets', who gave Bluey the five dollars she has to spend?",
+      "answer": "The tooth fairy",
+      "aliases": [],
+      "distractors": [
+        "Nana",
+        "Father Christmas",
+        "Mackenzie's mum"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey and Indy find it hard to agree on something they can both enjoy.",
+      "tags": [
+        "places",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-030",
+      "difficulty": "medium",
+      "prompt": "At the markets, what kind of animals are Buttermilk and Biscuits?",
+      "answer": "Horses",
+      "aliases": [
+        "Ponies",
+        "Horse",
+        "Pony"
+      ],
+      "distractors": [
+        "Goats",
+        "Cows",
+        "Rabbits"
+      ],
+      "fillIn": true,
+      "explanation": "The Pony Lady takes them to markets and birthday parties.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-m-031",
+      "difficulty": "medium",
+      "prompt": "In 'Stickbird', what happens to Bingo's sculpture on the beach?",
+      "answer": "Older kids wreck it",
+      "aliases": [],
+      "distractors": [
+        "A wave washes it away",
+        "A seagull steals it",
+        "Her dad treads on it"
+      ],
+      "fillIn": false,
+      "explanation": "Bluey helps her to throw her sad feelings away.",
+      "tags": [
+        "places",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-032",
+      "difficulty": "medium",
+      "prompt": "In 'Rain', what does Bluey try to build in the flooded front yard?",
+      "answer": "A dam",
+      "aliases": [],
+      "distractors": [
+        "A bridge",
+        "A raft",
+        "A water wheel"
+      ],
+      "fillIn": true,
+      "explanation": "She keeps tracking mud into the house, until her mum comes out to help her.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-m-033",
+      "difficulty": "medium",
+      "prompt": "What is the name of Muffin's grouchy granny?",
+      "answer": "Gladys",
+      "aliases": [
+        "Granny Gladys"
+      ],
+      "distractors": [
+        "Janet",
+        "Rita",
+        "Doreen"
+      ],
+      "fillIn": true,
+      "explanation": "She takes over an old mobility scooter at a neighbour's garage sale.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-m-034",
+      "difficulty": "medium",
+      "prompt": "In 'Grannies', which food does Bingo's granny say she has slipped on?",
+      "answer": "Beans",
+      "aliases": [
+        "Baked beans",
+        "Her beans"
+      ],
+      "distractors": [
+        "Carrots",
+        "Jelly",
+        "Porridge"
+      ],
+      "fillIn": true,
+      "explanation": "The girls' granny game continues in 'Bus' and 'Granny Mobile'.",
+      "tags": [
+        "pretend-characters",
+        "food"
+      ]
+    },
+    {
+      "id": "blu-m-035",
+      "difficulty": "medium",
+      "prompt": "In 'Fancy Restaurant', what do the girls hope their mum and dad will do?",
+      "answer": "Kiss",
+      "aliases": [
+        "Smoochy kiss",
+        "Have a kiss"
+      ],
+      "distractors": [
+        "Dance",
+        "Sing",
+        "Wash up"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo is the chef, and Bluey waits on the two diners.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-036",
+      "difficulty": "medium",
+      "prompt": "When Dad plays an estate agent selling the grannies' house, what does Bingo's granny hide under to play a ghost?",
+      "answer": "A washing basket",
+      "aliases": [
+        "Laundry basket",
+        "Clothes basket",
+        "Laundry hamper",
+        "Washing hamper",
+        "Basket"
+      ],
+      "distractors": [
+        "A bed sheet",
+        "A blanket",
+        "A cardboard box"
+      ],
+      "fillIn": true,
+      "explanation": "The episode is 'Ghostbasket', and the haunting is meant to stop the house from being sold.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-m-037",
+      "difficulty": "medium",
+      "prompt": "In the episode 'Chest', which board game is Bluey's dad trying to teach the girls?",
+      "answer": "Chess",
+      "aliases": [],
+      "distractors": [
+        "Snakes and Ladders",
+        "Backgammon",
+        "Monopoly"
+      ],
+      "fillIn": true,
+      "explanation": "Mum tells him to work on the girls' hearts for now, not their heads.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-m-038",
+      "difficulty": "medium",
+      "prompt": "In 'The Sleepover', overtired Muffin says she is the queen of which bird?",
+      "answer": "Flamingo",
+      "aliases": [
+        "Flamingos",
+        "Flamingo Queen"
+      ],
+      "distractors": [
+        "Penguin",
+        "Peacock",
+        "Pelican"
+      ],
+      "fillIn": true,
+      "explanation": "Muffin has missed her nap, so she is far too tired to behave.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-039",
+      "difficulty": "medium",
+      "prompt": "In 'Charades', Bingo acts something out and Muffin insists on being one too. What is it?",
+      "answer": "A ballerina",
+      "aliases": [
+        "Ballet dancer"
+      ],
+      "distractors": [
+        "A mermaid",
+        "A cowgirl",
+        "A fairy"
+      ],
+      "fillIn": true,
+      "explanation": "Muffin won't perform without the right music and a tutu.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-m-040",
+      "difficulty": "medium",
+      "prompt": "In 'Hammerbarn', what does Bluey's dad want after seeing the one next door?",
+      "answer": "A pizza oven",
+      "aliases": [],
+      "distractors": [
+        "A trampoline",
+        "A swimming pool",
+        "A lawnmower"
+      ],
+      "fillIn": true,
+      "explanation": "While he shops for it, Bluey is jealous of the things in Bingo's half of the trolley.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-m-041",
+      "difficulty": "medium",
+      "prompt": "In 'Hammerbarn', the girls choose husbands for their pretend homes. What are they?",
+      "answer": "Garden gnomes",
+      "aliases": [
+        "Gnomes",
+        "Garden gnome",
+        "Gnome"
+      ],
+      "distractors": [
+        "Scarecrows",
+        "Pot plants",
+        "Toy horses"
+      ],
+      "fillIn": true,
+      "explanation": "Only one of the two husbands survives the shopping trip.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-042",
+      "difficulty": "medium",
+      "prompt": "Which giant roadside attraction does the family stop to see in 'Road Trip'?",
+      "answer": "The Big Peanut",
+      "aliases": [
+        "Peanut",
+        "A giant peanut"
+      ],
+      "distractors": [
+        "The Big Pineapple",
+        "The Big Banana",
+        "The Big Prawn"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey's dad has been trying to stay ahead of a slow convoy of Grey Nomads.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-m-043",
+      "difficulty": "medium",
+      "prompt": "In 'Tradies', what are the two workers building in Bluey's backyard?",
+      "answer": "A fishpond",
+      "aliases": [
+        "Fish pond",
+        "A pond"
+      ],
+      "distractors": [
+        "A tree house",
+        "A deck",
+        "A shed"
+      ],
+      "fillIn": true,
+      "explanation": "The girls hide and watch the workers, and by the end they are all friends.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-m-044",
+      "difficulty": "medium",
+      "prompt": "For which stuffed toy do the girls build a huge cushion house in 'Cubby'?",
+      "answer": "Kimjim",
+      "aliases": [
+        "Kim Jim"
+      ],
+      "distractors": [
+        "Floppy",
+        "Polly Puppy",
+        "Bartlebee"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey's dad gets lost in the maze of rooms.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-045",
+      "difficulty": "medium",
+      "prompt": "Which musician is the voice of Bluey's dad?",
+      "answer": "David McCormack",
+      "aliases": [
+        "Dave McCormack",
+        "McCormack"
+      ],
+      "distractors": [
+        "Patrick Brammall",
+        "Anthony Field",
+        "Joff Bush"
+      ],
+      "fillIn": true,
+      "explanation": "He uses his own natural voice for the part and records it in Sydney.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-m-046",
+      "difficulty": "medium",
+      "prompt": "Who created the TV series Bluey?",
+      "answer": "Joe Brumm",
+      "aliases": [
+        "Brumm",
+        "Joseph Brumm"
+      ],
+      "distractors": [
+        "Daley Pearson",
+        "Charlie Aspinwall",
+        "Richard Jeffery"
+      ],
+      "fillIn": true,
+      "explanation": "He drew on his own experience of raising two daughters.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-m-047",
+      "difficulty": "medium",
+      "prompt": "Which composer wrote Bluey's theme tune?",
+      "answer": "Joff Bush",
+      "aliases": [
+        "Bush"
+      ],
+      "distractors": [
+        "Daley Pearson",
+        "Dan Brumm",
+        "Joe Brumm"
+      ],
+      "fillIn": true,
+      "explanation": "He also voices the Busker, a musical dog who is modelled on him.",
+      "tags": [
+        "behind-the-scenes",
+        "music"
+      ]
+    },
+    {
+      "id": "blu-m-048",
+      "difficulty": "medium",
+      "prompt": "In the minisode 'Muffin Unboxing', which toy does Muffin unwrap?",
+      "answer": "A dump truck",
+      "aliases": [
+        "Truck",
+        "Tip truck"
+      ],
+      "distractors": [
+        "A fire engine",
+        "A toy pony",
+        "A police car"
+      ],
+      "fillIn": true,
+      "explanation": "Her dad films the whole thing.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-m-049",
+      "difficulty": "medium",
+      "prompt": "What colour is Bluey's friend Coco?",
+      "answer": "Pink",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Brown",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "She has older brothers and sisters, and she sometimes finds it hard to follow the rules of a game.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-m-050",
+      "difficulty": "medium",
+      "prompt": "In the episode 'Space', to which planet are Mackenzie, Rusty and Jack pretending to fly?",
+      "answer": "Mars",
+      "aliases": [],
+      "distractors": [
+        "Saturn",
+        "Venus",
+        "Neptune"
+      ],
+      "fillIn": true,
+      "explanation": "The children are in a rocket ship, but Mackenzie keeps heading off towards a black hole.",
+      "tags": [
+        "games",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the first name of Bluey's grandad, her mum's father?",
+      "answer": "Mort",
+      "aliases": [
+        "Mort Cattle",
+        "Mortimer"
+      ],
+      "distractors": [
+        "Bob",
+        "Maynard",
+        "Frank"
+      ],
+      "fillIn": true,
+      "explanation": "He was in the army, and in retirement he enjoys canoeing and bushwalking.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-h-002",
+      "difficulty": "hard",
+      "prompt": "What surname does Bluey's grandad on her mum's side have?",
+      "answer": "Cattle",
+      "aliases": [],
+      "distractors": [
+        "Kelpie",
+        "Retriever",
+        "Shepherd"
+      ],
+      "fillIn": true,
+      "explanation": "In 'Grandad', he is supposed to be resting after an illness.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-h-003",
+      "difficulty": "hard",
+      "prompt": "Where did Bluey's Uncle Rad use to work, far away from his family?",
+      "answer": "On an oil rig",
+      "aliases": [
+        "Oil rig"
+      ],
+      "distractors": [
+        "On a cruise ship",
+        "In a gold mine",
+        "On a cattle station"
+      ],
+      "fillIn": true,
+      "explanation": "By the end of 'The Sign', he has decided to stay in Brisbane.",
+      "tags": [
+        "family",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-h-004",
+      "difficulty": "hard",
+      "prompt": "In 'The Sign', we learn that Grandpa Bob has been away in which country?",
+      "answer": "India",
+      "aliases": [],
+      "distractors": [
+        "Nepal",
+        "Japan",
+        "Italy"
+      ],
+      "fillIn": true,
+      "explanation": "He went there to find himself, and returns in time for the wedding.",
+      "tags": [
+        "family",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-h-005",
+      "difficulty": "hard",
+      "prompt": "In 'Mini Bluey', what do the girls use to turn Bingo blue?",
+      "answer": "Chalk",
+      "aliases": [
+        "Blue chalk",
+        "Hair chalk"
+      ],
+      "distractors": [
+        "Face paint",
+        "Felt pens",
+        "Food colouring"
+      ],
+      "fillIn": true,
+      "explanation": "It starts when their dad remarks on how different the two sisters are.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-h-006",
+      "difficulty": "hard",
+      "prompt": "What breed of dog is Juniper, one of Bingo's kindy classmates?",
+      "answer": "Shiba Inu",
+      "aliases": [
+        "Shiba"
+      ],
+      "distractors": [
+        "Akita",
+        "Basenji",
+        "Samoyed"
+      ],
+      "fillIn": true,
+      "explanation": "She first appears in the episode 'Bob Bilby'.",
+      "tags": [
+        "friends",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-007",
+      "difficulty": "hard",
+      "prompt": "What breed of dog is Bingo's shy kindy friend Missy?",
+      "answer": "Australian Terrier",
+      "aliases": [
+        "Aussie Terrier"
+      ],
+      "distractors": [
+        "Yorkshire Terrier",
+        "Cairn Terrier",
+        "Scottish Terrier"
+      ],
+      "fillIn": true,
+      "explanation": "She is working on being braver with help from her friends.",
+      "tags": [
+        "friends",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-008",
+      "difficulty": "hard",
+      "prompt": "What breed of dog is Doreen, one of Bluey's neighbours?",
+      "answer": "Great Pyrenees",
+      "aliases": [
+        "Pyrenean Mountain Dog",
+        "Pyrenees"
+      ],
+      "distractors": [
+        "Saint Bernard",
+        "Newfoundland",
+        "Old English Sheepdog"
+      ],
+      "fillIn": true,
+      "explanation": "She holds a garage sale in the episode 'Granny Mobile'.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-009",
+      "difficulty": "hard",
+      "prompt": "What breed is Hercules, who wants to play motorbikes in 'Circus'?",
+      "answer": "Saint Bernard",
+      "aliases": [
+        "St Bernard"
+      ],
+      "distractors": [
+        "Great Dane",
+        "Mastiff",
+        "Newfoundland"
+      ],
+      "fillIn": true,
+      "explanation": "He is the motorbike, and he expects his smaller friends to be the jumps.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-010",
+      "difficulty": "hard",
+      "prompt": "What breed is Alfie, the shop assistant who helps out in 'The Quiet Game'?",
+      "answer": "Dingo",
+      "aliases": [],
+      "distractors": [
+        "Kelpie",
+        "Foxhound",
+        "Whippet"
+      ],
+      "fillIn": true,
+      "explanation": "He is a new clerk at the toy shop when Bluey's dad asks for his help.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-h-011",
+      "difficulty": "hard",
+      "prompt": "Which treat does Rusty's dad bring that Jack loves in 'Army'?",
+      "answer": "Condensed milk",
+      "aliases": [],
+      "distractors": [
+        "Fairy bread",
+        "Lamingtons",
+        "Honeycomb"
+      ],
+      "fillIn": true,
+      "explanation": "Rusty's dad is a soldier, and he brings some home from patrol.",
+      "tags": [
+        "food",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-012",
+      "difficulty": "hard",
+      "prompt": "From which country did Bluey's friend Mackenzie move to Australia?",
+      "answer": "New Zealand",
+      "aliases": [
+        "NZ",
+        "Aotearoa"
+      ],
+      "distractors": [
+        "England",
+        "Canada",
+        "South Africa"
+      ],
+      "fillIn": true,
+      "explanation": "His family support the All Blacks.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-013",
+      "difficulty": "hard",
+      "prompt": "Which country does Bluey's camping friend Jean-Luc come from?",
+      "answer": "Canada",
+      "aliases": [],
+      "distractors": [
+        "France",
+        "Belgium",
+        "Switzerland"
+      ],
+      "fillIn": true,
+      "explanation": "He later learns English and meets Bluey again when they are older.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-014",
+      "difficulty": "hard",
+      "prompt": "What is the name of the sign language that Dougie uses in 'Turtleboy'?",
+      "answer": "Auslan",
+      "aliases": [
+        "Australian Sign Language"
+      ],
+      "distractors": [
+        "Makaton",
+        "British Sign Language",
+        "American Sign Language"
+      ],
+      "fillIn": true,
+      "explanation": "Dougie finds the same lost toy at the playground that Bingo has been playing with.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-015",
+      "difficulty": "hard",
+      "prompt": "Which drink do the girls use as a nickname for Chippy in 'Tradies'?",
+      "answer": "Chocolate milk",
+      "aliases": [
+        "Choccy milk"
+      ],
+      "distractors": [
+        "Orange juice",
+        "Ginger beer",
+        "Iced tea"
+      ],
+      "fillIn": true,
+      "explanation": "Chippy is an Afghan Hound, and the younger of the two workers.",
+      "tags": [
+        "pretend-characters",
+        "food"
+      ]
+    },
+    {
+      "id": "blu-h-016",
+      "difficulty": "hard",
+      "prompt": "On which special day does the episode 'The Show' take place?",
+      "answer": "Mother's Day",
+      "aliases": [
+        "Mothers Day",
+        "Mothering Sunday"
+      ],
+      "distractors": [
+        "Easter Sunday",
+        "Australia Day",
+        "Christmas Day"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo drops the breakfast in bed, so the girls put on a play about how their parents met.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-h-017",
+      "difficulty": "hard",
+      "prompt": "What does Bingo's magic do to things in 'Featherwand'?",
+      "answer": "It makes them heavy",
+      "aliases": [],
+      "distractors": [
+        "It makes them float",
+        "It makes them tiny",
+        "It makes them sticky"
+      ],
+      "fillIn": false,
+      "explanation": "Bingo is not invited to Chloe's party, so she uses the wand to slow Bluey down.",
+      "tags": [
+        "games",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-h-018",
+      "difficulty": "hard",
+      "prompt": "In 'Stumpfest', what kind of business do the girls open on a tree stump?",
+      "answer": "A nail salon",
+      "aliases": [
+        "Nail bar",
+        "Manicure shop",
+        "Nail parlour"
+      ],
+      "distractors": [
+        "A cake shop",
+        "A post office",
+        "A toy shop"
+      ],
+      "fillIn": true,
+      "explanation": "The dads have to negotiate with the girls before they can pull the stump out.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-h-019",
+      "difficulty": "hard",
+      "prompt": "In 'Work', what does Bluey's dad's pretend factory make?",
+      "answer": "Drainpipes",
+      "aliases": [
+        "Drain pipes",
+        "Drainpipe",
+        "Pipes"
+      ],
+      "distractors": [
+        "Umbrellas",
+        "Dog biscuits",
+        "Rubber ducks"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey starts as a new worker and soon makes herself the boss.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-h-020",
+      "difficulty": "hard",
+      "prompt": "In 'Work', Bluey's dad is fired for breaking which rule?",
+      "answer": "No dancing",
+      "aliases": [
+        "Dancing",
+        "No dancing at work"
+      ],
+      "distractors": [
+        "No whistling",
+        "No napping",
+        "No snacks"
+      ],
+      "fillIn": true,
+      "explanation": "A passing ballerina helps him to find a new job.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-h-021",
+      "difficulty": "hard",
+      "prompt": "Which animal does Honey play in 'Circus'?",
+      "answer": "A lion",
+      "aliases": [],
+      "distractors": [
+        "An elephant",
+        "A seal",
+        "A horse"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey is the ringmaster, and Coco is the acrobat.",
+      "tags": [
+        "games",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-022",
+      "difficulty": "hard",
+      "prompt": "In 'Circus', what have the grown-ups come to the park to do?",
+      "answer": "Vote",
+      "aliases": [
+        "Voting",
+        "To vote",
+        "Vote in an election"
+      ],
+      "distractors": [
+        "Have a barbecue",
+        "Play cricket",
+        "Watch a parade"
+      ],
+      "fillIn": true,
+      "explanation": "It is election day, so the children make up a circus while their parents are busy.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-h-023",
+      "difficulty": "hard",
+      "prompt": "In 'Helicopter', what does Bluey use as her helicopter at school?",
+      "answer": "A tree stump",
+      "aliases": [
+        "Stump"
+      ],
+      "distractors": [
+        "A picnic table",
+        "A sandpit",
+        "A climbing frame"
+      ],
+      "fillIn": true,
+      "explanation": "She is upset about a cancelled visit to Honey, and wants to be in control of the game.",
+      "tags": [
+        "school",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-h-024",
+      "difficulty": "hard",
+      "prompt": "What is the name of Bluey's older school buddy in 'Barky Boats'?",
+      "answer": "Mia",
+      "aliases": [],
+      "distractors": [
+        "Zara",
+        "Winnie",
+        "Indy"
+      ],
+      "fillIn": false,
+      "explanation": "She is twelve and will soon be starting high school.",
+      "tags": [
+        "school",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-025",
+      "difficulty": "hard",
+      "prompt": "What is the name of the new kid who is mean to Bingo in 'Bin Night'?",
+      "answer": "Banjo",
+      "aliases": [],
+      "distractors": [
+        "Buddy",
+        "Bentley",
+        "Dougie"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo takes her mum's advice and asks him to play, and they become friends.",
+      "tags": [
+        "friends",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-026",
+      "difficulty": "hard",
+      "prompt": "Whom does Bluey make friends with at the park in 'Café'?",
+      "answer": "Winnie",
+      "aliases": [],
+      "distractors": [
+        "Mia",
+        "Zara",
+        "Lila"
+      ],
+      "fillIn": true,
+      "explanation": "The two girls run a pretend café with their dads as the customers.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-027",
+      "difficulty": "hard",
+      "prompt": "What is the first name of Chloe's dad, who tries to learn a new game in 'Octopus'?",
+      "answer": "Frank",
+      "aliases": [],
+      "distractors": [
+        "Marcus",
+        "Cornelius",
+        "Pat"
+      ],
+      "fillIn": true,
+      "explanation": "After reading some octopus facts, he and Chloe find their own way to play.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Beethoven tune is heard in the episode 'Bike'?",
+      "answer": "Ode to Joy",
+      "aliases": [],
+      "distractors": [
+        "Für Elise",
+        "Moonlight Sonata",
+        "Egmont Overture"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from the last movement of his Ninth Symphony.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-h-029",
+      "difficulty": "hard",
+      "prompt": "The music of 'Sleepytime' uses a tune by Holst named after which planet?",
+      "answer": "Jupiter",
+      "aliases": [],
+      "distractors": [
+        "Mars",
+        "Saturn",
+        "Uranus"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from The Planets, Holst's suite for orchestra.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-h-030",
+      "difficulty": "hard",
+      "prompt": "Which instrument does the composer play for the main tune of the Bluey theme?",
+      "answer": "Melodica",
+      "aliases": [],
+      "distractors": [
+        "Accordion",
+        "Xylophone",
+        "Ukulele"
+      ],
+      "fillIn": true,
+      "explanation": "This small keyboard is played by blowing into it.",
+      "tags": [
+        "music",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-h-031",
+      "difficulty": "hard",
+      "prompt": "Which actress is the voice of Bluey's mum?",
+      "answer": "Melanie Zanetti",
+      "aliases": [
+        "Zanetti"
+      ],
+      "distractors": [
+        "Rose Byrne",
+        "Claudia O'Doherty",
+        "Myf Warhurst"
+      ],
+      "fillIn": true,
+      "explanation": "She became interested in the series after reading the script of the pilot.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-h-032",
+      "difficulty": "hard",
+      "prompt": "Which singer is the voice of Bluey's teacher?",
+      "answer": "Megan Washington",
+      "aliases": [
+        "Meg Washington",
+        "Washington"
+      ],
+      "distractors": [
+        "Kate Miller-Heidke",
+        "Melanie Zanetti",
+        "Rose Byrne"
+      ],
+      "fillIn": true,
+      "explanation": "She also recorded a new version of one of her own songs for the end of 'The Sign'.",
+      "tags": [
+        "behind-the-scenes",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-033",
+      "difficulty": "hard",
+      "prompt": "Which Australian studio makes Bluey?",
+      "answer": "Ludo Studio",
+      "aliases": [
+        "Ludo",
+        "Ludo Studios"
+      ],
+      "distractors": [
+        "Animal Logic",
+        "Flying Bark Productions",
+        "Cheeky Little Media"
+      ],
+      "fillIn": true,
+      "explanation": "Its co-founders, Charlie Aspinwall and Daley Pearson, took the pilot to TV markets.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-h-034",
+      "difficulty": "hard",
+      "prompt": "In 'Explorers', why does Jack's dad get lost on the way to school?",
+      "answer": "His phone battery dies",
+      "aliases": [],
+      "distractors": [
+        "The road is flooded",
+        "He forgets the address",
+        "The school has moved"
+      ],
+      "fillIn": false,
+      "explanation": "Jack is on a journey of his own, sailing a pretend ship home to Australia.",
+      "tags": [
+        "story-moments",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-035",
+      "difficulty": "hard",
+      "prompt": "What is the name of Jack's curious little sister?",
+      "answer": "Lulu",
+      "aliases": [],
+      "distractors": [
+        "Dusty",
+        "Missy",
+        "Zara"
+      ],
+      "fillIn": true,
+      "explanation": "She is the youngest member of the Russell family.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-h-036",
+      "difficulty": "hard",
+      "prompt": "In 'Stories', which material does Indy use to make her model horse?",
+      "answer": "Beeswax",
+      "aliases": [
+        "Bees wax",
+        "Wax"
+      ],
+      "distractors": [
+        "Clay",
+        "Cardboard",
+        "Play dough"
+      ],
+      "fillIn": true,
+      "explanation": "Winton helps her to work out what is wrong with the horse's neck.",
+      "tags": [
+        "school",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-h-037",
+      "difficulty": "hard",
+      "prompt": "What is the name of the talking horse who lives next door to Bluey's school?",
+      "answer": "Major Tom",
+      "aliases": [],
+      "distractors": [
+        "Buttermilk",
+        "Biscuits",
+        "Gallahop"
+      ],
+      "fillIn": true,
+      "explanation": "He helps Indy and Winton in 'Stories'.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "blu-h-038",
+      "difficulty": "hard",
+      "prompt": "What colour is the toy stuck to the ceiling in 'Sticky Gecko'?",
+      "answer": "Purple",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Orange",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey's mum is trying to get the girls out of the door for a playdate.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-h-039",
+      "difficulty": "hard",
+      "prompt": "In 'Queens', which job does Bluey discover is more fun than wearing the crown?",
+      "answer": "Butler",
+      "aliases": [
+        "Royal butler",
+        "Being the butler"
+      ],
+      "distractors": [
+        "Gardener",
+        "Guard",
+        "Jester"
+      ],
+      "fillIn": true,
+      "explanation": "In the end the girls give the crown to their hard-working mum.",
+      "tags": [
+        "games",
+        "family"
+      ]
+    },
+    {
+      "id": "blu-h-040",
+      "difficulty": "hard",
+      "prompt": "In 'Blue Mountains', which sneaky animal does the family's hand-puppet story include?",
+      "answer": "A fox",
+      "aliases": [],
+      "distractors": [
+        "A snake",
+        "A wolf",
+        "A crocodile"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey, Bingo and their mum act out the story with their hands while Dad plays the mountains.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-h-041",
+      "difficulty": "hard",
+      "prompt": "In 'Daddy Putdown', which kind of party is Bluey's mum going to?",
+      "answer": "A baby shower",
+      "aliases": [],
+      "distractors": [
+        "A birthday party",
+        "A leaving party",
+        "A fancy dress party"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey misses her at bedtime, so she stages a pretend one of her own.",
+      "tags": [
+        "story-moments",
+        "family"
+      ]
+    },
+    {
+      "id": "blu-h-042",
+      "difficulty": "hard",
+      "prompt": "Which insect does Bingo find in 'The Weekend' while her dad is busy with a game?",
+      "answer": "A walking leaf",
+      "aliases": [
+        "Leaf insect",
+        "Walking leaf insect"
+      ],
+      "distractors": [
+        "A praying mantis",
+        "A ladybird",
+        "A dragonfly"
+      ],
+      "fillIn": true,
+      "explanation": "He is too caught up in the game to look, so he says sorry to her at bedtime.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-h-043",
+      "difficulty": "hard",
+      "prompt": "In 'BBQ', Bingo hunts for every colour of which vegetable for a pretend salad?",
+      "answer": "Capsicum",
+      "aliases": [
+        "Capsicums",
+        "Pepper",
+        "Peppers",
+        "Bell pepper",
+        "Bell peppers"
+      ],
+      "distractors": [
+        "Tomato",
+        "Lettuce",
+        "Carrot"
+      ],
+      "fillIn": true,
+      "explanation": "In Britain and North America, this vegetable is known as a pepper.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "blu-h-044",
+      "difficulty": "hard",
+      "prompt": "In 'Fairytale', what stops Bluey's dad from speaking when he was a boy?",
+      "answer": "A jinx",
+      "aliases": [],
+      "distractors": [
+        "A lost tooth",
+        "A sore throat",
+        "A bet"
+      ],
+      "fillIn": true,
+      "explanation": "He could not talk again until someone said his name.",
+      "tags": [
+        "story-moments",
+        "family"
+      ]
+    },
+    {
+      "id": "blu-h-045",
+      "difficulty": "hard",
+      "prompt": "In 'TV Shop', the girls play with the security screens in which kind of shop?",
+      "answer": "A chemist",
+      "aliases": [
+        "Pharmacy",
+        "Drugstore",
+        "Chemist's"
+      ],
+      "distractors": [
+        "A supermarket",
+        "A toy shop",
+        "A bookshop"
+      ],
+      "fillIn": true,
+      "explanation": "Their dad has gone in to buy vitamins, and their friend Coco turns out to be there too, off sick.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-h-046",
+      "difficulty": "hard",
+      "prompt": "In 'Show and Tell', what is Bluey's dad driving to collect when he starts ignoring the satnav?",
+      "answer": "A surfboard",
+      "aliases": [
+        "Surf board"
+      ],
+      "distractors": [
+        "A barbecue",
+        "A kayak",
+        "A bicycle"
+      ],
+      "fillIn": true,
+      "explanation": "He ignores the directions to show the girls what happens when instructions are not followed.",
+      "tags": [
+        "story-moments",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-h-047",
+      "difficulty": "hard",
+      "prompt": "In 'Surprise!', what does Bluey fire at her dad when she jumps out at him?",
+      "answer": "Tennis balls",
+      "aliases": [
+        "Tennis ball",
+        "Balls"
+      ],
+      "distractors": [
+        "Water balloons",
+        "Foam darts",
+        "Paper planes"
+      ],
+      "fillIn": true,
+      "explanation": "He is trying to play Bingo's game about looking after babies at the same time.",
+      "tags": [
+        "games",
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-h-048",
+      "difficulty": "hard",
+      "prompt": "In 'The Sign', Calypso reads the class a story about a person with which job?",
+      "answer": "A farmer",
+      "aliases": [
+        "Farming"
+      ],
+      "distractors": [
+        "A sailor",
+        "A baker",
+        "A doctor"
+      ],
+      "fillIn": true,
+      "explanation": "Whatever happens to him, good or bad, he waits to see how it turns out.",
+      "tags": [
+        "school",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-h-049",
+      "difficulty": "hard",
+      "prompt": "In 'The Sign', what does the other house have that makes the buyers change their minds?",
+      "answer": "A pool",
+      "aliases": [
+        "Swimming pool"
+      ],
+      "distractors": [
+        "A tennis court",
+        "A tree house",
+        "A tower"
+      ],
+      "fillIn": true,
+      "explanation": "They spot it through the viewer at the lookout, thanks to a coin that Bluey found.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-h-050",
+      "difficulty": "hard",
+      "prompt": "In 'Grandad', how do the girls and their grandad get away across the water?",
+      "answer": "By canoe",
+      "aliases": [
+        "Canoe",
+        "In a canoe"
+      ],
+      "distractors": [
+        "On a jet ski",
+        "On a surfboard",
+        "On a ferry"
+      ],
+      "fillIn": true,
+      "explanation": "He is supposed to be resting, so Bluey's mum chases after them.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "blu-x-001",
+      "difficulty": "expert",
+      "prompt": "In 'Army', which code phrase does Jack have to remember?",
+      "answer": "Tango Seven",
+      "aliases": [
+        "Tango 7"
+      ],
+      "distractors": [
+        "Bravo Six",
+        "Delta Nine",
+        "Foxtrot Five"
+      ],
+      "fillIn": true,
+      "explanation": "Rusty teaches him how to play, and the phrase is needed during a rescue.",
+      "tags": [
+        "games",
+        "school"
+      ]
+    },
+    {
+      "id": "blu-x-002",
+      "difficulty": "expert",
+      "prompt": "In 'Tradies', what nickname do the girls give Sparky?",
+      "answer": "Big Belt",
+      "aliases": [],
+      "distractors": [
+        "Big Boots",
+        "Chocolate Milk",
+        "Hard Hat"
+      ],
+      "fillIn": true,
+      "explanation": "Sparky is a pit bull who wears a giant tool belt.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-003",
+      "difficulty": "expert",
+      "prompt": "In 'Rain', what appears in the sky after the first storm passes?",
+      "answer": "A double rainbow",
+      "aliases": [
+        "Two rainbows"
+      ],
+      "distractors": [
+        "A hot-air balloon",
+        "A shooting star",
+        "A flock of parrots"
+      ],
+      "fillIn": true,
+      "explanation": "Then a second storm rolls in, and it starts to rain again.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-x-004",
+      "difficulty": "expert",
+      "prompt": "How many baby emus are left behind when Shaun goes away at the end of 'Shaun'?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey's tired dad thinks his pet troubles are over, until he finds Shaun's chicks.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-005",
+      "difficulty": "expert",
+      "prompt": "In 'Trains', which animal has bitten Bluey's pretend cat?",
+      "answer": "A polar bear",
+      "aliases": [],
+      "distractors": [
+        "A crocodile",
+        "A snake",
+        "A penguin"
+      ],
+      "fillIn": true,
+      "explanation": "The train has to race to the vet's clinic, where Bingo works.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the strict Big Fish teacher Bluey plays in 'Swim School'?",
+      "answer": "Margaret",
+      "aliases": [],
+      "distractors": [
+        "Janet",
+        "Gladys",
+        "Doreen"
+      ],
+      "fillIn": true,
+      "explanation": "She is much tougher than Karen, who teaches the Little Fish class.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the name of Mackenzie's older school buddy in 'Barky Boats'?",
+      "answer": "Captain",
+      "aliases": [],
+      "distractors": [
+        "Digger",
+        "Hercules",
+        "Banjo"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Foxhound, and he will soon be going to high school.",
+      "tags": [
+        "school",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-008",
+      "difficulty": "expert",
+      "prompt": "Which backyard game do Uncle Rad and Frisky play with the girls in 'Double Babysitter'?",
+      "answer": "Torch Mouse",
+      "aliases": [
+        "Torchmouse"
+      ],
+      "distractors": [
+        "Magic Statues",
+        "Sheepdog",
+        "Ticklecrabs"
+      ],
+      "fillIn": true,
+      "explanation": "Rad plays a dragon-punching prince, and Frisky a princess who doesn't want rescuing.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-009",
+      "difficulty": "expert",
+      "prompt": "In 'Café', what is the name of the dad who becomes friends with Bluey's dad?",
+      "answer": "Fido",
+      "aliases": [],
+      "distractors": [
+        "Marcus",
+        "Cornelius",
+        "Frank"
+      ],
+      "fillIn": true,
+      "explanation": "Their daughters are friends right away, but the two dads take longer to admit it.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-010",
+      "difficulty": "expert",
+      "prompt": "Which Tchaikovsky waltz plays as the girls bicker in 'Ice Cream'?",
+      "answer": "Waltz of the Flowers",
+      "aliases": [],
+      "distractors": [
+        "Sleeping Beauty Waltz",
+        "Swan Lake Waltz",
+        "Waltz of the Snowflakes"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from his ballet The Nutcracker.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Mozart piece is heard in 'The Magic Xylophone' as Dad plays Bluey like a piano?",
+      "answer": "Rondo alla Turca",
+      "aliases": [
+        "Turkish March",
+        "Alla Turca",
+        "Turkish Rondo"
+      ],
+      "distractors": [
+        "Eine kleine Nachtmusik",
+        "The Magic Flute overture",
+        "Symphony No. 40"
+      ],
+      "fillIn": true,
+      "explanation": "It is the last movement of his Piano Sonata No. 11.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-x-012",
+      "difficulty": "expert",
+      "prompt": "The music of the episode 'The Claw' is based on a famous canon by which composer?",
+      "answer": "Johann Pachelbel",
+      "aliases": [
+        "Pachelbel"
+      ],
+      "distractors": [
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi",
+        "George Frideric Handel"
+      ],
+      "fillIn": true,
+      "explanation": "A version of Pachelbel's Canon, titled 'The Claw', is on the soundtrack album 'Bluey: The Album'.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-x-013",
+      "difficulty": "expert",
+      "prompt": "Which Hollywood actress voices the yoga instructor in 'Born Yesterday'?",
+      "answer": "Eva Mendes",
+      "aliases": [
+        "Mendes"
+      ],
+      "distractors": [
+        "Natalie Portman",
+        "Rose Byrne",
+        "Isla Fisher"
+      ],
+      "fillIn": true,
+      "explanation": "Her character is a Saluki.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-x-014",
+      "difficulty": "expert",
+      "prompt": "Which Hollywood actress narrates the whale documentary in 'Whale Watching'?",
+      "answer": "Natalie Portman",
+      "aliases": [
+        "Portman"
+      ],
+      "distractors": [
+        "Eva Mendes",
+        "Rose Byrne",
+        "Isla Fisher"
+      ],
+      "fillIn": true,
+      "explanation": "It is on television while the tired parents are lying down.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Australian actress is the voice of Aunt Brandy?",
+      "answer": "Rose Byrne",
+      "aliases": [
+        "Byrne"
+      ],
+      "distractors": [
+        "Eva Mendes",
+        "Toni Collette",
+        "Isla Fisher"
+      ],
+      "fillIn": true,
+      "explanation": "She has also read 'Baby Race' for the Bluey Book Reads series.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Broadway star voices a talking horse in the episode 'Stories'?",
+      "answer": "Lin-Manuel Miranda",
+      "aliases": [
+        "Miranda"
+      ],
+      "distractors": [
+        "Leslie Odom Jr.",
+        "Ben Platt",
+        "Hugh Jackman"
+      ],
+      "fillIn": true,
+      "explanation": "He is known for creating the musical Hamilton.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-x-017",
+      "difficulty": "expert",
+      "prompt": "Bluey won an International Emmy Kids Award announced in 2020. In which category?",
+      "answer": "Preschool",
+      "aliases": [
+        "Kids: Preschool",
+        "Pre-school"
+      ],
+      "distractors": [
+        "Animation",
+        "Live-Action",
+        "Factual"
+      ],
+      "fillIn": true,
+      "explanation": "The award went to the ABC Kids series and its makers, Ludo Studio.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "blu-x-018",
+      "difficulty": "expert",
+      "prompt": "Which curry does Mackenzie's dad offer in his curry swaps with Bluey's dad?",
+      "answer": "Beef rendang",
+      "aliases": [
+        "Rendang"
+      ],
+      "distractors": [
+        "Butter chicken",
+        "Lamb korma",
+        "Thai green curry"
+      ],
+      "fillIn": true,
+      "explanation": "In return, he gets some of Dad's rogan josh.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "blu-x-019",
+      "difficulty": "expert",
+      "prompt": "At which ground does Rusty imagine his grown-up self walking out to play in 'Cricket'?",
+      "answer": "The Gabba",
+      "aliases": [
+        "Brisbane Cricket Ground"
+      ],
+      "distractors": [
+        "The MCG",
+        "Adelaide Oval",
+        "Lord's"
+      ],
+      "fillIn": true,
+      "explanation": "The ground's name is short for Woolloongabba, the suburb where it stands.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-x-020",
+      "difficulty": "expert",
+      "prompt": "According to Bluey's official website, what is the name of the family's car?",
+      "answer": "Bobo",
+      "aliases": [],
+      "distractors": [
+        "Barnsley",
+        "Monty",
+        "Bumpy"
+      ],
+      "fillIn": true,
+      "explanation": "It is an orange four-wheel drive.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-x-021",
+      "difficulty": "expert",
+      "prompt": "In 'Fairytale', why did Bluey's dad tease his younger brother?",
+      "answer": "He couldn't do a bike skid",
+      "aliases": [],
+      "distractors": [
+        "He couldn't swim",
+        "He was scared of the dark",
+        "He couldn't whistle"
+      ],
+      "fillIn": false,
+      "explanation": "The story is about a childhood holiday in the 1980s, and it also includes Bluey's mum.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-x-022",
+      "difficulty": "expert",
+      "prompt": "In 'Surprise!', Bingo's babies are tennis balls dressed in which drink holders?",
+      "answer": "Stubby holders",
+      "aliases": [
+        "Stubby holder",
+        "Stubby coolers",
+        "Koozies",
+        "Koozie",
+        "Can coolers",
+        "Stubbie holders"
+      ],
+      "distractors": [
+        "Paper cups",
+        "Thermos flasks",
+        "Milk cartons"
+      ],
+      "fillIn": true,
+      "explanation": "Australians use these sleeves to keep a small bottle or can of drink cold.",
+      "tags": [
+        "toys-and-objects",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-023",
+      "difficulty": "expert",
+      "prompt": "Which real Brisbane lookout do Bluey and her cousins visit in 'The Sign'?",
+      "answer": "Mount Coot-tha",
+      "aliases": [
+        "Mt Coot-tha",
+        "Mount Cootha",
+        "Mt Cootha"
+      ],
+      "distractors": [
+        "Mount Tamborine",
+        "Mount Gravatt",
+        "Kangaroo Point"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey's mum tells the girls that she used to come here with Frisky when they were young.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "blu-x-024",
+      "difficulty": "expert",
+      "prompt": "In 'The Sign', what is the name of the estate agent selling Bluey's house?",
+      "answer": "Bucky Dunstan",
+      "aliases": [
+        "Bucky"
+      ],
+      "distractors": [
+        "Marcus",
+        "Maynard",
+        "Cornelius"
+      ],
+      "fillIn": true,
+      "explanation": "As a child in the episode 'Dragon', he made fun of a drawing by Bluey's dad.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-x-025",
+      "difficulty": "expert",
+      "prompt": "Who is the head butler of the dreamhouse in the minisode 'Butlers'?",
+      "answer": "Monty",
+      "aliases": [],
+      "distractors": [
+        "Barnsley",
+        "Jenkins",
+        "Harlow"
+      ],
+      "fillIn": true,
+      "explanation": "He rescues the newest member of staff from a trap full of crocodiles.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-026",
+      "difficulty": "expert",
+      "prompt": "In the minisode 'Butlers', new recruit Barnsley is hired to look after what?",
+      "answer": "The spa bath",
+      "aliases": [
+        "Spa",
+        "Hot tub"
+      ],
+      "distractors": [
+        "The sequins",
+        "The kitchen",
+        "The front door"
+      ],
+      "fillIn": true,
+      "explanation": "Other butlers in the house handle sequins, science and food.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-027",
+      "difficulty": "expert",
+      "prompt": "Which nursery tune does Honey practise on the violin in the minisode 'Alongside'?",
+      "answer": "London Bridge Is Falling Down",
+      "aliases": [
+        "London Bridge"
+      ],
+      "distractors": [
+        "Twinkle, Twinkle, Little Star",
+        "Three Blind Mice",
+        "Baa, Baa, Black Sheep"
+      ],
+      "fillIn": false,
+      "explanation": "It is a nod to her English family.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-x-028",
+      "difficulty": "expert",
+      "prompt": "According to her official character page, how many older siblings does Coco have?",
+      "answer": "Eight",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Twelve"
+      ],
+      "fillIn": true,
+      "explanation": "Her best friend is Indy.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-029",
+      "difficulty": "expert",
+      "prompt": "Which Dutch treats at the markets can Indy not eat because of her diet?",
+      "answer": "Poffertjes",
+      "aliases": [
+        "Poffertje",
+        "Dutch pancakes",
+        "Mini pancakes"
+      ],
+      "distractors": [
+        "Stroopwafels",
+        "Oliebollen",
+        "Speculaas"
+      ],
+      "fillIn": false,
+      "explanation": "They contain wheat, sugar, gluten and dairy.",
+      "tags": [
+        "food",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-030",
+      "difficulty": "expert",
+      "prompt": "What does Winton's dad sell at the markets?",
+      "answer": "Toffee apples",
+      "aliases": [
+        "Toffee apple",
+        "Candy apples",
+        "Candy apple"
+      ],
+      "distractors": [
+        "Lemonade",
+        "Sausages",
+        "Popcorn"
+      ],
+      "fillIn": true,
+      "explanation": "His name is Cornelius, and like his son he is an English Bulldog.",
+      "tags": [
+        "food",
+        "places"
+      ]
+    },
+    {
+      "id": "blu-x-031",
+      "difficulty": "expert",
+      "prompt": "In 'Baby Race', what did baby Bluey learn to do before baby Judo?",
+      "answer": "Roll over",
+      "aliases": [],
+      "distractors": [
+        "Crawl",
+        "Walk",
+        "Sit up"
+      ],
+      "fillIn": false,
+      "explanation": "Judo then overtook her, and Bluey's mum began to worry.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "blu-x-032",
+      "difficulty": "expert",
+      "prompt": "What is the name of Grandad's Irish Wolfhound friend, who fishes for barramundi from his verandah?",
+      "answer": "Maynard",
+      "aliases": [],
+      "distractors": [
+        "Fido",
+        "Marcus",
+        "Cornelius"
+      ],
+      "fillIn": true,
+      "explanation": "Maynard lives in a little wooden house by the lake and also turns up in 'Explorers'.",
+      "tags": [
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-033",
+      "difficulty": "expert",
+      "prompt": "What is the name of the pretend cat in the episode 'Driving'?",
+      "answer": "Agatha",
+      "aliases": [],
+      "distractors": [
+        "Mildred",
+        "Buttermilk",
+        "Hecuba"
+      ],
+      "fillIn": true,
+      "explanation": "The tea party has to hurry, before the cat damages the curtains.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-034",
+      "difficulty": "expert",
+      "prompt": "In 'Driving', what do Bluey and her mum have to rush out and buy for the tea party?",
+      "answer": "Almond milk",
+      "aliases": [],
+      "distractors": [
+        "Sugar lumps",
+        "Cat food",
+        "Paper plates"
+      ],
+      "fillIn": true,
+      "explanation": "The errand gives their game a purpose.",
+      "tags": [
+        "food",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-035",
+      "difficulty": "expert",
+      "prompt": "In 'Kids', what does Bingo sing while riding on the checkout conveyor belt?",
+      "answer": "Row, Row, Row Your Boat",
+      "aliases": [
+        "Row Your Boat"
+      ],
+      "distractors": [
+        "The Wheels on the Bus",
+        "Old MacDonald",
+        "Five Little Ducks"
+      ],
+      "fillIn": false,
+      "explanation": "She is playing the baby on the family's trip to the supermarket.",
+      "tags": [
+        "music",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-036",
+      "difficulty": "expert",
+      "prompt": "In 'The Doctor', what has Snickers been cuddling when he comes in as a patient?",
+      "answer": "A cactus",
+      "aliases": [],
+      "distractors": [
+        "A hedgehog",
+        "A beehive",
+        "A jellyfish"
+      ],
+      "fillIn": true,
+      "explanation": "Honey is left waiting while patients with stranger problems go first.",
+      "tags": [
+        "games",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-037",
+      "difficulty": "expert",
+      "prompt": "In 'The Doctor', which baby animals does Rusty the patient burp out?",
+      "answer": "Hippopotamuses",
+      "aliases": [
+        "Hippos",
+        "Hippo",
+        "Hippopotamus",
+        "Baby hippos",
+        "Hippopotami"
+      ],
+      "distractors": [
+        "Elephants",
+        "Penguins",
+        "Kangaroos"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo is the doctor, and Bluey is her receptionist.",
+      "tags": [
+        "games",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-038",
+      "difficulty": "expert",
+      "prompt": "In 'Hotel', which role does Bluey offer Bingo to get her to keep playing?",
+      "answer": "A crazy pillow",
+      "aliases": [],
+      "distractors": [
+        "A lift operator",
+        "A chef",
+        "A window cleaner"
+      ],
+      "fillIn": false,
+      "explanation": "Bingo is upset because Bluey has been making all of the decisions.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-039",
+      "difficulty": "expert",
+      "prompt": "What is Bluey's dad's middle name, shared with his voice actor's band?",
+      "answer": "Custard",
+      "aliases": [],
+      "distractors": [
+        "Cupcake",
+        "Pickle",
+        "Biscuit"
+      ],
+      "fillIn": true,
+      "explanation": "Custard is a rock group from Brisbane, fronted by David McCormack.",
+      "tags": [
+        "behind-the-scenes",
+        "family"
+      ]
+    },
+    {
+      "id": "blu-x-040",
+      "difficulty": "expert",
+      "prompt": "Which gnome gets broken when the girls fight in 'Hammerbarn'?",
+      "answer": "Hecuba",
+      "aliases": [],
+      "distractors": [
+        "Gerald",
+        "Jeremy",
+        "Tony"
+      ],
+      "fillIn": true,
+      "explanation": "Bingo's side of the trolley has nicer things in it, and Bluey becomes jealous.",
+      "tags": [
+        "toys-and-objects"
+      ]
+    },
+    {
+      "id": "blu-x-041",
+      "difficulty": "expert",
+      "prompt": "Which clue gives away the shoulder-tapper in the minisode 'Browny Bear'?",
+      "answer": "Glitter",
+      "aliases": [],
+      "distractors": [
+        "Footprints",
+        "A lollipop stick",
+        "Jam"
+      ],
+      "fillIn": true,
+      "explanation": "Browny Bear is a detective, and he finds it on Dad's fingers.",
+      "tags": [
+        "pretend-characters"
+      ]
+    },
+    {
+      "id": "blu-x-042",
+      "difficulty": "expert",
+      "prompt": "What is the title of the second Bluey soundtrack album, released in 2023?",
+      "answer": "Dance Mode!",
+      "aliases": [],
+      "distractors": [
+        "Rug Island",
+        "Keepy Uppy",
+        "Sleepytime"
+      ],
+      "fillIn": true,
+      "explanation": "It won Best Children's Album at the 2024 ARIA Music Awards.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "blu-x-043",
+      "difficulty": "expert",
+      "prompt": "In 'Horsey Ride', what is the name of the horse played by Bluey's dad?",
+      "answer": "Gallahop",
+      "aliases": [],
+      "distractors": [
+        "Sparkles",
+        "Buttermilk",
+        "Biscuits"
+      ],
+      "fillIn": true,
+      "explanation": "The children marry him to another horse, played by their uncle.",
+      "tags": [
+        "pretend-characters",
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-044",
+      "difficulty": "expert",
+      "prompt": "In 'Typewriter', who scares off a Terrier just by standing too close?",
+      "answer": "Winton",
+      "aliases": [],
+      "distractors": [
+        "Snickers",
+        "Coco",
+        "Rusty"
+      ],
+      "fillIn": true,
+      "explanation": "Bluey, meanwhile, blocks the Terriers' arrows with a pretend shield.",
+      "tags": [
+        "school",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-045",
+      "difficulty": "expert",
+      "prompt": "In 'Piggyback', which bird does Bingo chase, forgetting how tired she is?",
+      "answer": "An ibis",
+      "aliases": [
+        "White ibis",
+        "Bin chicken"
+      ],
+      "distractors": [
+        "A pelican",
+        "A duck",
+        "A brush turkey"
+      ],
+      "fillIn": true,
+      "explanation": "Her parents keep inventing games to get her to the river without a ride.",
+      "tags": [
+        "places",
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-x-046",
+      "difficulty": "expert",
+      "prompt": "In 'Dunny', whom does Bluey's mum say would never use that word?",
+      "answer": "The Queen of England",
+      "aliases": [
+        "The Queen",
+        "Queen Elizabeth",
+        "The Queen of Britain"
+      ],
+      "distractors": [
+        "The Prime Minister",
+        "Father Christmas",
+        "The tooth fairy"
+      ],
+      "fillIn": false,
+      "explanation": "The girls spend the episode trying to trick their mum into saying it herself.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-x-047",
+      "difficulty": "expert",
+      "prompt": "Who is Chippy trying to make up with in 'Tradies'?",
+      "answer": "Cherry",
+      "aliases": [],
+      "distractors": [
+        "Cookie",
+        "Bella",
+        "Daisy"
+      ],
+      "fillIn": true,
+      "explanation": "She is his partner, and the girls learn about her while they spy on him at work.",
+      "tags": [
+        "story-moments"
+      ]
+    },
+    {
+      "id": "blu-x-048",
+      "difficulty": "expert",
+      "prompt": "In 'Baby Race', whose mum tells Bluey's mum that she is doing great?",
+      "answer": "Coco's mum",
+      "aliases": [
+        "Coco",
+        "Coco's",
+        "Bella"
+      ],
+      "distractors": [
+        "Judo's mum",
+        "Chloe's mum",
+        "Rusty's mum"
+      ],
+      "fillIn": true,
+      "explanation": "She has many children of her own.",
+      "tags": [
+        "family",
+        "friends"
+      ]
+    },
+    {
+      "id": "blu-x-049",
+      "difficulty": "expert",
+      "prompt": "In 'Sheepdog', what does Dad the sheep try to eat in Wendy's yard?",
+      "answer": "Her washing",
+      "aliases": [
+        "Washing",
+        "Laundry",
+        "Her laundry",
+        "Clothes"
+      ],
+      "distractors": [
+        "Her roses",
+        "Her lunch",
+        "Her letters"
+      ],
+      "fillIn": true,
+      "explanation": "He is keeping the girls busy, because their mum has asked for a rest.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "blu-x-050",
+      "difficulty": "expert",
+      "prompt": "In 'Dirt', what does Wendy do to encourage Judo to get dirty and play?",
+      "answer": "She gets a haircut",
+      "aliases": [],
+      "distractors": [
+        "She rolls in the mud",
+        "She buys a raincoat",
+        "She sells her sofa"
+      ],
+      "fillIn": false,
+      "explanation": "Judo asks for the same, and then she can join in with Bluey and Bingo.",
+      "tags": [
+        "story-moments"
+      ]
+    }
+  ]
+}

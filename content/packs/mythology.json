@@ -1,0 +1,4083 @@
+{
+  "id": "mythology",
+  "name": "Mythology",
+  "category": "knowledge",
+  "description": "Gods, heroes, monsters and magical objects from the myths of the ancient world.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "myth-e-001",
+      "difficulty": "easy",
+      "prompt": "Which Greek god ruled the other gods from Mount Olympus?",
+      "answer": "Zeus",
+      "aliases": [],
+      "distractors": [
+        "Poseidon",
+        "Hermes",
+        "Dionysus"
+      ],
+      "fillIn": true,
+      "explanation": "In Homer's Iliad, three brothers draw lots to divide the world, and he wins the sky.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-002",
+      "difficulty": "easy",
+      "prompt": "Which Greek god of the sea carries a trident?",
+      "answer": "Poseidon",
+      "aliases": [],
+      "distractors": [
+        "Apollo",
+        "Hephaestus",
+        "Dionysus"
+      ],
+      "fillIn": true,
+      "explanation": "He was also blamed for earthquakes, and Homer often calls him the Earth-Shaker.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-003",
+      "difficulty": "easy",
+      "prompt": "Who is the Greek goddess of love and beauty?",
+      "answer": "Aphrodite",
+      "aliases": [],
+      "distractors": [
+        "Artemis",
+        "Demeter",
+        "Hestia"
+      ],
+      "fillIn": true,
+      "explanation": "In Hesiod's poem the Theogony, she is born from the foam of the sea.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-004",
+      "difficulty": "easy",
+      "prompt": "Which Greek goddess of wisdom is the patron of the city that is now the capital of Greece?",
+      "answer": "Athena",
+      "aliases": [
+        "Athene",
+        "Pallas Athena",
+        "Pallas Athene"
+      ],
+      "distractors": [
+        "Persephone",
+        "Demeter",
+        "Hestia"
+      ],
+      "fillIn": true,
+      "explanation": "In the story of how she won the city, her gift to its people was the olive tree.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-005",
+      "difficulty": "easy",
+      "prompt": "In Greek myth, what does Medusa have in place of hair?",
+      "answer": "Snakes",
+      "aliases": [
+        "Serpents",
+        "Live snakes"
+      ],
+      "distractors": [
+        "Feathers",
+        "Flames",
+        "Thorns"
+      ],
+      "fillIn": true,
+      "explanation": "She was one of three sisters called the Gorgons.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-006",
+      "difficulty": "easy",
+      "prompt": "The Minotaur of Greek myth has the body of a man and the head of which animal?",
+      "answer": "Bull",
+      "aliases": [
+        "A bull's head"
+      ],
+      "distractors": [
+        "Lion",
+        "Goat",
+        "Boar"
+      ],
+      "fillIn": true,
+      "explanation": "It was kept in the Labyrinth on the island of Crete.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-007",
+      "difficulty": "easy",
+      "prompt": "In the story of the Trojan War, what hollow wooden animal did Greek soldiers hide inside?",
+      "answer": "Horse",
+      "aliases": [
+        "Trojan horse",
+        "Wooden horse"
+      ],
+      "distractors": [
+        "Bull",
+        "Lion",
+        "Ram"
+      ],
+      "fillIn": true,
+      "explanation": "The story is told in the Odyssey and, at greater length, in Virgil's Aeneid.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-008",
+      "difficulty": "easy",
+      "prompt": "In the popular saying, what does Pandora open to let troubles out into the world?",
+      "answer": "A box",
+      "aliases": [
+        "Pandora's box",
+        "Jar",
+        "Box or jar"
+      ],
+      "distractors": [
+        "A book",
+        "A door",
+        "A cave"
+      ],
+      "fillIn": true,
+      "explanation": "In Hesiod's poem Works and Days, the container is a large storage jar.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-009",
+      "difficulty": "easy",
+      "prompt": "Which king in Greek myth was granted his wish that everything he touched would turn to gold?",
+      "answer": "Midas",
+      "aliases": [
+        "King Midas"
+      ],
+      "distractors": [
+        "Priam",
+        "Agamemnon",
+        "Oedipus"
+      ],
+      "fillIn": true,
+      "explanation": "He soon begged to lose the gift, because even his food and drink turned to gold.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-010",
+      "difficulty": "easy",
+      "prompt": "Which boy in Greek myth flew too near the sun on wings made with wax?",
+      "answer": "Icarus",
+      "aliases": [],
+      "distractors": [
+        "Phaethon",
+        "Ganymede",
+        "Narcissus"
+      ],
+      "fillIn": true,
+      "explanation": "The wax melted and he fell into the sea; his father Daedalus had made the wings.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-011",
+      "difficulty": "easy",
+      "prompt": "Which Greek hero had to carry out twelve labours?",
+      "answer": "Hercules",
+      "aliases": [
+        "Heracles",
+        "Herakles"
+      ],
+      "distractors": [
+        "Perseus",
+        "Jason",
+        "Achilles"
+      ],
+      "fillIn": true,
+      "explanation": "The first labour was to defeat the Nemean lion, whose skin he then wore.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-012",
+      "difficulty": "easy",
+      "prompt": "What is the name of the many-headed dog that guards the Greek underworld?",
+      "answer": "Cerberus",
+      "aliases": [
+        "Kerberos",
+        "Cerberos",
+        "Kerberus"
+      ],
+      "distractors": [
+        "Orthrus",
+        "Argos",
+        "Chimera"
+      ],
+      "fillIn": true,
+      "explanation": "Art usually gives him three heads, though Hesiod's Theogony gives him fifty.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-013",
+      "difficulty": "easy",
+      "prompt": "Which creature of Greek myth has the upper body of a human and the body and legs of a horse?",
+      "answer": "Centaur",
+      "aliases": [
+        "Kentaur",
+        "Kentauros"
+      ],
+      "distractors": [
+        "Satyr",
+        "Griffin",
+        "Harpy"
+      ],
+      "fillIn": true,
+      "explanation": "The most famous of them is wise Chiron, who taught several young heroes.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-014",
+      "difficulty": "easy",
+      "prompt": "How many eyes does the Cyclops Polyphemus have in the usual Greek story?",
+      "answer": "One",
+      "aliases": [
+        "Just one",
+        "Single eye"
+      ],
+      "distractors": [
+        "Two",
+        "Three",
+        "A hundred"
+      ],
+      "fillIn": true,
+      "explanation": "The hero Odysseus blinds him to escape from his cave.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-015",
+      "difficulty": "easy",
+      "prompt": "Which Titan has to hold up the sky in Greek myth?",
+      "answer": "Atlas",
+      "aliases": [],
+      "distractors": [
+        "Hyperion",
+        "Cronus",
+        "Oceanus"
+      ],
+      "fillIn": true,
+      "explanation": "Hesiod says that Zeus gave him this task at the far edge of the earth.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-016",
+      "difficulty": "easy",
+      "prompt": "Which Titan stole fire from the gods and gave it to humans in Greek myth?",
+      "answer": "Prometheus",
+      "aliases": [],
+      "distractors": [
+        "Cronus",
+        "Oceanus",
+        "Hyperion"
+      ],
+      "fillIn": true,
+      "explanation": "Hesiod says he hid the fire in a hollow fennel stalk.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-017",
+      "difficulty": "easy",
+      "prompt": "Which mountain is the home of the gods in Greek myth?",
+      "answer": "Mount Olympus",
+      "aliases": [
+        "Olympus",
+        "Mt Olympus",
+        "Olympos",
+        "Mount Olympos"
+      ],
+      "distractors": [
+        "Mount Etna",
+        "Mount Parnassus",
+        "Mount Vesuvius"
+      ],
+      "fillIn": true,
+      "explanation": "It is a real mountain, and the highest in Greece.",
+      "tags": [
+        "places",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-018",
+      "difficulty": "easy",
+      "prompt": "Which Greek messenger god wears winged sandals?",
+      "answer": "Hermes",
+      "aliases": [],
+      "distractors": [
+        "Apollo",
+        "Hephaestus",
+        "Poseidon"
+      ],
+      "fillIn": true,
+      "explanation": "The Homeric Hymn to him says he invented the lyre from a tortoise shell as a baby.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-019",
+      "difficulty": "easy",
+      "prompt": "Which Greek hero cut off the head of Medusa?",
+      "answer": "Perseus",
+      "aliases": [],
+      "distractors": [
+        "Jason",
+        "Orpheus",
+        "Odysseus"
+      ],
+      "fillIn": true,
+      "explanation": "He avoided her deadly gaze by looking only at her reflection in his shield.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-020",
+      "difficulty": "easy",
+      "prompt": "What treasure did the hero Jason sail with the Argonauts to find?",
+      "answer": "The Golden Fleece",
+      "aliases": [
+        "Golden Fleece",
+        "Fleece"
+      ],
+      "distractors": [
+        "The Golden Apples",
+        "The Golden Bough",
+        "The Golden Lyre"
+      ],
+      "fillIn": true,
+      "explanation": "It was the coat of a flying ram, and a dragon that never slept guarded it.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-021",
+      "difficulty": "easy",
+      "prompt": "Which Greek goddess of the hunt is the twin sister of Apollo?",
+      "answer": "Artemis",
+      "aliases": [],
+      "distractors": [
+        "Athena",
+        "Hera",
+        "Hestia"
+      ],
+      "fillIn": true,
+      "explanation": "Their mother was Leto, and their father was Zeus.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-022",
+      "difficulty": "easy",
+      "prompt": "Which beautiful queen of Sparta was taken to Troy, starting the Trojan War?",
+      "answer": "Helen",
+      "aliases": [
+        "Helen of Troy",
+        "Helen of Sparta"
+      ],
+      "distractors": [
+        "Penelope",
+        "Clytemnestra",
+        "Andromache"
+      ],
+      "fillIn": true,
+      "explanation": "She was the wife of King Menelaus, and Paris took her to Troy.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-023",
+      "difficulty": "easy",
+      "prompt": "Who is the Greek god of war?",
+      "answer": "Ares",
+      "aliases": [],
+      "distractors": [
+        "Hermes",
+        "Apollo",
+        "Hephaestus"
+      ],
+      "fillIn": true,
+      "explanation": "In the Iliad, Zeus tells him he is the most hateful to him of all the gods on Olympus.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-024",
+      "difficulty": "easy",
+      "prompt": "Which fruit did Persephone taste in the underworld, so that she had to return there each year?",
+      "answer": "Pomegranate",
+      "aliases": [
+        "Pomegranate seeds",
+        "Pomegranate seed"
+      ],
+      "distractors": [
+        "Fig",
+        "Grape",
+        "Apple"
+      ],
+      "fillIn": true,
+      "explanation": "While she is away, her mother Demeter mourns and the earth bears no crops.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-e-025",
+      "difficulty": "easy",
+      "prompt": "In Roman legend, what animal fed the abandoned twins who would go on to found Rome?",
+      "answer": "Wolf",
+      "aliases": [
+        "She-wolf",
+        "Female wolf"
+      ],
+      "distractors": [
+        "Bear",
+        "Goat",
+        "Cow"
+      ],
+      "fillIn": true,
+      "explanation": "A shepherd then found the boys and brought them up as his own.",
+      "tags": [
+        "creatures",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-e-026",
+      "difficulty": "easy",
+      "prompt": "Which legendary founder and first king gave his name to the city of Rome?",
+      "answer": "Romulus",
+      "aliases": [],
+      "distractors": [
+        "Aeneas",
+        "Numa Pompilius",
+        "Tarquin the Proud"
+      ],
+      "fillIn": true,
+      "explanation": "Tradition placed the founding of the city in 753 BC.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-e-027",
+      "difficulty": "easy",
+      "prompt": "Which Roman god of love is shown as a winged boy with a bow and arrows?",
+      "answer": "Cupid",
+      "aliases": [
+        "Amor"
+      ],
+      "distractors": [
+        "Bacchus",
+        "Vulcan",
+        "Faunus"
+      ],
+      "fillIn": true,
+      "explanation": "His name comes from the Latin word for desire.",
+      "tags": [
+        "roman",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-e-028",
+      "difficulty": "easy",
+      "prompt": "Which Roman god of doorways and beginnings is shown with two faces?",
+      "answer": "Janus",
+      "aliases": [],
+      "distractors": [
+        "Vulcan",
+        "Bacchus",
+        "Quirinus"
+      ],
+      "fillIn": true,
+      "explanation": "The month of January is named after him.",
+      "tags": [
+        "roman",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-e-029",
+      "difficulty": "easy",
+      "prompt": "Which Roman god of fire gave his name to the word \"volcano\"?",
+      "answer": "Vulcan",
+      "aliases": [
+        "Volcanus",
+        "Vulcanus"
+      ],
+      "distractors": [
+        "Bacchus",
+        "Apollo",
+        "Cupid"
+      ],
+      "fillIn": true,
+      "explanation": "He was also the smith of the gods, like the Greek Hephaestus.",
+      "tags": [
+        "words-and-texts",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-e-030",
+      "difficulty": "easy",
+      "prompt": "Which one-eyed god is the chief of the Norse gods?",
+      "answer": "Odin",
+      "aliases": [
+        "Woden",
+        "Wotan",
+        "Othin"
+      ],
+      "distractors": [
+        "Thor",
+        "Tyr",
+        "Balder"
+      ],
+      "fillIn": true,
+      "explanation": "Wednesday is named after him, from the Old English form of his name.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-031",
+      "difficulty": "easy",
+      "prompt": "In Norse myth, Thor is the god of what?",
+      "answer": "Thunder",
+      "aliases": [
+        "Thunder and lightning",
+        "Lightning"
+      ],
+      "distractors": [
+        "The sea",
+        "Poetry",
+        "The harvest"
+      ],
+      "fillIn": true,
+      "explanation": "He was thought to ride across the sky in a chariot.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-032",
+      "difficulty": "easy",
+      "prompt": "Which day of the week is named after the Norse god Thor?",
+      "answer": "Thursday",
+      "aliases": [],
+      "distractors": [
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ],
+      "fillIn": false,
+      "explanation": "The English name goes back to Old English words meaning \"Thunor's day\".",
+      "tags": [
+        "words-and-texts",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-033",
+      "difficulty": "easy",
+      "prompt": "What is the name of Odin's great hall, where chosen warriors go after death in Norse myth?",
+      "answer": "Valhalla",
+      "aliases": [
+        "Valholl",
+        "Walhalla"
+      ],
+      "distractors": [
+        "Midgard",
+        "Jotunheim",
+        "Niflheim"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"hall of the slain\", and the Eddas say its roof is made of shields.",
+      "tags": [
+        "places",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-034",
+      "difficulty": "easy",
+      "prompt": "Which trickster in Norse myth is a shape-shifter who both helps and harms the gods?",
+      "answer": "Loki",
+      "aliases": [],
+      "distractors": [
+        "Balder",
+        "Tyr",
+        "Heimdall"
+      ],
+      "fillIn": false,
+      "explanation": "In one story he turns into a mare to lure away a giant builder's stallion.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-035",
+      "difficulty": "easy",
+      "prompt": "What is the name of the great battle and end of the gods in Norse myth?",
+      "answer": "Ragnarok",
+      "aliases": [
+        "Ragnarök",
+        "Ragnarokkr"
+      ],
+      "distractors": [
+        "Yggdrasil",
+        "Valhalla",
+        "Gungnir"
+      ],
+      "fillIn": true,
+      "explanation": "Afterwards, according to the Eddas, a green new earth rises from the sea.",
+      "tags": [
+        "words-and-texts",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-036",
+      "difficulty": "easy",
+      "prompt": "Which women of Norse myth ride over battlefields and choose the warriors who will die?",
+      "answer": "Valkyries",
+      "aliases": [
+        "The Valkyries",
+        "Valkyrie",
+        "Valkyrja"
+      ],
+      "distractors": [
+        "Norns",
+        "Muses",
+        "Sirens"
+      ],
+      "fillIn": true,
+      "explanation": "Their name means \"choosers of the slain\".",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-037",
+      "difficulty": "easy",
+      "prompt": "What did Odin give up in return for a drink from Mimir's well of wisdom?",
+      "answer": "An eye",
+      "aliases": [
+        "Eye",
+        "One eye",
+        "His eye",
+        "One of his eyes"
+      ],
+      "distractors": [
+        "A hand",
+        "A foot",
+        "An ear"
+      ],
+      "fillIn": true,
+      "explanation": "The Prose Edda says that he left it in the well as a pledge.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-038",
+      "difficulty": "easy",
+      "prompt": "What is the world of human beings called in Norse myth?",
+      "answer": "Midgard",
+      "aliases": [
+        "Midgardr",
+        "Mithgarth"
+      ],
+      "distractors": [
+        "Alfheim",
+        "Jotunheim",
+        "Vanaheim"
+      ],
+      "fillIn": true,
+      "explanation": "The name means \"middle enclosure\" or \"middle yard\".",
+      "tags": [
+        "places",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-e-039",
+      "difficulty": "easy",
+      "prompt": "Which Egyptian sun god sails across the sky in a boat?",
+      "answer": "Ra",
+      "aliases": [
+        "Re",
+        "Amun-Ra",
+        "Amun-Re",
+        "Amon-Ra",
+        "Ra-Horakhty"
+      ],
+      "distractors": [
+        "Thoth",
+        "Anubis",
+        "Sobek"
+      ],
+      "fillIn": true,
+      "explanation": "Each night his boat travels through the underworld before he rises again.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-e-040",
+      "difficulty": "easy",
+      "prompt": "Which Egyptian god of embalming has the head of a jackal?",
+      "answer": "Anubis",
+      "aliases": [
+        "Inpu"
+      ],
+      "distractors": [
+        "Sobek",
+        "Horus",
+        "Khnum"
+      ],
+      "fillIn": true,
+      "explanation": "Priests may have worn jackal masks to play his part in funeral rites.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-e-041",
+      "difficulty": "easy",
+      "prompt": "The Egyptian god Horus has the head of which bird?",
+      "answer": "Falcon",
+      "aliases": [
+        "Hawk"
+      ],
+      "distractors": [
+        "Ibis",
+        "Vulture",
+        "Owl"
+      ],
+      "fillIn": true,
+      "explanation": "Each living king of Egypt was identified with him.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-e-042",
+      "difficulty": "easy",
+      "prompt": "Which household animal was sacred to the Egyptian goddess Bastet?",
+      "answer": "Cat",
+      "aliases": [
+        "Cats",
+        "House cat"
+      ],
+      "distractors": [
+        "Dog",
+        "Goose",
+        "Donkey"
+      ],
+      "fillIn": true,
+      "explanation": "Her main temple stood in the city of Bubastis, in the Nile Delta.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-e-043",
+      "difficulty": "easy",
+      "prompt": "Which god ruled the dead in Egyptian myth and is shown wrapped like a mummy, often with green skin?",
+      "answer": "Osiris",
+      "aliases": [],
+      "distractors": [
+        "Ra",
+        "Thoth",
+        "Horus"
+      ],
+      "fillIn": true,
+      "explanation": "He carries a crook and a flail, the signs of a king.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-e-044",
+      "difficulty": "easy",
+      "prompt": "Which Egyptian goddess, the mother of Horus, was famous for her magic?",
+      "answer": "Isis",
+      "aliases": [
+        "Aset"
+      ],
+      "distractors": [
+        "Sekhmet",
+        "Bastet",
+        "Nephthys"
+      ],
+      "fillIn": false,
+      "explanation": "In one story she tricks the sun god into telling her his secret name.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-e-045",
+      "difficulty": "easy",
+      "prompt": "In Egyptian belief, which part of the dead person was weighed against a feather?",
+      "answer": "The heart",
+      "aliases": [
+        "Heart"
+      ],
+      "distractors": [
+        "The brain",
+        "The tongue",
+        "The right hand"
+      ],
+      "fillIn": true,
+      "explanation": "The scene of the weighing appears in many copies of the Book of the Dead.",
+      "tags": [
+        "objects",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-e-046",
+      "difficulty": "easy",
+      "prompt": "Which snake is shown rearing up on a pharaoh's brow as a sign of the protecting goddess Wadjet?",
+      "answer": "Cobra",
+      "aliases": [
+        "Egyptian cobra",
+        "A cobra"
+      ],
+      "distractors": [
+        "Viper",
+        "Python",
+        "Boa"
+      ],
+      "fillIn": true,
+      "explanation": "This emblem on the royal headdress is called the uraeus.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-e-047",
+      "difficulty": "easy",
+      "prompt": "Which wizard is the adviser of King Arthur in legend?",
+      "answer": "Merlin",
+      "aliases": [
+        "Myrddin"
+      ],
+      "distractors": [
+        "Lancelot",
+        "Mordred",
+        "Gawain"
+      ],
+      "fillIn": true,
+      "explanation": "He was made famous by the 12th-century writer Geoffrey of Monmouth.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-e-048",
+      "difficulty": "easy",
+      "prompt": "What is the name of King Arthur's magical sword?",
+      "answer": "Excalibur",
+      "aliases": [
+        "Caliburn",
+        "Caledfwlch",
+        "Caliburnus"
+      ],
+      "distractors": [
+        "Durendal",
+        "Joyeuse",
+        "Gram"
+      ],
+      "fillIn": true,
+      "explanation": "In old Welsh tales the sword is called Caledfwlch.",
+      "tags": [
+        "objects",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-e-049",
+      "difficulty": "easy",
+      "prompt": "The name of the Aztec god Quetzalcoatl is usually translated as \"Feathered\" what?",
+      "answer": "Serpent",
+      "aliases": [
+        "Snake"
+      ],
+      "distractors": [
+        "Jaguar",
+        "Monkey",
+        "Turtle"
+      ],
+      "fillIn": true,
+      "explanation": "The quetzal is a Central American bird with long green tail feathers.",
+      "tags": [
+        "words-and-texts",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-e-050",
+      "difficulty": "easy",
+      "prompt": "What is the name of King Arthur's court in the medieval romances?",
+      "answer": "Camelot",
+      "aliases": [],
+      "distractors": [
+        "Avalon",
+        "Tintagel",
+        "Lyonesse"
+      ],
+      "fillIn": true,
+      "explanation": "It is first named by the French poet Chrétien de Troyes in the 12th century.",
+      "tags": [
+        "places",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-m-001",
+      "difficulty": "medium",
+      "prompt": "Which underworld river do the Greek gods name when they swear their most solemn oaths?",
+      "answer": "Styx",
+      "aliases": [
+        "River Styx"
+      ],
+      "distractors": [
+        "Lethe",
+        "Cocytus",
+        "Phlegethon"
+      ],
+      "fillIn": true,
+      "explanation": "Hesiod says that a god who breaks such an oath lies without breath for a year.",
+      "tags": [
+        "places",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-002",
+      "difficulty": "medium",
+      "prompt": "Which Greek youth, whose name gave us a word for self-love, fell in love with his own reflection?",
+      "answer": "Narcissus",
+      "aliases": [
+        "Narkissos"
+      ],
+      "distractors": [
+        "Adonis",
+        "Hyacinthus",
+        "Ganymede"
+      ],
+      "fillIn": true,
+      "explanation": "In Ovid's version, a flower is found where his body had been.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-003",
+      "difficulty": "medium",
+      "prompt": "Who is the Greek god of wine?",
+      "answer": "Dionysus",
+      "aliases": [
+        "Dionysos"
+      ],
+      "distractors": [
+        "Apollo",
+        "Hephaestus",
+        "Hermes"
+      ],
+      "fillIn": true,
+      "explanation": "Plays were performed at his festivals in Athens.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-004",
+      "difficulty": "medium",
+      "prompt": "Which craftsman of Greek myth designed the maze that held the Minotaur?",
+      "answer": "Daedalus",
+      "aliases": [
+        "Daidalos"
+      ],
+      "distractors": [
+        "Pygmalion",
+        "Epeius",
+        "Asclepius"
+      ],
+      "fillIn": true,
+      "explanation": "He later escaped from Crete on wings he had made himself.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Greek hero killed the Minotaur?",
+      "answer": "Theseus",
+      "aliases": [],
+      "distractors": [
+        "Jason",
+        "Bellerophon",
+        "Achilles"
+      ],
+      "fillIn": true,
+      "explanation": "He was honoured in Athens as one of the city's great early kings.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-006",
+      "difficulty": "medium",
+      "prompt": "What did Ariadne give a hero so that he could find his way back out of the Labyrinth?",
+      "answer": "A ball of thread",
+      "aliases": [
+        "Thread",
+        "String",
+        "Ball of string",
+        "Ball of yarn",
+        "Yarn",
+        "Clew",
+        "Spool of thread"
+      ],
+      "distractors": [
+        "A map",
+        "A tame owl",
+        "A bag of pebbles"
+      ],
+      "fillIn": false,
+      "explanation": "The word \"clue\" comes from \"clew\", an old word for such a ball.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-007",
+      "difficulty": "medium",
+      "prompt": "In the Odyssey, who holds off her suitors by secretly undoing her weaving each night?",
+      "answer": "Penelope",
+      "aliases": [],
+      "distractors": [
+        "Calypso",
+        "Circe",
+        "Nausicaa"
+      ],
+      "fillIn": true,
+      "explanation": "She said she would choose a husband when she had finished a shroud for Laertes.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-008",
+      "difficulty": "medium",
+      "prompt": "In the Odyssey, what animals does the enchantress Circe turn some of the hero's men into?",
+      "answer": "Pigs",
+      "aliases": [
+        "Swine",
+        "Hogs",
+        "Boars"
+      ],
+      "distractors": [
+        "Sheep",
+        "Frogs",
+        "Dogs"
+      ],
+      "fillIn": true,
+      "explanation": "They keep their human minds, and she later turns them back.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the answer to the Sphinx's riddle about what goes on four legs, then two, then three?",
+      "answer": "Man",
+      "aliases": [
+        "A human",
+        "Human being",
+        "Humans",
+        "Mankind",
+        "A person",
+        "People",
+        "Human beings"
+      ],
+      "distractors": [
+        "Time",
+        "A tortoise",
+        "The sun"
+      ],
+      "fillIn": true,
+      "explanation": "We crawl as babies, walk as adults and lean on a stick in old age.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-010",
+      "difficulty": "medium",
+      "prompt": "Which musician of Greek myth went to the underworld to bring back his wife, Eurydice?",
+      "answer": "Orpheus",
+      "aliases": [],
+      "distractors": [
+        "Arion",
+        "Amphion",
+        "Marsyas"
+      ],
+      "fillIn": true,
+      "explanation": "He lost her for good when he looked back before they had reached the upper world.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-011",
+      "difficulty": "medium",
+      "prompt": "Who is made to roll a boulder up a hill again and again in the Greek underworld?",
+      "answer": "Sisyphus",
+      "aliases": [
+        "Sisyphos"
+      ],
+      "distractors": [
+        "Tantalus",
+        "Ixion",
+        "Tityos"
+      ],
+      "fillIn": true,
+      "explanation": "In life he was a king of Corinth, well known for his cunning.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Trojan prince was asked to judge which of three goddesses was the most beautiful?",
+      "answer": "Paris",
+      "aliases": [
+        "Alexander",
+        "Alexandros",
+        "Paris of Troy"
+      ],
+      "distractors": [
+        "Hector",
+        "Troilus",
+        "Aeneas"
+      ],
+      "fillIn": true,
+      "explanation": "He chose Aphrodite over Hera and Athena.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-013",
+      "difficulty": "medium",
+      "prompt": "Which Greek god of shepherds, who has the legs of a goat, gave English the word \"panic\"?",
+      "answer": "Pan",
+      "aliases": [],
+      "distractors": [
+        "Silenus",
+        "Hermes",
+        "Aristaeus"
+      ],
+      "fillIn": true,
+      "explanation": "The sudden, groundless fear that can seize people in lonely places was said to be his doing.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-014",
+      "difficulty": "medium",
+      "prompt": "Which monster grew two new heads whenever Heracles knocked one off?",
+      "answer": "The Hydra",
+      "aliases": [
+        "Hydra",
+        "Lernaean Hydra",
+        "Hydra of Lerna",
+        "Lernean Hydra"
+      ],
+      "distractors": [
+        "The Chimera",
+        "Python",
+        "Scylla"
+      ],
+      "fillIn": true,
+      "explanation": "His nephew Iolaus helped by burning the stumps so that no more could grow.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-015",
+      "difficulty": "medium",
+      "prompt": "What was the name of Jason's ship?",
+      "answer": "Argo",
+      "aliases": [
+        "The Argo"
+      ],
+      "distractors": [
+        "Salaminia",
+        "Paralus",
+        "Syracusia"
+      ],
+      "fillIn": false,
+      "explanation": "In Apollonius's poem it has a speaking beam, cut from an oak at Dodona.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-016",
+      "difficulty": "medium",
+      "prompt": "Which ferryman carries the dead across the river in the Greek underworld?",
+      "answer": "Charon",
+      "aliases": [
+        "Kharon"
+      ],
+      "distractors": [
+        "Hypnos",
+        "Thanatos",
+        "Minos"
+      ],
+      "fillIn": false,
+      "explanation": "Greeks sometimes buried the dead with a coin to pay him.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-017",
+      "difficulty": "medium",
+      "prompt": "In Ovid's Metamorphoses, into which tree is Daphne changed as Apollo chases her?",
+      "answer": "Laurel",
+      "aliases": [
+        "Bay",
+        "Bay laurel",
+        "Bay tree",
+        "Laurel tree"
+      ],
+      "distractors": [
+        "Olive",
+        "Cypress",
+        "Oak"
+      ],
+      "fillIn": true,
+      "explanation": "Apollo then makes the tree sacred to him, and its leaves are worn as a crown.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-018",
+      "difficulty": "medium",
+      "prompt": "Which Greek goddess of retribution gave English a word for an unbeatable rival?",
+      "answer": "Nemesis",
+      "aliases": [],
+      "distractors": [
+        "Nike",
+        "Hecate",
+        "Tyche"
+      ],
+      "fillIn": true,
+      "explanation": "Her best-known shrine stood at Rhamnous, near Marathon.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Trojan princess was given the gift of prophecy but cursed never to be believed?",
+      "answer": "Cassandra",
+      "aliases": [
+        "Kassandra",
+        "Alexandra"
+      ],
+      "distractors": [
+        "Andromache",
+        "Hecuba",
+        "Polyxena"
+      ],
+      "fillIn": true,
+      "explanation": "She was a daughter of King Priam of Troy.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Titan, the father of Zeus, swallowed his other children as soon as they were born?",
+      "answer": "Cronus",
+      "aliases": [
+        "Kronos",
+        "Cronos"
+      ],
+      "distractors": [
+        "Oceanus",
+        "Hyperion",
+        "Iapetus"
+      ],
+      "fillIn": true,
+      "explanation": "His wife Rhea fooled him by giving him a stone wrapped in baby clothes.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-m-021",
+      "difficulty": "medium",
+      "prompt": "In Ovid's Metamorphoses, which Roman goddess competes with Arachne at weaving?",
+      "answer": "Minerva",
+      "aliases": [],
+      "distractors": [
+        "Juno",
+        "Diana",
+        "Vesta"
+      ],
+      "fillIn": true,
+      "explanation": "She then turns Arachne into a spider.",
+      "tags": [
+        "roman",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-022",
+      "difficulty": "medium",
+      "prompt": "Which common breakfast food takes its name from the Roman goddess of grain?",
+      "answer": "Cereal",
+      "aliases": [
+        "Cereals"
+      ],
+      "distractors": [
+        "Porridge",
+        "Bacon",
+        "Marmalade"
+      ],
+      "fillIn": true,
+      "explanation": "The goddess was Ceres, whose Greek counterpart is Demeter.",
+      "tags": [
+        "words-and-texts",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-m-023",
+      "difficulty": "medium",
+      "prompt": "Which Roman goddess is the wife of Jupiter and the queen of the gods?",
+      "answer": "Juno",
+      "aliases": [],
+      "distractors": [
+        "Diana",
+        "Vesta",
+        "Ceres"
+      ],
+      "fillIn": true,
+      "explanation": "The month of June is commonly said to be named after her.",
+      "tags": [
+        "roman",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Roman goddess of the hearth had a sacred fire that her priestesses kept burning?",
+      "answer": "Vesta",
+      "aliases": [],
+      "distractors": [
+        "Juno",
+        "Flora",
+        "Fortuna"
+      ],
+      "fillIn": true,
+      "explanation": "The priestesses served for thirty years, and letting the fire go out was a grave offence.",
+      "tags": [
+        "roman",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-025",
+      "difficulty": "medium",
+      "prompt": "Which Trojan carried his father out of burning Troy and became an ancestor of the Romans?",
+      "answer": "Aeneas",
+      "aliases": [
+        "Aineias"
+      ],
+      "distractors": [
+        "Hector",
+        "Troilus",
+        "Antenor"
+      ],
+      "fillIn": true,
+      "explanation": "His mother was the goddess Venus.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the name of the great ash tree that links the worlds in Norse myth?",
+      "answer": "Yggdrasil",
+      "aliases": [
+        "Yggdrasill",
+        "Ygdrasil",
+        "Igdrasil"
+      ],
+      "distractors": [
+        "Irminsul",
+        "Barnstokk",
+        "Glasir"
+      ],
+      "fillIn": true,
+      "explanation": "The Prose Edda says that three roots hold it up.",
+      "tags": [
+        "places",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-027",
+      "difficulty": "medium",
+      "prompt": "How many legs does Odin's horse Sleipnir have?",
+      "answer": "Eight",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Six",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "The Prose Edda calls him the best of all horses.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-028",
+      "difficulty": "medium",
+      "prompt": "What kind of birds are Huginn and Muninn, who bring news to Odin?",
+      "answer": "Ravens",
+      "aliases": [
+        "Raven"
+      ],
+      "distractors": [
+        "Eagles",
+        "Owls",
+        "Swans"
+      ],
+      "fillIn": true,
+      "explanation": "Their names are usually taken to mean \"thought\" and \"memory\".",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-029",
+      "difficulty": "medium",
+      "prompt": "Which monstrous wolf of Norse myth is a child of Loki?",
+      "answer": "Fenrir",
+      "aliases": [
+        "Fenris",
+        "Fenriswolf",
+        "Fenris Wolf",
+        "Fenrisulfr"
+      ],
+      "distractors": [
+        "Garm",
+        "Skoll",
+        "Geri"
+      ],
+      "fillIn": true,
+      "explanation": "The gods brought him up in Asgard but grew afraid as he became larger and larger.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-030",
+      "difficulty": "medium",
+      "prompt": "Which giant sea serpent of Norse myth lies coiled around the world?",
+      "answer": "Jormungandr",
+      "aliases": [
+        "Midgard Serpent",
+        "World Serpent",
+        "Jormungand",
+        "Midgardsormr",
+        "Jormungander"
+      ],
+      "distractors": [
+        "Nidhogg",
+        "Fafnir",
+        "Kraken"
+      ],
+      "fillIn": true,
+      "explanation": "Thor once hooked it while fishing with an ox head as bait.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-031",
+      "difficulty": "medium",
+      "prompt": "Which animals pull the chariot of the Norse goddess Freyja?",
+      "answer": "Cats",
+      "aliases": [
+        "Cat",
+        "Two cats"
+      ],
+      "distractors": [
+        "Horses",
+        "Boars",
+        "Swans"
+      ],
+      "fillIn": true,
+      "explanation": "Half of those who fall in battle go to her, and the other half to Odin.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-032",
+      "difficulty": "medium",
+      "prompt": "In the Prose Edda, which plant is the only thing that can harm the god Baldr?",
+      "answer": "Mistletoe",
+      "aliases": [],
+      "distractors": [
+        "Holly",
+        "Ivy",
+        "Hemlock"
+      ],
+      "fillIn": true,
+      "explanation": "His mother had asked everything else for an oath, but thought this plant too young.",
+      "tags": [
+        "objects",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-033",
+      "difficulty": "medium",
+      "prompt": "Which daughter of Loki rules the Norse land of the dead that shares her name?",
+      "answer": "Hel",
+      "aliases": [
+        "Hela"
+      ],
+      "distractors": [
+        "Sif",
+        "Skadi",
+        "Gerd"
+      ],
+      "fillIn": false,
+      "explanation": "The Prose Edda describes her as half dark blue and half the colour of flesh.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-034",
+      "difficulty": "medium",
+      "prompt": "Which Norse god lost a hand by placing it in the mouth of a wolf?",
+      "answer": "Tyr",
+      "aliases": [
+        "Tiw"
+      ],
+      "distractors": [
+        "Bragi",
+        "Njord",
+        "Freyr"
+      ],
+      "fillIn": true,
+      "explanation": "Tuesday is named after him, from the Old English form of his name.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-035",
+      "difficulty": "medium",
+      "prompt": "Which Norse goddess is the wife of Odin and the mother of Baldr?",
+      "answer": "Frigg",
+      "aliases": [
+        "Frigga",
+        "Frig"
+      ],
+      "distractors": [
+        "Sif",
+        "Skadi",
+        "Idunn"
+      ],
+      "fillIn": true,
+      "explanation": "The Prose Edda says that she knows the fates of all, though she does not speak of them.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-m-036",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian god of writing and wisdom is shown with the head of an ibis?",
+      "answer": "Thoth",
+      "aliases": [
+        "Djehuty",
+        "Tehuti",
+        "Djehuti"
+      ],
+      "distractors": [
+        "Khonsu",
+        "Khnum",
+        "Ptah"
+      ],
+      "fillIn": true,
+      "explanation": "At the judgement of the dead, he writes down the result.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-037",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian god of storms and the desert murdered his brother, King Osiris?",
+      "answer": "Set",
+      "aliases": [
+        "Seth",
+        "Sutekh",
+        "Setekh"
+      ],
+      "distractors": [
+        "Horus",
+        "Ptah",
+        "Anubis"
+      ],
+      "fillIn": true,
+      "explanation": "He is shown with the head of a strange long-nosed animal that nobody has identified for certain.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-038",
+      "difficulty": "medium",
+      "prompt": "The Egyptian god Sobek has the head of which animal?",
+      "answer": "Crocodile",
+      "aliases": [
+        "Croc"
+      ],
+      "distractors": [
+        "Hippopotamus",
+        "Cobra",
+        "Baboon"
+      ],
+      "fillIn": true,
+      "explanation": "At one of his temples, in the Faiyum, a sacred living one was fed by priests.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian goddess of truth and order wears an ostrich feather on her head?",
+      "answer": "Maat",
+      "aliases": [
+        "Ma'at",
+        "Mayet"
+      ],
+      "distractors": [
+        "Hathor",
+        "Neith",
+        "Bastet"
+      ],
+      "fillIn": true,
+      "explanation": "Kings were expected to rule by the principle that shares her name.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-040",
+      "difficulty": "medium",
+      "prompt": "What kind of insect is the sacred scarab of ancient Egypt?",
+      "answer": "Beetle",
+      "aliases": [
+        "Dung beetle"
+      ],
+      "distractors": [
+        "Locust",
+        "Bee",
+        "Butterfly"
+      ],
+      "fillIn": true,
+      "explanation": "The Egyptians linked the ball of dung it rolls with the sun moving across the sky.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-m-041",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian sky goddess is shown arching her body over the earth?",
+      "answer": "Nut",
+      "aliases": [
+        "Nuit",
+        "Nwt"
+      ],
+      "distractors": [
+        "Sekhmet",
+        "Taweret",
+        "Bastet"
+      ],
+      "fillIn": true,
+      "explanation": "The earth beneath her is the god Geb.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-042",
+      "difficulty": "medium",
+      "prompt": "Which Egyptian monster, part crocodile, part lion and part hippo, waits to eat unworthy hearts?",
+      "answer": "Ammit",
+      "aliases": [
+        "Ammut",
+        "Ammet",
+        "Amemet"
+      ],
+      "distractors": [
+        "Apep",
+        "Sobek",
+        "Wadjet"
+      ],
+      "fillIn": true,
+      "explanation": "Her name means something like \"devourer of the dead\".",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-m-043",
+      "difficulty": "medium",
+      "prompt": "By what name did the Babylonians know Inanna, the Sumerian goddess of love and war?",
+      "answer": "Ishtar",
+      "aliases": [
+        "Istar"
+      ],
+      "distractors": [
+        "Tiamat",
+        "Ninhursag",
+        "Ereshkigal"
+      ],
+      "fillIn": true,
+      "explanation": "In the Epic of Gilgamesh, she sends the Bull of Heaven against the hero after he rejects her.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-044",
+      "difficulty": "medium",
+      "prompt": "To which island is King Arthur carried after his last battle?",
+      "answer": "Avalon",
+      "aliases": [
+        "Isle of Avalon"
+      ],
+      "distractors": [
+        "Lyonesse",
+        "Anglesey",
+        "Iona"
+      ],
+      "fillIn": true,
+      "explanation": "Geoffrey of Monmouth called it the isle of apples.",
+      "tags": [
+        "places",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-m-045",
+      "difficulty": "medium",
+      "prompt": "Which god was the patron of the city of Babylon?",
+      "answer": "Marduk",
+      "aliases": [
+        "Bel",
+        "Bel Marduk"
+      ],
+      "distractors": [
+        "Nergal",
+        "Anu",
+        "Dumuzi"
+      ],
+      "fillIn": true,
+      "explanation": "The great temple Esagila in Babylon was his.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-m-046",
+      "difficulty": "medium",
+      "prompt": "Which hero of Irish legend, once called Setanta, got his new name after killing a fierce guard dog?",
+      "answer": "Cú Chulainn",
+      "aliases": [
+        "Cuchulainn",
+        "Cuchulain",
+        "Cu Chulain",
+        "Cuchullin",
+        "Cuchullain"
+      ],
+      "distractors": [
+        "Fionn mac Cumhaill",
+        "Ferdiad",
+        "Conchobar mac Nessa"
+      ],
+      "fillIn": true,
+      "explanation": "He offered to take the dog's place, and his name means \"Hound of Culann\".",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-m-047",
+      "difficulty": "medium",
+      "prompt": "In Irish legend, what kind of magical fish gave Fionn mac Cumhaill (Finn McCool) his wisdom?",
+      "answer": "Salmon",
+      "aliases": [
+        "The Salmon of Knowledge",
+        "Salmon of Wisdom"
+      ],
+      "distractors": [
+        "Trout",
+        "Eel",
+        "Pike"
+      ],
+      "fillIn": true,
+      "explanation": "He burned his thumb while cooking it, then put the thumb in his mouth.",
+      "tags": [
+        "creatures",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-m-048",
+      "difficulty": "medium",
+      "prompt": "Who is the wife and queen of King Arthur?",
+      "answer": "Guinevere",
+      "aliases": [
+        "Gwenhwyfar",
+        "Guenevere",
+        "Guenever",
+        "Gwenhwyvar"
+      ],
+      "distractors": [
+        "Morgan le Fay",
+        "Iseult",
+        "Enid"
+      ],
+      "fillIn": true,
+      "explanation": "Her name in Welsh legend is Gwenhwyfar.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-m-049",
+      "difficulty": "medium",
+      "prompt": "In legend, what bird perched on a cactus showed the Aztecs where to build their capital?",
+      "answer": "Eagle",
+      "aliases": [
+        "Golden eagle"
+      ],
+      "distractors": [
+        "Quetzal",
+        "Owl",
+        "Hummingbird"
+      ],
+      "fillIn": true,
+      "explanation": "The scene appears on the flag of Mexico.",
+      "tags": [
+        "creatures",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-m-050",
+      "difficulty": "medium",
+      "prompt": "In Maya myth, what do the Hero Twins play against the lords of the underworld?",
+      "answer": "A ball game",
+      "aliases": [
+        "Ball",
+        "Ballgame",
+        "The Mesoamerican ballgame",
+        "Pitz",
+        "Ball games"
+      ],
+      "distractors": [
+        "A board game",
+        "A game of cards",
+        "A guessing game"
+      ],
+      "fillIn": false,
+      "explanation": "Stone courts for the real sport can be seen at many Maya sites.",
+      "tags": [
+        "objects",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-h-001",
+      "difficulty": "hard",
+      "prompt": "In the Odyssey, what is the name of the old dog that knows Odysseus after twenty years away?",
+      "answer": "Argos",
+      "aliases": [
+        "Argus"
+      ],
+      "distractors": [
+        "Laelaps",
+        "Maera",
+        "Orthrus"
+      ],
+      "fillIn": false,
+      "explanation": "He wags his tail and drops his ears, then dies after seeing his master.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-002",
+      "difficulty": "hard",
+      "prompt": "In the Iliad, who is the wife of the Trojan hero Hector?",
+      "answer": "Andromache",
+      "aliases": [],
+      "distractors": [
+        "Hecuba",
+        "Cassandra",
+        "Briseis"
+      ],
+      "fillIn": true,
+      "explanation": "Their little son is frightened by the crest on Hector's helmet.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-003",
+      "difficulty": "hard",
+      "prompt": "Which of the three Fates cuts the thread of life in Greek myth?",
+      "answer": "Atropos",
+      "aliases": [],
+      "distractors": [
+        "Clotho",
+        "Lachesis",
+        "Alecto"
+      ],
+      "fillIn": true,
+      "explanation": "Her name means \"she who cannot be turned\", and the drug atropine is named after her.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-004",
+      "difficulty": "hard",
+      "prompt": "Who is the Greek Muse of history?",
+      "answer": "Clio",
+      "aliases": [
+        "Kleio",
+        "Cleio"
+      ],
+      "distractors": [
+        "Thalia",
+        "Euterpe",
+        "Erato"
+      ],
+      "fillIn": true,
+      "explanation": "She is often shown holding a scroll.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-005",
+      "difficulty": "hard",
+      "prompt": "From which land, at the far end of the Black Sea, did Jason bring back the Golden Fleece?",
+      "answer": "Colchis",
+      "aliases": [
+        "Kolchis"
+      ],
+      "distractors": [
+        "Phrygia",
+        "Thrace",
+        "Lydia"
+      ],
+      "fillIn": true,
+      "explanation": "The land lay in what is now western Georgia.",
+      "tags": [
+        "places",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-006",
+      "difficulty": "hard",
+      "prompt": "Which Greek hero killed the Chimera?",
+      "answer": "Bellerophon",
+      "aliases": [
+        "Bellerophontes"
+      ],
+      "distractors": [
+        "Meleager",
+        "Cadmus",
+        "Peleus"
+      ],
+      "fillIn": true,
+      "explanation": "Hesiod says that he did it with the help of the winged horse Pegasus.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-007",
+      "difficulty": "hard",
+      "prompt": "Which hero founded the Greek city of Thebes after following a cow?",
+      "answer": "Cadmus",
+      "aliases": [
+        "Kadmos",
+        "Cadmos"
+      ],
+      "distractors": [
+        "Laius",
+        "Pelops",
+        "Danaus"
+      ],
+      "fillIn": true,
+      "explanation": "He also sowed a dragon's teeth, and armed men sprang up from the ground.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-008",
+      "difficulty": "hard",
+      "prompt": "In Ovid's Metamorphoses, the kindly old couple Baucis and Philemon are changed into what?",
+      "answer": "Trees",
+      "aliases": [
+        "Two trees",
+        "Tree",
+        "An oak and a linden",
+        "Oak and linden"
+      ],
+      "distractors": [
+        "Swans",
+        "Stars",
+        "Statues"
+      ],
+      "fillIn": false,
+      "explanation": "They had asked the gods that neither of them should outlive the other.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-009",
+      "difficulty": "hard",
+      "prompt": "In the Odyssey, which princess finds the shipwrecked hero on the shore of the Phaeacians?",
+      "answer": "Nausicaa",
+      "aliases": [
+        "Nausikaa"
+      ],
+      "distractors": [
+        "Eurycleia",
+        "Ino",
+        "Anticlea"
+      ],
+      "fillIn": true,
+      "explanation": "She has gone there with her maids to do the washing, and they are playing ball.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-010",
+      "difficulty": "hard",
+      "prompt": "Which Greek goddess of strife threw down the golden apple marked for the fairest?",
+      "answer": "Eris",
+      "aliases": [],
+      "distractors": [
+        "Nemesis",
+        "Hecate",
+        "Iris"
+      ],
+      "fillIn": false,
+      "explanation": "She did it because she was not invited to the wedding of Peleus and Thetis.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-011",
+      "difficulty": "hard",
+      "prompt": "Which river of the Greek underworld makes the dead forget their past lives?",
+      "answer": "Lethe",
+      "aliases": [
+        "River Lethe"
+      ],
+      "distractors": [
+        "Acheron",
+        "Cocytus",
+        "Phlegethon"
+      ],
+      "fillIn": true,
+      "explanation": "In Virgil's Aeneid, souls drink from it before they are born again.",
+      "tags": [
+        "places",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-012",
+      "difficulty": "hard",
+      "prompt": "Which swift huntress lost a footrace because she stopped to pick up golden apples?",
+      "answer": "Atalanta",
+      "aliases": [
+        "Atalante"
+      ],
+      "distractors": [
+        "Hippolyta",
+        "Procris",
+        "Callisto"
+      ],
+      "fillIn": true,
+      "explanation": "Ovid says that the goddess Venus gave the apples to her rival, Hippomenes.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-013",
+      "difficulty": "hard",
+      "prompt": "Which king ordered Heracles to carry out his labours?",
+      "answer": "Eurystheus",
+      "aliases": [],
+      "distractors": [
+        "Laomedon",
+        "Eurytus",
+        "Pelias"
+      ],
+      "fillIn": true,
+      "explanation": "Apollodorus says he hid in a bronze jar because he was so afraid of the hero.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-014",
+      "difficulty": "hard",
+      "prompt": "In the Iliad, which friend goes into battle wearing the armour of Achilles?",
+      "answer": "Patroclus",
+      "aliases": [
+        "Patroklos",
+        "Patrocles"
+      ],
+      "distractors": [
+        "Antilochus",
+        "Automedon",
+        "Diomedes"
+      ],
+      "fillIn": true,
+      "explanation": "He is killed, which brings Achilles back to the war to avenge him.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-015",
+      "difficulty": "hard",
+      "prompt": "Athena disguises herself as which old friend of Odysseus, whose name now means a wise adviser?",
+      "answer": "Mentor",
+      "aliases": [],
+      "distractors": [
+        "Nestor",
+        "Eumaeus",
+        "Laertes"
+      ],
+      "fillIn": false,
+      "explanation": "In the Odyssey, she takes his shape to guide the hero's young son, Telemachus.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-016",
+      "difficulty": "hard",
+      "prompt": "In the Odyssey, what does King Aeolus give the hero tied up in a bag?",
+      "answer": "The winds",
+      "aliases": [
+        "Winds",
+        "Wind",
+        "Storm winds"
+      ],
+      "distractors": [
+        "Golden coins",
+        "Magic herbs",
+        "Dragon's teeth"
+      ],
+      "fillIn": false,
+      "explanation": "The crew open it in sight of home, and the ships are blown all the way back.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Greek poet wrote the Theogony, about the birth of the gods?",
+      "answer": "Hesiod",
+      "aliases": [],
+      "distractors": [
+        "Pindar",
+        "Sappho",
+        "Euripides"
+      ],
+      "fillIn": true,
+      "explanation": "In the poem, he says the Muses taught him to sing while he tended sheep on Mount Helicon.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-018",
+      "difficulty": "hard",
+      "prompt": "Which bandit of Greek myth forced travellers to fit the exact length of his bed?",
+      "answer": "Procrustes",
+      "aliases": [
+        "Damastes",
+        "Polypemon"
+      ],
+      "distractors": [
+        "Sciron",
+        "Sinis",
+        "Cercyon"
+      ],
+      "fillIn": true,
+      "explanation": "The young Theseus ended his crimes while travelling to Athens.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-h-019",
+      "difficulty": "hard",
+      "prompt": "In Virgil's Aeneid, what must Aeneas find and pick before he may enter the underworld?",
+      "answer": "The golden bough",
+      "aliases": [
+        "Golden bough",
+        "A golden branch",
+        "Golden branch"
+      ],
+      "distractors": [
+        "The silver lily",
+        "The black poppy",
+        "The laurel crown"
+      ],
+      "fillIn": false,
+      "explanation": "Two doves, sent by his mother Venus, lead him to it.",
+      "tags": [
+        "objects",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-h-020",
+      "difficulty": "hard",
+      "prompt": "Which king, the second to rule Rome, was said to be advised by the nymph Egeria?",
+      "answer": "Numa Pompilius",
+      "aliases": [
+        "Numa"
+      ],
+      "distractors": [
+        "Tullus Hostilius",
+        "Ancus Marcius",
+        "Servius Tullius"
+      ],
+      "fillIn": true,
+      "explanation": "Legend made him a man of peace who set up many of Rome's religious customs.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-h-021",
+      "difficulty": "hard",
+      "prompt": "In Roman legend, who held the bridge over the Tiber against an Etruscan army?",
+      "answer": "Horatius",
+      "aliases": [
+        "Horatius Cocles",
+        "Publius Horatius Cocles"
+      ],
+      "distractors": [
+        "Cincinnatus",
+        "Mucius Scaevola",
+        "Camillus"
+      ],
+      "fillIn": true,
+      "explanation": "Livy says that he then swam back to Rome in his armour.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-h-022",
+      "difficulty": "hard",
+      "prompt": "In Livy's story, which sacred birds woke the Romans when Gauls climbed the Capitol by night?",
+      "answer": "Geese",
+      "aliases": [
+        "Goose",
+        "Juno's geese"
+      ],
+      "distractors": [
+        "Peacocks",
+        "Owls",
+        "Doves"
+      ],
+      "fillIn": true,
+      "explanation": "The birds were sacred to Juno, and the noise woke the soldier Marcus Manlius.",
+      "tags": [
+        "creatures",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-h-023",
+      "difficulty": "hard",
+      "prompt": "Which princess of Latium does Aeneas marry in Roman legend?",
+      "answer": "Lavinia",
+      "aliases": [],
+      "distractors": [
+        "Camilla",
+        "Creusa",
+        "Amata"
+      ],
+      "fillIn": true,
+      "explanation": "Livy says that he named the town of Lavinium after her.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-h-024",
+      "difficulty": "hard",
+      "prompt": "Which poem of the Poetic Edda has a seeress tell Odin how the world began and how it will end?",
+      "answer": "Voluspa",
+      "aliases": [
+        "Voluspo",
+        "The Seeress's Prophecy",
+        "Prophecy of the Seeress",
+        "The Wise-Woman's Prophecy"
+      ],
+      "distractors": [
+        "Havamal",
+        "Lokasenna",
+        "Grimnismal"
+      ],
+      "fillIn": true,
+      "explanation": "Its title means \"the prophecy of the seeress\", and the Prose Edda quotes from it many times.",
+      "tags": [
+        "words-and-texts",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-025",
+      "difficulty": "hard",
+      "prompt": "Which Norse goddess keeps the apples that stop the gods from growing old?",
+      "answer": "Idunn",
+      "aliases": [
+        "Idun",
+        "Iduna",
+        "Ithunn"
+      ],
+      "distractors": [
+        "Sif",
+        "Gefjon",
+        "Eir"
+      ],
+      "fillIn": true,
+      "explanation": "The gods began to turn grey when the giant Thjazi carried her off.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the name of Odin's spear?",
+      "answer": "Gungnir",
+      "aliases": [],
+      "distractors": [
+        "Gram",
+        "Dainsleif",
+        "Tyrfing"
+      ],
+      "fillIn": true,
+      "explanation": "The Prose Edda says that dwarfs made it and that its thrust never stops short.",
+      "tags": [
+        "objects",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-027",
+      "difficulty": "hard",
+      "prompt": "In the Prose Edda, the giantess Skadi has to choose a husband by looking only at which part of him?",
+      "answer": "His feet",
+      "aliases": [
+        "Feet",
+        "Foot"
+      ],
+      "distractors": [
+        "His hands",
+        "His hair",
+        "His eyes"
+      ],
+      "fillIn": false,
+      "explanation": "She hoped to pick Baldr, but the finest pair belonged to the sea god Njord.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-028",
+      "difficulty": "hard",
+      "prompt": "Which dragon, the brother of the smith Regin, was killed by the hero Sigurd?",
+      "answer": "Fafnir",
+      "aliases": [
+        "Fafner"
+      ],
+      "distractors": [
+        "Nidhogg",
+        "Andvari",
+        "Otr"
+      ],
+      "fillIn": true,
+      "explanation": "A taste of blood from the dragon's heart let Sigurd understand the speech of birds.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-029",
+      "difficulty": "hard",
+      "prompt": "Which Norse goddess had all her hair cut off by Loki as a piece of mischief?",
+      "answer": "Sif",
+      "aliases": [],
+      "distractors": [
+        "Frigg",
+        "Idunn",
+        "Gerd"
+      ],
+      "fillIn": true,
+      "explanation": "Loki had to have dwarfs make her new hair of real gold, which grew like her own.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-030",
+      "difficulty": "hard",
+      "prompt": "What kind of animal is Ratatoskr, who runs up and down the Norse world tree carrying insults?",
+      "answer": "Squirrel",
+      "aliases": [
+        "Red squirrel"
+      ],
+      "distractors": [
+        "Rat",
+        "Marten",
+        "Fox"
+      ],
+      "fillIn": true,
+      "explanation": "He carries spiteful words between an eagle at the top and the dragon Nidhogg below.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-031",
+      "difficulty": "hard",
+      "prompt": "Which Norse god of poetry is the husband of Idunn?",
+      "answer": "Bragi",
+      "aliases": [
+        "Brage"
+      ],
+      "distractors": [
+        "Forseti",
+        "Ullr",
+        "Vidar"
+      ],
+      "fillIn": true,
+      "explanation": "The Prose Edda says he is famous for wisdom and for his skill with words.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-032",
+      "difficulty": "hard",
+      "prompt": "From the body of which first giant did Odin and his brothers make the world?",
+      "answer": "Ymir",
+      "aliases": [
+        "Aurgelmir"
+      ],
+      "distractors": [
+        "Surtr",
+        "Hrungnir",
+        "Thjazi"
+      ],
+      "fillIn": true,
+      "explanation": "The Eddas say that his skull became the sky and his bones became the mountains.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-033",
+      "difficulty": "hard",
+      "prompt": "Which group of Norse gods fought a war with the Aesir and later made peace?",
+      "answer": "Vanir",
+      "aliases": [
+        "The Vanir"
+      ],
+      "distractors": [
+        "Jotnar",
+        "Norns",
+        "Einherjar"
+      ],
+      "fillIn": true,
+      "explanation": "Njord, Freyr and Freyja all belong to this group.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-034",
+      "difficulty": "hard",
+      "prompt": "In the Prose Edda, which blind god is tricked by Loki into throwing the mistletoe at Baldr?",
+      "answer": "Hod",
+      "aliases": [
+        "Hodr",
+        "Höðr",
+        "Hoder",
+        "Hodur",
+        "Hoth"
+      ],
+      "distractors": [
+        "Vali",
+        "Forseti",
+        "Ullr"
+      ],
+      "fillIn": false,
+      "explanation": "Loki guided his hand, and he did not know what the throw would do.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-h-035",
+      "difficulty": "hard",
+      "prompt": "Which ram-headed Egyptian god was said to make people on a potter's wheel?",
+      "answer": "Khnum",
+      "aliases": [
+        "Chnum",
+        "Khnemu"
+      ],
+      "distractors": [
+        "Khonsu",
+        "Montu",
+        "Sobek"
+      ],
+      "fillIn": true,
+      "explanation": "His main temples stood at Elephantine and Esna.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-036",
+      "difficulty": "hard",
+      "prompt": "Which giant serpent attacks the sun god's boat each night in Egyptian myth?",
+      "answer": "Apep",
+      "aliases": [
+        "Apophis",
+        "Apepi",
+        "Aapep"
+      ],
+      "distractors": [
+        "Wadjet",
+        "Mehen",
+        "Nehebkau"
+      ],
+      "fillIn": true,
+      "explanation": "He stood for chaos, and priests performed rites to help defeat him.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-h-037",
+      "difficulty": "hard",
+      "prompt": "Which Egyptian lioness goddess has a name meaning \"the powerful one\"?",
+      "answer": "Sekhmet",
+      "aliases": [
+        "Sakhmet",
+        "Sachmis"
+      ],
+      "distractors": [
+        "Taweret",
+        "Nephthys",
+        "Neith"
+      ],
+      "fillIn": true,
+      "explanation": "King Amenhotep III had hundreds of statues of her made.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-038",
+      "difficulty": "hard",
+      "prompt": "How many sons of Horus guarded the organs of the dead in ancient Egypt?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Three",
+        "Seven"
+      ],
+      "fillIn": true,
+      "explanation": "Each looked after one organ, and their heads often appear as the lids of canopic jars.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-039",
+      "difficulty": "hard",
+      "prompt": "Which sister of Isis helped her to mourn and restore Osiris?",
+      "answer": "Nephthys",
+      "aliases": [
+        "Nebet-hut",
+        "Nebthet"
+      ],
+      "distractors": [
+        "Hathor",
+        "Serket",
+        "Mut"
+      ],
+      "fillIn": true,
+      "explanation": "She is usually described as the wife of Set.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-040",
+      "difficulty": "hard",
+      "prompt": "Which small, bearded Egyptian god with a lion's mane protected homes, mothers and children?",
+      "answer": "Bes",
+      "aliases": [
+        "Bisu"
+      ],
+      "distractors": [
+        "Min",
+        "Hapi",
+        "Khonsu"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike most Egyptian gods, he is usually shown facing forwards.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-041",
+      "difficulty": "hard",
+      "prompt": "What name is given to the small figures put in Egyptian tombs to work for the dead?",
+      "answer": "Ushabti",
+      "aliases": [
+        "Shabti",
+        "Shawabti",
+        "Ushabtis",
+        "Shabtis",
+        "Ushebti"
+      ],
+      "distractors": [
+        "Ankh",
+        "Djed",
+        "Scarab"
+      ],
+      "fillIn": false,
+      "explanation": "A spell written on many of them tells the figure to answer when work is called for.",
+      "tags": [
+        "objects",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-h-042",
+      "difficulty": "hard",
+      "prompt": "In the Epic of Gilgamesh, who survived the great flood and was given eternal life?",
+      "answer": "Utnapishtim",
+      "aliases": [
+        "Uta-napishti",
+        "Utanapishtim",
+        "Ut-napishtim",
+        "Uta-napishtim",
+        "Utanapishti"
+      ],
+      "distractors": [
+        "Humbaba",
+        "Urshanabi",
+        "Shamash"
+      ],
+      "fillIn": false,
+      "explanation": "He tells the hero how he built a boat and sent out birds to look for land.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-h-043",
+      "difficulty": "hard",
+      "prompt": "In the Epic of Gilgamesh, which animal steals the plant that makes the old young again?",
+      "answer": "Snake",
+      "aliases": [
+        "Serpent",
+        "A snake"
+      ],
+      "distractors": [
+        "Lion",
+        "Wolf",
+        "Fish"
+      ],
+      "fillIn": true,
+      "explanation": "It takes the plant while the hero is bathing, and sheds its skin as it leaves.",
+      "tags": [
+        "creatures",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-h-044",
+      "difficulty": "hard",
+      "prompt": "In the Epic of Gilgamesh, the monster Humbaba guards a forest of which trees?",
+      "answer": "Cedar",
+      "aliases": [
+        "Cedars",
+        "Cedar trees"
+      ],
+      "distractors": [
+        "Oak",
+        "Palm",
+        "Olive"
+      ],
+      "fillIn": true,
+      "explanation": "The god Enlil had put him there to protect the forest.",
+      "tags": [
+        "places",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-h-045",
+      "difficulty": "hard",
+      "prompt": "Which sea goddess is killed in the Babylonian creation poem Enuma Elish?",
+      "answer": "Tiamat",
+      "aliases": [],
+      "distractors": [
+        "Ereshkigal",
+        "Ninhursag",
+        "Siduri"
+      ],
+      "fillIn": true,
+      "explanation": "The heavens and the earth are made from the two halves of her body.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-046",
+      "difficulty": "hard",
+      "prompt": "Who is the Aztec god of rain?",
+      "answer": "Tlaloc",
+      "aliases": [],
+      "distractors": [
+        "Xolotl",
+        "Mictlantecuhtli",
+        "Xochipilli"
+      ],
+      "fillIn": true,
+      "explanation": "He shared the top of the Great Temple in Tenochtitlan with the god Huitzilopochtli.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-047",
+      "difficulty": "hard",
+      "prompt": "What is the Aztec underworld called?",
+      "answer": "Mictlan",
+      "aliases": [],
+      "distractors": [
+        "Aztlan",
+        "Tollan",
+        "Tamoanchan"
+      ],
+      "fillIn": true,
+      "explanation": "It is ruled by Mictlantecuhtli, whose name means \"lord\" of that place.",
+      "tags": [
+        "places",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-h-048",
+      "difficulty": "hard",
+      "prompt": "Which Irish father god owns a cauldron that never runs empty?",
+      "answer": "The Dagda",
+      "aliases": [
+        "Dagda",
+        "Daghdha",
+        "Eochaid Ollathair"
+      ],
+      "distractors": [
+        "Lugh",
+        "Nuada",
+        "Ogma"
+      ],
+      "fillIn": true,
+      "explanation": "The cauldron is one of the four treasures of the Tuatha Dé Danann.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-h-049",
+      "difficulty": "hard",
+      "prompt": "What is the name of the collection of medieval Welsh tales that Lady Charlotte Guest translated into English in the 19th century?",
+      "answer": "The Mabinogion",
+      "aliases": [
+        "Mabinogion",
+        "Mabinogi"
+      ],
+      "distractors": [
+        "The Ulster Cycle",
+        "The Book of Kells",
+        "The Book of Leinster"
+      ],
+      "fillIn": true,
+      "explanation": "The heart of the collection is the group of tales called the Four Branches.",
+      "tags": [
+        "words-and-texts",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-h-050",
+      "difficulty": "hard",
+      "prompt": "What is the underworld called in the Maya stories of the Hero Twins?",
+      "answer": "Xibalba",
+      "aliases": [
+        "Xibalbá"
+      ],
+      "distractors": [
+        "Tlalocan",
+        "Mictlan",
+        "Aztlan"
+      ],
+      "fillIn": true,
+      "explanation": "The name is usually translated as \"place of fear\".",
+      "tags": [
+        "places",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-001",
+      "difficulty": "expert",
+      "prompt": "In the Odyssey, which old nurse knows Odysseus by the scar on his leg?",
+      "answer": "Eurycleia",
+      "aliases": [
+        "Euryclea",
+        "Eurykleia"
+      ],
+      "distractors": [
+        "Eurynome",
+        "Melantho",
+        "Arete"
+      ],
+      "fillIn": true,
+      "explanation": "A boar had given him the scar when he was hunting as a young man.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-002",
+      "difficulty": "expert",
+      "prompt": "In the Odyssey, what is the name of the loyal swineherd who shelters the disguised Odysseus?",
+      "answer": "Eumaeus",
+      "aliases": [
+        "Eumaios"
+      ],
+      "distractors": [
+        "Philoetius",
+        "Melanthius",
+        "Medon"
+      ],
+      "fillIn": true,
+      "explanation": "He was born a king's son, and was carried off as a child and sold.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-003",
+      "difficulty": "expert",
+      "prompt": "Which cunning thief is the grandfather of Odysseus on his mother's side?",
+      "answer": "Autolycus",
+      "aliases": [
+        "Autolykos"
+      ],
+      "distractors": [
+        "Sinon",
+        "Dolon",
+        "Palamedes"
+      ],
+      "fillIn": true,
+      "explanation": "In the Odyssey, he is the one who gives the baby Odysseus his name.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-004",
+      "difficulty": "expert",
+      "prompt": "What is the name of Calypso's island in the Odyssey?",
+      "answer": "Ogygia",
+      "aliases": [],
+      "distractors": [
+        "Aeaea",
+        "Scheria",
+        "Thrinacia"
+      ],
+      "fillIn": true,
+      "explanation": "Odysseus is kept there for seven years.",
+      "tags": [
+        "places",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-005",
+      "difficulty": "expert",
+      "prompt": "Minos and Rhadamanthus are two judges of the dead in Greek myth. Who is usually the third?",
+      "answer": "Aeacus",
+      "aliases": [
+        "Aiakos",
+        "Aeacos"
+      ],
+      "distractors": [
+        "Cadmus",
+        "Sarpedon",
+        "Pelops"
+      ],
+      "fillIn": true,
+      "explanation": "He was the grandfather of Achilles.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-006",
+      "difficulty": "expert",
+      "prompt": "According to Hesiod, which first wife of Zeus did he swallow before Athena was born?",
+      "answer": "Metis",
+      "aliases": [],
+      "distractors": [
+        "Themis",
+        "Thetis",
+        "Dione"
+      ],
+      "fillIn": false,
+      "explanation": "Her name means \"cunning\" or \"wise counsel\".",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-007",
+      "difficulty": "expert",
+      "prompt": "Which Titaness of memory is the mother of the Muses?",
+      "answer": "Mnemosyne",
+      "aliases": [],
+      "distractors": [
+        "Themis",
+        "Leto",
+        "Tethys"
+      ],
+      "fillIn": true,
+      "explanation": "The word \"mnemonic\" comes from the same Greek root as her name.",
+      "tags": [
+        "gods",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-008",
+      "difficulty": "expert",
+      "prompt": "In the Odyssey, which blind poet sings at the court of the Phaeacians?",
+      "answer": "Demodocus",
+      "aliases": [
+        "Demodokos"
+      ],
+      "distractors": [
+        "Phemius",
+        "Thamyris",
+        "Tiresias"
+      ],
+      "fillIn": true,
+      "explanation": "His song about the wooden horse makes Odysseus weep.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-009",
+      "difficulty": "expert",
+      "prompt": "Whose red cattle did Heracles have to drive home as one of his labours?",
+      "answer": "Geryon",
+      "aliases": [
+        "Geryones"
+      ],
+      "distractors": [
+        "Cacus",
+        "Augeas",
+        "Nessus"
+      ],
+      "fillIn": true,
+      "explanation": "Their owner had three bodies, and a two-headed dog helped to guard the herd.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-010",
+      "difficulty": "expert",
+      "prompt": "Which giant did Heracles beat by lifting him off the ground, from which he drew his strength?",
+      "answer": "Antaeus",
+      "aliases": [
+        "Antaios"
+      ],
+      "distractors": [
+        "Busiris",
+        "Cacus",
+        "Alcyoneus"
+      ],
+      "fillIn": true,
+      "explanation": "Apollodorus sets the wrestling match in Libya.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-011",
+      "difficulty": "expert",
+      "prompt": "Which emotion is named in the opening words of the Iliad as the poem's subject?",
+      "answer": "Anger",
+      "aliases": [
+        "Wrath",
+        "Rage",
+        "Fury",
+        "Anger of Achilles",
+        "Wrath of Achilles"
+      ],
+      "distractors": [
+        "Love",
+        "Grief",
+        "Fear"
+      ],
+      "fillIn": false,
+      "explanation": "It is the anger of Achilles, after his quarrel with Agamemnon.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-012",
+      "difficulty": "expert",
+      "prompt": "In the Iliad, what does Xanthus, one of the horses of Achilles, suddenly do?",
+      "answer": "Speaks",
+      "aliases": [
+        "Talks",
+        "Speak",
+        "Talk",
+        "He speaks",
+        "It speaks"
+      ],
+      "distractors": [
+        "Grows wings",
+        "Turns to stone",
+        "Breathes fire"
+      ],
+      "fillIn": false,
+      "explanation": "The goddess Hera gives him a voice, and he foretells his master's death.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-013",
+      "difficulty": "expert",
+      "prompt": "Which bronze giant throws rocks at the Argonauts to keep them away from Crete?",
+      "answer": "Talos",
+      "aliases": [
+        "Talus"
+      ],
+      "distractors": [
+        "Briareus",
+        "Otus",
+        "Ephialtes"
+      ],
+      "fillIn": true,
+      "explanation": "In Apollonius's poem, Medea bewitches him and he scrapes his ankle, his one weak point.",
+      "tags": [
+        "creatures",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-014",
+      "difficulty": "expert",
+      "prompt": "In the Odyssey, what herb does Hermes give the hero to protect him from Circe's magic?",
+      "answer": "Moly",
+      "aliases": [],
+      "distractors": [
+        "Asphodel",
+        "Dittany",
+        "Silphium"
+      ],
+      "fillIn": true,
+      "explanation": "Homer says that it has a black root and a flower as white as milk.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-015",
+      "difficulty": "expert",
+      "prompt": "In the Iliad, Glaucus swaps golden armour with Diomedes for armour made of what metal?",
+      "answer": "Bronze",
+      "aliases": [
+        "Brass"
+      ],
+      "distractors": [
+        "Silver",
+        "Iron",
+        "Tin"
+      ],
+      "fillIn": true,
+      "explanation": "Homer remarks that a hundred oxen's worth was given for nine.",
+      "tags": [
+        "objects",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-016",
+      "difficulty": "expert",
+      "prompt": "Which archer was left on the island of Lemnos by the Greeks sailing to Troy?",
+      "answer": "Philoctetes",
+      "aliases": [
+        "Philoktetes"
+      ],
+      "distractors": [
+        "Teucer",
+        "Pandarus",
+        "Machaon"
+      ],
+      "fillIn": true,
+      "explanation": "He owned the bow of Heracles, and Sophocles wrote a play about bringing him to Troy.",
+      "tags": [
+        "heroes",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-017",
+      "difficulty": "expert",
+      "prompt": "What people, later led by Achilles, did Jupiter create from ants in Ovid's story?",
+      "answer": "Myrmidons",
+      "aliases": [
+        "The Myrmidons",
+        "Myrmidones"
+      ],
+      "distractors": [
+        "Lapiths",
+        "Dolopians",
+        "Phaeacians"
+      ],
+      "fillIn": true,
+      "explanation": "Their name resembles the Greek word for ant, \"myrmex\".",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-018",
+      "difficulty": "expert",
+      "prompt": "The phrase \"halcyon days\" refers to the Greek name for which bird?",
+      "answer": "Kingfisher",
+      "aliases": [
+        "Common kingfisher"
+      ],
+      "distractors": [
+        "Nightingale",
+        "Heron",
+        "Swallow"
+      ],
+      "fillIn": true,
+      "explanation": "Ovid tells of seven calm days in winter, when Alcyone sits on her floating nest.",
+      "tags": [
+        "words-and-texts",
+        "greek"
+      ]
+    },
+    {
+      "id": "myth-x-019",
+      "difficulty": "expert",
+      "prompt": "In Virgil's Aeneid, which king of the Rutuli is the chief enemy of Aeneas in Italy?",
+      "answer": "Turnus",
+      "aliases": [],
+      "distractors": [
+        "Latinus",
+        "Evander",
+        "Tarchon"
+      ],
+      "fillIn": true,
+      "explanation": "The poem ends with their single combat.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-x-020",
+      "difficulty": "expert",
+      "prompt": "In Livy's account, which Vestal priestess is the mother of Romulus and Remus?",
+      "answer": "Rhea Silvia",
+      "aliases": [
+        "Rea Silvia",
+        "Ilia",
+        "Silvia"
+      ],
+      "distractors": [
+        "Acca Larentia",
+        "Tarpeia",
+        "Tanaquil"
+      ],
+      "fillIn": true,
+      "explanation": "Her uncle Amulius made her a priestess so that she would have no children.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-x-021",
+      "difficulty": "expert",
+      "prompt": "In Roman legend, what is the name of the shepherd who found the infant Romulus and Remus?",
+      "answer": "Faustulus",
+      "aliases": [],
+      "distractors": [
+        "Numitor",
+        "Amulius",
+        "Evander"
+      ],
+      "fillIn": true,
+      "explanation": "Livy says that he gave the boys to his wife, Larentia, to bring up.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-x-022",
+      "difficulty": "expert",
+      "prompt": "In Ovid, which god of the changing seasons disguises himself to win Pomona, goddess of fruit?",
+      "answer": "Vertumnus",
+      "aliases": [
+        "Vortumnus"
+      ],
+      "distractors": [
+        "Silvanus",
+        "Priapus",
+        "Terminus"
+      ],
+      "fillIn": true,
+      "explanation": "He appears to her as an old woman, and praises himself.",
+      "tags": [
+        "roman",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-x-023",
+      "difficulty": "expert",
+      "prompt": "Which warrior maiden of the Volsci fights against the Trojans in Virgil's Aeneid?",
+      "answer": "Camilla",
+      "aliases": [],
+      "distractors": [
+        "Juturna",
+        "Penthesilea",
+        "Amata"
+      ],
+      "fillIn": true,
+      "explanation": "Virgil says she could have run over a field of corn without bruising the ears.",
+      "tags": [
+        "heroes",
+        "roman"
+      ]
+    },
+    {
+      "id": "myth-x-024",
+      "difficulty": "expert",
+      "prompt": "Which golden ring of Odin drops eight new rings of equal weight every ninth night?",
+      "answer": "Draupnir",
+      "aliases": [],
+      "distractors": [
+        "Andvaranaut",
+        "Brisingamen",
+        "Sviagris"
+      ],
+      "fillIn": true,
+      "explanation": "Odin laid it on Baldr's funeral pyre, and Baldr later sent it back to him from Hel.",
+      "tags": [
+        "objects",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-025",
+      "difficulty": "expert",
+      "prompt": "Which ship of the god Freyr can be folded up like a cloth when it is not needed?",
+      "answer": "Skidbladnir",
+      "aliases": [
+        "Skithblathnir"
+      ],
+      "distractors": [
+        "Naglfar",
+        "Hringhorni",
+        "Gullinbursti"
+      ],
+      "fillIn": false,
+      "explanation": "Dwarfs called the sons of Ivaldi made it, and it always has a fair wind.",
+      "tags": [
+        "objects",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-026",
+      "difficulty": "expert",
+      "prompt": "In the Prose Edda, what kind of animal is Audhumla, whose milk fed the first giant?",
+      "answer": "Cow",
+      "aliases": [
+        "A cow",
+        "Cattle"
+      ],
+      "distractors": [
+        "Goat",
+        "Reindeer",
+        "Mare"
+      ],
+      "fillIn": true,
+      "explanation": "By licking salty ice, she uncovered Buri, the grandfather of Odin.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the name of the silky ribbon that finally held the wolf Fenrir?",
+      "answer": "Gleipnir",
+      "aliases": [],
+      "distractors": [
+        "Dromi",
+        "Laeding",
+        "Hringhorni"
+      ],
+      "fillIn": true,
+      "explanation": "It was made from six impossible things, among them the sound of a cat's footfall.",
+      "tags": [
+        "objects",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-028",
+      "difficulty": "expert",
+      "prompt": "In the Prose Edda, Thor wrestles an old woman named Elli and loses. What is she really?",
+      "answer": "Old age",
+      "aliases": [
+        "Age"
+      ],
+      "distractors": [
+        "Hunger",
+        "Winter",
+        "Sleep"
+      ],
+      "fillIn": false,
+      "explanation": "The contest takes place in the hall of the giant king Utgarda-Loki.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-029",
+      "difficulty": "expert",
+      "prompt": "Which giant steals Thor's hammer and demands the goddess Freyja as his bride?",
+      "answer": "Thrym",
+      "aliases": [
+        "Thrymr"
+      ],
+      "distractors": [
+        "Hrungnir",
+        "Geirrod",
+        "Hymir"
+      ],
+      "fillIn": true,
+      "explanation": "Thor goes to him dressed as the bride and wins the hammer back.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-030",
+      "difficulty": "expert",
+      "prompt": "In the Prose Edda, which god rides to the land of the dead to ask for Baldr's return?",
+      "answer": "Hermod",
+      "aliases": [
+        "Hermodr",
+        "Hermothr"
+      ],
+      "distractors": [
+        "Vidar",
+        "Forseti",
+        "Vali"
+      ],
+      "fillIn": true,
+      "explanation": "He rides Odin's horse for nine nights through deep, dark valleys.",
+      "tags": [
+        "gods",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-031",
+      "difficulty": "expert",
+      "prompt": "Which giantess is the mother of three monstrous children of Loki?",
+      "answer": "Angrboda",
+      "aliases": [
+        "Angerboda",
+        "Angrbotha",
+        "Angrbodha"
+      ],
+      "distractors": [
+        "Sigyn",
+        "Gunnlod",
+        "Jarnsaxa"
+      ],
+      "fillIn": false,
+      "explanation": "The three are a wolf, a serpent and the ruler of the land of the dead.",
+      "tags": [
+        "creatures",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-032",
+      "difficulty": "expert",
+      "prompt": "In the Saga of the Volsungs, what is the name of the sword that Regin forges again for Sigurd?",
+      "answer": "Gram",
+      "aliases": [
+        "Gramr"
+      ],
+      "distractors": [
+        "Tyrfing",
+        "Dainsleif",
+        "Skofnung"
+      ],
+      "fillIn": false,
+      "explanation": "To test it, Sigurd splits Regin's anvil from top to bottom.",
+      "tags": [
+        "objects",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-033",
+      "difficulty": "expert",
+      "prompt": "Which man and woman survive the end of the world in Norse myth by hiding in a wood?",
+      "answer": "Lif and Lifthrasir",
+      "aliases": [
+        "Lifthrasir and Lif",
+        "Lif and Leifthrasir"
+      ],
+      "distractors": [
+        "Ask and Embla",
+        "Fjalar and Galar",
+        "Geri and Freki"
+      ],
+      "fillIn": false,
+      "explanation": "The Prose Edda says they live on the morning dew, and that all people come from them.",
+      "tags": [
+        "heroes",
+        "norse"
+      ]
+    },
+    {
+      "id": "myth-x-034",
+      "difficulty": "expert",
+      "prompt": "Which human-headed son of Horus guarded the liver of the dead?",
+      "answer": "Imsety",
+      "aliases": [
+        "Imset",
+        "Imseti",
+        "Amset",
+        "Mesta",
+        "Amsety"
+      ],
+      "distractors": [
+        "Hapy",
+        "Duamutef",
+        "Qebehsenuef"
+      ],
+      "fillIn": false,
+      "explanation": "He was under the protection of the goddess Isis.",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Egyptian goddess, shown as a standing hippopotamus, protected women in childbirth?",
+      "answer": "Taweret",
+      "aliases": [
+        "Tawaret",
+        "Taurt",
+        "Taueret",
+        "Thoueris"
+      ],
+      "distractors": [
+        "Nekhbet",
+        "Meskhenet",
+        "Renenutet"
+      ],
+      "fillIn": true,
+      "explanation": "Her name means \"the great one\".",
+      "tags": [
+        "egyptian",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-x-036",
+      "difficulty": "expert",
+      "prompt": "The Egyptian goddess Heqet has the head of which animal?",
+      "answer": "Frog",
+      "aliases": [
+        "Frogs"
+      ],
+      "distractors": [
+        "Scorpion",
+        "Ibis",
+        "Ram"
+      ],
+      "fillIn": true,
+      "explanation": "She was linked with birth and new life.",
+      "tags": [
+        "creatures",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-x-037",
+      "difficulty": "expert",
+      "prompt": "What is the name of the first mound of land, and its sacred stone, in the myths of Heliopolis?",
+      "answer": "Benben",
+      "aliases": [
+        "The benben",
+        "Benben stone"
+      ],
+      "distractors": [
+        "Djed",
+        "Naos",
+        "Cartouche"
+      ],
+      "fillIn": true,
+      "explanation": "The pointed top of an obelisk or pyramid was linked with this stone.",
+      "tags": [
+        "places",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-x-038",
+      "difficulty": "expert",
+      "prompt": "What name, from the Greek for \"nine\", is given to the group of gods worshipped at Heliopolis?",
+      "answer": "Ennead",
+      "aliases": [
+        "The Ennead",
+        "Great Ennead",
+        "Pesedjet"
+      ],
+      "distractors": [
+        "Ogdoad",
+        "Triad",
+        "Dodecad"
+      ],
+      "fillIn": true,
+      "explanation": "The group begins with Atum, followed by his children Shu and Tefnut.",
+      "tags": [
+        "words-and-texts",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-x-039",
+      "difficulty": "expert",
+      "prompt": "In Plutarch's telling, how many extra days of the year are won in a game against the Moon?",
+      "answer": "Five",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "Osiris, Horus the Elder, Set, Isis and Nephthys are then born, one on each day.",
+      "tags": [
+        "words-and-texts",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-x-040",
+      "difficulty": "expert",
+      "prompt": "In Plutarch's version of the Osiris myth, near which city does the god's chest wash ashore?",
+      "answer": "Byblos",
+      "aliases": [
+        "Byblus",
+        "Gebal",
+        "Jbeil"
+      ],
+      "distractors": [
+        "Tyre",
+        "Sidon",
+        "Ugarit"
+      ],
+      "fillIn": true,
+      "explanation": "A heather plant grows into a great trunk around it, and the king uses the trunk as a pillar in his palace.",
+      "tags": [
+        "places",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-x-041",
+      "difficulty": "expert",
+      "prompt": "In the Contendings of Horus and Set, of what does Set make his boat, so that it sinks?",
+      "answer": "Stone",
+      "aliases": [
+        "Rock",
+        "A mountain peak"
+      ],
+      "distractors": [
+        "Clay",
+        "Copper",
+        "Glass"
+      ],
+      "fillIn": false,
+      "explanation": "Horus had built his own boat of wood and plastered it over to look like stone.",
+      "tags": [
+        "objects",
+        "egyptian"
+      ]
+    },
+    {
+      "id": "myth-x-042",
+      "difficulty": "expert",
+      "prompt": "Which queen rules the underworld in Mesopotamian myth?",
+      "answer": "Ereshkigal",
+      "aliases": [
+        "Allatu"
+      ],
+      "distractors": [
+        "Ninhursag",
+        "Nisaba",
+        "Ninsun"
+      ],
+      "fillIn": true,
+      "explanation": "In one poem, her sister Inanna comes down to visit her and is held there.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-x-043",
+      "difficulty": "expert",
+      "prompt": "In the Epic of Gilgamesh, who is the boatman who takes the hero across the Waters of Death?",
+      "answer": "Urshanabi",
+      "aliases": [
+        "Ur-shanabi",
+        "Sursunabu"
+      ],
+      "distractors": [
+        "Siduri",
+        "Shamhat",
+        "Shamash"
+      ],
+      "fillIn": false,
+      "explanation": "At the end of the journey, he goes back with the hero to the walls of Uruk.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-044",
+      "difficulty": "expert",
+      "prompt": "Which king of the Tuatha Dé Danann in Irish myth was given a hand of silver?",
+      "answer": "Nuada",
+      "aliases": [
+        "Nuadu",
+        "Nuada Airgetlam",
+        "Airgetlam",
+        "Nuada of the Silver Hand"
+      ],
+      "distractors": [
+        "Bres",
+        "Ogma",
+        "Lugh"
+      ],
+      "fillIn": true,
+      "explanation": "He had lost his own in battle, and the healer Dian Cecht made the new one.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Fomorian with a deadly eye is killed by his grandson Lugh in Irish myth?",
+      "answer": "Balor",
+      "aliases": [
+        "Balor of the Evil Eye",
+        "Balar"
+      ],
+      "distractors": [
+        "Bres",
+        "Elatha",
+        "Tethra"
+      ],
+      "fillIn": false,
+      "explanation": "The eye was opened only in battle, and an army that looked at it lost its strength.",
+      "tags": [
+        "creatures",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-046",
+      "difficulty": "expert",
+      "prompt": "In the Mabinogion, into which bird is Blodeuwedd, a woman made from flowers, transformed?",
+      "answer": "Owl",
+      "aliases": [
+        "An owl"
+      ],
+      "distractors": [
+        "Raven",
+        "Swan",
+        "Wren"
+      ],
+      "fillIn": true,
+      "explanation": "The magician Gwydion tells her that all other birds will be her enemies.",
+      "tags": [
+        "creatures",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-047",
+      "difficulty": "expert",
+      "prompt": "In the Mabinogion, which lady on horseback cannot be caught by Pwyll however fast he rides?",
+      "answer": "Rhiannon",
+      "aliases": [],
+      "distractors": [
+        "Branwen",
+        "Arianrhod",
+        "Ceridwen"
+      ],
+      "fillIn": true,
+      "explanation": "She stops as soon as he simply asks her to wait for him.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-048",
+      "difficulty": "expert",
+      "prompt": "Which Aztec goddess, the mother of Huitzilopochtli, has a name meaning \"serpent skirt\"?",
+      "answer": "Coatlicue",
+      "aliases": [],
+      "distractors": [
+        "Coyolxauhqui",
+        "Mayahuel",
+        "Xochiquetzal"
+      ],
+      "fillIn": true,
+      "explanation": "A huge stone statue of her was dug up in the main square of Mexico City in 1790.",
+      "tags": [
+        "world-myths",
+        "gods"
+      ]
+    },
+    {
+      "id": "myth-x-049",
+      "difficulty": "expert",
+      "prompt": "In the K'iche' Maya creation story, from what food do the gods at last succeed in making people?",
+      "answer": "Maize",
+      "aliases": [
+        "Corn",
+        "Maize dough",
+        "Cornmeal",
+        "Yellow and white corn",
+        "White and yellow corn"
+      ],
+      "distractors": [
+        "Beans",
+        "Squash",
+        "Cacao"
+      ],
+      "fillIn": true,
+      "explanation": "Earlier attempts to make them from mud and from wood had failed.",
+      "tags": [
+        "words-and-texts",
+        "world-myths"
+      ]
+    },
+    {
+      "id": "myth-x-050",
+      "difficulty": "expert",
+      "prompt": "In Maya myth, Hunahpu is one of the Hero Twins. What is the name of the other?",
+      "answer": "Xbalanque",
+      "aliases": [
+        "Xbalanke",
+        "Ixbalanque"
+      ],
+      "distractors": [
+        "Xmucane",
+        "Xpiyacoc",
+        "Xquic"
+      ],
+      "fillIn": false,
+      "explanation": "The twins shoot down the boastful false sun, a bird called Seven Macaw.",
+      "tags": [
+        "heroes",
+        "world-myths"
+      ]
+    }
+  ]
+}

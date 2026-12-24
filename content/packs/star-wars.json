@@ -1,0 +1,3806 @@
+{
+  "id": "star-wars",
+  "name": "Star Wars",
+  "category": "movies",
+  "description": "Jedi, Sith, droids and smugglers from the Skywalker saga, Rogue One, Solo and the series.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sw-e-001",
+      "difficulty": "easy",
+      "prompt": "Which small green Jedi Master trains Luke Skywalker in The Empire Strikes Back?",
+      "answer": "Yoda",
+      "aliases": [
+        "Master Yoda"
+      ],
+      "distractors": [
+        "Mace Windu",
+        "Qui-Gon Jinn",
+        "Ki-Adi-Mundi"
+      ],
+      "fillIn": true,
+      "explanation": "When they first meet, he hides who he is and rummages through Luke's supplies.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-002",
+      "difficulty": "easy",
+      "prompt": "What species is Chewbacca, the tall and furry co-pilot in Star Wars?",
+      "answer": "Wookiee",
+      "aliases": [],
+      "distractors": [
+        "Ewok",
+        "Gungan",
+        "Ithorian"
+      ],
+      "fillIn": true,
+      "explanation": "He flies alongside Han Solo and speaks in growls and roars.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the name of the battered freighter that Han Solo flies in the original Star Wars trilogy?",
+      "answer": "Millennium Falcon",
+      "aliases": [
+        "Falcon"
+      ],
+      "distractors": [
+        "Outrider",
+        "Razor Crest",
+        "Tantive IV"
+      ],
+      "fillIn": true,
+      "explanation": "Luke calls it a piece of junk when he first sees it.",
+      "tags": [
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-e-004",
+      "difficulty": "easy",
+      "prompt": "On which desert planet does Luke Skywalker grow up?",
+      "answer": "Tatooine",
+      "aliases": [],
+      "distractors": [
+        "Geonosis",
+        "Pasaana",
+        "Hoth"
+      ],
+      "fillIn": true,
+      "explanation": "The planet has two suns, which Luke watches set in the 1977 film.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-e-005",
+      "difficulty": "easy",
+      "prompt": "What is the name of the Empire's moon-sized battle station in the 1977 Star Wars film?",
+      "answer": "Death Star",
+      "aliases": [
+        "The first Death Star"
+      ],
+      "distractors": [
+        "Starkiller Base",
+        "Cloud City",
+        "Executor"
+      ],
+      "fillIn": true,
+      "explanation": "Luke destroys it by firing torpedoes into a small exhaust port.",
+      "tags": [
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-e-006",
+      "difficulty": "easy",
+      "prompt": "Which planet is destroyed by the Empire's battle station in the 1977 Star Wars film?",
+      "answer": "Alderaan",
+      "aliases": [],
+      "distractors": [
+        "Hosnian Prime",
+        "Naboo",
+        "Coruscant"
+      ],
+      "fillIn": true,
+      "explanation": "Princess Leia is made to watch the destruction of her own home world.",
+      "tags": [
+        "planets",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-e-007",
+      "difficulty": "easy",
+      "prompt": "Which small, furry forest-dwellers help the rebels fight the Empire in Return of the Jedi?",
+      "answer": "Ewoks",
+      "aliases": [
+        "Ewok"
+      ],
+      "distractors": [
+        "Jawas",
+        "Wookiees",
+        "Tusken Raiders"
+      ],
+      "fillIn": true,
+      "explanation": "They live in a village built high up in the trees.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-e-008",
+      "difficulty": "easy",
+      "prompt": "In what substance is Han Solo frozen in The Empire Strikes Back?",
+      "answer": "Carbonite",
+      "aliases": [],
+      "distractors": [
+        "Beskar",
+        "Durasteel",
+        "Coaxium"
+      ],
+      "fillIn": true,
+      "explanation": "Darth Vader tests the process on Han because he plans to use it on Luke.",
+      "tags": [
+        "weapons-and-tech",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the energy field that gives the Jedi their powers called?",
+      "answer": "The Force",
+      "aliases": [],
+      "distractors": [
+        "The Matrix",
+        "The AllSpark",
+        "The Speed Force"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan tells Luke that it surrounds us, penetrates us and binds the galaxy together.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-010",
+      "difficulty": "easy",
+      "prompt": "What is the traditional weapon of a Jedi, a glowing blade of energy?",
+      "answer": "Lightsaber",
+      "aliases": [
+        "Light saber",
+        "Lightsabre"
+      ],
+      "distractors": [
+        "Blaster",
+        "Bowcaster",
+        "Vibroblade"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan calls it an elegant weapon for a more civilized age.",
+      "tags": [
+        "weapons-and-tech",
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-011",
+      "difficulty": "easy",
+      "prompt": "Which slug-like crime lord has the frozen Han Solo on display in his palace in Return of the Jedi?",
+      "answer": "Jabba the Hutt",
+      "aliases": [
+        "Jabba"
+      ],
+      "distractors": [
+        "Watto",
+        "Unkar Plutt",
+        "Dryden Vos"
+      ],
+      "fillIn": true,
+      "explanation": "Han owed him money for a smuggled cargo he had been forced to dump.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-012",
+      "difficulty": "easy",
+      "prompt": "Which helmeted bounty hunter flies off with the frozen Han Solo in The Empire Strikes Back?",
+      "answer": "Boba Fett",
+      "aliases": [
+        "Fett"
+      ],
+      "distractors": [
+        "Bossk",
+        "Dengar",
+        "IG-88"
+      ],
+      "fillIn": true,
+      "explanation": "Darth Vader hands Han over to him on Cloud City.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-013",
+      "difficulty": "easy",
+      "prompt": "Who built the droid C-3PO, as shown in The Phantom Menace?",
+      "answer": "Anakin Skywalker",
+      "aliases": [
+        "Anakin"
+      ],
+      "distractors": [
+        "Watto",
+        "Qui-Gon Jinn",
+        "Jar Jar Binks"
+      ],
+      "fillIn": true,
+      "explanation": "He is nine years old, and says he built the droid to help his mother.",
+      "tags": [
+        "droids",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-014",
+      "difficulty": "easy",
+      "prompt": "What is Kylo Ren's birth name in the Star Wars sequel trilogy?",
+      "answer": "Ben Solo",
+      "aliases": [],
+      "distractors": [
+        "Poe Dameron",
+        "Armitage Hux",
+        "Ben Kenobi"
+      ],
+      "fillIn": true,
+      "explanation": "He is the son of Han and Leia and was once a pupil of Luke.",
+      "tags": [
+        "jedi-and-sith",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-015",
+      "difficulty": "easy",
+      "prompt": "Which round orange-and-white droid belongs to the pilot Poe Dameron in The Force Awakens?",
+      "answer": "BB-8",
+      "aliases": [
+        "BB8"
+      ],
+      "distractors": [
+        "R5-D4",
+        "K-2SO",
+        "D-O"
+      ],
+      "fillIn": false,
+      "explanation": "The droid carries part of a map that shows where Luke Skywalker is.",
+      "tags": [
+        "droids"
+      ]
+    },
+    {
+      "id": "sw-e-016",
+      "difficulty": "easy",
+      "prompt": "How does Rey make her living at the start of The Force Awakens?",
+      "answer": "As a scavenger",
+      "aliases": [
+        "Scavenger",
+        "Scavenging",
+        "She is a scavenger"
+      ],
+      "distractors": [
+        "As a pilot",
+        "As a bounty hunter",
+        "As a moisture farmer"
+      ],
+      "fillIn": false,
+      "explanation": "She swaps parts from wrecked starships for portions of food.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-017",
+      "difficulty": "easy",
+      "prompt": "Which clumsy Gungan does Qui-Gon Jinn save from being run over in The Phantom Menace?",
+      "answer": "Jar Jar Binks",
+      "aliases": [
+        "Jar Jar"
+      ],
+      "distractors": [
+        "Boss Nass",
+        "Captain Tarpals",
+        "Sebulba"
+      ],
+      "fillIn": true,
+      "explanation": "He later becomes a representative in the Galactic Senate.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-018",
+      "difficulty": "easy",
+      "prompt": "Which red-and-black-faced Sith fights with a double-bladed lightsaber in The Phantom Menace?",
+      "answer": "Darth Maul",
+      "aliases": [
+        "Maul"
+      ],
+      "distractors": [
+        "Count Dooku",
+        "General Grievous",
+        "Kylo Ren"
+      ],
+      "fillIn": true,
+      "explanation": "He fights Qui-Gon and Obi-Wan at the same time in the palace on Naboo.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-019",
+      "difficulty": "easy",
+      "prompt": "Whom does Anakin Skywalker secretly marry at the end of Attack of the Clones?",
+      "answer": "Padmé Amidala",
+      "aliases": [
+        "Padmé",
+        "Amidala",
+        "Senator Amidala",
+        "Queen Amidala",
+        "Padmé Naberrie"
+      ],
+      "distractors": [
+        "Aayla Secura",
+        "Zam Wesell",
+        "Jocasta Nu"
+      ],
+      "fillIn": true,
+      "explanation": "R2-D2 and C-3PO are at the lakeside ceremony.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-020",
+      "difficulty": "easy",
+      "prompt": "What does Luke Skywalker lose in his duel with Darth Vader in The Empire Strikes Back?",
+      "answer": "His right hand",
+      "aliases": [
+        "Hand",
+        "Right hand",
+        "A hand"
+      ],
+      "distractors": [
+        "His left foot",
+        "His left eye",
+        "His right ear"
+      ],
+      "fillIn": false,
+      "explanation": "He is fitted with a mechanical replacement at the end of the film.",
+      "tags": [
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-e-021",
+      "difficulty": "easy",
+      "prompt": "On which ice planet do the rebels have their base at the start of The Empire Strikes Back?",
+      "answer": "Hoth",
+      "aliases": [],
+      "distractors": [
+        "Ilum",
+        "Crait",
+        "Kijimi"
+      ],
+      "fillIn": true,
+      "explanation": "The rebels have to flee when the Empire attacks with giant walkers.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-e-022",
+      "difficulty": "easy",
+      "prompt": "Which two-legged snow animals do the rebels ride on Hoth in The Empire Strikes Back?",
+      "answer": "Tauntauns",
+      "aliases": [
+        "Tauntaun"
+      ],
+      "distractors": [
+        "Banthas",
+        "Dewbacks",
+        "Orbaks"
+      ],
+      "fillIn": true,
+      "explanation": "Han shelters Luke with the body of one during a freezing night.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-e-023",
+      "difficulty": "easy",
+      "prompt": "What are the huge four-legged walkers that attack the rebels on Hoth called?",
+      "answer": "AT-ATs",
+      "aliases": [
+        "AT-AT",
+        "AT-AT walkers",
+        "All Terrain Armored Transports"
+      ],
+      "distractors": [
+        "AT-STs",
+        "AT-TEs",
+        "Sandcrawlers"
+      ],
+      "fillIn": false,
+      "explanation": "The letters stand for All Terrain Armored Transport.",
+      "tags": [
+        "ships-and-vehicles",
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-e-024",
+      "difficulty": "easy",
+      "prompt": "Which small, hooded scavengers sell C-3PO and R2-D2 to Luke's uncle in the 1977 Star Wars film?",
+      "answer": "Jawas",
+      "aliases": [
+        "Jawa"
+      ],
+      "distractors": [
+        "Ewoks",
+        "Ugnaughts",
+        "Tusken Raiders"
+      ],
+      "fillIn": true,
+      "explanation": "They cross the desert in a huge tracked vehicle called a sandcrawler.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-e-025",
+      "difficulty": "easy",
+      "prompt": "Which rebel leader turns out to be Luke Skywalker's twin sister in Return of the Jedi?",
+      "answer": "Princess Leia",
+      "aliases": [
+        "Leia",
+        "Leia Organa",
+        "Princess Leia Organa"
+      ],
+      "distractors": [
+        "Mon Mothma",
+        "Rey",
+        "Jyn Erso"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan's spirit confirms it to Luke on Dagobah.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-026",
+      "difficulty": "easy",
+      "prompt": "By what first name does Luke know the hermit Obi-Wan Kenobi in the 1977 Star Wars film?",
+      "answer": "Ben",
+      "aliases": [
+        "Old Ben",
+        "Ben Kenobi"
+      ],
+      "distractors": [
+        "Biggs",
+        "Wedge",
+        "Cliegg"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Luke that he has not gone by Obi-Wan since before Luke was born.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-027",
+      "difficulty": "easy",
+      "prompt": "Which fish-like rebel admiral warns that the attack on the second Death Star is a trap?",
+      "answer": "Admiral Ackbar",
+      "aliases": [
+        "Ackbar"
+      ],
+      "distractors": [
+        "Admiral Piett",
+        "General Madine",
+        "Admiral Ozzel"
+      ],
+      "fillIn": true,
+      "explanation": "He belongs to the Mon Calamari species.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-028",
+      "difficulty": "easy",
+      "prompt": "Which old friend of Han Solo runs Cloud City in The Empire Strikes Back?",
+      "answer": "Lando Calrissian",
+      "aliases": [
+        "Lando"
+      ],
+      "distractors": [
+        "Wedge Antilles",
+        "Lobot",
+        "Greedo"
+      ],
+      "fillIn": true,
+      "explanation": "Han reminds him that he lost the Millennium Falcon to Han fair and square.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-029",
+      "difficulty": "easy",
+      "prompt": "What color is the armor of the Imperial stormtroopers in the 1977 Star Wars film?",
+      "answer": "White",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Gray",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "Luke and Han each steal a suit of it to rescue Leia.",
+      "tags": [
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-e-030",
+      "difficulty": "easy",
+      "prompt": "What kind of First Order soldier was Finn before he ran away in The Force Awakens?",
+      "answer": "Stormtrooper",
+      "aliases": [
+        "Storm trooper"
+      ],
+      "distractors": [
+        "TIE pilot",
+        "Medic",
+        "Royal guard"
+      ],
+      "fillIn": true,
+      "explanation": "He was taken from his family as a small child and raised to serve.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-031",
+      "difficulty": "easy",
+      "prompt": "Which small, big-eyed seabirds live on Luke's island in The Last Jedi?",
+      "answer": "Porgs",
+      "aliases": [
+        "Porg"
+      ],
+      "distractors": [
+        "Fathiers",
+        "Mynocks",
+        "Tauntauns"
+      ],
+      "fillIn": true,
+      "explanation": "Some of them make themselves at home aboard the Millennium Falcon.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-e-032",
+      "difficulty": "easy",
+      "prompt": "Who is revealed to be Rey's grandfather in The Rise of Skywalker?",
+      "answer": "Emperor Palpatine",
+      "aliases": [
+        "Palpatine",
+        "The Emperor",
+        "Darth Sidious",
+        "Sheev Palpatine"
+      ],
+      "distractors": [
+        "Obi-Wan Kenobi",
+        "Count Dooku",
+        "Supreme Leader Snoke"
+      ],
+      "fillIn": true,
+      "explanation": "Kylo Ren tells Rey the truth about her family.",
+      "tags": [
+        "jedi-and-sith",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-033",
+      "difficulty": "easy",
+      "prompt": "Which type of starfighter does Luke Skywalker fly against the Death Star in the 1977 Star Wars film?",
+      "answer": "X-wing",
+      "aliases": [
+        "X-wing fighter",
+        "X-wing starfighter"
+      ],
+      "distractors": [
+        "Y-wing",
+        "A-wing",
+        "B-wing"
+      ],
+      "fillIn": false,
+      "explanation": "R2-D2 rides behind the cockpit during the attack.",
+      "tags": [
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-e-034",
+      "difficulty": "easy",
+      "prompt": "What is the real name of the little green character fans called Baby Yoda in The Mandalorian?",
+      "answer": "Grogu",
+      "aliases": [],
+      "distractors": [
+        "Yaddle",
+        "Omega",
+        "Ezra"
+      ],
+      "fillIn": true,
+      "explanation": "The name is revealed in the show's second season.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-035",
+      "difficulty": "easy",
+      "prompt": "What color is Jedi Master Mace Windu's lightsaber blade in Attack of the Clones?",
+      "answer": "Purple",
+      "aliases": [
+        "Violet"
+      ],
+      "distractors": [
+        "Green",
+        "Yellow",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "Samuel L. Jackson, who played him, asked for the unusual color.",
+      "tags": [
+        "weapons-and-tech",
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-036",
+      "difficulty": "easy",
+      "prompt": "What is the first name of the uncle who raises Luke Skywalker?",
+      "answer": "Owen",
+      "aliases": [
+        "Uncle Owen",
+        "Owen Lars"
+      ],
+      "distractors": [
+        "Biggs",
+        "Wedge",
+        "Lando"
+      ],
+      "fillIn": true,
+      "explanation": "He wants Luke to stay on for another season instead of leaving for the Academy.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-037",
+      "difficulty": "easy",
+      "prompt": "What kind of race does the young Anakin Skywalker win in The Phantom Menace?",
+      "answer": "A podrace",
+      "aliases": [
+        "Podrace",
+        "Podracing",
+        "Pod racing",
+        "Boonta Eve Classic"
+      ],
+      "distractors": [
+        "A speeder bike race",
+        "A fathier race",
+        "A swoop bike race"
+      ],
+      "fillIn": true,
+      "explanation": "Qui-Gon uses the race to win the parts he needs for a damaged starship.",
+      "tags": [
+        "battles-and-events",
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-e-038",
+      "difficulty": "easy",
+      "prompt": "On what kind of vehicles do Luke and Leia chase scout troopers through the forest in Return of the Jedi?",
+      "answer": "Speeder bikes",
+      "aliases": [
+        "Speeder bike",
+        "Speederbikes"
+      ],
+      "distractors": [
+        "Podracers",
+        "Snowspeeders",
+        "Landspeeders"
+      ],
+      "fillIn": true,
+      "explanation": "Leia is thrown off hers and wakes up to meet an Ewok.",
+      "tags": [
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-e-039",
+      "difficulty": "easy",
+      "prompt": "Which regime, risen from the ruins of the Empire, does Supreme Leader Snoke command in The Force Awakens?",
+      "answer": "The First Order",
+      "aliases": [],
+      "distractors": [
+        "The Trade Federation",
+        "Crimson Dawn",
+        "The New Republic"
+      ],
+      "fillIn": true,
+      "explanation": "Its fighters fly in TIE craft like those of the old Empire.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-e-040",
+      "difficulty": "easy",
+      "prompt": "What are Jyn Erso and her team trying to steal in Rogue One?",
+      "answer": "The Death Star plans",
+      "aliases": [
+        "Death Star plans",
+        "Plans for the Death Star",
+        "Plans to the Death Star"
+      ],
+      "distractors": [
+        "A shipment of coaxium",
+        "Darth Vader's lightsaber",
+        "A map to Yoda's home"
+      ],
+      "fillIn": false,
+      "explanation": "Their mission leads almost directly into the opening of the 1977 film.",
+      "tags": [
+        "spin-offs",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-e-041",
+      "difficulty": "easy",
+      "prompt": "Who composed the music for the original 1977 Star Wars film?",
+      "answer": "John Williams",
+      "aliases": [],
+      "distractors": [
+        "Hans Zimmer",
+        "Jerry Goldsmith",
+        "James Horner"
+      ],
+      "fillIn": true,
+      "explanation": "The score won him an Academy Award.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-e-042",
+      "difficulty": "easy",
+      "prompt": "Who wrote and directed the original 1977 Star Wars film?",
+      "answer": "George Lucas",
+      "aliases": [
+        "Lucas"
+      ],
+      "distractors": [
+        "Steven Spielberg",
+        "Francis Ford Coppola",
+        "Ridley Scott"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier made THX 1138 and American Graffiti.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-e-043",
+      "difficulty": "easy",
+      "prompt": "Which actor played Han Solo in the original Star Wars trilogy?",
+      "answer": "Harrison Ford",
+      "aliases": [],
+      "distractors": [
+        "Kurt Russell",
+        "Billy Dee Williams",
+        "Tom Selleck"
+      ],
+      "fillIn": true,
+      "explanation": "He had already worked with George Lucas on American Graffiti.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-e-044",
+      "difficulty": "easy",
+      "prompt": "Which actress played Princess Leia in the original Star Wars trilogy?",
+      "answer": "Carrie Fisher",
+      "aliases": [],
+      "distractors": [
+        "Natalie Portman",
+        "Sigourney Weaver",
+        "Daisy Ridley"
+      ],
+      "fillIn": true,
+      "explanation": "She returned to the role in The Force Awakens in 2015.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-e-045",
+      "difficulty": "easy",
+      "prompt": "What is the number of the order that turns the clone troopers against the Jedi in Revenge of the Sith?",
+      "answer": "Order 66",
+      "aliases": [
+        "66",
+        "Sixty-six"
+      ],
+      "distractors": [
+        "Order 13",
+        "Order 99",
+        "Order 501"
+      ],
+      "fillIn": false,
+      "explanation": "Palpatine gives the command to clone commanders across the galaxy.",
+      "tags": [
+        "battles-and-events",
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-046",
+      "difficulty": "easy",
+      "prompt": "Which Jedi is Anakin Skywalker's teacher in Attack of the Clones?",
+      "answer": "Obi-Wan Kenobi",
+      "aliases": [
+        "Obi-Wan",
+        "Kenobi",
+        "Ben Kenobi"
+      ],
+      "distractors": [
+        "Mace Windu",
+        "Yoda",
+        "Kit Fisto"
+      ],
+      "fillIn": true,
+      "explanation": "He had promised the dying Qui-Gon that he would train the boy.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the forest moon called where the shield protecting the second Death Star is generated?",
+      "answer": "Endor",
+      "aliases": [
+        "Forest moon of Endor"
+      ],
+      "distractors": [
+        "Yavin 4",
+        "Jedha",
+        "Ajan Kloss"
+      ],
+      "fillIn": true,
+      "explanation": "Han leads the team that is sent down to blow up the generator.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-e-048",
+      "difficulty": "easy",
+      "prompt": "Which episode number does the original 1977 Star Wars film carry?",
+      "answer": "Episode IV",
+      "aliases": [
+        "Episode 4",
+        "4",
+        "IV"
+      ],
+      "distractors": [
+        "Episode I",
+        "Episode III",
+        "Episode VI"
+      ],
+      "fillIn": false,
+      "explanation": "The number was added to the opening crawl for a 1981 re-release.",
+      "tags": [
+        "battles-and-events",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-e-049",
+      "difficulty": "easy",
+      "prompt": "What does Anakin tell Padmé he dislikes because it is coarse and gets everywhere in Attack of the Clones?",
+      "answer": "Sand",
+      "aliases": [],
+      "distractors": [
+        "Snow",
+        "Salt",
+        "Dust"
+      ],
+      "fillIn": true,
+      "explanation": "He says it to her by the lake on Naboo.",
+      "tags": [
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-e-050",
+      "difficulty": "easy",
+      "prompt": "On which desert planet does Rey live alone at the start of The Force Awakens?",
+      "answer": "Jakku",
+      "aliases": [],
+      "distractors": [
+        "Tatooine",
+        "Jedha",
+        "Geonosis"
+      ],
+      "fillIn": true,
+      "explanation": "Its sands are littered with wrecks from a battle between the Empire and the New Republic.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-001",
+      "difficulty": "medium",
+      "prompt": "Cloud City floats in the atmosphere of which gas planet in The Empire Strikes Back?",
+      "answer": "Bespin",
+      "aliases": [],
+      "distractors": [
+        "Endor",
+        "Kamino",
+        "Yavin"
+      ],
+      "fillIn": true,
+      "explanation": "Its business is the mining of tibanna gas.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-002",
+      "difficulty": "medium",
+      "prompt": "Which shaggy white beast drags Luke Skywalker to its cave at the start of The Empire Strikes Back?",
+      "answer": "Wampa",
+      "aliases": [],
+      "distractors": [
+        "Rancor",
+        "Tauntaun",
+        "Nexu"
+      ],
+      "fillIn": true,
+      "explanation": "Luke pulls his lightsaber out of the snow with the Force to escape.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-m-003",
+      "difficulty": "medium",
+      "prompt": "Which monster lives in the pit beneath Jabba's throne room in Return of the Jedi?",
+      "answer": "Rancor",
+      "aliases": [],
+      "distractors": [
+        "Sarlacc",
+        "Wampa",
+        "Acklay"
+      ],
+      "fillIn": true,
+      "explanation": "Luke defeats it by bringing a heavy gate down on it.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-m-004",
+      "difficulty": "medium",
+      "prompt": "Which creature lies in the Great Pit of Carkoon, where Jabba plans to have Luke thrown?",
+      "answer": "Sarlacc",
+      "aliases": [
+        "The Sarlacc"
+      ],
+      "distractors": [
+        "Rancor",
+        "Krayt dragon",
+        "Dianoga"
+      ],
+      "fillIn": true,
+      "explanation": "C-3PO translates the threat that victims are slowly digested over a thousand years.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-m-005",
+      "difficulty": "medium",
+      "prompt": "Which planet is home to the Wookiees and is seen under attack in Revenge of the Sith?",
+      "answer": "Kashyyyk",
+      "aliases": [],
+      "distractors": [
+        "Felucia",
+        "Mygeeto",
+        "Endor"
+      ],
+      "fillIn": false,
+      "explanation": "Yoda is there commanding clone troops when the Jedi are betrayed.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-006",
+      "difficulty": "medium",
+      "prompt": "Which crossbow-like weapon does Chewbacca carry in the Star Wars films?",
+      "answer": "Bowcaster",
+      "aliases": [
+        "Wookiee bowcaster"
+      ],
+      "distractors": [
+        "Vibro-ax",
+        "Gaffi stick",
+        "Lightsaber"
+      ],
+      "fillIn": true,
+      "explanation": "Han tries it out himself in The Force Awakens and is impressed.",
+      "tags": [
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-m-007",
+      "difficulty": "medium",
+      "prompt": "On which swamp planet does Luke land to look for a teacher in The Empire Strikes Back?",
+      "answer": "Dagobah",
+      "aliases": [],
+      "distractors": [
+        "Naboo",
+        "Mimban",
+        "Takodana"
+      ],
+      "fillIn": true,
+      "explanation": "His X-wing sinks into the swamp and has to be lifted out with the Force.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-008",
+      "difficulty": "medium",
+      "prompt": "Which Imperial governor gives the order to destroy Alderaan in the 1977 Star Wars film?",
+      "answer": "Grand Moff Tarkin",
+      "aliases": [
+        "Tarkin",
+        "Governor Tarkin",
+        "Wilhuff Tarkin"
+      ],
+      "distractors": [
+        "Moff Jerjerrod",
+        "Admiral Motti",
+        "General Tagge"
+      ],
+      "fillIn": true,
+      "explanation": "He refuses to evacuate during the rebel attack and is lost with the station.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-009",
+      "difficulty": "medium",
+      "prompt": "Which green-skinned bounty hunter confronts Han Solo at a cantina table in the 1977 Star Wars film?",
+      "answer": "Greedo",
+      "aliases": [],
+      "distractors": [
+        "Bossk",
+        "Dengar",
+        "Ponda Baba"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Han that Jabba has put a price on his head.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-010",
+      "difficulty": "medium",
+      "prompt": "In what do Luke, Han, Leia and Chewbacca nearly get crushed aboard the Death Star in 1977's Star Wars?",
+      "answer": "A trash compactor",
+      "aliases": [
+        "Trash compactor",
+        "Garbage compactor",
+        "Garbage masher",
+        "Trash masher"
+      ],
+      "distractors": [
+        "A hangar door",
+        "A turbolift shaft",
+        "A docking clamp"
+      ],
+      "fillIn": false,
+      "explanation": "R2-D2 saves them by shutting the machinery down through the station's computer.",
+      "tags": [
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-m-011",
+      "difficulty": "medium",
+      "prompt": "From which jungle moon do the rebels launch their attack on the Death Star in the 1977 film?",
+      "answer": "Yavin 4",
+      "aliases": [
+        "Yavin IV",
+        "Yavin",
+        "Fourth moon of Yavin"
+      ],
+      "distractors": [
+        "Endor",
+        "Jedha",
+        "Dantooine"
+      ],
+      "fillIn": true,
+      "explanation": "The rebel base is hidden inside an ancient stone temple.",
+      "tags": [
+        "planets",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-m-012",
+      "difficulty": "medium",
+      "prompt": "Which rebel pilot flies in the attacks on both Death Stars and at the Battle of Hoth?",
+      "answer": "Wedge Antilles",
+      "aliases": [
+        "Wedge"
+      ],
+      "distractors": [
+        "Biggs Darklighter",
+        "Dak Ralter",
+        "Jek Porkins"
+      ],
+      "fillIn": true,
+      "explanation": "He also brings down an Imperial walker on Hoth with his snowspeeder.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-013",
+      "difficulty": "medium",
+      "prompt": "In Revenge of the Sith, Chancellor Palpatine turns out to be which Sith Lord?",
+      "answer": "Darth Sidious",
+      "aliases": [
+        "Sidious"
+      ],
+      "distractors": [
+        "Darth Plagueis",
+        "Darth Tyranus",
+        "Darth Bane"
+      ],
+      "fillIn": true,
+      "explanation": "He reveals himself to Anakin before the Jedi come to arrest him.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-014",
+      "difficulty": "medium",
+      "prompt": "Which coughing cyborg leads the Separatist droid army and collects Jedi lightsabers in Revenge of the Sith?",
+      "answer": "General Grievous",
+      "aliases": [
+        "Grievous"
+      ],
+      "distractors": [
+        "Wat Tambor",
+        "Darth Maul",
+        "Poggle the Lesser"
+      ],
+      "fillIn": true,
+      "explanation": "He can split his mechanical arms to fight with four lightsabers.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-015",
+      "difficulty": "medium",
+      "prompt": "Which former Jedi leads the Separatists in Attack of the Clones?",
+      "answer": "Count Dooku",
+      "aliases": [
+        "Dooku",
+        "Darth Tyranus"
+      ],
+      "distractors": [
+        "Nute Gunray",
+        "Sifo-Dyas",
+        "Poggle the Lesser"
+      ],
+      "fillIn": true,
+      "explanation": "He was once the teacher of Qui-Gon Jinn.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-016",
+      "difficulty": "medium",
+      "prompt": "On which rainy ocean planet does Obi-Wan discover the secret clone army in Attack of the Clones?",
+      "answer": "Kamino",
+      "aliases": [],
+      "distractors": [
+        "Mon Cala",
+        "Scarif",
+        "Ahch-To"
+      ],
+      "fillIn": true,
+      "explanation": "The planet's entry had been erased from the Jedi Archives.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-017",
+      "difficulty": "medium",
+      "prompt": "Which bounty hunter is the genetic template for the clone army in Attack of the Clones?",
+      "answer": "Jango Fett",
+      "aliases": [
+        "Jango"
+      ],
+      "distractors": [
+        "Zam Wesell",
+        "Cad Bane",
+        "Bossk"
+      ],
+      "fillIn": true,
+      "explanation": "He asked for one unaltered clone to raise as his son.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-018",
+      "difficulty": "medium",
+      "prompt": "On which volcanic planet do Obi-Wan and Anakin fight their duel in Revenge of the Sith?",
+      "answer": "Mustafar",
+      "aliases": [],
+      "distractors": [
+        "Geonosis",
+        "Utapau",
+        "Sullust"
+      ],
+      "fillIn": true,
+      "explanation": "The Separatist leaders had been sent there to hide.",
+      "tags": [
+        "planets",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-m-019",
+      "difficulty": "medium",
+      "prompt": "Which planet, covered by one vast city, is the capital of the Republic in the Star Wars prequels?",
+      "answer": "Coruscant",
+      "aliases": [],
+      "distractors": [
+        "Corellia",
+        "Hosnian Prime",
+        "Naboo"
+      ],
+      "fillIn": true,
+      "explanation": "The Jedi Temple and the Galactic Senate both stand there.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Jedi Master believes that the boy Anakin is the Chosen One in The Phantom Menace?",
+      "answer": "Qui-Gon Jinn",
+      "aliases": [
+        "Qui-Gon"
+      ],
+      "distractors": [
+        "Mace Windu",
+        "Ki-Adi-Mundi",
+        "Plo Koon"
+      ],
+      "fillIn": true,
+      "explanation": "The Jedi Council at first refuses to let the boy be trained.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-021",
+      "difficulty": "medium",
+      "prompt": "What microscopic life forms are counted in Anakin's blood in The Phantom Menace?",
+      "answer": "Midi-chlorians",
+      "aliases": [
+        "Midichlorians",
+        "Midi-chlorian",
+        "Midichlorian"
+      ],
+      "distractors": [
+        "Nanites",
+        "Mitochondria",
+        "Plankton"
+      ],
+      "fillIn": false,
+      "explanation": "His count turns out to be higher than Yoda's.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-022",
+      "difficulty": "medium",
+      "prompt": "Which winged junk dealer does young Anakin work for in The Phantom Menace?",
+      "answer": "Watto",
+      "aliases": [],
+      "distractors": [
+        "Sebulba",
+        "Unkar Plutt",
+        "Dexter Jettster"
+      ],
+      "fillIn": true,
+      "explanation": "Jedi mind tricks do not work on him, because he is a Toydarian.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-023",
+      "difficulty": "medium",
+      "prompt": "Who is Anakin's cheating chief rival in the big race in The Phantom Menace?",
+      "answer": "Sebulba",
+      "aliases": [],
+      "distractors": [
+        "Ben Quadinaros",
+        "Gasgano",
+        "Watto"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Dug, a species that walks on its arms.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-024",
+      "difficulty": "medium",
+      "prompt": "Of which planet is Padmé Amidala the queen in The Phantom Menace?",
+      "answer": "Naboo",
+      "aliases": [],
+      "distractors": [
+        "Alderaan",
+        "Corellia",
+        "Chandrila"
+      ],
+      "fillIn": true,
+      "explanation": "The Trade Federation blockades and invades it.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-025",
+      "difficulty": "medium",
+      "prompt": "Who is Kylo Ren's master in The Force Awakens?",
+      "answer": "Supreme Leader Snoke",
+      "aliases": [
+        "Snoke"
+      ],
+      "distractors": [
+        "General Hux",
+        "Captain Phasma",
+        "Darth Plagueis"
+      ],
+      "fillIn": true,
+      "explanation": "He first appears as a gigantic hologram.",
+      "tags": [
+        "jedi-and-sith",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-026",
+      "difficulty": "medium",
+      "prompt": "Which First Order officer wears shiny chrome armor in The Force Awakens?",
+      "answer": "Captain Phasma",
+      "aliases": [
+        "Phasma"
+      ],
+      "distractors": [
+        "General Hux",
+        "Captain Canady",
+        "General Pryde"
+      ],
+      "fillIn": true,
+      "explanation": "Gwendoline Christie, from Game of Thrones, played the role.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-027",
+      "difficulty": "medium",
+      "prompt": "Whose castle on Takodana do Han, Rey and Finn visit in The Force Awakens?",
+      "answer": "Maz Kanata",
+      "aliases": [
+        "Maz"
+      ],
+      "distractors": [
+        "Unkar Plutt",
+        "Lor San Tekka",
+        "Zorii Bliss"
+      ],
+      "fillIn": true,
+      "explanation": "She keeps Luke's old lightsaber in a chest in the basement.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-028",
+      "difficulty": "medium",
+      "prompt": "What is the First Order's planet-based superweapon called in The Force Awakens?",
+      "answer": "Starkiller Base",
+      "aliases": [
+        "Starkiller"
+      ],
+      "distractors": [
+        "The Supremacy",
+        "The Finalizer",
+        "Exegol"
+      ],
+      "fillIn": true,
+      "explanation": "It draws its power from a nearby star before firing.",
+      "tags": [
+        "weapons-and-tech",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-m-029",
+      "difficulty": "medium",
+      "prompt": "On which ocean planet does Rey find Luke Skywalker living alone on an island?",
+      "answer": "Ahch-To",
+      "aliases": [
+        "Ach-To"
+      ],
+      "distractors": [
+        "Kamino",
+        "Kef Bir",
+        "Scarif"
+      ],
+      "fillIn": true,
+      "explanation": "It is the site of the first Jedi temple.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-030",
+      "difficulty": "medium",
+      "prompt": "Which Resistance pilot is sent to Jakku to collect a map in The Force Awakens?",
+      "answer": "Poe Dameron",
+      "aliases": [
+        "Poe"
+      ],
+      "distractors": [
+        "Snap Wexley",
+        "Nien Nunb",
+        "Wedge Antilles"
+      ],
+      "fillIn": true,
+      "explanation": "Oscar Isaac plays him in all three sequel films.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-031",
+      "difficulty": "medium",
+      "prompt": "Which daughter of an Imperial scientist is the hero of Rogue One?",
+      "answer": "Jyn Erso",
+      "aliases": [
+        "Jyn"
+      ],
+      "distractors": [
+        "Qi'ra",
+        "Hera Syndulla",
+        "Rose Tico"
+      ],
+      "fillIn": true,
+      "explanation": "Felicity Jones played the part.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-032",
+      "difficulty": "medium",
+      "prompt": "Which reprogrammed Imperial security droid joins the heroes of Rogue One?",
+      "answer": "K-2SO",
+      "aliases": [
+        "K2SO",
+        "K-2",
+        "Kaytoo"
+      ],
+      "distractors": [
+        "L3-37",
+        "IG-11",
+        "EV-9D9"
+      ],
+      "fillIn": false,
+      "explanation": "Alan Tudyk played the droid through motion capture.",
+      "tags": [
+        "spin-offs",
+        "droids"
+      ]
+    },
+    {
+      "id": "sw-m-033",
+      "difficulty": "medium",
+      "prompt": "Which card game do Han and Lando play against each other in Solo: A Star Wars Story?",
+      "answer": "Sabacc",
+      "aliases": [],
+      "distractors": [
+        "Dejarik",
+        "Pazaak",
+        "Chance cubes"
+      ],
+      "fillIn": true,
+      "explanation": "Lando cheats in their first game with a card hidden up his sleeve.",
+      "tags": [
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "sw-m-034",
+      "difficulty": "medium",
+      "prompt": "On which planet does Han Solo grow up, as shown in Solo: A Star Wars Story?",
+      "answer": "Corellia",
+      "aliases": [],
+      "distractors": [
+        "Kessel",
+        "Mimban",
+        "Tatooine"
+      ],
+      "fillIn": true,
+      "explanation": "The film begins with Han stealing on its streets for a criminal gang.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-035",
+      "difficulty": "medium",
+      "prompt": "Which actor plays the young Han in the 2018 film Solo: A Star Wars Story?",
+      "answer": "Alden Ehrenreich",
+      "aliases": [
+        "Ehrenreich"
+      ],
+      "distractors": [
+        "Ansel Elgort",
+        "Taron Egerton",
+        "Dave Franco"
+      ],
+      "fillIn": false,
+      "explanation": "Donald Glover played Lando in the same film.",
+      "tags": [
+        "behind-the-scenes",
+        "spin-offs"
+      ]
+    },
+    {
+      "id": "sw-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the real name of the title character of The Mandalorian?",
+      "answer": "Din Djarin",
+      "aliases": [
+        "Din"
+      ],
+      "distractors": [
+        "Boba Fett",
+        "Cobb Vanth",
+        "Paz Vizsla"
+      ],
+      "fillIn": true,
+      "explanation": "His name is spoken in the final episode of the first season.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-037",
+      "difficulty": "medium",
+      "prompt": "Who is Anakin Skywalker's Padawan in the animated series The Clone Wars?",
+      "answer": "Ahsoka Tano",
+      "aliases": [
+        "Ahsoka"
+      ],
+      "distractors": [
+        "Barriss Offee",
+        "Aayla Secura",
+        "Luminara Unduli"
+      ],
+      "fillIn": true,
+      "explanation": "She is a Togruta, and he nicknames her Snips.",
+      "tags": [
+        "series",
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-038",
+      "difficulty": "medium",
+      "prompt": "What do Luke's uncle and aunt farm in the Star Wars films?",
+      "answer": "Moisture",
+      "aliases": [
+        "Water"
+      ],
+      "distractors": [
+        "Grain",
+        "Spice",
+        "Fish"
+      ],
+      "fillIn": true,
+      "explanation": "Their farm uses machines called vaporators to draw it from the air.",
+      "tags": [
+        "weapons-and-tech",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-039",
+      "difficulty": "medium",
+      "prompt": "What color is the milk Luke drinks at his uncle's table in the 1977 Star Wars film?",
+      "answer": "Blue",
+      "aliases": [],
+      "distractors": [
+        "Pink",
+        "Green",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "In The Last Jedi an older Luke drinks a green kind.",
+      "tags": [
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-m-040",
+      "difficulty": "medium",
+      "prompt": "In under how many parsecs does Han boast that the Falcon made the Kessel Run in the 1977 film?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "14",
+        "20"
+      ],
+      "fillIn": true,
+      "explanation": "He makes the claim while bargaining with Luke and Obi-Wan in the cantina.",
+      "tags": [
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-m-041",
+      "difficulty": "medium",
+      "prompt": "According to Yoda at the end of The Phantom Menace, how many Sith are there always?",
+      "answer": "Two",
+      "aliases": [],
+      "distractors": [
+        "One",
+        "Three",
+        "Seven"
+      ],
+      "fillIn": true,
+      "explanation": "A master and an apprentice, he explains to Mace Windu.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-042",
+      "difficulty": "medium",
+      "prompt": "Which planet in The Last Jedi has a white salt surface covering bright red minerals?",
+      "answer": "Crait",
+      "aliases": [],
+      "distractors": [
+        "Hoth",
+        "Ajan Kloss",
+        "Pasaana"
+      ],
+      "fillIn": true,
+      "explanation": "The Resistance takes shelter there in an old rebel base.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-m-043",
+      "difficulty": "medium",
+      "prompt": "Which maintenance worker joins Finn on a secret mission in The Last Jedi?",
+      "answer": "Rose Tico",
+      "aliases": [
+        "Rose"
+      ],
+      "distractors": [
+        "Jannah",
+        "Zorii Bliss",
+        "Kaydel Connix"
+      ],
+      "fillIn": true,
+      "explanation": "She first meets Finn when he is trying to leave in an escape pod.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-044",
+      "difficulty": "medium",
+      "prompt": "Which vice admiral, with purple hair, takes command of the Resistance fleet in The Last Jedi?",
+      "answer": "Vice Admiral Holdo",
+      "aliases": [
+        "Holdo",
+        "Admiral Holdo",
+        "Amilyn Holdo"
+      ],
+      "distractors": [
+        "Mon Mothma",
+        "Captain Phasma",
+        "Paige Tico"
+      ],
+      "fillIn": true,
+      "explanation": "She rams the First Order flagship at lightspeed.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-045",
+      "difficulty": "medium",
+      "prompt": "On which hidden Sith planet does Palpatine wait in The Rise of Skywalker?",
+      "answer": "Exegol",
+      "aliases": [],
+      "distractors": [
+        "Mustafar",
+        "Moraband",
+        "Kijimi"
+      ],
+      "fillIn": true,
+      "explanation": "Kylo Ren finds it with a device called a wayfinder.",
+      "tags": [
+        "planets",
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-m-046",
+      "difficulty": "medium",
+      "prompt": "Which large, shaggy, horned beasts do the Tusken Raiders ride on Tatooine?",
+      "answer": "Banthas",
+      "aliases": [
+        "Bantha"
+      ],
+      "distractors": [
+        "Dewbacks",
+        "Eopies",
+        "Tauntauns"
+      ],
+      "fillIn": true,
+      "explanation": "The raiders ride them in single file to hide their numbers.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-m-047",
+      "difficulty": "medium",
+      "prompt": "What is the name of the Ewok who befriends Leia in the forest in Return of the Jedi?",
+      "answer": "Wicket",
+      "aliases": [
+        "Wicket W. Warrick"
+      ],
+      "distractors": [
+        "Chief Chirpa",
+        "Logray",
+        "Teebo"
+      ],
+      "fillIn": true,
+      "explanation": "Warwick Davis played the part as a child.",
+      "tags": [
+        "species-and-creatures",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-m-048",
+      "difficulty": "medium",
+      "prompt": "Inside what kind of creature does the Falcon hide by mistake in The Empire Strikes Back?",
+      "answer": "A giant space slug",
+      "aliases": [
+        "Space slug",
+        "Giant slug",
+        "Exogorth"
+      ],
+      "distractors": [
+        "A purrgil",
+        "A krayt dragon",
+        "A sando aqua monster"
+      ],
+      "fillIn": false,
+      "explanation": "Han thinks he has flown into a cave on an asteroid.",
+      "tags": [
+        "species-and-creatures",
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-m-049",
+      "difficulty": "medium",
+      "prompt": "What do the rebel snowspeeders use to bring down an Imperial walker on Hoth?",
+      "answer": "Tow cables",
+      "aliases": [
+        "Tow cable",
+        "Harpoons and tow cables",
+        "Cables",
+        "A tow cable"
+      ],
+      "distractors": [
+        "Ion torpedoes",
+        "Tractor beams",
+        "Thermal detonators"
+      ],
+      "fillIn": false,
+      "explanation": "The idea is to wind a line around the walker's legs until it falls.",
+      "tags": [
+        "weapons-and-tech",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-m-050",
+      "difficulty": "medium",
+      "prompt": "In which spaceport do Luke and Obi-Wan look for a pilot in the 1977 Star Wars film?",
+      "answer": "Mos Eisley",
+      "aliases": [],
+      "distractors": [
+        "Mos Espa",
+        "Mos Pelgo",
+        "Cloud City"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan warns Luke that it is a wretched hive of villainy.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-001",
+      "difficulty": "hard",
+      "prompt": "Which creatures does Luke say he used to hit from his T-16 back home in the 1977 Star Wars film?",
+      "answer": "Womp rats",
+      "aliases": [
+        "Womp rat"
+      ],
+      "distractors": [
+        "Mynocks",
+        "Dewbacks",
+        "Gundarks"
+      ],
+      "fillIn": true,
+      "explanation": "He says it to argue that a target two meters wide can be hit.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-h-002",
+      "difficulty": "hard",
+      "prompt": "Who is Lando's co-pilot aboard the Falcon in the attack on the second Death Star?",
+      "answer": "Nien Nunb",
+      "aliases": [],
+      "distractors": [
+        "Lobot",
+        "Wedge Antilles",
+        "Admiral Ackbar"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Sullustan and returns as a Resistance pilot in The Force Awakens.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-003",
+      "difficulty": "hard",
+      "prompt": "Which bounty hunter's identity does Leia use to enter Jabba's palace in Return of the Jedi?",
+      "answer": "Boushh",
+      "aliases": [],
+      "distractors": [
+        "Zuckuss",
+        "Dengar",
+        "4-LOM"
+      ],
+      "fillIn": true,
+      "explanation": "She claims a reward for Chewbacca in this guise; the official Star Wars Databank uses the name Boushh.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-004",
+      "difficulty": "hard",
+      "prompt": "What is the name of Lando's silent aide with computer implants around his head on Cloud City?",
+      "answer": "Lobot",
+      "aliases": [],
+      "distractors": [
+        "Bib Fortuna",
+        "Willrow Hood",
+        "Nien Nunb"
+      ],
+      "fillIn": true,
+      "explanation": "He brings the city guards that help free Leia and Chewbacca.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-005",
+      "difficulty": "hard",
+      "prompt": "Which pale Twi'lek is Jabba's chief attendant in Return of the Jedi?",
+      "answer": "Bib Fortuna",
+      "aliases": [
+        "Fortuna"
+      ],
+      "distractors": [
+        "Salacious Crumb",
+        "Malakili",
+        "Lobot"
+      ],
+      "fillIn": true,
+      "explanation": "Luke uses a mind trick on him to be taken to Jabba.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-006",
+      "difficulty": "hard",
+      "prompt": "Which small, cackling creature sits beside Jabba in Return of the Jedi?",
+      "answer": "Salacious Crumb",
+      "aliases": [
+        "Salacious B. Crumb",
+        "Salacious"
+      ],
+      "distractors": [
+        "Ephant Mon",
+        "Bib Fortuna",
+        "Max Rebo"
+      ],
+      "fillIn": true,
+      "explanation": "The official Databank names this Kowakian monkey-lizard, the palace's unofficial court jester.",
+      "tags": [
+        "species-and-creatures",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-007",
+      "difficulty": "hard",
+      "prompt": "Which blue, trunk-nosed musician plays the keyboard at Jabba's palace in Return of the Jedi?",
+      "answer": "Max Rebo",
+      "aliases": [],
+      "distractors": [
+        "Sy Snootles",
+        "Droopy McCool",
+        "Figrin D'an"
+      ],
+      "fillIn": true,
+      "explanation": "The band is named after him; the official Star Wars Databank gives his name.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-008",
+      "difficulty": "hard",
+      "prompt": "Which old friend of Luke from Tatooine flies with him against the first Death Star?",
+      "answer": "Biggs Darklighter",
+      "aliases": [
+        "Biggs"
+      ],
+      "distractors": [
+        "Wedge Antilles",
+        "Jek Porkins",
+        "Garven Dreis"
+      ],
+      "fillIn": true,
+      "explanation": "He is shot down while covering Luke in the trench.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-009",
+      "difficulty": "hard",
+      "prompt": "Which stormtrooper is asked over the radio why he isn't at his post in the 1977 Star Wars film?",
+      "answer": "TK-421",
+      "aliases": [
+        "TK421"
+      ],
+      "distractors": [
+        "FN-2187",
+        "CT-7567",
+        "FN-2199"
+      ],
+      "fillIn": false,
+      "explanation": "Luke has taken his armor aboard the Death Star.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-010",
+      "difficulty": "hard",
+      "prompt": "Which reptilian Trandoshan is among the bounty hunters Vader calls together in The Empire Strikes Back?",
+      "answer": "Bossk",
+      "aliases": [],
+      "distractors": [
+        "Dengar",
+        "Zuckuss",
+        "Greedo"
+      ],
+      "fillIn": true,
+      "explanation": "The official Star Wars Databank names him and says he also worked with the young Boba Fett.",
+      "tags": [
+        "species-and-creatures",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-011",
+      "difficulty": "hard",
+      "prompt": "Which officer is promoted to admiral after Ozzel fails Vader in The Empire Strikes Back?",
+      "answer": "Piett",
+      "aliases": [
+        "Admiral Piett",
+        "Captain Piett",
+        "Firmus Piett"
+      ],
+      "distractors": [
+        "Needa",
+        "Veers",
+        "Jerjerrod"
+      ],
+      "fillIn": true,
+      "explanation": "Kenneth Colley played him again in Return of the Jedi.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-012",
+      "difficulty": "hard",
+      "prompt": "Which general commands the Imperial walkers in the attack on Hoth in The Empire Strikes Back?",
+      "answer": "General Veers",
+      "aliases": [
+        "Veers",
+        "Maximilian Veers"
+      ],
+      "distractors": [
+        "General Tagge",
+        "General Hux",
+        "General Madine"
+      ],
+      "fillIn": true,
+      "explanation": "He reports to Vader by hologram from the cockpit of his walker.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-013",
+      "difficulty": "hard",
+      "prompt": "What is the name of Darth Vader's Super Star Destroyer in The Empire Strikes Back?",
+      "answer": "Executor",
+      "aliases": [
+        "The Executor"
+      ],
+      "distractors": [
+        "Devastator",
+        "Finalizer",
+        "Supremacy"
+      ],
+      "fillIn": true,
+      "explanation": "The official Databank names this flagship, which crashes into the second Death Star in Return of the Jedi.",
+      "tags": [
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-h-014",
+      "difficulty": "hard",
+      "prompt": "In The Empire Strikes Back, which big rebel weapon on Hoth fires at a Star Destroyer so a transport can escape?",
+      "answer": "Ion cannon",
+      "aliases": [
+        "Ion cannons"
+      ],
+      "distractors": [
+        "Turbolaser",
+        "Tractor beam",
+        "Superlaser"
+      ],
+      "fillIn": true,
+      "explanation": "Leia tells the pilots it will fire several shots to keep enemy ships out of their flight path.",
+      "tags": [
+        "weapons-and-tech",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-h-015",
+      "difficulty": "hard",
+      "prompt": "On which planet of deep sinkholes does Obi-Wan track down General Grievous in Revenge of the Sith?",
+      "answer": "Utapau",
+      "aliases": [],
+      "distractors": [
+        "Mygeeto",
+        "Felucia",
+        "Cato Neimoidia"
+      ],
+      "fillIn": true,
+      "explanation": "A tall port administrator quietly warns him that his people are being held hostage.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-016",
+      "difficulty": "hard",
+      "prompt": "Which clone commander has his troops fire on Obi-Wan when the Jedi are betrayed in Revenge of the Sith?",
+      "answer": "Commander Cody",
+      "aliases": [
+        "Cody"
+      ],
+      "distractors": [
+        "Commander Bly",
+        "Commander Gree",
+        "Captain Rex"
+      ],
+      "fillIn": true,
+      "explanation": "He had handed Obi-Wan his lost lightsaber only moments before.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-017",
+      "difficulty": "hard",
+      "prompt": "On which planet are Obi-Wan, Anakin and Padmé sentenced to die in an arena in Attack of the Clones?",
+      "answer": "Geonosis",
+      "aliases": [],
+      "distractors": [
+        "Kamino",
+        "Mustafar",
+        "Utapau"
+      ],
+      "fillIn": true,
+      "explanation": "The first battle of the Clone Wars breaks out there.",
+      "tags": [
+        "planets",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-h-018",
+      "difficulty": "hard",
+      "prompt": "Who is the Viceroy of the Trade Federation in The Phantom Menace?",
+      "answer": "Nute Gunray",
+      "aliases": [
+        "Gunray"
+      ],
+      "distractors": [
+        "Rune Haako",
+        "Wat Tambor",
+        "Sio Bibble"
+      ],
+      "fillIn": true,
+      "explanation": "He later joins the Separatists and wants Padmé killed.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Sith Lord's tragic story does Palpatine tell Anakin at the opera in Revenge of the Sith?",
+      "answer": "Darth Plagueis",
+      "aliases": [
+        "Plagueis",
+        "Darth Plagueis the Wise"
+      ],
+      "distractors": [
+        "Darth Bane",
+        "Darth Tyranus",
+        "Darth Maul"
+      ],
+      "fillIn": true,
+      "explanation": "Palpatine says this Sith could keep others from dying, but not himself.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-h-020",
+      "difficulty": "hard",
+      "prompt": "Which shape-shifting assassin tries to kill Padmé on Coruscant in Attack of the Clones?",
+      "answer": "Zam Wesell",
+      "aliases": [
+        "Zam"
+      ],
+      "distractors": [
+        "Aurra Sing",
+        "Shaak Ti",
+        "Asajj Ventress"
+      ],
+      "fillIn": true,
+      "explanation": "She is a Clawdite and was hired by Jango Fett.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-021",
+      "difficulty": "hard",
+      "prompt": "Which four-armed diner owner identifies a poison dart for Obi-Wan in Attack of the Clones?",
+      "answer": "Dexter Jettster",
+      "aliases": [
+        "Dex",
+        "Dexter"
+      ],
+      "distractors": [
+        "Pong Krell",
+        "Watto",
+        "Ben Quadinaros"
+      ],
+      "fillIn": true,
+      "explanation": "He recognizes it as a Kamino saberdart.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-022",
+      "difficulty": "hard",
+      "prompt": "Who rules the Gungans in the underwater city of Otoh Gunga in The Phantom Menace?",
+      "answer": "Boss Nass",
+      "aliases": [
+        "Rugor Nass"
+      ],
+      "distractors": [
+        "Captain Tarpals",
+        "Sio Bibble",
+        "Lott Dod"
+      ],
+      "fillIn": true,
+      "explanation": "Brian Blessed provided the voice.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-023",
+      "difficulty": "hard",
+      "prompt": "What designation did Finn have as a stormtrooper in The Force Awakens?",
+      "answer": "FN-2187",
+      "aliases": [
+        "FN2187"
+      ],
+      "distractors": [
+        "TK-421",
+        "FN-2199",
+        "CT-7567"
+      ],
+      "fillIn": false,
+      "explanation": "Poe turns the first two letters into the name Finn.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-024",
+      "difficulty": "hard",
+      "prompt": "Which junk boss on Jakku trades food portions for salvage in The Force Awakens?",
+      "answer": "Unkar Plutt",
+      "aliases": [
+        "Plutt"
+      ],
+      "distractors": [
+        "Teedo",
+        "Bala-Tik",
+        "Lor San Tekka"
+      ],
+      "fillIn": true,
+      "explanation": "Simon Pegg played the part.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-025",
+      "difficulty": "hard",
+      "prompt": "Which many-tentacled creatures is Han Solo transporting when he meets Rey in The Force Awakens?",
+      "answer": "Rathtars",
+      "aliases": [
+        "Rathtar"
+      ],
+      "distractors": [
+        "Gundarks",
+        "Rancors",
+        "Dianogas"
+      ],
+      "fillIn": true,
+      "explanation": "They get loose while two gangs are aboard trying to collect on Han's debts.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-h-026",
+      "difficulty": "hard",
+      "prompt": "Which casino city do Finn and Rose visit in The Last Jedi?",
+      "answer": "Canto Bight",
+      "aliases": [],
+      "distractors": [
+        "Mos Espa",
+        "Theed",
+        "Coronet City"
+      ],
+      "fillIn": true,
+      "explanation": "They go there to find a master codebreaker.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-027",
+      "difficulty": "hard",
+      "prompt": "What are the racing animals that Finn and Rose set free in The Last Jedi called?",
+      "answer": "Fathiers",
+      "aliases": [
+        "Fathier"
+      ],
+      "distractors": [
+        "Orbaks",
+        "Eopies",
+        "Kaadu"
+      ],
+      "fillIn": true,
+      "explanation": "Rose shows a stable child her Resistance ring to win his help.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-h-028",
+      "difficulty": "hard",
+      "prompt": "Which tiny droidsmith gets the Sith message out of C-3PO's memory in The Rise of Skywalker?",
+      "answer": "Babu Frik",
+      "aliases": [
+        "Babu"
+      ],
+      "distractors": [
+        "Klaud",
+        "Beaumont Kin",
+        "Boolio"
+      ],
+      "fillIn": true,
+      "explanation": "Shirley Henderson provided the voice.",
+      "tags": [
+        "droids",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-029",
+      "difficulty": "hard",
+      "prompt": "Which rebel intelligence officer, played by Diego Luna, accompanies Jyn in Rogue One?",
+      "answer": "Cassian Andor",
+      "aliases": [
+        "Cassian",
+        "Andor",
+        "Captain Andor"
+      ],
+      "distractors": [
+        "Bodhi Rook",
+        "Baze Malbus",
+        "Galen Erso"
+      ],
+      "fillIn": true,
+      "explanation": "He later became the lead character of a prequel series.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-030",
+      "difficulty": "hard",
+      "prompt": "Which white-caped Imperial director oversees the Death Star project in Rogue One?",
+      "answer": "Orson Krennic",
+      "aliases": [
+        "Krennic",
+        "Director Krennic"
+      ],
+      "distractors": [
+        "Conan Antonio Motti",
+        "Enric Pryde",
+        "Armitage Hux"
+      ],
+      "fillIn": true,
+      "explanation": "Ben Mendelsohn played the role.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-031",
+      "difficulty": "hard",
+      "prompt": "On which tropical planet is the Imperial archive the heroes raid at the end of Rogue One?",
+      "answer": "Scarif",
+      "aliases": [],
+      "distractors": [
+        "Eadu",
+        "Kamino",
+        "Savareen"
+      ],
+      "fillIn": true,
+      "explanation": "The whole planet is protected by a shield with a single gate.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-032",
+      "difficulty": "hard",
+      "prompt": "Which moon, home to a holy city, does the Empire mine for kyber crystals in Rogue One?",
+      "answer": "Jedha",
+      "aliases": [],
+      "distractors": [
+        "Eadu",
+        "Yavin 4",
+        "Endor"
+      ],
+      "fillIn": true,
+      "explanation": "The Death Star destroys the city in its first test shot.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-033",
+      "difficulty": "hard",
+      "prompt": "Which blind warrior, played by Donnie Yen, trusts in the Force in Rogue One?",
+      "answer": "Chirrut Îmwe",
+      "aliases": [
+        "Chirrut"
+      ],
+      "distractors": [
+        "Baze Malbus",
+        "Bodhi Rook",
+        "Saw Gerrera"
+      ],
+      "fillIn": true,
+      "explanation": "He is one of the Guardians of the Whills.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-034",
+      "difficulty": "hard",
+      "prompt": "Which childhood friend does Han leave behind when he escapes at the start of Solo: A Star Wars Story?",
+      "answer": "Qi'ra",
+      "aliases": [
+        "Qira"
+      ],
+      "distractors": [
+        "Val",
+        "Enfys Nest",
+        "Jyn Erso"
+      ],
+      "fillIn": true,
+      "explanation": "Emilia Clarke played the part.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-035",
+      "difficulty": "hard",
+      "prompt": "Which crime boss does Tobias Beckett work for in Solo: A Star Wars Story?",
+      "answer": "Dryden Vos",
+      "aliases": [
+        "Vos"
+      ],
+      "distractors": [
+        "Rio Durant",
+        "Jabba the Hutt",
+        "Lando Calrissian"
+      ],
+      "fillIn": true,
+      "explanation": "He is the public face of the Crimson Dawn syndicate and keeps a luxury yacht.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-036",
+      "difficulty": "hard",
+      "prompt": "Which outspoken droid is Lando's navigator in Solo: A Star Wars Story?",
+      "answer": "L3-37",
+      "aliases": [
+        "L3"
+      ],
+      "distractors": [
+        "K-2SO",
+        "R5-D4",
+        "IG-88"
+      ],
+      "fillIn": false,
+      "explanation": "Her memory is connected to the Falcon's computer to help the crew escape.",
+      "tags": [
+        "spin-offs",
+        "droids"
+      ]
+    },
+    {
+      "id": "sw-h-037",
+      "difficulty": "hard",
+      "prompt": "Which valuable starship fuel do the thieves try to steal in Solo: A Star Wars Story?",
+      "answer": "Coaxium",
+      "aliases": [
+        "Hyperfuel"
+      ],
+      "distractors": [
+        "Tibanna",
+        "Carbonite",
+        "Beskar"
+      ],
+      "fillIn": true,
+      "explanation": "In its unrefined form it explodes easily if it gets too warm.",
+      "tags": [
+        "spin-offs",
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-h-038",
+      "difficulty": "hard",
+      "prompt": "Which black-bladed weapon does Moff Gideon wield in The Mandalorian?",
+      "answer": "The Darksaber",
+      "aliases": [
+        "Dark saber"
+      ],
+      "distractors": [
+        "The beskar spear",
+        "The Amban rifle",
+        "The electrostaff"
+      ],
+      "fillIn": true,
+      "explanation": "By Mandalorian tradition it has to be won in combat.",
+      "tags": [
+        "series",
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-h-039",
+      "difficulty": "hard",
+      "prompt": "Which clone captain serves under Anakin Skywalker in the animated series The Clone Wars?",
+      "answer": "Captain Rex",
+      "aliases": [
+        "Rex",
+        "CT-7567"
+      ],
+      "distractors": [
+        "Commander Cody",
+        "Commander Wolffe",
+        "Commander Fox"
+      ],
+      "fillIn": true,
+      "explanation": "He returns as an older man in Star Wars Rebels.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-040",
+      "difficulty": "hard",
+      "prompt": "Which Twi'lek pilot owns the starship Ghost in the series Star Wars Rebels?",
+      "answer": "Hera Syndulla",
+      "aliases": [
+        "Hera"
+      ],
+      "distractors": [
+        "Sabine Wren",
+        "Aayla Secura",
+        "Numa"
+      ],
+      "fillIn": true,
+      "explanation": "She is also a main character in the 2023 series Ahsoka.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-h-041",
+      "difficulty": "hard",
+      "prompt": "What is the name of the gunship the Mandalorian flies in the first two seasons of his series?",
+      "answer": "Razor Crest",
+      "aliases": [
+        "The Razor Crest"
+      ],
+      "distractors": [
+        "Millennium Falcon",
+        "Ghost",
+        "Outrider"
+      ],
+      "fillIn": true,
+      "explanation": "An Imperial cruiser destroys it from orbit in season two.",
+      "tags": [
+        "series",
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-h-042",
+      "difficulty": "hard",
+      "prompt": "Who directed The Empire Strikes Back (1980)?",
+      "answer": "Irvin Kershner",
+      "aliases": [
+        "Kershner"
+      ],
+      "distractors": [
+        "Richard Marquand",
+        "Lawrence Kasdan",
+        "Gary Kurtz"
+      ],
+      "fillIn": true,
+      "explanation": "George Lucas knew him as a teacher from film school.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-h-043",
+      "difficulty": "hard",
+      "prompt": "Which artist's paintings helped set the look of Darth Vader and C-3PO before the 1977 film was made?",
+      "answer": "Ralph McQuarrie",
+      "aliases": [
+        "McQuarrie"
+      ],
+      "distractors": [
+        "Drew Struzan",
+        "Syd Mead",
+        "H. R. Giger"
+      ],
+      "fillIn": true,
+      "explanation": "He painted scenes from the script that helped George Lucas win over the studio.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-h-044",
+      "difficulty": "hard",
+      "prompt": "Which sound designer created the lightsaber hum and R2-D2's beeps for the 1977 Star Wars film?",
+      "answer": "Ben Burtt",
+      "aliases": [
+        "Burtt"
+      ],
+      "distractors": [
+        "Walter Murch",
+        "Gary Rydstrom",
+        "Stuart Freeborn"
+      ],
+      "fillIn": true,
+      "explanation": "The hum came partly from an old film projector.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-h-045",
+      "difficulty": "hard",
+      "prompt": "Which Scottish actor played Palpatine in Return of the Jedi and all three prequels?",
+      "answer": "Ian McDiarmid",
+      "aliases": [
+        "McDiarmid"
+      ],
+      "distractors": [
+        "Ewan McGregor",
+        "Denis Lawson",
+        "Clive Revill"
+      ],
+      "fillIn": true,
+      "explanation": "He was in his thirties when he first played the elderly Emperor.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-h-046",
+      "difficulty": "hard",
+      "prompt": "Which droid does Luke's uncle pick before it breaks down and R2-D2 takes its place in the 1977 film?",
+      "answer": "R5-D4",
+      "aliases": [
+        "R5D4",
+        "R5"
+      ],
+      "distractors": [
+        "R4-P17",
+        "IG-88",
+        "GNK"
+      ],
+      "fillIn": false,
+      "explanation": "Its motivator blows moments after the sale.",
+      "tags": [
+        "droids"
+      ]
+    },
+    {
+      "id": "sw-h-047",
+      "difficulty": "hard",
+      "prompt": "Where does Luke want to go to pick up some power converters in the 1977 Star Wars film?",
+      "answer": "Tosche Station",
+      "aliases": [
+        "Tosche"
+      ],
+      "distractors": [
+        "Mos Espa",
+        "Mos Eisley",
+        "Beggar's Canyon"
+      ],
+      "fillIn": true,
+      "explanation": "His uncle tells him to finish his chores first.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-048",
+      "difficulty": "hard",
+      "prompt": "What is the holographic board game that Chewbacca and R2-D2 play aboard the Falcon called?",
+      "answer": "Dejarik",
+      "aliases": [
+        "Holochess",
+        "Dejarik holochess"
+      ],
+      "distractors": [
+        "Sabacc",
+        "Shah-tezh",
+        "Pazaak"
+      ],
+      "fillIn": true,
+      "explanation": "C-3PO advises R2-D2 to let the Wookiee win; the official Databank gives the game's name.",
+      "tags": [
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-h-049",
+      "difficulty": "hard",
+      "prompt": "Which planet does Leia falsely name as the site of the rebel base in the 1977 Star Wars film?",
+      "answer": "Dantooine",
+      "aliases": [],
+      "distractors": [
+        "Dagobah",
+        "Ord Mantell",
+        "Sullust"
+      ],
+      "fillIn": true,
+      "explanation": "The Empire later finds an abandoned base there.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-h-050",
+      "difficulty": "hard",
+      "prompt": "Which bat-like creatures attach themselves to the Falcon and chew its wiring in The Empire Strikes Back?",
+      "answer": "Mynocks",
+      "aliases": [
+        "Mynock"
+      ],
+      "distractors": [
+        "Convorees",
+        "Geonosians",
+        "Hawk-bats"
+      ],
+      "fillIn": true,
+      "explanation": "They live inside the giant slug where the ship is hiding.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-x-001",
+      "difficulty": "expert",
+      "prompt": "On which stormy planet is Galen Erso working at an Imperial research facility in Rogue One?",
+      "answer": "Eadu",
+      "aliases": [],
+      "distractors": [
+        "Wobani",
+        "Mustafar",
+        "Lah'mu"
+      ],
+      "fillIn": true,
+      "explanation": "Rebel bombers attack the facility while Jyn is there.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-002",
+      "difficulty": "expert",
+      "prompt": "On which planet is the Erso family farming at the start of Rogue One?",
+      "answer": "Lah'mu",
+      "aliases": [
+        "Lahmu"
+      ],
+      "distractors": [
+        "Eadu",
+        "Wobani",
+        "Dantooine"
+      ],
+      "fillIn": false,
+      "explanation": "The black-sand scenes were filmed in Iceland.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Mon Calamari admiral commands the rebel fleet over Scarif in Rogue One?",
+      "answer": "Admiral Raddus",
+      "aliases": [
+        "Raddus"
+      ],
+      "distractors": [
+        "Admiral Ackbar",
+        "General Merrick",
+        "General Draven"
+      ],
+      "fillIn": true,
+      "explanation": "The Resistance flagship in The Last Jedi is named after him.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-004",
+      "difficulty": "expert",
+      "prompt": "From an Imperial labor camp on which planet do rebels free Jyn Erso in Rogue One?",
+      "answer": "Wobani",
+      "aliases": [],
+      "distractors": [
+        "Kessel",
+        "Eadu",
+        "Narkina 5"
+      ],
+      "fillIn": true,
+      "explanation": "Its name is an anagram of Obi-Wan.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-005",
+      "difficulty": "expert",
+      "prompt": "Which tentacled creature does Saw Gerrera use to read Bodhi Rook's mind in Rogue One?",
+      "answer": "Bor Gullet",
+      "aliases": [],
+      "distractors": [
+        "Dianoga",
+        "Rathtar",
+        "Mairan"
+      ],
+      "fillIn": false,
+      "explanation": "Saw warns that its victims tend to lose their minds.",
+      "tags": [
+        "spin-offs",
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-x-006",
+      "difficulty": "expert",
+      "prompt": "Under what code name do the heroes find the plans they are looking for in the Imperial archive in Rogue One?",
+      "answer": "Stardust",
+      "aliases": [],
+      "distractors": [
+        "Black Saber",
+        "Starkiller",
+        "Blue Harvest"
+      ],
+      "fillIn": true,
+      "explanation": "It is Galen Erso's pet name for his daughter.",
+      "tags": [
+        "spin-offs",
+        "weapons-and-tech"
+      ]
+    },
+    {
+      "id": "sw-x-007",
+      "difficulty": "expert",
+      "prompt": "Who leads the Cloud-Riders, a gang of masked raiders, in Solo: A Star Wars Story?",
+      "answer": "Enfys Nest",
+      "aliases": [
+        "Enfys"
+      ],
+      "distractors": [
+        "Tobias Beckett",
+        "Lady Proxima",
+        "Aurra Sing"
+      ],
+      "fillIn": true,
+      "explanation": "Under the mask is a young woman whose mother wore it before her.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-008",
+      "difficulty": "expert",
+      "prompt": "Which worm-like gang boss does the young Han work for at the start of Solo: A Star Wars Story?",
+      "answer": "Lady Proxima",
+      "aliases": [
+        "Proxima"
+      ],
+      "distractors": [
+        "Enfys Nest",
+        "Maz Kanata",
+        "Oola"
+      ],
+      "fillIn": true,
+      "explanation": "Sunlight burns her, and Han uses that to escape.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-009",
+      "difficulty": "expert",
+      "prompt": "Which four-armed pilot belongs to Tobias Beckett's crew in Solo: A Star Wars Story?",
+      "answer": "Rio Durant",
+      "aliases": [
+        "Rio"
+      ],
+      "distractors": [
+        "Dryden Vos",
+        "Pong Krell",
+        "Therm Scissorpunch"
+      ],
+      "fillIn": true,
+      "explanation": "Jon Favreau provided the voice.",
+      "tags": [
+        "spin-offs",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-010",
+      "difficulty": "expert",
+      "prompt": "On which ocean-side planet is the stolen fuel refined in Solo: A Star Wars Story?",
+      "answer": "Savareen",
+      "aliases": [],
+      "distractors": [
+        "Vandor",
+        "Mimban",
+        "Scarif"
+      ],
+      "fillIn": true,
+      "explanation": "The dunes of Fuerteventura in the Canary Islands stood in for it.",
+      "tags": [
+        "spin-offs",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Ugnaught helps the Mandalorian rebuild his stripped ship in season 1 of The Mandalorian?",
+      "answer": "Kuiil",
+      "aliases": [],
+      "distractors": [
+        "Greef Karga",
+        "Peli Motto",
+        "Zero"
+      ],
+      "fillIn": false,
+      "explanation": "Nick Nolte provided his voice.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-012",
+      "difficulty": "expert",
+      "prompt": "What is the home planet of Ezra Bridger in the animated series Star Wars Rebels?",
+      "answer": "Lothal",
+      "aliases": [],
+      "distractors": [
+        "Ryloth",
+        "Mandalore",
+        "Garel"
+      ],
+      "fillIn": true,
+      "explanation": "He is a street orphan there when the crew of the Ghost finds him.",
+      "tags": [
+        "series",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-013",
+      "difficulty": "expert",
+      "prompt": "Which blue-skinned Duros bounty hunter in a wide-brimmed hat debuted in the series The Clone Wars?",
+      "answer": "Cad Bane",
+      "aliases": [],
+      "distractors": [
+        "Hondo Ohnaka",
+        "Embo",
+        "Greef Karga"
+      ],
+      "fillIn": true,
+      "explanation": "He later appeared in live action in The Book of Boba Fett.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the name of the young female clone who joins Clone Force 99 in The Bad Batch?",
+      "answer": "Omega",
+      "aliases": [],
+      "distractors": [
+        "Echo",
+        "Hera",
+        "Merrin"
+      ],
+      "fillIn": true,
+      "explanation": "The squad meets her on Kamino.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-015",
+      "difficulty": "expert",
+      "prompt": "On which planet do Cassian and a rebel team rob an Imperial payroll in season 1 of Andor?",
+      "answer": "Aldhani",
+      "aliases": [],
+      "distractors": [
+        "Ferrix",
+        "Morlana One",
+        "Kenari"
+      ],
+      "fillIn": true,
+      "explanation": "The raid takes place under cover of a meteor display called the Eye.",
+      "tags": [
+        "series",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-016",
+      "difficulty": "expert",
+      "prompt": "Where is Cassian Andor imprisoned and made to assemble machine parts in season 1 of Andor?",
+      "answer": "Narkina 5",
+      "aliases": [],
+      "distractors": [
+        "Ferrix",
+        "Wobani",
+        "Kessel"
+      ],
+      "fillIn": true,
+      "explanation": "Andy Serkis plays the inmate Kino Loy, who runs Cassian's work floor.",
+      "tags": [
+        "series",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-017",
+      "difficulty": "expert",
+      "prompt": "Which pirate leader captures both Obi-Wan and Count Dooku in season 1 of The Clone Wars?",
+      "answer": "Hondo Ohnaka",
+      "aliases": [
+        "Hondo"
+      ],
+      "distractors": [
+        "Cad Bane",
+        "Pre Vizsla",
+        "Ziro the Hutt"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Weequay and also turns up in Star Wars Rebels.",
+      "tags": [
+        "series",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-018",
+      "difficulty": "expert",
+      "prompt": "Which pale assassin with twin red lightsabers serves Count Dooku in the series The Clone Wars?",
+      "answer": "Asajj Ventress",
+      "aliases": [
+        "Ventress",
+        "Asajj"
+      ],
+      "distractors": [
+        "Aurra Sing",
+        "Barriss Offee",
+        "Mother Talzin"
+      ],
+      "fillIn": true,
+      "explanation": "She comes from the planet Dathomir, home of the Nightsisters.",
+      "tags": [
+        "series",
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-x-019",
+      "difficulty": "expert",
+      "prompt": "In which country were the outdoor scenes on Hoth filmed for The Empire Strikes Back?",
+      "answer": "Norway",
+      "aliases": [],
+      "distractors": [
+        "Iceland",
+        "Canada",
+        "Switzerland"
+      ],
+      "fillIn": true,
+      "explanation": "The crew was based at Finse, by the Hardangerjøkulen glacier.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-x-020",
+      "difficulty": "expert",
+      "prompt": "Under which false title did Return of the Jedi shoot its American location scenes in 1982?",
+      "answer": "Blue Harvest",
+      "aliases": [],
+      "distractors": [
+        "Black Diamond",
+        "Space Bear",
+        "Red Cup"
+      ],
+      "fillIn": true,
+      "explanation": "The shoot was passed off as a horror film to hide what was really being made.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-x-021",
+      "difficulty": "expert",
+      "prompt": "Which rocky Irish island was the filming location for Luke's refuge at the end of The Force Awakens?",
+      "answer": "Skellig Michael",
+      "aliases": [
+        "Great Skellig",
+        "Sceilg Mhichíl"
+      ],
+      "distractors": [
+        "Inishmore",
+        "Achill Island",
+        "Rathlin Island"
+      ],
+      "fillIn": false,
+      "explanation": "The remains of an early Christian monastery stand on it.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-x-022",
+      "difficulty": "expert",
+      "prompt": "Which ancient Maya site in Guatemala appears as the rebel moon in the 1977 Star Wars film?",
+      "answer": "Tikal",
+      "aliases": [],
+      "distractors": [
+        "Chichen Itza",
+        "Palenque",
+        "Copán"
+      ],
+      "fillIn": true,
+      "explanation": "Its temples rise above the jungle as the Falcon flies in.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-x-023",
+      "difficulty": "expert",
+      "prompt": "Which British make-up artist led the team that made the Yoda puppet for The Empire Strikes Back?",
+      "answer": "Stuart Freeborn",
+      "aliases": [
+        "Freeborn"
+      ],
+      "distractors": [
+        "Rick Baker",
+        "Phil Tippett",
+        "Ralph McQuarrie"
+      ],
+      "fillIn": true,
+      "explanation": "He had made the ape costumes for 2001: A Space Odyssey.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "sw-x-024",
+      "difficulty": "expert",
+      "prompt": "In which docking bay is the Falcon parked at Mos Eisley in the 1977 Star Wars film?",
+      "answer": "Docking Bay 94",
+      "aliases": [
+        "94",
+        "Bay 94"
+      ],
+      "distractors": [
+        "Docking Bay 35",
+        "Docking Bay 327",
+        "Docking Bay 87"
+      ],
+      "fillIn": false,
+      "explanation": "Stormtroopers open fire on the ship there as it takes off.",
+      "tags": [
+        "ships-and-vehicles",
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-025",
+      "difficulty": "expert",
+      "prompt": "Which medical droid treats Luke after his ordeal in the snow in The Empire Strikes Back?",
+      "answer": "2-1B",
+      "aliases": [
+        "21B",
+        "Too-One-Bee"
+      ],
+      "distractors": [
+        "EV-9D9",
+        "R5-D4",
+        "4-LOM"
+      ],
+      "fillIn": false,
+      "explanation": "The Databank lists this droid model; it is also there when Luke receives his mechanical hand.",
+      "tags": [
+        "droids"
+      ]
+    },
+    {
+      "id": "sw-x-026",
+      "difficulty": "expert",
+      "prompt": "Which general explains the plan of attack on the Death Star to the pilots in the 1977 film?",
+      "answer": "General Dodonna",
+      "aliases": [
+        "Dodonna",
+        "Jan Dodonna"
+      ],
+      "distractors": [
+        "General Rieekan",
+        "General Madine",
+        "General Tagge"
+      ],
+      "fillIn": true,
+      "explanation": "He tells them that the target is only two meters wide.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-027",
+      "difficulty": "expert",
+      "prompt": "To which large-headed species do the musicians in the Mos Eisley cantina belong?",
+      "answer": "Bith",
+      "aliases": [],
+      "distractors": [
+        "Rodian",
+        "Sullustan",
+        "Ithorian"
+      ],
+      "fillIn": false,
+      "explanation": "Their leader is Figrin D'an; the official Star Wars Databank describes the species.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-x-028",
+      "difficulty": "expert",
+      "prompt": "Which one-eyed, tentacled creature pulls Luke underwater in the 1977 Star Wars film?",
+      "answer": "Dianoga",
+      "aliases": [],
+      "distractors": [
+        "Sarlacc",
+        "Rathtar",
+        "Opee sea killer"
+      ],
+      "fillIn": true,
+      "explanation": "The official Databank names it; it lets go of Luke just before the walls start to close in.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-x-029",
+      "difficulty": "expert",
+      "prompt": "Which pilot flies as Red Six against the Death Star in the 1977 Star Wars film?",
+      "answer": "Jek Porkins",
+      "aliases": [
+        "Porkins"
+      ],
+      "distractors": [
+        "Biggs Darklighter",
+        "Garven Dreis",
+        "Wedge Antilles"
+      ],
+      "fillIn": true,
+      "explanation": "William Hootkins, who played him, was also in Raiders of the Lost Ark.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-030",
+      "difficulty": "expert",
+      "prompt": "Who is Luke's gunner in his snowspeeder at the Battle of Hoth?",
+      "answer": "Dak Ralter",
+      "aliases": [
+        "Dak"
+      ],
+      "distractors": [
+        "Wes Janson",
+        "Zev Senesca",
+        "Derek Klivian"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Luke that he feels he could take on the whole Empire himself.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-031",
+      "difficulty": "expert",
+      "prompt": "Which rebel pilot finds Han and Luke alive on Hoth the morning after the storm?",
+      "answer": "Zev Senesca",
+      "aliases": [
+        "Zev"
+      ],
+      "distractors": [
+        "Dak Ralter",
+        "Wes Janson",
+        "Wedge Antilles"
+      ],
+      "fillIn": true,
+      "explanation": "His call sign is Rogue Two.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-032",
+      "difficulty": "expert",
+      "prompt": "Which Imperial captain goes to apologize to Vader after losing track of the Falcon in The Empire Strikes Back?",
+      "answer": "Captain Needa",
+      "aliases": [
+        "Needa",
+        "Lorth Needa"
+      ],
+      "distractors": [
+        "Captain Piett",
+        "Captain Antilles",
+        "Captain Canady"
+      ],
+      "fillIn": true,
+      "explanation": "His ship is the Star Destroyer Avenger.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-033",
+      "difficulty": "expert",
+      "prompt": "Which officer in charge of building the second Death Star greets Vader at the start of Return of the Jedi?",
+      "answer": "Moff Jerjerrod",
+      "aliases": [
+        "Jerjerrod",
+        "Tiaan Jerjerrod"
+      ],
+      "distractors": [
+        "Grand Moff Tarkin",
+        "General Veers",
+        "Admiral Piett"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Vader that he needs more men to finish on time.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-034",
+      "difficulty": "expert",
+      "prompt": "Who is the long-limbed lead singer at Jabba's palace in Return of the Jedi?",
+      "answer": "Sy Snootles",
+      "aliases": [],
+      "distractors": [
+        "Oola",
+        "Droopy McCool",
+        "Mother Talzin"
+      ],
+      "fillIn": true,
+      "explanation": "She sings with the Max Rebo Band and is named in the official Star Wars Databank.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the name of the keeper who weeps when Luke defeats Jabba's rancor?",
+      "answer": "Malakili",
+      "aliases": [],
+      "distractors": [
+        "Ephant Mon",
+        "Bib Fortuna",
+        "Barada"
+      ],
+      "fillIn": true,
+      "explanation": "The official Databank names him as the man who tended the animals kept by Jabba.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-036",
+      "difficulty": "expert",
+      "prompt": "Which droid assigns C-3PO and R2-D2 to their jobs in the depths of Jabba's palace?",
+      "answer": "EV-9D9",
+      "aliases": [],
+      "distractors": [
+        "8D8",
+        "IG-88",
+        "4-LOM"
+      ],
+      "fillIn": false,
+      "explanation": "The Databank calls it the supervisor of Jabba's droid pool.",
+      "tags": [
+        "droids"
+      ]
+    },
+    {
+      "id": "sw-x-037",
+      "difficulty": "expert",
+      "prompt": "Which general presents the plan to land a strike team by stolen shuttle in Return of the Jedi?",
+      "answer": "General Madine",
+      "aliases": [
+        "Madine",
+        "Crix Madine"
+      ],
+      "distractors": [
+        "General Rieekan",
+        "General Dodonna",
+        "General Veers"
+      ],
+      "fillIn": true,
+      "explanation": "He speaks at the same briefing as Mon Mothma and Admiral Ackbar.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the name of the stolen Imperial shuttle Han flies in Return of the Jedi?",
+      "answer": "Tydirium",
+      "aliases": [
+        "Shuttle Tydirium"
+      ],
+      "distractors": [
+        "Executor",
+        "Tantive",
+        "Avenger"
+      ],
+      "fillIn": true,
+      "explanation": "Vader senses Luke aboard, but lets the shuttle pass.",
+      "tags": [
+        "ships-and-vehicles"
+      ]
+    },
+    {
+      "id": "sw-x-039",
+      "difficulty": "expert",
+      "prompt": "Near which planet does the rebel fleet gather before the attack on the second Death Star?",
+      "answer": "Sullust",
+      "aliases": [],
+      "distractors": [
+        "Dantooine",
+        "Bespin",
+        "Mon Cala"
+      ],
+      "fillIn": true,
+      "explanation": "The Emperor hears of the gathering, but tells Vader it is of no concern.",
+      "tags": [
+        "planets",
+        "battles-and-events"
+      ]
+    },
+    {
+      "id": "sw-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Jedi Master in a breathing mask is shot down in his starfighter during Order 66?",
+      "answer": "Plo Koon",
+      "aliases": [],
+      "distractors": [
+        "Kit Fisto",
+        "Ki-Adi-Mundi",
+        "Saesee Tiin"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Kel Dor and is flying over Cato Neimoidia at the time.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-x-041",
+      "difficulty": "expert",
+      "prompt": "Who is the prime minister of Kamino who shows Obi-Wan the clone army in Attack of the Clones?",
+      "answer": "Lama Su",
+      "aliases": [],
+      "distractors": [
+        "Taun We",
+        "Nala Se",
+        "Mas Amedda"
+      ],
+      "fillIn": true,
+      "explanation": "He assumes that Obi-Wan has come to inspect the troops.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-042",
+      "difficulty": "expert",
+      "prompt": "Who is the white-bearded governor of Naboo in The Phantom Menace?",
+      "answer": "Sio Bibble",
+      "aliases": [
+        "Bibble"
+      ],
+      "distractors": [
+        "Captain Panaka",
+        "Finis Valorum",
+        "Ric Olié"
+      ],
+      "fillIn": true,
+      "explanation": "He stays behind on the planet when the queen escapes.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-043",
+      "difficulty": "expert",
+      "prompt": "Who is the archivist who tells Obi-Wan that a missing planet does not exist in Attack of the Clones?",
+      "answer": "Jocasta Nu",
+      "aliases": [],
+      "distractors": [
+        "Shaak Ti",
+        "Depa Billaba",
+        "Luminara Unduli"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan takes the problem to Yoda and a class of young pupils instead.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-x-044",
+      "difficulty": "expert",
+      "prompt": "Which dead Jedi Master is said to have ordered the clone army in Attack of the Clones?",
+      "answer": "Sifo-Dyas",
+      "aliases": [],
+      "distractors": [
+        "Plo Koon",
+        "Eeth Koth",
+        "Yarael Poof"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan says he believed this Jedi was killed before the order was placed.",
+      "tags": [
+        "jedi-and-sith"
+      ]
+    },
+    {
+      "id": "sw-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the name of the lizard-like varactyl Obi-Wan rides in Revenge of the Sith?",
+      "answer": "Boga",
+      "aliases": [],
+      "distractors": [
+        "Alpha",
+        "Kaadu",
+        "Reek"
+      ],
+      "fillIn": true,
+      "explanation": "The two of them fall into a sinkhole when the clones open fire.",
+      "tags": [
+        "species-and-creatures"
+      ]
+    },
+    {
+      "id": "sw-x-046",
+      "difficulty": "expert",
+      "prompt": "At which asteroid outpost does Padmé give birth to Luke and Leia in Revenge of the Sith?",
+      "answer": "Polis Massa",
+      "aliases": [],
+      "distractors": [
+        "Mygeeto",
+        "Ord Mantell",
+        "Cato Neimoidia"
+      ],
+      "fillIn": true,
+      "explanation": "Obi-Wan brings her there from Mustafar; the official Databank names the place.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-047",
+      "difficulty": "expert",
+      "prompt": "Which farmer on Tatooine married Anakin's mother before the events of Attack of the Clones?",
+      "answer": "Cliegg Lars",
+      "aliases": [
+        "Cliegg"
+      ],
+      "distractors": [
+        "Biggs Darklighter",
+        "Bail Organa",
+        "Owen Lars"
+      ],
+      "fillIn": false,
+      "explanation": "He lost a leg while trying to rescue her from the Tusken Raiders.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-048",
+      "difficulty": "expert",
+      "prompt": "Which old explorer gives Poe the map fragment on Jakku at the start of The Force Awakens?",
+      "answer": "Lor San Tekka",
+      "aliases": [],
+      "distractors": [
+        "Unkar Plutt",
+        "Ello Asty",
+        "Snap Wexley"
+      ],
+      "fillIn": true,
+      "explanation": "Max von Sydow played the part.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "sw-x-049",
+      "difficulty": "expert",
+      "prompt": "On which ocean moon does the wreck of the second Death Star lie in The Rise of Skywalker?",
+      "answer": "Kef Bir",
+      "aliases": [],
+      "distractors": [
+        "Ajan Kloss",
+        "Pasaana",
+        "Kijimi"
+      ],
+      "fillIn": true,
+      "explanation": "Rey and Kylo Ren duel on the wreckage among huge waves.",
+      "tags": [
+        "planets"
+      ]
+    },
+    {
+      "id": "sw-x-050",
+      "difficulty": "expert",
+      "prompt": "Which gunner, Rose's sister, releases the bombs on the Dreadnought at the start of The Last Jedi?",
+      "answer": "Paige Tico",
+      "aliases": [
+        "Paige"
+      ],
+      "distractors": [
+        "Kaydel Connix",
+        "Tallie Lintra",
+        "Jannah"
+      ],
+      "fillIn": true,
+      "explanation": "She and Rose wear matching medallions from their home system.",
+      "tags": [
+        "battles-and-events",
+        "characters"
+      ]
+    }
+  ]
+}

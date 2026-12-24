@@ -1,0 +1,3676 @@
+{
+  "id": "general-knowledge",
+  "name": "General Knowledge",
+  "category": "knowledge",
+  "description": "A mixed bag of words, numbers, inventions, landmarks, customs and everyday things.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gk-e-001",
+      "difficulty": "easy",
+      "prompt": "What do you call a word that means the opposite of another word?",
+      "answer": "Antonym",
+      "aliases": [],
+      "distractors": [
+        "Synonym",
+        "Homophone",
+        "Pronoun"
+      ],
+      "fillIn": true,
+      "explanation": "Hot and cold are antonyms; words that mean the same, such as big and large, are synonyms.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-002",
+      "difficulty": "easy",
+      "prompt": "How many letters are there in the modern English alphabet?",
+      "answer": "26",
+      "aliases": [],
+      "distractors": [
+        "24",
+        "25",
+        "28"
+      ],
+      "fillIn": true,
+      "explanation": "Five of them, A, E, I, O and U, are always counted as vowels.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-003",
+      "difficulty": "easy",
+      "prompt": "What do you call a word, such as \"level\" or \"noon\", that reads the same backward and forward?",
+      "answer": "Palindrome",
+      "aliases": [],
+      "distractors": [
+        "Anagram",
+        "Oxymoron",
+        "Rhyme"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from Greek and means \"running back again\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-004",
+      "difficulty": "easy",
+      "prompt": "When an invitation says RSVP, what is the guest being asked to do?",
+      "answer": "Reply",
+      "aliases": [
+        "Respond",
+        "Answer"
+      ],
+      "distractors": [
+        "Bring a gift",
+        "Dress formally",
+        "Arrive early"
+      ],
+      "fillIn": false,
+      "explanation": "It is short for the French \"répondez s'il vous plaît\", or \"please reply\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-005",
+      "difficulty": "easy",
+      "prompt": "In which language does \"gracias\" mean \"thank you\"?",
+      "answer": "Spanish",
+      "aliases": [],
+      "distractors": [
+        "Italian",
+        "Portuguese",
+        "French"
+      ],
+      "fillIn": true,
+      "explanation": "The polite response is \"de nada\", which literally means \"of nothing\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-006",
+      "difficulty": "easy",
+      "prompt": "What do the letters DIY stand for?",
+      "answer": "Do it yourself",
+      "aliases": [],
+      "distractors": [
+        "Design it yourself",
+        "Done in a year",
+        "Draw it yourself"
+      ],
+      "fillIn": true,
+      "explanation": "The term covers home repairs and projects done without paying a professional.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-007",
+      "difficulty": "easy",
+      "prompt": "According to the proverb, what does the early bird catch?",
+      "answer": "The worm",
+      "aliases": [
+        "Worms"
+      ],
+      "distractors": [
+        "The bus",
+        "The fish",
+        "The sun"
+      ],
+      "fillIn": true,
+      "explanation": "The saying appears in John Ray's collection of English proverbs, published in 1670.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-008",
+      "difficulty": "easy",
+      "prompt": "According to the old saying, whom does an apple a day keep away?",
+      "answer": "The doctor",
+      "aliases": [
+        "Doctors"
+      ],
+      "distractors": [
+        "The teacher",
+        "The dentist",
+        "The baker"
+      ],
+      "fillIn": true,
+      "explanation": "An earlier version from Wales, recorded in 1866, says it keeps the doctor \"from earning his bread\".",
+      "tags": [
+        "words",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-e-009",
+      "difficulty": "easy",
+      "prompt": "Which animal's tears are a byword for pretended sadness?",
+      "answer": "Crocodile",
+      "aliases": [
+        "Crocodiles"
+      ],
+      "distractors": [
+        "Elephant",
+        "Wolf",
+        "Fox"
+      ],
+      "fillIn": true,
+      "explanation": "An old belief held that the animal wept while eating its prey.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-010",
+      "difficulty": "easy",
+      "prompt": "How many days are there in a leap year?",
+      "answer": "366",
+      "aliases": [],
+      "distractors": [
+        "364",
+        "365",
+        "367"
+      ],
+      "fillIn": true,
+      "explanation": "Without the extra day, the calendar would slowly drift away from the seasons.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-e-011",
+      "difficulty": "easy",
+      "prompt": "How many items are in a dozen?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "15",
+        "20"
+      ],
+      "fillIn": true,
+      "explanation": "Eggs are commonly sold by the dozen.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-e-012",
+      "difficulty": "easy",
+      "prompt": "Which month of the year has the fewest days?",
+      "answer": "February",
+      "aliases": [],
+      "distractors": [
+        "April",
+        "June",
+        "November"
+      ],
+      "fillIn": true,
+      "explanation": "It has 28 days, or 29 in a leap year.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-e-013",
+      "difficulty": "easy",
+      "prompt": "How many sides does a hexagon have?",
+      "answer": "6",
+      "aliases": [],
+      "distractors": [
+        "5",
+        "7",
+        "8"
+      ],
+      "fillIn": true,
+      "explanation": "The cells of a honeycomb are hexagons.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-e-014",
+      "difficulty": "easy",
+      "prompt": "How many years are there in a millennium?",
+      "answer": "1,000",
+      "aliases": [
+        "1000",
+        "One thousand",
+        "Thousand"
+      ],
+      "distractors": [
+        "10",
+        "100",
+        "10,000"
+      ],
+      "fillIn": true,
+      "explanation": "The word joins the Latin for \"thousand\" and \"year\".",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-e-015",
+      "difficulty": "easy",
+      "prompt": "Which light source did Thomas Edison show to the public at Menlo Park, New Jersey, at the end of 1879?",
+      "answer": "Light bulb",
+      "aliases": [
+        "Incandescent lamp",
+        "Electric light",
+        "Incandescent light bulb",
+        "Electric lamp"
+      ],
+      "distractors": [
+        "Gas lamp",
+        "Neon sign",
+        "Flashlight"
+      ],
+      "fillIn": true,
+      "explanation": "Edison's early bulbs used a thin carbon filament that glowed when current passed through it.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-e-016",
+      "difficulty": "easy",
+      "prompt": "Which Danish toy's name comes from \"leg godt\", Danish for \"play well\"?",
+      "answer": "Lego",
+      "aliases": [
+        "Lego bricks"
+      ],
+      "distractors": [
+        "Playmobil",
+        "Meccano",
+        "K'Nex"
+      ],
+      "fillIn": true,
+      "explanation": "The carpenter Ole Kirk Christiansen chose the name in the 1930s, before the plastic bricks existed.",
+      "tags": [
+        "inventions",
+        "games"
+      ]
+    },
+    {
+      "id": "gk-e-017",
+      "difficulty": "easy",
+      "prompt": "Which hook-and-loop fastener did a Swiss engineer invent after studying burrs stuck to his dog?",
+      "answer": "Velcro",
+      "aliases": [],
+      "distractors": [
+        "Zipper",
+        "Snap",
+        "Buckle"
+      ],
+      "fillIn": true,
+      "explanation": "The engineer was George de Mestral, and the name joins the French words \"velours\" and \"crochet\".",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-e-018",
+      "difficulty": "easy",
+      "prompt": "Which system of raised dots lets blind people read by touch?",
+      "answer": "Braille",
+      "aliases": [],
+      "distractors": [
+        "Morse code",
+        "Semaphore",
+        "Shorthand"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Louis Braille, who devised it in France as a teenager.",
+      "tags": [
+        "inventions",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-e-019",
+      "difficulty": "easy",
+      "prompt": "In which country were both paper and gunpowder invented?",
+      "answer": "China",
+      "aliases": [],
+      "distractors": [
+        "Egypt",
+        "Greece",
+        "India"
+      ],
+      "fillIn": true,
+      "explanation": "Woodblock printing was invented there too.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-e-020",
+      "difficulty": "easy",
+      "prompt": "Which instrument has a magnetized needle that points north?",
+      "answer": "Compass",
+      "aliases": [
+        "Magnetic compass"
+      ],
+      "distractors": [
+        "Sundial",
+        "Telescope",
+        "Barometer"
+      ],
+      "fillIn": true,
+      "explanation": "The needle lines up with Earth's magnetic field.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the \"lead\" in an ordinary pencil mainly made of?",
+      "answer": "Graphite",
+      "aliases": [],
+      "distractors": [
+        "Charcoal",
+        "Coal",
+        "Slate"
+      ],
+      "fillIn": true,
+      "explanation": "Graphite, a form of carbon, is mixed with clay to make the pencil harder or softer.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-e-022",
+      "difficulty": "easy",
+      "prompt": "Which see-through material is usually made by melting sand with soda ash and limestone?",
+      "answer": "Glass",
+      "aliases": [],
+      "distractors": [
+        "Plastic",
+        "Acrylic",
+        "Porcelain"
+      ],
+      "fillIn": true,
+      "explanation": "Glass can be melted and reused again and again without losing quality.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-e-023",
+      "difficulty": "easy",
+      "prompt": "Which instrument measures temperature?",
+      "answer": "Thermometer",
+      "aliases": [],
+      "distractors": [
+        "Barometer",
+        "Speedometer",
+        "Altimeter"
+      ],
+      "fillIn": true,
+      "explanation": "Older ones show the temperature by the height of a liquid in a narrow tube.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-e-024",
+      "difficulty": "easy",
+      "prompt": "Which fabric is made from threads that moth caterpillars spin for their cocoons?",
+      "answer": "Silk",
+      "aliases": [],
+      "distractors": [
+        "Wool",
+        "Linen",
+        "Cotton"
+      ],
+      "fillIn": false,
+      "explanation": "The silkworm that produces most of it feeds on mulberry leaves.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-e-025",
+      "difficulty": "easy",
+      "prompt": "What are raisins before they are dried?",
+      "answer": "Grapes",
+      "aliases": [
+        "Grape"
+      ],
+      "distractors": [
+        "Plums",
+        "Cherries",
+        "Figs"
+      ],
+      "fillIn": true,
+      "explanation": "Sultanas and currants are dried grapes too.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-e-026",
+      "difficulty": "easy",
+      "prompt": "Which hot drink is made from roasted beans such as arabica and robusta?",
+      "answer": "Coffee",
+      "aliases": [],
+      "distractors": [
+        "Tea",
+        "Cider",
+        "Chai"
+      ],
+      "fillIn": true,
+      "explanation": "The \"beans\" are really the seeds of a fruit called the coffee cherry.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-e-027",
+      "difficulty": "easy",
+      "prompt": "Which food do you get by churning cream until the fat clumps together?",
+      "answer": "Butter",
+      "aliases": [],
+      "distractors": [
+        "Yogurt",
+        "Custard",
+        "Cheese"
+      ],
+      "fillIn": true,
+      "explanation": "The liquid left over is traditional buttermilk.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-e-028",
+      "difficulty": "easy",
+      "prompt": "Which fruit is pressed to make traditional cider?",
+      "answer": "Apples",
+      "aliases": [
+        "Apple"
+      ],
+      "distractors": [
+        "Plums",
+        "Grapes",
+        "Peaches"
+      ],
+      "fillIn": true,
+      "explanation": "The matching drink made from pears is called perry.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-e-029",
+      "difficulty": "easy",
+      "prompt": "Which Italian city is home to a famous leaning tower?",
+      "answer": "Pisa",
+      "aliases": [],
+      "distractors": [
+        "Florence",
+        "Siena",
+        "Venice"
+      ],
+      "fillIn": true,
+      "explanation": "The tower is the bell tower of the city's cathedral and began to lean while it was being built.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-e-030",
+      "difficulty": "easy",
+      "prompt": "Which iron tower was built in Paris for the World's Fair of 1889?",
+      "answer": "Eiffel Tower",
+      "aliases": [],
+      "distractors": [
+        "Blackpool Tower",
+        "Tokyo Tower",
+        "CN Tower"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Gustave Eiffel, whose company designed and built it.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-e-031",
+      "difficulty": "easy",
+      "prompt": "In which city does the ancient amphitheater known as the Colosseum stand?",
+      "answer": "Rome",
+      "aliases": [],
+      "distractors": [
+        "Athens",
+        "Naples",
+        "Milan"
+      ],
+      "fillIn": true,
+      "explanation": "It was completed in AD 80, during the reign of the emperor Titus.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-e-032",
+      "difficulty": "easy",
+      "prompt": "Which prehistoric ring of huge stones stands on Salisbury Plain in England?",
+      "answer": "Stonehenge",
+      "aliases": [],
+      "distractors": [
+        "Skara Brae",
+        "Hadrian's Wall",
+        "Sutton Hoo"
+      ],
+      "fillIn": true,
+      "explanation": "Its main axis lines up with sunrise at the summer solstice and sunset at the winter solstice.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-e-033",
+      "difficulty": "easy",
+      "prompt": "What color do you get by mixing blue and yellow paint?",
+      "answer": "Green",
+      "aliases": [],
+      "distractors": [
+        "Purple",
+        "Orange",
+        "Brown"
+      ],
+      "fillIn": true,
+      "explanation": "In traditional painting, blue, yellow and red are the primary colors.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-e-034",
+      "difficulty": "easy",
+      "prompt": "What color is the top light on a standard vertical traffic light?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Yellow",
+        "Blue"
+      ],
+      "fillIn": true,
+      "explanation": "Keeping the lights in a fixed order helps drivers who cannot easily tell the colors apart.",
+      "tags": [
+        "symbols",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-e-035",
+      "difficulty": "easy",
+      "prompt": "How many stripes are there on the flag of the United States?",
+      "answer": "13",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "11",
+        "50"
+      ],
+      "fillIn": true,
+      "explanation": "They stand for the original colonies that declared independence from Britain.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-e-036",
+      "difficulty": "easy",
+      "prompt": "Which bird, often shown carrying an olive branch, is a symbol of peace?",
+      "answer": "Dove",
+      "aliases": [
+        "White dove"
+      ],
+      "distractors": [
+        "Eagle",
+        "Swan",
+        "Owl"
+      ],
+      "fillIn": true,
+      "explanation": "In the Bible, a dove brings an olive leaf back to Noah's ark.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-e-037",
+      "difficulty": "easy",
+      "prompt": "Which black-and-white animal appears in the logo of the conservation group WWF?",
+      "answer": "Panda",
+      "aliases": [
+        "Giant panda"
+      ],
+      "distractors": [
+        "Zebra",
+        "Penguin",
+        "Badger"
+      ],
+      "fillIn": true,
+      "explanation": "The first sketches in 1961 were inspired by Chi-Chi, who lived at London Zoo.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-e-038",
+      "difficulty": "easy",
+      "prompt": "Which large orange vegetable do Americans carve into jack-o'-lanterns at Halloween?",
+      "answer": "Pumpkin",
+      "aliases": [
+        "Pumpkins"
+      ],
+      "distractors": [
+        "Carrot",
+        "Butternut squash",
+        "Sweet potato"
+      ],
+      "fillIn": true,
+      "explanation": "In Ireland and Scotland, people used to carve turnips.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-e-039",
+      "difficulty": "easy",
+      "prompt": "Which country has Saint Patrick as its most famous patron saint?",
+      "answer": "Ireland",
+      "aliases": [],
+      "distractors": [
+        "Scotland",
+        "Wales",
+        "England"
+      ],
+      "fillIn": true,
+      "explanation": "His feast day is March 17, and legend says he used a shamrock to explain the Trinity.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-e-040",
+      "difficulty": "easy",
+      "prompt": "On which eight-day Jewish festival are candles lit on a branched lampstand, one more each night?",
+      "answer": "Hanukkah",
+      "aliases": [
+        "Chanukah"
+      ],
+      "distractors": [
+        "Passover",
+        "Purim",
+        "Yom Kippur"
+      ],
+      "fillIn": true,
+      "explanation": "It marks the rededication of the Temple in Jerusalem in the 2nd century BC.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-e-041",
+      "difficulty": "easy",
+      "prompt": "Which American holiday falls on the fourth Thursday of November?",
+      "answer": "Thanksgiving",
+      "aliases": [
+        "Thanksgiving Day"
+      ],
+      "distractors": [
+        "Labor Day",
+        "Memorial Day",
+        "Veterans Day"
+      ],
+      "fillIn": true,
+      "explanation": "Canada has its own version on the second Monday of October.",
+      "tags": [
+        "traditions",
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-e-042",
+      "difficulty": "easy",
+      "prompt": "At which autumn festival do Hindus light rows of small oil lamps?",
+      "answer": "Diwali",
+      "aliases": [
+        "Deepavali",
+        "Divali"
+      ],
+      "distractors": [
+        "Holi",
+        "Navaratri",
+        "Raksha Bandhan"
+      ],
+      "fillIn": true,
+      "explanation": "Its Sanskrit name, Deepavali, means \"row of lights\".",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-e-043",
+      "difficulty": "easy",
+      "prompt": "In which city do people ride black cabs, red double-decker buses and the Tube?",
+      "answer": "London",
+      "aliases": [],
+      "distractors": [
+        "Dublin",
+        "New York",
+        "Toronto"
+      ],
+      "fillIn": true,
+      "explanation": "Its first underground railway line opened in 1863.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-e-044",
+      "difficulty": "easy",
+      "prompt": "What is the front end of a ship called?",
+      "answer": "Bow",
+      "aliases": [
+        "Prow"
+      ],
+      "distractors": [
+        "Stern",
+        "Hull",
+        "Keel"
+      ],
+      "fillIn": true,
+      "explanation": "The back end is the stern.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-e-045",
+      "difficulty": "easy",
+      "prompt": "What is the compartment where an airplane's pilots sit called?",
+      "answer": "Cockpit",
+      "aliases": [
+        "Flight deck"
+      ],
+      "distractors": [
+        "Cabin",
+        "Galley",
+        "Hangar"
+      ],
+      "fillIn": true,
+      "explanation": "On large airliners it is also known as the flight deck.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-e-046",
+      "difficulty": "easy",
+      "prompt": "What does Lady Justice often wear in statues to show that the law treats everyone the same?",
+      "answer": "A blindfold",
+      "aliases": [],
+      "distractors": [
+        "A crown",
+        "A mask",
+        "A veil"
+      ],
+      "fillIn": true,
+      "explanation": "She usually holds a pair of scales in one hand and a sword in the other.",
+      "tags": [
+        "money-and-law",
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-e-047",
+      "difficulty": "easy",
+      "prompt": "How many cents is a US quarter worth?",
+      "answer": "25",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "20",
+        "50"
+      ],
+      "fillIn": true,
+      "explanation": "Its name comes from its value: a quarter of a dollar.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-e-048",
+      "difficulty": "easy",
+      "prompt": "What is the group of citizens who decide the verdict in a trial called?",
+      "answer": "Jury",
+      "aliases": [
+        "The jurors",
+        "Jurors"
+      ],
+      "distractors": [
+        "Bench",
+        "Cabinet",
+        "Senate"
+      ],
+      "fillIn": true,
+      "explanation": "In many countries, a jury in a criminal trial has twelve members.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-e-049",
+      "difficulty": "easy",
+      "prompt": "What do chess players call an attack on the king that he cannot escape in any way?",
+      "answer": "Checkmate",
+      "aliases": [
+        "Mate"
+      ],
+      "distractors": [
+        "Stalemate",
+        "Gambit",
+        "Fork"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes through French and Arabic from the Persian \"shah mat\".",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "gk-e-050",
+      "difficulty": "easy",
+      "prompt": "Which suit of playing cards is shown as a black three-leaf clover?",
+      "answer": "Clubs",
+      "aliases": [
+        "Club"
+      ],
+      "distractors": [
+        "Spades",
+        "Hearts",
+        "Diamonds"
+      ],
+      "fillIn": true,
+      "explanation": "The French name for the suit, \"trèfle\", means \"clover\".",
+      "tags": [
+        "games",
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-m-001",
+      "difficulty": "medium",
+      "prompt": "What does the Latin phrase \"carpe diem\" mean?",
+      "answer": "Seize the day",
+      "aliases": [],
+      "distractors": [
+        "Time flies",
+        "Know thyself",
+        "Love conquers all"
+      ],
+      "fillIn": false,
+      "explanation": "The words come from an ode by the Roman poet Horace.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the last letter of the Greek alphabet?",
+      "answer": "Omega",
+      "aliases": [],
+      "distractors": [
+        "Alpha",
+        "Sigma",
+        "Zeta"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"great O\", as opposed to omicron, the \"small O\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-003",
+      "difficulty": "medium",
+      "prompt": "From which language did English borrow \"kindergarten\", \"rucksack\" and \"wanderlust\"?",
+      "answer": "German",
+      "aliases": [],
+      "distractors": [
+        "Dutch",
+        "Danish",
+        "Swedish"
+      ],
+      "fillIn": true,
+      "explanation": "Kindergarten literally means \"children's garden\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-004",
+      "difficulty": "medium",
+      "prompt": "What do the letters \"i.e.\" stand for in Latin?",
+      "answer": "Id est",
+      "aliases": [],
+      "distractors": [
+        "Exempli gratia",
+        "In extremis",
+        "Ibidem"
+      ],
+      "fillIn": true,
+      "explanation": "It means \"that is\", while \"e.g.\" introduces an example.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-005",
+      "difficulty": "medium",
+      "prompt": "What do you call a sentence that uses every letter of the alphabet?",
+      "answer": "Pangram",
+      "aliases": [],
+      "distractors": [
+        "Acrostic",
+        "Spoonerism",
+        "Limerick"
+      ],
+      "fillIn": false,
+      "explanation": "A famous one is \"The quick brown fox jumps over the lazy dog\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-006",
+      "difficulty": "medium",
+      "prompt": "According to the proverb, what does a rolling stone fail to gather?",
+      "answer": "Moss",
+      "aliases": [],
+      "distractors": [
+        "Dust",
+        "Speed",
+        "Mud"
+      ],
+      "fillIn": false,
+      "explanation": "A Latin version of the proverb appears in the Adages of Erasmus.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-007",
+      "difficulty": "medium",
+      "prompt": "In Cockney rhyming slang, what are \"apples and pears\"?",
+      "answer": "Stairs",
+      "aliases": [],
+      "distractors": [
+        "Shoes",
+        "Teeth",
+        "Twins"
+      ],
+      "fillIn": true,
+      "explanation": "The slang grew up in the East End of London in the 19th century.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-008",
+      "difficulty": "medium",
+      "prompt": "In the spelling alphabet used by pilots, which word comes between Quebec and Sierra?",
+      "answer": "Romeo",
+      "aliases": [],
+      "distractors": [
+        "Robert",
+        "Radio",
+        "Ranger"
+      ],
+      "fillIn": true,
+      "explanation": "It stands for the letter R.",
+      "tags": [
+        "words",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-009",
+      "difficulty": "medium",
+      "prompt": "How many seconds are there in one hour?",
+      "answer": "3,600",
+      "aliases": [],
+      "distractors": [
+        "360",
+        "1,440",
+        "6,000"
+      ],
+      "fillIn": false,
+      "explanation": "That is 60 minutes of 60 seconds each.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-010",
+      "difficulty": "medium",
+      "prompt": "At what temperature in degrees Fahrenheit does fresh water freeze at sea level?",
+      "answer": "32",
+      "aliases": [],
+      "distractors": [
+        "0",
+        "50",
+        "100"
+      ],
+      "fillIn": true,
+      "explanation": "On the same scale, it boils at 212 degrees.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-011",
+      "difficulty": "medium",
+      "prompt": "How many pounds make up one stone, the unit many Britons use for body weight?",
+      "answer": "14",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "12",
+        "16"
+      ],
+      "fillIn": true,
+      "explanation": "Eight stone make a British hundredweight of 112 pounds.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-012",
+      "difficulty": "medium",
+      "prompt": "Which month is named after Julius Caesar?",
+      "answer": "July",
+      "aliases": [],
+      "distractors": [
+        "June",
+        "August",
+        "January"
+      ],
+      "fillIn": false,
+      "explanation": "The Romans had earlier called it Quintilis, meaning \"fifth month\".",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-013",
+      "difficulty": "medium",
+      "prompt": "A horse's height is measured in hands. How many inches are in one hand?",
+      "answer": "4",
+      "aliases": [],
+      "distractors": [
+        "3",
+        "5",
+        "6"
+      ],
+      "fillIn": true,
+      "explanation": "The height is taken to the withers, the ridge between the shoulder blades.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-014",
+      "difficulty": "medium",
+      "prompt": "In modern English usage, how many zeros are there in one billion?",
+      "answer": "9",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "10",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "In Britain the word used to mean a million million, with twelve zeros.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-015",
+      "difficulty": "medium",
+      "prompt": "Which Hungarian-born inventor's surname became an everyday British word for a ballpoint pen?",
+      "answer": "László Bíró",
+      "aliases": [
+        "Bíró",
+        "László József Bíró"
+      ],
+      "distractors": [
+        "Ernő Rubik",
+        "Edward Teller",
+        "Leo Szilard"
+      ],
+      "fillIn": true,
+      "explanation": "He patented his pen in 1938 and later settled in Argentina.",
+      "tags": [
+        "inventions",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-016",
+      "difficulty": "medium",
+      "prompt": "Which Swedish chemist patented dynamite in 1867?",
+      "answer": "Alfred Nobel",
+      "aliases": [
+        "Nobel"
+      ],
+      "distractors": [
+        "Svante Arrhenius",
+        "Carl Wilhelm Scheele",
+        "Jöns Jacob Berzelius"
+      ],
+      "fillIn": true,
+      "explanation": "His will of 1895 set aside most of his fortune for the prizes that carry his name.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-m-017",
+      "difficulty": "medium",
+      "prompt": "What kind of aircraft did the Montgolfier brothers fly in public in France in 1783?",
+      "answer": "Hot-air balloon",
+      "aliases": [
+        "Balloon"
+      ],
+      "distractors": [
+        "Glider",
+        "Airship",
+        "Helicopter"
+      ],
+      "fillIn": true,
+      "explanation": "That September, a sheep, a duck and a rooster went up in one at Versailles.",
+      "tags": [
+        "inventions",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-018",
+      "difficulty": "medium",
+      "prompt": "Which Italian physicist built the first electric battery, announced in 1800?",
+      "answer": "Alessandro Volta",
+      "aliases": [
+        "Volta"
+      ],
+      "distractors": [
+        "Luigi Galvani",
+        "Guglielmo Marconi",
+        "Enrico Fermi"
+      ],
+      "fillIn": true,
+      "explanation": "His \"pile\" was a stack of zinc and copper or silver discs separated by cloth soaked in salt water.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-m-019",
+      "difficulty": "medium",
+      "prompt": "Elisha Otis's safety brake of the 1850s made which machine safe for carrying people?",
+      "answer": "Elevator",
+      "aliases": [
+        "Lift",
+        "Passenger elevator"
+      ],
+      "distractors": [
+        "Escalator",
+        "Bicycle",
+        "Steam train"
+      ],
+      "fillIn": true,
+      "explanation": "Otis showed it off in New York by having the rope cut while he stood on the platform.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-m-020",
+      "difficulty": "medium",
+      "prompt": "Bronze is traditionally an alloy of copper and which other metal?",
+      "answer": "Tin",
+      "aliases": [],
+      "distractors": [
+        "Lead",
+        "Nickel",
+        "Silver"
+      ],
+      "fillIn": true,
+      "explanation": "A whole age of early history is named after it.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-m-021",
+      "difficulty": "medium",
+      "prompt": "Which milky fluid is tapped from trees to make natural rubber?",
+      "answer": "Latex",
+      "aliases": [],
+      "distractors": [
+        "Resin",
+        "Amber",
+        "Turpentine"
+      ],
+      "fillIn": true,
+      "explanation": "The main source is Hevea brasiliensis, a tree native to the Amazon region.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-m-022",
+      "difficulty": "medium",
+      "prompt": "Which instrument measures air pressure?",
+      "answer": "Barometer",
+      "aliases": [],
+      "distractors": [
+        "Hygrometer",
+        "Anemometer",
+        "Seismometer"
+      ],
+      "fillIn": true,
+      "explanation": "Evangelista Torricelli made the first mercury version in Italy in the 1640s.",
+      "tags": [
+        "everyday-objects",
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-m-023",
+      "difficulty": "medium",
+      "prompt": "Which device with mirrors or prisms lets a submarine crew see above the water?",
+      "answer": "Periscope",
+      "aliases": [],
+      "distractors": [
+        "Stethoscope",
+        "Kaleidoscope",
+        "Gyroscope"
+      ],
+      "fillIn": true,
+      "explanation": "Soldiers in the trenches of World War I also used simple ones to look out safely.",
+      "tags": [
+        "everyday-objects",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-024",
+      "difficulty": "medium",
+      "prompt": "Which metal coats steel that has been galvanized to stop it from rusting?",
+      "answer": "Zinc",
+      "aliases": [],
+      "distractors": [
+        "Copper",
+        "Silver",
+        "Aluminum"
+      ],
+      "fillIn": true,
+      "explanation": "The coating goes on protecting the steel even where it is scratched.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-m-025",
+      "difficulty": "medium",
+      "prompt": "Which citrus fruit's oil gives Earl Grey tea its scent?",
+      "answer": "Bergamot",
+      "aliases": [
+        "Bergamot orange"
+      ],
+      "distractors": [
+        "Lemon",
+        "Grapefruit",
+        "Tangerine"
+      ],
+      "fillIn": true,
+      "explanation": "Most of the world's bergamots are grown in Calabria in southern Italy.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-m-026",
+      "difficulty": "medium",
+      "prompt": "Which small fish is a traditional ingredient of Worcestershire sauce?",
+      "answer": "Anchovy",
+      "aliases": [
+        "Anchovies"
+      ],
+      "distractors": [
+        "Sardine",
+        "Herring",
+        "Mackerel"
+      ],
+      "fillIn": true,
+      "explanation": "Lea & Perrins began selling the sauce in the English city of Worcester in 1837.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-m-027",
+      "difficulty": "medium",
+      "prompt": "Which spice comes from the inner bark of a tree?",
+      "answer": "Cinnamon",
+      "aliases": [],
+      "distractors": [
+        "Nutmeg",
+        "Cloves",
+        "Ginger"
+      ],
+      "fillIn": true,
+      "explanation": "The bark curls into rolls called quills as it dries.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-m-028",
+      "difficulty": "medium",
+      "prompt": "Which kind of long, thin pasta has a name meaning \"little worms\" in Italian?",
+      "answer": "Vermicelli",
+      "aliases": [],
+      "distractors": [
+        "Linguine",
+        "Farfalle",
+        "Orecchiette"
+      ],
+      "fillIn": true,
+      "explanation": "Linguine means \"little tongues\", and orecchiette \"little ears\".",
+      "tags": [
+        "food-and-drink",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-029",
+      "difficulty": "medium",
+      "prompt": "What part of the Palace of Westminster in London was the nickname Big Ben first given to?",
+      "answer": "The largest bell",
+      "aliases": [
+        "Bell",
+        "The great bell",
+        "The big bell",
+        "Great Bell"
+      ],
+      "distractors": [
+        "The clock face",
+        "The tower",
+        "The throne"
+      ],
+      "fillIn": false,
+      "explanation": "The Great Bell first rang out over London in 1859.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-m-030",
+      "difficulty": "medium",
+      "prompt": "In which city does the Brandenburg Gate stand?",
+      "answer": "Berlin",
+      "aliases": [],
+      "distractors": [
+        "Munich",
+        "Vienna",
+        "Hamburg"
+      ],
+      "fillIn": true,
+      "explanation": "A statue of a chariot drawn by four horses stands on top of it.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-m-031",
+      "difficulty": "medium",
+      "prompt": "Which cathedral with colorful onion domes stands on Moscow's Red Square?",
+      "answer": "Saint Basil's Cathedral",
+      "aliases": [
+        "Saint Basil's",
+        "St. Basil's",
+        "St. Basil's Cathedral",
+        "Cathedral of Vasily the Blessed"
+      ],
+      "distractors": [
+        "Kazan Cathedral",
+        "Saint Isaac's Cathedral",
+        "Smolny Cathedral"
+      ],
+      "fillIn": false,
+      "explanation": "Ivan the Terrible had it built in the 16th century to celebrate the capture of Kazan.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-m-032",
+      "difficulty": "medium",
+      "prompt": "The Alhambra, a palace of Muslim rulers, overlooks which Spanish city?",
+      "answer": "Granada",
+      "aliases": [],
+      "distractors": [
+        "Seville",
+        "Córdoba",
+        "Toledo"
+      ],
+      "fillIn": true,
+      "explanation": "It was the seat of the Nasrid dynasty, who ruled the city until 1492.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Art Deco skyscraper in New York, completed in 1930, was named after a car company?",
+      "answer": "Chrysler Building",
+      "aliases": [],
+      "distractors": [
+        "Empire State Building",
+        "Woolworth Building",
+        "Flatiron Building"
+      ],
+      "fillIn": true,
+      "explanation": "Its steel ornaments include eagle heads and copies of the company's radiator caps.",
+      "tags": [
+        "landmarks",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-034",
+      "difficulty": "medium",
+      "prompt": "Which distress signal is sent in Morse code as three dots, three dashes and three dots?",
+      "answer": "SOS",
+      "aliases": [],
+      "distractors": [
+        "CQD",
+        "Mayday",
+        "Pan-pan"
+      ],
+      "fillIn": true,
+      "explanation": "It was chosen because it is easy to recognize, not as the initials of any words.",
+      "tags": [
+        "symbols",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-035",
+      "difficulty": "medium",
+      "prompt": "How many gold stars are there on the flag of the European Union?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "15",
+        "27"
+      ],
+      "fillIn": true,
+      "explanation": "The number stands for unity and does not depend on how many countries are members.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-m-036",
+      "difficulty": "medium",
+      "prompt": "Which country's flag has a blue wheel with 24 spokes at its center?",
+      "answer": "India",
+      "aliases": [],
+      "distractors": [
+        "Sri Lanka",
+        "Bangladesh",
+        "Pakistan"
+      ],
+      "fillIn": true,
+      "explanation": "The wheel is the Ashoka Chakra, taken from a sculpture of the emperor Ashoka's time.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-m-037",
+      "difficulty": "medium",
+      "prompt": "What is the \"&\" sign called?",
+      "answer": "Ampersand",
+      "aliases": [
+        "And sign"
+      ],
+      "distractors": [
+        "Asterisk",
+        "Ellipsis",
+        "Tilde"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a way of writing the letters of \"et\", the Latin word for \"and\".",
+      "tags": [
+        "symbols",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-m-038",
+      "difficulty": "medium",
+      "prompt": "Which flower do people in Britain wear to honor soldiers who died in war?",
+      "answer": "Poppy",
+      "aliases": [
+        "Red poppy"
+      ],
+      "distractors": [
+        "Rose",
+        "Daffodil",
+        "Carnation"
+      ],
+      "fillIn": true,
+      "explanation": "The custom was inspired by the poem \"In Flanders Fields\", written by John McCrae in 1915.",
+      "tags": [
+        "symbols",
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-m-039",
+      "difficulty": "medium",
+      "prompt": "In Japanese tradition, folding a thousand paper models of which bird is said to grant a wish?",
+      "answer": "Crane",
+      "aliases": [
+        "Cranes"
+      ],
+      "distractors": [
+        "Swan",
+        "Owl",
+        "Sparrow"
+      ],
+      "fillIn": true,
+      "explanation": "A string of a thousand of them is called a senbazuru.",
+      "tags": [
+        "traditions",
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-m-040",
+      "difficulty": "medium",
+      "prompt": "Which Scottish poet is honored each January 25 with a supper of haggis?",
+      "answer": "Robert Burns",
+      "aliases": [
+        "Burns",
+        "Robbie Burns",
+        "Rabbie Burns"
+      ],
+      "distractors": [
+        "Walter Scott",
+        "Robert Louis Stevenson",
+        "Hugh MacDiarmid"
+      ],
+      "fillIn": true,
+      "explanation": "His poem \"Address to a Haggis\" is recited before the dish is cut open.",
+      "tags": [
+        "traditions",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-m-041",
+      "difficulty": "medium",
+      "prompt": "Which orange flower do Mexican families use to decorate altars for the Day of the Dead?",
+      "answer": "Marigold",
+      "aliases": [
+        "Marigolds",
+        "Cempasúchil"
+      ],
+      "distractors": [
+        "Sunflower",
+        "Dahlia",
+        "Poinsettia"
+      ],
+      "fillIn": true,
+      "explanation": "Its color and scent are said to guide the spirits of the dead home.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-m-042",
+      "difficulty": "medium",
+      "prompt": "In which Spanish city do people run in front of bulls at the San Fermín festival each July?",
+      "answer": "Pamplona",
+      "aliases": [],
+      "distractors": [
+        "Bilbao",
+        "Valencia",
+        "Zaragoza"
+      ],
+      "fillIn": true,
+      "explanation": "Ernest Hemingway's 1926 novel The Sun Also Rises helped make the festival known around the world.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-m-043",
+      "difficulty": "medium",
+      "prompt": "During which month do Muslims fast from dawn to sunset?",
+      "answer": "Ramadan",
+      "aliases": [
+        "Ramadhan",
+        "Ramazan"
+      ],
+      "distractors": [
+        "Muharram",
+        "Shawwal",
+        "Rajab"
+      ],
+      "fillIn": true,
+      "explanation": "It is the ninth month of the Islamic calendar and ends with the feast of Eid al-Fitr.",
+      "tags": [
+        "traditions",
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-m-044",
+      "difficulty": "medium",
+      "prompt": "Which supersonic airliner did Britain and France develop together?",
+      "answer": "Concorde",
+      "aliases": [],
+      "distractors": [
+        "Caravelle",
+        "Comet",
+        "Airbus A300"
+      ],
+      "fillIn": true,
+      "explanation": "It carried paying passengers from 1976 to 2003.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-045",
+      "difficulty": "medium",
+      "prompt": "What is Japan's network of high-speed \"bullet trains\" called?",
+      "answer": "Shinkansen",
+      "aliases": [],
+      "distractors": [
+        "Eurostar",
+        "Acela",
+        "Monorail"
+      ],
+      "fillIn": true,
+      "explanation": "The first line opened between Tokyo and Osaka in 1964.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-046",
+      "difficulty": "medium",
+      "prompt": "What is the traditional flat-bottomed boat rowed by a single boatman through the canals of Venice?",
+      "answer": "Gondola",
+      "aliases": [],
+      "distractors": [
+        "Kayak",
+        "Dhow",
+        "Felucca"
+      ],
+      "fillIn": true,
+      "explanation": "Its hull is deliberately lopsided, which helps a single oar on one side drive it forward.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-m-047",
+      "difficulty": "medium",
+      "prompt": "What was the main currency of the Netherlands before the euro?",
+      "answer": "Guilder",
+      "aliases": [
+        "Dutch guilder",
+        "Gulden",
+        "Florin"
+      ],
+      "distractors": [
+        "Krone",
+        "Escudo",
+        "Drachma"
+      ],
+      "fillIn": true,
+      "explanation": "Its symbol was ƒ, from the older name florin.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-m-048",
+      "difficulty": "medium",
+      "prompt": "What is the crime of lying in court while under oath called?",
+      "answer": "Perjury",
+      "aliases": [],
+      "distractors": [
+        "Forgery",
+        "Libel",
+        "Treason"
+      ],
+      "fillIn": true,
+      "explanation": "The word goes back to the Latin for swearing falsely.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-m-049",
+      "difficulty": "medium",
+      "prompt": "How many tiles are in a standard double-six set of dominoes?",
+      "answer": "28",
+      "aliases": [],
+      "distractors": [
+        "24",
+        "32",
+        "36"
+      ],
+      "fillIn": true,
+      "explanation": "Each tile shows a different pair of values from blank to six.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "gk-m-050",
+      "difficulty": "medium",
+      "prompt": "In the card game blackjack, what total do players try to reach without going over?",
+      "answer": "21",
+      "aliases": [],
+      "distractors": [
+        "18",
+        "24",
+        "31"
+      ],
+      "fillIn": true,
+      "explanation": "It grew out of the game vingt-et-un, French for that number.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "gk-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the small dot above a lowercase \"i\" or \"j\" called?",
+      "answer": "Tittle",
+      "aliases": [],
+      "distractors": [
+        "Serif",
+        "Cedilla",
+        "Macron"
+      ],
+      "fillIn": false,
+      "explanation": "In the King James Bible, the phrase \"one jot or one tittle\" uses it to mean a tiny detail.",
+      "tags": [
+        "words",
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the term for a word that has two opposite meanings, such as \"cleave\"?",
+      "answer": "Contronym",
+      "aliases": [
+        "Auto-antonym",
+        "Contranym",
+        "Janus word",
+        "Autantonym"
+      ],
+      "distractors": [
+        "Homonym",
+        "Portmanteau",
+        "Eponym"
+      ],
+      "fillIn": true,
+      "explanation": "Cleave can mean to split apart or to cling together.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-003",
+      "difficulty": "hard",
+      "prompt": "From which language did English get the word \"geyser\"?",
+      "answer": "Icelandic",
+      "aliases": [],
+      "distractors": [
+        "Norwegian",
+        "Finnish",
+        "Dutch"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from Geysir, the name of a particular hot spring in Haukadalur.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-004",
+      "difficulty": "hard",
+      "prompt": "The English word \"shampoo\" comes from which Indian language?",
+      "answer": "Hindi",
+      "aliases": [
+        "Hindustani",
+        "Hindi-Urdu"
+      ],
+      "distractors": [
+        "Tamil",
+        "Bengali",
+        "Punjabi"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from a command meaning \"press\" or \"knead\", and first referred to massage.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-005",
+      "difficulty": "hard",
+      "prompt": "Which slip of the tongue, swapping the first sounds of words, is named after an Oxford clergyman?",
+      "answer": "Spoonerism",
+      "aliases": [],
+      "distractors": [
+        "Malapropism",
+        "Mondegreen",
+        "Tongue twister"
+      ],
+      "fillIn": true,
+      "explanation": "William Archibald Spooner was Warden of New College, though most examples credited to him are invented.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-006",
+      "difficulty": "hard",
+      "prompt": "Who coined the line \"The pen is mightier than the sword\" in an 1839 play?",
+      "answer": "Edward Bulwer-Lytton",
+      "aliases": [
+        "Bulwer-Lytton",
+        "Edward Bulwer"
+      ],
+      "distractors": [
+        "Oscar Wilde",
+        "Alfred Tennyson",
+        "Richard Brinsley Sheridan"
+      ],
+      "fillIn": true,
+      "explanation": "The play was Richelieu; Or the Conspiracy, about the French cardinal.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-007",
+      "difficulty": "hard",
+      "prompt": "In the phrase \"hoist with his own petard\", what was a petard?",
+      "answer": "A small bomb",
+      "aliases": [
+        "Bomb",
+        "Explosive",
+        "Explosive device"
+      ],
+      "distractors": [
+        "A flagpole",
+        "A sword",
+        "A cargo crane"
+      ],
+      "fillIn": false,
+      "explanation": "It was used to blow in gates and walls, and Shakespeare used the phrase in Hamlet.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-008",
+      "difficulty": "hard",
+      "prompt": "How many feet are in a fathom?",
+      "answer": "6",
+      "aliases": [],
+      "distractors": [
+        "3",
+        "8",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "The unit was originally the span of a man's outstretched arms.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-h-009",
+      "difficulty": "hard",
+      "prompt": "How many furlongs are there in one mile?",
+      "answer": "8",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "10",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "A furlong is 220 yards, and its name comes from \"furrow long\".",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-h-010",
+      "difficulty": "hard",
+      "prompt": "Which pope introduced the reformed calendar in 1582 that most of the world uses?",
+      "answer": "Gregory XIII",
+      "aliases": [
+        "Pope Gregory XIII"
+      ],
+      "distractors": [
+        "Pius V",
+        "Sixtus V",
+        "Paul III"
+      ],
+      "fillIn": true,
+      "explanation": "To bring the calendar back into step with the seasons, ten days were dropped that October.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-h-011",
+      "difficulty": "hard",
+      "prompt": "How many sheets of paper make up a standard modern ream?",
+      "answer": "500",
+      "aliases": [],
+      "distractors": [
+        "100",
+        "250",
+        "1,000"
+      ],
+      "fillIn": false,
+      "explanation": "The word goes back to an Arabic term for a bundle.",
+      "tags": [
+        "measures-and-time",
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-h-012",
+      "difficulty": "hard",
+      "prompt": "How many items are there in a gross?",
+      "answer": "144",
+      "aliases": [],
+      "distractors": [
+        "100",
+        "120",
+        "200"
+      ],
+      "fillIn": true,
+      "explanation": "A gross is twelve dozen, and twelve gross make a great gross.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-h-013",
+      "difficulty": "hard",
+      "prompt": "The name of the month of September comes from the Latin word for which number?",
+      "answer": "Seven",
+      "aliases": [],
+      "distractors": [
+        "Eight",
+        "Nine",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "It was the seventh month when the Roman year began in March.",
+      "tags": [
+        "measures-and-time",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-014",
+      "difficulty": "hard",
+      "prompt": "Which American patented the modern safety pin in 1849?",
+      "answer": "Walter Hunt",
+      "aliases": [
+        "Hunt"
+      ],
+      "distractors": [
+        "Elias Howe",
+        "Isaac Singer",
+        "Cyrus McCormick"
+      ],
+      "fillIn": true,
+      "explanation": "He had also built an early lockstitch sewing machine in the 1830s but did not patent it then.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-h-015",
+      "difficulty": "hard",
+      "prompt": "Whitcomb Judson's \"clasp locker\", patented in 1893, was a forerunner of which fastener?",
+      "answer": "Zipper",
+      "aliases": [
+        "Zip",
+        "Zip fastener"
+      ],
+      "distractors": [
+        "Snap fastener",
+        "Paper clip",
+        "Suspender clip"
+      ],
+      "fillIn": true,
+      "explanation": "Gideon Sundback later developed the much more reliable version with interlocking teeth.",
+      "tags": [
+        "inventions",
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-h-016",
+      "difficulty": "hard",
+      "prompt": "Which American received a 1903 patent for a hand-operated windshield wiper?",
+      "answer": "Mary Anderson",
+      "aliases": [],
+      "distractors": [
+        "Bertha Benz",
+        "Margaret Knight",
+        "Florence Lawrence"
+      ],
+      "fillIn": true,
+      "explanation": "She thought of it after watching a New York streetcar driver struggle to see in sleet.",
+      "tags": [
+        "inventions",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-h-017",
+      "difficulty": "hard",
+      "prompt": "Which kitchen appliance grew out of Percy Spencer's work on radar equipment in 1945?",
+      "answer": "Microwave oven",
+      "aliases": [
+        "Microwave"
+      ],
+      "distractors": [
+        "Pressure cooker",
+        "Toaster",
+        "Refrigerator"
+      ],
+      "fillIn": true,
+      "explanation": "Spencer worked for Raytheon, whose first model was called the Radarange.",
+      "tags": [
+        "inventions",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-h-018",
+      "difficulty": "hard",
+      "prompt": "Which household machine did Josephine Cochrane patent in 1886?",
+      "answer": "Dishwasher",
+      "aliases": [
+        "Dishwashing machine"
+      ],
+      "distractors": [
+        "Vacuum cleaner",
+        "Washing machine",
+        "Sewing machine"
+      ],
+      "fillIn": true,
+      "explanation": "She showed it at the World's Columbian Exposition in Chicago in 1893.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-h-019",
+      "difficulty": "hard",
+      "prompt": "John Harrison's 18th-century sea clocks let sailors work out which part of their position?",
+      "answer": "Longitude",
+      "aliases": [],
+      "distractors": [
+        "Latitude",
+        "Altitude",
+        "Depth"
+      ],
+      "fillIn": true,
+      "explanation": "His fourth timekeeper, H4, was tested on a voyage to Jamaica in 1761 and 1762.",
+      "tags": [
+        "inventions",
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-h-020",
+      "difficulty": "hard",
+      "prompt": "What is the plastic or metal tip at the end of a shoelace called?",
+      "answer": "Aglet",
+      "aliases": [],
+      "distractors": [
+        "Grommet",
+        "Gusset",
+        "Toggle"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from the French \"aiguillette\", meaning \"small needle\".",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-h-021",
+      "difficulty": "hard",
+      "prompt": "What is the metal band that holds the eraser on a pencil called?",
+      "answer": "Ferrule",
+      "aliases": [],
+      "distractors": [
+        "Bezel",
+        "Flange",
+        "Bushing"
+      ],
+      "fillIn": true,
+      "explanation": "The same word is used for the band that holds the bristles on a paintbrush.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-h-022",
+      "difficulty": "hard",
+      "prompt": "Which instrument measures the humidity of the air?",
+      "answer": "Hygrometer",
+      "aliases": [],
+      "distractors": [
+        "Hydrometer",
+        "Pyrometer",
+        "Tachometer"
+      ],
+      "fillIn": false,
+      "explanation": "Early versions used human hair, which grows longer in damp air.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-h-023",
+      "difficulty": "hard",
+      "prompt": "Which varnish, also used for early gramophone records, is made from a resin given off by lac insects?",
+      "answer": "Shellac",
+      "aliases": [],
+      "distractors": [
+        "Lacquer",
+        "Linseed oil",
+        "Bakelite"
+      ],
+      "fillIn": true,
+      "explanation": "The insects live on trees in India and Thailand.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-h-024",
+      "difficulty": "hard",
+      "prompt": "From which French city is the fabric denim generally said to take its name?",
+      "answer": "Nîmes",
+      "aliases": [],
+      "distractors": [
+        "Lyon",
+        "Rouen",
+        "Limoges"
+      ],
+      "fillIn": true,
+      "explanation": "The name is a shortening of \"serge de Nîmes\", a sturdy cloth.",
+      "tags": [
+        "everyday-objects",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-025",
+      "difficulty": "hard",
+      "prompt": "Vanilla flavoring comes from the pods of which kind of flowering plant?",
+      "answer": "Orchid",
+      "aliases": [
+        "Orchids"
+      ],
+      "distractors": [
+        "Lily",
+        "Magnolia",
+        "Jasmine"
+      ],
+      "fillIn": true,
+      "explanation": "In 1841 Edmond Albius, a boy enslaved on Réunion, found a quick way to pollinate it by hand.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-h-026",
+      "difficulty": "hard",
+      "prompt": "The sandwich is named after an 18th-century British nobleman of which rank?",
+      "answer": "Earl",
+      "aliases": [],
+      "distractors": [
+        "Duke",
+        "Baron",
+        "Viscount"
+      ],
+      "fillIn": true,
+      "explanation": "John Montagu, the 4th to hold the title, was also First Lord of the Admiralty.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-h-027",
+      "difficulty": "hard",
+      "prompt": "Which substance gives tonic water its bitter taste?",
+      "answer": "Quinine",
+      "aliases": [],
+      "distractors": [
+        "Caffeine",
+        "Tannin",
+        "Citric acid"
+      ],
+      "fillIn": true,
+      "explanation": "It is found in the bark of the cinchona tree and was long used against malaria.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-h-028",
+      "difficulty": "hard",
+      "prompt": "Which nut grows beneath a fleshy, pear-shaped \"apple\"?",
+      "answer": "Cashew",
+      "aliases": [
+        "Cashew nut"
+      ],
+      "distractors": [
+        "Pistachio",
+        "Macadamia",
+        "Brazil nut"
+      ],
+      "fillIn": true,
+      "explanation": "Its shell holds an irritating oil, so the nuts are not sold in their shells.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-h-029",
+      "difficulty": "hard",
+      "prompt": "Which architect designed St Paul's Cathedral in London after the Great Fire of 1666?",
+      "answer": "Christopher Wren",
+      "aliases": [
+        "Wren",
+        "Sir Christopher Wren"
+      ],
+      "distractors": [
+        "Inigo Jones",
+        "Nicholas Hawksmoor",
+        "John Vanbrugh"
+      ],
+      "fillIn": true,
+      "explanation": "His epitaph in the cathedral tells visitors, in Latin, to look around them if they seek his monument.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-h-030",
+      "difficulty": "hard",
+      "prompt": "Which Bavarian castle was begun in 1869 as a retreat for King Ludwig II?",
+      "answer": "Neuschwanstein",
+      "aliases": [
+        "Neuschwanstein Castle"
+      ],
+      "distractors": [
+        "Hohenschwangau",
+        "Hohenzollern",
+        "Heidelberg"
+      ],
+      "fillIn": true,
+      "explanation": "It was opened to paying visitors in 1886, within weeks of the king's death.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-h-031",
+      "difficulty": "hard",
+      "prompt": "The building of which dam led to the temples of Abu Simbel being moved in the 1960s?",
+      "answer": "Aswan High Dam",
+      "aliases": [
+        "Aswan",
+        "Aswan Dam"
+      ],
+      "distractors": [
+        "Tabqa Dam",
+        "Atatürk Dam",
+        "Kariba Dam"
+      ],
+      "fillIn": true,
+      "explanation": "The temples were cut into blocks and rebuilt on higher ground.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-h-032",
+      "difficulty": "hard",
+      "prompt": "In which Indian city is the Hawa Mahal, or \"Palace of Winds\"?",
+      "answer": "Jaipur",
+      "aliases": [],
+      "distractors": [
+        "Udaipur",
+        "Delhi",
+        "Mysore"
+      ],
+      "fillIn": false,
+      "explanation": "Its pink sandstone front, built in 1799, has 953 small windows.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-h-033",
+      "difficulty": "hard",
+      "prompt": "Which European country's flag shows a black double-headed eagle on a plain red field?",
+      "answer": "Albania",
+      "aliases": [],
+      "distractors": [
+        "Serbia",
+        "Montenegro",
+        "Austria"
+      ],
+      "fillIn": true,
+      "explanation": "The eagle is linked with Skanderbeg, the 15th-century national hero who fought the Ottomans.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-h-034",
+      "difficulty": "hard",
+      "prompt": "Which punctuation mark combines a question mark and an exclamation point?",
+      "answer": "Interrobang",
+      "aliases": [],
+      "distractors": [
+        "Ampersand",
+        "Obelus",
+        "Guillemet"
+      ],
+      "fillIn": true,
+      "explanation": "The advertising executive Martin Speckter proposed it in 1962.",
+      "tags": [
+        "symbols",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-035",
+      "difficulty": "hard",
+      "prompt": "In heraldry, what color is called \"gules\"?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Green",
+        "Black"
+      ],
+      "fillIn": true,
+      "explanation": "Blue is known as azure, green as vert and black as sable.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-h-036",
+      "difficulty": "hard",
+      "prompt": "How many rays are on the crown of the Statue of Liberty?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "5",
+        "9",
+        "12"
+      ],
+      "fillIn": false,
+      "explanation": "They are often said to stand for the continents and seas of the world.",
+      "tags": [
+        "symbols",
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-h-037",
+      "difficulty": "hard",
+      "prompt": "Which South American country's flag bears a motto meaning \"order and progress\"?",
+      "answer": "Brazil",
+      "aliases": [],
+      "distractors": [
+        "Argentina",
+        "Colombia",
+        "Uruguay"
+      ],
+      "fillIn": true,
+      "explanation": "The words, \"Ordem e Progresso\", are based on a motto of the French thinker Auguste Comte.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-h-038",
+      "difficulty": "hard",
+      "prompt": "In Italy, which old woman brings children gifts on the eve of Epiphany?",
+      "answer": "La Befana",
+      "aliases": [
+        "Befana"
+      ],
+      "distractors": [
+        "Babushka",
+        "Perchta",
+        "Colombina"
+      ],
+      "fillIn": true,
+      "explanation": "She is said to leave sweets for good children and coal for naughty ones.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-h-039",
+      "difficulty": "hard",
+      "prompt": "Which saint's day do Swedes mark on December 13, with a girl wearing a crown of candles?",
+      "answer": "Saint Lucy",
+      "aliases": [
+        "Lucy",
+        "Lucia",
+        "Saint Lucia"
+      ],
+      "distractors": [
+        "Saint Bridget",
+        "Saint Agnes",
+        "Saint Barbara"
+      ],
+      "fillIn": true,
+      "explanation": "The girl leads a singing procession in a white gown with a red sash.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the Persian New Year, celebrated at the spring equinox, called?",
+      "answer": "Nowruz",
+      "aliases": [
+        "Norooz",
+        "Navruz",
+        "Newroz"
+      ],
+      "distractors": [
+        "Yalda",
+        "Mehregan",
+        "Sadeh"
+      ],
+      "fillIn": true,
+      "explanation": "Families set a table with seven items whose names begin with the letter S in Persian.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-h-041",
+      "difficulty": "hard",
+      "prompt": "Which gemstone marks a 40th wedding anniversary?",
+      "answer": "Ruby",
+      "aliases": [
+        "Rubies"
+      ],
+      "distractors": [
+        "Emerald",
+        "Pearl",
+        "Opal"
+      ],
+      "fillIn": true,
+      "explanation": "The 25th anniversary is silver and the 50th is gold.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-h-042",
+      "difficulty": "hard",
+      "prompt": "In which country do guests smash crockery before a wedding at a party called a Polterabend?",
+      "answer": "Germany",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "Portugal",
+        "Ireland"
+      ],
+      "fillIn": true,
+      "explanation": "The couple clear up the broken pieces together, and the noise is said to bring luck.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-h-043",
+      "difficulty": "hard",
+      "prompt": "Which locomotive built by Robert Stephenson's company won the Rainhill Trials in 1829?",
+      "answer": "Rocket",
+      "aliases": [
+        "Stephenson's Rocket"
+      ],
+      "distractors": [
+        "Locomotion No. 1",
+        "Puffing Billy",
+        "Sans Pareil"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held to find an engine for the Liverpool and Manchester Railway.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-h-044",
+      "difficulty": "hard",
+      "prompt": "Which railway line runs from Moscow to the Pacific port of Vladivostok?",
+      "answer": "Trans-Siberian Railway",
+      "aliases": [
+        "Trans-Siberian",
+        "Trans-Siberian Railroad"
+      ],
+      "distractors": [
+        "Trans-Mongolian Railway",
+        "Baikal-Amur Mainline",
+        "Orient Express"
+      ],
+      "fillIn": true,
+      "explanation": "It is more than 9,000 kilometers long, and building work began in 1891.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-h-045",
+      "difficulty": "hard",
+      "prompt": "Which Latin legal term, meaning \"you shall have the body\", protects against unlawful detention?",
+      "answer": "Habeas corpus",
+      "aliases": [],
+      "distractors": [
+        "Corpus delicti",
+        "Mens rea",
+        "Subpoena"
+      ],
+      "fillIn": true,
+      "explanation": "England's Parliament passed a famous act on it in 1679.",
+      "tags": [
+        "money-and-law",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the currency of Thailand?",
+      "answer": "Baht",
+      "aliases": [
+        "Thai baht"
+      ],
+      "distractors": [
+        "Kip",
+        "Riel",
+        "Dong"
+      ],
+      "fillIn": true,
+      "explanation": "One baht is divided into 100 satang.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-h-047",
+      "difficulty": "hard",
+      "prompt": "Before Britain switched to decimal money in 1971, how many shillings made up one pound?",
+      "answer": "20",
+      "aliases": [],
+      "distractors": [
+        "10",
+        "12",
+        "24"
+      ],
+      "fillIn": true,
+      "explanation": "Each shilling was worth 12 old pence, so there were 240 pence in a pound.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-h-048",
+      "difficulty": "hard",
+      "prompt": "In the North American edition of the board game Clue, who is the murder victim?",
+      "answer": "Mr. Boddy",
+      "aliases": [
+        "Boddy",
+        "Mister Boddy",
+        "John Boddy"
+      ],
+      "distractors": [
+        "Mr. Green",
+        "Professor Plum",
+        "Colonel Mustard"
+      ],
+      "fillIn": true,
+      "explanation": "In the British version, Cluedo, the victim was Dr. Black.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "gk-h-049",
+      "difficulty": "hard",
+      "prompt": "In the standard English pattern of playing cards, which is the only king drawn without a moustache?",
+      "answer": "King of hearts",
+      "aliases": [
+        "Hearts",
+        "The king of hearts",
+        "Heart"
+      ],
+      "distractors": [
+        "King of spades",
+        "King of clubs",
+        "King of diamonds"
+      ],
+      "fillIn": true,
+      "explanation": "The king of diamonds stands out too: he is the only king shown in profile.",
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "id": "gk-h-050",
+      "difficulty": "hard",
+      "prompt": "The name of which card game, devised in Uruguay, is the Spanish word for \"basket\"?",
+      "answer": "Canasta",
+      "aliases": [],
+      "distractors": [
+        "Cribbage",
+        "Pinochle",
+        "Bezique"
+      ],
+      "fillIn": true,
+      "explanation": "It is a game of the rummy family, devised in Montevideo in 1939.",
+      "tags": [
+        "games",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-001",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Old English letter \"þ\", which stood for a \"th\" sound?",
+      "answer": "Thorn",
+      "aliases": [],
+      "distractors": [
+        "Yogh",
+        "Wynn",
+        "Ash"
+      ],
+      "fillIn": true,
+      "explanation": "The \"Ye\" in mock-old shop signs comes from printers using a Y in its place.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-002",
+      "difficulty": "expert",
+      "prompt": "Which artificial language did the German priest Johann Martin Schleyer create around 1880?",
+      "answer": "Volapük",
+      "aliases": [],
+      "distractors": [
+        "Esperanto",
+        "Ido",
+        "Interlingua"
+      ],
+      "fillIn": true,
+      "explanation": "Its name combines words in the language for \"world\" and \"speak\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-003",
+      "difficulty": "expert",
+      "prompt": "From which language did English borrow the words \"amok\" and \"orangutan\"?",
+      "answer": "Malay",
+      "aliases": [],
+      "distractors": [
+        "Tagalog",
+        "Javanese",
+        "Hindi"
+      ],
+      "fillIn": true,
+      "explanation": "Orang means \"person\" and hutan means \"forest\".",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-004",
+      "difficulty": "expert",
+      "prompt": "Who devised the writing system for the Cherokee language in the 1820s?",
+      "answer": "Sequoyah",
+      "aliases": [
+        "George Gist",
+        "George Guess"
+      ],
+      "distractors": [
+        "John Ross",
+        "Major Ridge",
+        "Elias Boudinot"
+      ],
+      "fillIn": true,
+      "explanation": "His set of signs, one for each syllable, was used to print the Cherokee Phoenix newspaper from 1828.",
+      "tags": [
+        "words",
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-x-005",
+      "difficulty": "expert",
+      "prompt": "Which poet wrote \"Fools rush in where angels fear to tread\"?",
+      "answer": "Alexander Pope",
+      "aliases": [
+        "Pope"
+      ],
+      "distractors": [
+        "John Dryden",
+        "John Milton",
+        "William Blake"
+      ],
+      "fillIn": true,
+      "explanation": "The line comes from An Essay on Criticism, published in 1711.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-006",
+      "difficulty": "expert",
+      "prompt": "Which English thinker coined the phrase \"survival of the fittest\" in 1864?",
+      "answer": "Herbert Spencer",
+      "aliases": [
+        "Spencer"
+      ],
+      "distractors": [
+        "Charles Darwin",
+        "Thomas Huxley",
+        "Francis Galton"
+      ],
+      "fillIn": true,
+      "explanation": "Charles Darwin adopted it in the fifth edition of On the Origin of Species.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-007",
+      "difficulty": "expert",
+      "prompt": "Which dramatist's rage over a copied sound effect is said to have given us \"steal my thunder\"?",
+      "answer": "John Dennis",
+      "aliases": [
+        "Dennis"
+      ],
+      "distractors": [
+        "Colley Cibber",
+        "William Congreve",
+        "George Farquhar"
+      ],
+      "fillIn": true,
+      "explanation": "His play Appius and Virginia failed in 1709, but its new way of making thunder was reused in Macbeth.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-008",
+      "difficulty": "expert",
+      "prompt": "Which word did Horace Walpole coin in 1754 from the title of a Persian fairy tale?",
+      "answer": "Serendipity",
+      "aliases": [],
+      "distractors": [
+        "Pandemonium",
+        "Utopia",
+        "Nostalgia"
+      ],
+      "fillIn": true,
+      "explanation": "The tale, The Three Princes of Serendip, uses an old name for Sri Lanka.",
+      "tags": [
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-009",
+      "difficulty": "expert",
+      "prompt": "How many pecks are there in one bushel?",
+      "answer": "4",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "6",
+        "8"
+      ],
+      "fillIn": true,
+      "explanation": "A peck is also equal to eight dry quarts.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-010",
+      "difficulty": "expert",
+      "prompt": "How many links are there in the 66-foot chain that Edmund Gunter designed for surveyors?",
+      "answer": "100",
+      "aliases": [],
+      "distractors": [
+        "22",
+        "80",
+        "120"
+      ],
+      "fillIn": false,
+      "explanation": "Ten square chains make exactly one acre.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-011",
+      "difficulty": "expert",
+      "prompt": "Brumaire, a month in the French Republican calendar, was named after what kind of weather?",
+      "answer": "Fog",
+      "aliases": [
+        "Mist"
+      ],
+      "distractors": [
+        "Snow",
+        "Wind",
+        "Frost"
+      ],
+      "fillIn": true,
+      "explanation": "The calendar was in use from 1793 to 1805, and Brumaire began in late October.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-012",
+      "difficulty": "expert",
+      "prompt": "Britain changed calendars in 1752. Which date came straight after Wednesday, September 2?",
+      "answer": "Thursday, September 14",
+      "aliases": [],
+      "distractors": [
+        "Thursday, September 9",
+        "Thursday, September 12",
+        "Thursday, September 21"
+      ],
+      "fillIn": false,
+      "explanation": "Eleven dates were skipped to catch up with the Gregorian calendar.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-013",
+      "difficulty": "expert",
+      "prompt": "How many troy ounces are there in one troy pound?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "14",
+        "16",
+        "20"
+      ],
+      "fillIn": true,
+      "explanation": "A troy pound is therefore lighter than the everyday pound, even though a troy ounce is heavier.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-014",
+      "difficulty": "expert",
+      "prompt": "On the scale Anders Celsius proposed in 1742, what number marked the boiling point of water?",
+      "answer": "0",
+      "aliases": [],
+      "distractors": [
+        "50",
+        "100",
+        "212"
+      ],
+      "fillIn": true,
+      "explanation": "His scale ran the opposite way to today's, with freezing at the other end; it was soon reversed.",
+      "tags": [
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-015",
+      "difficulty": "expert",
+      "prompt": "Which secretary invented the correction fluid that became Liquid Paper?",
+      "answer": "Bette Nesmith Graham",
+      "aliases": [
+        "Bette Graham",
+        "Bette Nesmith"
+      ],
+      "distractors": [
+        "Marion Donovan",
+        "Ruth Graves Wakefield",
+        "Stephanie Kwolek"
+      ],
+      "fillIn": true,
+      "explanation": "She sold it at first as Mistake Out, and her son Michael Nesmith was one of the Monkees.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Illinois farmer patented an influential type of barbed wire in 1874?",
+      "answer": "Joseph Glidden",
+      "aliases": [
+        "Glidden"
+      ],
+      "distractors": [
+        "John Deere",
+        "Jethro Tull",
+        "Eli Whitney"
+      ],
+      "fillIn": true,
+      "explanation": "His design held the barbs in place with a second wire twisted around the first.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Englishman invented the \"cat's eye\" reflecting road stud in the 1930s?",
+      "answer": "Percy Shaw",
+      "aliases": [
+        "Shaw"
+      ],
+      "distractors": [
+        "John Loudon McAdam",
+        "Leslie Hore-Belisha",
+        "Frank Whittle"
+      ],
+      "fillIn": true,
+      "explanation": "He came from Halifax in Yorkshire, where he set up a company to make them.",
+      "tags": [
+        "inventions",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-x-018",
+      "difficulty": "expert",
+      "prompt": "Which Swiss chemist invented cellophane in the early 1900s?",
+      "answer": "Jacques Brandenberger",
+      "aliases": [
+        "Jacques E. Brandenberger",
+        "Brandenberger"
+      ],
+      "distractors": [
+        "Leo Baekeland",
+        "Hilaire de Chardonnet",
+        "Auguste Piccard"
+      ],
+      "fillIn": true,
+      "explanation": "He had been trying to make a cloth that would not absorb spilled wine.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-x-019",
+      "difficulty": "expert",
+      "prompt": "Which chemist of Stockton-on-Tees began selling the first practical friction matches in 1827?",
+      "answer": "John Walker",
+      "aliases": [
+        "Walker"
+      ],
+      "distractors": [
+        "Humphry Davy",
+        "William Perkin",
+        "Joseph Swan"
+      ],
+      "fillIn": true,
+      "explanation": "He never patented the idea.",
+      "tags": [
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-x-020",
+      "difficulty": "expert",
+      "prompt": "What is the hollow in the base of a wine bottle called?",
+      "answer": "Punt",
+      "aliases": [
+        "Kick-up"
+      ],
+      "distractors": [
+        "Bung",
+        "Carboy",
+        "Spile"
+      ],
+      "fillIn": false,
+      "explanation": "It is also known as a kick-up.",
+      "tags": [
+        "everyday-objects",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-x-021",
+      "difficulty": "expert",
+      "prompt": "What is the name of the holder, often ornamental, for a small coffee cup without a handle?",
+      "answer": "Zarf",
+      "aliases": [],
+      "distractors": [
+        "Trivet",
+        "Cloche",
+        "Cruet"
+      ],
+      "fillIn": false,
+      "explanation": "It was used in the Ottoman world, and the word is now also applied to cardboard cup sleeves.",
+      "tags": [
+        "everyday-objects",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-x-022",
+      "difficulty": "expert",
+      "prompt": "What is the wire cage that holds the cork in a bottle of champagne called?",
+      "answer": "Muselet",
+      "aliases": [],
+      "distractors": [
+        "Spigot",
+        "Carafe",
+        "Bobeche"
+      ],
+      "fillIn": false,
+      "explanation": "The name comes from the French verb for \"to muzzle\".",
+      "tags": [
+        "everyday-objects",
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-x-023",
+      "difficulty": "expert",
+      "prompt": "Pinchbeck, an alloy named after a London clockmaker, was made to imitate which metal?",
+      "answer": "Gold",
+      "aliases": [],
+      "distractors": [
+        "Silver",
+        "Platinum",
+        "Pewter"
+      ],
+      "fillIn": true,
+      "explanation": "Christopher Pinchbeck made it from copper and zinc in the early 18th century.",
+      "tags": [
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-x-024",
+      "difficulty": "expert",
+      "prompt": "What is the part of a sundial that casts the shadow called?",
+      "answer": "Gnomon",
+      "aliases": [],
+      "distractors": [
+        "Fulcrum",
+        "Pendulum",
+        "Escapement"
+      ],
+      "fillIn": true,
+      "explanation": "The word is Greek and means roughly \"one that knows\".",
+      "tags": [
+        "everyday-objects",
+        "measures-and-time"
+      ]
+    },
+    {
+      "id": "gk-x-025",
+      "difficulty": "expert",
+      "prompt": "The Jerusalem artichoke is the tuber of a close relative of which garden flower?",
+      "answer": "Sunflower",
+      "aliases": [],
+      "distractors": [
+        "Thistle",
+        "Dahlia",
+        "Daisy"
+      ],
+      "fillIn": true,
+      "explanation": "The first word of its name is often explained as a garbling of \"girasole\", the flower's Italian name.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-x-026",
+      "difficulty": "expert",
+      "prompt": "In which Mexican city did Caesar Cardini run the restaurant credited with creating the Caesar salad?",
+      "answer": "Tijuana",
+      "aliases": [],
+      "distractors": [
+        "Ensenada",
+        "Mexicali",
+        "Monterrey"
+      ],
+      "fillIn": true,
+      "explanation": "The usual story dates the salad to the Fourth of July weekend of 1924.",
+      "tags": [
+        "food-and-drink"
+      ]
+    },
+    {
+      "id": "gk-x-027",
+      "difficulty": "expert",
+      "prompt": "Which French chemist invented margarine in 1869?",
+      "answer": "Hippolyte Mège-Mouriès",
+      "aliases": [
+        "Mège-Mouriès"
+      ],
+      "distractors": [
+        "Nicolas Appert",
+        "Antoine Parmentier",
+        "Eugène Chevreul"
+      ],
+      "fillIn": false,
+      "explanation": "Napoleon III had called for a cheap substitute for butter.",
+      "tags": [
+        "food-and-drink",
+        "inventions"
+      ]
+    },
+    {
+      "id": "gk-x-028",
+      "difficulty": "expert",
+      "prompt": "Filbert is another name for which nut?",
+      "answer": "Hazelnut",
+      "aliases": [
+        "Hazel",
+        "Cobnut"
+      ],
+      "distractors": [
+        "Chestnut",
+        "Pecan",
+        "Walnut"
+      ],
+      "fillIn": false,
+      "explanation": "The name is linked to Saint Philibert, whose feast in August falls near the time the nuts ripen.",
+      "tags": [
+        "food-and-drink",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-029",
+      "difficulty": "expert",
+      "prompt": "Which sculptor made the Little Mermaid statue unveiled in Copenhagen in 1913?",
+      "answer": "Edvard Eriksen",
+      "aliases": [
+        "Eriksen"
+      ],
+      "distractors": [
+        "Bertel Thorvaldsen",
+        "Gustav Vigeland",
+        "Carl Milles"
+      ],
+      "fillIn": true,
+      "explanation": "The brewer Carl Jacobsen paid for it after seeing a ballet based on the fairy tale.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-x-030",
+      "difficulty": "expert",
+      "prompt": "The Atomium in Brussels, built for Expo 58, represents a crystal of which element?",
+      "answer": "Iron",
+      "aliases": [],
+      "distractors": [
+        "Carbon",
+        "Copper",
+        "Aluminum"
+      ],
+      "fillIn": true,
+      "explanation": "Its nine spheres show the unit cell of the crystal, enlarged 165 billion times.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-x-031",
+      "difficulty": "expert",
+      "prompt": "Who designed the Crystal Palace, built in London for the Great Exhibition of 1851?",
+      "answer": "Joseph Paxton",
+      "aliases": [
+        "Paxton"
+      ],
+      "distractors": [
+        "Isambard Kingdom Brunel",
+        "Charles Barry",
+        "George Gilbert Scott"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier built large greenhouses as head gardener at Chatsworth House.",
+      "tags": [
+        "landmarks"
+      ]
+    },
+    {
+      "id": "gk-x-032",
+      "difficulty": "expert",
+      "prompt": "Which architect designed London's Tower Bridge, but died years before it opened in 1894?",
+      "answer": "Horace Jones",
+      "aliases": [
+        "Sir Horace Jones"
+      ],
+      "distractors": [
+        "Joseph Bazalgette",
+        "Charles Barry",
+        "John Rennie"
+      ],
+      "fillIn": true,
+      "explanation": "The engineer John Wolfe Barry carried the work on to completion.",
+      "tags": [
+        "landmarks",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-x-033",
+      "difficulty": "expert",
+      "prompt": "Which technical name for the \"#\" sign was coined by telephone engineers at Bell Laboratories in the 1960s?",
+      "answer": "Octothorpe",
+      "aliases": [
+        "Octothorp"
+      ],
+      "distractors": [
+        "Asterism",
+        "Interpunct",
+        "Octagram"
+      ],
+      "fillIn": true,
+      "explanation": "The first part refers to the sign's eight points; where the ending came from is disputed.",
+      "tags": [
+        "symbols",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the upper corner of a flag nearest to the pole called?",
+      "answer": "Canton",
+      "aliases": [],
+      "distractors": [
+        "Fly",
+        "Pennant",
+        "Finial"
+      ],
+      "fillIn": true,
+      "explanation": "On the flag of the United States, it holds the stars.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the name of the paragraph sign, which looks like a backwards \"P\" with a second upright stroke?",
+      "answer": "Pilcrow",
+      "aliases": [],
+      "distractors": [
+        "Caret",
+        "Obelus",
+        "Virgule"
+      ],
+      "fillIn": true,
+      "explanation": "Medieval scribes used it to mark the start of a new train of thought.",
+      "tags": [
+        "symbols",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-036",
+      "difficulty": "expert",
+      "prompt": "The peace symbol designed by Gerald Holtom in 1958 combines the semaphore signals for which two letters?",
+      "answer": "N and D",
+      "aliases": [
+        "ND",
+        "D and N"
+      ],
+      "distractors": [
+        "P and C",
+        "W and P",
+        "A and B"
+      ],
+      "fillIn": false,
+      "explanation": "The letters stand for \"nuclear disarmament\".",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Caribbean country's flag shows the head of a broken trident?",
+      "answer": "Barbados",
+      "aliases": [],
+      "distractors": [
+        "Bahamas",
+        "Saint Lucia",
+        "Grenada"
+      ],
+      "fillIn": true,
+      "explanation": "The missing shaft stands for the break with the country's colonial past.",
+      "tags": [
+        "symbols"
+      ]
+    },
+    {
+      "id": "gk-x-038",
+      "difficulty": "expert",
+      "prompt": "In which Scottish islands is a Viking galley burned at the fire festival of Up Helly Aa?",
+      "answer": "Shetland",
+      "aliases": [
+        "Shetland Islands",
+        "Shetlands"
+      ],
+      "distractors": [
+        "Orkney",
+        "Outer Hebrides",
+        "Inner Hebrides"
+      ],
+      "fillIn": true,
+      "explanation": "The largest celebration takes place in Lerwick on the last Tuesday of January.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-x-039",
+      "difficulty": "expert",
+      "prompt": "On which Japanese festival do people hang wishes written on strips of paper from bamboo?",
+      "answer": "Tanabata",
+      "aliases": [
+        "Star Festival"
+      ],
+      "distractors": [
+        "Obon",
+        "Setsubun",
+        "Shichi-Go-San"
+      ],
+      "fillIn": true,
+      "explanation": "It celebrates two lovers, the stars Vega and Altair, who meet once a year.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Peruvian city hosts Inti Raymi, a revival of the Inca festival of the sun, each June?",
+      "answer": "Cusco",
+      "aliases": [
+        "Cuzco"
+      ],
+      "distractors": [
+        "Arequipa",
+        "Puno",
+        "Trujillo"
+      ],
+      "fillIn": true,
+      "explanation": "Part of the pageant takes place at the hilltop fortress of Sacsayhuamán.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-x-041",
+      "difficulty": "expert",
+      "prompt": "In which country do people give each other red-and-white \"martenitsi\" on March 1?",
+      "answer": "Bulgaria",
+      "aliases": [],
+      "distractors": [
+        "Hungary",
+        "Croatia",
+        "Poland"
+      ],
+      "fillIn": true,
+      "explanation": "They are worn until the wearer sees a stork, a swallow or a tree in blossom.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-x-042",
+      "difficulty": "expert",
+      "prompt": "The \"three manly games\" of Mongolia's Naadam are wrestling, horse racing and which other?",
+      "answer": "Archery",
+      "aliases": [],
+      "distractors": [
+        "Falconry",
+        "Javelin throwing",
+        "Fencing"
+      ],
+      "fillIn": true,
+      "explanation": "Women also compete in the archery, and the horse races are ridden by children.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "gk-x-043",
+      "difficulty": "expert",
+      "prompt": "Which British airliner became the first jet to enter regular passenger service, in May 1952?",
+      "answer": "de Havilland Comet",
+      "aliases": [
+        "Comet",
+        "DH.106 Comet"
+      ],
+      "distractors": [
+        "Vickers Viscount",
+        "Hawker Siddeley Trident",
+        "BAC One-Eleven"
+      ],
+      "fillIn": true,
+      "explanation": "The first flight with paying passengers went from London to Johannesburg.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-x-044",
+      "difficulty": "expert",
+      "prompt": "Which city opened the first electric underground railway on the European mainland, in 1896?",
+      "answer": "Budapest",
+      "aliases": [],
+      "distractors": [
+        "Paris",
+        "Berlin",
+        "Vienna"
+      ],
+      "fillIn": true,
+      "explanation": "The line runs beneath Andrássy Avenue and is part of a UNESCO World Heritage Site.",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-x-045",
+      "difficulty": "expert",
+      "prompt": "Which British politician gave his name to the line on a ship's hull that shows its safe loading depth?",
+      "answer": "Samuel Plimsoll",
+      "aliases": [
+        "Plimsoll"
+      ],
+      "distractors": [
+        "Joseph Chamberlain",
+        "William Wilberforce",
+        "Robert Peel"
+      ],
+      "fillIn": true,
+      "explanation": "His campaign led to the Merchant Shipping Act of 1876.",
+      "tags": [
+        "transport",
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-x-046",
+      "difficulty": "expert",
+      "prompt": "The ngultrum is the currency of which country?",
+      "answer": "Bhutan",
+      "aliases": [],
+      "distractors": [
+        "Nepal",
+        "Myanmar",
+        "Laos"
+      ],
+      "fillIn": true,
+      "explanation": "It is pegged at equal value to the Indian rupee.",
+      "tags": [
+        "money-and-law"
+      ]
+    },
+    {
+      "id": "gk-x-047",
+      "difficulty": "expert",
+      "prompt": "What does the Latin legal term \"amicus curiae\" literally mean?",
+      "answer": "Friend of the court",
+      "aliases": [
+        "A friend of the court"
+      ],
+      "distractors": [
+        "Heart of the matter",
+        "Enemy of the state",
+        "Voice of the people"
+      ],
+      "fillIn": false,
+      "explanation": "It describes someone who is not part of a case but offers the judges information.",
+      "tags": [
+        "money-and-law",
+        "words"
+      ]
+    },
+    {
+      "id": "gk-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the pattern of fine grooves around the edge of a coin called?",
+      "answer": "Reeding",
+      "aliases": [
+        "Milling"
+      ],
+      "distractors": [
+        "Exergue",
+        "Planchet",
+        "Bullion"
+      ],
+      "fillIn": false,
+      "explanation": "The grooves made it easy to spot coins whose precious metal had been clipped off.",
+      "tags": [
+        "money-and-law",
+        "everyday-objects"
+      ]
+    },
+    {
+      "id": "gk-x-049",
+      "difficulty": "expert",
+      "prompt": "Who designed the train-themed board game Ticket to Ride, published in 2004?",
+      "answer": "Alan R. Moon",
+      "aliases": [
+        "Alan Moon"
+      ],
+      "distractors": [
+        "Richard Garfield",
+        "Reiner Knizia",
+        "Matt Leacock"
+      ],
+      "fillIn": true,
+      "explanation": "The game won the Spiel des Jahres, Germany's game of the year award.",
+      "tags": [
+        "games",
+        "transport"
+      ]
+    },
+    {
+      "id": "gk-x-050",
+      "difficulty": "expert",
+      "prompt": "Ludo, introduced in England around 1896, is a simplified form of which Indian game?",
+      "answer": "Pachisi",
+      "aliases": [],
+      "distractors": [
+        "Carrom",
+        "Chaturanga",
+        "Kabaddi"
+      ],
+      "fillIn": true,
+      "explanation": "The Indian game is traditionally played on a cross-shaped cloth board, with cowrie shells instead of dice.",
+      "tags": [
+        "games"
+      ]
+    }
+  ]
+}

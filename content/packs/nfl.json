@@ -1,0 +1,3871 @@
+{
+  "id": "nfl",
+  "name": "NFL Football",
+  "category": "sports",
+  "description": "Rules, teams, legends, Super Bowls and famous plays from the NFL's first 105 seasons.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nfl-e-001",
+      "difficulty": "easy",
+      "prompt": "How many players may each NFL team have on the field during a play?",
+      "answer": "11",
+      "aliases": [],
+      "distractors": [
+        "9",
+        "10",
+        "12"
+      ],
+      "fillIn": false,
+      "explanation": "Having too many players on the field is a foul that costs the team five yards.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-002",
+      "difficulty": "easy",
+      "prompt": "How many yards must an NFL offense gain to earn a first down?",
+      "answer": "10 yards",
+      "aliases": [],
+      "distractors": [
+        "5 yards",
+        "15 yards",
+        "20 yards"
+      ],
+      "fillIn": false,
+      "explanation": "In the 2024 season a sideline crew marked the distance with two rods joined by a ten-yard chain.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-003",
+      "difficulty": "easy",
+      "prompt": "How many downs does an NFL offense get to gain the yardage it needs to keep the ball?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "fillIn": false,
+      "explanation": "Teams often kick the ball away on the last of these rather than risk losing it on the spot.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-004",
+      "difficulty": "easy",
+      "prompt": "Until it was renamed for the 2022 season, what was the NFL's all-star game called?",
+      "answer": "Pro Bowl",
+      "aliases": [
+        "The Pro Bowl game"
+      ],
+      "distractors": [
+        "Rose Bowl",
+        "Senior Bowl",
+        "Sugar Bowl"
+      ],
+      "fillIn": true,
+      "explanation": "It became the Pro Bowl Games, built around skills contests and flag football.",
+      "tags": [
+        "honors",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-005",
+      "difficulty": "easy",
+      "prompt": "How long is an NFL field from one goal line to the other?",
+      "answer": "100 yards",
+      "aliases": [],
+      "distractors": [
+        "80 yards",
+        "90 yards",
+        "120 yards"
+      ],
+      "fillIn": false,
+      "explanation": "Yard lines count up from each goal line to the 50 in the middle.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the area at each end of a football field, where touchdowns are scored, called?",
+      "answer": "End zone",
+      "aliases": [
+        "Endzone"
+      ],
+      "distractors": [
+        "Penalty box",
+        "Goal crease",
+        "Backcourt"
+      ],
+      "fillIn": true,
+      "explanation": "It stretches the full width of the field and is ten yards deep.",
+      "tags": [
+        "terms",
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the three-point kick between the uprights called in the NFL?",
+      "answer": "Field goal",
+      "aliases": [],
+      "distractors": [
+        "Extra point",
+        "Safety",
+        "Punt"
+      ],
+      "fillIn": true,
+      "explanation": "A teammate usually holds the ball on the ground for the kicker.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-008",
+      "difficulty": "easy",
+      "prompt": "What color are the penalty flags that NFL officials have thrown since the 1965 season?",
+      "answer": "Yellow",
+      "aliases": [
+        "Gold",
+        "Bright gold"
+      ],
+      "distractors": [
+        "Red",
+        "Blue",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "Before 1965 the NFL's penalty flags were white.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-009",
+      "difficulty": "easy",
+      "prompt": "In football, which kick does a player make by dropping the ball and kicking it before it hits the ground?",
+      "answer": "Punt",
+      "aliases": [
+        "Punting"
+      ],
+      "distractors": [
+        "Kickoff",
+        "Field goal",
+        "Extra point"
+      ],
+      "fillIn": true,
+      "explanation": "Teams usually use it on fourth down to push the opponent farther back.",
+      "tags": [
+        "terms",
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-010",
+      "difficulty": "easy",
+      "prompt": "How long is each quarter of an NFL game on the game clock?",
+      "answer": "15 minutes",
+      "aliases": [],
+      "distractors": [
+        "10 minutes",
+        "12 minutes",
+        "20 minutes"
+      ],
+      "fillIn": false,
+      "explanation": "The clock stops at times, so a quarter takes longer than this to play.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-011",
+      "difficulty": "easy",
+      "prompt": "Which of these does an NFL official signal by raising both arms straight up?",
+      "answer": "Touchdown",
+      "aliases": [],
+      "distractors": [
+        "Holding",
+        "Timeout",
+        "First down"
+      ],
+      "fillIn": false,
+      "explanation": "The same signal is used for a good field goal or a successful try after a score.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-012",
+      "difficulty": "easy",
+      "prompt": "What is it called when a defender catches a pass meant for the other team?",
+      "answer": "Interception",
+      "aliases": [
+        "Pick",
+        "An interception"
+      ],
+      "distractors": [
+        "Incompletion",
+        "Reception",
+        "Safety"
+      ],
+      "fillIn": true,
+      "explanation": "The defender may run with the ball and can even score a touchdown.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-013",
+      "difficulty": "easy",
+      "prompt": "What is it called when a ball carrier drops or loses the ball before he is down?",
+      "answer": "Fumble",
+      "aliases": [],
+      "distractors": [
+        "Punt",
+        "Sack",
+        "Lateral"
+      ],
+      "fillIn": true,
+      "explanation": "Players from either team can try to recover the loose ball.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-014",
+      "difficulty": "easy",
+      "prompt": "Which farm animal appears in a traditional nickname for a football, even though the ball is leather?",
+      "answer": "Pig",
+      "aliases": [
+        "Hog",
+        "Pigskin"
+      ],
+      "distractors": [
+        "Goat",
+        "Sheep",
+        "Horse"
+      ],
+      "fillIn": false,
+      "explanation": "NFL rules call for a pebble-grained leather case around an inflated bladder.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-015",
+      "difficulty": "easy",
+      "prompt": "Which player in the middle of the offensive line snaps the ball?",
+      "answer": "Center",
+      "aliases": [
+        "Centre"
+      ],
+      "distractors": [
+        "Guard",
+        "Fullback",
+        "Tight end"
+      ],
+      "fillIn": true,
+      "explanation": "He usually passes the ball back between his legs to the quarterback.",
+      "tags": [
+        "terms",
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-016",
+      "difficulty": "easy",
+      "prompt": "What is the quick circle that players form to hear the next play called?",
+      "answer": "Huddle",
+      "aliases": [],
+      "distractors": [
+        "Scrum",
+        "Dugout",
+        "Bullpen"
+      ],
+      "fillIn": true,
+      "explanation": "A team in a hurry may skip it and go straight to the line.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-017",
+      "difficulty": "easy",
+      "prompt": "Which play starts each half of an NFL game?",
+      "answer": "Kickoff",
+      "aliases": [
+        "Kick-off",
+        "Kick off"
+      ],
+      "distractors": [
+        "Jump ball",
+        "Punt",
+        "Face-off"
+      ],
+      "fillIn": true,
+      "explanation": "There is also one after a touchdown or a field goal.",
+      "tags": [
+        "rules",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-018",
+      "difficulty": "easy",
+      "prompt": "What is the break between the second and third quarters of a football game called?",
+      "answer": "Halftime",
+      "aliases": [
+        "Half-time",
+        "Half time"
+      ],
+      "distractors": [
+        "Intermezzo",
+        "Two-minute warning",
+        "Bye week"
+      ],
+      "fillIn": true,
+      "explanation": "The teams may leave the field, and play starts again with a kickoff.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-019",
+      "difficulty": "easy",
+      "prompt": "What is the extra period played when an NFL game is tied after four quarters called?",
+      "answer": "Overtime",
+      "aliases": [
+        "OT",
+        "Sudden death",
+        "Sudden-death overtime"
+      ],
+      "distractors": [
+        "Injury time",
+        "Extra innings",
+        "Tiebreak"
+      ],
+      "fillIn": true,
+      "explanation": "The NFL first used one in regular-season games in 1974.",
+      "tags": [
+        "rules",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-020",
+      "difficulty": "easy",
+      "prompt": "In which US state do the Green Bay Packers play their home games?",
+      "answer": "Wisconsin",
+      "aliases": [],
+      "distractors": [
+        "Michigan",
+        "Minnesota",
+        "Illinois"
+      ],
+      "fillIn": true,
+      "explanation": "The team was organized in the city of Green Bay in 1919.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-021",
+      "difficulty": "easy",
+      "prompt": "Which NFL team had a single blue star on its helmet in the 2024 season?",
+      "answer": "Dallas Cowboys",
+      "aliases": [
+        "Cowboys",
+        "Dallas"
+      ],
+      "distractors": [
+        "Houston Texans",
+        "New England Patriots",
+        "Tennessee Titans"
+      ],
+      "fillIn": true,
+      "explanation": "The team joined the NFL in 1960 and plays in the NFC East.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-022",
+      "difficulty": "easy",
+      "prompt": "The Steelers are named after the main industry of which city?",
+      "answer": "Pittsburgh",
+      "aliases": [],
+      "distractors": [
+        "Cleveland",
+        "Detroit",
+        "Baltimore"
+      ],
+      "fillIn": true,
+      "explanation": "The team's founder, Art Rooney, brought it into the NFL in 1933.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-023",
+      "difficulty": "easy",
+      "prompt": "In which US state did the New England Patriots play their home games in the 2024 season?",
+      "answer": "Massachusetts",
+      "aliases": [],
+      "distractors": [
+        "Connecticut",
+        "Rhode Island",
+        "New Hampshire"
+      ],
+      "fillIn": true,
+      "explanation": "Their stadium was in the town of Foxborough.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-024",
+      "difficulty": "easy",
+      "prompt": "Which sea animal is the emblem of Miami's NFL team?",
+      "answer": "Dolphin",
+      "aliases": [
+        "Dolphins"
+      ],
+      "distractors": [
+        "Shark",
+        "Marlin",
+        "Sea turtle"
+      ],
+      "fillIn": true,
+      "explanation": "Miami began play in 1966 as a team in the American Football League.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-025",
+      "difficulty": "easy",
+      "prompt": "Which city was home to the NFL's Bears in the 2024 season?",
+      "answer": "Chicago",
+      "aliases": [],
+      "distractors": [
+        "Detroit",
+        "Milwaukee",
+        "Indianapolis"
+      ],
+      "fillIn": true,
+      "explanation": "The team moved to the city in 1921 and took its present name in 1922.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-026",
+      "difficulty": "easy",
+      "prompt": "Which city was home to the NFL's Saints in the 2024 season?",
+      "answer": "New Orleans",
+      "aliases": [],
+      "distractors": [
+        "Memphis",
+        "Atlanta",
+        "Nashville"
+      ],
+      "fillIn": true,
+      "explanation": "The league awarded the city its team on November 1, All Saints' Day, in 1966.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-027",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is on the helmet of Denver's NFL team?",
+      "answer": "Horse",
+      "aliases": [
+        "Bronco",
+        "A bronco",
+        "Stallion"
+      ],
+      "distractors": [
+        "Bull",
+        "Ram",
+        "Mountain lion"
+      ],
+      "fillIn": true,
+      "explanation": "Denver was one of the original teams of the American Football League in 1960.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-028",
+      "difficulty": "easy",
+      "prompt": "Which bird gives Philadelphia's NFL team its name?",
+      "answer": "Eagle",
+      "aliases": [
+        "Eagles",
+        "Bald eagle"
+      ],
+      "distractors": [
+        "Falcon",
+        "Hawk",
+        "Owl"
+      ],
+      "fillIn": true,
+      "explanation": "The name was taken from the emblem of a 1930s New Deal program, the National Recovery Administration.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-029",
+      "difficulty": "easy",
+      "prompt": "Which writer's poem inspired the name of the Baltimore Ravens?",
+      "answer": "Edgar Allan Poe",
+      "aliases": [
+        "Poe",
+        "Edgar Poe",
+        "Edgar Allen Poe"
+      ],
+      "distractors": [
+        "Walt Whitman",
+        "Robert Frost",
+        "Emily Dickinson"
+      ],
+      "fillIn": true,
+      "explanation": "Fans chose the name in a contest; Poe spent part of his career in Baltimore.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-030",
+      "difficulty": "easy",
+      "prompt": "Which historical event gave San Francisco's NFL team its name?",
+      "answer": "The California Gold Rush",
+      "aliases": [
+        "Gold Rush",
+        "The Gold Rush of 1849",
+        "California Gold Rush of 1849"
+      ],
+      "distractors": [
+        "The Alaska Purchase",
+        "The Louisiana Purchase",
+        "The first moon landing"
+      ],
+      "fillIn": false,
+      "explanation": "The number in the team's name refers to 1849, when thousands of fortune seekers arrived.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-031",
+      "difficulty": "easy",
+      "prompt": "Which big cat is the emblem of Detroit's NFL team?",
+      "answer": "Lion",
+      "aliases": [
+        "Lions"
+      ],
+      "distractors": [
+        "Tiger",
+        "Panther",
+        "Jaguar"
+      ],
+      "fillIn": true,
+      "explanation": "The team was given the name when it moved to Detroit in 1934.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-032",
+      "difficulty": "easy",
+      "prompt": "What kind of animal does the name of Cincinnati's NFL team refer to?",
+      "answer": "Tiger",
+      "aliases": [
+        "Bengal tiger",
+        "Tigers"
+      ],
+      "distractors": [
+        "Bear",
+        "Wolf",
+        "Leopard"
+      ],
+      "fillIn": true,
+      "explanation": "The team began play in 1968 with orange and black as its colors.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-033",
+      "difficulty": "easy",
+      "prompt": "Which trophy is given to the team that wins the Super Bowl?",
+      "answer": "Vince Lombardi Trophy",
+      "aliases": [
+        "Lombardi Trophy",
+        "Lombardi"
+      ],
+      "distractors": [
+        "Heisman Trophy",
+        "Stanley Cup",
+        "Davis Cup"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after a Green Bay coach in 1970.",
+      "tags": [
+        "honors",
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-e-034",
+      "difficulty": "easy",
+      "prompt": "What kind of numbers does the NFL traditionally use to name each Super Bowl?",
+      "answer": "Roman numerals",
+      "aliases": [
+        "Roman",
+        "Roman numbers"
+      ],
+      "distractors": [
+        "Binary numbers",
+        "Greek letters",
+        "Chinese numerals"
+      ],
+      "fillIn": false,
+      "explanation": "The league used ordinary digits instead for Super Bowl 50, played in 2016.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-e-035",
+      "difficulty": "easy",
+      "prompt": "On which US holiday does the NFL traditionally give home games to the same two teams every year?",
+      "answer": "Thanksgiving",
+      "aliases": [
+        "Thanksgiving Day"
+      ],
+      "distractors": [
+        "Labor Day",
+        "Memorial Day",
+        "Independence Day"
+      ],
+      "fillIn": true,
+      "explanation": "The two host traditions began in 1934 and 1966.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-036",
+      "difficulty": "easy",
+      "prompt": "Which quarterback was Super Bowl MVP with both New England and Tampa Bay?",
+      "answer": "Tom Brady",
+      "aliases": [
+        "Brady"
+      ],
+      "distractors": [
+        "Peyton Manning",
+        "Drew Brees",
+        "Aaron Rodgers"
+      ],
+      "fillIn": true,
+      "explanation": "His award with Tampa Bay came in Super Bowl LV, played in February 2021.",
+      "tags": [
+        "players",
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-e-037",
+      "difficulty": "easy",
+      "prompt": "Which younger brother of Peyton Manning was the MVP of Super Bowls XLII and XLVI?",
+      "answer": "Eli Manning",
+      "aliases": [
+        "Eli"
+      ],
+      "distractors": [
+        "Cooper Manning",
+        "Archie Manning",
+        "Arch Manning"
+      ],
+      "fillIn": true,
+      "explanation": "Both of those games ended in wins over the New England Patriots.",
+      "tags": [
+        "players",
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-e-038",
+      "difficulty": "easy",
+      "prompt": "On which day of the week is the Super Bowl traditionally played?",
+      "answer": "Sunday",
+      "aliases": [],
+      "distractors": [
+        "Saturday",
+        "Thursday",
+        "Friday"
+      ],
+      "fillIn": true,
+      "explanation": "The first one, in January 1967, kicked off on that day too.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-e-039",
+      "difficulty": "easy",
+      "prompt": "Green Bay Packers fans are famous for wearing foam hats shaped like which food?",
+      "answer": "Cheese",
+      "aliases": [
+        "Cheese wedge",
+        "A wedge of cheese"
+      ],
+      "distractors": [
+        "Sausage",
+        "Corn",
+        "Pretzel"
+      ],
+      "fillIn": true,
+      "explanation": "The team's home state is known for its dairy farms.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-040",
+      "difficulty": "easy",
+      "prompt": "In the NFL, what does the abbreviation AFC stand for?",
+      "answer": "American Football Conference",
+      "aliases": [],
+      "distractors": [
+        "Atlantic Football Conference",
+        "All-America Football Council",
+        "Associated Football Clubs"
+      ],
+      "fillIn": true,
+      "explanation": "Its counterpart, the NFC, is the National Football Conference.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-041",
+      "difficulty": "easy",
+      "prompt": "How many teams played in the NFL in the 2024 season?",
+      "answer": "32",
+      "aliases": [],
+      "distractors": [
+        "28",
+        "30",
+        "36"
+      ],
+      "fillIn": false,
+      "explanation": "They were split evenly between two conferences and eight divisions.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-042",
+      "difficulty": "easy",
+      "prompt": "Which team won Super Bowl LIX, played in New Orleans in February 2025?",
+      "answer": "Philadelphia Eagles",
+      "aliases": [
+        "Eagles",
+        "Philadelphia"
+      ],
+      "distractors": [
+        "Buffalo Bills",
+        "Washington Commanders",
+        "Detroit Lions"
+      ],
+      "fillIn": true,
+      "explanation": "They beat the Kansas City Chiefs 40-22.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-e-043",
+      "difficulty": "easy",
+      "prompt": "With which team did quarterback Patrick Mahomes win Super Bowl LVII in February 2023?",
+      "answer": "Kansas City Chiefs",
+      "aliases": [
+        "Chiefs",
+        "Kansas City",
+        "KC Chiefs"
+      ],
+      "distractors": [
+        "Los Angeles Rams",
+        "San Francisco 49ers",
+        "Cincinnati Bengals"
+      ],
+      "fillIn": true,
+      "explanation": "Mahomes was named the game's most valuable player.",
+      "tags": [
+        "super-bowl",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-e-044",
+      "difficulty": "easy",
+      "prompt": "Which city was home to the NFL's Seahawks in the 2024 season?",
+      "answer": "Seattle",
+      "aliases": [],
+      "distractors": [
+        "Portland",
+        "San Diego",
+        "Tacoma"
+      ],
+      "fillIn": true,
+      "explanation": "The team entered the league in 1976.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-045",
+      "difficulty": "easy",
+      "prompt": "What is the nickname for a long, desperate pass thrown in the closing seconds?",
+      "answer": "Hail Mary",
+      "aliases": [
+        "Hail Mary pass"
+      ],
+      "distractors": [
+        "Flea flicker",
+        "Screen pass",
+        "Shovel pass"
+      ],
+      "fillIn": true,
+      "explanation": "Quarterback Roger Staubach made the term famous after a 1975 playoff win for Dallas.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-e-046",
+      "difficulty": "easy",
+      "prompt": "In which US state did the Buffalo Bills play their home games in the 2024 season?",
+      "answer": "New York",
+      "aliases": [
+        "NY",
+        "New York State"
+      ],
+      "distractors": [
+        "Ohio",
+        "Pennsylvania",
+        "Vermont"
+      ],
+      "fillIn": true,
+      "explanation": "They played in Orchard Park, a town just outside Buffalo.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-047",
+      "difficulty": "easy",
+      "prompt": "To which city did the NFL's Raiders move from Oakland in 2020?",
+      "answer": "Las Vegas",
+      "aliases": [
+        "Vegas"
+      ],
+      "distractors": [
+        "Phoenix",
+        "Salt Lake City",
+        "Sacramento"
+      ],
+      "fillIn": true,
+      "explanation": "The team had also spent the 1982 through 1994 seasons in Los Angeles.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-e-048",
+      "difficulty": "easy",
+      "prompt": "Minnesota's NFL team is named after which seafaring people of early medieval Scandinavia?",
+      "answer": "Vikings",
+      "aliases": [
+        "The Norse",
+        "Norsemen",
+        "Viking"
+      ],
+      "distractors": [
+        "Normans",
+        "Saxons",
+        "Goths"
+      ],
+      "fillIn": true,
+      "explanation": "Many people of Scandinavian descent live in the state.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-e-049",
+      "difficulty": "easy",
+      "prompt": "What does the referee toss before an NFL game to help decide who receives the first kick?",
+      "answer": "A coin",
+      "aliases": [
+        "Coin"
+      ],
+      "distractors": [
+        "A flag",
+        "A beanbag",
+        "A whistle"
+      ],
+      "fillIn": false,
+      "explanation": "The visiting team's captain chooses heads or tails.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-e-050",
+      "difficulty": "easy",
+      "prompt": "Which coach, a Super Bowl XI winner with Oakland, gave his name to a video game series?",
+      "answer": "John Madden",
+      "aliases": [
+        "Madden"
+      ],
+      "distractors": [
+        "Tom Landry",
+        "Don Shula",
+        "Mike Ditka"
+      ],
+      "fillIn": true,
+      "explanation": "After coaching, he worked for many years as a television commentator.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-m-001",
+      "difficulty": "medium",
+      "prompt": "What is it called when linebackers or defensive backs join the rush on the quarterback?",
+      "answer": "Blitz",
+      "aliases": [
+        "Blitzing"
+      ],
+      "distractors": [
+        "Audible",
+        "Bootleg",
+        "Bump-and-run"
+      ],
+      "fillIn": true,
+      "explanation": "It puts more pressure on the passer but leaves fewer defenders covering receivers.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-002",
+      "difficulty": "medium",
+      "prompt": "On which kind of play does a quarterback fake a handoff and then pass?",
+      "answer": "Play-action",
+      "aliases": [
+        "Play action pass",
+        "Play-action pass",
+        "Play fake",
+        "Play action fake"
+      ],
+      "distractors": [
+        "Screen pass",
+        "Quarterback sneak",
+        "Hook and ladder"
+      ],
+      "fillIn": true,
+      "explanation": "The fake is meant to draw defenders toward the runner.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-003",
+      "difficulty": "medium",
+      "prompt": "What is the area between the defense's 20-yard line and its goal line called?",
+      "answer": "Red zone",
+      "aliases": [],
+      "distractors": [
+        "Neutral zone",
+        "Danger zone",
+        "Coffin corner"
+      ],
+      "fillIn": false,
+      "explanation": "Teams are often compared by how many touchdowns they score once they get there.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-004",
+      "difficulty": "medium",
+      "prompt": "What is a short kickoff that the kicking team hopes to recover itself called?",
+      "answer": "Onside kick",
+      "aliases": [
+        "Onsides kick",
+        "Onside"
+      ],
+      "distractors": [
+        "Squib kick",
+        "Pooch kick",
+        "Drop kick"
+      ],
+      "fillIn": true,
+      "explanation": "It is typically tried by a team that is behind late in a game.",
+      "tags": [
+        "terms",
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-m-005",
+      "difficulty": "medium",
+      "prompt": "In which formation does the quarterback take a long snap from several yards behind the center?",
+      "answer": "Shotgun",
+      "aliases": [
+        "Shotgun formation"
+      ],
+      "distractors": [
+        "Wishbone",
+        "Single wing",
+        "Goal line"
+      ],
+      "fillIn": true,
+      "explanation": "Standing back there gives him more time to read the defense.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-006",
+      "difficulty": "medium",
+      "prompt": "What is it called when a quarterback changes the play by calling out at the line?",
+      "answer": "Audible",
+      "aliases": [
+        "Calling an audible",
+        "An audible"
+      ],
+      "distractors": [
+        "Blitz",
+        "Huddle",
+        "Reverse"
+      ],
+      "fillIn": true,
+      "explanation": "He may do it after seeing how the defense has lined up.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the nickname for a defender's catch of an opponent's pass that he returns all the way to score?",
+      "answer": "Pick-six",
+      "aliases": [
+        "Pick 6",
+        "Pick six"
+      ],
+      "distractors": [
+        "Turnover on downs",
+        "Scoop and score",
+        "Hat trick"
+      ],
+      "fillIn": true,
+      "explanation": "The number comes from the points for the touchdown.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-008",
+      "difficulty": "medium",
+      "prompt": "Which score does a defense earn by tackling the ball carrier behind the offense's own goal line?",
+      "answer": "Safety",
+      "aliases": [],
+      "distractors": [
+        "Touchback",
+        "Field goal",
+        "Conversion"
+      ],
+      "fillIn": true,
+      "explanation": "The team that gave up the points must then kick the ball to its opponent.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-m-009",
+      "difficulty": "medium",
+      "prompt": "What color is the flag an NFL coach throws to challenge an official's call?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Black",
+        "Purple"
+      ],
+      "fillIn": true,
+      "explanation": "If the challenge fails, the team loses a timeout.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-m-010",
+      "difficulty": "medium",
+      "prompt": "What is a kick returner asking for when he waves one arm above his head?",
+      "answer": "Fair catch",
+      "aliases": [
+        "A fair catch"
+      ],
+      "distractors": [
+        "Touchback",
+        "Timeout",
+        "Onside kick"
+      ],
+      "fillIn": true,
+      "explanation": "He gives up the chance to run, and opponents must let him catch the ball.",
+      "tags": [
+        "rules",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-011",
+      "difficulty": "medium",
+      "prompt": "Under the rules of the 2024 season, how many yards did an offense lose for holding?",
+      "answer": "10 yards",
+      "aliases": [],
+      "distractors": [
+        "5 yards",
+        "15 yards",
+        "20 yards"
+      ],
+      "fillIn": false,
+      "explanation": "Defensive holding cost five yards and gave the offense a first down.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-m-012",
+      "difficulty": "medium",
+      "prompt": "Which coin gives its name to a defense that uses five defensive backs?",
+      "answer": "Nickel",
+      "aliases": [
+        "Nickel defense"
+      ],
+      "distractors": [
+        "Dime",
+        "Quarter",
+        "Penny"
+      ],
+      "fillIn": true,
+      "explanation": "A defense with six defensive backs is called a dime.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-013",
+      "difficulty": "medium",
+      "prompt": "Under the rules of the 2024 season, from which yard line did a team snap the ball for a two-point try?",
+      "answer": "The 2-yard line",
+      "aliases": [],
+      "distractors": [
+        "The 1-yard line",
+        "The 5-yard line",
+        "The 10-yard line"
+      ],
+      "fillIn": false,
+      "explanation": "For a one-point kick, the ball was snapped from the 15-yard line.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-m-014",
+      "difficulty": "medium",
+      "prompt": "What automatic stoppage comes near the end of each half in an NFL game?",
+      "answer": "Two-minute warning",
+      "aliases": [
+        "The two minute warning",
+        "2-minute warning"
+      ],
+      "distractors": [
+        "Seventh-inning stretch",
+        "Ten-count",
+        "Bye"
+      ],
+      "fillIn": false,
+      "explanation": "It gives both teams a free moment to plan their last drives.",
+      "tags": [
+        "rules",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-015",
+      "difficulty": "medium",
+      "prompt": "Which rival league merged with the NFL in 1970?",
+      "answer": "American Football League",
+      "aliases": [
+        "AFL"
+      ],
+      "distractors": [
+        "World Football League",
+        "United States Football League",
+        "Canadian Football League"
+      ],
+      "fillIn": true,
+      "explanation": "The two leagues had announced the plan in 1966.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-m-016",
+      "difficulty": "medium",
+      "prompt": "Art Modell's NFL team became the Baltimore Ravens in 1996 after leaving which city?",
+      "answer": "Cleveland",
+      "aliases": [],
+      "distractors": [
+        "Cincinnati",
+        "St. Louis",
+        "Buffalo"
+      ],
+      "fillIn": true,
+      "explanation": "The city kept its old team's name and colors, and a new team began play there in 1999.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-m-017",
+      "difficulty": "medium",
+      "prompt": "Which city did the Colts leave when they moved to Indianapolis in 1984?",
+      "answer": "Baltimore",
+      "aliases": [],
+      "distractors": [
+        "Louisville",
+        "Cleveland",
+        "Philadelphia"
+      ],
+      "fillIn": true,
+      "explanation": "The city had won Super Bowl V with the team in January 1971.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-m-018",
+      "difficulty": "medium",
+      "prompt": "The Tennessee Titans' franchise played as the Oilers in which city from 1960 through 1996?",
+      "answer": "Houston",
+      "aliases": [],
+      "distractors": [
+        "Dallas",
+        "Tulsa",
+        "New Orleans"
+      ],
+      "fillIn": true,
+      "explanation": "The team spent two seasons as the Tennessee Oilers before becoming the Titans in 1999.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-m-019",
+      "difficulty": "medium",
+      "prompt": "In which city did the Rams play from 1995 through the 2015 season?",
+      "answer": "St. Louis",
+      "aliases": [
+        "Saint Louis"
+      ],
+      "distractors": [
+        "Kansas City",
+        "Cincinnati",
+        "Memphis"
+      ],
+      "fillIn": true,
+      "explanation": "They won Super Bowl XXXIV while based there, then returned to Los Angeles.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-m-020",
+      "difficulty": "medium",
+      "prompt": "Which city did the Chargers leave for Los Angeles in 2017?",
+      "answer": "San Diego",
+      "aliases": [],
+      "distractors": [
+        "Sacramento",
+        "Oakland",
+        "Anaheim"
+      ],
+      "fillIn": true,
+      "explanation": "They had begun in Los Angeles in 1960 and left after one season.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-m-021",
+      "difficulty": "medium",
+      "prompt": "Which team won every game of its 1972 season, including Super Bowl VII?",
+      "answer": "Miami Dolphins",
+      "aliases": [
+        "Dolphins",
+        "Miami"
+      ],
+      "distractors": [
+        "Dallas Cowboys",
+        "Oakland Raiders",
+        "Washington"
+      ],
+      "fillIn": true,
+      "explanation": "They finished 17-0 by beating Washington 14-7.",
+      "tags": [
+        "teams",
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-m-022",
+      "difficulty": "medium",
+      "prompt": "Which team's defensive line of the late 1960s and 1970s was the Purple People Eaters?",
+      "answer": "Minnesota Vikings",
+      "aliases": [
+        "Vikings",
+        "Minnesota"
+      ],
+      "distractors": [
+        "Los Angeles Rams",
+        "Baltimore Colts",
+        "New York Giants"
+      ],
+      "fillIn": true,
+      "explanation": "Its members included Carl Eller and Jim Marshall.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-m-023",
+      "difficulty": "medium",
+      "prompt": "Which team's defense of the 1970s was called the Steel Curtain?",
+      "answer": "Pittsburgh Steelers",
+      "aliases": [
+        "Steelers",
+        "Pittsburgh"
+      ],
+      "distractors": [
+        "Cleveland Browns",
+        "Philadelphia Eagles",
+        "Oakland Raiders"
+      ],
+      "fillIn": true,
+      "explanation": "The nickname plays on the Cold War phrase \"Iron Curtain\".",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-m-024",
+      "difficulty": "medium",
+      "prompt": "Green Bay's stadium, opened in 1957, was renamed in 1965 after which team founder?",
+      "answer": "Curly Lambeau",
+      "aliases": [
+        "Lambeau",
+        "Earl Lambeau",
+        "Earl \"Curly\" Lambeau"
+      ],
+      "distractors": [
+        "Vince Lombardi",
+        "Bart Starr",
+        "Don Hutson"
+      ],
+      "fillIn": true,
+      "explanation": "He played for the team and coached it until early 1950.",
+      "tags": [
+        "honors",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-m-025",
+      "difficulty": "medium",
+      "prompt": "Which 49ers receiver made \"The Catch\" to beat Dallas in January 1982?",
+      "answer": "Dwight Clark",
+      "aliases": [
+        "Clark"
+      ],
+      "distractors": [
+        "Jerry Rice",
+        "John Taylor",
+        "Freddie Solomon"
+      ],
+      "fillIn": true,
+      "explanation": "Joe Montana threw the six-yard pass with under a minute left.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-m-026",
+      "difficulty": "medium",
+      "prompt": "Which Steelers running back scored on the \"Immaculate Reception\" in December 1972?",
+      "answer": "Franco Harris",
+      "aliases": [
+        "Harris"
+      ],
+      "distractors": [
+        "Rocky Bleier",
+        "Preston Pearson",
+        "Frenchy Fuqua"
+      ],
+      "fillIn": true,
+      "explanation": "He caught a deflected Terry Bradshaw pass just before it reached the ground and beat Oakland.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-m-027",
+      "difficulty": "medium",
+      "prompt": "Which Jets quarterback guaranteed that his team would win Super Bowl III?",
+      "answer": "Joe Namath",
+      "aliases": [
+        "Namath",
+        "Broadway Joe"
+      ],
+      "distractors": [
+        "Johnny Unitas",
+        "Len Dawson",
+        "Daryle Lamonica"
+      ],
+      "fillIn": true,
+      "explanation": "The Jets beat the Baltimore Colts 16-7 in January 1969.",
+      "tags": [
+        "super-bowl",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-028",
+      "difficulty": "medium",
+      "prompt": "In which Ohio city is the Pro Football Hall of Fame?",
+      "answer": "Canton",
+      "aliases": [],
+      "distractors": [
+        "Akron",
+        "Youngstown",
+        "Toledo"
+      ],
+      "fillIn": true,
+      "explanation": "The Hall opened there on September 7, 1963.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-m-029",
+      "difficulty": "medium",
+      "prompt": "Which children's film did NBC cut to in 1968, missing the end of a Jets-Raiders game?",
+      "answer": "Heidi",
+      "aliases": [],
+      "distractors": [
+        "Pollyanna",
+        "Pinocchio",
+        "Mary Poppins"
+      ],
+      "fillIn": true,
+      "explanation": "Oakland scored twice in the final minute to win 43-32.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-m-030",
+      "difficulty": "medium",
+      "prompt": "Which team lost a 28-3 lead to New England in Super Bowl LI?",
+      "answer": "Atlanta Falcons",
+      "aliases": [
+        "Falcons",
+        "Atlanta"
+      ],
+      "distractors": [
+        "Carolina Panthers",
+        "Seattle Seahawks",
+        "Green Bay Packers"
+      ],
+      "fillIn": true,
+      "explanation": "New England won 34-28 in overtime in February 2017.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-m-031",
+      "difficulty": "medium",
+      "prompt": "Which Dallas running back was the MVP of Super Bowl XXVIII?",
+      "answer": "Emmitt Smith",
+      "aliases": [
+        "Smith",
+        "Emmit Smith"
+      ],
+      "distractors": [
+        "Tony Dorsett",
+        "Daryl Johnston",
+        "Herschel Walker"
+      ],
+      "fillIn": true,
+      "explanation": "He ran for 132 yards and two touchdowns against Buffalo.",
+      "tags": [
+        "super-bowl",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-032",
+      "difficulty": "medium",
+      "prompt": "Which Giants linebacker was the NFL's most valuable player for the 1986 season?",
+      "answer": "Lawrence Taylor",
+      "aliases": [
+        "LT",
+        "L.T.",
+        "Taylor"
+      ],
+      "distractors": [
+        "Harry Carson",
+        "Carl Banks",
+        "Pepper Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "His team won Super Bowl XXI at the end of that season.",
+      "tags": [
+        "honors",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-033",
+      "difficulty": "medium",
+      "prompt": "With which team did quarterback Brett Favre win Super Bowl XXXI?",
+      "answer": "Green Bay Packers",
+      "aliases": [
+        "Packers",
+        "Green Bay"
+      ],
+      "distractors": [
+        "Minnesota Vikings",
+        "Denver Broncos",
+        "New England Patriots"
+      ],
+      "fillIn": true,
+      "explanation": "They beat New England 35-21 in New Orleans in January 1997.",
+      "tags": [
+        "super-bowl",
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-m-034",
+      "difficulty": "medium",
+      "prompt": "Which Denver quarterback was the MVP of Super Bowl XXXIII?",
+      "answer": "John Elway",
+      "aliases": [
+        "Elway"
+      ],
+      "distractors": [
+        "Craig Morton",
+        "Brian Griese",
+        "Jake Plummer"
+      ],
+      "fillIn": true,
+      "explanation": "It was the last game he played in the NFL.",
+      "tags": [
+        "super-bowl",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-035",
+      "difficulty": "medium",
+      "prompt": "For which team did running back Barry Sanders play throughout his NFL career, from 1989 to 1998?",
+      "answer": "Detroit Lions",
+      "aliases": [
+        "Lions",
+        "Detroit"
+      ],
+      "distractors": [
+        "Chicago Bears",
+        "Buffalo Bills",
+        "San Diego Chargers"
+      ],
+      "fillIn": true,
+      "explanation": "The team chose him with the third pick of the 1989 draft.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-036",
+      "difficulty": "medium",
+      "prompt": "Which NFL franchise became known as \"America's Team\" in the late 1970s?",
+      "answer": "Dallas Cowboys",
+      "aliases": [
+        "Cowboys",
+        "Dallas"
+      ],
+      "distractors": [
+        "Washington",
+        "New England Patriots",
+        "Chicago Bears"
+      ],
+      "fillIn": true,
+      "explanation": "The phrase was the title of the team's highlight film for the 1978 season.",
+      "tags": [
+        "teams",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-m-037",
+      "difficulty": "medium",
+      "prompt": "Which team wore plain orange helmets with no logo in the 2024 season?",
+      "answer": "Cleveland Browns",
+      "aliases": [
+        "Browns",
+        "Cleveland"
+      ],
+      "distractors": [
+        "Denver Broncos",
+        "Cincinnati Bengals",
+        "Miami Dolphins"
+      ],
+      "fillIn": true,
+      "explanation": "Some of its loudest fans sit in a section called the Dawg Pound.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-m-038",
+      "difficulty": "medium",
+      "prompt": "Which Eagles quarterback caught a touchdown pass on the \"Philly Special\" in Super Bowl LII?",
+      "answer": "Nick Foles",
+      "aliases": [
+        "Foles"
+      ],
+      "distractors": [
+        "Carson Wentz",
+        "Jalen Hurts",
+        "Donovan McNabb"
+      ],
+      "fillIn": true,
+      "explanation": "The trick play came on fourth down just before halftime against New England.",
+      "tags": [
+        "famous-games",
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-m-039",
+      "difficulty": "medium",
+      "prompt": "Which quarterback led the Rams' \"Greatest Show on Turf\" offense to victory in Super Bowl XXXIV?",
+      "answer": "Kurt Warner",
+      "aliases": [
+        "Warner"
+      ],
+      "distractors": [
+        "Marc Bulger",
+        "Trent Green",
+        "Jim Everett"
+      ],
+      "fillIn": true,
+      "explanation": "He was named MVP after throwing for 414 yards.",
+      "tags": [
+        "players",
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-m-040",
+      "difficulty": "medium",
+      "prompt": "The NFL Man of the Year award is named after which Chicago running back?",
+      "answer": "Walter Payton",
+      "aliases": [
+        "Payton",
+        "Sweetness"
+      ],
+      "distractors": [
+        "Gale Sayers",
+        "Red Grange",
+        "Matt Forte"
+      ],
+      "fillIn": true,
+      "explanation": "The award recognizes community service as well as play on the field.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-m-041",
+      "difficulty": "medium",
+      "prompt": "Who was the star of the halftime show at Super Bowl XXVII, in January 1993?",
+      "answer": "Michael Jackson",
+      "aliases": [
+        "Jackson"
+      ],
+      "distractors": [
+        "Prince",
+        "Stevie Wonder",
+        "Phil Collins"
+      ],
+      "fillIn": true,
+      "explanation": "The show took place at the Rose Bowl in Pasadena, California.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-m-042",
+      "difficulty": "medium",
+      "prompt": "Which singer and guitarist played the halftime show in the rain at Super Bowl XLI in 2007?",
+      "answer": "Prince",
+      "aliases": [],
+      "distractors": [
+        "Bruce Springsteen",
+        "Tom Petty",
+        "Lenny Kravitz"
+      ],
+      "fillIn": true,
+      "explanation": "He finished the show with one of his own songs, \"Purple Rain\".",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-m-043",
+      "difficulty": "medium",
+      "prompt": "Which coach, known for his fedora, led the Dallas Cowboys from 1960 through 1988?",
+      "answer": "Tom Landry",
+      "aliases": [
+        "Landry"
+      ],
+      "distractors": [
+        "Jimmy Johnson",
+        "Barry Switzer",
+        "Chuck Noll"
+      ],
+      "fillIn": true,
+      "explanation": "His teams won Super Bowls VI and XII.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-m-044",
+      "difficulty": "medium",
+      "prompt": "Which word goes before \"Joe\" in the nickname of 1970s Steelers defensive tackle Greene?",
+      "answer": "Mean",
+      "aliases": [
+        "Mean Joe"
+      ],
+      "distractors": [
+        "Broadway",
+        "Smokin'",
+        "Shoeless"
+      ],
+      "fillIn": true,
+      "explanation": "Pittsburgh drafted him from North Texas State in 1969.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-045",
+      "difficulty": "medium",
+      "prompt": "Which wide receiver, who played his whole NFL career in Detroit, was nicknamed \"Megatron\"?",
+      "answer": "Calvin Johnson",
+      "aliases": [
+        "Johnson"
+      ],
+      "distractors": [
+        "Herman Moore",
+        "Marvin Jones",
+        "Golden Tate"
+      ],
+      "fillIn": true,
+      "explanation": "Megatron is a villain in the Transformers stories.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-046",
+      "difficulty": "medium",
+      "prompt": "Which cornerback and kick returner was nicknamed \"Prime Time\"?",
+      "answer": "Deion Sanders",
+      "aliases": [
+        "Sanders",
+        "Deion"
+      ],
+      "distractors": [
+        "Darrell Green",
+        "Rod Woodson",
+        "Charles Woodson"
+      ],
+      "fillIn": true,
+      "explanation": "He won Super Bowls with San Francisco and Dallas in back-to-back seasons.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-m-047",
+      "difficulty": "medium",
+      "prompt": "What nickname is given to the last player chosen in each NFL draft?",
+      "answer": "Mr. Irrelevant",
+      "aliases": [
+        "Mister Irrelevant",
+        "Irrelevant"
+      ],
+      "distractors": [
+        "The Tuna",
+        "Captain Comeback",
+        "Mr. October"
+      ],
+      "fillIn": true,
+      "explanation": "The tradition of celebrating the final pick began in 1976.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-m-048",
+      "difficulty": "medium",
+      "prompt": "In which state did both the New York Giants and the New York Jets play home games in the 2024 season?",
+      "answer": "New Jersey",
+      "aliases": [
+        "NJ"
+      ],
+      "distractors": [
+        "Connecticut",
+        "Delaware",
+        "Pennsylvania"
+      ],
+      "fillIn": true,
+      "explanation": "The two teams shared a stadium in East Rutherford.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nfl-m-049",
+      "difficulty": "medium",
+      "prompt": "Which coach led Miami to wins in Super Bowls VII and VIII?",
+      "answer": "Don Shula",
+      "aliases": [
+        "Shula"
+      ],
+      "distractors": [
+        "Tom Flores",
+        "Bud Grant",
+        "Hank Stram"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier coached the Baltimore Colts.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-m-050",
+      "difficulty": "medium",
+      "prompt": "What is a week of the NFL regular season in which a team has no game called?",
+      "answer": "Bye week",
+      "aliases": [
+        "Bye",
+        "A bye",
+        "Open date"
+      ],
+      "distractors": [
+        "Rest day",
+        "Red-shirt week",
+        "Off-season"
+      ],
+      "fillIn": true,
+      "explanation": "The NFL brought in the scheduled week off for every team in 1990.",
+      "tags": [
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-h-001",
+      "difficulty": "hard",
+      "prompt": "What foul does an NFL referee signal by folding his arms?",
+      "answer": "Delay of game",
+      "aliases": [
+        "Delay"
+      ],
+      "distractors": [
+        "Pass interference",
+        "Holding",
+        "Clipping"
+      ],
+      "fillIn": true,
+      "explanation": "The same signal is used when a team asks for a timeout it does not have.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-h-002",
+      "difficulty": "hard",
+      "prompt": "What does an NFL official signal by standing with both hands on his hips?",
+      "answer": "Offside",
+      "aliases": [
+        "Offsides",
+        "Encroachment",
+        "Neutral zone infraction"
+      ],
+      "distractors": [
+        "Holding",
+        "Illegal motion",
+        "Pass interference"
+      ],
+      "fillIn": true,
+      "explanation": "Encroachment and a neutral zone infraction are shown with the same signal.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-h-003",
+      "difficulty": "hard",
+      "prompt": "What does an NFL official signal by pressing his palms together above his head?",
+      "answer": "Safety",
+      "aliases": [
+        "A safety"
+      ],
+      "distractors": [
+        "Touchback",
+        "First down",
+        "Timeout"
+      ],
+      "fillIn": true,
+      "explanation": "Two points go to the defense, which then also receives a kick.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-h-004",
+      "difficulty": "hard",
+      "prompt": "How wide is an NFL field?",
+      "answer": "160 feet",
+      "aliases": [],
+      "distractors": [
+        "120 feet",
+        "140 feet",
+        "200 feet"
+      ],
+      "fillIn": false,
+      "explanation": "That works out at 53 and one-third yards.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-h-005",
+      "difficulty": "hard",
+      "prompt": "To which line were the NFL's goal posts moved for the 1974 season?",
+      "answer": "The end line",
+      "aliases": [
+        "End line",
+        "End lines",
+        "Back of the end zone"
+      ],
+      "distractors": [
+        "The goal line",
+        "The 10-yard line",
+        "The sideline"
+      ],
+      "fillIn": false,
+      "explanation": "They had stood on the goal line since 1933.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-h-006",
+      "difficulty": "hard",
+      "prompt": "How many officials worked on the field in an NFL crew in the 2024 season?",
+      "answer": "Seven",
+      "aliases": [],
+      "distractors": [
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "fillIn": false,
+      "explanation": "The crew grew to this size in 1978, when the side judge was added.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-h-007",
+      "difficulty": "hard",
+      "prompt": "Which quarterback drop-kicked an extra point for New England in January 2006?",
+      "answer": "Doug Flutie",
+      "aliases": [
+        "Flutie"
+      ],
+      "distractors": [
+        "Drew Bledsoe",
+        "Matt Cassel",
+        "Vinny Testaverde"
+      ],
+      "fillIn": true,
+      "explanation": "The previous successful drop kick in an NFL game was in December 1941.",
+      "tags": [
+        "famous-games",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-h-008",
+      "difficulty": "hard",
+      "prompt": "Which direct-snap formation did Miami use to upset New England in September 2008?",
+      "answer": "Wildcat",
+      "aliases": [
+        "Wildcat formation"
+      ],
+      "distractors": [
+        "Wishbone",
+        "Pistol",
+        "Shotgun"
+      ],
+      "fillIn": true,
+      "explanation": "Running back Ronnie Brown took direct snaps and ran for four touchdowns in the game.",
+      "tags": [
+        "terms",
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-009",
+      "difficulty": "hard",
+      "prompt": "Which coordinator devised the \"46 defense\" used by Chicago's 1985 champions?",
+      "answer": "Buddy Ryan",
+      "aliases": [
+        "Ryan"
+      ],
+      "distractors": [
+        "Bill Parcells",
+        "Dick LeBeau",
+        "Monte Kiffin"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after safety Doug Plank, who wore number 46.",
+      "tags": [
+        "coaches",
+        "terms"
+      ]
+    },
+    {
+      "id": "nfl-h-010",
+      "difficulty": "hard",
+      "prompt": "Which coach won three Super Bowls with San Francisco using the \"West Coast offense\"?",
+      "answer": "Bill Walsh",
+      "aliases": [
+        "Walsh"
+      ],
+      "distractors": [
+        "George Seifert",
+        "Mike Holmgren",
+        "Joe Gibbs"
+      ],
+      "fillIn": true,
+      "explanation": "The victories came in Super Bowls XVI, XIX and XXIII.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-h-011",
+      "difficulty": "hard",
+      "prompt": "Which team's passing attack was called \"Air Coryell\" in the late 1970s and early 1980s?",
+      "answer": "San Diego Chargers",
+      "aliases": [
+        "Chargers",
+        "San Diego"
+      ],
+      "distractors": [
+        "Miami Dolphins",
+        "Houston Oilers",
+        "Seattle Seahawks"
+      ],
+      "fillIn": true,
+      "explanation": "Dan Fouts was the quarterback under head coach Don Coryell.",
+      "tags": [
+        "teams",
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-h-012",
+      "difficulty": "hard",
+      "prompt": "Which NFL team began as the Decatur Staleys?",
+      "answer": "Chicago Bears",
+      "aliases": [
+        "Bears",
+        "Chicago"
+      ],
+      "distractors": [
+        "Chicago Cardinals",
+        "Green Bay Packers",
+        "Detroit Lions"
+      ],
+      "fillIn": true,
+      "explanation": "The A. E. Staley food starch company founded the club in Illinois.",
+      "tags": [
+        "franchise-history",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-h-013",
+      "difficulty": "hard",
+      "prompt": "Which NFL team played in Ohio as the Portsmouth Spartans until 1934?",
+      "answer": "Detroit Lions",
+      "aliases": [
+        "Lions",
+        "Detroit"
+      ],
+      "distractors": [
+        "Philadelphia Eagles",
+        "Cleveland Browns",
+        "Washington"
+      ],
+      "fillIn": true,
+      "explanation": "Radio station owner George A. Richards bought and moved the club.",
+      "tags": [
+        "franchise-history",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-h-014",
+      "difficulty": "hard",
+      "prompt": "What were the New York Jets called before 1963?",
+      "answer": "New York Titans",
+      "aliases": [
+        "Titans",
+        "Titans of New York"
+      ],
+      "distractors": [
+        "New York Yanks",
+        "New York Bulldogs",
+        "New York Stars"
+      ],
+      "fillIn": true,
+      "explanation": "The new name came with new owners, led by Sonny Werblin.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-h-015",
+      "difficulty": "hard",
+      "prompt": "Which city did the Chiefs' franchise leave when it moved to Kansas City in 1963?",
+      "answer": "Dallas",
+      "aliases": [],
+      "distractors": [
+        "Houston",
+        "Denver",
+        "Oakland"
+      ],
+      "fillIn": true,
+      "explanation": "The club, then called the Texans, had just won the 1962 AFL championship.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-h-016",
+      "difficulty": "hard",
+      "prompt": "What was Pittsburgh's NFL team called from 1933 through 1939?",
+      "answer": "Pirates",
+      "aliases": [
+        "Pittsburgh Pirates"
+      ],
+      "distractors": [
+        "Ironmen",
+        "Maroons",
+        "Bulldogs"
+      ],
+      "fillIn": true,
+      "explanation": "It shared the name with the city's baseball team.",
+      "tags": [
+        "franchise-history",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-h-017",
+      "difficulty": "hard",
+      "prompt": "The Cardinals moved from St. Louis in 1988 and took the name of which city until 1994?",
+      "answer": "Phoenix",
+      "aliases": [],
+      "distractors": [
+        "Tucson",
+        "Scottsdale",
+        "Tempe"
+      ],
+      "fillIn": true,
+      "explanation": "They became the Arizona Cardinals in 1994.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-h-018",
+      "difficulty": "hard",
+      "prompt": "What did fans call the team formed when Philadelphia and Pittsburgh merged for the 1943 season?",
+      "answer": "Steagles",
+      "aliases": [
+        "The Steagles"
+      ],
+      "distractors": [
+        "Card-Pitt",
+        "Yanks",
+        "Quakers"
+      ],
+      "fillIn": true,
+      "explanation": "The clubs joined forces because so many players were away in World War II.",
+      "tags": [
+        "early-days",
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-h-019",
+      "difficulty": "hard",
+      "prompt": "Who was commissioner of the NFL from 1960 to 1989?",
+      "answer": "Pete Rozelle",
+      "aliases": [
+        "Rozelle"
+      ],
+      "distractors": [
+        "Bert Bell",
+        "Paul Tagliabue",
+        "Joe Foss"
+      ],
+      "fillIn": true,
+      "explanation": "He was elected on the twenty-third ballot as a compromise choice.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-h-020",
+      "difficulty": "hard",
+      "prompt": "Which famous athlete was named president of the new league that became the NFL in 1920?",
+      "answer": "Jim Thorpe",
+      "aliases": [
+        "Thorpe"
+      ],
+      "distractors": [
+        "Red Grange",
+        "George Halas",
+        "Knute Rockne"
+      ],
+      "fillIn": true,
+      "explanation": "He had won two gold medals at the 1912 Olympic Games.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-h-021",
+      "difficulty": "hard",
+      "prompt": "Which AFL founder is credited with coining the name \"Super Bowl\"?",
+      "answer": "Lamar Hunt",
+      "aliases": [
+        "Hunt"
+      ],
+      "distractors": [
+        "Bud Adams",
+        "Ralph Wilson",
+        "Barron Hilton"
+      ],
+      "fillIn": true,
+      "explanation": "He said a toy called a Super Ball probably put the name in his head.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-022",
+      "difficulty": "hard",
+      "prompt": "From which league did the Cleveland Browns and San Francisco 49ers join the NFL in 1950?",
+      "answer": "All-America Football Conference",
+      "aliases": [
+        "AAFC",
+        "All America Conference"
+      ],
+      "distractors": [
+        "American Football League",
+        "United States Football League",
+        "World Football League"
+      ],
+      "fillIn": true,
+      "explanation": "The rival league played four seasons, from 1946 to 1949, and Cleveland won every title.",
+      "tags": [
+        "franchise-history",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-h-023",
+      "difficulty": "hard",
+      "prompt": "Which team joined the NFL alongside the Tampa Bay Buccaneers in 1976?",
+      "answer": "Seattle Seahawks",
+      "aliases": [
+        "Seahawks",
+        "Seattle"
+      ],
+      "distractors": [
+        "New Orleans Saints",
+        "Atlanta Falcons",
+        "Cincinnati Bengals"
+      ],
+      "fillIn": true,
+      "explanation": "Each new team was given 39 veterans from the other clubs.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-h-024",
+      "difficulty": "hard",
+      "prompt": "Which team joined the NFL alongside the Carolina Panthers in 1995?",
+      "answer": "Jacksonville Jaguars",
+      "aliases": [
+        "Jaguars",
+        "Jacksonville",
+        "Jags"
+      ],
+      "distractors": [
+        "Baltimore Ravens",
+        "Houston Texans",
+        "Tennessee Titans"
+      ],
+      "fillIn": true,
+      "explanation": "Both new clubs reached their conference title games in their second season.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-h-025",
+      "difficulty": "hard",
+      "prompt": "Which team selected John Elway first overall in the 1983 draft, then traded him away?",
+      "answer": "Baltimore Colts",
+      "aliases": [
+        "Colts",
+        "Baltimore"
+      ],
+      "distractors": [
+        "Houston Oilers",
+        "Los Angeles Rams",
+        "New England Patriots"
+      ],
+      "fillIn": true,
+      "explanation": "He never played for them, and it was the club's last draft before it left its city.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-026",
+      "difficulty": "hard",
+      "prompt": "In which round of the 2000 draft did New England select Tom Brady?",
+      "answer": "Sixth round",
+      "aliases": [],
+      "distractors": [
+        "Third round",
+        "Fourth round",
+        "Fifth round"
+      ],
+      "fillIn": false,
+      "explanation": "He was the 199th player chosen.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-027",
+      "difficulty": "hard",
+      "prompt": "Which quarterback was picked second overall in 1998, right after Peyton Manning?",
+      "answer": "Ryan Leaf",
+      "aliases": [
+        "Leaf"
+      ],
+      "distractors": [
+        "Tim Couch",
+        "Akili Smith",
+        "Kerry Collins"
+      ],
+      "fillIn": true,
+      "explanation": "San Diego traded up to choose him from Washington State.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-028",
+      "difficulty": "hard",
+      "prompt": "Eli Manning was traded on draft day in 2004 for the rights to which other quarterback?",
+      "answer": "Philip Rivers",
+      "aliases": [
+        "Rivers"
+      ],
+      "distractors": [
+        "Ben Roethlisberger",
+        "J. P. Losman",
+        "Matt Schaub"
+      ],
+      "fillIn": true,
+      "explanation": "San Diego had picked Manning first and New York had chosen fourth.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-029",
+      "difficulty": "hard",
+      "prompt": "Dallas traded running back Herschel Walker to which team in October 1989?",
+      "answer": "Minnesota Vikings",
+      "aliases": [
+        "Vikings",
+        "Minnesota"
+      ],
+      "distractors": [
+        "Philadelphia Eagles",
+        "New York Giants",
+        "Chicago Bears"
+      ],
+      "fillIn": true,
+      "explanation": "Dallas received several players and a large set of draft picks in return.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-030",
+      "difficulty": "hard",
+      "prompt": "Which team gave up its whole 1999 draft to move up and choose Ricky Williams?",
+      "answer": "New Orleans Saints",
+      "aliases": [
+        "Saints",
+        "New Orleans"
+      ],
+      "distractors": [
+        "Washington",
+        "Miami Dolphins",
+        "Indianapolis Colts"
+      ],
+      "fillIn": true,
+      "explanation": "Coach Mike Ditka had said openly that he would do it.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-031",
+      "difficulty": "hard",
+      "prompt": "Which team drafted quarterback Brett Favre in 1991?",
+      "answer": "Atlanta Falcons",
+      "aliases": [
+        "Falcons",
+        "Atlanta"
+      ],
+      "distractors": [
+        "New York Jets",
+        "Phoenix Cardinals",
+        "New Orleans Saints"
+      ],
+      "fillIn": true,
+      "explanation": "He threw only four regular-season passes there before being traded in 1992.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-032",
+      "difficulty": "hard",
+      "prompt": "Which quarterback was the final pick of the 2022 NFL draft?",
+      "answer": "Brock Purdy",
+      "aliases": [
+        "Purdy"
+      ],
+      "distractors": [
+        "Skylar Thompson",
+        "Bailey Zappe",
+        "Sam Howell"
+      ],
+      "fillIn": true,
+      "explanation": "San Francisco chose him from Iowa State with pick 262.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-033",
+      "difficulty": "hard",
+      "prompt": "Which team used the first pick of the 1986 draft on Bo Jackson, who chose baseball instead?",
+      "answer": "Tampa Bay Buccaneers",
+      "aliases": [
+        "Buccaneers",
+        "Tampa Bay",
+        "Bucs"
+      ],
+      "distractors": [
+        "Los Angeles Raiders",
+        "Atlanta Falcons",
+        "Kansas City Chiefs"
+      ],
+      "fillIn": true,
+      "explanation": "He entered the draft again in 1987 and was taken in the seventh round.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-h-034",
+      "difficulty": "hard",
+      "prompt": "Which team did Chicago defeat 46-10 in Super Bowl XX?",
+      "answer": "New England Patriots",
+      "aliases": [
+        "Patriots",
+        "New England",
+        "Pats"
+      ],
+      "distractors": [
+        "Miami Dolphins",
+        "Denver Broncos",
+        "Los Angeles Raiders"
+      ],
+      "fillIn": true,
+      "explanation": "Chicago's Richard Dent was named the game's most valuable player.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-035",
+      "difficulty": "hard",
+      "prompt": "Which Washington quarterback was the MVP of Super Bowl XXII, in January 1988?",
+      "answer": "Doug Williams",
+      "aliases": [
+        "Williams"
+      ],
+      "distractors": [
+        "Joe Theismann",
+        "Mark Rypien",
+        "Jay Schroeder"
+      ],
+      "fillIn": true,
+      "explanation": "He threw four touchdown passes, all in the second quarter, against Denver.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-036",
+      "difficulty": "hard",
+      "prompt": "Which linebacker was named MVP of Super Bowl V even though his Dallas team lost?",
+      "answer": "Chuck Howley",
+      "aliases": [
+        "Howley"
+      ],
+      "distractors": [
+        "Dave Edwards",
+        "Lee Roy Jordan",
+        "D. D. Lewis"
+      ],
+      "fillIn": true,
+      "explanation": "He intercepted two passes as Dallas lost 16-13 to Baltimore.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-037",
+      "difficulty": "hard",
+      "prompt": "Which Patriots cornerback made the goal-line interception that sealed Super Bowl XLIX?",
+      "answer": "Malcolm Butler",
+      "aliases": [
+        "Butler"
+      ],
+      "distractors": [
+        "Darrelle Revis",
+        "Brandon Browner",
+        "Kyle Arrington"
+      ],
+      "fillIn": true,
+      "explanation": "He stepped in front of a Russell Wilson pass from the 1-yard line.",
+      "tags": [
+        "super-bowl",
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-038",
+      "difficulty": "hard",
+      "prompt": "Which Giants receiver trapped the ball against his helmet with one hand late in Super Bowl XLII?",
+      "answer": "David Tyree",
+      "aliases": [
+        "Tyree"
+      ],
+      "distractors": [
+        "Plaxico Burress",
+        "Amani Toomer",
+        "Steve Smith"
+      ],
+      "fillIn": true,
+      "explanation": "The 32-yard gain helped set up the winning touchdown.",
+      "tags": [
+        "super-bowl",
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-039",
+      "difficulty": "hard",
+      "prompt": "What interrupted Super Bowl XLVII for 34 minutes in the third quarter?",
+      "answer": "A power outage",
+      "aliases": [
+        "Power outage",
+        "Blackout",
+        "Power cut",
+        "Power failure",
+        "The lights went out"
+      ],
+      "distractors": [
+        "A lightning storm",
+        "A snow squall",
+        "A fire alarm"
+      ],
+      "fillIn": false,
+      "explanation": "It happened at the Superdome in New Orleans in February 2013.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-040",
+      "difficulty": "hard",
+      "prompt": "Which Denver linebacker was the MVP of Super Bowl 50?",
+      "answer": "Von Miller",
+      "aliases": [
+        "Miller"
+      ],
+      "distractors": [
+        "DeMarcus Ware",
+        "Danny Trevathan",
+        "Brandon Marshall"
+      ],
+      "fillIn": true,
+      "explanation": "He had two and a half sacks in the win over Carolina.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-041",
+      "difficulty": "hard",
+      "prompt": "Whose 99-yard kickoff return helped make him the MVP of Super Bowl XXXI?",
+      "answer": "Desmond Howard",
+      "aliases": [
+        "Howard"
+      ],
+      "distractors": [
+        "Antonio Freeman",
+        "Dorsey Levens",
+        "Andre Rison"
+      ],
+      "fillIn": true,
+      "explanation": "He returned kicks for Green Bay in the win over New England.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-h-042",
+      "difficulty": "hard",
+      "prompt": "Which Miami kicker's botched pass gave Washington its only touchdown in Super Bowl VII?",
+      "answer": "Garo Yepremian",
+      "aliases": [
+        "Yepremian"
+      ],
+      "distractors": [
+        "Jan Stenerud",
+        "Jim Turner",
+        "Uwe von Schamann"
+      ],
+      "fillIn": true,
+      "explanation": "Mike Bass caught the loose ball and ran 49 yards with it.",
+      "tags": [
+        "super-bowl",
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-043",
+      "difficulty": "hard",
+      "prompt": "Which team lost to New England in the January 2002 playoff game known as the Tuck Rule Game?",
+      "answer": "Oakland Raiders",
+      "aliases": [
+        "Raiders",
+        "Oakland"
+      ],
+      "distractors": [
+        "Pittsburgh Steelers",
+        "New York Jets",
+        "Miami Dolphins"
+      ],
+      "fillIn": true,
+      "explanation": "An overturned fumble kept New England alive, and it won 16-13 in overtime in the snow.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-044",
+      "difficulty": "hard",
+      "prompt": "Which backup quarterback led Buffalo from 32 points behind to beat Houston in January 1993?",
+      "answer": "Frank Reich",
+      "aliases": [
+        "Reich"
+      ],
+      "distractors": [
+        "Jim Kelly",
+        "Todd Collins",
+        "Gale Gilbert"
+      ],
+      "fillIn": true,
+      "explanation": "The playoff game, known simply as \"The Comeback\", ended 41-38 in overtime.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-045",
+      "difficulty": "hard",
+      "prompt": "Which team beat San Diego in the January 1982 conference title game known as the Freezer Bowl?",
+      "answer": "Cincinnati Bengals",
+      "aliases": [
+        "Bengals",
+        "Cincinnati"
+      ],
+      "distractors": [
+        "Miami Dolphins",
+        "Cleveland Browns",
+        "Buffalo Bills"
+      ],
+      "fillIn": true,
+      "explanation": "The wind chill made it feel far below zero at Riverfront Stadium.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-046",
+      "difficulty": "hard",
+      "prompt": "Which Seattle running back made the 67-yard \"Beast Quake\" run in a January 2011 playoff game?",
+      "answer": "Marshawn Lynch",
+      "aliases": [
+        "Lynch"
+      ],
+      "distractors": [
+        "Shaun Alexander",
+        "Justin Forsett",
+        "Leon Washington"
+      ],
+      "fillIn": true,
+      "explanation": "A nearby seismometer picked up shaking as the crowd celebrated.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-047",
+      "difficulty": "hard",
+      "prompt": "Which receiver scored the \"Minneapolis Miracle\" touchdown against New Orleans in January 2018?",
+      "answer": "Stefon Diggs",
+      "aliases": [
+        "Diggs"
+      ],
+      "distractors": [
+        "Adam Thielen",
+        "Laquon Treadwell",
+        "Kyle Rudolph"
+      ],
+      "fillIn": true,
+      "explanation": "Case Keenum's pass became a 61-yard touchdown on the last play.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-h-048",
+      "difficulty": "hard",
+      "prompt": "Which halfback was known as the \"Galloping Ghost\"?",
+      "answer": "Red Grange",
+      "aliases": [
+        "Grange",
+        "Harold Grange",
+        "Harold \"Red\" Grange"
+      ],
+      "distractors": [
+        "Jim Thorpe",
+        "Ernie Nevers",
+        "Bronko Nagurski"
+      ],
+      "fillIn": true,
+      "explanation": "He joined the Chicago Bears in 1925, soon after his last college game for Illinois.",
+      "tags": [
+        "players",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-h-049",
+      "difficulty": "hard",
+      "prompt": "Which Hall of Fame pass rusher was called the \"Minister of Defense\"?",
+      "answer": "Reggie White",
+      "aliases": [
+        "White"
+      ],
+      "distractors": [
+        "Bruce Smith",
+        "Deacon Jones",
+        "Warren Sapp"
+      ],
+      "fillIn": true,
+      "explanation": "An ordained minister, he played for Philadelphia, Green Bay and Carolina.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-h-050",
+      "difficulty": "hard",
+      "prompt": "In which city was the first NFL regular-season game outside the United States played, in 2005?",
+      "answer": "Mexico City",
+      "aliases": [],
+      "distractors": [
+        "London",
+        "Toronto",
+        "Frankfurt"
+      ],
+      "fillIn": true,
+      "explanation": "Arizona beat San Francisco 31-14 at the Azteca Stadium.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-x-001",
+      "difficulty": "expert",
+      "prompt": "Besides Jordan, which make of car was sold at the Ohio showroom where the future NFL was formed in 1920?",
+      "answer": "Hupmobile",
+      "aliases": [],
+      "distractors": [
+        "Packard",
+        "Studebaker",
+        "Oldsmobile"
+      ],
+      "fillIn": true,
+      "explanation": "Ralph Hay, who owned the Canton showroom, also ran the Canton Bulldogs.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-002",
+      "difficulty": "expert",
+      "prompt": "Which team was awarded the league championship for 1920, the first season?",
+      "answer": "Akron Pros",
+      "aliases": [
+        "Akron"
+      ],
+      "distractors": [
+        "Canton Bulldogs",
+        "Decatur Staleys",
+        "Buffalo All-Americans"
+      ],
+      "fillIn": true,
+      "explanation": "League members voted the title to the unbeaten club at a meeting in April 1921.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-003",
+      "difficulty": "expert",
+      "prompt": "Who was president of the NFL from 1921 until 1939?",
+      "answer": "Joe Carr",
+      "aliases": [
+        "Carr",
+        "Joseph Carr",
+        "Joseph F. Carr"
+      ],
+      "distractors": [
+        "Carl Storck",
+        "Elmer Layden",
+        "Bert Bell"
+      ],
+      "fillIn": true,
+      "explanation": "He had run the Columbus Panhandles, one of the early pro teams.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-004",
+      "difficulty": "expert",
+      "prompt": "Who became the first person to hold the title of NFL commissioner, in 1941?",
+      "answer": "Elmer Layden",
+      "aliases": [
+        "Layden"
+      ],
+      "distractors": [
+        "Bert Bell",
+        "Joe Carr",
+        "Carl Storck"
+      ],
+      "fillIn": true,
+      "explanation": "He had been one of Notre Dame's \"Four Horsemen\" backfield.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-005",
+      "difficulty": "expert",
+      "prompt": "Which owner proposed the annual college draft that the NFL adopted in 1935?",
+      "answer": "Bert Bell",
+      "aliases": [
+        "Bell"
+      ],
+      "distractors": [
+        "Art Rooney",
+        "Tim Mara",
+        "George Preston Marshall"
+      ],
+      "fillIn": true,
+      "explanation": "He owned the Philadelphia Eagles and later became NFL commissioner.",
+      "tags": [
+        "draft",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-006",
+      "difficulty": "expert",
+      "prompt": "The Providence Steam Roller won the 1928 NFL title in a stadium built for which sport?",
+      "answer": "Cycling",
+      "aliases": [
+        "Bicycle racing",
+        "Bike racing",
+        "Track cycling",
+        "Bicycle races"
+      ],
+      "distractors": [
+        "Horse racing",
+        "Baseball",
+        "Greyhound racing"
+      ],
+      "fillIn": false,
+      "explanation": "The 10,000-seat oval was called the Cycledrome.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-007",
+      "difficulty": "expert",
+      "prompt": "Which breed of dog did the owner of the NFL's Oorang Indians of 1922-23 raise and sell?",
+      "answer": "Airedale terrier",
+      "aliases": [
+        "Airedale",
+        "Airedales"
+      ],
+      "distractors": [
+        "Beagle",
+        "Bloodhound",
+        "Great Dane"
+      ],
+      "fillIn": true,
+      "explanation": "Walter Lingo created the team, based in LaRue, Ohio, to advertise his kennels.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-008",
+      "difficulty": "expert",
+      "prompt": "Which team had its 1925 NFL title hopes ended when the league suspended it over a game in Philadelphia?",
+      "answer": "Pottsville Maroons",
+      "aliases": [
+        "Pottsville",
+        "Maroons"
+      ],
+      "distractors": [
+        "Frankford Yellow Jackets",
+        "Providence Steam Roller",
+        "Duluth Eskimos"
+      ],
+      "fillIn": true,
+      "explanation": "The title went to the Chicago Cardinals, a decision long disputed in Pennsylvania.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-009",
+      "difficulty": "expert",
+      "prompt": "Who became the NFL's first Black head coach, in 1921?",
+      "answer": "Fritz Pollard",
+      "aliases": [
+        "Pollard"
+      ],
+      "distractors": [
+        "Paul Robeson",
+        "Duke Slater",
+        "Art Shell"
+      ],
+      "fillIn": true,
+      "explanation": "He was a star back for the team as well as its coach.",
+      "tags": [
+        "coaches",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-010",
+      "difficulty": "expert",
+      "prompt": "Which Chicago Cardinals fullback scored all 40 of his team's points against the Bears in 1929?",
+      "answer": "Ernie Nevers",
+      "aliases": [
+        "Nevers"
+      ],
+      "distractors": [
+        "Paddy Driscoll",
+        "Duke Slater",
+        "Bronko Nagurski"
+      ],
+      "fillIn": true,
+      "explanation": "He ran for six touchdowns and kicked four extra points on Thanksgiving Day.",
+      "tags": [
+        "players",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-011",
+      "difficulty": "expert",
+      "prompt": "In the 1934 \"Sneakers Game\", the Giants borrowed basketball shoes from which New York college?",
+      "answer": "Manhattan College",
+      "aliases": [
+        "Manhattan"
+      ],
+      "distractors": [
+        "Fordham University",
+        "Columbia University",
+        "St. John's University"
+      ],
+      "fillIn": true,
+      "explanation": "With better grip on the ice, they came from behind to beat the Bears 30-13.",
+      "tags": [
+        "famous-games",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-012",
+      "difficulty": "expert",
+      "prompt": "In which indoor arena did the Bears beat Portsmouth to decide the 1932 NFL title?",
+      "answer": "Chicago Stadium",
+      "aliases": [
+        "The Chicago Stadium"
+      ],
+      "distractors": [
+        "Madison Square Garden",
+        "Boston Garden",
+        "Olympia Stadium"
+      ],
+      "fillIn": true,
+      "explanation": "Snow and bitter cold forced the game inside, on a field only 80 yards long.",
+      "tags": [
+        "famous-games",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-013",
+      "difficulty": "expert",
+      "prompt": "With which team did Pittsburgh merge for the 1944 season?",
+      "answer": "Chicago Cardinals",
+      "aliases": [
+        "Cardinals"
+      ],
+      "distractors": [
+        "Cleveland Rams",
+        "Brooklyn Tigers",
+        "Boston Yanks"
+      ],
+      "fillIn": true,
+      "explanation": "The combined team lost all ten of its games.",
+      "tags": [
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-014",
+      "difficulty": "expert",
+      "prompt": "What was Washington's NFL franchise called in 1932, its first season?",
+      "answer": "Boston Braves",
+      "aliases": [
+        "Braves"
+      ],
+      "distractors": [
+        "Boston Yanks",
+        "Boston Bulldogs",
+        "Boston Shamrocks"
+      ],
+      "fillIn": true,
+      "explanation": "George Preston Marshall changed the name in 1933 and moved the club in 1937.",
+      "tags": [
+        "franchise-history",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-015",
+      "difficulty": "expert",
+      "prompt": "Which halfback painted horns on the Los Angeles Rams' helmets in 1948?",
+      "answer": "Fred Gehrke",
+      "aliases": [
+        "Gehrke"
+      ],
+      "distractors": [
+        "Tom Harmon",
+        "Glenn Davis",
+        "Elroy Hirsch"
+      ],
+      "fillIn": true,
+      "explanation": "He had studied art, and his design was the first modern helmet emblem in pro football.",
+      "tags": [
+        "teams",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-x-016",
+      "difficulty": "expert",
+      "prompt": "Which halfback signed with the Los Angeles Rams in March 1946, ending the NFL's color barrier?",
+      "answer": "Kenny Washington",
+      "aliases": [
+        "Washington"
+      ],
+      "distractors": [
+        "Marion Motley",
+        "Emlen Tunnell",
+        "Buddy Young"
+      ],
+      "fillIn": true,
+      "explanation": "His college teammate at UCLA, Woody Strode, joined him on the team that May.",
+      "tags": [
+        "players",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-017",
+      "difficulty": "expert",
+      "prompt": "In which ballpark was the first televised NFL game played, in October 1939?",
+      "answer": "Ebbets Field",
+      "aliases": [],
+      "distractors": [
+        "Polo Grounds",
+        "Yankee Stadium",
+        "Shibe Park"
+      ],
+      "fillIn": true,
+      "explanation": "NBC's experimental New York station showed Brooklyn's home game against Philadelphia.",
+      "tags": [
+        "famous-games",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-018",
+      "difficulty": "expert",
+      "prompt": "Which player, chosen second in the 1936 draft, was the first draftee to sign and play in the NFL?",
+      "answer": "Riley Smith",
+      "aliases": [
+        "Smith"
+      ],
+      "distractors": [
+        "Joe Stydahar",
+        "Tuffy Leemans",
+        "Danny Fortmann"
+      ],
+      "fillIn": true,
+      "explanation": "Boston chose him from Alabama after Jay Berwanger had gone first.",
+      "tags": [
+        "draft",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-019",
+      "difficulty": "expert",
+      "prompt": "Which war hero and former governor of South Dakota became AFL commissioner in 1959?",
+      "answer": "Joe Foss",
+      "aliases": [
+        "Foss"
+      ],
+      "distractors": [
+        "Milt Woodard",
+        "Al Davis",
+        "Barron Hilton"
+      ],
+      "fillIn": true,
+      "explanation": "He resigned in April 1966, two months before the merger was announced.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-020",
+      "difficulty": "expert",
+      "prompt": "Who became the first Black game official in the NFL, in 1965?",
+      "answer": "Burl Toler",
+      "aliases": [
+        "Toler"
+      ],
+      "distractors": [
+        "Johnny Grier",
+        "Emlen Tunnell",
+        "Buddy Young"
+      ],
+      "fillIn": true,
+      "explanation": "He began as a field judge that September.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Giants defensive back was the first Black player to enter the Pro Football Hall of Fame, in 1967?",
+      "answer": "Emlen Tunnell",
+      "aliases": [
+        "Tunnell"
+      ],
+      "distractors": [
+        "Dick Lane",
+        "Marion Motley",
+        "Willie Brown"
+      ],
+      "fillIn": true,
+      "explanation": "He also played for Green Bay at the end of his career.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-022",
+      "difficulty": "expert",
+      "prompt": "Whose company, Blair Motion Pictures, was bought by the league and became NFL Films?",
+      "answer": "Ed Sabol",
+      "aliases": [
+        "Sabol"
+      ],
+      "distractors": [
+        "John Facenda",
+        "Roone Arledge",
+        "Tex Schramm"
+      ],
+      "fillIn": true,
+      "explanation": "The teams agreed to buy it in the 1960s, and it was given its new name.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-023",
+      "difficulty": "expert",
+      "prompt": "Who was pro football's first soccer-style kicker, signed by Buffalo in 1964?",
+      "answer": "Pete Gogolak",
+      "aliases": [
+        "Gogolak"
+      ],
+      "distractors": [
+        "Jan Stenerud",
+        "Garo Yepremian",
+        "Lou Groza"
+      ],
+      "fillIn": true,
+      "explanation": "Born in Hungary, he had kicked for Cornell University.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Pennsylvania town was the base of the NFL's Dallas Texans late in 1952?",
+      "answer": "Hershey",
+      "aliases": [],
+      "distractors": [
+        "Allentown",
+        "Bethlehem",
+        "Reading"
+      ],
+      "fillIn": true,
+      "explanation": "The owners had handed the club back to the league, which ran it as a road team.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nfl-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Michigan State lineman was the first pick of the first combined AFL-NFL draft, in 1967?",
+      "answer": "Bubba Smith",
+      "aliases": [
+        "Smith",
+        "Charles \"Bubba\" Smith"
+      ],
+      "distractors": [
+        "Alan Page",
+        "Gene Washington",
+        "George Webster"
+      ],
+      "fillIn": true,
+      "explanation": "The Baltimore Colts made the choice.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nfl-x-026",
+      "difficulty": "expert",
+      "prompt": "Which rookie quarterback led the Cleveland Rams to the 1945 NFL title?",
+      "answer": "Bob Waterfield",
+      "aliases": [
+        "Waterfield"
+      ],
+      "distractors": [
+        "Norm Van Brocklin",
+        "Otto Graham",
+        "Sid Luckman"
+      ],
+      "fillIn": true,
+      "explanation": "The team beat Washington 15-14, then moved to Los Angeles.",
+      "tags": [
+        "famous-games",
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Cowboys defensive end shared the MVP award of Super Bowl XII with Randy White?",
+      "answer": "Harvey Martin",
+      "aliases": [
+        "Martin"
+      ],
+      "distractors": [
+        "Jethro Pugh",
+        "Ed Jones",
+        "Bob Lilly"
+      ],
+      "fillIn": true,
+      "explanation": "Dallas beat Denver 27-10 in the first Super Bowl played indoors.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Miami safety was the MVP of Super Bowl VII?",
+      "answer": "Jake Scott",
+      "aliases": [
+        "Scott"
+      ],
+      "distractors": [
+        "Dick Anderson",
+        "Curtis Johnson",
+        "Lloyd Mumphord"
+      ],
+      "fillIn": true,
+      "explanation": "He made two interceptions, one of them in the end zone.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-x-029",
+      "difficulty": "expert",
+      "prompt": "Which safety was named MVP of Super Bowl XXXVII, played in January 2003?",
+      "answer": "Dexter Jackson",
+      "aliases": [
+        "Jackson"
+      ],
+      "distractors": [
+        "John Lynch",
+        "Ronde Barber",
+        "Dwight Smith"
+      ],
+      "fillIn": true,
+      "explanation": "He intercepted two passes in the first half against Oakland.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Dallas cornerback was the MVP of Super Bowl XXX?",
+      "answer": "Larry Brown",
+      "aliases": [
+        "Brown"
+      ],
+      "distractors": [
+        "Darren Woodson",
+        "Kevin Smith",
+        "Deion Sanders"
+      ],
+      "fillIn": true,
+      "explanation": "He made two second-half interceptions against Pittsburgh.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-x-031",
+      "difficulty": "expert",
+      "prompt": "Which Seattle linebacker was the MVP of Super Bowl XLVIII?",
+      "answer": "Malcolm Smith",
+      "aliases": [
+        "Smith"
+      ],
+      "distractors": [
+        "Bobby Wagner",
+        "K. J. Wright",
+        "Bruce Irvin"
+      ],
+      "fillIn": true,
+      "explanation": "He returned an interception for a touchdown against Denver.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-x-032",
+      "difficulty": "expert",
+      "prompt": "Which Giants running back was the MVP of Super Bowl XXV?",
+      "answer": "Ottis Anderson",
+      "aliases": [
+        "Anderson",
+        "O. J. Anderson"
+      ],
+      "distractors": [
+        "Joe Morris",
+        "Dave Meggett",
+        "Rodney Hampton"
+      ],
+      "fillIn": true,
+      "explanation": "He ran for 102 yards as New York held on to beat Buffalo 20-19.",
+      "tags": [
+        "super-bowl"
+      ]
+    },
+    {
+      "id": "nfl-x-033",
+      "difficulty": "expert",
+      "prompt": "Which Rams linebacker tackled Kevin Dyson a yard short of the goal line to end Super Bowl XXXIV?",
+      "answer": "Mike Jones",
+      "aliases": [
+        "Jones"
+      ],
+      "distractors": [
+        "London Fletcher",
+        "Todd Collins",
+        "Charlie Clemons"
+      ],
+      "fillIn": true,
+      "explanation": "Tennessee had needed a touchdown and extra point to force overtime.",
+      "tags": [
+        "super-bowl",
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-x-034",
+      "difficulty": "expert",
+      "prompt": "Which Washington kicker was the NFL's most valuable player for the 1982 season?",
+      "answer": "Mark Moseley",
+      "aliases": [
+        "Moseley"
+      ],
+      "distractors": [
+        "Jess Atkinson",
+        "Curt Knight",
+        "Chip Lohmiller"
+      ],
+      "fillIn": true,
+      "explanation": "He made 20 of his 21 field-goal attempts in the strike-shortened season.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-035",
+      "difficulty": "expert",
+      "prompt": "Which defensive tackle, later a state Supreme Court justice, was NFL MVP for 1971?",
+      "answer": "Alan Page",
+      "aliases": [
+        "Page"
+      ],
+      "distractors": [
+        "Merlin Olsen",
+        "Bob Lilly",
+        "Carl Eller"
+      ],
+      "fillIn": true,
+      "explanation": "He sat on Minnesota's highest court from 1993 to 2015.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Hall of Fame tackle became head coach of the Los Angeles Raiders in 1989?",
+      "answer": "Art Shell",
+      "aliases": [
+        "Shell"
+      ],
+      "distractors": [
+        "Gene Upshaw",
+        "Willie Brown",
+        "Tom Flores"
+      ],
+      "fillIn": true,
+      "explanation": "He was the NFL's first Black head coach since the 1920s.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-x-037",
+      "difficulty": "expert",
+      "prompt": "Whose catch in a December 1977 Raiders playoff win in Baltimore is called the \"Ghost to the Post\"?",
+      "answer": "Dave Casper",
+      "aliases": [
+        "Casper"
+      ],
+      "distractors": [
+        "Cliff Branch",
+        "Fred Biletnikoff",
+        "Mark van Eeghen"
+      ],
+      "fillIn": true,
+      "explanation": "The tight end shared his surname with a cartoon ghost.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-x-038",
+      "difficulty": "expert",
+      "prompt": "Which Cleveland quarterback was intercepted on \"Red Right 88\" in a January 1981 playoff game?",
+      "answer": "Brian Sipe",
+      "aliases": [
+        "Sipe"
+      ],
+      "distractors": [
+        "Bernie Kosar",
+        "Paul McDonald",
+        "Mike Phipps"
+      ],
+      "fillIn": true,
+      "explanation": "Oakland's Mike Davis caught the ball in the end zone to seal a 14-12 win.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-x-039",
+      "difficulty": "expert",
+      "prompt": "Whose \"Sea of Hands\" touchdown catch for Oakland beat Miami in a December 1974 playoff game?",
+      "answer": "Clarence Davis",
+      "aliases": [
+        "Davis"
+      ],
+      "distractors": [
+        "Cliff Branch",
+        "Fred Biletnikoff",
+        "Marv Hubbard"
+      ],
+      "fillIn": true,
+      "explanation": "Ken Stabler threw the pass as he was being tackled.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Patriots kicker made the only field goal of the 1982 \"Snowplow Game\"?",
+      "answer": "John Smith",
+      "aliases": [
+        "Smith"
+      ],
+      "distractors": [
+        "Tony Franklin",
+        "Adam Vinatieri",
+        "Gino Cappelletti"
+      ],
+      "fillIn": false,
+      "explanation": "A worker on a tractor cleared a spot for him, and New England beat Miami 3-0.",
+      "tags": [
+        "famous-games"
+      ]
+    },
+    {
+      "id": "nfl-x-041",
+      "difficulty": "expert",
+      "prompt": "Which kicker made a 57-yard \"fair catch kick\" for the Chargers in December 2024?",
+      "answer": "Cameron Dicker",
+      "aliases": [
+        "Dicker"
+      ],
+      "distractors": [
+        "Dustin Hopkins",
+        "Ryan Succop",
+        "Wil Lutz"
+      ],
+      "fillIn": true,
+      "explanation": "The rule lets a team try a free kick for three points right after a fair catch.",
+      "tags": [
+        "famous-games",
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-x-042",
+      "difficulty": "expert",
+      "prompt": "What does an NFL official signal by placing both hands on top of his head?",
+      "answer": "Too many men on the field",
+      "aliases": [],
+      "distractors": [
+        "Loss of down",
+        "Ineligible receiver downfield",
+        "Pass interference"
+      ],
+      "fillIn": false,
+      "explanation": "Illegal substitution is shown in the same way.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-x-043",
+      "difficulty": "expert",
+      "prompt": "What air pressure do NFL rules require for the ball, in pounds per square inch?",
+      "answer": "12.5 to 13.5",
+      "aliases": [],
+      "distractors": [
+        "9.5 to 10.5",
+        "10.5 to 11.5",
+        "14.5 to 15.5"
+      ],
+      "fillIn": false,
+      "explanation": "The air goes into a urethane bladder inside the leather case.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nfl-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Hall of Fame cornerback of the 1950s and 1960s was nicknamed \"Night Train\"?",
+      "answer": "Dick Lane",
+      "aliases": [
+        "Lane",
+        "Dick \"Night Train\" Lane",
+        "Richard Lane"
+      ],
+      "distractors": [
+        "Herb Adderley",
+        "Willie Brown",
+        "Mel Blount"
+      ],
+      "fillIn": true,
+      "explanation": "He played for the Rams, the Chicago Cardinals and the Detroit Lions.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Rams receiver's unusual running style earned him the nickname \"Crazylegs\"?",
+      "answer": "Elroy Hirsch",
+      "aliases": [
+        "Hirsch",
+        "Elroy \"Crazylegs\" Hirsch"
+      ],
+      "distractors": [
+        "Tom Fears",
+        "Jack Snow",
+        "Bob Boyd"
+      ],
+      "fillIn": true,
+      "explanation": "He starred on the Los Angeles team that won the 1951 NFL title.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-x-046",
+      "difficulty": "expert",
+      "prompt": "Which Raiders quarterback was nicknamed \"The Mad Bomber\"?",
+      "answer": "Daryle Lamonica",
+      "aliases": [
+        "Lamonica",
+        "Daryl Lamonica"
+      ],
+      "distractors": [
+        "Ken Stabler",
+        "George Blanda",
+        "Tom Flores"
+      ],
+      "fillIn": true,
+      "explanation": "Oakland acquired him from Buffalo in 1967, and he led it to Super Bowl II that season.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nfl-x-047",
+      "difficulty": "expert",
+      "prompt": "Which NFL rushing leader of 1938 later became a US Supreme Court justice?",
+      "answer": "Byron White",
+      "aliases": [
+        "Whizzer White",
+        "White",
+        "Byron \"Whizzer\" White"
+      ],
+      "distractors": [
+        "Cliff Battles",
+        "Tuffy Leemans",
+        "Clarke Hinkle"
+      ],
+      "fillIn": true,
+      "explanation": "He was a rookie with Pittsburgh when he led the league.",
+      "tags": [
+        "players",
+        "early-days"
+      ]
+    },
+    {
+      "id": "nfl-x-048",
+      "difficulty": "expert",
+      "prompt": "Who called the play-by-play in the first season of Monday Night Football, in 1970?",
+      "answer": "Keith Jackson",
+      "aliases": [
+        "Jackson"
+      ],
+      "distractors": [
+        "Frank Gifford",
+        "Al Michaels",
+        "Curt Gowdy"
+      ],
+      "fillIn": true,
+      "explanation": "Howard Cosell and Don Meredith worked alongside him in the booth.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nfl-x-049",
+      "difficulty": "expert",
+      "prompt": "Which coach won league titles with both the Baltimore Colts and the New York Jets?",
+      "answer": "Weeb Ewbank",
+      "aliases": [
+        "Ewbank"
+      ],
+      "distractors": [
+        "Don Shula",
+        "Sid Gillman",
+        "Hank Stram"
+      ],
+      "fillIn": true,
+      "explanation": "His Colts won the NFL title in 1958 and 1959, and his Jets won the AFL title in 1968.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nfl-x-050",
+      "difficulty": "expert",
+      "prompt": "Whose overtime field goal won the 1962 AFL title for the Dallas Texans?",
+      "answer": "Tommy Brooker",
+      "aliases": [
+        "Brooker"
+      ],
+      "distractors": [
+        "Gene Mingo",
+        "George Blanda",
+        "Jan Stenerud"
+      ],
+      "fillIn": true,
+      "explanation": "It ended a game against Houston that lasted almost 78 minutes.",
+      "tags": [
+        "famous-games"
+      ]
+    }
+  ]
+}

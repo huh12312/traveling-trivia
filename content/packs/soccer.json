@@ -1,0 +1,4035 @@
+{
+  "id": "soccer",
+  "name": "World Soccer",
+  "category": "sports",
+  "description": "World Cups, great clubs, legendary players and the laws of the beautiful game.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "soc-e-001",
+      "difficulty": "easy",
+      "prompt": "Which country won the 2022 men's World Cup in Qatar?",
+      "answer": "Argentina",
+      "aliases": [],
+      "distractors": [
+        "France",
+        "Croatia",
+        "Brazil"
+      ],
+      "fillIn": true,
+      "explanation": "The final finished 3-3 after extra time and was settled by a penalty shoot-out.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-002",
+      "difficulty": "easy",
+      "prompt": "Which country hosted the 2014 men's World Cup?",
+      "answer": "Brazil",
+      "aliases": [
+        "Brasil"
+      ],
+      "distractors": [
+        "South Africa",
+        "Mexico",
+        "Chile"
+      ],
+      "fillIn": true,
+      "explanation": "The final was played at the Maracanã in Rio de Janeiro.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-003",
+      "difficulty": "easy",
+      "prompt": "Which country hosted the 2018 men's World Cup?",
+      "answer": "Russia",
+      "aliases": [
+        "Russian Federation"
+      ],
+      "distractors": [
+        "Poland",
+        "Turkey",
+        "Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The opening match and the final were both played at Moscow's Luzhniki Stadium.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-004",
+      "difficulty": "easy",
+      "prompt": "How often is the men's World Cup normally held?",
+      "answer": "Every four years",
+      "aliases": [],
+      "distractors": [
+        "Every two years",
+        "Every three years",
+        "Every five years"
+      ],
+      "fillIn": false,
+      "explanation": "The 1942 and 1946 tournaments were not held because of the Second World War.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-005",
+      "difficulty": "easy",
+      "prompt": "Which country won the 2019 Women's World Cup in France?",
+      "answer": "United States",
+      "aliases": [
+        "USA",
+        "US",
+        "U.S.",
+        "U.S.A.",
+        "United States of America",
+        "America",
+        "USWNT"
+      ],
+      "distractors": [
+        "Netherlands",
+        "England",
+        "Sweden"
+      ],
+      "fillIn": true,
+      "explanation": "They won the final 2-0 in Lyon, with both goals coming in the second half.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-006",
+      "difficulty": "easy",
+      "prompt": "Which country won the 2023 Women's World Cup?",
+      "answer": "Spain",
+      "aliases": [
+        "España"
+      ],
+      "distractors": [
+        "England",
+        "Sweden",
+        "Australia"
+      ],
+      "fillIn": true,
+      "explanation": "Olga Carmona scored the only goal of the final, played in Sydney.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-007",
+      "difficulty": "easy",
+      "prompt": "Which country won the 2014 men's World Cup?",
+      "answer": "Germany",
+      "aliases": [
+        "Deutschland"
+      ],
+      "distractors": [
+        "Argentina",
+        "Netherlands",
+        "Brazil"
+      ],
+      "fillIn": true,
+      "explanation": "The final was still goalless after 90 minutes and was decided in extra time.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-008",
+      "difficulty": "easy",
+      "prompt": "Which country won the 1998 men's World Cup on home soil?",
+      "answer": "France",
+      "aliases": [],
+      "distractors": [
+        "Brazil",
+        "Italy",
+        "Croatia"
+      ],
+      "fillIn": true,
+      "explanation": "The hosts won the final 3-0 at the Stade de France.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-009",
+      "difficulty": "easy",
+      "prompt": "Which country won the 2006 men's World Cup in Germany?",
+      "answer": "Italy",
+      "aliases": [
+        "Italia"
+      ],
+      "distractors": [
+        "France",
+        "Portugal",
+        "Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The final in Berlin finished 1-1 and went to a penalty shoot-out, won 5-3.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-010",
+      "difficulty": "easy",
+      "prompt": "Which organization runs the World Cup?",
+      "answer": "FIFA",
+      "aliases": [
+        "Fédération Internationale de Football Association"
+      ],
+      "distractors": [
+        "UEFA",
+        "CONCACAF",
+        "The IOC"
+      ],
+      "fillIn": false,
+      "explanation": "Its French name translates as the International Federation of Association Football.",
+      "tags": [
+        "history",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-011",
+      "difficulty": "easy",
+      "prompt": "The Copa América is the national-team championship of which continent?",
+      "answer": "South America",
+      "aliases": [
+        "S America"
+      ],
+      "distractors": [
+        "Africa",
+        "Europe",
+        "Asia"
+      ],
+      "fillIn": true,
+      "explanation": "It was first held in 1916, in Argentina.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-e-012",
+      "difficulty": "easy",
+      "prompt": "The tournament known as AFCON is for national teams from which continent?",
+      "answer": "Africa",
+      "aliases": [],
+      "distractors": [
+        "Asia",
+        "Europe",
+        "South America"
+      ],
+      "fillIn": false,
+      "explanation": "AFCON is short for the Africa Cup of Nations, first held in 1957.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the nickname of the England women's national team?",
+      "answer": "The Lionesses",
+      "aliases": [
+        "Three Lionesses",
+        "England Lionesses"
+      ],
+      "distractors": [
+        "The Matildas",
+        "The Football Ferns",
+        "The Reggae Girlz"
+      ],
+      "fillIn": true,
+      "explanation": "England's teams wear a crest showing three lions.",
+      "tags": [
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-e-014",
+      "difficulty": "easy",
+      "prompt": "Which country hosted the 2002 men's World Cup together with South Korea?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "China",
+        "Australia",
+        "Thailand"
+      ],
+      "fillIn": true,
+      "explanation": "The final was played in Yokohama.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-015",
+      "difficulty": "easy",
+      "prompt": "Which country hosted the 2023 Women's World Cup together with Australia?",
+      "answer": "New Zealand",
+      "aliases": [
+        "NZ",
+        "Aotearoa",
+        "Aotearoa New Zealand"
+      ],
+      "distractors": [
+        "Fiji",
+        "Indonesia",
+        "Singapore"
+      ],
+      "fillIn": true,
+      "explanation": "The opening match was played at Eden Park in Auckland.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-016",
+      "difficulty": "easy",
+      "prompt": "The Camp Nou is the famous home ground of which Spanish club?",
+      "answer": "Barcelona",
+      "aliases": [
+        "FC Barcelona",
+        "Barça",
+        "Futbol Club Barcelona",
+        "Barcelona FC"
+      ],
+      "distractors": [
+        "Valencia",
+        "Sevilla",
+        "Real Betis"
+      ],
+      "fillIn": true,
+      "explanation": "The Camp Nou opened in 1957.",
+      "tags": [
+        "grounds",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-017",
+      "difficulty": "easy",
+      "prompt": "Which English club plays its home matches at Old Trafford?",
+      "answer": "Manchester United",
+      "aliases": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd",
+        "Man U",
+        "MUFC",
+        "Manchester United FC"
+      ],
+      "distractors": [
+        "Everton",
+        "Leeds United",
+        "Aston Villa"
+      ],
+      "fillIn": true,
+      "explanation": "The ground opened in 1910 and is nicknamed the Theatre of Dreams.",
+      "tags": [
+        "grounds",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-018",
+      "difficulty": "easy",
+      "prompt": "Which English club has Anfield as its home ground?",
+      "answer": "Liverpool",
+      "aliases": [
+        "Liverpool FC",
+        "LFC"
+      ],
+      "distractors": [
+        "Newcastle United",
+        "Leeds United",
+        "Aston Villa"
+      ],
+      "fillIn": true,
+      "explanation": "One famous stand at Anfield is called the Kop.",
+      "tags": [
+        "grounds",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-019",
+      "difficulty": "easy",
+      "prompt": "Which London club is nicknamed the Gunners?",
+      "answer": "Arsenal",
+      "aliases": [
+        "Arsenal FC"
+      ],
+      "distractors": [
+        "Chelsea",
+        "West Ham United",
+        "Crystal Palace"
+      ],
+      "fillIn": true,
+      "explanation": "The club was formed in 1886 by workers at a munitions factory in Woolwich.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-020",
+      "difficulty": "easy",
+      "prompt": "Which London club plays its home matches at Stamford Bridge?",
+      "answer": "Chelsea",
+      "aliases": [
+        "Chelsea FC",
+        "CFC"
+      ],
+      "distractors": [
+        "Fulham",
+        "Crystal Palace",
+        "Tottenham Hotspur"
+      ],
+      "fillIn": true,
+      "explanation": "The club has played there since it was founded in 1905.",
+      "tags": [
+        "grounds",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the top men's soccer league in Germany called?",
+      "answer": "Bundesliga",
+      "aliases": [
+        "Die Bundesliga",
+        "German Bundesliga"
+      ],
+      "distractors": [
+        "Eredivisie",
+        "Ligue 1",
+        "Serie A"
+      ],
+      "fillIn": true,
+      "explanation": "Its first season was 1963–64.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-022",
+      "difficulty": "easy",
+      "prompt": "Ajax is a famous club from which Dutch city?",
+      "answer": "Amsterdam",
+      "aliases": [],
+      "distractors": [
+        "Utrecht",
+        "Eindhoven",
+        "Groningen"
+      ],
+      "fillIn": true,
+      "explanation": "The club was founded in 1900 and is named after a hero of Greek myth.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-023",
+      "difficulty": "easy",
+      "prompt": "The San Siro stadium stands in which Italian city?",
+      "answer": "Milan",
+      "aliases": [
+        "Milano"
+      ],
+      "distractors": [
+        "Rome",
+        "Naples",
+        "Florence"
+      ],
+      "fillIn": true,
+      "explanation": "It opened in 1926 and is officially named after Giuseppe Meazza.",
+      "tags": [
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-e-024",
+      "difficulty": "easy",
+      "prompt": "Which French club signed Neymar from Barcelona in 2017?",
+      "answer": "Paris Saint-Germain",
+      "aliases": [
+        "PSG",
+        "Paris SG",
+        "Paris St Germain",
+        "Paris Saint Germain FC",
+        "Paris St-G"
+      ],
+      "distractors": [
+        "Marseille",
+        "Monaco",
+        "Lyon"
+      ],
+      "fillIn": true,
+      "explanation": "The club was founded in 1970 and plays at the Parc des Princes.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-025",
+      "difficulty": "easy",
+      "prompt": "What name has England's top men's division had since it was launched in 1992?",
+      "answer": "Premier League",
+      "aliases": [
+        "English Premier League",
+        "EPL",
+        "Premiership",
+        "FA Premier League",
+        "The Prem"
+      ],
+      "distractors": [
+        "Championship",
+        "League One",
+        "National League"
+      ],
+      "fillIn": true,
+      "explanation": "It replaced the old First Division as the top level of English soccer.",
+      "tags": [
+        "clubs",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-e-026",
+      "difficulty": "easy",
+      "prompt": "Which club is Celtic's great rival in Glasgow's \"Old Firm\" derby?",
+      "answer": "Rangers",
+      "aliases": [
+        "Glasgow Rangers",
+        "Rangers FC"
+      ],
+      "distractors": [
+        "Aberdeen",
+        "Hibernian",
+        "Dundee United"
+      ],
+      "fillIn": true,
+      "explanation": "Rangers traditionally play in blue, and Celtic in green and white hoops.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-027",
+      "difficulty": "easy",
+      "prompt": "What new name was given to Europe's top club competition, the European Cup, in 1992?",
+      "answer": "Champions League",
+      "aliases": [
+        "UEFA Champions League",
+        "UCL"
+      ],
+      "distractors": [
+        "Europa League",
+        "Super League",
+        "Conference League"
+      ],
+      "fillIn": true,
+      "explanation": "The European Cup had been played since the 1955–56 season.",
+      "tags": [
+        "european-club-cups",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-e-028",
+      "difficulty": "easy",
+      "prompt": "Which Spanish club plays its home matches at the Santiago Bernabéu Stadium?",
+      "answer": "Real Madrid",
+      "aliases": [
+        "Real Madrid CF",
+        "Real Madrid FC"
+      ],
+      "distractors": [
+        "Valencia",
+        "Sevilla",
+        "Villarreal"
+      ],
+      "fillIn": true,
+      "explanation": "The ground is named after a former player and president of the club.",
+      "tags": [
+        "grounds",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-029",
+      "difficulty": "easy",
+      "prompt": "What is the traditional color of Manchester City's home shirts?",
+      "answer": "Sky blue",
+      "aliases": [
+        "Light blue",
+        "Blue",
+        "Pale blue"
+      ],
+      "distractors": [
+        "Red",
+        "Green",
+        "White"
+      ],
+      "fillIn": false,
+      "explanation": "The club took the name Manchester City in 1894.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-030",
+      "difficulty": "easy",
+      "prompt": "What is the traditional color of Liverpool's home shirts?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "White",
+        "Yellow"
+      ],
+      "fillIn": false,
+      "explanation": "Liverpool changed from red shirts and white shorts to an all-red home kit in the 1960s.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-031",
+      "difficulty": "easy",
+      "prompt": "Which Argentine forward, famous for wearing number 10 at Barcelona, left the club in 2021?",
+      "answer": "Lionel Messi",
+      "aliases": [
+        "Messi",
+        "Leo Messi",
+        "Lionel Andrés Messi"
+      ],
+      "distractors": [
+        "Ángel Di María",
+        "Sergio Agüero",
+        "Gonzalo Higuaín"
+      ],
+      "fillIn": true,
+      "explanation": "He had made his league debut for Barcelona's first team in October 2004.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-032",
+      "difficulty": "easy",
+      "prompt": "Which Portuguese forward moved from Manchester United to Real Madrid in 2009?",
+      "answer": "Cristiano Ronaldo",
+      "aliases": [
+        "Ronaldo",
+        "CR7",
+        "C Ronaldo"
+      ],
+      "distractors": [
+        "Luís Figo",
+        "Nani",
+        "Ricardo Quaresma"
+      ],
+      "fillIn": true,
+      "explanation": "He had won the 2008 Ballon d'Or while playing for the English club.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-033",
+      "difficulty": "easy",
+      "prompt": "Which former England captain left Real Madrid to join the LA Galaxy in 2007?",
+      "answer": "David Beckham",
+      "aliases": [
+        "Beckham",
+        "Becks"
+      ],
+      "distractors": [
+        "Alan Shearer",
+        "Frank Lampard",
+        "Wayne Rooney"
+      ],
+      "fillIn": true,
+      "explanation": "He won MLS Cup with the Galaxy in 2011 and 2012.",
+      "tags": [
+        "players",
+        "united-states"
+      ]
+    },
+    {
+      "id": "soc-e-034",
+      "difficulty": "easy",
+      "prompt": "Which French forward scored a hat-trick in the 2022 World Cup final?",
+      "answer": "Kylian Mbappé",
+      "aliases": [
+        "Mbappé",
+        "Kylian Mbappe Lottin"
+      ],
+      "distractors": [
+        "Antoine Griezmann",
+        "Olivier Giroud",
+        "Ousmane Dembélé"
+      ],
+      "fillIn": true,
+      "explanation": "His eight goals also won him the tournament's Golden Boot.",
+      "tags": [
+        "players",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-035",
+      "difficulty": "easy",
+      "prompt": "Which US forward, known for wearing number 9, won the Women's World Cup in 1991 and 1999?",
+      "answer": "Mia Hamm",
+      "aliases": [
+        "Hamm",
+        "Mariel Hamm"
+      ],
+      "distractors": [
+        "Abby Wambach",
+        "Alex Morgan",
+        "Hope Solo"
+      ],
+      "fillIn": true,
+      "explanation": "She also won Olympic gold in 1996 and 2004.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-036",
+      "difficulty": "easy",
+      "prompt": "Which US player won both the Golden Ball and the Golden Boot at the 2019 Women's World Cup?",
+      "answer": "Megan Rapinoe",
+      "aliases": [
+        "Rapinoe"
+      ],
+      "distractors": [
+        "Rose Lavelle",
+        "Carli Lloyd",
+        "Tobin Heath"
+      ],
+      "fillIn": true,
+      "explanation": "She scored six goals, including a penalty in the final.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-037",
+      "difficulty": "easy",
+      "prompt": "Which position did Gianluigi Buffon play for Italy?",
+      "answer": "Goalkeeper",
+      "aliases": [
+        "Goalie",
+        "Keeper",
+        "Goaltender",
+        "GK"
+      ],
+      "distractors": [
+        "Striker",
+        "Winger",
+        "Center-back"
+      ],
+      "fillIn": false,
+      "explanation": "He won the World Cup with Italy in 2006.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-038",
+      "difficulty": "easy",
+      "prompt": "Johan Cruyff played international soccer for which country?",
+      "answer": "Netherlands",
+      "aliases": [
+        "Holland"
+      ],
+      "distractors": [
+        "Belgium",
+        "Denmark",
+        "Austria"
+      ],
+      "fillIn": true,
+      "explanation": "He won the Ballon d'Or in 1971, 1973 and 1974.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-039",
+      "difficulty": "easy",
+      "prompt": "Mohamed Salah scored for which country at the 2018 World Cup?",
+      "answer": "Egypt",
+      "aliases": [],
+      "distractors": [
+        "Morocco",
+        "Algeria",
+        "Tunisia"
+      ],
+      "fillIn": true,
+      "explanation": "He joined Liverpool from Roma in 2017.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-040",
+      "difficulty": "easy",
+      "prompt": "Which shirt number did Pelé wear at the 1970 World Cup and Maradona at the 1986 World Cup?",
+      "answer": "10",
+      "aliases": [
+        "Number 10",
+        "No 10"
+      ],
+      "distractors": [
+        "7",
+        "9",
+        "11"
+      ],
+      "fillIn": false,
+      "explanation": "It is traditionally given to a team's creative attacking player.",
+      "tags": [
+        "players",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-e-041",
+      "difficulty": "easy",
+      "prompt": "Which Norwegian striker joined Manchester City from Borussia Dortmund in 2022?",
+      "answer": "Erling Haaland",
+      "aliases": [
+        "Haaland",
+        "Erling Braut Haaland",
+        "Haland"
+      ],
+      "distractors": [
+        "Martin Ødegaard",
+        "Alexander Sørloth",
+        "Joshua King"
+      ],
+      "fillIn": true,
+      "explanation": "He scored 36 league goals in his first season in England.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-e-042",
+      "difficulty": "easy",
+      "prompt": "What color card does the referee show to send a player off?",
+      "answer": "Red",
+      "aliases": [
+        "Red card"
+      ],
+      "distractors": [
+        "Yellow",
+        "Blue",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "A second yellow card in the same match also leads to a sending-off.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the restart called when a defender sends the ball over his or her own goal line, but not into the goal?",
+      "answer": "Corner kick",
+      "aliases": [
+        "Corner"
+      ],
+      "distractors": [
+        "Goal kick",
+        "Throw-in",
+        "Drop ball"
+      ],
+      "fillIn": true,
+      "explanation": "If an attacker was the last to touch it, play restarts with a goal kick instead.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-e-044",
+      "difficulty": "easy",
+      "prompt": "How long is a standard soccer match, not counting stoppage time?",
+      "answer": "90 minutes",
+      "aliases": [
+        "90",
+        "Ninety minutes"
+      ],
+      "distractors": [
+        "60 minutes",
+        "80 minutes",
+        "100 minutes"
+      ],
+      "fillIn": false,
+      "explanation": "It is played in two halves of 45 minutes.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-e-045",
+      "difficulty": "easy",
+      "prompt": "In soccer officiating, what does VAR stand for?",
+      "answer": "Video assistant referee",
+      "aliases": [
+        "Video assistant refereeing"
+      ],
+      "distractors": [
+        "Video action replay",
+        "Visual assistance review",
+        "Verified action record"
+      ],
+      "fillIn": false,
+      "explanation": "The system was written into the Laws of the Game in 2018.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-e-046",
+      "difficulty": "easy",
+      "prompt": "How is the ball put back into play after it has crossed the touchline at the side of the field?",
+      "answer": "Throw-in",
+      "aliases": [
+        "Throw"
+      ],
+      "distractors": [
+        "Corner kick",
+        "Goal kick",
+        "Penalty kick"
+      ],
+      "fillIn": true,
+      "explanation": "A goal cannot be scored directly from one.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-e-047",
+      "difficulty": "easy",
+      "prompt": "What is it called when a player puts the ball into his or her own team's net?",
+      "answer": "Own goal",
+      "aliases": [
+        "OG"
+      ],
+      "distractors": [
+        "Golden goal",
+        "Away goal",
+        "Open goal"
+      ],
+      "fillIn": true,
+      "explanation": "It counts as a goal for the other team.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-e-048",
+      "difficulty": "easy",
+      "prompt": "Which top-level men's professional league in the United States played its first season in 1996?",
+      "answer": "Major League Soccer",
+      "aliases": [
+        "MLS"
+      ],
+      "distractors": [
+        "North American Soccer League",
+        "United Soccer League",
+        "Women's United Soccer Association"
+      ],
+      "fillIn": true,
+      "explanation": "Its creation was promised as part of the US bid to stage the 1994 World Cup.",
+      "tags": [
+        "united-states"
+      ]
+    },
+    {
+      "id": "soc-e-049",
+      "difficulty": "easy",
+      "prompt": "Which city's MLS club is called the Galaxy?",
+      "answer": "Los Angeles",
+      "aliases": [
+        "LA",
+        "L.A."
+      ],
+      "distractors": [
+        "Seattle",
+        "Chicago",
+        "Dallas"
+      ],
+      "fillIn": true,
+      "explanation": "The club was one of ten that took part in the first MLS season.",
+      "tags": [
+        "united-states",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-e-050",
+      "difficulty": "easy",
+      "prompt": "Which MLS club did Lionel Messi join in 2023?",
+      "answer": "Inter Miami",
+      "aliases": [
+        "Inter Miami CF",
+        "Miami",
+        "Club Internacional de Fútbol Miami"
+      ],
+      "distractors": [
+        "New York City FC",
+        "Orlando City",
+        "Atlanta United"
+      ],
+      "fillIn": true,
+      "explanation": "The club played its first MLS match in 2020.",
+      "tags": [
+        "united-states",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-001",
+      "difficulty": "medium",
+      "prompt": "Who scored Spain's extra-time winner in the 2010 World Cup final?",
+      "answer": "Andrés Iniesta",
+      "aliases": [
+        "Iniesta",
+        "Andres Iniesta Lujan"
+      ],
+      "distractors": [
+        "Xavi",
+        "David Villa",
+        "Fernando Torres"
+      ],
+      "fillIn": true,
+      "explanation": "Spain beat the Netherlands 1-0 in Johannesburg.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-002",
+      "difficulty": "medium",
+      "prompt": "Who came off the bench to score Germany's winning goal in the 2014 World Cup final?",
+      "answer": "Mario Götze",
+      "aliases": [
+        "Götze",
+        "Goetze",
+        "Mario Goetze"
+      ],
+      "distractors": [
+        "Thomas Müller",
+        "Miroslav Klose",
+        "Bastian Schweinsteiger"
+      ],
+      "fillIn": true,
+      "explanation": "He controlled André Schürrle's cross on his chest and volleyed in.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-003",
+      "difficulty": "medium",
+      "prompt": "What was the score when Germany beat Brazil in the 2014 World Cup semifinal?",
+      "answer": "7-1",
+      "aliases": [],
+      "distractors": [
+        "5-0",
+        "6-1",
+        "8-2"
+      ],
+      "fillIn": false,
+      "explanation": "Germany led 5-0 after half an hour in Belo Horizonte.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-004",
+      "difficulty": "medium",
+      "prompt": "Which was the first men's World Cup at which video assistant referees (VAR) were used?",
+      "answer": "2018",
+      "aliases": [
+        "Russia 2018"
+      ],
+      "distractors": [
+        "2010",
+        "2014",
+        "2022"
+      ],
+      "fillIn": false,
+      "explanation": "Law-makers approved the use of the system in March of that year.",
+      "tags": [
+        "world-cup",
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-m-005",
+      "difficulty": "medium",
+      "prompt": "Which South American country hosted and won the 1978 World Cup?",
+      "answer": "Argentina",
+      "aliases": [],
+      "distractors": [
+        "Chile",
+        "Peru",
+        "Colombia"
+      ],
+      "fillIn": true,
+      "explanation": "The hosts beat the Netherlands 3-1 after extra time in the final.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-006",
+      "difficulty": "medium",
+      "prompt": "Which Italian striker was top scorer at the 1982 World Cup with six goals?",
+      "answer": "Paolo Rossi",
+      "aliases": [
+        "Rossi"
+      ],
+      "distractors": [
+        "Marco Tardelli",
+        "Alessandro Altobelli",
+        "Bruno Conti"
+      ],
+      "fillIn": true,
+      "explanation": "He scored a hat-trick against Brazil and the first goal of the final.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-007",
+      "difficulty": "medium",
+      "prompt": "Which England striker won the Golden Boot at the 1986 World Cup?",
+      "answer": "Gary Lineker",
+      "aliases": [
+        "Lineker"
+      ],
+      "distractors": [
+        "Peter Beardsley",
+        "Bryan Robson",
+        "Trevor Francis"
+      ],
+      "fillIn": true,
+      "explanation": "His six goals included a hat-trick against Poland.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-008",
+      "difficulty": "medium",
+      "prompt": "Which country was the surprise winner of Euro 2004?",
+      "answer": "Greece",
+      "aliases": [
+        "Hellas"
+      ],
+      "distractors": [
+        "Portugal",
+        "Czech Republic",
+        "Latvia"
+      ],
+      "fillIn": true,
+      "explanation": "They beat the host nation in the opening match and again in the final.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-m-009",
+      "difficulty": "medium",
+      "prompt": "Which country won Euro 1992 after being a late replacement for Yugoslavia?",
+      "answer": "Denmark",
+      "aliases": [],
+      "distractors": [
+        "Sweden",
+        "Scotland",
+        "Germany"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Germany 2-0 in the final in Gothenburg.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-m-010",
+      "difficulty": "medium",
+      "prompt": "Which country beat England on penalties in the Euro 2020 final at Wembley?",
+      "answer": "Italy",
+      "aliases": [
+        "Italia"
+      ],
+      "distractors": [
+        "Spain",
+        "Belgium",
+        "Denmark"
+      ],
+      "fillIn": true,
+      "explanation": "The tournament was played in the summer of 2021 after a year's delay.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-m-011",
+      "difficulty": "medium",
+      "prompt": "Which country won Euro 2016, beating the hosts France in the final?",
+      "answer": "Portugal",
+      "aliases": [],
+      "distractors": [
+        "Wales",
+        "Germany",
+        "Iceland"
+      ],
+      "fillIn": true,
+      "explanation": "Eder scored the only goal in extra time.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Dutch striker volleyed a famous goal from a tight angle in the Euro 1988 final?",
+      "answer": "Marco van Basten",
+      "aliases": [
+        "Van Basten",
+        "Basten"
+      ],
+      "distractors": [
+        "Ruud Gullit",
+        "Frank Rijkaard",
+        "Dennis Bergkamp"
+      ],
+      "fillIn": true,
+      "explanation": "The Netherlands beat the Soviet Union 2-0 in Munich.",
+      "tags": [
+        "continental-cups",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-013",
+      "difficulty": "medium",
+      "prompt": "Which Brazilian scored the deciding shoot-out penalty in the men's soccer final at the 2016 Olympics?",
+      "answer": "Neymar",
+      "aliases": [
+        "Neymar Jr",
+        "Neymar Junior",
+        "Neymar da Silva Santos"
+      ],
+      "distractors": [
+        "Gabriel Jesus",
+        "Marquinhos",
+        "Douglas Costa"
+      ],
+      "fillIn": true,
+      "explanation": "Brazil beat Germany at the Maracanã to win Olympic gold.",
+      "tags": [
+        "continental-cups",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-014",
+      "difficulty": "medium",
+      "prompt": "Which country became the first African team to reach a men's World Cup semifinal, in 2022?",
+      "answer": "Morocco",
+      "aliases": [
+        "Maroc"
+      ],
+      "distractors": [
+        "Senegal",
+        "Ghana",
+        "Cameroon"
+      ],
+      "fillIn": true,
+      "explanation": "They knocked out Spain and Portugal on the way.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-015",
+      "difficulty": "medium",
+      "prompt": "Which country's men's team is nicknamed the Indomitable Lions?",
+      "answer": "Cameroon",
+      "aliases": [
+        "Cameroun"
+      ],
+      "distractors": [
+        "Nigeria",
+        "Ivory Coast",
+        "Algeria"
+      ],
+      "fillIn": true,
+      "explanation": "They reached the World Cup quarterfinals in 1990.",
+      "tags": [
+        "continental-cups",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-016",
+      "difficulty": "medium",
+      "prompt": "Which country beat the United States on penalties in the 2011 Women's World Cup final?",
+      "answer": "Japan",
+      "aliases": [
+        "Nadeshiko Japan"
+      ],
+      "distractors": [
+        "Brazil",
+        "Germany",
+        "Sweden"
+      ],
+      "fillIn": true,
+      "explanation": "The final in Frankfurt finished 2-2 after extra time.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-017",
+      "difficulty": "medium",
+      "prompt": "Who scored three goals in the first 16 minutes of the 2015 Women's World Cup final?",
+      "answer": "Carli Lloyd",
+      "aliases": [
+        "Lloyd"
+      ],
+      "distractors": [
+        "Alex Morgan",
+        "Abby Wambach",
+        "Lauren Holiday"
+      ],
+      "fillIn": true,
+      "explanation": "The third was hit from the halfway line in a 5-2 win over Japan.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-018",
+      "difficulty": "medium",
+      "prompt": "Which country hosted the 2015 Women's World Cup?",
+      "answer": "Canada",
+      "aliases": [],
+      "distractors": [
+        "Germany",
+        "Sweden",
+        "China"
+      ],
+      "fillIn": true,
+      "explanation": "All the matches were played on artificial turf, and the final was in Vancouver.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-019",
+      "difficulty": "medium",
+      "prompt": "In which city did Liverpool come back from 3-0 down to win the 2005 Champions League final?",
+      "answer": "Istanbul",
+      "aliases": [],
+      "distractors": [
+        "Athens",
+        "Moscow",
+        "Glasgow"
+      ],
+      "fillIn": true,
+      "explanation": "AC Milan led 3-0 at half-time, but Liverpool won on penalties.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-m-020",
+      "difficulty": "medium",
+      "prompt": "Which substitute scored Manchester United's stoppage-time winner in the 1999 Champions League final?",
+      "answer": "Ole Gunnar Solskjær",
+      "aliases": [
+        "Solskjaer",
+        "Solskjar",
+        "Solskjer"
+      ],
+      "distractors": [
+        "Andy Cole",
+        "Dwight Yorke",
+        "Ryan Giggs"
+      ],
+      "fillIn": true,
+      "explanation": "United had trailed Bayern Munich 1-0 when the 90 minutes were up in Barcelona.",
+      "tags": [
+        "european-club-cups",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-021",
+      "difficulty": "medium",
+      "prompt": "Which club was the surprise winner of England's Premier League in 2015–16?",
+      "answer": "Leicester City",
+      "aliases": [
+        "Leicester",
+        "LCFC"
+      ],
+      "distractors": [
+        "Southampton",
+        "Everton",
+        "West Ham United"
+      ],
+      "fillIn": true,
+      "explanation": "Claudio Ranieri was the manager and Jamie Vardy scored 24 league goals.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-022",
+      "difficulty": "medium",
+      "prompt": "By what nickname is the Arsenal team that went unbeaten through the 2003–04 league season known?",
+      "answer": "The Invincibles",
+      "aliases": [],
+      "distractors": [
+        "The Galácticos",
+        "The Busby Babes",
+        "The Crazy Gang"
+      ],
+      "fillIn": true,
+      "explanation": "They won 26 and drew 12 of their 38 league matches.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-023",
+      "difficulty": "medium",
+      "prompt": "What is the match between Real Madrid and Barcelona known as?",
+      "answer": "El Clásico",
+      "aliases": [
+        "Clasico",
+        "The Classic",
+        "El Classico"
+      ],
+      "distractors": [
+        "Derby della Madonnina",
+        "Der Klassiker",
+        "The Old Firm"
+      ],
+      "fillIn": true,
+      "explanation": "The Spanish name means \"The Classic\".",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Buenos Aires club, known for blue and yellow, plays at the ground nicknamed La Bombonera?",
+      "answer": "Boca Juniors",
+      "aliases": [
+        "Boca",
+        "CA Boca Juniors"
+      ],
+      "distractors": [
+        "San Lorenzo",
+        "Racing Club",
+        "Huracán"
+      ],
+      "fillIn": true,
+      "explanation": "The nickname of the ground means \"the chocolate box\".",
+      "tags": [
+        "clubs",
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-m-025",
+      "difficulty": "medium",
+      "prompt": "Which German club's fans fill the standing terrace known as the Yellow Wall?",
+      "answer": "Borussia Dortmund",
+      "aliases": [
+        "Dortmund",
+        "BVB",
+        "BVB Dortmund"
+      ],
+      "distractors": [
+        "Schalke 04",
+        "VfB Stuttgart",
+        "Bayer Leverkusen"
+      ],
+      "fillIn": true,
+      "explanation": "The club plays in black and yellow.",
+      "tags": [
+        "clubs",
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-m-026",
+      "difficulty": "medium",
+      "prompt": "Which Turin club is nicknamed the Old Lady?",
+      "answer": "Juventus",
+      "aliases": [
+        "Juve",
+        "Juventus FC"
+      ],
+      "distractors": [
+        "Sampdoria",
+        "Fiorentina",
+        "Lazio"
+      ],
+      "fillIn": true,
+      "explanation": "The club's name is Latin for \"youth\".",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-027",
+      "difficulty": "medium",
+      "prompt": "Which Italian club won its first two league titles, in 1987 and 1990, with Diego Maradona in the team?",
+      "answer": "Napoli",
+      "aliases": [
+        "SSC Napoli",
+        "Naples"
+      ],
+      "distractors": [
+        "Roma",
+        "Sampdoria",
+        "Lazio"
+      ],
+      "fillIn": true,
+      "explanation": "The club's stadium was named after Maradona in 2020.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Scottish club won the 1967 European Cup with a team later called the Lisbon Lions?",
+      "answer": "Celtic",
+      "aliases": [
+        "Glasgow Celtic",
+        "Celtic FC"
+      ],
+      "distractors": [
+        "Rangers",
+        "Aberdeen",
+        "Hearts"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Inter Milan 2-1 in the final.",
+      "tags": [
+        "european-club-cups",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-029",
+      "difficulty": "medium",
+      "prompt": "Which Lisbon club, nicknamed the Eagles, won the European Cup in 1961 and 1962?",
+      "answer": "Benfica",
+      "aliases": [
+        "SL Benfica",
+        "Sport Lisboa e Benfica",
+        "Benfica Lisbon"
+      ],
+      "distractors": [
+        "Belenenses",
+        "Porto",
+        "Sporting CP"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Barcelona in the 1961 final and Real Madrid in 1962.",
+      "tags": [
+        "european-club-cups",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-030",
+      "difficulty": "medium",
+      "prompt": "Which English club won the European Cup in both 1979 and 1980?",
+      "answer": "Nottingham Forest",
+      "aliases": [
+        "Forest",
+        "Notts Forest",
+        "Nottm Forest"
+      ],
+      "distractors": [
+        "Aston Villa",
+        "Leeds United",
+        "Derby County"
+      ],
+      "fillIn": true,
+      "explanation": "The club had won promotion from the Second Division only in 1977.",
+      "tags": [
+        "european-club-cups",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-031",
+      "difficulty": "medium",
+      "prompt": "Which English club, nicknamed the Magpies, plays at St James' Park?",
+      "answer": "Newcastle United",
+      "aliases": [
+        "Newcastle",
+        "Newcastle Utd",
+        "NUFC"
+      ],
+      "distractors": [
+        "Sunderland",
+        "Middlesbrough",
+        "Leeds United"
+      ],
+      "fillIn": true,
+      "explanation": "The club plays in black and white stripes.",
+      "tags": [
+        "clubs",
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-m-032",
+      "difficulty": "medium",
+      "prompt": "Which English club is nicknamed the Toffees?",
+      "answer": "Everton",
+      "aliases": [
+        "Everton FC"
+      ],
+      "distractors": [
+        "Burnley",
+        "Blackburn Rovers",
+        "Bolton Wanderers"
+      ],
+      "fillIn": true,
+      "explanation": "The club was a founder member of the Football League in 1888.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Ivory Coast striker scored the equalizer and the winning shoot-out penalty for Chelsea in the 2012 Champions League final?",
+      "answer": "Didier Drogba",
+      "aliases": [
+        "Drogba"
+      ],
+      "distractors": [
+        "Salomon Kalou",
+        "Yaya Touré",
+        "Samuel Eto'o"
+      ],
+      "fillIn": true,
+      "explanation": "Chelsea beat Bayern Munich in Bayern's own stadium.",
+      "tags": [
+        "players",
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-m-034",
+      "difficulty": "medium",
+      "prompt": "Which player headed two goals for France in the 1998 World Cup final?",
+      "answer": "Zinedine Zidane",
+      "aliases": [
+        "Zidane",
+        "Zizou"
+      ],
+      "distractors": [
+        "Thierry Henry",
+        "Didier Deschamps",
+        "Youri Djorkaeff"
+      ],
+      "fillIn": true,
+      "explanation": "Both came from corners in the first half.",
+      "tags": [
+        "players",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-035",
+      "difficulty": "medium",
+      "prompt": "Which Croatian midfielder won the 2018 Ballon d'Or?",
+      "answer": "Luka Modrić",
+      "aliases": [
+        "Modrić"
+      ],
+      "distractors": [
+        "Ivan Rakitić",
+        "Mateo Kovačić",
+        "Marcelo Brozović"
+      ],
+      "fillIn": true,
+      "explanation": "He also won the Golden Ball at that year's World Cup.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-036",
+      "difficulty": "medium",
+      "prompt": "Which Barcelona player won the 2021 Ballon d'Or for women?",
+      "answer": "Alexia Putellas",
+      "aliases": [
+        "Putellas",
+        "Alexia"
+      ],
+      "distractors": [
+        "Jennifer Hermoso",
+        "Patricia Guijarro",
+        "Caroline Graham Hansen"
+      ],
+      "fillIn": true,
+      "explanation": "She won the award again in 2022.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-037",
+      "difficulty": "medium",
+      "prompt": "Which Brazilian forward won the FIFA World Player of the Year award for women five years in a row, 2006 to 2010?",
+      "answer": "Marta",
+      "aliases": [
+        "Marta Vieira da Silva",
+        "Marta Vieira"
+      ],
+      "distractors": [
+        "Formiga",
+        "Cristiane",
+        "Sissi"
+      ],
+      "fillIn": true,
+      "explanation": "She also won FIFA's award for the best women's player in 2018.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-m-038",
+      "difficulty": "medium",
+      "prompt": "Which manager described himself as \"a special one\" when he arrived at Chelsea in 2004?",
+      "answer": "José Mourinho",
+      "aliases": [
+        "Mourinho"
+      ],
+      "distractors": [
+        "Guus Hiddink",
+        "Carlo Ancelotti",
+        "Luiz Felipe Scolari"
+      ],
+      "fillIn": true,
+      "explanation": "He had just won the Champions League with Porto.",
+      "tags": [
+        "managers"
+      ]
+    },
+    {
+      "id": "soc-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Scottish manager was in charge of Manchester United from 1986 to 2013?",
+      "answer": "Alex Ferguson",
+      "aliases": [
+        "Ferguson",
+        "Sir Alex Ferguson",
+        "Fergie",
+        "Sir Alex"
+      ],
+      "distractors": [
+        "Matt Busby",
+        "Kenny Dalglish",
+        "David Moyes"
+      ],
+      "fillIn": true,
+      "explanation": "He had previously won the 1983 Cup Winners' Cup with Aberdeen.",
+      "tags": [
+        "managers"
+      ]
+    },
+    {
+      "id": "soc-m-040",
+      "difficulty": "medium",
+      "prompt": "Who managed Barcelona to Champions League titles in 2009 and 2011?",
+      "answer": "Pep Guardiola",
+      "aliases": [
+        "Guardiola",
+        "Josep Guardiola"
+      ],
+      "distractors": [
+        "Frank Rijkaard",
+        "Luis Enrique",
+        "Tito Vilanova"
+      ],
+      "fillIn": true,
+      "explanation": "Barcelona beat Manchester United in both finals.",
+      "tags": [
+        "managers",
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-m-041",
+      "difficulty": "medium",
+      "prompt": "Which German great was nicknamed \"Der Kaiser\"?",
+      "answer": "Franz Beckenbauer",
+      "aliases": [
+        "Beckenbauer"
+      ],
+      "distractors": [
+        "Gerd Müller",
+        "Sepp Maier",
+        "Lothar Matthäus"
+      ],
+      "fillIn": true,
+      "explanation": "He won the World Cup as a captain in 1974 and as a coach in 1990.",
+      "tags": [
+        "players",
+        "managers"
+      ]
+    },
+    {
+      "id": "soc-m-042",
+      "difficulty": "medium",
+      "prompt": "Who scored both goals for Brazil in the 2002 World Cup final?",
+      "answer": "Ronaldo",
+      "aliases": [
+        "Ronaldo Nazário",
+        "Ronaldo Luís Nazário de Lima"
+      ],
+      "distractors": [
+        "Rivaldo",
+        "Ronaldinho",
+        "Roberto Carlos"
+      ],
+      "fillIn": false,
+      "explanation": "Brazil beat Germany 2-0, and his eight goals won the Golden Boot.",
+      "tags": [
+        "players",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-043",
+      "difficulty": "medium",
+      "prompt": "How far is the penalty spot from the goal line?",
+      "answer": "12 yards",
+      "aliases": [
+        "11 meters",
+        "11 metres",
+        "12",
+        "11 m"
+      ],
+      "distractors": [
+        "10 yards",
+        "16 yards",
+        "18 yards"
+      ],
+      "fillIn": false,
+      "explanation": "The distance is about 11 meters.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-m-044",
+      "difficulty": "medium",
+      "prompt": "What was the name of the rule, used at the 1998 and 2002 World Cups, by which the first goal in extra time won the match?",
+      "answer": "Golden goal",
+      "aliases": [
+        "Golden goal rule"
+      ],
+      "distractors": [
+        "Silver goal",
+        "Away goal",
+        "Wonder goal"
+      ],
+      "fillIn": true,
+      "explanation": "The Euro 1996 and Euro 2000 finals were both decided this way.",
+      "tags": [
+        "laws-and-terms",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Italian word, meaning \"door bolt\", names a very defensive style of play?",
+      "answer": "Catenaccio",
+      "aliases": [
+        "Catenacio",
+        "Cattenaccio"
+      ],
+      "distractors": [
+        "Trequartista",
+        "Regista",
+        "Fantasista"
+      ],
+      "fillIn": true,
+      "explanation": "Inter Milan played this way under Helenio Herrera in the 1960s.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-m-046",
+      "difficulty": "medium",
+      "prompt": "What is the name for the 1970s Dutch style in which outfield players freely swapped positions?",
+      "answer": "Total Football",
+      "aliases": [
+        "Totaalvoetbal",
+        "Total soccer"
+      ],
+      "distractors": [
+        "Tiki-taka",
+        "Gegenpressing",
+        "Route One"
+      ],
+      "fillIn": true,
+      "explanation": "Rinus Michels coached it at Ajax and with the Netherlands team of 1974.",
+      "tags": [
+        "laws-and-terms",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-m-047",
+      "difficulty": "medium",
+      "prompt": "In which year was England's Football Association founded in London?",
+      "answer": "1863",
+      "aliases": [],
+      "distractors": [
+        "1848",
+        "1872",
+        "1888"
+      ],
+      "fillIn": false,
+      "explanation": "Its first meeting was held at the Freemasons' Tavern.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-m-048",
+      "difficulty": "medium",
+      "prompt": "Which FIFA president gave his name to the original World Cup trophy?",
+      "answer": "Jules Rimet",
+      "aliases": [
+        "Rimet"
+      ],
+      "distractors": [
+        "João Havelange",
+        "Stanley Rous",
+        "Rodolphe Seeldrayers"
+      ],
+      "fillIn": true,
+      "explanation": "Brazil kept the trophy after winning the tournament for a third time in 1970.",
+      "tags": [
+        "history",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-m-049",
+      "difficulty": "medium",
+      "prompt": "What nickname is used by Seattle's MLS club, which joined the league in 2009?",
+      "answer": "Sounders",
+      "aliases": [
+        "Seattle Sounders",
+        "Seattle Sounders FC",
+        "Sounders FC"
+      ],
+      "distractors": [
+        "Timbers",
+        "Rapids",
+        "Earthquakes"
+      ],
+      "fillIn": true,
+      "explanation": "An earlier team with the same nickname played in the North American Soccer League.",
+      "tags": [
+        "united-states",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-m-050",
+      "difficulty": "medium",
+      "prompt": "Which North American Soccer League club did Pelé join in 1975?",
+      "answer": "New York Cosmos",
+      "aliases": [
+        "Cosmos",
+        "NY Cosmos"
+      ],
+      "distractors": [
+        "Tampa Bay Rowdies",
+        "Los Angeles Aztecs",
+        "Portland Timbers"
+      ],
+      "fillIn": true,
+      "explanation": "He helped the club win the league title in 1977.",
+      "tags": [
+        "united-states",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-h-001",
+      "difficulty": "hard",
+      "prompt": "Which Italian forward won both the Golden Boot and the Golden Ball at the 1990 World Cup?",
+      "answer": "Salvatore Schillaci",
+      "aliases": [
+        "Schillaci",
+        "Toto Schillaci"
+      ],
+      "distractors": [
+        "Roberto Baggio",
+        "Gianluca Vialli",
+        "Andrea Carnevale"
+      ],
+      "fillIn": true,
+      "explanation": "He scored six goals as Italy finished third at home.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-002",
+      "difficulty": "hard",
+      "prompt": "Which French striker scored 13 goals at the 1958 World Cup?",
+      "answer": "Just Fontaine",
+      "aliases": [
+        "Fontaine"
+      ],
+      "distractors": [
+        "Raymond Kopa",
+        "Roger Piantoni",
+        "Jean Vincent"
+      ],
+      "fillIn": true,
+      "explanation": "Four of them came in the third-place match against West Germany.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-003",
+      "difficulty": "hard",
+      "prompt": "Who scored Uruguay's winning goal against Brazil in the deciding match of the 1950 World Cup?",
+      "answer": "Alcides Ghiggia",
+      "aliases": [
+        "Ghiggia",
+        "Alcides Edgardo Ghiggia"
+      ],
+      "distractors": [
+        "Juan Schiaffino",
+        "Obdulio Varela",
+        "Óscar Míguez"
+      ],
+      "fillIn": true,
+      "explanation": "Uruguay won 2-1 at the Maracanã after trailing.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-004",
+      "difficulty": "hard",
+      "prompt": "Which country lost to Italy in the 1934 World Cup final?",
+      "answer": "Czechoslovakia",
+      "aliases": [
+        "Czecho-Slovakia"
+      ],
+      "distractors": [
+        "Austria",
+        "Hungary",
+        "Spain"
+      ],
+      "fillIn": true,
+      "explanation": "Italy won 2-1 after extra time in Rome.",
+      "tags": [
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-h-005",
+      "difficulty": "hard",
+      "prompt": "Which country won the 1995 Women's World Cup?",
+      "answer": "Norway",
+      "aliases": [],
+      "distractors": [
+        "Germany",
+        "Sweden",
+        "China"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Germany 2-0 in the final at the Råsunda Stadium.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-h-006",
+      "difficulty": "hard",
+      "prompt": "Which country hosted the first FIFA Women's World Cup, in 1991?",
+      "answer": "China",
+      "aliases": [
+        "PR China",
+        "People's Republic of China"
+      ],
+      "distractors": [
+        "Sweden",
+        "Japan",
+        "Italy"
+      ],
+      "fillIn": false,
+      "explanation": "All the matches were played in Guangdong province.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Japan captain won the Golden Ball and the Golden Boot at the 2011 Women's World Cup?",
+      "answer": "Homare Sawa",
+      "aliases": [
+        "Sawa"
+      ],
+      "distractors": [
+        "Aya Miyama",
+        "Karina Maruyama",
+        "Nahomi Kawasumi"
+      ],
+      "fillIn": true,
+      "explanation": "She scored five goals, including a late equalizer in the final.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-008",
+      "difficulty": "hard",
+      "prompt": "Which country won the Women's Euro on home soil in 2017?",
+      "answer": "Netherlands",
+      "aliases": [
+        "Holland"
+      ],
+      "distractors": [
+        "Denmark",
+        "Germany",
+        "Sweden"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Denmark 4-2 in the final in Enschede.",
+      "tags": [
+        "womens-game",
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-h-009",
+      "difficulty": "hard",
+      "prompt": "Who scored the golden goal that won the Euro 1996 final for Germany?",
+      "answer": "Oliver Bierhoff",
+      "aliases": [
+        "Bierhoff"
+      ],
+      "distractors": [
+        "Jürgen Klinsmann",
+        "Matthias Sammer",
+        "Mehmet Scholl"
+      ],
+      "fillIn": true,
+      "explanation": "He had come on as a substitute and also scored Germany's equalizer.",
+      "tags": [
+        "continental-cups",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-010",
+      "difficulty": "hard",
+      "prompt": "Which country won the first European Championship, in 1960?",
+      "answer": "Soviet Union",
+      "aliases": [
+        "USSR",
+        "U.S.S.R.",
+        "CCCP",
+        "The Soviets"
+      ],
+      "distractors": [
+        "Yugoslavia",
+        "France",
+        "Czechoslovakia"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Yugoslavia 2-1 after extra time in Paris.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-h-011",
+      "difficulty": "hard",
+      "prompt": "Which country beat Ivory Coast on penalties to win the 2012 Africa Cup of Nations?",
+      "answer": "Zambia",
+      "aliases": [],
+      "distractors": [
+        "Ghana",
+        "Mali",
+        "Nigeria"
+      ],
+      "fillIn": false,
+      "explanation": "The final was played in Libreville, Gabon.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-h-012",
+      "difficulty": "hard",
+      "prompt": "Which country won the 2007 AFC Asian Cup, beating Saudi Arabia 1-0 in the final?",
+      "answer": "Iraq",
+      "aliases": [],
+      "distractors": [
+        "Japan",
+        "South Korea",
+        "Australia"
+      ],
+      "fillIn": false,
+      "explanation": "Captain Younis Mahmoud headed the only goal in Jakarta.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-h-013",
+      "difficulty": "hard",
+      "prompt": "Which country beat Argentina on penalties in the Copa América finals of both 2015 and 2016?",
+      "answer": "Chile",
+      "aliases": [],
+      "distractors": [
+        "Uruguay",
+        "Colombia",
+        "Paraguay"
+      ],
+      "fillIn": false,
+      "explanation": "Both finals finished goalless, the first in Santiago and the second in New Jersey.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-h-014",
+      "difficulty": "hard",
+      "prompt": "Which Uruguayan won the Golden Ball at the 2010 World Cup?",
+      "answer": "Diego Forlán",
+      "aliases": [
+        "Forlán"
+      ],
+      "distractors": [
+        "Luis Suárez",
+        "Edinson Cavani",
+        "Diego Godín"
+      ],
+      "fillIn": true,
+      "explanation": "He scored five goals as Uruguay finished fourth.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-015",
+      "difficulty": "hard",
+      "prompt": "Who scored Spain's late winning goal against England in the Euro 2024 final?",
+      "answer": "Mikel Oyarzabal",
+      "aliases": [
+        "Oyarzabal"
+      ],
+      "distractors": [
+        "Nico Williams",
+        "Dani Olmo",
+        "Álvaro Morata"
+      ],
+      "fillIn": true,
+      "explanation": "He was a second-half substitute, and Spain won 2-1 in Berlin.",
+      "tags": [
+        "continental-cups",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-016",
+      "difficulty": "hard",
+      "prompt": "Which club beat Barcelona on penalties in the 1986 European Cup final?",
+      "answer": "Steaua București",
+      "aliases": [
+        "Steaua Bucharest",
+        "Steaua",
+        "FC Steaua București"
+      ],
+      "distractors": [
+        "Red Star Belgrade",
+        "IFK Göteborg",
+        "Anderlecht"
+      ],
+      "fillIn": true,
+      "explanation": "Goalkeeper Helmuth Duckadam saved all four Barcelona penalties in the shoot-out.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Yugoslav club won the 1991 European Cup?",
+      "answer": "Red Star Belgrade",
+      "aliases": [
+        "Crvena zvezda",
+        "Red Star",
+        "Red Star Beograd"
+      ],
+      "distractors": [
+        "Partizan",
+        "Hajduk Split",
+        "Dinamo Zagreb"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Marseille on penalties in Bari after a goalless draw.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-018",
+      "difficulty": "hard",
+      "prompt": "Which West German club beat Juventus in the 1983 European Cup final?",
+      "answer": "Hamburger SV",
+      "aliases": [
+        "Hamburg",
+        "HSV",
+        "SV Hamburg",
+        "Hamburg SV"
+      ],
+      "distractors": [
+        "Bayern Munich",
+        "Werder Bremen",
+        "Borussia Dortmund"
+      ],
+      "fillIn": true,
+      "explanation": "Felix Magath scored the only goal in Athens.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Dutch club beat Benfica on penalties in the 1988 European Cup final?",
+      "answer": "PSV Eindhoven",
+      "aliases": [
+        "PSV",
+        "Philips Sport Vereniging"
+      ],
+      "distractors": [
+        "Ajax",
+        "Feyenoord",
+        "FC Twente"
+      ],
+      "fillIn": true,
+      "explanation": "The coach was Guus Hiddink.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-020",
+      "difficulty": "hard",
+      "prompt": "Which English club beat Bayern Munich 1-0 in the 1982 European Cup final?",
+      "answer": "Aston Villa",
+      "aliases": [
+        "Villa",
+        "Aston Villa FC"
+      ],
+      "distractors": [
+        "Ipswich Town",
+        "Leeds United",
+        "Everton"
+      ],
+      "fillIn": true,
+      "explanation": "Peter Withe scored the goal in Rotterdam.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-021",
+      "difficulty": "hard",
+      "prompt": "Which club beat Monaco 3-0 in the 2004 Champions League final?",
+      "answer": "Porto",
+      "aliases": [
+        "FC Porto"
+      ],
+      "distractors": [
+        "Deportivo La Coruña",
+        "Valencia",
+        "Benfica"
+      ],
+      "fillIn": true,
+      "explanation": "The final was played in Gelsenkirchen, Germany.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-022",
+      "difficulty": "hard",
+      "prompt": "Which teenager scored twice for Paris Saint-Germain in the 2025 Champions League final?",
+      "answer": "Désiré Doué",
+      "aliases": [
+        "Doué"
+      ],
+      "distractors": [
+        "Khvicha Kvaratskhelia",
+        "Bradley Barcola",
+        "Senny Mayulu"
+      ],
+      "fillIn": true,
+      "explanation": "Paris beat Inter Milan 5-0 in Munich.",
+      "tags": [
+        "european-club-cups",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Spanish club, known for fielding only players with Basque links, plays at San Mamés?",
+      "answer": "Athletic Bilbao",
+      "aliases": [
+        "Athletic Club",
+        "Athletic Club Bilbao",
+        "Bilbao",
+        "Athletic Club de Bilbao"
+      ],
+      "distractors": [
+        "Osasuna",
+        "Espanyol",
+        "Celta Vigo"
+      ],
+      "fillIn": true,
+      "explanation": "The club plays in red and white stripes.",
+      "tags": [
+        "clubs",
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-h-024",
+      "difficulty": "hard",
+      "prompt": "What was the original name of Borussia Dortmund's stadium, opened in 1974?",
+      "answer": "Westfalenstadion",
+      "aliases": [
+        "Westfalen Stadium",
+        "Westfalen Stadion",
+        "Westphalia Stadium"
+      ],
+      "distractors": [
+        "Volksparkstadion",
+        "Olympiastadion",
+        "Waldstadion"
+      ],
+      "fillIn": true,
+      "explanation": "It was built for the World Cup held that summer.",
+      "tags": [
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-h-025",
+      "difficulty": "hard",
+      "prompt": "At which ground did Arsenal play from 1913 until 2006?",
+      "answer": "Highbury",
+      "aliases": [
+        "Arsenal Stadium",
+        "Highbury Stadium"
+      ],
+      "distractors": [
+        "White Hart Lane",
+        "Upton Park",
+        "Maine Road"
+      ],
+      "fillIn": true,
+      "explanation": "The site was later redeveloped as housing.",
+      "tags": [
+        "grounds"
+      ]
+    },
+    {
+      "id": "soc-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Turkish club won the 2000 UEFA Cup?",
+      "answer": "Galatasaray",
+      "aliases": [
+        "Galatasaray SK"
+      ],
+      "distractors": [
+        "Fenerbahçe",
+        "Beşiktaş",
+        "Trabzonspor"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Arsenal on penalties in Copenhagen.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-027",
+      "difficulty": "hard",
+      "prompt": "For which Brazilian club did Pelé play from 1956 to 1974?",
+      "answer": "Santos",
+      "aliases": [
+        "Santos FC"
+      ],
+      "distractors": [
+        "Flamengo",
+        "Palmeiras",
+        "Corinthians"
+      ],
+      "fillIn": true,
+      "explanation": "With Pelé, the club won the Copa Libertadores in 1962 and 1963.",
+      "tags": [
+        "clubs",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Argentine club wears a white shirt with a red diagonal sash?",
+      "answer": "River Plate",
+      "aliases": [
+        "River",
+        "CA River Plate"
+      ],
+      "distractors": [
+        "Independiente",
+        "Estudiantes",
+        "Newell's Old Boys"
+      ],
+      "fillIn": true,
+      "explanation": "It plays at the ground known as the Monumental.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-h-029",
+      "difficulty": "hard",
+      "prompt": "Which club won the first English Football League title, in 1888–89, without losing a match?",
+      "answer": "Preston North End",
+      "aliases": [
+        "Preston",
+        "PNE"
+      ],
+      "distractors": [
+        "Blackburn Rovers",
+        "Wolverhampton Wanderers",
+        "Stoke"
+      ],
+      "fillIn": true,
+      "explanation": "They also won the FA Cup that season.",
+      "tags": [
+        "clubs",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-h-030",
+      "difficulty": "hard",
+      "prompt": "Which French club won the Women's Champions League every year from 2016 to 2020?",
+      "answer": "Lyon",
+      "aliases": [
+        "Olympique Lyonnais",
+        "OL",
+        "Olympique Lyon",
+        "Olympique Lyonnais Féminin"
+      ],
+      "distractors": [
+        "Montpellier",
+        "Paris Saint-Germain",
+        "Bordeaux"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Wolfsburg in the finals of 2016, 2018 and 2020.",
+      "tags": [
+        "womens-game",
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-031",
+      "difficulty": "hard",
+      "prompt": "Which German club lost 3-2 to Barcelona in the 2023 Women's Champions League final?",
+      "answer": "Wolfsburg",
+      "aliases": [
+        "VfL Wolfsburg"
+      ],
+      "distractors": [
+        "Bayern Munich",
+        "Turbine Potsdam",
+        "Eintracht Frankfurt"
+      ],
+      "fillIn": false,
+      "explanation": "Barcelona came from two goals down in Eindhoven.",
+      "tags": [
+        "womens-game",
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-h-032",
+      "difficulty": "hard",
+      "prompt": "Which AC Milan and Liberia striker won the 1995 Ballon d'Or?",
+      "answer": "George Weah",
+      "aliases": [
+        "Weah"
+      ],
+      "distractors": [
+        "Marcel Desailly",
+        "Dejan Savićević",
+        "Roberto Baggio"
+      ],
+      "fillIn": true,
+      "explanation": "He joined Milan from Paris Saint-Germain that year.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-033",
+      "difficulty": "hard",
+      "prompt": "Which English winger won the first Ballon d'Or, in 1956?",
+      "answer": "Stanley Matthews",
+      "aliases": [
+        "Matthews",
+        "Sir Stanley Matthews"
+      ],
+      "distractors": [
+        "Tom Finney",
+        "Billy Wright",
+        "Nat Lofthouse"
+      ],
+      "fillIn": true,
+      "explanation": "He was a Blackpool player at the time.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-034",
+      "difficulty": "hard",
+      "prompt": "Which goalkeeper won the 1963 Ballon d'Or?",
+      "answer": "Lev Yashin",
+      "aliases": [
+        "Yashin",
+        "Lev Yachine"
+      ],
+      "distractors": [
+        "Dino Zoff",
+        "Gordon Banks",
+        "Gyula Grosics"
+      ],
+      "fillIn": true,
+      "explanation": "He played for Dynamo Moscow and the Soviet Union.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-035",
+      "difficulty": "hard",
+      "prompt": "Which Norwegian striker won the first Ballon d'Or for women, in 2018?",
+      "answer": "Ada Hegerberg",
+      "aliases": [
+        "Hegerberg"
+      ],
+      "distractors": [
+        "Caroline Graham Hansen",
+        "Guro Reiten",
+        "Isabell Herlovsen"
+      ],
+      "fillIn": true,
+      "explanation": "She was playing for the French club Lyon.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-036",
+      "difficulty": "hard",
+      "prompt": "Who was top scorer at the 1966 World Cup, with nine goals for Portugal?",
+      "answer": "Eusébio",
+      "aliases": [
+        "Eusebio da Silva Ferreira"
+      ],
+      "distractors": [
+        "Mário Coluna",
+        "José Torres",
+        "António Simões"
+      ],
+      "fillIn": true,
+      "explanation": "Four of them came in a 5-3 win over North Korea.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-037",
+      "difficulty": "hard",
+      "prompt": "Which Hungarian forward was known as the \"Galloping Major\"?",
+      "answer": "Ferenc Puskás",
+      "aliases": [
+        "Puskás"
+      ],
+      "distractors": [
+        "Nándor Hidegkuti",
+        "József Bozsik",
+        "Zoltán Czibor"
+      ],
+      "fillIn": true,
+      "explanation": "He later scored four goals for Real Madrid in the 1960 European Cup final.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-038",
+      "difficulty": "hard",
+      "prompt": "Who coached Italy to victory at both the 1934 and 1938 World Cups?",
+      "answer": "Vittorio Pozzo",
+      "aliases": [
+        "Pozzo"
+      ],
+      "distractors": [
+        "Enzo Bearzot",
+        "Arrigo Sacchi",
+        "Ferruccio Valcareggi"
+      ],
+      "fillIn": true,
+      "explanation": "He also led Italy to Olympic gold in 1936.",
+      "tags": [
+        "managers",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-h-039",
+      "difficulty": "hard",
+      "prompt": "Which manager led Derby County to the English league title in 1971–72?",
+      "answer": "Brian Clough",
+      "aliases": [
+        "Clough"
+      ],
+      "distractors": [
+        "Bill Shankly",
+        "Don Revie",
+        "Bob Paisley"
+      ],
+      "fillIn": true,
+      "explanation": "It was the club's first league title.",
+      "tags": [
+        "managers"
+      ]
+    },
+    {
+      "id": "soc-h-040",
+      "difficulty": "hard",
+      "prompt": "Which Swedish coach led the United States women to Olympic gold in 2008 and 2012?",
+      "answer": "Pia Sundhage",
+      "aliases": [
+        "Sundhage"
+      ],
+      "distractors": [
+        "Jill Ellis",
+        "April Heinrichs",
+        "Marika Domanski-Lyfors"
+      ],
+      "fillIn": true,
+      "explanation": "She also played for Sweden at the 1991 World Cup.",
+      "tags": [
+        "managers",
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-h-041",
+      "difficulty": "hard",
+      "prompt": "Which German striker won the Golden Ball and the Golden Boot at the 2003 Women's World Cup?",
+      "answer": "Birgit Prinz",
+      "aliases": [
+        "Prinz"
+      ],
+      "distractors": [
+        "Maren Meinert",
+        "Bettina Wiegmann",
+        "Kerstin Garefrekes"
+      ],
+      "fillIn": true,
+      "explanation": "She scored seven goals in the tournament.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-h-042",
+      "difficulty": "hard",
+      "prompt": "Which coach won the Women's Euro with one country in 2017 and with England in 2022?",
+      "answer": "Sarina Wiegman",
+      "aliases": [
+        "Wiegman",
+        "Sarina Wiegman-Glotzbach"
+      ],
+      "distractors": [
+        "Hope Powell",
+        "Emma Hayes",
+        "Corinne Diacre"
+      ],
+      "fillIn": true,
+      "explanation": "England beat Germany 2-1 at Wembley in the 2022 final.",
+      "tags": [
+        "managers",
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-h-043",
+      "difficulty": "hard",
+      "prompt": "In which year were goalkeepers first barred from handling a deliberate back-pass kicked by a teammate?",
+      "answer": "1992",
+      "aliases": [],
+      "distractors": [
+        "1982",
+        "1986",
+        "1998"
+      ],
+      "fillIn": false,
+      "explanation": "The change was made to discourage time-wasting.",
+      "tags": [
+        "laws-and-terms",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-h-044",
+      "difficulty": "hard",
+      "prompt": "Which country did England face in the first official international soccer match, in 1872?",
+      "answer": "Scotland",
+      "aliases": [],
+      "distractors": [
+        "Wales",
+        "Ireland",
+        "France"
+      ],
+      "fillIn": true,
+      "explanation": "It finished 0-0 at a cricket ground in Partick.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-h-045",
+      "difficulty": "hard",
+      "prompt": "In which city was FIFA founded in 1904?",
+      "answer": "Paris",
+      "aliases": [],
+      "distractors": [
+        "Zurich",
+        "Brussels",
+        "Amsterdam"
+      ],
+      "fillIn": true,
+      "explanation": "The founding meeting was held on rue Saint-Honoré.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-h-046",
+      "difficulty": "hard",
+      "prompt": "The European Championship trophy is named after which French administrator?",
+      "answer": "Henri Delaunay",
+      "aliases": [
+        "Delaunay"
+      ],
+      "distractors": [
+        "Gabriel Hanot",
+        "Jacques Goddet",
+        "Robert Guérin"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first general secretary of UEFA.",
+      "tags": [
+        "history",
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-h-047",
+      "difficulty": "hard",
+      "prompt": "Which English referee devised the system of yellow and red cards, first used at the 1970 World Cup?",
+      "answer": "Ken Aston",
+      "aliases": [
+        "Aston",
+        "Kenneth Aston"
+      ],
+      "distractors": [
+        "Stanley Rous",
+        "Jack Taylor",
+        "Arthur Ellis"
+      ],
+      "fillIn": true,
+      "explanation": "The idea came to him while he was driving and stopped at traffic lights.",
+      "tags": [
+        "laws-and-terms",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-h-048",
+      "difficulty": "hard",
+      "prompt": "What is a goal scored directly from a corner kick called?",
+      "answer": "Olympic goal",
+      "aliases": [
+        "Olimpico",
+        "Gol olímpico",
+        "Olympico",
+        "Olympic"
+      ],
+      "distractors": [
+        "Golden goal",
+        "Panenka",
+        "Rabona"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from a goal scored by Argentina's Cesáreo Onzari against Uruguay in 1924.",
+      "tags": [
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-h-049",
+      "difficulty": "hard",
+      "prompt": "Which club won the first MLS Cup, in 1996?",
+      "answer": "D.C. United",
+      "aliases": [
+        "DC United",
+        "DC"
+      ],
+      "distractors": [
+        "LA Galaxy",
+        "Tampa Bay Mutiny",
+        "Columbus Crew"
+      ],
+      "fillIn": true,
+      "explanation": "They came from two goals down to win 3-2 after extra time.",
+      "tags": [
+        "united-states",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-h-050",
+      "difficulty": "hard",
+      "prompt": "Which club won the first National Women's Soccer League championship, in 2013?",
+      "answer": "Portland Thorns",
+      "aliases": [
+        "Portland Thorns FC",
+        "Thorns",
+        "Thorns FC"
+      ],
+      "distractors": [
+        "Western New York Flash",
+        "FC Kansas City",
+        "Seattle Reign"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Western New York Flash 2-0 in the final.",
+      "tags": [
+        "united-states",
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-x-001",
+      "difficulty": "expert",
+      "prompt": "Which substitute headed the golden goal that won the 2003 Women's World Cup final for Germany?",
+      "answer": "Nia Künzer",
+      "aliases": [
+        "Künzer",
+        "Kuenzer",
+        "Nia Kuenzer"
+      ],
+      "distractors": [
+        "Renate Lingor",
+        "Kerstin Garefrekes",
+        "Maren Meinert"
+      ],
+      "fillIn": true,
+      "explanation": "Germany beat Sweden 2-1 in Carson, California.",
+      "tags": [
+        "womens-game",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-x-002",
+      "difficulty": "expert",
+      "prompt": "Which US forward won the Golden Ball at the 1991 Women's World Cup?",
+      "answer": "Carin Jennings",
+      "aliases": [
+        "Carin Jennings-Gabarra",
+        "Carin Gabarra",
+        "Jennings",
+        "Gabarra"
+      ],
+      "distractors": [
+        "Michelle Akers",
+        "April Heinrichs",
+        "Joy Biefeld"
+      ],
+      "fillIn": true,
+      "explanation": "She scored a hat-trick in the semifinal against Germany.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Norwegian midfielder won the Golden Ball at the 1995 Women's World Cup?",
+      "answer": "Hege Riise",
+      "aliases": [
+        "Riise"
+      ],
+      "distractors": [
+        "Ann Kristin Aarønes",
+        "Linda Medalen",
+        "Marianne Pettersen"
+      ],
+      "fillIn": true,
+      "explanation": "She also scored the first goal of the final.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Chinese forward won the Golden Ball at the 1999 Women's World Cup?",
+      "answer": "Sun Wen",
+      "aliases": [
+        "Wen Sun"
+      ],
+      "distractors": [
+        "Liu Ailing",
+        "Zhao Lihong",
+        "Liu Ying"
+      ],
+      "fillIn": true,
+      "explanation": "She was also joint top scorer with seven goals.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-005",
+      "difficulty": "expert",
+      "prompt": "Who was top scorer at the 1930 World Cup, with eight goals?",
+      "answer": "Guillermo Stábile",
+      "aliases": [
+        "Stábile"
+      ],
+      "distractors": [
+        "Carlos Peucelle",
+        "Pedro Cea",
+        "Luis Monti"
+      ],
+      "fillIn": true,
+      "explanation": "He scored a hat-trick against Mexico on his Argentina debut.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-006",
+      "difficulty": "expert",
+      "prompt": "Which Hungarian was top scorer at the 1954 World Cup, with 11 goals?",
+      "answer": "Sándor Kocsis",
+      "aliases": [
+        "Kocsis"
+      ],
+      "distractors": [
+        "Nándor Hidegkuti",
+        "Zoltán Czibor",
+        "Péter Palotás"
+      ],
+      "fillIn": true,
+      "explanation": "He scored four times in an 8-3 group win over West Germany.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-007",
+      "difficulty": "expert",
+      "prompt": "Which country hosted the first Africa Cup of Nations, in 1957?",
+      "answer": "Sudan",
+      "aliases": [],
+      "distractors": [
+        "Egypt",
+        "Ethiopia",
+        "Ghana"
+      ],
+      "fillIn": true,
+      "explanation": "Only three teams took part, and Egypt won.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-008",
+      "difficulty": "expert",
+      "prompt": "Which country won the first AFC Asian Cup, in 1956?",
+      "answer": "South Korea",
+      "aliases": [
+        "Korea Republic",
+        "Republic of Korea",
+        "Korea"
+      ],
+      "distractors": [
+        "Israel",
+        "Hong Kong",
+        "South Vietnam"
+      ],
+      "fillIn": false,
+      "explanation": "The four-team tournament was held in Hong Kong.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-009",
+      "difficulty": "expert",
+      "prompt": "Which country beat Colombia in a play-off to win the 1975 Copa América?",
+      "answer": "Peru",
+      "aliases": [],
+      "distractors": [
+        "Chile",
+        "Paraguay",
+        "Bolivia"
+      ],
+      "fillIn": true,
+      "explanation": "Hugo Sotil scored the only goal of the play-off, in Caracas.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-010",
+      "difficulty": "expert",
+      "prompt": "Which country won UEFA's first European championship for women, in 1984?",
+      "answer": "Sweden",
+      "aliases": [
+        "Sverige"
+      ],
+      "distractors": [
+        "Norway",
+        "Denmark",
+        "Italy"
+      ],
+      "fillIn": true,
+      "explanation": "They beat England on penalties after a two-legged final.",
+      "tags": [
+        "womens-game",
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-011",
+      "difficulty": "expert",
+      "prompt": "Who scored Italy's winning goal in their 4-3 extra-time semifinal win over West Germany at the 1970 World Cup?",
+      "answer": "Gianni Rivera",
+      "aliases": [
+        "Rivera"
+      ],
+      "distractors": [
+        "Roberto Boninsegna",
+        "Tarcisio Burgnich",
+        "Sandro Mazzola"
+      ],
+      "fillIn": false,
+      "explanation": "Five of the seven goals came in extra time at the Azteca Stadium.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-012",
+      "difficulty": "expert",
+      "prompt": "Which country won the men's Olympic soccer tournament in 1920?",
+      "answer": "Belgium",
+      "aliases": [],
+      "distractors": [
+        "Spain",
+        "Netherlands",
+        "Sweden"
+      ],
+      "fillIn": true,
+      "explanation": "Czechoslovakia walked off during the final in protest at the refereeing.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-013",
+      "difficulty": "expert",
+      "prompt": "Which country hosted the four-team finals of the 1976 European Championship?",
+      "answer": "Yugoslavia",
+      "aliases": [
+        "SFR Yugoslavia"
+      ],
+      "distractors": [
+        "Belgium",
+        "Italy",
+        "Czechoslovakia"
+      ],
+      "fillIn": true,
+      "explanation": "The matches were played in Belgrade and Zagreb.",
+      "tags": [
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-014",
+      "difficulty": "expert",
+      "prompt": "Which Polish forward won the Golden Boot at the 1974 World Cup, with seven goals?",
+      "answer": "Grzegorz Lato",
+      "aliases": [
+        "Lato"
+      ],
+      "distractors": [
+        "Andrzej Szarmach",
+        "Kazimierz Deyna",
+        "Robert Gadocha"
+      ],
+      "fillIn": true,
+      "explanation": "He scored the only goal of the third-place match against Brazil.",
+      "tags": [
+        "world-cup",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-015",
+      "difficulty": "expert",
+      "prompt": "Which French club lost to Real Madrid in the first European Cup final, in 1956?",
+      "answer": "Stade de Reims",
+      "aliases": [
+        "Reims",
+        "Stade Reims"
+      ],
+      "distractors": [
+        "Saint-Étienne",
+        "Nice",
+        "Lille"
+      ],
+      "fillIn": true,
+      "explanation": "Real Madrid won 4-3 at the Parc des Princes.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-016",
+      "difficulty": "expert",
+      "prompt": "Which club beat Celtic 2-1 after extra time in the 1970 European Cup final?",
+      "answer": "Feyenoord",
+      "aliases": [
+        "Feijenoord",
+        "Feyenoord Rotterdam"
+      ],
+      "distractors": [
+        "Ajax",
+        "Anderlecht",
+        "Bayern Munich"
+      ],
+      "fillIn": true,
+      "explanation": "Ove Kindvall scored the late winning goal in Milan.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Swedish club reached the 1979 European Cup final?",
+      "answer": "Malmö FF",
+      "aliases": [
+        "Malmö",
+        "Malmoe"
+      ],
+      "distractors": [
+        "IFK Göteborg",
+        "AIK",
+        "Djurgården"
+      ],
+      "fillIn": true,
+      "explanation": "They lost 1-0 to Nottingham Forest in Munich.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-018",
+      "difficulty": "expert",
+      "prompt": "Which club did Liverpool beat 3-1 in the 1977 European Cup final in Rome?",
+      "answer": "Borussia Mönchengladbach",
+      "aliases": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Moenchengladbach",
+        "Borussia Moenchengladbach",
+        "Borussia MG"
+      ],
+      "distractors": [
+        "Bayern Munich",
+        "1. FC Köln",
+        "Saint-Étienne"
+      ],
+      "fillIn": true,
+      "explanation": "Allan Simonsen equalized for the German side before Liverpool scored twice more.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-019",
+      "difficulty": "expert",
+      "prompt": "Which Greek club reached the 1971 European Cup final?",
+      "answer": "Panathinaikos",
+      "aliases": [
+        "Panathinaikos FC",
+        "Panathinaikos Athens"
+      ],
+      "distractors": [
+        "Olympiacos",
+        "AEK Athens",
+        "PAOK"
+      ],
+      "fillIn": true,
+      "explanation": "Coached by Ferenc Puskás, they lost 2-0 to Ajax at Wembley.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Soviet club won the European Cup Winners' Cup in 1981?",
+      "answer": "Dinamo Tbilisi",
+      "aliases": [
+        "Dynamo Tbilisi",
+        "Tbilisi"
+      ],
+      "distractors": [
+        "Spartak Moscow",
+        "Ararat Yerevan",
+        "Shakhtar Donetsk"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Carl Zeiss Jena 2-1 in the final in Düsseldorf.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-021",
+      "difficulty": "expert",
+      "prompt": "Which East German club won the European Cup Winners' Cup in 1974?",
+      "answer": "1. FC Magdeburg",
+      "aliases": [
+        "Magdeburg",
+        "FC Magdeburg"
+      ],
+      "distractors": [
+        "Dynamo Dresden",
+        "Carl Zeiss Jena",
+        "Lokomotive Leipzig"
+      ],
+      "fillIn": true,
+      "explanation": "They beat AC Milan 2-0 in the final in Rotterdam.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-022",
+      "difficulty": "expert",
+      "prompt": "Which club won the first Copa Libertadores, in 1960?",
+      "answer": "Peñarol",
+      "aliases": [
+        "CA Peñarol"
+      ],
+      "distractors": [
+        "Olimpia",
+        "Nacional",
+        "Independiente"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Olimpia of Paraguay over two legs.",
+      "tags": [
+        "clubs",
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-023",
+      "difficulty": "expert",
+      "prompt": "Which club won the first UEFA Cup, in 1972?",
+      "answer": "Tottenham Hotspur",
+      "aliases": [
+        "Tottenham",
+        "Spurs"
+      ],
+      "distractors": [
+        "Wolverhampton Wanderers",
+        "Leeds United",
+        "AC Milan"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Wolverhampton Wanderers in an all-English final over two legs.",
+      "tags": [
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-024",
+      "difficulty": "expert",
+      "prompt": "Which club won the first Bundesliga season, 1963–64?",
+      "answer": "1. FC Köln",
+      "aliases": [
+        "Köln",
+        "FC Köln",
+        "Cologne",
+        "FC Cologne",
+        "1. FC Cologne",
+        "Koeln",
+        "1 FC Koeln",
+        "FC Koeln"
+      ],
+      "distractors": [
+        "1860 Munich",
+        "Werder Bremen",
+        "Borussia Dortmund"
+      ],
+      "fillIn": true,
+      "explanation": "The club's mascot is a goat named Hennes.",
+      "tags": [
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-x-025",
+      "difficulty": "expert",
+      "prompt": "From which English club did Juventus take their black and white striped shirts in the early 1900s?",
+      "answer": "Notts County",
+      "aliases": [
+        "Notts Co"
+      ],
+      "distractors": [
+        "Newcastle United",
+        "Grimsby Town",
+        "Port Vale"
+      ],
+      "fillIn": true,
+      "explanation": "An Englishman at the club named Savage had the shirts sent from Nottingham to replace faded pink ones.",
+      "tags": [
+        "clubs",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Swiss sportsman is regarded as the founder of FC Barcelona in 1899?",
+      "answer": "Joan Gamper",
+      "aliases": [
+        "Hans Gamper",
+        "Gamper",
+        "Hans-Max Gamper",
+        "Hans Kamper"
+      ],
+      "distractors": [
+        "Arthur Witty",
+        "John Parsons",
+        "Udo Steinberg"
+      ],
+      "fillIn": true,
+      "explanation": "He had placed an advertisement in the magazine Los Deportes looking for players.",
+      "tags": [
+        "clubs",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-027",
+      "difficulty": "expert",
+      "prompt": "Which London club was founded in 1895 as Thames Ironworks?",
+      "answer": "West Ham United",
+      "aliases": [
+        "West Ham",
+        "West Ham Utd",
+        "WHUFC"
+      ],
+      "distractors": [
+        "Millwall",
+        "Charlton Athletic",
+        "Leyton Orient"
+      ],
+      "fillIn": true,
+      "explanation": "The club took its later name in 1900.",
+      "tags": [
+        "clubs",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-028",
+      "difficulty": "expert",
+      "prompt": "Which German club won the first UEFA Women's Cup, in 2002?",
+      "answer": "1. FFC Frankfurt",
+      "aliases": [
+        "FFC Frankfurt",
+        "Frankfurt"
+      ],
+      "distractors": [
+        "Turbine Potsdam",
+        "FCR Duisburg",
+        "Bayern Munich"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Umeå IK of Sweden 2-0 in the final.",
+      "tags": [
+        "womens-game",
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-029",
+      "difficulty": "expert",
+      "prompt": "Which Argentine-born Juventus forward won the 1961 Ballon d'Or?",
+      "answer": "Omar Sívori",
+      "aliases": [
+        "Sívori",
+        "Enrique Omar Sívori"
+      ],
+      "distractors": [
+        "Humberto Maschio",
+        "Antonio Angelillo",
+        "Alfredo Di Stéfano"
+      ],
+      "fillIn": true,
+      "explanation": "He had joined Juventus from River Plate in 1957.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Czechoslovak midfielder won the 1962 Ballon d'Or?",
+      "answer": "Josef Masopust",
+      "aliases": [
+        "Masopust"
+      ],
+      "distractors": [
+        "Ján Popluhár",
+        "Svatopluk Pluskal",
+        "Andrej Kvašňák"
+      ],
+      "fillIn": true,
+      "explanation": "He opened the scoring in that year's World Cup final against Brazil.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-031",
+      "difficulty": "expert",
+      "prompt": "Which Ferencváros forward won the 1967 Ballon d'Or?",
+      "answer": "Flórián Albert",
+      "aliases": [
+        "Albert",
+        "Albert Flórián"
+      ],
+      "distractors": [
+        "Ferenc Bene",
+        "János Farkas",
+        "Zoltán Varga"
+      ],
+      "fillIn": true,
+      "explanation": "Bobby Charlton finished second in the vote.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-032",
+      "difficulty": "expert",
+      "prompt": "Which Dynamo Kyiv forward won the 1975 Ballon d'Or?",
+      "answer": "Oleg Blokhin",
+      "aliases": [
+        "Blokhin",
+        "Oleh Blokhin"
+      ],
+      "distractors": [
+        "Igor Belanov",
+        "Volodymyr Onyshchenko",
+        "Leonid Buryak"
+      ],
+      "fillIn": true,
+      "explanation": "Dynamo Kyiv won the Cup Winners' Cup that year, beating Ferencváros 3-0.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-033",
+      "difficulty": "expert",
+      "prompt": "Which winger for Dick, Kerr Ladies was inducted into the English Football Hall of Fame in 2002?",
+      "answer": "Lily Parr",
+      "aliases": [
+        "Parr",
+        "Lilian Parr"
+      ],
+      "distractors": [
+        "Alice Kell",
+        "Florrie Redford",
+        "Nettie Honeyball"
+      ],
+      "fillIn": true,
+      "explanation": "The team was formed at the Dick, Kerr & Co. factory in Preston in 1917.",
+      "tags": [
+        "womens-game",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-034",
+      "difficulty": "expert",
+      "prompt": "Which Hungarian coached Benfica to their European Cup wins of 1961 and 1962?",
+      "answer": "Béla Guttmann",
+      "aliases": [
+        "Guttmann",
+        "Guttman",
+        "Bela Guttman"
+      ],
+      "distractors": [
+        "Gusztáv Sebes",
+        "Márton Bukovi",
+        "Lajos Czeizler"
+      ],
+      "fillIn": true,
+      "explanation": "He left the club after the second of those wins.",
+      "tags": [
+        "managers",
+        "european-club-cups"
+      ]
+    },
+    {
+      "id": "soc-x-035",
+      "difficulty": "expert",
+      "prompt": "Which French coach led Ivory Coast to the 2015 Africa Cup of Nations title?",
+      "answer": "Hervé Renard",
+      "aliases": [
+        "Renard"
+      ],
+      "distractors": [
+        "Claude Le Roy",
+        "Philippe Troussier",
+        "Sabri Lamouchi"
+      ],
+      "fillIn": true,
+      "explanation": "Ivory Coast beat Ghana 9-8 on penalties in the final.",
+      "tags": [
+        "managers",
+        "continental-cups"
+      ]
+    },
+    {
+      "id": "soc-x-036",
+      "difficulty": "expert",
+      "prompt": "Who coached Germany to victory at the 2003 Women's World Cup?",
+      "answer": "Tina Theune",
+      "aliases": [
+        "Tina Theune-Meyer",
+        "Theune",
+        "Theune-Meyer"
+      ],
+      "distractors": [
+        "Silvia Neid",
+        "Steffi Jones",
+        "Gero Bisanz"
+      ],
+      "fillIn": true,
+      "explanation": "She had succeeded Gero Bisanz as national coach in 1996.",
+      "tags": [
+        "managers",
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-x-037",
+      "difficulty": "expert",
+      "prompt": "Which solicitor drafted the first laws of the Football Association and was its first secretary?",
+      "answer": "Ebenezer Cobb Morley",
+      "aliases": [
+        "Ebenezer Morley",
+        "Morley",
+        "E. C. Morley"
+      ],
+      "distractors": [
+        "Charles Alcock",
+        "Arthur Kinnaird",
+        "Arthur Pember"
+      ],
+      "fillIn": true,
+      "explanation": "He was a founder of Barnes Football Club.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-038",
+      "difficulty": "expert",
+      "prompt": "Before the offside law changed in 1925, how many opponents had to be between an attacker and the goal line?",
+      "answer": "Three",
+      "aliases": [
+        "3"
+      ],
+      "distractors": [
+        "One",
+        "Two",
+        "Four"
+      ],
+      "fillIn": false,
+      "explanation": "The law change cut the number by one, and more goals were scored the next season.",
+      "tags": [
+        "laws-and-terms",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-039",
+      "difficulty": "expert",
+      "prompt": "Which Arsenal manager is linked with the W-M formation of the late 1920s and 1930s?",
+      "answer": "Herbert Chapman",
+      "aliases": [
+        "Chapman"
+      ],
+      "distractors": [
+        "George Allison",
+        "Tom Whittaker",
+        "Leslie Knighton"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier won league titles with Huddersfield Town.",
+      "tags": [
+        "managers",
+        "laws-and-terms"
+      ]
+    },
+    {
+      "id": "soc-x-040",
+      "difficulty": "expert",
+      "prompt": "Which English club, founded in 1857, is recognized by FIFA as the world's oldest soccer club?",
+      "answer": "Sheffield FC",
+      "aliases": [
+        "Sheffield",
+        "Sheffield Football Club",
+        "Sheffield F.C."
+      ],
+      "distractors": [
+        "Notts County",
+        "Hallam FC",
+        "Nottingham Forest"
+      ],
+      "fillIn": true,
+      "explanation": "Nathaniel Creswick and William Prest founded it.",
+      "tags": [
+        "history",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-x-041",
+      "difficulty": "expert",
+      "prompt": "Who was the first president of FIFA?",
+      "answer": "Robert Guérin",
+      "aliases": [
+        "Guérin"
+      ],
+      "distractors": [
+        "Daniel Burley Woolfall",
+        "Carl Hirschmann",
+        "Rodolphe Seeldrayers"
+      ],
+      "fillIn": true,
+      "explanation": "He was a French journalist, and held the post from 1904 to 1906.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-042",
+      "difficulty": "expert",
+      "prompt": "What was the name of the black and white Adidas ball used at the 1970 World Cup?",
+      "answer": "Telstar",
+      "aliases": [
+        "Adidas Telstar"
+      ],
+      "distractors": [
+        "Tango",
+        "Etrusco",
+        "Fevernova"
+      ],
+      "fillIn": true,
+      "explanation": "It had 12 black pentagons and 20 white hexagons.",
+      "tags": [
+        "world-cup",
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Italian sculptor designed the World Cup trophy first presented in 1974?",
+      "answer": "Silvio Gazzaniga",
+      "aliases": [
+        "Gazzaniga"
+      ],
+      "distractors": [
+        "Giacomo Manzù",
+        "Marino Marini",
+        "Arnaldo Pomodoro"
+      ],
+      "fillIn": true,
+      "explanation": "He also designed the UEFA Cup trophy.",
+      "tags": [
+        "history",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-x-044",
+      "difficulty": "expert",
+      "prompt": "Which engineer, later Liverpool's city engineer, is credited with inventing football goal nets?",
+      "answer": "John Alexander Brodie",
+      "aliases": [
+        "John Brodie",
+        "Brodie",
+        "J. A. Brodie"
+      ],
+      "distractors": [
+        "Archibald Leitch",
+        "William McGregor",
+        "William Garbutt"
+      ],
+      "fillIn": true,
+      "explanation": "He applied to patent his goal nets in 1889 and called them the invention he was proudest of.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "soc-x-045",
+      "difficulty": "expert",
+      "prompt": "Which US player scored the first hat-trick in men's World Cup history, in 1930?",
+      "answer": "Bert Patenaude",
+      "aliases": [
+        "Patenaude",
+        "Bertrand Patenaude"
+      ],
+      "distractors": [
+        "Bart McGhee",
+        "Tom Florie",
+        "Billy Gonsalves"
+      ],
+      "fillIn": true,
+      "explanation": "FIFA confirmed the feat, achieved against Paraguay, in 2006.",
+      "tags": [
+        "united-states",
+        "world-cup"
+      ]
+    },
+    {
+      "id": "soc-x-046",
+      "difficulty": "expert",
+      "prompt": "Who headed the golden goal that settled the first MLS Cup final in 1996?",
+      "answer": "Eddie Pope",
+      "aliases": [
+        "Pope"
+      ],
+      "distractors": [
+        "Tony Sanneh",
+        "Raúl Díaz Arce",
+        "Shawn Medved"
+      ],
+      "fillIn": true,
+      "explanation": "The final was played in heavy rain at Foxboro Stadium, Massachusetts.",
+      "tags": [
+        "united-states",
+        "players"
+      ]
+    },
+    {
+      "id": "soc-x-047",
+      "difficulty": "expert",
+      "prompt": "Who coached the United States women's team in its first official matches, in Italy in 1985?",
+      "answer": "Mike Ryan",
+      "aliases": [
+        "Ryan",
+        "Michael Ryan"
+      ],
+      "distractors": [
+        "Anson Dorrance",
+        "Tony DiCicco",
+        "Lauren Gregg"
+      ],
+      "fillIn": true,
+      "explanation": "The team made its debut at a four-match tournament in Italy, based around Jesolo.",
+      "tags": [
+        "united-states",
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-x-048",
+      "difficulty": "expert",
+      "prompt": "Under what name did the MLS club FC Dallas play its first season, in 1996?",
+      "answer": "Dallas Burn",
+      "aliases": [
+        "Burn"
+      ],
+      "distractors": [
+        "Dallas Tornado",
+        "Dallas Sidekicks",
+        "Dallas Clash"
+      ],
+      "fillIn": true,
+      "explanation": "The club was one of the ten founding members of the league.",
+      "tags": [
+        "united-states",
+        "clubs"
+      ]
+    },
+    {
+      "id": "soc-x-049",
+      "difficulty": "expert",
+      "prompt": "Which team won the first WUSA championship, the Founders Cup, in 2001?",
+      "answer": "Bay Area CyberRays",
+      "aliases": [
+        "CyberRays",
+        "San Jose CyberRays",
+        "Bay Area Cyber Rays"
+      ],
+      "distractors": [
+        "Atlanta Beat",
+        "Washington Freedom",
+        "Boston Breakers"
+      ],
+      "fillIn": false,
+      "explanation": "They beat Atlanta on penalties in the final.",
+      "tags": [
+        "united-states",
+        "womens-game"
+      ]
+    },
+    {
+      "id": "soc-x-050",
+      "difficulty": "expert",
+      "prompt": "Which domed stadium staged indoor matches on natural grass at the 1994 World Cup?",
+      "answer": "Pontiac Silverdome",
+      "aliases": [
+        "Silverdome"
+      ],
+      "distractors": [
+        "Houston Astrodome",
+        "Georgia Dome",
+        "Hubert H. Humphrey Metrodome"
+      ],
+      "fillIn": true,
+      "explanation": "The host nation drew 1-1 with Switzerland there in its opening match.",
+      "tags": [
+        "united-states",
+        "grounds"
+      ]
+    }
+  ]
+}

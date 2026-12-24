@@ -1,0 +1,3882 @@
+{
+  "id": "pop-hits",
+  "name": "Pop Hits",
+  "category": "music",
+  "description": "Four decades of pop stars, hit songs, videos, soundtracks and Eurovision, 1980 to 2019.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hits-e-001",
+      "difficulty": "easy",
+      "prompt": "Which British duo had a 1983 hit with \"Sweet Dreams (Are Made of This)\"?",
+      "answer": "Eurythmics",
+      "aliases": [],
+      "distractors": [
+        "Yazoo",
+        "Pet Shop Boys",
+        "Soft Cell"
+      ],
+      "fillIn": true,
+      "explanation": "The duo was made up of Annie Lennox and Dave Stewart.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-002",
+      "difficulty": "easy",
+      "prompt": "Which band, fronted by Boy George, had a 1983 hit with \"Karma Chameleon\"?",
+      "answer": "Culture Club",
+      "aliases": [],
+      "distractors": [
+        "Spandau Ballet",
+        "Duran Duran",
+        "Kajagoogoo"
+      ],
+      "fillIn": true,
+      "explanation": "The song won Best British Single at the 1984 Brit Awards.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-003",
+      "difficulty": "easy",
+      "prompt": "Who sang the 1987 hit \"I Wanna Dance with Somebody (Who Loves Me)\"?",
+      "answer": "Whitney Houston",
+      "aliases": [
+        "Whitney"
+      ],
+      "distractors": [
+        "Donna Summer",
+        "Chaka Khan",
+        "Janet Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first single from her second album, Whitney.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-004",
+      "difficulty": "easy",
+      "prompt": "Which former member of a pop duo released his first solo album, Faith, in 1987?",
+      "answer": "George Michael",
+      "aliases": [],
+      "distractors": [
+        "Rick Astley",
+        "Boy George",
+        "Andrew Ridgeley"
+      ],
+      "fillIn": true,
+      "explanation": "Faith won the Grammy for Album of the Year in 1989.",
+      "tags": [
+        "albums",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-005",
+      "difficulty": "easy",
+      "prompt": "Who won a Grammy for her 1984 hit \"What's Love Got to Do with It\"?",
+      "answer": "Tina Turner",
+      "aliases": [],
+      "distractors": [
+        "Diana Ross",
+        "Donna Summer",
+        "Aretha Franklin"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from her album Private Dancer.",
+      "tags": [
+        "awards",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-006",
+      "difficulty": "easy",
+      "prompt": "Which British band recorded the 1982 hit \"Hungry Like the Wolf\"?",
+      "answer": "Duran Duran",
+      "aliases": [],
+      "distractors": [
+        "Spandau Ballet",
+        "The Human League",
+        "Tears for Fears"
+      ],
+      "fillIn": true,
+      "explanation": "It appeared on the band's second album, Rio.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-007",
+      "difficulty": "easy",
+      "prompt": "What are there ninety-nine of in the title of Nena's 1983 international hit?",
+      "answer": "Balloons",
+      "aliases": [
+        "Red balloons",
+        "Luftballons",
+        "Balloon"
+      ],
+      "distractors": [
+        "Kites",
+        "Stars",
+        "Roses"
+      ],
+      "fillIn": true,
+      "explanation": "The original German version is called \"99 Luftballons\".",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-008",
+      "difficulty": "easy",
+      "prompt": "Which star of the film Grease had a 1981 hit with \"Physical\"?",
+      "answer": "Olivia Newton-John",
+      "aliases": [
+        "Newton-John",
+        "Olivia Newton John"
+      ],
+      "distractors": [
+        "Sheena Easton",
+        "Stockard Channing",
+        "Kim Wilde"
+      ],
+      "fillIn": true,
+      "explanation": "It spent 10 weeks at number one on the Billboard Hot 100.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-009",
+      "difficulty": "easy",
+      "prompt": "Who wrote and sang the title song of the 1984 film Ghostbusters?",
+      "answer": "Ray Parker Jr.",
+      "aliases": [
+        "Ray Parker",
+        "Ray Parker Junior"
+      ],
+      "distractors": [
+        "Kenny Loggins",
+        "Huey Lewis",
+        "Lionel Richie"
+      ],
+      "fillIn": true,
+      "explanation": "The song was nominated for the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-010",
+      "difficulty": "easy",
+      "prompt": "Which former member of the Commodores had a 1983 solo hit with \"All Night Long (All Night)\"?",
+      "answer": "Lionel Richie",
+      "aliases": [
+        "Richie"
+      ],
+      "distractors": [
+        "Stevie Wonder",
+        "Luther Vandross",
+        "Smokey Robinson"
+      ],
+      "fillIn": true,
+      "explanation": "He sang it at the closing ceremony of the 1984 Olympics in Los Angeles.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-011",
+      "difficulty": "easy",
+      "prompt": "Which 1987 dance film features the duet \"(I've Had) The Time of My Life\"?",
+      "answer": "Dirty Dancing",
+      "aliases": [],
+      "distractors": [
+        "Footloose",
+        "Flashdance",
+        "Fame"
+      ],
+      "fillIn": true,
+      "explanation": "Bill Medley and Jennifer Warnes sang it, and it won the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-012",
+      "difficulty": "easy",
+      "prompt": "Which 1986 film about fighter pilots features Berlin's \"Take My Breath Away\"?",
+      "answer": "Top Gun",
+      "aliases": [],
+      "distractors": [
+        "Iron Eagle",
+        "An Officer and a Gentleman",
+        "The Right Stuff"
+      ],
+      "fillIn": true,
+      "explanation": "The song won the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-013",
+      "difficulty": "easy",
+      "prompt": "Who recorded the 1988 a cappella hit \"Don't Worry, Be Happy\"?",
+      "answer": "Bobby McFerrin",
+      "aliases": [
+        "McFerrin"
+      ],
+      "distractors": [
+        "Bob Marley",
+        "Bobby Brown",
+        "Terence Trent D'Arby"
+      ],
+      "fillIn": true,
+      "explanation": "It won Song of the Year and Record of the Year at the 1989 Grammys.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-014",
+      "difficulty": "easy",
+      "prompt": "Who released the festive song \"All I Want for Christmas Is You\" in 1994?",
+      "answer": "Mariah Carey",
+      "aliases": [],
+      "distractors": [
+        "Whitney Houston",
+        "Céline Dion",
+        "Toni Braxton"
+      ],
+      "fillIn": true,
+      "explanation": "She wrote it with Walter Afanasieff for the album Merry Christmas.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-015",
+      "difficulty": "easy",
+      "prompt": "Which singer had a 1998 worldwide hit with \"Believe\", known for its Auto-Tuned vocals?",
+      "answer": "Cher",
+      "aliases": [],
+      "distractors": [
+        "Madonna",
+        "Kylie Minogue",
+        "Gloria Estefan"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Grammy for Best Dance Recording.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-016",
+      "difficulty": "easy",
+      "prompt": "Which nickname did Emma Bunton have in the Spice Girls?",
+      "answer": "Baby Spice",
+      "aliases": [],
+      "distractors": [
+        "Ginger Spice",
+        "Sporty Spice",
+        "Scary Spice"
+      ],
+      "fillIn": true,
+      "explanation": "The nicknames were first used by the British magazine Top of the Pops.",
+      "tags": [
+        "names",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-e-017",
+      "difficulty": "easy",
+      "prompt": "Which Canadian star recorded \"Man! I Feel Like a Woman!\" and \"That Don't Impress Me Much\"?",
+      "answer": "Shania Twain",
+      "aliases": [],
+      "distractors": [
+        "Faith Hill",
+        "Alanis Morissette",
+        "LeAnn Rimes"
+      ],
+      "fillIn": true,
+      "explanation": "Both songs come from her 1997 album Come On Over.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-018",
+      "difficulty": "easy",
+      "prompt": "Which former Mickey Mouse Club performer had a 1999 hit with \"Genie in a Bottle\"?",
+      "answer": "Christina Aguilera",
+      "aliases": [],
+      "distractors": [
+        "Britney Spears",
+        "Jessica Simpson",
+        "Mandy Moore"
+      ],
+      "fillIn": true,
+      "explanation": "She won Best New Artist at the Grammys in 2000.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-019",
+      "difficulty": "easy",
+      "prompt": "Which color completes the title of Eiffel 65's 1990s hit, \"___ (Da Ba Dee)\"?",
+      "answer": "Blue",
+      "aliases": [],
+      "distractors": [
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "Eiffel 65 are an Italian group formed in 1997.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-e-020",
+      "difficulty": "easy",
+      "prompt": "Which 1990 romantic comedy starring Julia Roberts features Roxette's \"It Must Have Been Love\"?",
+      "answer": "Pretty Woman",
+      "aliases": [],
+      "distractors": [
+        "Notting Hill",
+        "Runaway Bride",
+        "My Best Friend's Wedding"
+      ],
+      "fillIn": true,
+      "explanation": "Roxette had first released the song in 1987 as a Christmas single in Sweden.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-021",
+      "difficulty": "easy",
+      "prompt": "Which number is in the title of Lou Bega's 1999 mambo hit?",
+      "answer": "Five",
+      "aliases": [
+        "No. 5",
+        "Number five",
+        "Number 5"
+      ],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "It built on a mambo first recorded by the Cuban bandleader Pérez Prado.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-022",
+      "difficulty": "easy",
+      "prompt": "Which Canadian sang \"(Everything I Do) I Do It for You\" for the film Robin Hood: Prince of Thieves (1991)?",
+      "answer": "Bryan Adams",
+      "aliases": [],
+      "distractors": [
+        "Corey Hart",
+        "Michael Bolton",
+        "Richard Marx"
+      ],
+      "fillIn": true,
+      "explanation": "It spent 16 weeks in a row at number one in Britain.",
+      "tags": [
+        "solo-stars",
+        "soundtracks"
+      ]
+    },
+    {
+      "id": "hits-e-023",
+      "difficulty": "easy",
+      "prompt": "Which 1990 Madonna hit has the same name as a fashion magazine?",
+      "answer": "Vogue",
+      "aliases": [],
+      "distractors": [
+        "Elle",
+        "Cosmopolitan",
+        "Glamour"
+      ],
+      "fillIn": true,
+      "explanation": "Its black-and-white video was directed by David Fincher.",
+      "tags": [
+        "songs",
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-e-024",
+      "difficulty": "easy",
+      "prompt": "Which future pop star played the title role in the 1997 music biopic Selena?",
+      "answer": "Jennifer Lopez",
+      "aliases": [
+        "J.Lo",
+        "J Lo",
+        "JLo"
+      ],
+      "distractors": [
+        "Salma Hayek",
+        "Eva Mendes",
+        "Christina Milian"
+      ],
+      "fillIn": true,
+      "explanation": "She released her first album, On the 6, two years later.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-025",
+      "difficulty": "easy",
+      "prompt": "Which Swedish group had 1990s hits with \"The Sign\" and \"All That She Wants\"?",
+      "answer": "Ace of Base",
+      "aliases": [],
+      "distractors": [
+        "Roxette",
+        "The Cardigans",
+        "Army of Lovers"
+      ],
+      "fillIn": true,
+      "explanation": "The group formed in Gothenburg.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-026",
+      "difficulty": "easy",
+      "prompt": "Which former boy band member released his first solo album, Justified, in 2002?",
+      "answer": "Justin Timberlake",
+      "aliases": [
+        "Timberlake"
+      ],
+      "distractors": [
+        "Nick Lachey",
+        "Ronan Keating",
+        "Nick Carter"
+      ],
+      "fillIn": true,
+      "explanation": "The album includes \"Cry Me a River\" and \"Rock Your Body\".",
+      "tags": [
+        "solo-stars",
+        "albums"
+      ]
+    },
+    {
+      "id": "hits-e-027",
+      "difficulty": "easy",
+      "prompt": "Which Colombian singer had a 2006 hit with \"Hips Don't Lie\"?",
+      "answer": "Shakira",
+      "aliases": [],
+      "distractors": [
+        "Thalía",
+        "Paulina Rubio",
+        "Anitta"
+      ],
+      "fillIn": true,
+      "explanation": "Wyclef Jean is the featured artist on the song.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-028",
+      "difficulty": "easy",
+      "prompt": "Which Canadian teenager broke through in 2002 with \"Complicated\"?",
+      "answer": "Avril Lavigne",
+      "aliases": [],
+      "distractors": [
+        "Nelly Furtado",
+        "Michelle Branch",
+        "Vanessa Carlton"
+      ],
+      "fillIn": true,
+      "explanation": "The song opened the way for her first album, Let Go.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-029",
+      "difficulty": "easy",
+      "prompt": "Who won the first season of American Idol in 2002?",
+      "answer": "Kelly Clarkson",
+      "aliases": [],
+      "distractors": [
+        "Carrie Underwood",
+        "Fantasia Barrino",
+        "Jennifer Hudson"
+      ],
+      "fillIn": true,
+      "explanation": "Justin Guarini finished as runner-up.",
+      "tags": [
+        "stage-and-tv",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-030",
+      "difficulty": "easy",
+      "prompt": "Who had a worldwide hit with \"Umbrella\" in 2007?",
+      "answer": "Rihanna",
+      "aliases": [],
+      "distractors": [
+        "Ciara",
+        "Leona Lewis",
+        "Nelly Furtado"
+      ],
+      "fillIn": true,
+      "explanation": "The song was the first single from her album Good Girl Gone Bad.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-031",
+      "difficulty": "easy",
+      "prompt": "Who released \"Just Dance\" and \"Poker Face\" as her first two singles in 2008?",
+      "answer": "Lady Gaga",
+      "aliases": [
+        "Gaga",
+        "Stefani Germanotta"
+      ],
+      "distractors": [
+        "Kesha",
+        "Katy Perry",
+        "Pink"
+      ],
+      "fillIn": true,
+      "explanation": "Both songs are on her first album, The Fame.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-032",
+      "difficulty": "easy",
+      "prompt": "Which group had a 2009 hit with \"I Gotta Feeling\"?",
+      "answer": "The Black Eyed Peas",
+      "aliases": [
+        "Black Eyed Peas",
+        "BEP"
+      ],
+      "distractors": [
+        "The Pussycat Dolls",
+        "Outkast",
+        "LMFAO"
+      ],
+      "fillIn": true,
+      "explanation": "The song is from the group's album The E.N.D.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-033",
+      "difficulty": "easy",
+      "prompt": "Which Hannah Montana star had a 2009 hit with \"Party in the U.S.A.\"?",
+      "answer": "Miley Cyrus",
+      "aliases": [
+        "Miley"
+      ],
+      "distractors": [
+        "Selena Gomez",
+        "Demi Lovato",
+        "Hilary Duff"
+      ],
+      "fillIn": true,
+      "explanation": "It was released on her EP The Time of Our Lives.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-034",
+      "difficulty": "easy",
+      "prompt": "Which British singer, a former army officer, had a 2005 hit with \"You're Beautiful\"?",
+      "answer": "James Blunt",
+      "aliases": [
+        "Blunt"
+      ],
+      "distractors": [
+        "David Gray",
+        "James Morrison",
+        "Daniel Bedingfield"
+      ],
+      "fillIn": true,
+      "explanation": "The song is from his first album, Back to Bedlam.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-035",
+      "difficulty": "easy",
+      "prompt": "Which instrument does Vanessa Carlton play while travelling through the streets in her \"A Thousand Miles\" video?",
+      "answer": "Piano",
+      "aliases": [
+        "Grand piano"
+      ],
+      "distractors": [
+        "Guitar",
+        "Violin",
+        "Harp"
+      ],
+      "fillIn": true,
+      "explanation": "The song was her debut single, released in 2002.",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-036",
+      "difficulty": "easy",
+      "prompt": "Which singer, whose name is also a color, had a 2001 hit with \"Get the Party Started\"?",
+      "answer": "Pink",
+      "aliases": [
+        "P!nk"
+      ],
+      "distractors": [
+        "Blu Cantrell",
+        "Scarlett",
+        "Goldfrapp"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on her second album, Missundaztood.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-037",
+      "difficulty": "easy",
+      "prompt": "For which 2001 film did Christina Aguilera, Lil' Kim, Mýa and Pink record \"Lady Marmalade\"?",
+      "answer": "Moulin Rouge!",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "Coyote Ugly",
+        "Burlesque"
+      ],
+      "fillIn": true,
+      "explanation": "The song had been a hit for the group Labelle in the 1970s.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-038",
+      "difficulty": "easy",
+      "prompt": "Which 2006 Disney Channel movie features the songs \"Breaking Free\" and \"We're All in This Together\"?",
+      "answer": "High School Musical",
+      "aliases": [],
+      "distractors": [
+        "Camp Rock",
+        "The Cheetah Girls",
+        "Lemonade Mouth"
+      ],
+      "fillIn": true,
+      "explanation": "Zac Efron and Vanessa Hudgens star in it as Troy and Gabriella.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-039",
+      "difficulty": "easy",
+      "prompt": "Which British singer opened her album 21 with \"Rolling in the Deep\"?",
+      "answer": "Adele",
+      "aliases": [
+        "Adele Adkins"
+      ],
+      "distractors": [
+        "Duffy",
+        "Amy Winehouse",
+        "Jessie J"
+      ],
+      "fillIn": true,
+      "explanation": "She was born in Tottenham, London, and \"Someone Like You\" is on the same album.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-040",
+      "difficulty": "easy",
+      "prompt": "Which English singer-songwriter had a worldwide hit with \"Shape of You\" in 2017?",
+      "answer": "Ed Sheeran",
+      "aliases": [
+        "Sheeran"
+      ],
+      "distractors": [
+        "Sam Smith",
+        "Harry Styles",
+        "James Arthur"
+      ],
+      "fillIn": true,
+      "explanation": "It is on the album named after the division sign.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-041",
+      "difficulty": "easy",
+      "prompt": "Which Canadian teenager released \"Baby\", featuring Ludacris, in 2010?",
+      "answer": "Justin Bieber",
+      "aliases": [
+        "Bieber"
+      ],
+      "distractors": [
+        "Shawn Mendes",
+        "Cody Simpson",
+        "Austin Mahone"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on his album My World 2.0.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-042",
+      "difficulty": "easy",
+      "prompt": "Who had a worldwide hit in 2012 with \"Call Me Maybe\"?",
+      "answer": "Carly Rae Jepsen",
+      "aliases": [
+        "Jepsen"
+      ],
+      "distractors": [
+        "Avril Lavigne",
+        "Ellie Goulding",
+        "Demi Lovato"
+      ],
+      "fillIn": true,
+      "explanation": "The Canadian included the song on her album Kiss.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-043",
+      "difficulty": "easy",
+      "prompt": "Who is the featured singer on Mark Ronson's 2014 hit \"Uptown Funk\"?",
+      "answer": "Bruno Mars",
+      "aliases": [],
+      "distractors": [
+        "CeeLo Green",
+        "Jason Derulo",
+        "Robin Thicke"
+      ],
+      "fillIn": true,
+      "explanation": "It won Record of the Year at the 2016 Grammys.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-044",
+      "difficulty": "easy",
+      "prompt": "For which 2013 animated film did Pharrell Williams write and record \"Happy\"?",
+      "answer": "Despicable Me 2",
+      "aliases": [],
+      "distractors": [
+        "Frozen",
+        "The Croods",
+        "Monsters University"
+      ],
+      "fillIn": false,
+      "explanation": "The song was nominated for the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-045",
+      "difficulty": "easy",
+      "prompt": "Which former Nickelodeon star released \"Thank U, Next\" in 2018?",
+      "answer": "Ariana Grande",
+      "aliases": [
+        "Ariana"
+      ],
+      "distractors": [
+        "Selena Gomez",
+        "Miranda Cosgrove",
+        "Victoria Justice"
+      ],
+      "fillIn": true,
+      "explanation": "An album with the same title followed in February 2019.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-046",
+      "difficulty": "easy",
+      "prompt": "Which capital city is the title of a 2017 hit by Camila Cabello?",
+      "answer": "Havana",
+      "aliases": [
+        "La Habana"
+      ],
+      "distractors": [
+        "Lisbon",
+        "Madrid",
+        "Bogotá"
+      ],
+      "fillIn": true,
+      "explanation": "The singer was born in that city, and the rapper Young Thug is featured.",
+      "tags": [
+        "songs",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-e-047",
+      "difficulty": "easy",
+      "prompt": "Which teenager had a 2019 hit with \"Bad Guy\"?",
+      "answer": "Billie Eilish",
+      "aliases": [],
+      "distractors": [
+        "Lorde",
+        "Olivia Rodrigo",
+        "Dua Lipa"
+      ],
+      "fillIn": true,
+      "explanation": "She recorded her first album with her brother and producer, Finneas.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-048",
+      "difficulty": "easy",
+      "prompt": "Which Puerto Rican singer had a worldwide hit in 2017 with \"Despacito\", featuring Daddy Yankee?",
+      "answer": "Luis Fonsi",
+      "aliases": [
+        "Fonsi"
+      ],
+      "distractors": [
+        "Ricky Martin",
+        "Maluma",
+        "J Balvin"
+      ],
+      "fillIn": true,
+      "explanation": "The title is Spanish for \"slowly\", and a remix added Justin Bieber.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-049",
+      "difficulty": "easy",
+      "prompt": "In which 2018 film do Lady Gaga and Bradley Cooper sing \"Shallow\"?",
+      "answer": "A Star Is Born",
+      "aliases": [],
+      "distractors": [
+        "La La Land",
+        "Bohemian Rhapsody",
+        "The Greatest Showman"
+      ],
+      "fillIn": true,
+      "explanation": "\"Shallow\" won the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-e-050",
+      "difficulty": "easy",
+      "prompt": "Which rock star's surname completes the title of Maroon 5's 2011 hit \"Moves Like ...\"?",
+      "answer": "Jagger",
+      "aliases": [
+        "Mick Jagger"
+      ],
+      "distractors": [
+        "Bowie",
+        "Presley",
+        "Mercury"
+      ],
+      "fillIn": true,
+      "explanation": "Christina Aguilera sings on the track as a guest.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-m-001",
+      "difficulty": "medium",
+      "prompt": "Which band had a 1983 hit with the ballad \"True\"?",
+      "answer": "Spandau Ballet",
+      "aliases": [],
+      "distractors": [
+        "Simply Red",
+        "Culture Club",
+        "ABC"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarist Gary Kemp wrote the song.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-002",
+      "difficulty": "medium",
+      "prompt": "Which Sheffield group had a 1981 hit with \"Don't You Want Me\"?",
+      "answer": "The Human League",
+      "aliases": [],
+      "distractors": [
+        "Heaven 17",
+        "ABC",
+        "Orchestral Manoeuvres in the Dark"
+      ],
+      "fillIn": true,
+      "explanation": "The song closes the album Dare.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-003",
+      "difficulty": "medium",
+      "prompt": "Which duo's version of \"Tainted Love\" was a hit in 1981?",
+      "answer": "Soft Cell",
+      "aliases": [],
+      "distractors": [
+        "Tears for Fears",
+        "Pet Shop Boys",
+        "Erasure"
+      ],
+      "fillIn": true,
+      "explanation": "The duo was Marc Almond and David Ball.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-004",
+      "difficulty": "medium",
+      "prompt": "Which band recorded the 1982 hit \"Come On Eileen\"?",
+      "answer": "Dexys Midnight Runners",
+      "aliases": [
+        "Dexys",
+        "Dexy's Midnight Runners"
+      ],
+      "distractors": [
+        "The Pogues",
+        "Madness",
+        "The Waterboys"
+      ],
+      "fillIn": false,
+      "explanation": "It won Best British Single at the 1983 Brit Awards.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-005",
+      "difficulty": "medium",
+      "prompt": "Which 1985 high-school film features \"Don't You (Forget About Me)\" by Simple Minds?",
+      "answer": "The Breakfast Club",
+      "aliases": [],
+      "distractors": [
+        "Pretty in Pink",
+        "Sixteen Candles",
+        "Weird Science"
+      ],
+      "fillIn": true,
+      "explanation": "Keith Forsey and Steve Schiff wrote the song for the film.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-006",
+      "difficulty": "medium",
+      "prompt": "Who sang the title song of the 1984 film Footloose?",
+      "answer": "Kenny Loggins",
+      "aliases": [
+        "Loggins"
+      ],
+      "distractors": [
+        "Deniece Williams",
+        "Bill Medley",
+        "Huey Lewis"
+      ],
+      "fillIn": true,
+      "explanation": "He later sang \"Danger Zone\" for the film Top Gun.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-007",
+      "difficulty": "medium",
+      "prompt": "Who sang \"Flashdance... What a Feeling\" for the 1983 film Flashdance?",
+      "answer": "Irene Cara",
+      "aliases": [],
+      "distractors": [
+        "Laura Branigan",
+        "Donna Summer",
+        "Jennifer Warnes"
+      ],
+      "fillIn": true,
+      "explanation": "She had also starred in the 1980 film Fame and sung its title song.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-008",
+      "difficulty": "medium",
+      "prompt": "Which Australian band had an early 1980s hit with \"Down Under\"?",
+      "answer": "Men at Work",
+      "aliases": [],
+      "distractors": [
+        "INXS",
+        "Crowded House",
+        "Midnight Oil"
+      ],
+      "fillIn": true,
+      "explanation": "Colin Hay was the band's lead singer.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-009",
+      "difficulty": "medium",
+      "prompt": "Which Austrian singer had a 1985 hit with \"Rock Me Amadeus\"?",
+      "answer": "Falco",
+      "aliases": [
+        "Johann Hölzel",
+        "Johann Hoelzel"
+      ],
+      "distractors": [
+        "Peter Schilling",
+        "Klaus Nomi",
+        "Udo Jürgens"
+      ],
+      "fillIn": true,
+      "explanation": "The song is about the composer Wolfgang Amadeus Mozart.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-010",
+      "difficulty": "medium",
+      "prompt": "Which teenager had a 1987 hit with a cover of \"I Think We're Alone Now\"?",
+      "answer": "Tiffany",
+      "aliases": [
+        "Tiffany Darwish"
+      ],
+      "distractors": [
+        "Debbie Gibson",
+        "Martika",
+        "Kim Wilde"
+      ],
+      "fillIn": true,
+      "explanation": "She promoted her music by performing in American shopping malls.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-011",
+      "difficulty": "medium",
+      "prompt": "Which singer of \"The Loco-Motion\" (1987) played Charlene in the Australian soap Neighbours?",
+      "answer": "Kylie Minogue",
+      "aliases": [
+        "Kylie"
+      ],
+      "distractors": [
+        "Dannii Minogue",
+        "Natalie Imbruglia",
+        "Holly Valance"
+      ],
+      "fillIn": true,
+      "explanation": "Her version of the song was her debut single, released in Australia as \"Locomotion\".",
+      "tags": [
+        "stage-and-tv",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-012",
+      "difficulty": "medium",
+      "prompt": "With which band did Gloria Estefan record the 1985 hit \"Conga\"?",
+      "answer": "Miami Sound Machine",
+      "aliases": [],
+      "distractors": [
+        "KC and the Sunshine Band",
+        "Exposé",
+        "Los Lobos"
+      ],
+      "fillIn": true,
+      "explanation": "\"Conga\" is on the album Primitive Love.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-013",
+      "difficulty": "medium",
+      "prompt": "Which British group won the 1981 Eurovision Song Contest with \"Making Your Mind Up\"?",
+      "answer": "Bucks Fizz",
+      "aliases": [],
+      "distractors": [
+        "Brotherhood of Man",
+        "Bardo",
+        "Black Lace"
+      ],
+      "fillIn": true,
+      "explanation": "The contest took place in Dublin, after an Irish win the year before.",
+      "tags": [
+        "eurovision",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-m-014",
+      "difficulty": "medium",
+      "prompt": "Which Irish singer had a worldwide hit with \"Nothing Compares 2 U\" in 1990?",
+      "answer": "Sinéad O'Connor",
+      "aliases": [
+        "Sinead OConnor",
+        "O'Connor"
+      ],
+      "distractors": [
+        "Enya",
+        "Dolores O'Riordan",
+        "Andrea Corr"
+      ],
+      "fillIn": true,
+      "explanation": "The video, made up largely of close-ups of her face, won MTV Video of the Year in 1990.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-015",
+      "difficulty": "medium",
+      "prompt": "Which Australian duo recorded \"Truly Madly Deeply\" and \"I Want You\" in the 1990s?",
+      "answer": "Savage Garden",
+      "aliases": [],
+      "distractors": [
+        "Air Supply",
+        "Human Nature",
+        "Crowded House"
+      ],
+      "fillIn": true,
+      "explanation": "Darren Hayes sang, and Daniel Jones played guitar and keyboards.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-016",
+      "difficulty": "medium",
+      "prompt": "Which British boy band had a 1995 hit with \"Back for Good\"?",
+      "answer": "Take That",
+      "aliases": [],
+      "distractors": [
+        "East 17",
+        "Boyzone",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "Group member Gary Barlow wrote the song.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-017",
+      "difficulty": "medium",
+      "prompt": "Seal's \"Kiss from a Rose\" became a hit after it was used in which 1995 superhero film?",
+      "answer": "Batman Forever",
+      "aliases": [],
+      "distractors": [
+        "Batman Returns",
+        "Batman & Robin",
+        "Judge Dredd"
+      ],
+      "fillIn": true,
+      "explanation": "It won Song of the Year and Record of the Year at the 1996 Grammys.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-018",
+      "difficulty": "medium",
+      "prompt": "For which 1998 Disney film did Christina Aguilera record \"Reflection\"?",
+      "answer": "Mulan",
+      "aliases": [],
+      "distractors": [
+        "Pocahontas",
+        "Hercules",
+        "Tarzan"
+      ],
+      "fillIn": true,
+      "explanation": "Lea Salonga sings the version heard within the story.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Swedish band's song \"Lovefool\" was heard in the 1996 film Romeo + Juliet?",
+      "answer": "The Cardigans",
+      "aliases": [],
+      "distractors": [
+        "Ace of Base",
+        "Roxette",
+        "The Wannadies"
+      ],
+      "fillIn": true,
+      "explanation": "Nina Persson sings the lead vocal on the song.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-020",
+      "difficulty": "medium",
+      "prompt": "Whose song \"I Don't Want to Wait\" was the theme of the TV series Dawson's Creek?",
+      "answer": "Paula Cole",
+      "aliases": [],
+      "distractors": [
+        "Sarah McLachlan",
+        "Jewel",
+        "Natalie Merchant"
+      ],
+      "fillIn": true,
+      "explanation": "She won Best New Artist at the 1998 Grammys.",
+      "tags": [
+        "stage-and-tv",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-021",
+      "difficulty": "medium",
+      "prompt": "Which country did Dana International represent when she won Eurovision in 1998 with \"Diva\"?",
+      "answer": "Israel",
+      "aliases": [],
+      "distractors": [
+        "Malta",
+        "Greece",
+        "Turkey"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Birmingham, England.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-022",
+      "difficulty": "medium",
+      "prompt": "Which band won the 1997 Eurovision Song Contest for the United Kingdom with \"Love Shine a Light\"?",
+      "answer": "Katrina and the Waves",
+      "aliases": [
+        "Katrina & the Waves"
+      ],
+      "distractors": [
+        "Brotherhood of Man",
+        "Bucks Fizz",
+        "Gina G"
+      ],
+      "fillIn": false,
+      "explanation": "The same band had a 1980s hit with \"Walking on Sunshine\".",
+      "tags": [
+        "eurovision",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-m-023",
+      "difficulty": "medium",
+      "prompt": "In which 1996 film musical did Madonna sing \"You Must Love Me\"?",
+      "answer": "Evita",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "Everyone Says I Love You",
+        "Dick Tracy"
+      ],
+      "fillIn": true,
+      "explanation": "Andrew Lloyd Webber and Tim Rice wrote the song for the film, and it won an Academy Award.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-024",
+      "difficulty": "medium",
+      "prompt": "Who wrote and sang \"You'll Be in My Heart\" for Disney's Tarzan (1999)?",
+      "answer": "Phil Collins",
+      "aliases": [],
+      "distractors": [
+        "Peter Gabriel",
+        "Sting",
+        "Michael Bolton"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-025",
+      "difficulty": "medium",
+      "prompt": "Which singer toured the world in 1998 with a show named after her album The Velvet Rope?",
+      "answer": "Janet Jackson",
+      "aliases": [],
+      "distractors": [
+        "Mariah Carey",
+        "Toni Braxton",
+        "Whitney Houston"
+      ],
+      "fillIn": true,
+      "explanation": "The show at Madison Square Garden in New York was televised by HBO.",
+      "tags": [
+        "stage-and-tv",
+        "albums"
+      ]
+    },
+    {
+      "id": "hits-m-026",
+      "difficulty": "medium",
+      "prompt": "Which singer and pianist won Album of the Year at the 2003 Grammys for Come Away with Me?",
+      "answer": "Norah Jones",
+      "aliases": [],
+      "distractors": [
+        "Diana Krall",
+        "Alicia Keys",
+        "Vanessa Carlton"
+      ],
+      "fillIn": true,
+      "explanation": "The song \"Don't Know Why\" from the album won Record of the Year.",
+      "tags": [
+        "awards",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-027",
+      "difficulty": "medium",
+      "prompt": "Whose song \"Unwritten\" was the theme of the MTV reality series The Hills?",
+      "answer": "Natasha Bedingfield",
+      "aliases": [
+        "Bedingfield"
+      ],
+      "distractors": [
+        "Hilary Duff",
+        "Corinne Bailey Rae",
+        "KT Tunstall"
+      ],
+      "fillIn": true,
+      "explanation": "It is the title track of her first album, from 2004.",
+      "tags": [
+        "stage-and-tv",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-028",
+      "difficulty": "medium",
+      "prompt": "Which singer recorded \"Can't Fight the Moonlight\" for the film Coyote Ugly (2000)?",
+      "answer": "LeAnn Rimes",
+      "aliases": [
+        "Rimes"
+      ],
+      "distractors": [
+        "Shania Twain",
+        "Faith Hill",
+        "Jessica Simpson"
+      ],
+      "fillIn": true,
+      "explanation": "Diane Warren wrote the song.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-029",
+      "difficulty": "medium",
+      "prompt": "Which winner of The X Factor in 2006 went on to have a worldwide hit with \"Bleeding Love\"?",
+      "answer": "Leona Lewis",
+      "aliases": [],
+      "distractors": [
+        "Alexandra Burke",
+        "Shayne Ward",
+        "Rebecca Ferguson"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on her first album, Spirit.",
+      "tags": [
+        "stage-and-tv",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-030",
+      "difficulty": "medium",
+      "prompt": "Whose song \"Thank You\" was sampled on Eminem's single \"Stan\" in 2000?",
+      "answer": "Dido",
+      "aliases": [],
+      "distractors": [
+        "Sade",
+        "Enya",
+        "Imogen Heap"
+      ],
+      "fillIn": true,
+      "explanation": "\"Thank You\" is on her first album, No Angel.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-031",
+      "difficulty": "medium",
+      "prompt": "Which English singer released the album Back to Black in 2006?",
+      "answer": "Amy Winehouse",
+      "aliases": [
+        "Winehouse"
+      ],
+      "distractors": [
+        "Joss Stone",
+        "Duffy",
+        "Corinne Bailey Rae"
+      ],
+      "fillIn": true,
+      "explanation": "Mark Ronson and Salaam Remi produced it.",
+      "tags": [
+        "albums",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-032",
+      "difficulty": "medium",
+      "prompt": "Which band in monster costumes won Eurovision for Finland in 2006?",
+      "answer": "Lordi",
+      "aliases": [],
+      "distractors": [
+        "Nightwish",
+        "The Rasmus",
+        "Apocalyptica"
+      ],
+      "fillIn": true,
+      "explanation": "Their winning song was \"Hard Rock Hallelujah\".",
+      "tags": [
+        "eurovision",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Canadian singer had a 2005 hit with \"Bad Day\"?",
+      "answer": "Daniel Powter",
+      "aliases": [
+        "Powter"
+      ],
+      "distractors": [
+        "Michael Bublé",
+        "Gavin DeGraw",
+        "Jason Mraz"
+      ],
+      "fillIn": true,
+      "explanation": "It was used as the elimination song on American Idol.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-034",
+      "difficulty": "medium",
+      "prompt": "Under which name did Adam Young release the 2009 hit \"Fireflies\"?",
+      "answer": "Owl City",
+      "aliases": [],
+      "distractors": [
+        "Passenger",
+        "Bon Iver",
+        "Five for Fighting"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on the album Ocean Eyes.",
+      "tags": [
+        "names",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-035",
+      "difficulty": "medium",
+      "prompt": "Who recorded the 2008 acoustic hit \"I'm Yours\"?",
+      "answer": "Jason Mraz",
+      "aliases": [
+        "Mraz"
+      ],
+      "distractors": [
+        "Jack Johnson",
+        "John Mayer",
+        "Gavin DeGraw"
+      ],
+      "fillIn": true,
+      "explanation": "It is on the album We Sing. We Dance. We Steal Things.",
+      "tags": [
+        "solo-stars",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-036",
+      "difficulty": "medium",
+      "prompt": "Which singer named his 2007 debut hit after the film star Grace Kelly?",
+      "answer": "Mika",
+      "aliases": [],
+      "distractors": [
+        "Moby",
+        "Calvin Harris",
+        "Paolo Nutini"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on his album Life in Cartoon Motion.",
+      "tags": [
+        "names",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-037",
+      "difficulty": "medium",
+      "prompt": "Which group's 1979 song \"Gimme! Gimme! Gimme!\" is sampled on Madonna's \"Hung Up\" (2005)?",
+      "answer": "ABBA",
+      "aliases": [],
+      "distractors": [
+        "Boney M.",
+        "The Bee Gees",
+        "Chic"
+      ],
+      "fillIn": true,
+      "explanation": "\"Hung Up\" opens the album Confessions on a Dance Floor.",
+      "tags": [
+        "songs",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-038",
+      "difficulty": "medium",
+      "prompt": "Which Irish boy band had a UK number one in 2001 with a cover of Billy Joel's \"Uptown Girl\"?",
+      "answer": "Westlife",
+      "aliases": [],
+      "distractors": [
+        "Boyzone",
+        "Blue",
+        "D-Side"
+      ],
+      "fillIn": true,
+      "explanation": "It was released as a charity single for Comic Relief.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-039",
+      "difficulty": "medium",
+      "prompt": "Under which stage name did Wouter De Backer win the 2013 Grammy for Record of the Year?",
+      "answer": "Gotye",
+      "aliases": [],
+      "distractors": [
+        "Passenger",
+        "Milow",
+        "Stromae"
+      ],
+      "fillIn": true,
+      "explanation": "He won for \"Somebody That I Used to Know\", featuring Kimbra.",
+      "tags": [
+        "names",
+        "awards"
+      ]
+    },
+    {
+      "id": "hits-m-040",
+      "difficulty": "medium",
+      "prompt": "Which 2015 action film features \"See You Again\" by Wiz Khalifa and Charlie Puth?",
+      "answer": "Furious 7",
+      "aliases": [
+        "Fast & Furious 7",
+        "Fast and Furious 7",
+        "Furious Seven"
+      ],
+      "distractors": [
+        "Fast Five",
+        "Fast & Furious 6",
+        "Need for Speed"
+      ],
+      "fillIn": false,
+      "explanation": "It was a tribute to the actor Paul Walker.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-041",
+      "difficulty": "medium",
+      "prompt": "Which girl group won The X Factor in Britain in 2011?",
+      "answer": "Little Mix",
+      "aliases": [],
+      "distractors": [
+        "Girls Aloud",
+        "The Saturdays",
+        "Fifth Harmony"
+      ],
+      "fillIn": true,
+      "explanation": "The four members were Perrie Edwards, Jesy Nelson, Leigh-Anne Pinnock and Jade Thirlwall.",
+      "tags": [
+        "stage-and-tv",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-m-042",
+      "difficulty": "medium",
+      "prompt": "Which K-pop group released \"Boy with Luv\", featuring Halsey, in 2019?",
+      "answer": "BTS",
+      "aliases": [
+        "Bangtan Boys",
+        "Bangtan Sonyeondan"
+      ],
+      "distractors": [
+        "EXO",
+        "Got7",
+        "Seventeen"
+      ],
+      "fillIn": true,
+      "explanation": "It was on their record Map of the Soul: Persona.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-043",
+      "difficulty": "medium",
+      "prompt": "Which four-member K-pop girl group performed at the Coachella festival in 2019?",
+      "answer": "Blackpink",
+      "aliases": [
+        "Black Pink"
+      ],
+      "distractors": [
+        "Twice",
+        "Red Velvet",
+        "Mamamoo"
+      ],
+      "fillIn": true,
+      "explanation": "Its members, Jisoo, Jennie, Rosé and Lisa, debuted as a group in 2016.",
+      "tags": [
+        "groups",
+        "stage-and-tv"
+      ]
+    },
+    {
+      "id": "hits-m-044",
+      "difficulty": "medium",
+      "prompt": "Who sang \"Writing's on the Wall\", the theme of the 2015 James Bond film Spectre?",
+      "answer": "Sam Smith",
+      "aliases": [],
+      "distractors": [
+        "Adele",
+        "Hozier",
+        "Tom Odell"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-045",
+      "difficulty": "medium",
+      "prompt": "On which app did Canadian singer Shawn Mendes first gain a following, by posting short cover versions in 2013?",
+      "answer": "Vine",
+      "aliases": [],
+      "distractors": [
+        "Snapchat",
+        "Instagram",
+        "TikTok"
+      ],
+      "fillIn": true,
+      "explanation": "His first album, Handwritten, came out in 2015.",
+      "tags": [
+        "solo-stars",
+        "stage-and-tv"
+      ]
+    },
+    {
+      "id": "hits-m-046",
+      "difficulty": "medium",
+      "prompt": "Which Australian had a worldwide hit in 2019 with \"Dance Monkey\"?",
+      "answer": "Tones and I",
+      "aliases": [
+        "Toni Watson"
+      ],
+      "distractors": [
+        "Sia",
+        "Amy Shark",
+        "Betty Who"
+      ],
+      "fillIn": true,
+      "explanation": "Toni Watson had worked as a street performer before the song took off.",
+      "tags": [
+        "names",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-m-047",
+      "difficulty": "medium",
+      "prompt": "Which country did Conchita Wurst represent when winning Eurovision in 2014 with \"Rise Like a Phoenix\"?",
+      "answer": "Austria",
+      "aliases": [],
+      "distractors": [
+        "Germany",
+        "Switzerland",
+        "Belgium"
+      ],
+      "fillIn": false,
+      "explanation": "The 2014 contest was held in Copenhagen.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-048",
+      "difficulty": "medium",
+      "prompt": "At what kind of event does Maroon 5 turn up as surprise guests in the 2015 video for \"Sugar\"?",
+      "answer": "Weddings",
+      "aliases": [
+        "Wedding",
+        "Wedding receptions",
+        "Wedding reception"
+      ],
+      "distractors": [
+        "Birthday parties",
+        "School proms",
+        "Football games"
+      ],
+      "fillIn": true,
+      "explanation": "David Dobkin, director of the film Wedding Crashers, made the video.",
+      "tags": [
+        "videos",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-m-049",
+      "difficulty": "medium",
+      "prompt": "Which young dancer, known from the show Dance Moms, starred in Sia's 2014 \"Chandelier\" video?",
+      "answer": "Maddie Ziegler",
+      "aliases": [
+        "Ziegler"
+      ],
+      "distractors": [
+        "Chloe Lukasiak",
+        "Jojo Siwa",
+        "Kenzie Ziegler"
+      ],
+      "fillIn": false,
+      "explanation": "The video was directed by Sia and Daniel Askill.",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-m-050",
+      "difficulty": "medium",
+      "prompt": "Which singer recorded \"Young and Beautiful\" for the 2013 film The Great Gatsby?",
+      "answer": "Lana Del Rey",
+      "aliases": [],
+      "distractors": [
+        "Florence Welch",
+        "Lorde",
+        "Ellie Goulding"
+      ],
+      "fillIn": true,
+      "explanation": "She wrote it with Rick Nowels.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-001",
+      "difficulty": "hard",
+      "prompt": "Which star wrote the Bangles' \"Manic Monday\" (1986) under the pseudonym Christopher?",
+      "answer": "Prince",
+      "aliases": [
+        "Prince Rogers Nelson"
+      ],
+      "distractors": [
+        "George Michael",
+        "Rick James",
+        "Stevie Wonder"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from the group's album Different Light.",
+      "tags": [
+        "songwriters-producers",
+        "names"
+      ]
+    },
+    {
+      "id": "hits-h-002",
+      "difficulty": "hard",
+      "prompt": "Which former Buggles singer produced Frankie Goes to Hollywood's album Welcome to the Pleasuredome?",
+      "answer": "Trevor Horn",
+      "aliases": [
+        "Horn"
+      ],
+      "distractors": [
+        "Mike Stock",
+        "Stephen Hague",
+        "Nellee Hooper"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-founded the band's record label, ZTT.",
+      "tags": [
+        "songwriters-producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-003",
+      "difficulty": "hard",
+      "prompt": "Which film director made Michael Jackson's 1987 short film for \"Bad\"?",
+      "answer": "Martin Scorsese",
+      "aliases": [
+        "Scorsese"
+      ],
+      "distractors": [
+        "John Landis",
+        "Francis Ford Coppola",
+        "Steven Spielberg"
+      ],
+      "fillIn": true,
+      "explanation": "A young Wesley Snipes plays the rival gang leader.",
+      "tags": [
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-h-004",
+      "difficulty": "hard",
+      "prompt": "Which singer of \"Sailing\" won all four of the main general categories at the 1981 Grammys?",
+      "answer": "Christopher Cross",
+      "aliases": [],
+      "distractors": [
+        "Rupert Holmes",
+        "Michael McDonald",
+        "Kenny Loggins"
+      ],
+      "fillIn": true,
+      "explanation": "He took Album, Record and Song of the Year as well as Best New Artist.",
+      "tags": [
+        "awards",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-005",
+      "difficulty": "hard",
+      "prompt": "Which group wrote Kenny Rogers and Dolly Parton's 1983 duet \"Islands in the Stream\"?",
+      "answer": "The Bee Gees",
+      "aliases": [
+        "Bee Gees",
+        "Barry, Robin and Maurice Gibb"
+      ],
+      "distractors": [
+        "ABBA",
+        "The Eagles",
+        "The Carpenters"
+      ],
+      "fillIn": true,
+      "explanation": "The song is named after a novel by Ernest Hemingway.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-006",
+      "difficulty": "hard",
+      "prompt": "Which Dutch band first recorded \"Venus\", a 1986 hit for Bananarama?",
+      "answer": "Shocking Blue",
+      "aliases": [],
+      "distractors": [
+        "Golden Earring",
+        "Teach-In",
+        "Pussycat"
+      ],
+      "fillIn": true,
+      "explanation": "Their original version came out in 1969.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-007",
+      "difficulty": "hard",
+      "prompt": "Who won Eurovision for Ireland as a singer in both 1980 and 1987?",
+      "answer": "Johnny Logan",
+      "aliases": [
+        "Logan"
+      ],
+      "distractors": [
+        "Dana",
+        "Daniel O'Donnell",
+        "Colm Wilkinson"
+      ],
+      "fillIn": true,
+      "explanation": "His winning songs were \"What's Another Year\" and \"Hold Me Now\".",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-008",
+      "difficulty": "hard",
+      "prompt": "Who wrote Bonnie Tyler's 1983 hit \"Total Eclipse of the Heart\"?",
+      "answer": "Jim Steinman",
+      "aliases": [
+        "Steinman"
+      ],
+      "distractors": [
+        "Desmond Child",
+        "Diane Warren",
+        "Mike Batt"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote the songs on Meat Loaf's album Bat Out of Hell.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-009",
+      "difficulty": "hard",
+      "prompt": "Which teenager wrote, produced and sang \"Foolish Beat\", a US number one in 1988?",
+      "answer": "Debbie Gibson",
+      "aliases": [
+        "Deborah Gibson"
+      ],
+      "distractors": [
+        "Tiffany",
+        "Martika",
+        "Alyssa Milano"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on her first album, Out of the Blue.",
+      "tags": [
+        "solo-stars",
+        "songwriters-producers"
+      ]
+    },
+    {
+      "id": "hits-h-010",
+      "difficulty": "hard",
+      "prompt": "For which 1982 film did Joe Cocker and Jennifer Warnes record \"Up Where We Belong\"?",
+      "answer": "An Officer and a Gentleman",
+      "aliases": [],
+      "distractors": [
+        "Tootsie",
+        "Flashdance",
+        "Urban Cowboy"
+      ],
+      "fillIn": true,
+      "explanation": "The song won the Academy Award for Best Original Song.",
+      "tags": [
+        "soundtracks",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-011",
+      "difficulty": "hard",
+      "prompt": "Which Oscar-winning actress directed the 1987 video for Belinda Carlisle's \"Heaven Is a Place on Earth\"?",
+      "answer": "Diane Keaton",
+      "aliases": [
+        "Keaton"
+      ],
+      "distractors": [
+        "Jodie Foster",
+        "Barbra Streisand",
+        "Penny Marshall"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on Carlisle's second solo album, Heaven on Earth.",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-012",
+      "difficulty": "hard",
+      "prompt": "Which member of Chic produced most of Madonna's 1984 album Like a Virgin?",
+      "answer": "Nile Rodgers",
+      "aliases": [
+        "Rodgers"
+      ],
+      "distractors": [
+        "Bernard Edwards",
+        "Tony Thompson",
+        "Luther Vandross"
+      ],
+      "fillIn": true,
+      "explanation": "He had produced David Bowie's album Let's Dance the year before.",
+      "tags": [
+        "songwriters-producers",
+        "albums"
+      ]
+    },
+    {
+      "id": "hits-h-013",
+      "difficulty": "hard",
+      "prompt": "From which Andrew Lloyd Webber musical did Boyzone take their 1998 hit \"No Matter What\"?",
+      "answer": "Whistle Down the Wind",
+      "aliases": [],
+      "distractors": [
+        "Sunset Boulevard",
+        "Aspects of Love",
+        "The Beautiful Game"
+      ],
+      "fillIn": true,
+      "explanation": "Jim Steinman wrote the lyrics.",
+      "tags": [
+        "soundtracks",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-014",
+      "difficulty": "hard",
+      "prompt": "Which group's \"Genius of Love\" is sampled on Mariah Carey's 1995 hit \"Fantasy\"?",
+      "answer": "Tom Tom Club",
+      "aliases": [],
+      "distractors": [
+        "Talking Heads",
+        "Chic",
+        "Blondie"
+      ],
+      "fillIn": true,
+      "explanation": "Tina Weymouth and Chris Frantz, who founded the group, were in Talking Heads.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-015",
+      "difficulty": "hard",
+      "prompt": "Which British electronic musician produced much of Madonna's 1998 album Ray of Light?",
+      "answer": "William Orbit",
+      "aliases": [
+        "Orbit"
+      ],
+      "distractors": [
+        "Stuart Price",
+        "Mirwais",
+        "Nellee Hooper"
+      ],
+      "fillIn": true,
+      "explanation": "The album won the Grammy for Best Pop Album in 1999.",
+      "tags": [
+        "songwriters-producers",
+        "albums"
+      ]
+    },
+    {
+      "id": "hits-h-016",
+      "difficulty": "hard",
+      "prompt": "What is Jennifer Lopez's 1999 debut album On the 6 named after?",
+      "answer": "A subway line",
+      "aliases": [
+        "Subway",
+        "The 6 train",
+        "Subway train",
+        "New York subway",
+        "A train"
+      ],
+      "distractors": [
+        "A highway",
+        "Her birthday",
+        "A TV channel"
+      ],
+      "fillIn": false,
+      "explanation": "She used to ride the 6 train between the Bronx and Manhattan.",
+      "tags": [
+        "albums",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-017",
+      "difficulty": "hard",
+      "prompt": "Which 1999 Will Smith film features \"Bailamos\" by Enrique Iglesias?",
+      "answer": "Wild Wild West",
+      "aliases": [],
+      "distractors": [
+        "Enemy of the State",
+        "Men in Black",
+        "Independence Day"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Barry and Mark Taylor wrote the song.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-018",
+      "difficulty": "hard",
+      "prompt": "Which band's song \"Kiss Me\" was used in the 1999 teen film She's All That?",
+      "answer": "Sixpence None the Richer",
+      "aliases": [
+        "Sixpence"
+      ],
+      "distractors": [
+        "The Sundays",
+        "Fountains of Wayne",
+        "Semisonic"
+      ],
+      "fillIn": false,
+      "explanation": "The band took its name from a passage by the writer C. S. Lewis.",
+      "tags": [
+        "soundtracks",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Scottish singer joined Take That on their 1993 version of \"Relight My Fire\"?",
+      "answer": "Lulu",
+      "aliases": [],
+      "distractors": [
+        "Annie Lennox",
+        "Sheena Easton",
+        "Barbara Dickson"
+      ],
+      "fillIn": true,
+      "explanation": "Dan Hartman wrote and first recorded the song in 1979.",
+      "tags": [
+        "songs",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-020",
+      "difficulty": "hard",
+      "prompt": "Whose \"Stay (I Missed You)\" topped the US chart in 1994 after featuring in the film Reality Bites?",
+      "answer": "Lisa Loeb",
+      "aliases": [
+        "Loeb"
+      ],
+      "distractors": [
+        "Juliana Hatfield",
+        "Jewel",
+        "Shawn Colvin"
+      ],
+      "fillIn": true,
+      "explanation": "The actor Ethan Hawke, a friend, passed a tape of the song to the film's director.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-021",
+      "difficulty": "hard",
+      "prompt": "Which British group won Video of the Year at the 1997 MTV Video Music Awards for \"Virtual Insanity\"?",
+      "answer": "Jamiroquai",
+      "aliases": [],
+      "distractors": [
+        "The Prodigy",
+        "Radiohead",
+        "Oasis"
+      ],
+      "fillIn": true,
+      "explanation": "Jonathan Glazer directed the video, in which the room appears to move around Jay Kay.",
+      "tags": [
+        "videos",
+        "awards"
+      ]
+    },
+    {
+      "id": "hits-h-022",
+      "difficulty": "hard",
+      "prompt": "Who wrote \"Because You Loved Me\", sung by Céline Dion for the 1996 film Up Close & Personal?",
+      "answer": "Diane Warren",
+      "aliases": [
+        "Warren"
+      ],
+      "distractors": [
+        "Carole Bayer Sager",
+        "David Foster",
+        "Linda Perry"
+      ],
+      "fillIn": true,
+      "explanation": "David Foster produced the recording.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-023",
+      "difficulty": "hard",
+      "prompt": "Which former Spice Girls manager created the group S Club 7?",
+      "answer": "Simon Fuller",
+      "aliases": [
+        "Fuller"
+      ],
+      "distractors": [
+        "Louis Walsh",
+        "Nigel Martin-Smith",
+        "Tom Watkins"
+      ],
+      "fillIn": true,
+      "explanation": "He later devised the talent show Pop Idol.",
+      "tags": [
+        "songwriters-producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-024",
+      "difficulty": "hard",
+      "prompt": "Which Irish girl group had a 1998 hit with \"C'est la Vie\"?",
+      "answer": "B*Witched",
+      "aliases": [
+        "Bewitched",
+        "B Witched"
+      ],
+      "distractors": [
+        "The Corrs",
+        "Bellefire",
+        "Honeyz"
+      ],
+      "fillIn": true,
+      "explanation": "Two of the four members, Edele and Keavy Lynch, are twin sisters.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-025",
+      "difficulty": "hard",
+      "prompt": "Which Swedish singer won the 1991 Eurovision Song Contest after finishing level on points with France?",
+      "answer": "Carola",
+      "aliases": [
+        "Carola Häggkvist"
+      ],
+      "distractors": [
+        "Charlotte Nilsson",
+        "Loreen",
+        "Lena Philipsson"
+      ],
+      "fillIn": true,
+      "explanation": "Her song was \"Fångad av en stormvind\", and the contest was held in Rome.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-026",
+      "difficulty": "hard",
+      "prompt": "Which former singer co-wrote both \"Can't Get You Out of My Head\" and \"Toxic\"?",
+      "answer": "Cathy Dennis",
+      "aliases": [
+        "Dennis"
+      ],
+      "distractors": [
+        "Betty Boo",
+        "Kara DioGuardi",
+        "Lisa Stansfield"
+      ],
+      "fillIn": true,
+      "explanation": "As a singer she had a 1991 hit with \"Touch Me (All Night Long)\".",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-027",
+      "difficulty": "hard",
+      "prompt": "Which former 4 Non Blondes singer wrote Christina Aguilera's 2002 hit \"Beautiful\"?",
+      "answer": "Linda Perry",
+      "aliases": [
+        "Perry"
+      ],
+      "distractors": [
+        "Kara DioGuardi",
+        "Butch Walker",
+        "Meredith Brooks"
+      ],
+      "fillIn": true,
+      "explanation": "She also wrote and produced \"Get the Party Started\".",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-028",
+      "difficulty": "hard",
+      "prompt": "Whose painting Liberty Leading the People is on the cover of Coldplay's 2008 album Viva la Vida?",
+      "answer": "Eugène Delacroix",
+      "aliases": [
+        "Delacroix"
+      ],
+      "distractors": [
+        "Théodore Géricault",
+        "Jacques-Louis David",
+        "Gustave Courbet"
+      ],
+      "fillIn": true,
+      "explanation": "The album's title is taken from a painting by Frida Kahlo.",
+      "tags": [
+        "albums",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-029",
+      "difficulty": "hard",
+      "prompt": "Which singer of \"Beautiful Soul\" wrote the 2007 hit \"Bleeding Love\" with Ryan Tedder?",
+      "answer": "Jesse McCartney",
+      "aliases": [
+        "McCartney"
+      ],
+      "distractors": [
+        "Aaron Carter",
+        "Teddy Geiger",
+        "Drake Bell"
+      ],
+      "fillIn": true,
+      "explanation": "He began his career as a member of the boy band Dream Street.",
+      "tags": [
+        "songwriters-producers",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-030",
+      "difficulty": "hard",
+      "prompt": "Which Scottish singer's \"Suddenly I See\" plays at the start of the film The Devil Wears Prada (2006)?",
+      "answer": "KT Tunstall",
+      "aliases": [
+        "Tunstall"
+      ],
+      "distractors": [
+        "Amy Macdonald",
+        "Sandi Thom",
+        "Annie Lennox"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on her album Eye to the Telescope.",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-031",
+      "difficulty": "hard",
+      "prompt": "Which duo first recorded \"You Raise Me Up\", later a hit for both Josh Groban and Westlife?",
+      "answer": "Secret Garden",
+      "aliases": [],
+      "distractors": [
+        "Savage Garden",
+        "Clannad",
+        "Roxette"
+      ],
+      "fillIn": true,
+      "explanation": "Rolf Løvland composed the tune and the Irish writer Brendan Graham wrote the words.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-032",
+      "difficulty": "hard",
+      "prompt": "From which country did O-Zone, the group behind \"Dragostea din tei\", come?",
+      "answer": "Moldova",
+      "aliases": [
+        "Republic of Moldova"
+      ],
+      "distractors": [
+        "Romania",
+        "Bulgaria",
+        "Albania"
+      ],
+      "fillIn": true,
+      "explanation": "Group member Dan Balan wrote the song, which was released in 2003.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-033",
+      "difficulty": "hard",
+      "prompt": "Which country won its first Eurovision Song Contest in 2003 with Sertab Erener's \"Everyway That I Can\"?",
+      "answer": "Turkey",
+      "aliases": [
+        "Türkiye",
+        "Turkiye"
+      ],
+      "distractors": [
+        "Greece",
+        "Ukraine",
+        "Latvia"
+      ],
+      "fillIn": true,
+      "explanation": "The 2003 contest was held in Riga, the capital of Latvia.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-034",
+      "difficulty": "hard",
+      "prompt": "Which singer won the 2004 Eurovision Song Contest for Ukraine with \"Wild Dances\"?",
+      "answer": "Ruslana",
+      "aliases": [
+        "Ruslana Lyzhychko"
+      ],
+      "distractors": [
+        "Jamala",
+        "Ani Lorak",
+        "Verka Serduchka"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Istanbul.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-035",
+      "difficulty": "hard",
+      "prompt": "Which girl group was formed on the 2002 British TV show Popstars: The Rivals?",
+      "answer": "Girls Aloud",
+      "aliases": [],
+      "distractors": [
+        "Sugababes",
+        "The Saturdays",
+        "Atomic Kitten"
+      ],
+      "fillIn": true,
+      "explanation": "Their first single, \"Sound of the Underground\", was the UK Christmas number one that year.",
+      "tags": [
+        "stage-and-tv",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-036",
+      "difficulty": "hard",
+      "prompt": "Which K-pop girl group entered the Billboard Hot 100 in 2009 with an English version of \"Nobody\"?",
+      "answer": "Wonder Girls",
+      "aliases": [],
+      "distractors": [
+        "Girls' Generation",
+        "2NE1",
+        "Kara"
+      ],
+      "fillIn": true,
+      "explanation": "They toured North America that year as an opening act for the Jonas Brothers.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-037",
+      "difficulty": "hard",
+      "prompt": "Which producer worked with Nelly Furtado on \"Promiscuous\" and much of her 2006 album Loose?",
+      "answer": "Timbaland",
+      "aliases": [
+        "Timothy Mosley"
+      ],
+      "distractors": [
+        "Pharrell Williams",
+        "Rodney Jerkins",
+        "Scott Storch"
+      ],
+      "fillIn": true,
+      "explanation": "He also performs on \"Promiscuous\".",
+      "tags": [
+        "songwriters-producers",
+        "albums"
+      ]
+    },
+    {
+      "id": "hits-h-038",
+      "difficulty": "hard",
+      "prompt": "Under what pen name did Taylor Swift co-write the 2016 hit \"This Is What You Came For\"?",
+      "answer": "Nils Sjöberg",
+      "aliases": [
+        "Nils Sjoberg",
+        "Sjöberg"
+      ],
+      "distractors": [
+        "Max Martin",
+        "Denniz Pop",
+        "RedOne"
+      ],
+      "fillIn": false,
+      "explanation": "Rihanna sings the song, a collaboration with Calvin Harris.",
+      "tags": [
+        "names",
+        "songwriters-producers"
+      ]
+    },
+    {
+      "id": "hits-h-039",
+      "difficulty": "hard",
+      "prompt": "Which singer of the band Semisonic wrote \"Someone Like You\" with Adele?",
+      "answer": "Dan Wilson",
+      "aliases": [
+        "Wilson"
+      ],
+      "distractors": [
+        "Ryan Tedder",
+        "Greg Kurstin",
+        "Eg White"
+      ],
+      "fillIn": true,
+      "explanation": "He had also written Semisonic's 1998 hit \"Closing Time\".",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-040",
+      "difficulty": "hard",
+      "prompt": "Which comedian lip-syncs the lead vocal in Paul Simon's 1986 video for \"You Can Call Me Al\"?",
+      "answer": "Chevy Chase",
+      "aliases": [
+        "Chase"
+      ],
+      "distractors": [
+        "Steve Martin",
+        "Bill Murray",
+        "Dan Aykroyd"
+      ],
+      "fillIn": true,
+      "explanation": "Chase mouths the words while Simon, beside him, mimes the backing vocals and instrumental parts.",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-041",
+      "difficulty": "hard",
+      "prompt": "Which 2011 Katy Perry concert tour was the subject of the film Katy Perry: Part of Me?",
+      "answer": "California Dreams",
+      "aliases": [
+        "California Dreams Tour",
+        "The California Dreams Tour"
+      ],
+      "distractors": [
+        "Prismatic",
+        "Hello Katy",
+        "Witness"
+      ],
+      "fillIn": false,
+      "explanation": "The film was released in cinemas in July 2012.",
+      "tags": [
+        "stage-and-tv",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-042",
+      "difficulty": "hard",
+      "prompt": "Which song did Loreen sing when she won the 2012 Eurovision Song Contest for Sweden?",
+      "answer": "Euphoria",
+      "aliases": [],
+      "distractors": [
+        "Heroes",
+        "Fairytale",
+        "Undo"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Baku, Azerbaijan.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-043",
+      "difficulty": "hard",
+      "prompt": "Which South African band performs with Shakira on the 2010 World Cup song \"Waka Waka (This Time for Africa)\"?",
+      "answer": "Freshlyground",
+      "aliases": [],
+      "distractors": [
+        "Mango Groove",
+        "The Parlotones",
+        "Ladysmith Black Mambazo"
+      ],
+      "fillIn": false,
+      "explanation": "The chorus is based on a 1986 song by the Cameroonian group Golden Sounds.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-044",
+      "difficulty": "hard",
+      "prompt": "By what stage name is New Zealand singer Ella Yelich-O'Connor known?",
+      "answer": "Lorde",
+      "aliases": [],
+      "distractors": [
+        "Kimbra",
+        "Benee",
+        "Ladyhawke"
+      ],
+      "fillIn": true,
+      "explanation": "Her debut single \"Royals\" won Song of the Year at the 2014 Grammys.",
+      "tags": [
+        "names",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-045",
+      "difficulty": "hard",
+      "prompt": "Which singer is featured on fun.'s \"We Are Young\", Song of the Year at the 2013 Grammys?",
+      "answer": "Janelle Monáe",
+      "aliases": [
+        "Janelle Monae",
+        "Monáe"
+      ],
+      "distractors": [
+        "Kimbra",
+        "Hayley Williams",
+        "Sara Bareilles"
+      ],
+      "fillIn": false,
+      "explanation": "The song was released in 2011 and is on the album Some Nights.",
+      "tags": [
+        "awards",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-h-046",
+      "difficulty": "hard",
+      "prompt": "Which Danish band had a worldwide hit with \"7 Years\"?",
+      "answer": "Lukas Graham",
+      "aliases": [],
+      "distractors": [
+        "Aqua",
+        "Volbeat",
+        "Mew"
+      ],
+      "fillIn": true,
+      "explanation": "The band shares its name with its lead singer, Lukas Forchhammer.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-h-047",
+      "difficulty": "hard",
+      "prompt": "Which singer's stage name is an anagram of her first name, Ashley?",
+      "answer": "Halsey",
+      "aliases": [
+        "Ashley Frangipane",
+        "Ashley Nicolette Frangipane"
+      ],
+      "distractors": [
+        "Lykke Li",
+        "Kiesza",
+        "Charli XCX"
+      ],
+      "fillIn": true,
+      "explanation": "It is also the name of a street in Brooklyn, New York.",
+      "tags": [
+        "names",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-048",
+      "difficulty": "hard",
+      "prompt": "On which Scottish island was the 2017 video for Harry Styles's \"Sign of the Times\" filmed?",
+      "answer": "Skye",
+      "aliases": [
+        "Isle of Skye",
+        "The Isle of Skye"
+      ],
+      "distractors": [
+        "Mull",
+        "Islay",
+        "Arran"
+      ],
+      "fillIn": true,
+      "explanation": "The video shows him flying through the air and walking on water.",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-h-049",
+      "difficulty": "hard",
+      "prompt": "Which country-pop singer won Album of the Year at the 2019 Grammys for Golden Hour?",
+      "answer": "Kacey Musgraves",
+      "aliases": [
+        "Musgraves"
+      ],
+      "distractors": [
+        "Maren Morris",
+        "Kelsea Ballerini",
+        "Carrie Underwood"
+      ],
+      "fillIn": true,
+      "explanation": "The album also won the Grammy for Best Country Album.",
+      "tags": [
+        "awards",
+        "albums"
+      ]
+    },
+    {
+      "id": "hits-h-050",
+      "difficulty": "hard",
+      "prompt": "Which K-pop star shortened his stage name from Rap Monster in 2017?",
+      "answer": "RM",
+      "aliases": [
+        "Kim Namjoon",
+        "Namjoon",
+        "Kim Nam-joon"
+      ],
+      "distractors": [
+        "Suga",
+        "J-Hope",
+        "V"
+      ],
+      "fillIn": false,
+      "explanation": "He was the leader of BTS when the group debuted in 2013.",
+      "tags": [
+        "names",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-001",
+      "difficulty": "expert",
+      "prompt": "Which British group recorded \"Kitty\", the 1979 song that Toni Basil turned into \"Mickey\"?",
+      "answer": "Racey",
+      "aliases": [],
+      "distractors": [
+        "Smokie",
+        "Mud",
+        "Showaddywaddy"
+      ],
+      "fillIn": true,
+      "explanation": "Mike Chapman and Nicky Chinn wrote the song.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-002",
+      "difficulty": "expert",
+      "prompt": "Who wrote \"Man in the Mirror\" with Glen Ballard and also sang a duet on Michael Jackson's album Bad?",
+      "answer": "Siedah Garrett",
+      "aliases": [
+        "Garrett"
+      ],
+      "distractors": [
+        "Brenda Russell",
+        "Patti Austin",
+        "Deniece Williams"
+      ],
+      "fillIn": true,
+      "explanation": "The duet is \"I Just Can't Stop Loving You\".",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-003",
+      "difficulty": "expert",
+      "prompt": "Which American soul singer made the original 1960s recording of \"Tainted Love\"?",
+      "answer": "Gloria Jones",
+      "aliases": [],
+      "distractors": [
+        "Gloria Gaynor",
+        "Brenda Holloway",
+        "Kim Weston"
+      ],
+      "fillIn": true,
+      "explanation": "Ed Cobb wrote and produced the record, which became a Northern soul favorite in England.",
+      "tags": [
+        "songs",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-004",
+      "difficulty": "expert",
+      "prompt": "Which member of the band Toto wrote Michael Jackson's \"Human Nature\" with lyricist John Bettis?",
+      "answer": "Steve Porcaro",
+      "aliases": [
+        "Porcaro"
+      ],
+      "distractors": [
+        "Steve Lukather",
+        "David Paich",
+        "Bobby Kimball"
+      ],
+      "fillIn": false,
+      "explanation": "The song is on the album Thriller.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-005",
+      "difficulty": "expert",
+      "prompt": "Who directed Madonna's videos for \"Material Girl\" and \"Like a Prayer\"?",
+      "answer": "Mary Lambert",
+      "aliases": [
+        "Lambert"
+      ],
+      "distractors": [
+        "Jean-Baptiste Mondino",
+        "Herb Ritts",
+        "James Foley"
+      ],
+      "fillIn": true,
+      "explanation": "She went on to direct the 1989 film Pet Sematary.",
+      "tags": [
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-x-006",
+      "difficulty": "expert",
+      "prompt": "Who directed Duran Duran's \"Rio\" video and later the film Highlander?",
+      "answer": "Russell Mulcahy",
+      "aliases": [
+        "Mulcahy"
+      ],
+      "distractors": [
+        "Steve Barron",
+        "Julien Temple",
+        "Brian Grant"
+      ],
+      "fillIn": true,
+      "explanation": "He had also directed \"Video Killed the Radio Star\" for the Buggles.",
+      "tags": [
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-x-007",
+      "difficulty": "expert",
+      "prompt": "Which country won the 1989 Eurovision Song Contest with \"Rock Me\" by the group Riva?",
+      "answer": "Yugoslavia",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "Greece",
+        "Austria"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Lausanne, Switzerland, and the next one was staged in Zagreb.",
+      "tags": [
+        "eurovision",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-008",
+      "difficulty": "expert",
+      "prompt": "Which country did French singer Corinne Hermès represent when she won Eurovision in 1983?",
+      "answer": "Luxembourg",
+      "aliases": [],
+      "distractors": [
+        "Monaco",
+        "Belgium",
+        "Switzerland"
+      ],
+      "fillIn": true,
+      "explanation": "Her song was \"Si la vie est cadeau\", and the contest was held in Munich.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-009",
+      "difficulty": "expert",
+      "prompt": "Who first recorded \"That's What Friends Are For\", for the 1982 film Night Shift?",
+      "answer": "Rod Stewart",
+      "aliases": [
+        "Stewart"
+      ],
+      "distractors": [
+        "Joe Cocker",
+        "Neil Diamond",
+        "Christopher Cross"
+      ],
+      "fillIn": true,
+      "explanation": "Burt Bacharach and Carole Bayer Sager wrote the song.",
+      "tags": [
+        "songs",
+        "soundtracks"
+      ]
+    },
+    {
+      "id": "hits-x-010",
+      "difficulty": "expert",
+      "prompt": "Which former member of the group Shalamar was named Best New Artist at the 1988 Grammys?",
+      "answer": "Jody Watley",
+      "aliases": [
+        "Watley"
+      ],
+      "distractors": [
+        "Karyn White",
+        "Pebbles",
+        "Terence Trent D'Arby"
+      ],
+      "fillIn": true,
+      "explanation": "\"Looking for a New Love\" had been her first solo single.",
+      "tags": [
+        "awards",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Italian singer first recorded \"Gloria\", a 1982 hit for Laura Branigan?",
+      "answer": "Umberto Tozzi",
+      "aliases": [
+        "Tozzi"
+      ],
+      "distractors": [
+        "Toto Cutugno",
+        "Eros Ramazzotti",
+        "Zucchero"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote the song with Giancarlo Bigazzi and released it in 1979.",
+      "tags": [
+        "songs",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-012",
+      "difficulty": "expert",
+      "prompt": "Who wrote \"Bette Davis Eyes\" with Donna Weiss and first recorded it, years before Kim Carnes?",
+      "answer": "Jackie DeShannon",
+      "aliases": [
+        "DeShannon"
+      ],
+      "distractors": [
+        "Carole King",
+        "Melissa Manchester",
+        "Bobbie Gentry"
+      ],
+      "fillIn": true,
+      "explanation": "The Kim Carnes version won Song and Record of the Year at the 1982 Grammys.",
+      "tags": [
+        "songs",
+        "songwriters-producers"
+      ]
+    },
+    {
+      "id": "hits-x-013",
+      "difficulty": "expert",
+      "prompt": "Of which Swedish glam metal band was the songwriter Max Martin the singer before he wrote pop hits?",
+      "answer": "It's Alive",
+      "aliases": [],
+      "distractors": [
+        "Europe",
+        "Treat",
+        "Candlemass"
+      ],
+      "fillIn": false,
+      "explanation": "He went on to write songs with the producer Denniz Pop.",
+      "tags": [
+        "songwriters-producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-014",
+      "difficulty": "expert",
+      "prompt": "Which group made the first recording of Prince's \"Nothing Compares 2 U\", released in 1985?",
+      "answer": "The Family",
+      "aliases": [
+        "Family"
+      ],
+      "distractors": [
+        "The Time",
+        "Mazarati",
+        "Madhouse"
+      ],
+      "fillIn": false,
+      "explanation": "It was on the only album the group made in the 1980s.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-015",
+      "difficulty": "expert",
+      "prompt": "At which Los Angeles high school was Britney Spears's \"...Baby One More Time\" video filmed?",
+      "answer": "Venice High School",
+      "aliases": [
+        "Venice",
+        "Venice High"
+      ],
+      "distractors": [
+        "Hollywood High School",
+        "Beverly Hills High School",
+        "Fairfax High School"
+      ],
+      "fillIn": true,
+      "explanation": "The film Grease had used the same school as Rydell High.",
+      "tags": [
+        "videos",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-016",
+      "difficulty": "expert",
+      "prompt": "Next to which London railway station is the former hotel where the Spice Girls filmed \"Wannabe\"?",
+      "answer": "St Pancras",
+      "aliases": [
+        "St. Pancras",
+        "Saint Pancras",
+        "St Pancras International"
+      ],
+      "distractors": [
+        "Paddington",
+        "Euston",
+        "Victoria"
+      ],
+      "fillIn": true,
+      "explanation": "The building opened in the 1870s as the Midland Grand Hotel.",
+      "tags": [
+        "videos",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-017",
+      "difficulty": "expert",
+      "prompt": "Which British director filmed Madonna's 1998 video \"Frozen\" in the Mojave Desert?",
+      "answer": "Chris Cunningham",
+      "aliases": [
+        "Cunningham"
+      ],
+      "distractors": [
+        "Jonathan Glazer",
+        "Jamie Thraves",
+        "Walter Stern"
+      ],
+      "fillIn": true,
+      "explanation": "He also directed Björk's \"All Is Full of Love\".",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-018",
+      "difficulty": "expert",
+      "prompt": "Who won the 1990 Eurovision Song Contest for Italy with \"Insieme: 1992\"?",
+      "answer": "Toto Cutugno",
+      "aliases": [
+        "Cutugno"
+      ],
+      "distractors": [
+        "Umberto Tozzi",
+        "Gigliola Cinquetti",
+        "Eros Ramazzotti"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Zagreb, then in Yugoslavia.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-019",
+      "difficulty": "expert",
+      "prompt": "Which singer won the 1999 Eurovision Song Contest for Sweden with \"Take Me to Your Heaven\"?",
+      "answer": "Charlotte Nilsson",
+      "aliases": [
+        "Charlotte Perrelli",
+        "Perrelli",
+        "Nilsson"
+      ],
+      "distractors": [
+        "Carola",
+        "Pernilla Wahlgren",
+        "Jill Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Jerusalem, and she has performed since as Charlotte Perrelli.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-020",
+      "difficulty": "expert",
+      "prompt": "Who wrote Santana's 1999 hit \"Smooth\" with its singer, Rob Thomas?",
+      "answer": "Itaal Shur",
+      "aliases": [
+        "Shur"
+      ],
+      "distractors": [
+        "Wyclef Jean",
+        "Desmond Child",
+        "Gregg Alexander"
+      ],
+      "fillIn": false,
+      "explanation": "\"Smooth\" won Song of the Year and Record of the Year at the 2000 Grammys.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-021",
+      "difficulty": "expert",
+      "prompt": "Who appears in the film Romeo + Juliet (1996) singing \"Kissing You\" as the lovers first meet?",
+      "answer": "Des'ree",
+      "aliases": [
+        "Desree",
+        "Des'ree Weekes"
+      ],
+      "distractors": [
+        "Gabrielle",
+        "Dina Carroll",
+        "Heather Small"
+      ],
+      "fillIn": true,
+      "explanation": "She had an earlier hit with \"You Gotta Be\".",
+      "tags": [
+        "soundtracks",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-022",
+      "difficulty": "expert",
+      "prompt": "Which K-pop boy band did SM Entertainment launch in 1996?",
+      "answer": "H.O.T.",
+      "aliases": [
+        "HOT",
+        "High-Five of Teenagers",
+        "High Five of Teenagers"
+      ],
+      "distractors": [
+        "Shinhwa",
+        "Sechs Kies",
+        "g.o.d"
+      ],
+      "fillIn": false,
+      "explanation": "Its five members included Kangta and Moon Hee-joon.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-023",
+      "difficulty": "expert",
+      "prompt": "Who directed the 1995 video for \"Scream\" by Michael and Janet Jackson?",
+      "answer": "Mark Romanek",
+      "aliases": [
+        "Romanek"
+      ],
+      "distractors": [
+        "John Singleton",
+        "Joseph Kahn",
+        "Hype Williams"
+      ],
+      "fillIn": true,
+      "explanation": "The black-and-white video is set aboard a spacecraft.",
+      "tags": [
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-x-024",
+      "difficulty": "expert",
+      "prompt": "Which songwriter co-wrote both \"Physical\" (1981) and \"Genie in a Bottle\" (1999)?",
+      "answer": "Steve Kipner",
+      "aliases": [
+        "Kipner"
+      ],
+      "distractors": [
+        "Peter Allen",
+        "John Farrar",
+        "Billy Steinberg"
+      ],
+      "fillIn": true,
+      "explanation": "Pam Sheyne and David Frank wrote \"Genie in a Bottle\" with him.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-025",
+      "difficulty": "expert",
+      "prompt": "Who directed Kylie Minogue's 2001 video \"Can't Get You Out of My Head\"?",
+      "answer": "Dawn Shadforth",
+      "aliases": [
+        "Shadforth"
+      ],
+      "distractors": [
+        "Sophie Muller",
+        "Floria Sigismondi",
+        "Michel Gondry"
+      ],
+      "fillIn": true,
+      "explanation": "She had also made the video for \"Spinning Around\" the year before.",
+      "tags": [
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-x-026",
+      "difficulty": "expert",
+      "prompt": "Which director made Britney Spears's \"Toxic\" video and Taylor Swift's \"Blank Space\"?",
+      "answer": "Joseph Kahn",
+      "aliases": [
+        "Kahn"
+      ],
+      "distractors": [
+        "Dave Meyers",
+        "Francis Lawrence",
+        "Nigel Dick"
+      ],
+      "fillIn": true,
+      "explanation": "He also directed the 2004 motorcycle film Torque.",
+      "tags": [
+        "videos"
+      ]
+    },
+    {
+      "id": "hits-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Olympic figure skater performed on stage with Dima Bilan at Eurovision 2008?",
+      "answer": "Evgeni Plushenko",
+      "aliases": [
+        "Plushenko",
+        "Evgeny Plushenko",
+        "Yevgeni Plushenko"
+      ],
+      "distractors": [
+        "Alexei Yagudin",
+        "Alexei Urmanov",
+        "Ilia Kulik"
+      ],
+      "fillIn": false,
+      "explanation": "Violinist Edvin Marton joined them for the winning Russian song, \"Believe\".",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-028",
+      "difficulty": "expert",
+      "prompt": "Who formed the original Sugababes with Keisha Buchanan and Mutya Buena?",
+      "answer": "Siobhán Donaghy",
+      "aliases": [
+        "Siobhan Donaghy",
+        "Donaghy"
+      ],
+      "distractors": [
+        "Heidi Range",
+        "Amelle Berrabah",
+        "Jade Ewen"
+      ],
+      "fillIn": false,
+      "explanation": "The three later recorded together as Mutya Keisha Siobhan.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-029",
+      "difficulty": "expert",
+      "prompt": "Which singer-songwriter co-wrote \"Umbrella\" with Tricky Stewart and Kuk Harrell?",
+      "answer": "The-Dream",
+      "aliases": [
+        "Terius Nash",
+        "Terius Gesteelde-Diamant",
+        "Terius Youngdell Nash"
+      ],
+      "distractors": [
+        "Ne-Yo",
+        "Sean Garrett",
+        "Ryan Tedder"
+      ],
+      "fillIn": true,
+      "explanation": "He and Stewart were also among the writers of Beyoncé's \"Single Ladies\".",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-030",
+      "difficulty": "expert",
+      "prompt": "Which British boy band turned down \"Bye Bye Bye\" before NSYNC recorded it?",
+      "answer": "Five",
+      "aliases": [
+        "5ive"
+      ],
+      "distractors": [
+        "Boyzone",
+        "Blue",
+        "Another Level"
+      ],
+      "fillIn": true,
+      "explanation": "NSYNC's version, released in January 2000, led off the album No Strings Attached.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-031",
+      "difficulty": "expert",
+      "prompt": "Which American singer and choreographer was a co-writer of Kylie Minogue's 2000 hit \"Spinning Around\"?",
+      "answer": "Paula Abdul",
+      "aliases": [
+        "Abdul"
+      ],
+      "distractors": [
+        "Toni Basil",
+        "Debbie Allen",
+        "Janet Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "Kara DioGuardi was another of the writers.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-032",
+      "difficulty": "expert",
+      "prompt": "Which country won the 2001 Eurovision Song Contest with \"Everybody\" by Tanel Padar, Dave Benton and 2XL?",
+      "answer": "Estonia",
+      "aliases": [],
+      "distractors": [
+        "Latvia",
+        "Finland",
+        "Lithuania"
+      ],
+      "fillIn": true,
+      "explanation": "The contest was held in Copenhagen.",
+      "tags": [
+        "eurovision",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-033",
+      "difficulty": "expert",
+      "prompt": "Las Ketchup are named after their father, a flamenco guitarist known by what food-related name?",
+      "answer": "El Tomate",
+      "aliases": [
+        "Tomate",
+        "Tomato",
+        "The Tomato"
+      ],
+      "distractors": [
+        "El Pimiento",
+        "El Ajo",
+        "El Limón"
+      ],
+      "fillIn": false,
+      "explanation": "The sisters come from Córdoba in Spain.",
+      "tags": [
+        "names",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-034",
+      "difficulty": "expert",
+      "prompt": "Which dance number choreographed by Bob Fosse inspired Beyoncé's \"Single Ladies\" video?",
+      "answer": "Mexican Breakfast",
+      "aliases": [],
+      "distractors": [
+        "Steam Heat",
+        "Rich Man's Frug",
+        "Big Spender"
+      ],
+      "fillIn": false,
+      "explanation": "Gwen Verdon performed it on The Ed Sullivan Show in 1969.",
+      "tags": [
+        "videos",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-035",
+      "difficulty": "expert",
+      "prompt": "Which singer won the 2007 Eurovision Song Contest for Serbia with the ballad \"Molitva\"?",
+      "answer": "Marija Šerifović",
+      "aliases": [
+        "Marija Serifovic",
+        "Šerifović",
+        "Serifovic"
+      ],
+      "distractors": [
+        "Željko Joksimović",
+        "Jelena Tomašević",
+        "Severina"
+      ],
+      "fillIn": false,
+      "explanation": "The contest was held in Helsinki.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-036",
+      "difficulty": "expert",
+      "prompt": "Which K-pop group released the song \"Gee\" in January 2009?",
+      "answer": "Girls' Generation",
+      "aliases": [
+        "SNSD",
+        "Girls Generation",
+        "So Nyeo Si Dae"
+      ],
+      "distractors": [
+        "Kara",
+        "2NE1",
+        "Brown Eyed Girls"
+      ],
+      "fillIn": false,
+      "explanation": "The group had debuted in 2007 with nine members.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Brazilian guitarist's instrumental \"Seville\" is sampled on the 2011 hit \"Somebody That I Used to Know\"?",
+      "answer": "Luiz Bonfá",
+      "aliases": [
+        "Luiz Bonfa",
+        "Bonfá"
+      ],
+      "distractors": [
+        "Baden Powell",
+        "João Gilberto",
+        "Laurindo Almeida"
+      ],
+      "fillIn": true,
+      "explanation": "\"Seville\" was released in 1967.",
+      "tags": [
+        "songs",
+        "songwriters-producers"
+      ]
+    },
+    {
+      "id": "hits-x-038",
+      "difficulty": "expert",
+      "prompt": "\"Call Me Maybe\" was co-written and produced by Josh Ramsay, the singer of which Canadian band?",
+      "answer": "Marianas Trench",
+      "aliases": [],
+      "distractors": [
+        "Down with Webster",
+        "Simple Plan",
+        "Faber Drive"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a folk song, written with Tavish Crowe.",
+      "tags": [
+        "songwriters-producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-039",
+      "difficulty": "expert",
+      "prompt": "Who wrote \"Royals\" with Lorde and produced it?",
+      "answer": "Joel Little",
+      "aliases": [
+        "Little"
+      ],
+      "distractors": [
+        "Jack Antonoff",
+        "Neil Finn",
+        "Malay"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier been a member of the band Goodnight Nurse.",
+      "tags": [
+        "songwriters-producers",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-040",
+      "difficulty": "expert",
+      "prompt": "Who choreographed Sia's 2014 \"Chandelier\" video?",
+      "answer": "Ryan Heffington",
+      "aliases": [
+        "Heffington"
+      ],
+      "distractors": [
+        "Wade Robson",
+        "Brian Friedman",
+        "Parris Goebel"
+      ],
+      "fillIn": false,
+      "explanation": "He won the MTV Video Music Award for Best Choreography for it.",
+      "tags": [
+        "videos",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-041",
+      "difficulty": "expert",
+      "prompt": "Which French directing team made Pharrell Williams's 24-hour \"Happy\" video?",
+      "answer": "We Are from L.A.",
+      "aliases": [
+        "We Are from LA"
+      ],
+      "distractors": [
+        "Megaforce",
+        "Alex and Martin",
+        "Jonas & François"
+      ],
+      "fillIn": false,
+      "explanation": "Yoann Lemoine was the creative director of the video.",
+      "tags": [
+        "videos",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-042",
+      "difficulty": "expert",
+      "prompt": "Besides its two performers, which singer-songwriter co-wrote the 2017 hit \"Despacito\"?",
+      "answer": "Erika Ender",
+      "aliases": [
+        "Ender"
+      ],
+      "distractors": [
+        "Kany García",
+        "Natalia Lafourcade",
+        "Claudia Brant"
+      ],
+      "fillIn": true,
+      "explanation": "The lyrics were written in Miami in late 2015.",
+      "tags": [
+        "songwriters-producers",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-043",
+      "difficulty": "expert",
+      "prompt": "Johnny McDaid, a co-writer of the 2017 hit \"Shape of You\", was a member of which band when it was released?",
+      "answer": "Snow Patrol",
+      "aliases": [],
+      "distractors": [
+        "Keane",
+        "The Script",
+        "Kodaline"
+      ],
+      "fillIn": true,
+      "explanation": "Producer Steve Mac was another of the song's writers.",
+      "tags": [
+        "songwriters-producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-044",
+      "difficulty": "expert",
+      "prompt": "Who shared the 2016 Grammy for Song of the Year with the singer of \"Thinking Out Loud\"?",
+      "answer": "Amy Wadge",
+      "aliases": [
+        "Wadge"
+      ],
+      "distractors": [
+        "Foy Vance",
+        "Julia Michaels",
+        "Jessie Ware"
+      ],
+      "fillIn": true,
+      "explanation": "She wrote the song with him for his album x.",
+      "tags": [
+        "awards",
+        "songwriters-producers"
+      ]
+    },
+    {
+      "id": "hits-x-045",
+      "difficulty": "expert",
+      "prompt": "At which Long Island mansion was much of Taylor Swift's 2014 \"Blank Space\" video filmed?",
+      "answer": "Oheka Castle",
+      "aliases": [
+        "Oheka"
+      ],
+      "distractors": [
+        "Winfield Hall",
+        "Old Westbury Gardens",
+        "Hempstead House"
+      ],
+      "fillIn": true,
+      "explanation": "It was built for the banker Otto Kahn.",
+      "tags": [
+        "videos",
+        "songs"
+      ]
+    },
+    {
+      "id": "hits-x-046",
+      "difficulty": "expert",
+      "prompt": "Most of Maroon 5 first recorded together in the 1990s under what band name?",
+      "answer": "Kara's Flowers",
+      "aliases": [
+        "Karas Flowers"
+      ],
+      "distractors": [
+        "Phantom Planet",
+        "Sugarcult",
+        "The Calling"
+      ],
+      "fillIn": false,
+      "explanation": "They released the album The Fourth World under that name in 1997.",
+      "tags": [
+        "names",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-047",
+      "difficulty": "expert",
+      "prompt": "Ell and Nikki won the 2011 Eurovision Song Contest for which country?",
+      "answer": "Azerbaijan",
+      "aliases": [],
+      "distractors": [
+        "Georgia",
+        "Armenia",
+        "Belarus"
+      ],
+      "fillIn": true,
+      "explanation": "Their song was \"Running Scared\", and the contest was held in Düsseldorf.",
+      "tags": [
+        "eurovision",
+        "groups"
+      ]
+    },
+    {
+      "id": "hits-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the title of Jamala's winning song for Ukraine at Eurovision 2016?",
+      "answer": "1944",
+      "aliases": [],
+      "distractors": [
+        "1989",
+        "1914",
+        "1968"
+      ],
+      "fillIn": false,
+      "explanation": "The contest was held in Stockholm.",
+      "tags": [
+        "eurovision",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-049",
+      "difficulty": "expert",
+      "prompt": "Which 2011 Kylie Minogue tour had a Greek mythology theme?",
+      "answer": "Aphrodite: Les Folies",
+      "aliases": [
+        "Aphrodite",
+        "Aphrodite Les Folies Tour",
+        "Les Folies"
+      ],
+      "distractors": [
+        "KylieX2008",
+        "Kiss Me Once",
+        "Golden"
+      ],
+      "fillIn": false,
+      "explanation": "It was held to promote her eleventh studio album.",
+      "tags": [
+        "stage-and-tv",
+        "solo-stars"
+      ]
+    },
+    {
+      "id": "hits-x-050",
+      "difficulty": "expert",
+      "prompt": "What was the title of BTS's debut single, released in June 2013?",
+      "answer": "No More Dream",
+      "aliases": [],
+      "distractors": [
+        "I Need U",
+        "Dope",
+        "Boy in Luv"
+      ],
+      "fillIn": true,
+      "explanation": "It was on the record 2 Cool 4 Skool.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    }
+  ]
+}

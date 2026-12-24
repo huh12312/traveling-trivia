@@ -1,0 +1,3872 @@
+{
+  "id": "the-simpsons",
+  "name": "The Simpsons",
+  "category": "animation",
+  "description": "The family at 742 Evergreen Terrace, their neighbors, and everyday chaos in Springfield.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "simp-e-001",
+      "difficulty": "easy",
+      "prompt": "Which instrument does Lisa Simpson play in the school band?",
+      "answer": "Saxophone",
+      "aliases": [
+        "Sax",
+        "Baritone saxophone",
+        "Baritone sax"
+      ],
+      "distractors": [
+        "Trumpet",
+        "Clarinet",
+        "Flute"
+      ],
+      "fillIn": true,
+      "explanation": "In the opening sequence her music teacher sends her out of rehearsal for improvising.",
+      "tags": [
+        "family",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-e-002",
+      "difficulty": "easy",
+      "prompt": "What does baby Maggie almost always have in her mouth?",
+      "answer": "A pacifier",
+      "aliases": [
+        "Dummy",
+        "Soother"
+      ],
+      "distractors": [
+        "A lollipop",
+        "A teething ring",
+        "A bottle"
+      ],
+      "fillIn": true,
+      "explanation": "She is the youngest of the three Simpson children.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-003",
+      "difficulty": "easy",
+      "prompt": "In what kind of workplace is Homer a safety inspector?",
+      "answer": "A nuclear power plant",
+      "aliases": [
+        "Nuclear plant",
+        "Power plant",
+        "Springfield Nuclear Power Plant",
+        "Nuclear power station",
+        "Power station"
+      ],
+      "distractors": [
+        "A steel mill",
+        "A car factory",
+        "An oil refinery"
+      ],
+      "fillIn": true,
+      "explanation": "He gets the safety job in the season 1 episode \"Homer's Odyssey\".",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the name of the greyhound the Simpson family adopts in the first Christmas episode?",
+      "answer": "Santa's Little Helper",
+      "aliases": [
+        "Santas Helper"
+      ],
+      "distractors": [
+        "Laddie",
+        "Snowball II",
+        "Stampy"
+      ],
+      "fillIn": true,
+      "explanation": "Homer and Bart bring him home from the dog track after he finishes last.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-e-005",
+      "difficulty": "easy",
+      "prompt": "Who is the ancient, miserly owner of the plant where Homer works?",
+      "answer": "Mr. Burns",
+      "aliases": [
+        "Montgomery Burns",
+        "Charles Montgomery Burns",
+        "C. Montgomery Burns",
+        "Monty Burns",
+        "Burns"
+      ],
+      "distractors": [
+        "Rich Texan",
+        "Fat Tony",
+        "Artie Ziff"
+      ],
+      "fillIn": true,
+      "explanation": "His first names are Charles Montgomery.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the name of the bar where Homer meets his friends?",
+      "answer": "Moe's Tavern",
+      "aliases": [
+        "Moe's",
+        "Moe's Bar"
+      ],
+      "distractors": [
+        "Cheers",
+        "Paddy's Pub",
+        "MacLaren's Pub"
+      ],
+      "fillIn": true,
+      "explanation": "It is often on the receiving end of Bart's prank calls.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-e-007",
+      "difficulty": "easy",
+      "prompt": "What is the name of the convenience store run by Apu?",
+      "answer": "Kwik-E-Mart",
+      "aliases": [
+        "Quick E Mart",
+        "Quickie Mart",
+        "Kwikie Mart",
+        "Kwikemart"
+      ],
+      "distractors": [
+        "The Leftorium",
+        "Try-N-Save",
+        "Costington's"
+      ],
+      "fillIn": true,
+      "explanation": "Homer takes a second job there in season 3 to pay for a pony.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-e-008",
+      "difficulty": "easy",
+      "prompt": "What color is Marge Simpson's tall hair?",
+      "answer": "Blue",
+      "aliases": [],
+      "distractors": [
+        "Purple",
+        "Green",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "A season 5 episode reveals that she dyes it.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-009",
+      "difficulty": "easy",
+      "prompt": "Krusty hosts his TV show as what kind of performer?",
+      "answer": "A clown",
+      "aliases": [],
+      "distractors": [
+        "A magician",
+        "A ventriloquist",
+        "A juggler"
+      ],
+      "fillIn": true,
+      "explanation": "Bart is one of his most devoted fans and clears his name in \"Krusty Gets Busted\".",
+      "tags": [
+        "showbiz",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-010",
+      "difficulty": "easy",
+      "prompt": "Which cartoon cat and mouse do Bart and Lisa love to watch?",
+      "answer": "Itchy & Scratchy",
+      "aliases": [
+        "Itchy and Scratchy",
+        "The Itchy & Scratchy Show",
+        "The Itchy and Scratchy Show",
+        "The Itchy Scratchy Show",
+        "Itchy Scratchy",
+        "Scratchy and Itchy"
+      ],
+      "distractors": [
+        "Tom and Jerry",
+        "Ren and Stimpy",
+        "Pinky and the Brain"
+      ],
+      "fillIn": true,
+      "explanation": "Their cartoons are shown on a clown's TV program.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the full name of the Simpsons' cheerful, deeply religious next-door neighbor?",
+      "answer": "Ned Flanders",
+      "aliases": [
+        "Flanders",
+        "Nedward Flanders"
+      ],
+      "distractors": [
+        "Kirk Van Houten",
+        "Lenny Leonard",
+        "Barney Gumble"
+      ],
+      "fillIn": true,
+      "explanation": "He has two sons and in season 3 opens a shop for left-handed people.",
+      "tags": [
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-012",
+      "difficulty": "easy",
+      "prompt": "Who is the principal of Springfield Elementary School?",
+      "answer": "Seymour Skinner",
+      "aliases": [
+        "Principal Skinner",
+        "Skinner"
+      ],
+      "distractors": [
+        "Superintendent Chalmers",
+        "Dewey Largo",
+        "Otto Mann"
+      ],
+      "fillIn": true,
+      "explanation": "He lives with his domineering mother, Agnes.",
+      "tags": [
+        "school",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-013",
+      "difficulty": "easy",
+      "prompt": "Which blue-haired boy with glasses is Bart's best friend?",
+      "answer": "Milhouse",
+      "aliases": [
+        "Milhouse Van Houten",
+        "Van Houten"
+      ],
+      "distractors": [
+        "Martin Prince",
+        "Ralph Wiggum",
+        "Nelson Muntz"
+      ],
+      "fillIn": true,
+      "explanation": "He has a long-running crush on Lisa.",
+      "tags": [
+        "townsfolk",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-e-014",
+      "difficulty": "easy",
+      "prompt": "Which school bully is known for pointing at people and laughing a short, mocking laugh?",
+      "answer": "Nelson Muntz",
+      "aliases": [
+        "Nelson",
+        "Muntz"
+      ],
+      "distractors": [
+        "Jimbo Jones",
+        "Dolph",
+        "Kearney"
+      ],
+      "fillIn": true,
+      "explanation": "He goes out with Lisa in the season 8 episode \"Lisa's Date with Density\".",
+      "tags": [
+        "school",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-015",
+      "difficulty": "easy",
+      "prompt": "Who is Springfield's plump, donut-loving chief of police?",
+      "answer": "Chief Wiggum",
+      "aliases": [
+        "Clancy Wiggum",
+        "Wiggum"
+      ],
+      "distractors": [
+        "Mayor Quimby",
+        "Officer Lou",
+        "Kent Brockman"
+      ],
+      "fillIn": true,
+      "explanation": "His first name is Clancy.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-016",
+      "difficulty": "easy",
+      "prompt": "What is the first name of the red-bearded Scottish groundskeeper at Bart's school?",
+      "answer": "Willie",
+      "aliases": [
+        "Groundskeeper Willie"
+      ],
+      "distractors": [
+        "Angus",
+        "Hamish",
+        "Duncan"
+      ],
+      "fillIn": true,
+      "explanation": "He fights an escaped wolf to protect Bart in the season 4 episode \"Marge Gets a Job\".",
+      "tags": [
+        "school",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-017",
+      "difficulty": "easy",
+      "prompt": "What are the names of Marge's gravel-voiced twin sisters?",
+      "answer": "Patty and Selma",
+      "aliases": [
+        "Selma and Patty"
+      ],
+      "distractors": [
+        "Sherri and Terri",
+        "Maude and Helen",
+        "Agnes and Edna"
+      ],
+      "fillIn": true,
+      "explanation": "They both work at the Department of Motor Vehicles.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-018",
+      "difficulty": "easy",
+      "prompt": "What is the first name of Homer's elderly father?",
+      "answer": "Abe",
+      "aliases": [
+        "Abraham",
+        "Abe Simpson",
+        "Abraham Simpson"
+      ],
+      "distractors": [
+        "Jasper",
+        "Herb",
+        "Clancy"
+      ],
+      "fillIn": true,
+      "explanation": "He lives in a retirement home, away from the rest of the family.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-019",
+      "difficulty": "easy",
+      "prompt": "On what does Bart travel home through town in the opening sequence?",
+      "answer": "A skateboard",
+      "aliases": [],
+      "distractors": [
+        "A bicycle",
+        "A scooter",
+        "Roller skates"
+      ],
+      "fillIn": true,
+      "explanation": "He bounces off the roof of the family car just before reaching the front door.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-020",
+      "difficulty": "easy",
+      "prompt": "What is Bart doing at school when we first see him in the usual opening sequence?",
+      "answer": "Writing lines on a chalkboard",
+      "aliases": [],
+      "distractors": [
+        "Throwing paper planes",
+        "Sleeping at his desk",
+        "Sitting outside the office"
+      ],
+      "fillIn": false,
+      "explanation": "The sentence he has to write out changes from episode to episode.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "simp-e-021",
+      "difficulty": "easy",
+      "prompt": "On which piece of furniture does the family gather at the end of the usual opening sequence?",
+      "answer": "The couch",
+      "aliases": [
+        "Sofa",
+        "Settee"
+      ],
+      "distractors": [
+        "The kitchen table",
+        "The parents' bed",
+        "The porch swing"
+      ],
+      "fillIn": true,
+      "explanation": "What happens when they reach it is a different visual joke from one episode to the next.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-022",
+      "difficulty": "easy",
+      "prompt": "With which round, often pink-frosted snack is Homer most closely associated?",
+      "answer": "Doughnut",
+      "aliases": [
+        "Donut",
+        "Doughnuts",
+        "Donuts"
+      ],
+      "distractors": [
+        "Cupcake",
+        "Bagel",
+        "Macaron"
+      ],
+      "fillIn": true,
+      "explanation": "In a season 5 Halloween story he sells his soul for one.",
+      "tags": [
+        "family",
+        "products"
+      ]
+    },
+    {
+      "id": "simp-e-023",
+      "difficulty": "easy",
+      "prompt": "Who is Mr. Burns's devoted personal assistant?",
+      "answer": "Waylon Smithers",
+      "aliases": [
+        "Smithers"
+      ],
+      "distractors": [
+        "Lenny Leonard",
+        "Frank Grimes",
+        "Lionel Hutz"
+      ],
+      "fillIn": true,
+      "explanation": "In the season 7 episode \"Homer the Smithers\" Homer fills in for him during a vacation.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-024",
+      "difficulty": "easy",
+      "prompt": "Who drives the school bus, usually with headphones around his neck?",
+      "answer": "Otto",
+      "aliases": [
+        "Otto Mann",
+        "Otto the bus driver"
+      ],
+      "distractors": [
+        "Snake",
+        "Cletus",
+        "Barney"
+      ],
+      "fillIn": true,
+      "explanation": "He loses the job in the season 3 episode \"The Otto Show\" and stays in the Simpsons' garage.",
+      "tags": [
+        "jobs",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-e-025",
+      "difficulty": "easy",
+      "prompt": "Who is the white-haired anchorman on Springfield's TV news?",
+      "answer": "Kent Brockman",
+      "aliases": [
+        "Brockman"
+      ],
+      "distractors": [
+        "Troy McClure",
+        "Lionel Hutz",
+        "Arnie Pye"
+      ],
+      "fillIn": true,
+      "explanation": "He wins the lottery in the season 3 episode \"Dog of Death\".",
+      "tags": [
+        "jobs",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-e-026",
+      "difficulty": "easy",
+      "prompt": "What is the surname of the Springfield mayor whose voice resembles the Kennedy family's?",
+      "answer": "Quimby",
+      "aliases": [
+        "Mayor Quimby",
+        "Joe Quimby",
+        "Diamond Joe Quimby"
+      ],
+      "distractors": [
+        "Lovejoy",
+        "Chalmers",
+        "Brockman"
+      ],
+      "fillIn": true,
+      "explanation": "He loses an election to Sideshow Bob in season 6.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-027",
+      "difficulty": "easy",
+      "prompt": "By what name is the sarcastic owner of The Android's Dungeon known through most of the series?",
+      "answer": "Comic Book Guy",
+      "aliases": [
+        "Jeff Albertson"
+      ],
+      "distractors": [
+        "Disco Stu",
+        "Bumblebee Man",
+        "Squeaky-Voiced Teen"
+      ],
+      "fillIn": true,
+      "explanation": "His shop also sells baseball cards.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-028",
+      "difficulty": "easy",
+      "prompt": "Which Springfield doctor is known for chuckling at inappropriate moments?",
+      "answer": "Dr. Hibbert",
+      "aliases": [
+        "Julius Hibbert",
+        "Hibbert"
+      ],
+      "distractors": [
+        "Dr. Nick Riviera",
+        "Dr. Marvin Monroe",
+        "Professor Frink"
+      ],
+      "fillIn": true,
+      "explanation": "His first name is Julius, and he is the Simpsons' family doctor.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-029",
+      "difficulty": "easy",
+      "prompt": "How does Bart usually trick the bartender Moe over the telephone?",
+      "answer": "He asks for people with joke names",
+      "aliases": [
+        "He asks for someone with a joke name"
+      ],
+      "distractors": [
+        "He pretends to be the mayor",
+        "He orders hundreds of pizzas",
+        "He reports a fire at the bar"
+      ],
+      "fillIn": false,
+      "explanation": "Moe calls the name out across the bar before he sees the joke.",
+      "tags": [
+        "family",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-e-030",
+      "difficulty": "easy",
+      "prompt": "Which former TV sidekick of a clown keeps returning to take revenge on Bart?",
+      "answer": "Sideshow Bob",
+      "aliases": [
+        "Bob Terwilliger",
+        "Robert Terwilliger"
+      ],
+      "distractors": [
+        "Sideshow Mel",
+        "Mr. Teeny",
+        "Bumblebee Man"
+      ],
+      "fillIn": true,
+      "explanation": "Bart first sends him to prison in the season 1 episode \"Krusty Gets Busted\".",
+      "tags": [
+        "showbiz",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-031",
+      "difficulty": "easy",
+      "prompt": "Under what title are the show's yearly Halloween specials known?",
+      "answer": "Treehouse of Horror",
+      "aliases": [
+        "The Simpsons Halloween Special"
+      ],
+      "distractors": [
+        "The Scary Door",
+        "Tales from the Crypt",
+        "Goosebumps"
+      ],
+      "fillIn": true,
+      "explanation": "The first one, from 1990, has the children telling stories in their treehouse.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-e-032",
+      "difficulty": "easy",
+      "prompt": "What are Kang and Kodos, who turn up in the Halloween specials?",
+      "answer": "Aliens",
+      "aliases": [
+        "Space aliens",
+        "Extraterrestrials"
+      ],
+      "distractors": [
+        "Vampires",
+        "Ghosts",
+        "Zombies"
+      ],
+      "fillIn": true,
+      "explanation": "They are green, one-eyed and tentacled.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-e-033",
+      "difficulty": "easy",
+      "prompt": "What transport system does a smooth-talking salesman persuade Springfield to buy in season 4?",
+      "answer": "A monorail",
+      "aliases": [],
+      "distractors": [
+        "A cable car",
+        "A subway",
+        "A bullet train"
+      ],
+      "fillIn": true,
+      "explanation": "Homer becomes its driver, and the brakes fail on the first trip.",
+      "tags": [
+        "places",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-034",
+      "difficulty": "easy",
+      "prompt": "What kind of animal does Homer save and bring home in The Simpsons Movie (2007)?",
+      "answer": "A pig",
+      "aliases": [
+        "Piglet"
+      ],
+      "distractors": [
+        "A goat",
+        "A monkey",
+        "A raccoon"
+      ],
+      "fillIn": true,
+      "explanation": "He saves it from being slaughtered at a burger restaurant.",
+      "tags": [
+        "movie-and-shorts",
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-e-035",
+      "difficulty": "easy",
+      "prompt": "What happens to Maggie at the supermarket in the usual opening sequence?",
+      "answer": "She is scanned with the groceries",
+      "aliases": [],
+      "distractors": [
+        "She climbs into a freezer",
+        "She knocks over a tower of cans",
+        "She rides off in a shopping cart"
+      ],
+      "fillIn": false,
+      "explanation": "She then pops up out of a grocery bag, to her mother's relief.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-036",
+      "difficulty": "easy",
+      "prompt": "What kind of animal does Bart win from a radio station in the season 5 episode featuring Stampy?",
+      "answer": "An elephant",
+      "aliases": [],
+      "distractors": [
+        "A horse",
+        "A giraffe",
+        "A camel"
+      ],
+      "fillIn": true,
+      "explanation": "The station expected him to take the cash prize instead.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-e-037",
+      "difficulty": "easy",
+      "prompt": "What are the names of Ned Flanders's two sons?",
+      "answer": "Rod and Todd",
+      "aliases": [
+        "Todd and Rod"
+      ],
+      "distractors": [
+        "Lenny and Carl",
+        "Dolph and Kearney",
+        "Eddie and Lou"
+      ],
+      "fillIn": true,
+      "explanation": "Their mother is Maude Flanders.",
+      "tags": [
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-038",
+      "difficulty": "easy",
+      "prompt": "What color is the car Homer drives in the opening sequence?",
+      "answer": "Pink",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "Bart bounces his skateboard off its roof as it stands in the driveway.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-039",
+      "difficulty": "easy",
+      "prompt": "What color is the bead necklace Marge usually wears?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Blue",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "Lisa also wears a necklace of beads, but hers is white.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-e-040",
+      "difficulty": "easy",
+      "prompt": "Which burger chain belongs to Springfield's most famous TV clown?",
+      "answer": "Krusty Burger",
+      "aliases": [
+        "Krustyburger"
+      ],
+      "distractors": [
+        "Big Kahuna Burger",
+        "Good Burger",
+        "Burger Shot"
+      ],
+      "fillIn": true,
+      "explanation": "In season 14, Homer joins a group that tours the country to eat its limited-run Ribwich.",
+      "tags": [
+        "products",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-e-041",
+      "difficulty": "easy",
+      "prompt": "Which pair of friends work alongside Homer at the plant?",
+      "answer": "Lenny and Carl",
+      "aliases": [
+        "Carl and Lenny"
+      ],
+      "distractors": [
+        "Eddie and Lou",
+        "Rod and Todd",
+        "Patty and Selma"
+      ],
+      "fillIn": true,
+      "explanation": "Their surnames are Leonard and Carlson.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-042",
+      "difficulty": "easy",
+      "prompt": "Which dreamy classmate of Lisa is the police chief's son?",
+      "answer": "Ralph Wiggum",
+      "aliases": [
+        "Ralph"
+      ],
+      "distractors": [
+        "Martin Prince",
+        "Nelson Muntz",
+        "Milhouse"
+      ],
+      "fillIn": true,
+      "explanation": "Lisa gives him a card in \"I Love Lisa\" because nobody else has.",
+      "tags": [
+        "school",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-e-043",
+      "difficulty": "easy",
+      "prompt": "Who was Bart's sharp-tongued fourth-grade teacher in the show's early seasons?",
+      "answer": "Edna Krabappel",
+      "aliases": [
+        "Mrs. Krabappel",
+        "Krabappel",
+        "Ms. Krabappel"
+      ],
+      "distractors": [
+        "Miss Hoover",
+        "Agnes Skinner",
+        "Helen Lovejoy"
+      ],
+      "fillIn": true,
+      "explanation": "She was voiced by Marcia Wallace.",
+      "tags": [
+        "school",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-044",
+      "difficulty": "easy",
+      "prompt": "What name do the Simpsons give to one pet cat after another?",
+      "answer": "Snowball",
+      "aliases": [],
+      "distractors": [
+        "Whiskers",
+        "Mittens",
+        "Fluffy"
+      ],
+      "fillIn": true,
+      "explanation": "The black cat seen in the early seasons is called Snowball II.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-e-045",
+      "difficulty": "easy",
+      "prompt": "What does Homer train to become in the season 5 episode \"Deep Space Homer\"?",
+      "answer": "An astronaut",
+      "aliases": [],
+      "distractors": [
+        "A fighter pilot",
+        "A weatherman",
+        "A submarine captain"
+      ],
+      "fillIn": true,
+      "explanation": "NASA wants an ordinary person on board to win back television viewers.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-046",
+      "difficulty": "easy",
+      "prompt": "What service does Homer offer as Mr. Plow in season 4?",
+      "answer": "Clearing snow",
+      "aliases": [
+        "Snow plowing",
+        "Snowplowing",
+        "Snow removal",
+        "Plowing snow",
+        "Snow clearing",
+        "Snow ploughing"
+      ],
+      "distractors": [
+        "Digging gardens",
+        "Farming fields",
+        "Repairing roads"
+      ],
+      "fillIn": true,
+      "explanation": "He buys the plow truck after wrecking both family cars in a snowstorm.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-e-047",
+      "difficulty": "easy",
+      "prompt": "Which kitchen appliance becomes Homer's time machine in \"Treehouse of Horror V\"?",
+      "answer": "A toaster",
+      "aliases": [],
+      "distractors": [
+        "A microwave",
+        "A blender",
+        "A refrigerator"
+      ],
+      "fillIn": true,
+      "explanation": "Changing small things in the age of the dinosaurs keeps altering his present.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-e-048",
+      "difficulty": "easy",
+      "prompt": "Which US television network launched The Simpsons as a half-hour series in 1989?",
+      "answer": "Fox",
+      "aliases": [
+        "Fox Broadcasting Company",
+        "Fox Network",
+        "Fox TV"
+      ],
+      "distractors": [
+        "NBC",
+        "ABC",
+        "CBS"
+      ],
+      "fillIn": true,
+      "explanation": "The first half-hour episode was a Christmas special shown that December.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-e-049",
+      "difficulty": "easy",
+      "prompt": "The family first appeared in 1987 in shorts on which comedian's sketch show?",
+      "answer": "Tracey Ullman",
+      "aliases": [
+        "The Tracey Ullman Show",
+        "Tracy Ullman"
+      ],
+      "distractors": [
+        "Carol Burnett",
+        "Lily Tomlin",
+        "Gilda Radner"
+      ],
+      "fillIn": true,
+      "explanation": "The shorts led to a half-hour series of their own.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-e-050",
+      "difficulty": "easy",
+      "prompt": "Which brand of building toy is Springfield made of in the season 25 episode \"Brick Like Me\"?",
+      "answer": "Lego",
+      "aliases": [
+        "Lego bricks",
+        "Legos"
+      ],
+      "distractors": [
+        "Playmobil",
+        "Lincoln Logs",
+        "Meccano"
+      ],
+      "fillIn": true,
+      "explanation": "Homer's brick world proves to be a fantasy he slips into after a giant building-set model knocks him out.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-m-001",
+      "difficulty": "medium",
+      "prompt": "\"Bart\" is short for which first name?",
+      "answer": "Bartholomew",
+      "aliases": [],
+      "distractors": [
+        "Barton",
+        "Barnaby",
+        "Bartram"
+      ],
+      "fillIn": true,
+      "explanation": "His middle initial is J, like his father's.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-002",
+      "difficulty": "medium",
+      "prompt": "What was Marge's surname before she married?",
+      "answer": "Bouvier",
+      "aliases": [],
+      "distractors": [
+        "Gumble",
+        "Terwilliger",
+        "Krabappel"
+      ],
+      "fillIn": true,
+      "explanation": "Her mother is called Jacqueline.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-003",
+      "difficulty": "medium",
+      "prompt": "What is the name of the shop Ned Flanders opens for left-handed people?",
+      "answer": "The Leftorium",
+      "aliases": [],
+      "distractors": [
+        "The Android's Dungeon",
+        "King Toot's",
+        "Costington's"
+      ],
+      "fillIn": true,
+      "explanation": "It nearly goes out of business in the season 3 episode \"When Flanders Failed\".",
+      "tags": [
+        "places",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-004",
+      "difficulty": "medium",
+      "prompt": "Who is Lisa's second-grade teacher at Springfield Elementary?",
+      "answer": "Miss Hoover",
+      "aliases": [
+        "Elizabeth Hoover",
+        "Hoover",
+        "Ms. Hoover"
+      ],
+      "distractors": [
+        "Edna Krabappel",
+        "Agnes Skinner",
+        "Ms. Albright"
+      ],
+      "fillIn": true,
+      "explanation": "A substitute takes over her class in the season 2 episode \"Lisa's Substitute\".",
+      "tags": [
+        "school",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-005",
+      "difficulty": "medium",
+      "prompt": "Which school superintendent is constantly exasperated by Principal Skinner?",
+      "answer": "Superintendent Chalmers",
+      "aliases": [
+        "Gary Chalmers",
+        "Chalmers"
+      ],
+      "distractors": [
+        "Dewey Largo",
+        "Reverend Lovejoy",
+        "Judge Snyder"
+      ],
+      "fillIn": true,
+      "explanation": "His first name is Gary.",
+      "tags": [
+        "school",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the name of Homer's barbershop quartet in the season 5 premiere?",
+      "answer": "The Be Sharps",
+      "aliases": [
+        "The B Sharps"
+      ],
+      "distractors": [
+        "The Dapper Dans",
+        "Party Posse",
+        "Sadgasm"
+      ],
+      "fillIn": true,
+      "explanation": "Homer's story of the group's success is set in the mid-1980s.",
+      "tags": [
+        "showbiz",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-007",
+      "difficulty": "medium",
+      "prompt": "Which friend of Homer becomes his snow-clearing rival, the Plow King?",
+      "answer": "Barney Gumble",
+      "aliases": [
+        "Barney"
+      ],
+      "distractors": [
+        "Lenny Leonard",
+        "Carl Carlson",
+        "Ned Flanders"
+      ],
+      "fillIn": true,
+      "explanation": "The two end up as partners, just as warm weather melts all the snow.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the first name of Homer's mother, who returns in the season 7 episode \"Mother Simpson\"?",
+      "answer": "Mona",
+      "aliases": [],
+      "distractors": [
+        "Edwina",
+        "Jacqueline",
+        "Agnes"
+      ],
+      "fillIn": true,
+      "explanation": "She had gone into hiding after sabotaging Mr. Burns's germ laboratory.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-009",
+      "difficulty": "medium",
+      "prompt": "What does Homer's long-lost half-brother Herb do for a living when they first meet in season 2?",
+      "answer": "He runs a car company",
+      "aliases": [
+        "Car maker",
+        "Carmaker",
+        "He makes cars",
+        "Car company owner",
+        "Auto maker"
+      ],
+      "distractors": [
+        "He owns a baseball team",
+        "He runs an airline",
+        "He is a TV producer"
+      ],
+      "fillIn": false,
+      "explanation": "He loses the firm after letting Homer design a new model.",
+      "tags": [
+        "family",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-010",
+      "difficulty": "medium",
+      "prompt": "Which giant advertising mascot holding a doughnut comes alive in \"Treehouse of Horror VI\"?",
+      "answer": "Lard Lad",
+      "aliases": [],
+      "distractors": [
+        "Duffman",
+        "Big Boy",
+        "Mr. Sparkle"
+      ],
+      "fillIn": true,
+      "explanation": "The town defeats the rampaging statues by not looking at them.",
+      "tags": [
+        "halloween",
+        "products"
+      ]
+    },
+    {
+      "id": "simp-m-011",
+      "difficulty": "medium",
+      "prompt": "Which mystery does the season 7 premiere solve by revealing Maggie as the culprit?",
+      "answer": "Who shot Mr. Burns",
+      "aliases": [
+        "Who Shot Mr. Burns?"
+      ],
+      "distractors": [
+        "Who burned down the school",
+        "Who stole the town's money",
+        "Who sawed the head off the statue"
+      ],
+      "fillIn": false,
+      "explanation": "The two-part story ran across the end of season 6 and the start of season 7.",
+      "tags": [
+        "family",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-012",
+      "difficulty": "medium",
+      "prompt": "What does Mr. Burns block with a giant device in \"Who Shot Mr. Burns? (Part One)\"?",
+      "answer": "The sun",
+      "aliases": [
+        "Sunlight"
+      ],
+      "distractors": [
+        "The river",
+        "The main road",
+        "Television signals"
+      ],
+      "fillIn": false,
+      "explanation": "He wants the town to depend on his power plant all day long.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-m-013",
+      "difficulty": "medium",
+      "prompt": "Which faded film actor presents educational films and marries Marge's sister Selma in season 7?",
+      "answer": "Troy McClure",
+      "aliases": [],
+      "distractors": [
+        "Rainier Wolfcastle",
+        "Krusty the Clown",
+        "Kent Brockman"
+      ],
+      "fillIn": true,
+      "explanation": "The marriage is arranged to help his career.",
+      "tags": [
+        "showbiz",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-014",
+      "difficulty": "medium",
+      "prompt": "Which hopeless Springfield lawyer often represents the Simpson family in the 1990s seasons?",
+      "answer": "Lionel Hutz",
+      "aliases": [],
+      "distractors": [
+        "Judge Snyder",
+        "Troy McClure",
+        "Artie Ziff"
+      ],
+      "fillIn": true,
+      "explanation": "Phil Hartman voiced him.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-015",
+      "difficulty": "medium",
+      "prompt": "Which incompetent Springfield doctor greets everybody with a cheery hello?",
+      "answer": "Dr. Nick",
+      "aliases": [
+        "Nick Riviera",
+        "Dr. Nick Riviera"
+      ],
+      "distractors": [
+        "Dr. Hibbert",
+        "Dr. Marvin Monroe",
+        "Professor Frink"
+      ],
+      "fillIn": true,
+      "explanation": "He operates on Homer's heart in the season 4 episode \"Homer's Triple Bypass\".",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-016",
+      "difficulty": "medium",
+      "prompt": "What is the nickname of the head of Springfield's mob?",
+      "answer": "Fat Tony",
+      "aliases": [],
+      "distractors": [
+        "Snake",
+        "Frankie the Squealer",
+        "Johnny Tightlips"
+      ],
+      "fillIn": true,
+      "explanation": "Actor Joe Mantegna voices him.",
+      "tags": [
+        "townsfolk",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-017",
+      "difficulty": "medium",
+      "prompt": "Which action-film hero does the Austrian-accented star Rainier Wolfcastle play?",
+      "answer": "McBain",
+      "aliases": [],
+      "distractors": [
+        "Radioactive Man",
+        "Duffman",
+        "Everyman"
+      ],
+      "fillIn": true,
+      "explanation": "Clips from the films are shown in several early episodes.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-018",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Krusty's assistant Mr. Teeny?",
+      "answer": "A chimpanzee",
+      "aliases": [
+        "Chimp",
+        "Monkey",
+        "Ape"
+      ],
+      "distractors": [
+        "A parrot",
+        "A penguin",
+        "A bear"
+      ],
+      "fillIn": true,
+      "explanation": "He appears with the clown on his TV show.",
+      "tags": [
+        "animals",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-019",
+      "difficulty": "medium",
+      "prompt": "Which best-selling fashion doll upsets Lisa by saying silly things in season 5?",
+      "answer": "Malibu Stacy",
+      "aliases": [],
+      "distractors": [
+        "Lisa Lionheart",
+        "Funzo",
+        "Barbie"
+      ],
+      "fillIn": true,
+      "explanation": "Smithers owns the largest collection of the dolls.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the name of the superhero Radioactive Man's young sidekick?",
+      "answer": "Fallout Boy",
+      "aliases": [],
+      "distractors": [
+        "Bartman",
+        "Duffman",
+        "Pie Man"
+      ],
+      "fillIn": true,
+      "explanation": "Milhouse is cast in the part when a film is shot in Springfield in season 7.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-021",
+      "difficulty": "medium",
+      "prompt": "Which cheerful supervillain hires Homer in the season 8 episode \"You Only Move Twice\"?",
+      "answer": "Hank Scorpio",
+      "aliases": [
+        "Scorpio"
+      ],
+      "distractors": [
+        "Frank Grimes",
+        "Russ Cargill",
+        "Cecil Terwilliger"
+      ],
+      "fillIn": true,
+      "explanation": "He runs the Globex Corporation and rewards Homer with a football team.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-022",
+      "difficulty": "medium",
+      "prompt": "Which hard-working new colleague is driven to rage by Homer in the season 8 episode \"Homer's Enemy\"?",
+      "answer": "Frank Grimes",
+      "aliases": [
+        "Grimes",
+        "Grimey"
+      ],
+      "distractors": [
+        "Hank Scorpio",
+        "Lenny Leonard",
+        "Gil Gunderson"
+      ],
+      "fillIn": true,
+      "explanation": "He tricks Homer into entering a children's design contest.",
+      "tags": [
+        "jobs",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-023",
+      "difficulty": "medium",
+      "prompt": "Which secret society does Homer join in the season 6 episode \"Homer the Great\"?",
+      "answer": "The Stonecutters",
+      "aliases": [],
+      "distractors": [
+        "The Freemasons",
+        "The Movementarians",
+        "The Illuminati"
+      ],
+      "fillIn": true,
+      "explanation": "He is hailed as its chosen one because of a birthmark.",
+      "tags": [
+        "townsfolk",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-m-024",
+      "difficulty": "medium",
+      "prompt": "What are the names of the twin girls in Bart's class who often tease him?",
+      "answer": "Sherri and Terri",
+      "aliases": [
+        "Terri and Sherri"
+      ],
+      "distractors": [
+        "Patty and Selma",
+        "Janey and Becky",
+        "Allison and Laura"
+      ],
+      "fillIn": true,
+      "explanation": "They have purple hair and share a classroom with Milhouse.",
+      "tags": [
+        "school",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-025",
+      "difficulty": "medium",
+      "prompt": "Which neighboring town is Springfield's great rival?",
+      "answer": "Shelbyville",
+      "aliases": [],
+      "distractors": [
+        "Ogdenville",
+        "Cypress Creek",
+        "Capital City"
+      ],
+      "fillIn": true,
+      "explanation": "Children from there steal a prized lemon tree in season 6.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-m-026",
+      "difficulty": "medium",
+      "prompt": "Who is honored as the pioneer founder of Springfield?",
+      "answer": "Jebediah Springfield",
+      "aliases": [
+        "Jebediah",
+        "Jebediah Obadiah Zachariah Jedediah Springfield"
+      ],
+      "distractors": [
+        "Shelbyville Manhattan",
+        "Cletus Spuckler",
+        "Orville Simpson"
+      ],
+      "fillIn": true,
+      "explanation": "In season 7 Lisa learns that he was really a pirate named Hans Sprungfeld.",
+      "tags": [
+        "townsfolk",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-m-027",
+      "difficulty": "medium",
+      "prompt": "Which former Beatle helps Lisa with her choice in the season 7 episode \"Lisa the Vegetarian\"?",
+      "answer": "Paul McCartney",
+      "aliases": [
+        "McCartney"
+      ],
+      "distractors": [
+        "George Harrison",
+        "Ringo Starr",
+        "John Lennon"
+      ],
+      "fillIn": true,
+      "explanation": "He and Linda McCartney meet her in a rooftop garden above the Kwik-E-Mart.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Stephen King novel is spoofed in the \"Treehouse of Horror V\" story with Homer as a caretaker?",
+      "answer": "The Shining",
+      "aliases": [],
+      "distractors": [
+        "Misery",
+        "It",
+        "Pet Sematary"
+      ],
+      "fillIn": true,
+      "explanation": "The spoof is called \"The Shinning\", and Homer loses his mind once the television is cut off.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-m-029",
+      "difficulty": "medium",
+      "prompt": "Which neighbor turns out to be the Devil when Homer sells his soul in \"Treehouse of Horror IV\"?",
+      "answer": "Ned Flanders",
+      "aliases": [
+        "Flanders"
+      ],
+      "distractors": [
+        "Moe Szyslak",
+        "Mr. Burns",
+        "Reverend Lovejoy"
+      ],
+      "fillIn": true,
+      "explanation": "A trial decides the matter, with a jury of famous villains.",
+      "tags": [
+        "halloween",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the surname of the saxophonist known as Bleeding Gums, who inspires Lisa?",
+      "answer": "Murphy",
+      "aliases": [
+        "Bleeding Gums Murphy"
+      ],
+      "distractors": [
+        "Parker",
+        "Coltrane",
+        "Rollins"
+      ],
+      "fillIn": true,
+      "explanation": "They first play together on a bridge at night in \"Moaning Lisa\".",
+      "tags": [
+        "townsfolk",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-031",
+      "difficulty": "medium",
+      "prompt": "Which office does a grown-up Lisa hold in the season 11 episode \"Bart to the Future\"?",
+      "answer": "President of the United States",
+      "aliases": [
+        "US President",
+        "President"
+      ],
+      "distractors": [
+        "Mayor of Springfield",
+        "Chief Justice",
+        "Governor"
+      ],
+      "fillIn": true,
+      "explanation": "Bart sees all this in a vision of his own future.",
+      "tags": [
+        "family",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-032",
+      "difficulty": "medium",
+      "prompt": "What is the first name of the woman Apu marries in season 9?",
+      "answer": "Manjula",
+      "aliases": [],
+      "distractors": [
+        "Kumiko",
+        "Maude",
+        "Luann"
+      ],
+      "fillIn": true,
+      "explanation": "Their parents had arranged the marriage when the two were children.",
+      "tags": [
+        "family",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-m-033",
+      "difficulty": "medium",
+      "prompt": "Which Star Trek actor is guest of honor on the monorail's first trip in season 4?",
+      "answer": "Leonard Nimoy",
+      "aliases": [
+        "Nimoy"
+      ],
+      "distractors": [
+        "William Shatner",
+        "George Takei",
+        "James Doohan"
+      ],
+      "fillIn": true,
+      "explanation": "Conan O'Brien wrote the episode.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-m-034",
+      "difficulty": "medium",
+      "prompt": "What does Homer become in the season 15 episode \"Simple Simpson\" to punish bullies?",
+      "answer": "Pie Man",
+      "aliases": [],
+      "distractors": [
+        "Duffman",
+        "Mr. Plow",
+        "Bartman"
+      ],
+      "fillIn": true,
+      "explanation": "He throws desserts at people who have humiliated others.",
+      "tags": [
+        "family",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-035",
+      "difficulty": "medium",
+      "prompt": "What does Skinner pass off as his own cooking when Chalmers comes to lunch in season 7?",
+      "answer": "Krusty Burger hamburgers",
+      "aliases": [
+        "Hamburgers",
+        "Burgers",
+        "Fast food",
+        "Krusty Burgers"
+      ],
+      "distractors": [
+        "Frozen pizza",
+        "Canned chili",
+        "Leftover lasagna"
+      ],
+      "fillIn": false,
+      "explanation": "His roast had burned in the oven.",
+      "tags": [
+        "products",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the name of Springfield's minor league baseball team?",
+      "answer": "The Isotopes",
+      "aliases": [
+        "Springfield Isotopes"
+      ],
+      "distractors": [
+        "The Atoms",
+        "The Hellfish",
+        "The Pin Pals"
+      ],
+      "fillIn": true,
+      "explanation": "Homer goes on hunger strike to stop them moving in season 12.",
+      "tags": [
+        "places",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-037",
+      "difficulty": "medium",
+      "prompt": "To whom does Bart sell his soul for five dollars in season 7?",
+      "answer": "Milhouse",
+      "aliases": [
+        "Milhouse Van Houten"
+      ],
+      "distractors": [
+        "Nelson Muntz",
+        "Martin Prince",
+        "Ralph Wiggum"
+      ],
+      "fillIn": true,
+      "explanation": "The soul is a piece of paper with the words \"Bart Simpson's soul\" on it.",
+      "tags": [
+        "school",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-038",
+      "difficulty": "medium",
+      "prompt": "Which two FBI agents from another TV show visit Springfield in \"The Springfield Files\"?",
+      "answer": "Mulder and Scully",
+      "aliases": [
+        "Scully and Mulder"
+      ],
+      "distractors": [
+        "Cooper and Truman",
+        "Cagney and Lacey",
+        "Starsky and Hutch"
+      ],
+      "fillIn": true,
+      "explanation": "Homer has reported meeting an alien in the woods.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-m-039",
+      "difficulty": "medium",
+      "prompt": "What is lodged in Homer's brain in the season 12 episode \"HOMR\"?",
+      "answer": "A crayon",
+      "aliases": [],
+      "distractors": [
+        "A dart",
+        "A marble",
+        "A coin"
+      ],
+      "fillIn": true,
+      "explanation": "He pushed it up his nose as a boy, and he grows cleverer once it is removed.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-040",
+      "difficulty": "medium",
+      "prompt": "In season 4's \"Last Exit to Springfield\", which union benefit does Homer fight to keep?",
+      "answer": "The dental plan",
+      "aliases": [
+        "Dental plan",
+        "Dental",
+        "Dental insurance",
+        "Dental coverage"
+      ],
+      "distractors": [
+        "The pension plan",
+        "Free doughnuts",
+        "Paid vacation"
+      ],
+      "fillIn": true,
+      "explanation": "Homer learns that Lisa needs braces just as Mr. Burns moves to take the plan away.",
+      "tags": [
+        "jobs",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-041",
+      "difficulty": "medium",
+      "prompt": "What is the name of the retirement home where Grampa Simpson lives?",
+      "answer": "Springfield Retirement Castle",
+      "aliases": [
+        "Retirement Castle",
+        "The Retirement Castle"
+      ],
+      "distractors": [
+        "Shady Pines",
+        "Sunset Acres",
+        "Happy Valley Home"
+      ],
+      "fillIn": true,
+      "explanation": "Jasper is among his fellow residents.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-042",
+      "difficulty": "medium",
+      "prompt": "To which US state does the family move in The Simpsons Movie (2007)?",
+      "answer": "Alaska",
+      "aliases": [],
+      "distractors": [
+        "Montana",
+        "Hawaii",
+        "Maine"
+      ],
+      "fillIn": true,
+      "explanation": "They live in a remote cabin until the others go back to save their town.",
+      "tags": [
+        "movie-and-shorts",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-m-043",
+      "difficulty": "medium",
+      "prompt": "Which comic strip did Matt Groening draw before he created The Simpsons?",
+      "answer": "Life in Hell",
+      "aliases": [],
+      "distractors": [
+        "The Far Side",
+        "Bloom County",
+        "Zippy the Pinhead"
+      ],
+      "fillIn": true,
+      "explanation": "Its characters include rabbits named Binky and Bongo.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-m-044",
+      "difficulty": "medium",
+      "prompt": "Which composer wrote the show's theme tune?",
+      "answer": "Danny Elfman",
+      "aliases": [
+        "Elfman"
+      ],
+      "distractors": [
+        "Alf Clausen",
+        "Hans Zimmer",
+        "Randy Newman"
+      ],
+      "fillIn": true,
+      "explanation": "He was also the singer of the band Oingo Boingo.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-m-045",
+      "difficulty": "medium",
+      "prompt": "Who provides the voice of Homer?",
+      "answer": "Dan Castellaneta",
+      "aliases": [
+        "Castellaneta"
+      ],
+      "distractors": [
+        "Hank Azaria",
+        "Harry Shearer",
+        "Billy West"
+      ],
+      "fillIn": true,
+      "explanation": "He was already in the cast of The Tracey Ullman Show.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-m-046",
+      "difficulty": "medium",
+      "prompt": "What is the name of the cartoon dog, voiced by Homer, who joins The Itchy & Scratchy Show in season 8?",
+      "answer": "Poochie",
+      "aliases": [],
+      "distractors": [
+        "Laddie",
+        "Scooby-Doo",
+        "Snowball"
+      ],
+      "fillIn": true,
+      "explanation": "Viewers dislike the character, who is hurriedly written out of the show.",
+      "tags": [
+        "showbiz",
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-m-047",
+      "difficulty": "medium",
+      "prompt": "In season 22, what talent does Homer discover after paint gets into Patty's hair?",
+      "answer": "Hairdressing",
+      "aliases": [
+        "Cutting hair",
+        "Haircutting",
+        "Hair styling",
+        "Hairstyling"
+      ],
+      "distractors": [
+        "Dressmaking",
+        "Sculpting ice",
+        "Pruning trees"
+      ],
+      "fillIn": false,
+      "explanation": "He soon becomes Springfield's most in-demand hair stylist.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-048",
+      "difficulty": "medium",
+      "prompt": "On which real TV talent show does Moe become a judge in the season 21 episode \"Judge Me Tender\"?",
+      "answer": "American Idol",
+      "aliases": [],
+      "distractors": [
+        "The X Factor",
+        "America's Got Talent",
+        "The Voice"
+      ],
+      "fillIn": true,
+      "explanation": "Simon Cowell shows him around Los Angeles.",
+      "tags": [
+        "showbiz",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-m-049",
+      "difficulty": "medium",
+      "prompt": "Which country does the family visit in the season 20 episode \"In the Name of the Grandfather\"?",
+      "answer": "Ireland",
+      "aliases": [],
+      "distractors": [
+        "Scotland",
+        "England",
+        "Wales"
+      ],
+      "fillIn": true,
+      "explanation": "Marge, Bart and Lisa take in sights such as the Giant's Causeway and Blarney Castle.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-m-050",
+      "difficulty": "medium",
+      "prompt": "Which Jewish coming-of-age ceremony does Krusty hold as an adult in season 15?",
+      "answer": "Bar mitzvah",
+      "aliases": [
+        "Bar mitsvah",
+        "Barmitzvah"
+      ],
+      "distractors": [
+        "Bris",
+        "Seder",
+        "Hanukkah"
+      ],
+      "fillIn": true,
+      "explanation": "He had been refused a star on the Jewish Walk of Fame because he never had one.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-001",
+      "difficulty": "hard",
+      "prompt": "What does Homer call his private security company in the season 13 episode \"Poppa's Got a Brand New Badge\"?",
+      "answer": "SpringShield",
+      "aliases": [
+        "Spring Shield"
+      ],
+      "distractors": [
+        "Globex",
+        "Ziffcorp",
+        "Flancrest Enterprises"
+      ],
+      "fillIn": true,
+      "explanation": "It does so well that Mayor Quimby hands it the town's police work.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-002",
+      "difficulty": "hard",
+      "prompt": "In season 10, what new name does Homer take after a TV detective called Homer Simpson makes him a laughing stock?",
+      "answer": "Max Power",
+      "aliases": [],
+      "distractors": [
+        "Rock Strongo",
+        "Guy Incognito",
+        "Hank Scorpio"
+      ],
+      "fillIn": true,
+      "explanation": "He tells the judge he wants the name in the episode \"Homer to the Max\".",
+      "tags": [
+        "family",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-003",
+      "difficulty": "hard",
+      "prompt": "In season 8, Homer finds a face just like his own on the box of which Japanese detergent?",
+      "answer": "Mr. Sparkle",
+      "aliases": [
+        "Mister Sparkle"
+      ],
+      "distractors": [
+        "Mr. Clean",
+        "Mr. Plow",
+        "Mr. Snrub"
+      ],
+      "fillIn": true,
+      "explanation": "He comes across the box while he and the children are at the town dump.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-h-004",
+      "difficulty": "hard",
+      "prompt": "To which public body is Krusty elected in season 14?",
+      "answer": "The US House of Representatives",
+      "aliases": [
+        "House of Representatives",
+        "US Congress",
+        "Congress",
+        "The House"
+      ],
+      "distractors": [
+        "The US Senate",
+        "Springfield City Council",
+        "The school board"
+      ],
+      "fillIn": false,
+      "explanation": "The family persuade him to run so that the flight path over their house can be changed.",
+      "tags": [
+        "jobs",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-005",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Irish boy who catches Lisa's eye in The Simpsons Movie (2007)?",
+      "answer": "Colin",
+      "aliases": [],
+      "distractors": [
+        "Adil",
+        "Nelson",
+        "Martin"
+      ],
+      "fillIn": true,
+      "explanation": "He shares her concern about pollution and helps with her presentation to the town.",
+      "tags": [
+        "movie-and-shorts",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-h-006",
+      "difficulty": "hard",
+      "prompt": "What does Selma name the baby girl she adopts from China in season 16?",
+      "answer": "Ling",
+      "aliases": [],
+      "distractors": [
+        "Mei",
+        "Lily",
+        "Pearl"
+      ],
+      "fillIn": false,
+      "explanation": "The family travels to China with her for the adoption.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-h-007",
+      "difficulty": "hard",
+      "prompt": "Which country has Sideshow Bob as a village mayor in a season 17 episode?",
+      "answer": "Italy",
+      "aliases": [],
+      "distractors": [
+        "Spain",
+        "France",
+        "Portugal"
+      ],
+      "fillIn": true,
+      "explanation": "Homer has been sent there to collect a new sports car for Mr. Burns.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-h-008",
+      "difficulty": "hard",
+      "prompt": "Which emergency service do Homer, Apu, Moe and Skinner join as volunteers in the season 18 episode \"Crook and Ladder\"?",
+      "answer": "The fire department",
+      "aliases": [
+        "Fire brigade",
+        "Firefighters",
+        "Fire service"
+      ],
+      "distractors": [
+        "The ambulance service",
+        "The coast guard",
+        "Mountain rescue"
+      ],
+      "fillIn": true,
+      "explanation": "They start helping themselves to goods from the buildings they save.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the name of Homer's grunge band in the season 19 episode \"That '90s Show\"?",
+      "answer": "Sadgasm",
+      "aliases": [],
+      "distractors": [
+        "The Be Sharps",
+        "Party Posse",
+        "Nirvana"
+      ],
+      "fillIn": false,
+      "explanation": "The episode retells the couple's early years as a 1990s story.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-010",
+      "difficulty": "hard",
+      "prompt": "Which superhero does Homer play on film in the season 21 episode \"Homer the Whopper\"?",
+      "answer": "Everyman",
+      "aliases": [],
+      "distractors": [
+        "Radioactive Man",
+        "Pie Man",
+        "Bartman"
+      ],
+      "fillIn": true,
+      "explanation": "The character takes on powers from the comic books he touches.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-011",
+      "difficulty": "hard",
+      "prompt": "Which Olympic sport do Homer and Marge take up in the season 21 episode set partly in Vancouver?",
+      "answer": "Curling",
+      "aliases": [],
+      "distractors": [
+        "Luge",
+        "Bobsled",
+        "Figure skating"
+      ],
+      "fillIn": true,
+      "explanation": "They play on a mixed team with Principal Skinner and his mother.",
+      "tags": [
+        "jobs",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-h-012",
+      "difficulty": "hard",
+      "prompt": "Which sport does Lisa coach with the help of statistics in a season 22 episode?",
+      "answer": "Baseball",
+      "aliases": [
+        "Little League baseball"
+      ],
+      "distractors": [
+        "Basketball",
+        "Ice hockey",
+        "Soccer"
+      ],
+      "fillIn": true,
+      "explanation": "Professor Frink and his friends teach her about sabermetrics.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "simp-h-013",
+      "difficulty": "hard",
+      "prompt": "What is the surname of the cat burglar who plagues Springfield in the season 5 episode \"Homer the Vigilante\"?",
+      "answer": "Molloy",
+      "aliases": [
+        "Malloy"
+      ],
+      "distractors": [
+        "Brodka",
+        "Powell",
+        "Grimes"
+      ],
+      "fillIn": true,
+      "explanation": "Grampa realizes that the thief lives in his own retirement home.",
+      "tags": [
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-h-014",
+      "difficulty": "hard",
+      "prompt": "Which Japanese manga artist marries Comic Book Guy in season 25?",
+      "answer": "Kumiko",
+      "aliases": [
+        "Kumiko Nakamura",
+        "Kumiko Albertson"
+      ],
+      "distractors": [
+        "Manjula",
+        "Luann",
+        "Cookie Kwan"
+      ],
+      "fillIn": true,
+      "explanation": "She comes to town while researching the country's saddest cities.",
+      "tags": [
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-h-015",
+      "difficulty": "hard",
+      "prompt": "Which US city does Homer set out to hate, but comes to love, in the season 28 episode \"The Town\"?",
+      "answer": "Boston",
+      "aliases": [],
+      "distractors": [
+        "Philadelphia",
+        "New York",
+        "Chicago"
+      ],
+      "fillIn": true,
+      "explanation": "Bart has become a supporter of that city's football team.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-h-016",
+      "difficulty": "hard",
+      "prompt": "Which rock band performs on a barge at the start of The Simpsons Movie (2007)?",
+      "answer": "Green Day",
+      "aliases": [],
+      "distractors": [
+        "Blink-182",
+        "Weezer",
+        "The Offspring"
+      ],
+      "fillIn": true,
+      "explanation": "The polluted lake eats away at the barge until it sinks.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-h-017",
+      "difficulty": "hard",
+      "prompt": "Which real politician and film star is US president in The Simpsons Movie (2007)?",
+      "answer": "Arnold Schwarzenegger",
+      "aliases": [
+        "Schwarzenegger"
+      ],
+      "distractors": [
+        "Ronald Reagan",
+        "Clint Eastwood",
+        "Jesse Ventura"
+      ],
+      "fillIn": true,
+      "explanation": "He picks one of five plans for the town without reading them.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-h-018",
+      "difficulty": "hard",
+      "prompt": "What is the name of the head of the EPA in The Simpsons Movie (2007)?",
+      "answer": "Russ Cargill",
+      "aliases": [
+        "Cargill"
+      ],
+      "distractors": [
+        "Hank Scorpio",
+        "Frank Grimes",
+        "Horace Wilcox"
+      ],
+      "fillIn": true,
+      "explanation": "He has the town sealed off after its lake is polluted.",
+      "tags": [
+        "movie-and-shorts",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-019",
+      "difficulty": "hard",
+      "prompt": "What vehicle do Homer and Bart ride up the inside of the dome in The Simpsons Movie (2007)?",
+      "answer": "A motorcycle",
+      "aliases": [
+        "Motorbike",
+        "Motor bike"
+      ],
+      "distractors": [
+        "A go-kart",
+        "A bicycle",
+        "A snowmobile"
+      ],
+      "fillIn": true,
+      "explanation": "Earlier in the film Homer rides one inside a steel globe to win a truck.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-h-020",
+      "difficulty": "hard",
+      "prompt": "Which half-hour episode was the first to be broadcast, in December 1989?",
+      "answer": "Simpsons Roasting on an Open Fire",
+      "aliases": [
+        "The Simpsons Christmas Special"
+      ],
+      "distractors": [
+        "Bart the Genius",
+        "Some Enchanted Evening",
+        "Homer's Odyssey"
+      ],
+      "fillIn": false,
+      "explanation": "\"Some Enchanted Evening\" had been produced first but needed heavy reworking.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-h-021",
+      "difficulty": "hard",
+      "prompt": "Which film star spoke Maggie's first word in the season 4 episode \"Lisa's First Word\"?",
+      "answer": "Elizabeth Taylor",
+      "aliases": [
+        "Liz Taylor"
+      ],
+      "distractors": [
+        "Jodie Foster",
+        "Meryl Streep",
+        "Michelle Pfeiffer"
+      ],
+      "fillIn": true,
+      "explanation": "The word is \"Daddy\", said when nobody is there to hear it.",
+      "tags": [
+        "production",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the surname of Homer's half-brother Herb, introduced in season 2?",
+      "answer": "Powell",
+      "aliases": [],
+      "distractors": [
+        "Grimes",
+        "Gumble",
+        "Hutz"
+      ],
+      "fillIn": true,
+      "explanation": "He is found living in Detroit.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the huge sport utility vehicle advertised in a season 9 spoof commercial?",
+      "answer": "Canyonero",
+      "aliases": [],
+      "distractors": [
+        "The Homer",
+        "Lamborgotti Fasterossa",
+        "Elec-Taurus"
+      ],
+      "fillIn": true,
+      "explanation": "Marge drives one and develops road rage in season 10.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-h-024",
+      "difficulty": "hard",
+      "prompt": "What sort of fiery peppers send Homer on a strange desert journey in season 8?",
+      "answer": "Insanity peppers",
+      "aliases": [
+        "Insanity pepper",
+        "Guatemalan insanity peppers",
+        "Guatemalan insanity pepper",
+        "Merciless peppers of Quetzlzacatenango",
+        "Quetzlzacatenango peppers"
+      ],
+      "distractors": [
+        "Scotch bonnets",
+        "Carolina Reapers",
+        "Red Savina habaneros"
+      ],
+      "fillIn": true,
+      "explanation": "Chief Wiggum adds the \"merciless peppers of Quetzlzacatenango\" to his chili at the cook-off.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-h-025",
+      "difficulty": "hard",
+      "prompt": "Which country singer voices Homer's coyote guide in the season 8 episode \"El Viaje Misterioso de Nuestro Jomer\"?",
+      "answer": "Johnny Cash",
+      "aliases": [
+        "Cash"
+      ],
+      "distractors": [
+        "Willie Nelson",
+        "Kris Kristofferson",
+        "Merle Haggard"
+      ],
+      "fillIn": true,
+      "explanation": "The animal tells Homer to look for his soul mate.",
+      "tags": [
+        "production",
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-h-026",
+      "difficulty": "hard",
+      "prompt": "Which country waitress does Homer manage as a singer in the season 3 episode \"Colonel Homer\"?",
+      "answer": "Lurleen Lumpkin",
+      "aliases": [
+        "Lurleen"
+      ],
+      "distractors": [
+        "Mindy Simmons",
+        "Shary Bobbins",
+        "Edwina"
+      ],
+      "fillIn": true,
+      "explanation": "Beverly D'Angelo voiced her.",
+      "tags": [
+        "showbiz",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-027",
+      "difficulty": "hard",
+      "prompt": "Which magical nanny comes to work for the family in season 8?",
+      "answer": "Shary Bobbins",
+      "aliases": [],
+      "distractors": [
+        "Mary Poppins",
+        "Ms. Botz",
+        "Lucille Botz"
+      ],
+      "fillIn": false,
+      "explanation": "She insists that she is not the famous film nanny she resembles.",
+      "tags": [
+        "jobs",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-h-028",
+      "difficulty": "hard",
+      "prompt": "What name does the family use while hiding from Sideshow Bob in \"Cape Feare\"?",
+      "answer": "Thompson",
+      "aliases": [
+        "The Thompsons"
+      ],
+      "distractors": [
+        "Johnson",
+        "Flanders",
+        "Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "Homer has great trouble remembering to answer to it.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "simp-h-029",
+      "difficulty": "hard",
+      "prompt": "Which Gilbert and Sullivan operetta does Sideshow Bob perform for Bart in \"Cape Feare\"?",
+      "answer": "H.M.S. Pinafore",
+      "aliases": [
+        "HMS Pinafore",
+        "Pinafore"
+      ],
+      "distractors": [
+        "The Mikado",
+        "The Pirates of Penzance",
+        "Iolanthe"
+      ],
+      "fillIn": true,
+      "explanation": "Bart asks for it as a last request, to gain time until the boat reaches Springfield.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-030",
+      "difficulty": "hard",
+      "prompt": "What is the real name of the man known as Principal Skinner in \"The Principal and the Pauper\"?",
+      "answer": "Armin Tamzarian",
+      "aliases": [
+        "Tamzarian"
+      ],
+      "distractors": [
+        "Hans Sprungfeld",
+        "Walt Warren",
+        "Jeff Albertson"
+      ],
+      "fillIn": true,
+      "explanation": "A judge orders that nobody should ever mention the matter again.",
+      "tags": [
+        "townsfolk",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-h-031",
+      "difficulty": "hard",
+      "prompt": "Who is Sideshow Bob's younger brother, introduced in season 8?",
+      "answer": "Cecil",
+      "aliases": [
+        "Cecil Terwilliger"
+      ],
+      "distractors": [
+        "Gino",
+        "Mel",
+        "Niles"
+      ],
+      "fillIn": true,
+      "explanation": "He is voiced by David Hyde Pierce, who also played Kelsey Grammer's brother on Frasier.",
+      "tags": [
+        "family",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-h-032",
+      "difficulty": "hard",
+      "prompt": "In which town does the family live while Homer works for Hank Scorpio in season 8?",
+      "answer": "Cypress Creek",
+      "aliases": [],
+      "distractors": [
+        "Ogdenville",
+        "North Haverbrook",
+        "Terror Lake"
+      ],
+      "fillIn": true,
+      "explanation": "Bart is placed in a remedial class at the local school.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-h-033",
+      "difficulty": "hard",
+      "prompt": "Which ventriloquist's dummy takes Krusty's audience in the season 4 episode \"Krusty Gets Kancelled\"?",
+      "answer": "Gabbo",
+      "aliases": [],
+      "distractors": [
+        "Howdy Doody",
+        "Charlie McCarthy",
+        "Kukla"
+      ],
+      "fillIn": true,
+      "explanation": "His partner is the ventriloquist Arthur Crandall.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-034",
+      "difficulty": "hard",
+      "prompt": "What does Mr. Burns turn recycled sea creatures into in the season 8 episode \"The Old Man and the Lisa\"?",
+      "answer": "Li'l Lisa Slurry",
+      "aliases": [
+        "Lil Lisa Slurry",
+        "Little Lisa Slurry",
+        "Slurry",
+        "Animal slurry"
+      ],
+      "distractors": [
+        "Fish-shaped soap",
+        "Pet food tins",
+        "Fertilizer pellets"
+      ],
+      "fillIn": false,
+      "explanation": "He names it after the girl who had taught him about recycling.",
+      "tags": [
+        "products",
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-h-035",
+      "difficulty": "hard",
+      "prompt": "What does Marge sell from her own franchise in the season 8 episode with Fat Tony's help?",
+      "answer": "Pretzels",
+      "aliases": [
+        "Pretzel",
+        "Soft pretzels"
+      ],
+      "distractors": [
+        "Doughnuts",
+        "Falafel",
+        "Ice cream"
+      ],
+      "fillIn": true,
+      "explanation": "Homer turns to the mob to scare off her competitors.",
+      "tags": [
+        "products",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-036",
+      "difficulty": "hard",
+      "prompt": "Which former US president moves in across the street from the Simpsons in season 7?",
+      "answer": "George H. W. Bush",
+      "aliases": [
+        "George Bush",
+        "George Bush Sr.",
+        "George H W Bush",
+        "Bush"
+      ],
+      "distractors": [
+        "Gerald Ford",
+        "Jimmy Carter",
+        "Richard Nixon"
+      ],
+      "fillIn": false,
+      "explanation": "Homer quarrels with him after he spanks Bart.",
+      "tags": [
+        "places",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-h-037",
+      "difficulty": "hard",
+      "prompt": "What is the name of the talking grammar robot Lisa builds in the season 12 episode \"Trilogy of Error\"?",
+      "answer": "Linguo",
+      "aliases": [],
+      "distractors": [
+        "Funzo",
+        "Gabbo",
+        "Bender"
+      ],
+      "fillIn": true,
+      "explanation": "She plans to show it at the school science fair.",
+      "tags": [
+        "products",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-h-038",
+      "difficulty": "hard",
+      "prompt": "Which boy band do Bart, Milhouse, Nelson and Ralph form in season 12?",
+      "answer": "Party Posse",
+      "aliases": [],
+      "distractors": [
+        "The Be Sharps",
+        "Sadgasm",
+        "NSYNC"
+      ],
+      "fillIn": true,
+      "explanation": "One of their songs carries a hidden message to join the Navy.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-039",
+      "difficulty": "hard",
+      "prompt": "What is the name of the music teacher who conducts the band at Springfield Elementary?",
+      "answer": "Dewey Largo",
+      "aliases": [
+        "Mr. Largo",
+        "Largo"
+      ],
+      "distractors": [
+        "Gary Chalmers",
+        "Llewellyn Sinclair",
+        "Brad Goodman"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in the opening sequence.",
+      "tags": [
+        "school",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the name of Selma's pet iguana?",
+      "answer": "Jub-Jub",
+      "aliases": [
+        "Jub Jub",
+        "Jubjub"
+      ],
+      "distractors": [
+        "Pinchy",
+        "Stampy",
+        "Laddie"
+      ],
+      "fillIn": true,
+      "explanation": "She inherits it from her late aunt Gladys in season 4.",
+      "tags": [
+        "animals",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-h-041",
+      "difficulty": "hard",
+      "prompt": "Which substitute teacher, voiced by Dustin Hoffman under a false name, inspires Lisa in season 2?",
+      "answer": "Mr. Bergstrom",
+      "aliases": [
+        "Bergstrom"
+      ],
+      "distractors": [
+        "Mr. Largo",
+        "Llewellyn Sinclair",
+        "Brad Goodman"
+      ],
+      "fillIn": true,
+      "explanation": "He leaves her a note that reads \"You are Lisa Simpson\".",
+      "tags": [
+        "school",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the name of Mr. Burns's long-lost childhood teddy bear?",
+      "answer": "Bobo",
+      "aliases": [],
+      "distractors": [
+        "Teddy",
+        "Rosebud",
+        "Bongo"
+      ],
+      "fillIn": false,
+      "explanation": "It turns up in the season 5 episode \"Rosebud\", where Maggie grows fond of it.",
+      "tags": [
+        "townsfolk",
+        "products"
+      ]
+    },
+    {
+      "id": "simp-h-043",
+      "difficulty": "hard",
+      "prompt": "What was the first of the family's shorts shown on The Tracey Ullman Show, in April 1987?",
+      "answer": "Good Night",
+      "aliases": [],
+      "distractors": [
+        "Watching Television",
+        "Bart Jumps",
+        "Family Portrait"
+      ],
+      "fillIn": true,
+      "explanation": "In it the parents' bedtime words frighten all three children.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-h-044",
+      "difficulty": "hard",
+      "prompt": "Which video game does Bart steal from a store in the season 7 episode \"Marge Be Not Proud\"?",
+      "answer": "Bonestorm",
+      "aliases": [
+        "Bone Storm"
+      ],
+      "distractors": [
+        "Lee Carvallo's Putting Challenge",
+        "Super Slugfest",
+        "Escape from Death Row"
+      ],
+      "fillIn": true,
+      "explanation": "A store detective voiced by Lawrence Tierney catches him.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-h-045",
+      "difficulty": "hard",
+      "prompt": "In which Tennessee city do Bart, Milhouse, Nelson and Martin end up in the season 7 episode \"Bart on the Road\"?",
+      "answer": "Knoxville",
+      "aliases": [],
+      "distractors": [
+        "Nashville",
+        "Memphis",
+        "Chattanooga"
+      ],
+      "fillIn": true,
+      "explanation": "They set out to see its World's Fair, only to learn it was held long ago.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-h-046",
+      "difficulty": "hard",
+      "prompt": "Which city is the setting of the spin-off about Chief Wiggum in \"The Simpsons Spin-Off Showcase\"?",
+      "answer": "New Orleans",
+      "aliases": [],
+      "distractors": [
+        "Miami",
+        "Las Vegas",
+        "San Francisco"
+      ],
+      "fillIn": true,
+      "explanation": "Principal Skinner is his partner in the detective series.",
+      "tags": [
+        "places",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-047",
+      "difficulty": "hard",
+      "prompt": "In season 9, the government suspects Mr. Burns of hoarding which banknote meant for postwar Europe?",
+      "answer": "A trillion-dollar bill",
+      "aliases": [
+        "$1 trillion bill",
+        "Trillion dollar bill",
+        "One trillion dollars",
+        "A $1,000,000,000,000 bill",
+        "Trillion"
+      ],
+      "distractors": [
+        "A million-dollar bill",
+        "A billion-dollar bill",
+        "A hundred-billion-dollar bill"
+      ],
+      "fillIn": false,
+      "explanation": "Homer is recruited to help the government recover it from him.",
+      "tags": [
+        "products",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-h-048",
+      "difficulty": "hard",
+      "prompt": "What name does Bart give the boy supposedly trapped in a well in the season 3 episode \"Radio Bart\"?",
+      "answer": "Timmy O'Toole",
+      "aliases": [
+        "Timmy"
+      ],
+      "distractors": [
+        "Tobias Drundridge",
+        "Rod Flanders",
+        "Wendell Borton"
+      ],
+      "fillIn": true,
+      "explanation": "Sting joins the rescue effort when Bart gets stuck himself.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-h-049",
+      "difficulty": "hard",
+      "prompt": "What was Grampa's Second World War squad called in season 7?",
+      "answer": "The Flying Hellfish",
+      "aliases": [
+        "Hellfish"
+      ],
+      "distractors": [
+        "The Screaming Eagles",
+        "The Pin Pals",
+        "The Junior Campers"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Burns served in it as a private under Grampa.",
+      "tags": [
+        "family",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-h-050",
+      "difficulty": "hard",
+      "prompt": "What is the name of Homer's bowling team in the season 7 episode \"Team Homer\"?",
+      "answer": "The Pin Pals",
+      "aliases": [],
+      "distractors": [
+        "The Holy Rollers",
+        "The Home Wreckers",
+        "The Stereotypes"
+      ],
+      "fillIn": true,
+      "explanation": "His teammates are Moe, Apu and Otto, until Mr. Burns insists on joining.",
+      "tags": [
+        "jobs",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-001",
+      "difficulty": "expert",
+      "prompt": "Which animation studio produced the shorts for The Tracey Ullman Show?",
+      "answer": "Klasky Csupo",
+      "aliases": [
+        "Klasky-Csupo"
+      ],
+      "distractors": [
+        "Film Roman",
+        "Hanna-Barbera",
+        "Filmation"
+      ],
+      "fillIn": true,
+      "explanation": "The studio later made Rugrats.",
+      "tags": [
+        "movie-and-shorts",
+        "production"
+      ]
+    },
+    {
+      "id": "simp-x-002",
+      "difficulty": "expert",
+      "prompt": "How many shorts about the family were made for The Tracey Ullman Show?",
+      "answer": "48",
+      "aliases": [],
+      "distractors": [
+        "24",
+        "36",
+        "60"
+      ],
+      "fillIn": false,
+      "explanation": "They were broadcast from April 1987 to May 1989.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-x-003",
+      "difficulty": "expert",
+      "prompt": "What was the last of the family's shorts broadcast on The Tracey Ullman Show, in May 1989?",
+      "answer": "TV Simpsons",
+      "aliases": [],
+      "distractors": [
+        "Family Therapy",
+        "Good Night",
+        "Maggie in Peril"
+      ],
+      "fillIn": false,
+      "explanation": "In it Bart's kite gets caught on the television antenna.",
+      "tags": [
+        "movie-and-shorts"
+      ]
+    },
+    {
+      "id": "simp-x-004",
+      "difficulty": "expert",
+      "prompt": "Who directed The Simpsons Movie (2007)?",
+      "answer": "David Silverman",
+      "aliases": [
+        "Silverman"
+      ],
+      "distractors": [
+        "Matt Groening",
+        "Rich Moore",
+        "Brad Bird"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked as an animator on the original shorts.",
+      "tags": [
+        "movie-and-shorts",
+        "production"
+      ]
+    },
+    {
+      "id": "simp-x-005",
+      "difficulty": "expert",
+      "prompt": "What second name does Homer give his pet when it wears glasses in The Simpsons Movie (2007)?",
+      "answer": "Harry Plopper",
+      "aliases": [
+        "Plopper"
+      ],
+      "distractors": [
+        "Sir Oinks-A-Lot",
+        "Pinchy",
+        "Stampy"
+      ],
+      "fillIn": true,
+      "explanation": "It is a play on the name of J. K. Rowling's boy wizard.",
+      "tags": [
+        "movie-and-shorts",
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-x-006",
+      "difficulty": "expert",
+      "prompt": "In the Tracey Ullman short \"The Funeral\", which relative's funeral does the family attend?",
+      "answer": "Uncle Hubert",
+      "aliases": [
+        "Hubert"
+      ],
+      "distractors": [
+        "Aunt Gladys",
+        "Aunt Hortense",
+        "Cousin Frank"
+      ],
+      "fillIn": false,
+      "explanation": "Marge breaks the news to the children that their elderly uncle has passed away.",
+      "tags": [
+        "movie-and-shorts",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-x-007",
+      "difficulty": "expert",
+      "prompt": "Which city hosts the Spellympics that Lisa enters in season 14?",
+      "answer": "Calgary",
+      "aliases": [],
+      "distractors": [
+        "Atlanta",
+        "Salt Lake City",
+        "Montreal"
+      ],
+      "fillIn": true,
+      "explanation": "George Plimpton appears as the host.",
+      "tags": [
+        "places",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-008",
+      "difficulty": "expert",
+      "prompt": "What is the title of the independent newspaper Lisa starts in the season 15 episode \"Fraudcast News\"?",
+      "answer": "The Red Dress Press",
+      "aliases": [],
+      "distractors": [
+        "The Springfield Shopper",
+        "Reading Digest",
+        "Daily Planet"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Burns has bought up the rest of the town's media.",
+      "tags": [
+        "products",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-009",
+      "difficulty": "expert",
+      "prompt": "What boy's name does Lisa use to attend math classes in the season 17 episode \"Girls Just Want to Have Sums\"?",
+      "answer": "Jake Boyman",
+      "aliases": [
+        "Jake"
+      ],
+      "distractors": [
+        "Guy Incognito",
+        "Bart Simpson",
+        "Milhouse"
+      ],
+      "fillIn": true,
+      "explanation": "The school has been divided into separate halves for boys and girls.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-010",
+      "difficulty": "expert",
+      "prompt": "Which Irish actor voices the priest Father Sean in season 16?",
+      "answer": "Liam Neeson",
+      "aliases": [
+        "Neeson"
+      ],
+      "distractors": [
+        "Pierce Brosnan",
+        "Gabriel Byrne",
+        "Colm Meaney"
+      ],
+      "fillIn": true,
+      "explanation": "Bart meets him after being sent to a Catholic school.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "simp-x-011",
+      "difficulty": "expert",
+      "prompt": "In which opera does Homer first star, playing Rodolfo, in season 19?",
+      "answer": "La bohème",
+      "aliases": [
+        "La Boheme"
+      ],
+      "distractors": [
+        "Tosca",
+        "Carmen",
+        "Rigoletto"
+      ],
+      "fillIn": true,
+      "explanation": "Tenor Plácido Domingo appears as himself in the episode.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-012",
+      "difficulty": "expert",
+      "prompt": "What name does Bart give to the calf he raises for a 4-H competition in season 19?",
+      "answer": "Lou",
+      "aliases": [],
+      "distractors": [
+        "Stampy",
+        "Duncan",
+        "Pinchy"
+      ],
+      "fillIn": false,
+      "explanation": "He later tries to save the animal from the slaughterhouse.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the name of the food blog that Marge, Bart and Lisa start in season 23?",
+      "answer": "The Three Mouthketeers",
+      "aliases": [],
+      "distractors": [
+        "Sad Girl",
+        "The Red Dress Press",
+        "SpringFace"
+      ],
+      "fillIn": true,
+      "explanation": "Homer, left out of the fun, grows jealous.",
+      "tags": [
+        "products",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-x-014",
+      "difficulty": "expert",
+      "prompt": "Which film star voices Princess Penelope, who gets engaged to Krusty in season 21?",
+      "answer": "Anne Hathaway",
+      "aliases": [
+        "Hathaway"
+      ],
+      "distractors": [
+        "Amy Adams",
+        "Emily Blunt",
+        "Zooey Deschanel"
+      ],
+      "fillIn": true,
+      "explanation": "She won an Emmy Award for the voice role.",
+      "tags": [
+        "production",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-015",
+      "difficulty": "expert",
+      "prompt": "In \"A Streetcar Named Marge\", what is the name of the temperamental director of the show Marge joins?",
+      "answer": "Llewellyn Sinclair",
+      "aliases": [
+        "Llewelyn Sinclair",
+        "Sinclair",
+        "Mr. Sinclair"
+      ],
+      "distractors": [
+        "Jay Sherman",
+        "Declan Desmond",
+        "Roger Meyers Jr."
+      ],
+      "fillIn": true,
+      "explanation": "His sister runs the day care center where Maggie is left during rehearsals.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-016",
+      "difficulty": "expert",
+      "prompt": "Which engineer in North Haverbrook warns Marge about the monorail in season 4?",
+      "answer": "Sebastian Cobb",
+      "aliases": [
+        "Cobb"
+      ],
+      "distractors": [
+        "Lyle Lanley",
+        "Frank Grimes",
+        "Hank Scorpio"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked on that town's failed monorail for the same swindler.",
+      "tags": [
+        "jobs",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-x-017",
+      "difficulty": "expert",
+      "prompt": "Which bizarre Eastern European cartoon does Krusty show in \"Krusty Gets Kancelled\" after losing his usual cat and mouse?",
+      "answer": "Worker and Parasite",
+      "aliases": [],
+      "distractors": [
+        "Happy Little Elves",
+        "Boris and Natasha",
+        "Lester and Eliza"
+      ],
+      "fillIn": true,
+      "explanation": "It is a parody of Soviet animation.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-018",
+      "difficulty": "expert",
+      "prompt": "Who really created Itchy, according to the season 7 episode \"The Day the Violence Died\"?",
+      "answer": "Chester J. Lampwick",
+      "aliases": [
+        "Chester Lampwick",
+        "Lampwick"
+      ],
+      "distractors": [
+        "Roger Meyers Sr.",
+        "Jay Sherman",
+        "Herschel Krustofski"
+      ],
+      "fillIn": true,
+      "explanation": "Kirk Douglas voices him.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-019",
+      "difficulty": "expert",
+      "prompt": "What cover name is used by the babysitter Lucille Botzcowski in \"Some Enchanted Evening\"?",
+      "answer": "Ms. Botz",
+      "aliases": [
+        "Botz",
+        "Miss Botz"
+      ],
+      "distractors": [
+        "Shary Bobbins",
+        "Ms. Albright",
+        "Mrs. Glick"
+      ],
+      "fillIn": true,
+      "explanation": "The children learn from television that she is a wanted burglar.",
+      "tags": [
+        "townsfolk",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-x-020",
+      "difficulty": "expert",
+      "prompt": "What is the name of the exchange student from Albania who stays with the family in season 1?",
+      "answer": "Adil Hoxha",
+      "aliases": [
+        "Adil"
+      ],
+      "distractors": [
+        "Uter Zorker",
+        "Pepi",
+        "Ugolin"
+      ],
+      "fillIn": true,
+      "explanation": "He sends photographs of the power plant to his homeland.",
+      "tags": [
+        "school",
+        "family"
+      ]
+    },
+    {
+      "id": "simp-x-021",
+      "difficulty": "expert",
+      "prompt": "Which daredevil inspires Bart's stunts in the season 2 episode \"Bart the Daredevil\"?",
+      "answer": "Captain Lance Murdock",
+      "aliases": [
+        "Lance Murdock",
+        "Murdock",
+        "Captain Lance Murdoch",
+        "Lance Murdoch"
+      ],
+      "distractors": [
+        "Captain McCallister",
+        "Rainier Wolfcastle",
+        "Buck McCoy"
+      ],
+      "fillIn": true,
+      "explanation": "Bart first sees him perform at a monster truck rally.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-022",
+      "difficulty": "expert",
+      "prompt": "Which magazine runs the essay contest that takes Lisa to Washington, D.C., in season 3?",
+      "answer": "Reading Digest",
+      "aliases": [],
+      "distractors": [
+        "Springfield Shopper",
+        "Life",
+        "Time"
+      ],
+      "fillIn": false,
+      "explanation": "The contest asks children under twelve for a fiercely patriotic essay.",
+      "tags": [
+        "products",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-x-023",
+      "difficulty": "expert",
+      "prompt": "What is the name of Homer's homemade bat in the season 3 episode \"Homer at the Bat\"?",
+      "answer": "Wonder Bat",
+      "aliases": [
+        "Wonderbat"
+      ],
+      "distractors": [
+        "Wonderboy",
+        "Black Betsy",
+        "Louisville Slugger"
+      ],
+      "fillIn": false,
+      "explanation": "He makes it from a branch struck by lightning.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-x-024",
+      "difficulty": "expert",
+      "prompt": "What happens to the pitcher Roger Clemens in the season 3 episode \"Homer at the Bat\"?",
+      "answer": "He is hypnotized to act like a chicken",
+      "aliases": [
+        "He thinks he is a chicken"
+      ],
+      "distractors": [
+        "He gets radiation sickness",
+        "He is arrested by mistake",
+        "He falls into a strange dimension"
+      ],
+      "fillIn": false,
+      "explanation": "Mr. Burns had brought in a hypnotist to motivate the team.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-025",
+      "difficulty": "expert",
+      "prompt": "When German buyers take over the plant in season 3, Homer drifts into a daydream set in what sweet place?",
+      "answer": "The Land of Chocolate",
+      "aliases": [
+        "Land of Chocolate",
+        "Chocolate Land",
+        "Chocolateland"
+      ],
+      "distractors": [
+        "Duff Gardens",
+        "Krustyland",
+        "Terror Lake"
+      ],
+      "fillIn": true,
+      "explanation": "The new owners set him off by saying that they come from there themselves.",
+      "tags": [
+        "places",
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-x-026",
+      "difficulty": "expert",
+      "prompt": "What is the name of the military school Bart attends in season 8?",
+      "answer": "Rommelwood",
+      "aliases": [
+        "Rommelwood Military School",
+        "Rommelwood Academy"
+      ],
+      "distractors": [
+        "St. Jerome's",
+        "Waverly Hills",
+        "Shelbyville Elementary"
+      ],
+      "fillIn": true,
+      "explanation": "Lisa decides to enroll there too.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the name of Springfield's tallest mountain in the season 9 episode \"King of the Hill\"?",
+      "answer": "The Murderhorn",
+      "aliases": [],
+      "distractors": [
+        "Mount Springfield",
+        "Mount Useful",
+        "The Matterhorn"
+      ],
+      "fillIn": true,
+      "explanation": "Homer sets out to climb it to impress Bart.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-x-028",
+      "difficulty": "expert",
+      "prompt": "Which energy bar does Homer promote by climbing a mountain in season 9?",
+      "answer": "Powersauce",
+      "aliases": [
+        "Power Sauce",
+        "Powersauce bar"
+      ],
+      "distractors": [
+        "Clif Bar",
+        "Luna Bar",
+        "Butterfinger"
+      ],
+      "fillIn": true,
+      "explanation": "Its makers first ask the film star Rainier Wolfcastle to make the climb.",
+      "tags": [
+        "products"
+      ]
+    },
+    {
+      "id": "simp-x-029",
+      "difficulty": "expert",
+      "prompt": "What name does the horse Duncan race under in the season 11 episode \"Saddlesore Galactica\"?",
+      "answer": "Furious D",
+      "aliases": [],
+      "distractors": [
+        "Whirlwind",
+        "Quadruped",
+        "Dog-o-War"
+      ],
+      "fillIn": true,
+      "explanation": "The family has to race him to cover the cost of keeping him.",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "simp-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the name of the beach town where the family borrows a house in \"Summer of 4 Ft. 2\"?",
+      "answer": "Little Pwagmattasquarmsettport",
+      "aliases": [],
+      "distractors": [
+        "Terror Lake",
+        "Cypress Creek",
+        "Capital City"
+      ],
+      "fillIn": false,
+      "explanation": "The house belongs to Ned Flanders.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-x-031",
+      "difficulty": "expert",
+      "prompt": "Which new friend does Lisa make on vacation in the season 7 finale?",
+      "answer": "Erin",
+      "aliases": [],
+      "distractors": [
+        "Allison",
+        "Juliet",
+        "Becky"
+      ],
+      "fillIn": true,
+      "explanation": "Christina Ricci provided her voice.",
+      "tags": [
+        "family",
+        "places"
+      ]
+    },
+    {
+      "id": "simp-x-032",
+      "difficulty": "expert",
+      "prompt": "Which cult does the family join in the season 9 episode \"The Joy of Sect\"?",
+      "answer": "The Movementarians",
+      "aliases": [],
+      "distractors": [
+        "The Stonecutters",
+        "The Presbylutherans",
+        "The Hellfish"
+      ],
+      "fillIn": true,
+      "explanation": "Its followers are promised a trip to the planet Blisstonia.",
+      "tags": [
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-x-033",
+      "difficulty": "expert",
+      "prompt": "What is the name of Homer's internet company in the season 9 episode \"Das Bus\"?",
+      "answer": "Compu-Global-Hyper-Mega-Net",
+      "aliases": [
+        "CompuGlobalHyperMegaNet"
+      ],
+      "distractors": [
+        "Flancrest Enterprises",
+        "Globex Corporation",
+        "Ziffcorp"
+      ],
+      "fillIn": false,
+      "explanation": "Bill Gates pays a visit and has the place smashed up.",
+      "tags": [
+        "jobs",
+        "products"
+      ]
+    },
+    {
+      "id": "simp-x-034",
+      "difficulty": "expert",
+      "prompt": "To which city are the Isotopes to be moved in the season 12 episode \"Hungry, Hungry Homer\"?",
+      "answer": "Albuquerque",
+      "aliases": [],
+      "distractors": [
+        "Tucson",
+        "Santa Fe",
+        "Phoenix"
+      ],
+      "fillIn": true,
+      "explanation": "That city's real minor league team later took the name Isotopes.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "simp-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the name of Krusty's long-lost daughter in the season 12 episode \"Insane Clown Poppy\"?",
+      "answer": "Sophie",
+      "aliases": [],
+      "distractors": [
+        "Ruthie",
+        "Greta",
+        "Penelope"
+      ],
+      "fillIn": true,
+      "explanation": "Drew Barrymore voices her.",
+      "tags": [
+        "family",
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-036",
+      "difficulty": "expert",
+      "prompt": "Which robotic toy secretly destroys rival toys in the season 11 episode \"Grift of the Magi\"?",
+      "answer": "Funzo",
+      "aliases": [],
+      "distractors": [
+        "Linguo",
+        "Gabbo",
+        "Krusty doll"
+      ],
+      "fillIn": true,
+      "explanation": "Children at the school had been used for market research.",
+      "tags": [
+        "products",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-037",
+      "difficulty": "expert",
+      "prompt": "What is the name of the new classmate who outshines Lisa in the season 6 episode \"Lisa's Rival\"?",
+      "answer": "Allison Taylor",
+      "aliases": [
+        "Allison",
+        "Alison Taylor",
+        "Alison"
+      ],
+      "distractors": [
+        "Alex Whitney",
+        "Jessica Lovejoy",
+        "Samantha Stanky"
+      ],
+      "fillIn": true,
+      "explanation": "Both girls enter the school diorama contest, which Ralph Wiggum wins.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the name of the nursery school where Maggie is left in \"A Streetcar Named Marge\"?",
+      "answer": "Ayn Rand School for Tots",
+      "aliases": [
+        "Ayn Rand School"
+      ],
+      "distractors": [
+        "Waverly Hills",
+        "Kamp Krusty",
+        "St. Jerome's"
+      ],
+      "fillIn": false,
+      "explanation": "Maggie leads the other babies in an escape to get their pacifiers back.",
+      "tags": [
+        "places",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-039",
+      "difficulty": "expert",
+      "prompt": "What is the title of the musical Marge stars in during the season 4 episode \"A Streetcar Named Marge\"?",
+      "answer": "Oh! Streetcar!",
+      "aliases": [
+        "Oh Streetcar"
+      ],
+      "distractors": [
+        "Kickin' It",
+        "Oh! Calcutta!",
+        "Stab-A-Lot"
+      ],
+      "fillIn": false,
+      "explanation": "Ned Flanders plays Stanley opposite her.",
+      "tags": [
+        "showbiz"
+      ]
+    },
+    {
+      "id": "simp-x-040",
+      "difficulty": "expert",
+      "prompt": "Which bowling instructor charms Marge in the season 1 episode \"Life on the Fast Lane\"?",
+      "answer": "Jacques",
+      "aliases": [
+        "Jacques Brunswick"
+      ],
+      "distractors": [
+        "Karl",
+        "Artie Ziff",
+        "Pierre"
+      ],
+      "fillIn": true,
+      "explanation": "Albert Brooks voiced him.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-x-041",
+      "difficulty": "expert",
+      "prompt": "What is the name of Homer's helpful assistant in the season 2 episode \"Simpson and Delilah\"?",
+      "answer": "Karl",
+      "aliases": [],
+      "distractors": [
+        "Smithers",
+        "Jacques",
+        "Lyle"
+      ],
+      "fillIn": false,
+      "explanation": "Harvey Fierstein provided his voice.",
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "simp-x-042",
+      "difficulty": "expert",
+      "prompt": "What is the name of the pen pal Bart invents to write to his teacher in season 3?",
+      "answer": "Woodrow",
+      "aliases": [],
+      "distractors": [
+        "Gordie",
+        "Kirk",
+        "Clayton"
+      ],
+      "fillIn": false,
+      "explanation": "He sends her a photograph of hockey star Gordie Howe.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-043",
+      "difficulty": "expert",
+      "prompt": "In \"Treehouse of Horror VII\", which two politicians do Kang and Kodos replace?",
+      "answer": "Bill Clinton and Bob Dole",
+      "aliases": [
+        "Clinton and Dole",
+        "Bob Dole and Bill Clinton",
+        "Dole and Clinton"
+      ],
+      "distractors": [
+        "Al Gore and Jack Kemp",
+        "Ronald Reagan and Walter Mondale",
+        "George Bush and Michael Dukakis"
+      ],
+      "fillIn": false,
+      "explanation": "The story takes place during the 1996 presidential campaign.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-x-044",
+      "difficulty": "expert",
+      "prompt": "Which story in \"Treehouse of Horror VI\" places Homer in a computer-animated world?",
+      "answer": "Homer³",
+      "aliases": [
+        "Homer Cubed",
+        "Homer 3"
+      ],
+      "distractors": [
+        "Nightmare Cafeteria",
+        "Clown Without Pity",
+        "The Genesis Tub"
+      ],
+      "fillIn": false,
+      "explanation": "At its end he lands in a real street and finds a cake shop.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-x-045",
+      "difficulty": "expert",
+      "prompt": "What does Lisa accidentally create in a petri dish of cola in \"Treehouse of Horror VII\"?",
+      "answer": "A tiny civilization",
+      "aliases": [
+        "Tiny people",
+        "A miniature civilization"
+      ],
+      "distractors": [
+        "A talking tooth",
+        "A giant spider",
+        "A clone of Bart"
+      ],
+      "fillIn": false,
+      "explanation": "The story is called \"The Genesis Tub\".",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "id": "simp-x-046",
+      "difficulty": "expert",
+      "prompt": "What does the evil Krusty doll have on its back in \"Treehouse of Horror III\"?",
+      "answer": "A switch set to \"Evil\"",
+      "aliases": [
+        "A good/evil switch",
+        "A switch"
+      ],
+      "distractors": [
+        "A cursed gemstone",
+        "A ticking clock",
+        "A row of spikes"
+      ],
+      "fillIn": false,
+      "explanation": "A repairman finds it and turns it to \"Good\".",
+      "tags": [
+        "halloween",
+        "products"
+      ]
+    },
+    {
+      "id": "simp-x-047",
+      "difficulty": "expert",
+      "prompt": "What was the original name of the pirate who became the founder of Springfield, according to season 7?",
+      "answer": "Hans Sprungfeld",
+      "aliases": [
+        "Sprungfeld"
+      ],
+      "distractors": [
+        "Armin Tamzarian",
+        "Shelbyville Manhattan",
+        "Lyle Lanley"
+      ],
+      "fillIn": true,
+      "explanation": "Lisa finds his written confession inside a fife.",
+      "tags": [
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-x-048",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Mr. Burns's long-lost son, voiced by Rodney Dangerfield in season 8?",
+      "answer": "Larry",
+      "aliases": [],
+      "distractors": [
+        "Barney",
+        "Gil",
+        "Herb"
+      ],
+      "fillIn": false,
+      "explanation": "He is selling souvenirs beside the railroad when Mr. Burns's train makes a stop.",
+      "tags": [
+        "family",
+        "townsfolk"
+      ]
+    },
+    {
+      "id": "simp-x-049",
+      "difficulty": "expert",
+      "prompt": "What does Lisa call the social network she creates in season 23?",
+      "answer": "SpringFace",
+      "aliases": [
+        "Spring Face"
+      ],
+      "distractors": [
+        "MyBill",
+        "Mapple",
+        "Friendface"
+      ],
+      "fillIn": true,
+      "explanation": "A court orders her to shut it down after it causes chaos.",
+      "tags": [
+        "products",
+        "school"
+      ]
+    },
+    {
+      "id": "simp-x-050",
+      "difficulty": "expert",
+      "prompt": "What title is given to the graphic novel based on Lisa's drawings in the season 29 episode \"Springfield Splendor\"?",
+      "answer": "Sad Girl",
+      "aliases": [],
+      "distractors": [
+        "Angry Dad",
+        "Life in Hell",
+        "The Red Dress Press"
+      ],
+      "fillIn": true,
+      "explanation": "She and Marge make it together, and it becomes a stage show.",
+      "tags": [
+        "family",
+        "products"
+      ]
+    }
+  ]
+}

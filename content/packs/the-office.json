@@ -1,0 +1,3972 @@
+{
+  "id": "the-office",
+  "name": "The Office",
+  "category": "tv",
+  "description": "Paper, pranks and parties at the Scranton branch, from all nine seasons of the American comedy.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ofc-e-001",
+      "difficulty": "easy",
+      "prompt": "What product do Jim, Dwight and the rest of the Dunder Mifflin sales team sell?",
+      "answer": "Paper",
+      "aliases": [
+        "Office paper",
+        "Paper products"
+      ],
+      "distractors": [
+        "Furniture",
+        "Insurance",
+        "Carpet"
+      ],
+      "fillIn": true,
+      "explanation": "The firm supplies it by the box to businesses, schools and local offices.",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-e-002",
+      "difficulty": "easy",
+      "prompt": "In which US state is the Scranton branch of Dunder Mifflin?",
+      "answer": "Pennsylvania",
+      "aliases": [
+        "PA",
+        "Penn"
+      ],
+      "distractors": [
+        "New Jersey",
+        "Ohio",
+        "Connecticut"
+      ],
+      "fillIn": true,
+      "explanation": "Scranton is a real city, in the state's Lackawanna County.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the name of the awards Michael Scott hands out to his own staff?",
+      "answer": "The Dundies",
+      "aliases": [
+        "Dundie Awards",
+        "Dundie"
+      ],
+      "distractors": [
+        "The Razzies",
+        "The Webbys",
+        "The Clios"
+      ],
+      "fillIn": true,
+      "explanation": "Season 2 opens with the 2005 ceremony, which Michael hosts in a tuxedo.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the main crop on Dwight Schrute's family farm?",
+      "answer": "Beets",
+      "aliases": [
+        "Beet",
+        "Beetroot"
+      ],
+      "distractors": [
+        "Turnips",
+        "Potatoes",
+        "Corn"
+      ],
+      "fillIn": true,
+      "explanation": "In season 2 he describes it as a 60-acre working farm left to him by his grandfather.",
+      "tags": [
+        "places",
+        "family"
+      ]
+    },
+    {
+      "id": "ofc-e-005",
+      "difficulty": "easy",
+      "prompt": "In the first episode, what does Jim use to encase Dwight's stapler?",
+      "answer": "Jell-O",
+      "aliases": [
+        "Jello",
+        "Gelatin",
+        "Gelatine",
+        "Jelly"
+      ],
+      "distractors": [
+        "Concrete",
+        "Ice",
+        "Candle wax"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight complains to Michael that it is not the first time this has happened to his things.",
+      "tags": [
+        "pranks",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-e-006",
+      "difficulty": "easy",
+      "prompt": "Which cousin helps Dwight run the family farm?",
+      "answer": "Mose",
+      "aliases": [
+        "Mose Schrute",
+        "Cousin Mose"
+      ],
+      "distractors": [
+        "Zeke",
+        "Jeb",
+        "Cameron"
+      ],
+      "fillIn": true,
+      "explanation": "In season 3 Dwight makes a trainee salesman wrestle him as part of an initiation.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-007",
+      "difficulty": "easy",
+      "prompt": "Which employee joins the Scranton branch as a temp in the first episode?",
+      "answer": "Ryan Howard",
+      "aliases": [
+        "Ryan"
+      ],
+      "distractors": [
+        "Toby Flenderson",
+        "Andy Bernard",
+        "Gabe Lewis"
+      ],
+      "fillIn": true,
+      "explanation": "By the start of season 4 he has a senior job at the New York head office.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-008",
+      "difficulty": "easy",
+      "prompt": "Which human resources representative does Michael openly dislike for years?",
+      "answer": "Toby Flenderson",
+      "aliases": [
+        "Toby"
+      ],
+      "distractors": [
+        "Gabe Lewis",
+        "Oscar Martinez",
+        "Josh Porter"
+      ],
+      "fillIn": true,
+      "explanation": "His desk is in the annex, away from the main room.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-009",
+      "difficulty": "easy",
+      "prompt": "In a season 5 episode, what homemade food does Kevin spill all over the office floor?",
+      "answer": "Chili",
+      "aliases": [
+        "Chilli",
+        "Chili con carne",
+        "Kevin's Famous Chili"
+      ],
+      "distractors": [
+        "Lasagna",
+        "Clam chowder",
+        "Macaroni and cheese"
+      ],
+      "fillIn": true,
+      "explanation": "Kevin says he brings a pot in at least once a year and that the trick is to undercook the onions.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-010",
+      "difficulty": "easy",
+      "prompt": "Which kind of puzzle does Stanley often work on during meetings?",
+      "answer": "Crosswords",
+      "aliases": [
+        "Crossword",
+        "Crossword puzzle",
+        "Crossword puzzles"
+      ],
+      "distractors": [
+        "Jigsaws",
+        "Sudoku",
+        "Word searches"
+      ],
+      "fillIn": true,
+      "explanation": "In season 2 a younger colleague worries about being pigeonholed the way Stanley is by this hobby.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-e-011",
+      "difficulty": "easy",
+      "prompt": "Which university does Andy Bernard constantly mention having attended?",
+      "answer": "Cornell",
+      "aliases": [
+        "Cornell University"
+      ],
+      "distractors": [
+        "Yale",
+        "Dartmouth",
+        "Princeton"
+      ],
+      "fillIn": true,
+      "explanation": "In season 5 Dwight winds him up by wearing the school's sweatshirt and applying there.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-012",
+      "difficulty": "easy",
+      "prompt": "Which animals does accountant Angela Martin keep and adore?",
+      "answer": "Cats",
+      "aliases": [
+        "Cat"
+      ],
+      "distractors": [
+        "Dogs",
+        "Parrots",
+        "Rabbits"
+      ],
+      "fillIn": false,
+      "explanation": "In season 5 she uses a hidden camera to keep an eye on them from her desk.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-013",
+      "difficulty": "easy",
+      "prompt": "Phyllis marries Bob Vance. What kind of business does he run?",
+      "answer": "Refrigeration",
+      "aliases": [
+        "Refrigerators",
+        "Vance Refrigeration",
+        "Fridges"
+      ],
+      "distractors": [
+        "Plumbing",
+        "Roofing",
+        "Car rental"
+      ],
+      "fillIn": true,
+      "explanation": "His company is based in the same business park as Dunder Mifflin.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-014",
+      "difficulty": "easy",
+      "prompt": "In season 3, which free snack does Michael queue for in the lobby of the business park?",
+      "answer": "Soft pretzel",
+      "aliases": [
+        "Pretzel",
+        "Pretzels",
+        "Soft pretzels"
+      ],
+      "distractors": [
+        "Hot dog",
+        "Popcorn",
+        "Snow cone"
+      ],
+      "fillIn": true,
+      "explanation": "The building gives them out once a year as a thank-you to its tenants.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-015",
+      "difficulty": "easy",
+      "prompt": "On which kitchen appliance does Michael burn his foot in season 2?",
+      "answer": "George Foreman grill",
+      "aliases": [
+        "Foreman grill",
+        "Grill",
+        "George Foreman"
+      ],
+      "distractors": [
+        "Waffle iron",
+        "Toaster oven",
+        "Slow cooker"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps it beside his bed because he likes to wake up to the smell of bacon.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-016",
+      "difficulty": "easy",
+      "prompt": "Which martial art does Dwight study at a Scranton dojo?",
+      "answer": "Karate",
+      "aliases": [
+        "Goju-ryu karate",
+        "Goju-ryu"
+      ],
+      "distractors": [
+        "Judo",
+        "Aikido",
+        "Taekwondo"
+      ],
+      "fillIn": true,
+      "explanation": "Michael and Dwight settle an argument at the dojo in the season 2 episode \"The Fight\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-017",
+      "difficulty": "easy",
+      "prompt": "Which warehouse worker is Pam engaged to when the series begins?",
+      "answer": "Roy Anderson",
+      "aliases": [
+        "Roy"
+      ],
+      "distractors": [
+        "Darryl Philbin",
+        "Lonny Collins",
+        "Nate Nickerson"
+      ],
+      "fillIn": true,
+      "explanation": "She breaks off the engagement before season 3 starts.",
+      "tags": [
+        "romance",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-018",
+      "difficulty": "easy",
+      "prompt": "Near which famous natural landmark do Jim and Pam get married in season 6?",
+      "answer": "Niagara Falls",
+      "aliases": [
+        "Niagara"
+      ],
+      "distractors": [
+        "The Grand Canyon",
+        "Old Faithful",
+        "Mount Rushmore"
+      ],
+      "fillIn": true,
+      "explanation": "The couple slip away for a private ceremony on a boat before the one in church.",
+      "tags": [
+        "places",
+        "romance"
+      ]
+    },
+    {
+      "id": "ofc-e-019",
+      "difficulty": "easy",
+      "prompt": "What is the short name of Jim and Pam's daughter, born in season 6?",
+      "answer": "Cece",
+      "aliases": [
+        "Cecelia",
+        "Cecilia",
+        "Ceecee",
+        "Cecelia Marie Halpert"
+      ],
+      "distractors": [
+        "Sasha",
+        "Astrid",
+        "Abby"
+      ],
+      "fillIn": true,
+      "explanation": "Her full first names are Cecelia Marie.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ofc-e-020",
+      "difficulty": "easy",
+      "prompt": "What is the title of the spy movie Michael writes and later films?",
+      "answer": "Threat Level Midnight",
+      "aliases": [],
+      "distractors": [
+        "Die Another Day",
+        "Clear and Present Danger",
+        "The Long Kiss Goodnight"
+      ],
+      "fillIn": true,
+      "explanation": "The staff finally watch the finished film in season 7.",
+      "tags": [
+        "storylines",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-e-021",
+      "difficulty": "easy",
+      "prompt": "Which three words are printed on Michael's favorite mug?",
+      "answer": "World's Best Boss",
+      "aliases": [
+        "Worlds Best Boss"
+      ],
+      "distractors": [
+        "World's Best Dad",
+        "Number One Manager",
+        "Employee of the Month"
+      ],
+      "fillIn": true,
+      "explanation": "He shows it to the camera in the first episode.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-e-022",
+      "difficulty": "easy",
+      "prompt": "Which printer company buys Dunder Mifflin in season 6?",
+      "answer": "Sabre",
+      "aliases": [
+        "Saber"
+      ],
+      "distractors": [
+        "Staples",
+        "Prince Family Paper",
+        "Vance Refrigeration"
+      ],
+      "fillIn": true,
+      "explanation": "The new owners make the staff sell printers as well as paper.",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-e-023",
+      "difficulty": "easy",
+      "prompt": "Which human resources representative does Michael get engaged to in season 7?",
+      "answer": "Holly Flax",
+      "aliases": [
+        "Holly",
+        "Holly Scott"
+      ],
+      "distractors": [
+        "Jan Levinson",
+        "Carol Stills",
+        "Helene Beesly"
+      ],
+      "fillIn": true,
+      "explanation": "She first arrives at the very end of season 4 as a replacement.",
+      "tags": [
+        "romance",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-024",
+      "difficulty": "easy",
+      "prompt": "Dwight calls himself \"Assistant Regional Manager\". What title does Michael keep correcting it to?",
+      "answer": "Assistant to the Regional Manager",
+      "aliases": [
+        "Assistant to the manager"
+      ],
+      "distractors": [
+        "Deputy Regional Manager",
+        "Second Assistant Manager",
+        "Senior Sales Assistant"
+      ],
+      "fillIn": false,
+      "explanation": "The correction is made in the very first episode.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-025",
+      "difficulty": "easy",
+      "prompt": "To which Connecticut branch does Jim transfer before the start of season 3?",
+      "answer": "Stamford",
+      "aliases": [
+        "Stamford branch"
+      ],
+      "distractors": [
+        "Hartford",
+        "New Haven",
+        "Bridgeport"
+      ],
+      "fillIn": true,
+      "explanation": "His colleagues there include Andy Bernard and Karen Filippelli.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-e-026",
+      "difficulty": "easy",
+      "prompt": "Who completes the accounting department alongside Angela and Kevin?",
+      "answer": "Oscar Martinez",
+      "aliases": [
+        "Oscar"
+      ],
+      "distractors": [
+        "Stanley Hudson",
+        "Creed Bratton",
+        "Meredith Palmer"
+      ],
+      "fillIn": true,
+      "explanation": "The three of them share a cluster of desks in the main office.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-027",
+      "difficulty": "easy",
+      "prompt": "Andy sang with a college group that used no instruments. What is this style of singing called?",
+      "answer": "A cappella",
+      "aliases": [
+        "Acapella",
+        "A capella",
+        "Acappella"
+      ],
+      "distractors": [
+        "Bel canto",
+        "Scat",
+        "Plainsong"
+      ],
+      "fillIn": true,
+      "explanation": "In season 9 his old group comes to the office to sing on Halloween.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-028",
+      "difficulty": "easy",
+      "prompt": "What kind of guest business does Dwight run at his farm, where Jim and Pam stay in season 4?",
+      "answer": "A bed and breakfast",
+      "aliases": [
+        "B&B",
+        "Bed & breakfast",
+        "Bed and breakfast",
+        "Inn"
+      ],
+      "distractors": [
+        "A campsite",
+        "A youth hostel",
+        "A health spa"
+      ],
+      "fillIn": true,
+      "explanation": "Each guest room has a theme: the choices include Irrigation and Nighttime.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-e-029",
+      "difficulty": "easy",
+      "prompt": "What is the name of the dog-themed messaging service Ryan invents?",
+      "answer": "WUPHF",
+      "aliases": [
+        "Woof",
+        "WUPHF.com"
+      ],
+      "distractors": [
+        "Dogster",
+        "Yelp",
+        "Flickr"
+      ],
+      "fillIn": true,
+      "explanation": "A message goes to every phone, email and social account a person has at the same time.",
+      "tags": [
+        "business",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-e-030",
+      "difficulty": "easy",
+      "prompt": "Which US state does Michael move to when he leaves Scranton in season 7?",
+      "answer": "Colorado",
+      "aliases": [
+        "CO"
+      ],
+      "distractors": [
+        "Arizona",
+        "Oregon",
+        "New Hampshire"
+      ],
+      "fillIn": true,
+      "explanation": "Holly wants to be near her parents, who are getting older.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-031",
+      "difficulty": "easy",
+      "prompt": "Which committee, long headed by Angela, organizes the office celebrations?",
+      "answer": "Party Planning Committee",
+      "aliases": [
+        "Party Planning",
+        "The party committee"
+      ],
+      "distractors": [
+        "Finer Things Club",
+        "Safety Committee",
+        "Morale Committee"
+      ],
+      "fillIn": true,
+      "explanation": "Phyllis takes over as its head at the end of season 4.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-e-032",
+      "difficulty": "easy",
+      "prompt": "In season 4, where does Michael end up when he follows his rental car's GPS too literally?",
+      "answer": "In a lake",
+      "aliases": [
+        "Lake",
+        "A lake",
+        "Lake Scranton"
+      ],
+      "distractors": [
+        "In a ditch",
+        "On a railway line",
+        "In a cornfield"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight then has to call a cab to the end of East Mountain Road.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-033",
+      "difficulty": "easy",
+      "prompt": "Which warehouse foreman later gets an office upstairs?",
+      "answer": "Darryl Philbin",
+      "aliases": [
+        "Darryl",
+        "Daryl",
+        "Daryl Philbin"
+      ],
+      "distractors": [
+        "Roy Anderson",
+        "Lonny Collins",
+        "Hidetoshi Hasegawa"
+      ],
+      "fillIn": true,
+      "explanation": "His shipping idea impresses the new owners in season 6.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-034",
+      "difficulty": "easy",
+      "prompt": "Which cheerful newcomer becomes the receptionist in season 5?",
+      "answer": "Erin Hannon",
+      "aliases": [
+        "Erin",
+        "Kelly Erin Hannon"
+      ],
+      "distractors": [
+        "Karen Filippelli",
+        "Holly Flax",
+        "Cathy Simms"
+      ],
+      "fillIn": true,
+      "explanation": "She takes over the front desk after Pam leaves with Michael.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-035",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Michael Scott?",
+      "answer": "Steve Carell",
+      "aliases": [
+        "Carell",
+        "Steve Carrell"
+      ],
+      "distractors": [
+        "Will Ferrell",
+        "Paul Rudd",
+        "Ed Helms"
+      ],
+      "fillIn": true,
+      "explanation": "He won a Golden Globe for the part in 2006.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-e-036",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Dwight Schrute?",
+      "answer": "Rainn Wilson",
+      "aliases": [
+        "Rain Wilson"
+      ],
+      "distractors": [
+        "Brian Baumgartner",
+        "Owen Wilson",
+        "Zach Woods"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in every season, from 2005 to 2013.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-e-037",
+      "difficulty": "easy",
+      "prompt": "Which actress plays Pam Beesly?",
+      "answer": "Jenna Fischer",
+      "aliases": [
+        "Jenna Fisher"
+      ],
+      "distractors": [
+        "Angela Kinsey",
+        "Ellie Kemper",
+        "Rashida Jones"
+      ],
+      "fillIn": true,
+      "explanation": "Pam starts out at the reception desk and later moves into sales.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-e-038",
+      "difficulty": "easy",
+      "prompt": "Which US television network originally broadcast the show?",
+      "answer": "NBC",
+      "aliases": [
+        "National Broadcasting Company"
+      ],
+      "distractors": [
+        "CBS",
+        "ABC",
+        "Fox"
+      ],
+      "fillIn": false,
+      "explanation": "It ran there from March 2005 to May 2013.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-e-039",
+      "difficulty": "easy",
+      "prompt": "Why is there a camera crew in the Dunder Mifflin office?",
+      "answer": "They are making a documentary",
+      "aliases": [
+        "Documentary",
+        "A documentary",
+        "Filming a documentary"
+      ],
+      "distractors": [
+        "They are testing security cameras",
+        "They are making training videos",
+        "They are shooting a game show"
+      ],
+      "fillIn": false,
+      "explanation": "The finished film is broadcast on television in season 9.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-040",
+      "difficulty": "easy",
+      "prompt": "Which disease does Michael's charity fun run in season 4 raise awareness of?",
+      "answer": "Rabies",
+      "aliases": [],
+      "distractors": [
+        "Malaria",
+        "Measles",
+        "Tetanus"
+      ],
+      "fillIn": true,
+      "explanation": "He organizes it after a colleague is found to have been exposed to the disease.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-041",
+      "difficulty": "easy",
+      "prompt": "Which free-running craze do Michael, Dwight and Andy imitate at the start of season 6?",
+      "answer": "Parkour",
+      "aliases": [
+        "Free running",
+        "Freerunning"
+      ],
+      "distractors": [
+        "Planking",
+        "Breakdancing",
+        "Capoeira"
+      ],
+      "fillIn": true,
+      "explanation": "Andy ends the sequence by leaping into an empty refrigerator box.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-042",
+      "difficulty": "easy",
+      "prompt": "At which sport does the office take on the warehouse crew in season 1?",
+      "answer": "Basketball",
+      "aliases": [],
+      "distractors": [
+        "Softball",
+        "Volleyball",
+        "Bowling"
+      ],
+      "fillIn": true,
+      "explanation": "The losers are supposed to work on Saturday.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-043",
+      "difficulty": "easy",
+      "prompt": "When Jim dresses up as Dwight in season 3, which science fiction series does he name as one of Dwight's favorite topics?",
+      "answer": "Battlestar Galactica",
+      "aliases": [
+        "Battlestar"
+      ],
+      "distractors": [
+        "Doctor Who",
+        "Babylon 5",
+        "Stargate SG-1"
+      ],
+      "fillIn": true,
+      "explanation": "Jim comes to work dressed as his desk mate in the season 3 episode \"Product Recall\".",
+      "tags": [
+        "pranks"
+      ]
+    },
+    {
+      "id": "ofc-e-044",
+      "difficulty": "easy",
+      "prompt": "Which jailbird character does Michael invent to scare his staff in season 3?",
+      "answer": "Prison Mike",
+      "aliases": [],
+      "distractors": [
+        "Date Mike",
+        "Michael Scarn",
+        "Goldenface"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in \"The Convict\", after the staff decide that prison sounds nicer than the office.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-045",
+      "difficulty": "easy",
+      "prompt": "Which nickname does Andy give Jim when they first work together?",
+      "answer": "Big Tuna",
+      "aliases": [
+        "Tuna"
+      ],
+      "distractors": [
+        "Big Turkey",
+        "Nard Dog",
+        "Plop"
+      ],
+      "fillIn": true,
+      "explanation": "It came from the sandwich Jim ate on his first day at a new branch.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-046",
+      "difficulty": "easy",
+      "prompt": "Which Sesame Street character do the staff compare Kevin's voice to in season 6?",
+      "answer": "Cookie Monster",
+      "aliases": [
+        "The Cookie Monster"
+      ],
+      "distractors": [
+        "Big Bird",
+        "Elmo",
+        "Oscar the Grouch"
+      ],
+      "fillIn": true,
+      "explanation": "A colleague makes a video that puts Kevin's voice messages over clips of the puppet.",
+      "tags": [
+        "pranks"
+      ]
+    },
+    {
+      "id": "ofc-e-047",
+      "difficulty": "easy",
+      "prompt": "Which colleague does Michael accidentally hit with his car at the start of season 4?",
+      "answer": "Meredith Palmer",
+      "aliases": [
+        "Meredith"
+      ],
+      "distractors": [
+        "Phyllis Vance",
+        "Creed Bratton",
+        "Stanley Hudson"
+      ],
+      "fillIn": true,
+      "explanation": "It happens in the office parking lot; she ends up in the hospital.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-048",
+      "difficulty": "easy",
+      "prompt": "Which executive from head office, his own boss, does Michael date and later live with?",
+      "answer": "Jan Levinson",
+      "aliases": [
+        "Jan",
+        "Jan Levinson-Gould",
+        "Jan Gould"
+      ],
+      "distractors": [
+        "Holly Flax",
+        "Jo Bennett",
+        "Karen Filippelli"
+      ],
+      "fillIn": true,
+      "explanation": "She moves into his condo after losing her job at the end of season 3.",
+      "tags": [
+        "romance",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-e-049",
+      "difficulty": "easy",
+      "prompt": "In \"Stress Relief\", which emergency does Dwight fake to test the office's safety skills?",
+      "answer": "A fire",
+      "aliases": [
+        "Fire",
+        "Fire drill"
+      ],
+      "distractors": [
+        "A flood",
+        "A gas leak",
+        "An earthquake"
+      ],
+      "fillIn": true,
+      "explanation": "His earlier safety talk had been ignored, and he blamed PowerPoint.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-e-050",
+      "difficulty": "easy",
+      "prompt": "Which fictional chocolate maker does Michael copy when he hides golden tickets in paper shipments?",
+      "answer": "Willy Wonka",
+      "aliases": [
+        "Wonka"
+      ],
+      "distractors": [
+        "Oompa Loompa",
+        "Mr. Slugworth",
+        "Charlie Bucket"
+      ],
+      "fillIn": true,
+      "explanation": "Each ticket gives the finder a ten percent discount for a year.",
+      "tags": [
+        "business",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-001",
+      "difficulty": "medium",
+      "prompt": "Which instrument does Kevin play in his band, Scrantonicity?",
+      "answer": "Drums",
+      "aliases": [
+        "Drum",
+        "Drum kit"
+      ],
+      "distractors": [
+        "Bass guitar",
+        "Keyboard",
+        "Trumpet"
+      ],
+      "fillIn": true,
+      "explanation": "He sings lead vocals as well, including at a colleague's wedding in season 3.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-002",
+      "difficulty": "medium",
+      "prompt": "Why does the whole warehouse crew suddenly quit in season 8?",
+      "answer": "They win the lottery",
+      "aliases": [
+        "Lottery",
+        "Won the lottery",
+        "Lottery win"
+      ],
+      "distractors": [
+        "They open a rival company",
+        "They refuse to work for Andy",
+        "They are hired by Sabre"
+      ],
+      "fillIn": false,
+      "explanation": "The six winners share 950,000 dollars, leaving nobody to load the trucks.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-003",
+      "difficulty": "medium",
+      "prompt": "On a field trip in season 8, Gabe is mistaken for an impersonator of which US president?",
+      "answer": "Abraham Lincoln",
+      "aliases": [
+        "Lincoln",
+        "Abe Lincoln"
+      ],
+      "distractors": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Theodore Roosevelt"
+      ],
+      "fillIn": true,
+      "explanation": "Andy takes a group from the office to the battlefield at Gettysburg.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-004",
+      "difficulty": "medium",
+      "prompt": "In \"Scott's Tots\", what did Michael promise ten years earlier to pay for?",
+      "answer": "A class's college tuition",
+      "aliases": [
+        "College tuition",
+        "College",
+        "Tuition"
+      ],
+      "distractors": [
+        "A new school library",
+        "A trip to Disney World",
+        "A baseball field"
+      ],
+      "fillIn": false,
+      "explanation": "Unable to keep his word, he offers the students laptop batteries instead.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-005",
+      "difficulty": "medium",
+      "prompt": "In which department does Kelly Kapoor work, in the annex near Toby?",
+      "answer": "Customer service",
+      "aliases": [
+        "Customer services",
+        "Customer support"
+      ],
+      "distractors": [
+        "Accounting",
+        "Quality assurance",
+        "Supplier relations"
+      ],
+      "fillIn": true,
+      "explanation": "In season 5 she uses the job to give two salesmen bad survey scores.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-006",
+      "difficulty": "medium",
+      "prompt": "Which office oddball shares his name with the musician who plays him?",
+      "answer": "Creed Bratton",
+      "aliases": [
+        "Creed"
+      ],
+      "distractors": [
+        "Todd Packer",
+        "Toby Flenderson",
+        "Bob Vance"
+      ],
+      "fillIn": true,
+      "explanation": "In the 1960s the real one played guitar in the rock band The Grass Roots.",
+      "tags": [
+        "production",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the job of Carol Stills, whom Michael dates in seasons 2 and 3?",
+      "answer": "Real estate agent",
+      "aliases": [
+        "Realtor",
+        "Estate agent",
+        "Real estate"
+      ],
+      "distractors": [
+        "Dentist",
+        "School principal",
+        "Travel agent"
+      ],
+      "fillIn": true,
+      "explanation": "They meet when he buys his condo.",
+      "tags": [
+        "romance",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-008",
+      "difficulty": "medium",
+      "prompt": "What were the medals at the Office Olympics made from, along with paper clips?",
+      "answer": "Yogurt lids",
+      "aliases": [
+        "Yogurt pot lids",
+        "Yoghurt lids",
+        "Yogurt tops"
+      ],
+      "distractors": [
+        "Bottle caps",
+        "Compact discs",
+        "Cookie tins"
+      ],
+      "fillIn": true,
+      "explanation": "Pam makes them, and Michael is given a gold for buying his condo.",
+      "tags": [
+        "objects",
+        "pranks"
+      ]
+    },
+    {
+      "id": "ofc-m-009",
+      "difficulty": "medium",
+      "prompt": "What homemade gift does Phyllis give Michael in the season 2 Secret Santa?",
+      "answer": "An oven mitt",
+      "aliases": [
+        "Oven mitt",
+        "Oven glove",
+        "Oven mitten"
+      ],
+      "distractors": [
+        "A scarf",
+        "A jar of jam",
+        "A photo frame"
+      ],
+      "fillIn": true,
+      "explanation": "He is so let down by it that he changes the rules of the gift exchange.",
+      "tags": [
+        "parties",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-010",
+      "difficulty": "medium",
+      "prompt": "In season 2, what does Jim give Pam for Secret Santa, stuffed with private jokes?",
+      "answer": "A teapot",
+      "aliases": [
+        "Teapot",
+        "Tea pot"
+      ],
+      "distractors": [
+        "A music box",
+        "A jewelry box",
+        "A cookie jar"
+      ],
+      "fillIn": true,
+      "explanation": "He takes back a letter from it before she can read it.",
+      "tags": [
+        "romance",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-011",
+      "difficulty": "medium",
+      "prompt": "Which gift-stealing game does Michael turn Secret Santa into in season 2?",
+      "answer": "Yankee Swap",
+      "aliases": [
+        "White Elephant",
+        "Dirty Santa"
+      ],
+      "distractors": [
+        "Pass the parcel",
+        "Musical chairs",
+        "Hot potato"
+      ],
+      "fillIn": true,
+      "explanation": "Everyone fights over the video iPod that Michael bought for Ryan.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-m-012",
+      "difficulty": "medium",
+      "prompt": "Which office supply chain does Dwight work for after resigning in season 3?",
+      "answer": "Staples",
+      "aliases": [],
+      "distractors": [
+        "Office Depot",
+        "OfficeMax",
+        "FedEx Kinko's"
+      ],
+      "fillIn": true,
+      "explanation": "Michael goes to the store to ask him to come back.",
+      "tags": [
+        "business",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-013",
+      "difficulty": "medium",
+      "prompt": "What does Jan make and sell from Michael's condo in season 4?",
+      "answer": "Candles",
+      "aliases": [
+        "Scented candles",
+        "Candle"
+      ],
+      "distractors": [
+        "Greeting cards",
+        "Soap",
+        "Jewelry"
+      ],
+      "fillIn": true,
+      "explanation": "Michael tries to talk his dinner guests into investing 10,000 dollars in her company.",
+      "tags": [
+        "business",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-014",
+      "difficulty": "medium",
+      "prompt": "To which country does Toby move at the end of season 4?",
+      "answer": "Costa Rica",
+      "aliases": [],
+      "distractors": [
+        "Panama",
+        "Ecuador",
+        "Puerto Rico"
+      ],
+      "fillIn": true,
+      "explanation": "Phyllis organizes a carnival in the parking lot as his farewell party.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-015",
+      "difficulty": "medium",
+      "prompt": "To which US state is Holly transferred in season 5, ending her first romance with Michael?",
+      "answer": "New Hampshire",
+      "aliases": [
+        "NH"
+      ],
+      "distractors": [
+        "Vermont",
+        "Maine",
+        "New York"
+      ],
+      "fillIn": true,
+      "explanation": "Michael drives up with her for the move, and they break up at the end of the journey.",
+      "tags": [
+        "places",
+        "romance"
+      ]
+    },
+    {
+      "id": "ofc-m-016",
+      "difficulty": "medium",
+      "prompt": "Which of Angela's cats is ill at the start of season 4?",
+      "answer": "Sprinkles",
+      "aliases": [],
+      "distractors": [
+        "Bandit",
+        "Garbage",
+        "Petals"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight's way of dealing with the problem ends his romance with Angela.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-017",
+      "difficulty": "medium",
+      "prompt": "Andy lands a part in a local production of which musical in season 7?",
+      "answer": "Sweeney Todd",
+      "aliases": [
+        "Sweeney Todd: The Demon Barber of Fleet Street"
+      ],
+      "distractors": [
+        "Les Misérables",
+        "The Phantom of the Opera",
+        "Oklahoma!"
+      ],
+      "fillIn": true,
+      "explanation": "The cast turns up at the office to sing as an advertisement for the show.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-018",
+      "difficulty": "medium",
+      "prompt": "Which strict new vice president clashes with Michael in season 5?",
+      "answer": "Charles Miner",
+      "aliases": [
+        "Charles"
+      ],
+      "distractors": [
+        "Danny Cordray",
+        "Josh Porter",
+        "David Wallace"
+      ],
+      "fillIn": true,
+      "explanation": "He came from a job in the steel industry, and cancels the party for Michael's 15 years with the firm.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-019",
+      "difficulty": "medium",
+      "prompt": "What kind of cramped room does the Michael Scott Paper Company use as its office?",
+      "answer": "A closet",
+      "aliases": [
+        "Closet",
+        "Storage closet",
+        "Cupboard"
+      ],
+      "distractors": [
+        "A garage",
+        "An elevator",
+        "A trailer"
+      ],
+      "fillIn": true,
+      "explanation": "He needs it because his condo rules forbid running a business from home.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-m-020",
+      "difficulty": "medium",
+      "prompt": "What does Michael call the place downstairs where staff can drink coffee and dance in season 5?",
+      "answer": "Café Disco",
+      "aliases": [
+        "Cafe Disco"
+      ],
+      "distractors": [
+        "Café Nervosa",
+        "Studio 54",
+        "The Roxbury"
+      ],
+      "fillIn": true,
+      "explanation": "He sets it up in the space his own short-lived company had used.",
+      "tags": [
+        "places",
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-m-021",
+      "difficulty": "medium",
+      "prompt": "At which sport does Pam prove to be a star at the season 5 company picnic?",
+      "answer": "Volleyball",
+      "aliases": [
+        "Volley ball"
+      ],
+      "distractors": [
+        "Softball",
+        "Tennis",
+        "Archery"
+      ],
+      "fillIn": true,
+      "explanation": "She admits she used to go to a summer camp for it.",
+      "tags": [
+        "parties",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-022",
+      "difficulty": "medium",
+      "prompt": "Which stern Christmas character does Dwight dress up as in season 9?",
+      "answer": "Belsnickel",
+      "aliases": [
+        "The Belsnickel"
+      ],
+      "distractors": [
+        "Krampus",
+        "Ebenezer Scrooge",
+        "Jacob Marley"
+      ],
+      "fillIn": true,
+      "explanation": "Carrying a switch, he judges whether each colleague has been \"impish or admirable\".",
+      "tags": [
+        "parties",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-023",
+      "difficulty": "medium",
+      "prompt": "What was the name of Andy's college singing group?",
+      "answer": "Here Comes Treble",
+      "aliases": [],
+      "distractors": [
+        "The Whiffenpoofs",
+        "The Treblemakers",
+        "The Barden Bellas"
+      ],
+      "fillIn": true,
+      "explanation": "In season 9 he is upset to find that the group now credits his old solo to another former member.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-024",
+      "difficulty": "medium",
+      "prompt": "Which sports marketing company does Jim help to start in Philadelphia?",
+      "answer": "Athlead",
+      "aliases": [
+        "Athleap"
+      ],
+      "distractors": [
+        "WUPHF",
+        "Big Red Paper Company",
+        "Vance Refrigeration"
+      ],
+      "fillIn": true,
+      "explanation": "Darryl goes to work there as well in season 9.",
+      "tags": [
+        "business",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-025",
+      "difficulty": "medium",
+      "prompt": "Which British executive takes the manager's chair while Andy is away in season 8?",
+      "answer": "Nellie Bertram",
+      "aliases": [
+        "Nellie"
+      ],
+      "distractors": [
+        "Jo Bennett",
+        "Holly Flax",
+        "Jan Levinson"
+      ],
+      "fillIn": true,
+      "explanation": "She simply sits down in his office and declares that the job is hers.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-026",
+      "difficulty": "medium",
+      "prompt": "Who is brought in as Michael's replacement near the end of season 7?",
+      "answer": "Deangelo Vickers",
+      "aliases": [
+        "Deangelo",
+        "DeAngelo"
+      ],
+      "distractors": [
+        "Robert California",
+        "Charles Miner",
+        "Danny Cordray"
+      ],
+      "fillIn": true,
+      "explanation": "His time ends when he injures himself showing off a slam dunk.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-027",
+      "difficulty": "medium",
+      "prompt": "Who is hired as branch manager for season 8 but is soon made chief executive instead?",
+      "answer": "Robert California",
+      "aliases": [
+        "Bob Kazamakis",
+        "Robert"
+      ],
+      "distractors": [
+        "Deangelo Vickers",
+        "David Wallace",
+        "Gabe Lewis"
+      ],
+      "fillIn": true,
+      "explanation": "He talks Jo Bennett into giving him her own job.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-028",
+      "difficulty": "medium",
+      "prompt": "Which animal does Kevin accidentally run over, then patch up with office supplies, before season 9?",
+      "answer": "A turtle",
+      "aliases": [
+        "Turtle",
+        "Tortoise"
+      ],
+      "distractors": [
+        "A hedgehog",
+        "A frog",
+        "A squirrel"
+      ],
+      "fillIn": true,
+      "explanation": "He tries to glue its shell back together, using what he can find around the office.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-029",
+      "difficulty": "medium",
+      "prompt": "To which Texas city do Jim and Pam decide to move in the final episode?",
+      "answer": "Austin",
+      "aliases": [
+        "Austin, Texas"
+      ],
+      "distractors": [
+        "Dallas",
+        "Houston",
+        "San Antonio"
+      ],
+      "fillIn": true,
+      "explanation": "By then Darryl is living there, working for the sports marketing company that Jim helped to start.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-030",
+      "difficulty": "medium",
+      "prompt": "Which wintry contest does Jim regret starting with Dwight in \"Classy Christmas\"?",
+      "answer": "A snowball fight",
+      "aliases": [
+        "Snowball fight",
+        "Snowballs",
+        "Snow fight"
+      ],
+      "distractors": [
+        "A sled race",
+        "An ice hockey match",
+        "A snowman contest"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight ambushes him again and again, even hiding inside a snowman.",
+      "tags": [
+        "pranks"
+      ]
+    },
+    {
+      "id": "ofc-m-031",
+      "difficulty": "medium",
+      "prompt": "What does Michael fall into at a client's office in season 6?",
+      "answer": "A koi pond",
+      "aliases": [
+        "Koi pond",
+        "Pond",
+        "Fish pond"
+      ],
+      "distractors": [
+        "A wishing well",
+        "A hot tub",
+        "A cement mixer"
+      ],
+      "fillIn": true,
+      "explanation": "He returns to work in one of Jim's spare suits.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-032",
+      "difficulty": "medium",
+      "prompt": "What does Dwight call the currency he hands out as a reward in \"The Job\"?",
+      "answer": "Schrute Bucks",
+      "aliases": [
+        "Schrute Buck"
+      ],
+      "distractors": [
+        "Stanley Nickels",
+        "Monopoly Money",
+        "Disney Dollars"
+      ],
+      "fillIn": true,
+      "explanation": "His own face appears in the middle of each note.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-033",
+      "difficulty": "medium",
+      "prompt": "What does Dwight use to stop Roy from attacking Jim in season 3?",
+      "answer": "Pepper spray",
+      "aliases": [
+        "Mace"
+      ],
+      "distractors": [
+        "Nunchucks",
+        "A stapler",
+        "A fire extinguisher"
+      ],
+      "fillIn": true,
+      "explanation": "Jim tries several times to thank him, but he refuses to accept any reward.",
+      "tags": [
+        "storylines",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-034",
+      "difficulty": "medium",
+      "prompt": "Which animal gets loose in the office in the season 3 episode \"Business School\"?",
+      "answer": "A bat",
+      "aliases": [
+        "Bat"
+      ],
+      "distractors": [
+        "A raccoon",
+        "A skunk",
+        "An owl"
+      ],
+      "fillIn": false,
+      "explanation": "Dwight finally traps it in a bag, on Meredith's head.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-035",
+      "difficulty": "medium",
+      "prompt": "What does Angela give Dwight for Valentine's Day in season 2?",
+      "answer": "A bobblehead of himself",
+      "aliases": [
+        "Bobblehead",
+        "Bobblehead doll",
+        "A bobblehead"
+      ],
+      "distractors": [
+        "A pair of nunchucks",
+        "A cat calendar",
+        "A beet-shaped mug"
+      ],
+      "fillIn": true,
+      "explanation": "He gives her a key in return.",
+      "tags": [
+        "romance",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-036",
+      "difficulty": "medium",
+      "prompt": "What gets stuck on Dwight's head in the season 9 Halloween episode?",
+      "answer": "A pumpkin",
+      "aliases": [
+        "Pumpkin",
+        "Jack-o'-lantern"
+      ],
+      "distractors": [
+        "A bucket",
+        "A football helmet",
+        "A fishbowl"
+      ],
+      "fillIn": true,
+      "explanation": "He had hollowed it out himself to play a joke on Erin.",
+      "tags": [
+        "pranks",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-m-037",
+      "difficulty": "medium",
+      "prompt": "What kind of baby animal ends up in Andy's tattoo in season 8?",
+      "answer": "A puppy",
+      "aliases": [
+        "Puppy",
+        "Dog",
+        "Baby dog"
+      ],
+      "distractors": [
+        "A kitten",
+        "A duckling",
+        "A bear cub"
+      ],
+      "fillIn": true,
+      "explanation": "He had offered the staff the right to choose his tattoo as a reward in a drive to double sales.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-038",
+      "difficulty": "medium",
+      "prompt": "What does Pam paint in the Dunder Mifflin warehouse in season 9?",
+      "answer": "A mural",
+      "aliases": [
+        "Mural",
+        "Wall painting"
+      ],
+      "distractors": [
+        "A racing track",
+        "A billboard",
+        "A delivery truck"
+      ],
+      "fillIn": true,
+      "explanation": "A warehouse worker later vandalizes it, and she and Dwight take revenge.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-m-039",
+      "difficulty": "medium",
+      "prompt": "What public office is held by Robert Lipton, whom Angela marries?",
+      "answer": "State senator",
+      "aliases": [
+        "Pennsylvania state senator",
+        "Senator"
+      ],
+      "distractors": [
+        "Mayor of Scranton",
+        "County judge",
+        "Governor"
+      ],
+      "fillIn": true,
+      "explanation": "Angela often leaves the word \"state\" out of his title, and colleagues correct her.",
+      "tags": [
+        "romance",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-040",
+      "difficulty": "medium",
+      "prompt": "Which Hindu festival does Kelly invite the whole office to in season 3?",
+      "answer": "Diwali",
+      "aliases": [
+        "Divali",
+        "Deepavali"
+      ],
+      "distractors": [
+        "Holi",
+        "Navaratri",
+        "Onam"
+      ],
+      "fillIn": true,
+      "explanation": "Michael makes a very public marriage proposal there and is turned down.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-m-041",
+      "difficulty": "medium",
+      "prompt": "What volunteer law enforcement post does Dwight hold in the first two seasons?",
+      "answer": "Sheriff's deputy",
+      "aliases": [
+        "Volunteer sheriff's deputy",
+        "Deputy sheriff",
+        "Deputy"
+      ],
+      "distractors": [
+        "Park ranger",
+        "Traffic warden",
+        "Prison guard"
+      ],
+      "fillIn": true,
+      "explanation": "He serves with Lackawanna County, and resigns late in season 2.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-m-042",
+      "difficulty": "medium",
+      "prompt": "Which TV musical series brings the staff to Gabe's apartment for a season 7 party?",
+      "answer": "Glee",
+      "aliases": [],
+      "distractors": [
+        "Smash",
+        "American Idol",
+        "High School Musical"
+      ],
+      "fillIn": true,
+      "explanation": "The get-together gives the episode \"Viewing Party\" its title.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-m-043",
+      "difficulty": "medium",
+      "prompt": "What second job does Michael secretly take in season 4 to pay his bills?",
+      "answer": "Telemarketer",
+      "aliases": [
+        "Telemarketing",
+        "Phone sales",
+        "Telesales"
+      ],
+      "distractors": [
+        "Pizza delivery driver",
+        "Night security guard",
+        "Bartender"
+      ],
+      "fillIn": true,
+      "explanation": "He works there until one in the morning, which leaves him exhausted at the office.",
+      "tags": [
+        "storylines",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-m-044",
+      "difficulty": "medium",
+      "prompt": "Which Japanese steakhouse chain gives a season 3 Christmas episode its title?",
+      "answer": "Benihana",
+      "aliases": [
+        "Beni Hana"
+      ],
+      "distractors": [
+        "Nobu",
+        "Kobe Steakhouse",
+        "P.F. Chang's"
+      ],
+      "fillIn": true,
+      "explanation": "Andy takes Michael there for lunch to cheer him up after a breakup.",
+      "tags": [
+        "episodes",
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Academy Award-winning actress plays Sabre boss Jo Bennett?",
+      "answer": "Kathy Bates",
+      "aliases": [
+        "Cathy Bates"
+      ],
+      "distractors": [
+        "Sally Field",
+        "Jessica Lange",
+        "Holly Hunter"
+      ],
+      "fillIn": true,
+      "explanation": "The character is from the South and brings her two large dogs to the office.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-m-046",
+      "difficulty": "medium",
+      "prompt": "Which comedy star plays Deangelo Vickers in season 7?",
+      "answer": "Will Ferrell",
+      "aliases": [
+        "Will Farrell",
+        "Ferrell"
+      ],
+      "distractors": [
+        "Jim Carrey",
+        "Vince Vaughn",
+        "Ben Stiller"
+      ],
+      "fillIn": true,
+      "explanation": "He had also starred in the 2004 comedy film Anchorman.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-m-047",
+      "difficulty": "medium",
+      "prompt": "Who plays the office manager in the British series on which the American show is based?",
+      "answer": "Ricky Gervais",
+      "aliases": [
+        "Gervais"
+      ],
+      "distractors": [
+        "Martin Freeman",
+        "Stephen Merchant",
+        "Mackenzie Crook"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-created the British series, which began on BBC Two in 2001.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-m-048",
+      "difficulty": "medium",
+      "prompt": "Which season 4 episode sends two couples to an awkward evening at Michael and Jan's condo?",
+      "answer": "Dinner Party",
+      "aliases": [
+        "The Dinner Party"
+      ],
+      "distractors": [
+        "Night Out",
+        "Survivor Man",
+        "Launch Party"
+      ],
+      "fillIn": true,
+      "explanation": "The main dish still has about three hours of braising to go when the guests arrive.",
+      "tags": [
+        "episodes",
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-m-049",
+      "difficulty": "medium",
+      "prompt": "What is the title of the season 7 episode in which Michael says farewell to his staff one by one?",
+      "answer": "Goodbye, Michael",
+      "aliases": [
+        "Goodbye Michael"
+      ],
+      "distractors": [
+        "Training Day",
+        "The Inner Circle",
+        "Michael's Last Dundies"
+      ],
+      "fillIn": true,
+      "explanation": "He tells them he is leaving the next day, but in fact he sets off for the airport that afternoon.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-m-050",
+      "difficulty": "medium",
+      "prompt": "Which season 2 finale ends with Jim confessing his love to Pam and kissing her?",
+      "answer": "Casino Night",
+      "aliases": [],
+      "distractors": [
+        "The Fire",
+        "The Job",
+        "Beach Games"
+      ],
+      "fillIn": true,
+      "explanation": "It is set around a charity casino evening held in the warehouse.",
+      "tags": [
+        "episodes",
+        "romance"
+      ]
+    },
+    {
+      "id": "ofc-h-001",
+      "difficulty": "hard",
+      "prompt": "On which Pennsylvania lake does Michael hold a winter leadership cruise for the office in season 2?",
+      "answer": "Lake Wallenpaupack",
+      "aliases": [
+        "Wallenpaupack"
+      ],
+      "distractors": [
+        "Lake Scranton",
+        "Harveys Lake",
+        "Raystown Lake"
+      ],
+      "fillIn": true,
+      "explanation": "Michael holds the trip in January and plans to give a leadership talk on board.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-h-002",
+      "difficulty": "hard",
+      "prompt": "What food does Ryan leave in the toaster oven, forcing everyone out of the building, in season 2?",
+      "answer": "A cheese pita",
+      "aliases": [
+        "Cheese pita",
+        "Pita",
+        "Cheese pita bread"
+      ],
+      "distractors": [
+        "A bagel",
+        "A frozen pizza",
+        "A pop-tart"
+      ],
+      "fillIn": true,
+      "explanation": "He had used the wrong setting, as Dwight gleefully announces.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-h-003",
+      "difficulty": "hard",
+      "prompt": "At which New York art and design college does Pam take a three-month course in season 5?",
+      "answer": "Pratt Institute",
+      "aliases": [
+        "Pratt"
+      ],
+      "distractors": [
+        "Parsons School of Design",
+        "The Cooper Union",
+        "School of Visual Arts"
+      ],
+      "fillIn": true,
+      "explanation": "She returns to Scranton after failing one of her classes.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-004",
+      "difficulty": "hard",
+      "prompt": "Which brand of potato chips does Jim track down for Karen in season 3?",
+      "answer": "Herr's",
+      "aliases": [
+        "Herrs"
+      ],
+      "distractors": [
+        "Utz",
+        "Lay's",
+        "Ruffles"
+      ],
+      "fillIn": false,
+      "explanation": "The flavor she wants is salt and vinegar, and the vending machine has run out.",
+      "tags": [
+        "romance",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-h-005",
+      "difficulty": "hard",
+      "prompt": "In season 3, which song is the ringtone on Andy's phone when Jim hides it in the ceiling?",
+      "answer": "Rockin' Robin",
+      "aliases": [
+        "Rocking Robin"
+      ],
+      "distractors": [
+        "Mr. Sandman",
+        "You Can Call Me Al",
+        "Yakety Yak"
+      ],
+      "fillIn": true,
+      "explanation": "Andy recorded it himself, singing every part.",
+      "tags": [
+        "pranks",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-h-006",
+      "difficulty": "hard",
+      "prompt": "In season 3, Jim faxes Dwight warnings on Dwight's own stationery. Who do they claim to be from?",
+      "answer": "Dwight from the future",
+      "aliases": [
+        "Future Dwight",
+        "Dwight in the future"
+      ],
+      "distractors": [
+        "Dwight's grandfather",
+        "The FBI",
+        "A rival salesman"
+      ],
+      "fillIn": false,
+      "explanation": "One fax tells Dwight that the office coffee has been poisoned.",
+      "tags": [
+        "pranks"
+      ]
+    },
+    {
+      "id": "ofc-h-007",
+      "difficulty": "hard",
+      "prompt": "Who was the Scranton branch manager before Michael Scott?",
+      "answer": "Ed Truck",
+      "aliases": [
+        "Truck"
+      ],
+      "distractors": [
+        "Josh Porter",
+        "Dan Gore",
+        "Craig"
+      ],
+      "fillIn": true,
+      "explanation": "Michael meets him in season 2 to ask about being friends with employees.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-008",
+      "difficulty": "hard",
+      "prompt": "Who is Jim's branch manager in Connecticut at the start of season 3?",
+      "answer": "Josh Porter",
+      "aliases": [
+        "Josh"
+      ],
+      "distractors": [
+        "Ed Truck",
+        "Dan Gore",
+        "Charles Miner"
+      ],
+      "fillIn": true,
+      "explanation": "He leaves for a senior job at a rival firm, which saves the Scranton branch from closing.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-009",
+      "difficulty": "hard",
+      "prompt": "Which war video game do the staff at Jim's new branch in season 3 play as a team-building exercise?",
+      "answer": "Call of Duty",
+      "aliases": [],
+      "distractors": [
+        "Medal of Honor",
+        "Battlefield 1942",
+        "Halo"
+      ],
+      "fillIn": true,
+      "explanation": "Jim turns out to be hopeless at it, to Andy's fury.",
+      "tags": [
+        "objects",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-010",
+      "difficulty": "hard",
+      "prompt": "Which small family firm do Michael and Dwight spy on in season 5 by posing as customer and job applicant?",
+      "answer": "Prince Family Paper",
+      "aliases": [
+        "Prince Paper"
+      ],
+      "distractors": [
+        "Osprey Paper",
+        "Georgia-Pacific",
+        "Hammermill"
+      ],
+      "fillIn": true,
+      "explanation": "The owners are so kind that Michael does not want to hand over what he has learned.",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-011",
+      "difficulty": "hard",
+      "prompt": "Which popular doll does Dwight buy up and resell to desperate parents in season 5?",
+      "answer": "Princess Unicorn",
+      "aliases": [],
+      "distractors": [
+        "Tickle Me Elmo",
+        "Rainbow Brite",
+        "My Little Pony"
+      ],
+      "fillIn": true,
+      "explanation": "The toy has a horn on her forehead, and says that it can pierce the sky.",
+      "tags": [
+        "objects",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-012",
+      "difficulty": "hard",
+      "prompt": "Which country provides the theme for Phyllis's first Christmas party in charge, in season 5?",
+      "answer": "Morocco",
+      "aliases": [
+        "Moroccan"
+      ],
+      "distractors": [
+        "Egypt",
+        "Turkey",
+        "India"
+      ],
+      "fillIn": true,
+      "explanation": "Angela is furious when Phyllis makes her put away her nativity scene.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-h-013",
+      "difficulty": "hard",
+      "prompt": "An impersonator of which Founding Father does Jim book for Phyllis's bridal shower?",
+      "answer": "Benjamin Franklin",
+      "aliases": [
+        "Ben Franklin",
+        "Franklin"
+      ],
+      "distractors": [
+        "John Adams",
+        "Alexander Hamilton",
+        "Thomas Jefferson"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight quizzes the man on European kings, being only 99 percent sure that he is not the real thing.",
+      "tags": [
+        "pranks",
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-h-014",
+      "difficulty": "hard",
+      "prompt": "Which branch does Karen go on to manage, prompting Michael's raid in \"Branch Wars\"?",
+      "answer": "Utica",
+      "aliases": [
+        "Utica branch"
+      ],
+      "distractors": [
+        "Albany",
+        "Nashua",
+        "Buffalo"
+      ],
+      "fillIn": true,
+      "explanation": "Michael, Dwight and Jim drive there after she tries to recruit Stanley.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-015",
+      "difficulty": "hard",
+      "prompt": "Which Dunder Mifflin branch does Robert California abruptly shut down in season 8?",
+      "answer": "Binghamton",
+      "aliases": [
+        "Binghamton branch"
+      ],
+      "distractors": [
+        "Syracuse",
+        "Utica",
+        "Akron"
+      ],
+      "fillIn": true,
+      "explanation": "Salesmen from two branches then race to grab its clients.",
+      "tags": [
+        "business",
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-h-016",
+      "difficulty": "hard",
+      "prompt": "What is the name of the costumed character Dwight plays, who teaches the office about Earth Day?",
+      "answer": "Recyclops",
+      "aliases": [],
+      "distractors": [
+        "Captain Planet",
+        "The Lorax",
+        "Belsnickel"
+      ],
+      "fillIn": true,
+      "explanation": "A season 6 montage shows him bothering a series of receptionists over the years.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-017",
+      "difficulty": "hard",
+      "prompt": "What does Jan name the small business she runs from Michael's condo in season 4?",
+      "answer": "Serenity by Jan",
+      "aliases": [],
+      "distractors": [
+        "Yankee Candle",
+        "Bath & Body Works",
+        "Colonial Candle"
+      ],
+      "fillIn": true,
+      "explanation": "She tries to find investors for it among the guests at her own meal in season 4.",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-018",
+      "difficulty": "hard",
+      "prompt": "In which online virtual world does Dwight have an avatar in \"Local Ad\"?",
+      "answer": "Second Life",
+      "aliases": [],
+      "distractors": [
+        "World of Warcraft",
+        "The Sims Online",
+        "Habbo Hotel"
+      ],
+      "fillIn": true,
+      "explanation": "His character there is also a paper salesman called Dwight, except that he can fly.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-h-019",
+      "difficulty": "hard",
+      "prompt": "In which Florida city does Sabre, the company that buys Dunder Mifflin, have its headquarters?",
+      "answer": "Tallahassee",
+      "aliases": [],
+      "distractors": [
+        "Jacksonville",
+        "Tampa",
+        "Orlando"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight and several colleagues spend weeks there in season 8, working on a plan for retail stores.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-020",
+      "difficulty": "hard",
+      "prompt": "What name does Jan give her baby daughter in season 5?",
+      "answer": "Astrid",
+      "aliases": [
+        "Astrid Levinson"
+      ],
+      "distractors": [
+        "Cecelia",
+        "Sasha",
+        "Melissa"
+      ],
+      "fillIn": true,
+      "explanation": "The office baby shower takes place after the birth, to Michael's surprise.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "ofc-h-021",
+      "difficulty": "hard",
+      "prompt": "In \"The Surplus\", what does the office finally agree to spend the leftover budget on?",
+      "answer": "New chairs",
+      "aliases": [
+        "Chairs"
+      ],
+      "distractors": [
+        "A new copier",
+        "New carpet",
+        "A coffee machine"
+      ],
+      "fillIn": true,
+      "explanation": "Michael would have earned a bonus by handing the money back unspent.",
+      "tags": [
+        "objects",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-022",
+      "difficulty": "hard",
+      "prompt": "What does a woman Michael likes leave behind at the season 5 blood drive?",
+      "answer": "A glove",
+      "aliases": [
+        "Glove",
+        "Her glove"
+      ],
+      "distractors": [
+        "A shoe",
+        "A scarf",
+        "An earring"
+      ],
+      "fillIn": true,
+      "explanation": "Michael holds a party for single people, hoping that she will come back for it.",
+      "tags": [
+        "romance",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the title of the murder mystery game the staff play in season 6?",
+      "answer": "Belles, Bourbon and Bullets",
+      "aliases": [
+        "Belles Bourbon & Bullets"
+      ],
+      "distractors": [
+        "Murder on the Orient Express",
+        "How to Host a Murder",
+        "The Mousetrap"
+      ],
+      "fillIn": false,
+      "explanation": "Everyone is given a character to play, and has to put on a Southern accent.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-h-024",
+      "difficulty": "hard",
+      "prompt": "What is the name of the triangular tablet computer that Sabre launches in season 8?",
+      "answer": "The Pyramid",
+      "aliases": [
+        "Pyramid",
+        "Sabre Pyramid"
+      ],
+      "distractors": [
+        "The Arrowhead",
+        "The Prism",
+        "The Delta"
+      ],
+      "fillIn": true,
+      "explanation": "The company opens a store in Florida to sell it.",
+      "tags": [
+        "objects",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-025",
+      "difficulty": "hard",
+      "prompt": "What relation to Michael is Luke, the hopeless office assistant of \"Nepotism\"?",
+      "answer": "Nephew",
+      "aliases": [
+        "His nephew",
+        "Half-nephew"
+      ],
+      "distractors": [
+        "Cousin",
+        "Stepson",
+        "Godson"
+      ],
+      "fillIn": true,
+      "explanation": "He is the son of Michael's half-sister.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-026",
+      "difficulty": "hard",
+      "prompt": "What is the prize in the season 7 Halloween costume contest?",
+      "answer": "A coupon book",
+      "aliases": [
+        "Coupon book",
+        "Book of coupons",
+        "Coupons"
+      ],
+      "distractors": [
+        "A day off",
+        "A gift basket",
+        "A weekend in New York"
+      ],
+      "fillIn": true,
+      "explanation": "It promises 15,000 dollars in savings, which one accountant points out is not the same as its value.",
+      "tags": [
+        "parties",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-h-027",
+      "difficulty": "hard",
+      "prompt": "As which cartoon sailor does Jim reluctantly dress for Halloween in season 7?",
+      "answer": "Popeye",
+      "aliases": [
+        "Popeye the Sailor"
+      ],
+      "distractors": [
+        "Donald Duck",
+        "Captain Haddock",
+        "Sinbad"
+      ],
+      "fillIn": true,
+      "explanation": "Pam comes as Olive Oyl and their baby as Swee'Pea.",
+      "tags": [
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-h-028",
+      "difficulty": "hard",
+      "prompt": "Which rival salesman does Michael hire in season 7 after failing to learn his secret in a sting?",
+      "answer": "Danny Cordray",
+      "aliases": [
+        "Danny"
+      ],
+      "distractors": [
+        "Todd Packer",
+        "Lloyd Gross",
+        "Clark Green"
+      ],
+      "fillIn": true,
+      "explanation": "He had once gone on a couple of dates with Pam.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-029",
+      "difficulty": "hard",
+      "prompt": "Which made-up salesman do Jim, Dwight and the others use to get around a limit on commissions?",
+      "answer": "Lloyd Gross",
+      "aliases": [],
+      "distractors": [
+        "Michael Scarn",
+        "Chad Flenderman",
+        "Caleb Crawdad"
+      ],
+      "fillIn": true,
+      "explanation": "In \"Turf War\" an angry rival demands to meet him, and a colleague happily plays the part.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-030",
+      "difficulty": "hard",
+      "prompt": "Former finance chief David Wallace makes a fortune from which invention for children?",
+      "answer": "A toy vacuum",
+      "aliases": [
+        "Vacuum",
+        "Vacuum cleaner",
+        "Toy vacuum cleaner"
+      ],
+      "distractors": [
+        "A board game",
+        "A robot dog",
+        "A folding scooter"
+      ],
+      "fillIn": false,
+      "explanation": "He sells it to the US military, and uses the money to buy back Dunder Mifflin.",
+      "tags": [
+        "business",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-h-031",
+      "difficulty": "hard",
+      "prompt": "Which vegetable forms part of the nickname of Rob, a member of Andy's old college singing group?",
+      "answer": "Broccoli",
+      "aliases": [
+        "Broccoli Rob"
+      ],
+      "distractors": [
+        "Cauliflower",
+        "Spinach",
+        "Cabbage"
+      ],
+      "fillIn": true,
+      "explanation": "Stephen Colbert plays him in the season 9 Halloween episode.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-032",
+      "difficulty": "hard",
+      "prompt": "Who is hired as Pam's temporary replacement in season 8?",
+      "answer": "Cathy Simms",
+      "aliases": [
+        "Cathy",
+        "Kathy Simms"
+      ],
+      "distractors": [
+        "Val Johnson",
+        "Erin Hannon",
+        "Jordan Garfield"
+      ],
+      "fillIn": true,
+      "explanation": "Pam gets Dwight to help her find out whether Jim thinks the newcomer is attractive.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-033",
+      "difficulty": "hard",
+      "prompt": "Andy says in season 6 that he was given his father's first name at birth. Which name did his parents later pass on to his brother?",
+      "answer": "Walter",
+      "aliases": [
+        "Walter Jr.",
+        "Walter Bernard Jr.",
+        "Walter Junior"
+      ],
+      "distractors": [
+        "Andrew",
+        "Preston",
+        "Harrison"
+      ],
+      "fillIn": false,
+      "explanation": "His parents renamed him Andrew because they felt the younger boy suited the name better.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-034",
+      "difficulty": "hard",
+      "prompt": "Which First Lady is Andy told he is distantly related to in season 9?",
+      "answer": "Michelle Obama",
+      "aliases": [],
+      "distractors": [
+        "Hillary Clinton",
+        "Laura Bush",
+        "Nancy Reagan"
+      ],
+      "fillIn": true,
+      "explanation": "The news comes from Nellie, who has been looking into his family tree.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-035",
+      "difficulty": "hard",
+      "prompt": "Which invented language from Game of Thrones does Dwight teach Erin in season 9?",
+      "answer": "Dothraki",
+      "aliases": [],
+      "distractors": [
+        "Klingon",
+        "High Valyrian",
+        "Dovahzul"
+      ],
+      "fillIn": true,
+      "explanation": "Erin had been trying to learn French to impress Andy's family.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-036",
+      "difficulty": "hard",
+      "prompt": "What is the first name of the sound man who comforts Pam in season 9?",
+      "answer": "Brian",
+      "aliases": [
+        "Brian Wittle"
+      ],
+      "distractors": [
+        "Brandon",
+        "Philip",
+        "Trevor"
+      ],
+      "fillIn": true,
+      "explanation": "In doing so he breaks the film crew's rule of staying out of shot.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-037",
+      "difficulty": "hard",
+      "prompt": "Dwight offers staff his own homemade reward currency. What rival currency does Stanley suggest?",
+      "answer": "Stanley Nickels",
+      "aliases": [
+        "Stanley Nickel"
+      ],
+      "distractors": [
+        "Hudson Dollars",
+        "Scranton Dimes",
+        "Monopoly Money"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight at once asks what the exchange rate is.",
+      "tags": [
+        "objects",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-038",
+      "difficulty": "hard",
+      "prompt": "Which character from the British series does Michael meet by the elevator in \"The Seminar\"?",
+      "answer": "David Brent",
+      "aliases": [
+        "Brent"
+      ],
+      "distractors": [
+        "Gareth Keenan",
+        "Tim Canterbury",
+        "Chris Finch"
+      ],
+      "fillIn": true,
+      "explanation": "The two managers, both played by their series' lead actors, hit it off straight away.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-h-039",
+      "difficulty": "hard",
+      "prompt": "What pastime does Stanley take up in retirement in Florida, as the final episode reveals?",
+      "answer": "Carving birds",
+      "aliases": [
+        "Wood carving",
+        "Carving",
+        "Whittling",
+        "Bird carving"
+      ],
+      "distractors": [
+        "Growing oranges",
+        "Deep-sea fishing",
+        "Painting seascapes"
+      ],
+      "fillIn": false,
+      "explanation": "He says that his new home town, Florida City, is on the edge of the Everglades.",
+      "tags": [
+        "storylines",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-040",
+      "difficulty": "hard",
+      "prompt": "Who developed the American version of the show for television?",
+      "answer": "Greg Daniels",
+      "aliases": [],
+      "distractors": [
+        "Michael Schur",
+        "Mike Judge",
+        "Larry David"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier co-created King of the Hill, and adapted the pilot script himself.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-h-041",
+      "difficulty": "hard",
+      "prompt": "Which cast member, who plays Ryan, wrote the season 1 episode \"Diversity Day\"?",
+      "answer": "B. J. Novak",
+      "aliases": [
+        "BJ Novak",
+        "Novak"
+      ],
+      "distractors": [
+        "Mindy Kaling",
+        "Paul Lieberstein",
+        "John Krasinski"
+      ],
+      "fillIn": true,
+      "explanation": "It was the second episode of the series to be broadcast.",
+      "tags": [
+        "production",
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the paper company in the British series called?",
+      "answer": "Wernham Hogg",
+      "aliases": [
+        "Wernham-Hogg"
+      ],
+      "distractors": [
+        "Sabre",
+        "Initech",
+        "Prince Family Paper"
+      ],
+      "fillIn": true,
+      "explanation": "The staff there also fear that their branch may be closed down.",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-h-043",
+      "difficulty": "hard",
+      "prompt": "The receptionist hired in season 5 shares her real first name with a colleague, so she goes by her middle name. What is that first name?",
+      "answer": "Kelly",
+      "aliases": [],
+      "distractors": [
+        "Angela",
+        "Meredith",
+        "Phyllis"
+      ],
+      "fillIn": true,
+      "explanation": "Charles Miner has trouble with two staff of the same name, so she offers to use her middle one.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-044",
+      "difficulty": "hard",
+      "prompt": "In \"The Lover\", a gift from Dwight hides a listening device. What kind of ornament is it?",
+      "answer": "A wooden mallard",
+      "aliases": [
+        "Wooden duck",
+        "Duck",
+        "Mallard"
+      ],
+      "distractors": [
+        "A garden gnome",
+        "A snow globe",
+        "A cuckoo clock"
+      ],
+      "fillIn": false,
+      "explanation": "Dwight wants to spy on Jim, who has just been made co-manager.",
+      "tags": [
+        "objects",
+        "pranks"
+      ]
+    },
+    {
+      "id": "ofc-h-045",
+      "difficulty": "hard",
+      "prompt": "To which Canadian city does Michael go on a business trip in season 5?",
+      "answer": "Winnipeg",
+      "aliases": [],
+      "distractors": [
+        "Toronto",
+        "Calgary",
+        "Halifax"
+      ],
+      "fillIn": true,
+      "explanation": "Andy and Oscar go with him to the city, in the province of Manitoba.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-h-046",
+      "difficulty": "hard",
+      "prompt": "In which season 5 episode does the human resources representative object to the way colleagues dress at the end of the week?",
+      "answer": "Casual Friday",
+      "aliases": [],
+      "distractors": [
+        "Business Ethics",
+        "Two Weeks",
+        "Company Picnic"
+      ],
+      "fillIn": true,
+      "explanation": "In the same episode, the sales staff fight over clients after Michael's return.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-h-047",
+      "difficulty": "hard",
+      "prompt": "Which season 8 opener has Robert California dividing the staff into winners and losers in his notebook?",
+      "answer": "The List",
+      "aliases": [
+        "List"
+      ],
+      "distractors": [
+        "The Incentive",
+        "Lotto",
+        "Doomsday"
+      ],
+      "fillIn": true,
+      "explanation": "He takes the names on one side of the page out to lunch.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-h-048",
+      "difficulty": "hard",
+      "prompt": "Which season 9 episode is named for the trouble caused by an elevator being out of service?",
+      "answer": "Stairmageddon",
+      "aliases": [],
+      "distractors": [
+        "Vandalism",
+        "Work Bus",
+        "Paper Airplane"
+      ],
+      "fillIn": true,
+      "explanation": "With only the stairs available, Stanley refuses to go out on an important sales call.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-h-049",
+      "difficulty": "hard",
+      "prompt": "In which season 3 episode does Pam walk over hot coals and then speak her mind to everyone?",
+      "answer": "Beach Games",
+      "aliases": [],
+      "distractors": [
+        "Safety Training",
+        "Cocktails",
+        "The Convention"
+      ],
+      "fillIn": true,
+      "explanation": "Michael has turned a day out into a contest to choose his successor.",
+      "tags": [
+        "episodes",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-h-050",
+      "difficulty": "hard",
+      "prompt": "In \"Grief Counseling\", for which creature does Michael hold a funeral in the parking lot?",
+      "answer": "A bird",
+      "aliases": [
+        "Bird"
+      ],
+      "distractors": [
+        "A cat",
+        "A mouse",
+        "A goldfish"
+      ],
+      "fillIn": true,
+      "explanation": "It flew into a window, and Michael connects its death with that of his former boss.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-x-001",
+      "difficulty": "expert",
+      "prompt": "What is the title of Sabre boss Jo Bennett's autobiography, which she hands out to the staff in season 6?",
+      "answer": "Take a Good Look",
+      "aliases": [],
+      "distractors": [
+        "Personal History",
+        "My American Journey",
+        "It Takes a Village"
+      ],
+      "fillIn": true,
+      "explanation": "She hands it out together with the Sabre employee handbook.",
+      "tags": [
+        "objects",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-002",
+      "difficulty": "expert",
+      "prompt": "What did Hidetoshi, the warehouse worker known as Hide, say his job in Japan had been?",
+      "answer": "Heart surgeon",
+      "aliases": [
+        "Surgeon",
+        "Cardiac surgeon"
+      ],
+      "distractors": [
+        "Sushi chef",
+        "Fighter pilot",
+        "Racing driver"
+      ],
+      "fillIn": true,
+      "explanation": "He tells his life story to the camera in the season 6 episode \"Happy Hour\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-003",
+      "difficulty": "expert",
+      "prompt": "In season 4 Dwight offers Angela a stray cat from his barn. What name had the cat already been given there?",
+      "answer": "Garbage",
+      "aliases": [],
+      "distractors": [
+        "Trash",
+        "Mittens",
+        "Beetroot"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from what the animal likes to eat, and Angela is not impressed by the gift.",
+      "tags": [
+        "characters",
+        "family"
+      ]
+    },
+    {
+      "id": "ofc-x-004",
+      "difficulty": "expert",
+      "prompt": "At the Philadelphia convention in season 3, Michael breaks a rival retailer's exclusive hold on which paper brand?",
+      "answer": "HammerMill",
+      "aliases": [],
+      "distractors": [
+        "Georgia-Pacific",
+        "Weyerhaeuser",
+        "Boise"
+      ],
+      "fillIn": true,
+      "explanation": "He announces it as a surprise, having met with a representative of the brand.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-x-005",
+      "difficulty": "expert",
+      "prompt": "For which crime had Martin Nash, who joins the Scranton branch in a season 3 merger, been to prison?",
+      "answer": "Insider trading",
+      "aliases": [],
+      "distractors": [
+        "Tax evasion",
+        "Identity theft",
+        "Forgery"
+      ],
+      "fillIn": true,
+      "explanation": "His account of outdoor time and art classes makes his colleagues envious.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-006",
+      "difficulty": "expert",
+      "prompt": "In season 7, what good deed does Michael's first replacement admit got him the job?",
+      "answer": "Stopping the theft of Jo's dog",
+      "aliases": [
+        "Saving Jo's dog"
+      ],
+      "distractors": [
+        "Pulling Jo from a lake",
+        "Returning Jo's lost purse",
+        "Putting out a printer fire"
+      ],
+      "fillIn": false,
+      "explanation": "It suggests he was not chosen for his skill as a salesman.",
+      "tags": [
+        "characters",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-x-007",
+      "difficulty": "expert",
+      "prompt": "Whose music does Jan play to the guests when she and Michael entertain two couples in season 4?",
+      "answer": "Her former assistant Hunter's",
+      "aliases": [
+        "Hunter",
+        "Hunter's",
+        "Her assistant's"
+      ],
+      "distractors": [
+        "Her ex-husband Gould's",
+        "Ryan's",
+        "Kevin's band's"
+      ],
+      "fillIn": false,
+      "explanation": "He has made a CD with his band, The Hunted, since losing his job.",
+      "tags": [
+        "characters",
+        "romance"
+      ]
+    },
+    {
+      "id": "ofc-x-008",
+      "difficulty": "expert",
+      "prompt": "At which steel company did the vice president who clashes with Michael in season 5 work before?",
+      "answer": "Saticoy Steel",
+      "aliases": [
+        "Saticoy"
+      ],
+      "distractors": [
+        "Bethlehem Steel",
+        "Lackawanna Steel",
+        "Nucor"
+      ],
+      "fillIn": true,
+      "explanation": "Michael is unimpressed that his new boss has no background in paper.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-009",
+      "difficulty": "expert",
+      "prompt": "What is the first name of the dojo teacher who referees Dwight's fight with Michael in season 2?",
+      "answer": "Ira",
+      "aliases": [
+        "Sensei Ira",
+        "Ira Glicksberg"
+      ],
+      "distractors": [
+        "Billy",
+        "Rolf",
+        "Gabor"
+      ],
+      "fillIn": false,
+      "explanation": "He returns in season 9 to be interviewed for a part-time sales job.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-010",
+      "difficulty": "expert",
+      "prompt": "What is the real first name of the historical impersonator hired for a bridal shower in season 3?",
+      "answer": "Gordon",
+      "aliases": [],
+      "distractors": [
+        "Gerald",
+        "Walter",
+        "Martin"
+      ],
+      "fillIn": true,
+      "explanation": "He stays in character for most of the party and denies ever having been president.",
+      "tags": [
+        "characters",
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-x-011",
+      "difficulty": "expert",
+      "prompt": "What is Michael Scott's middle name?",
+      "answer": "Gary",
+      "aliases": [],
+      "distractors": [
+        "Allen",
+        "James",
+        "Philip"
+      ],
+      "fillIn": true,
+      "explanation": "He introduces himself by all three names, Michael Gary Scott, more than once in the series.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-012",
+      "difficulty": "expert",
+      "prompt": "How long does Michael say his made-up rescue plan will take in \"Shareholder Meeting\"?",
+      "answer": "45 days",
+      "aliases": [
+        "Forty-five days"
+      ],
+      "distractors": [
+        "30 days",
+        "60 days",
+        "100 days"
+      ],
+      "fillIn": false,
+      "explanation": "The angry crowd cheers until it becomes clear that there is no actual plan.",
+      "tags": [
+        "business",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-x-013",
+      "difficulty": "expert",
+      "prompt": "In which English town is the British series set?",
+      "answer": "Slough",
+      "aliases": [],
+      "distractors": [
+        "Reading",
+        "Swindon",
+        "Croydon"
+      ],
+      "fillIn": true,
+      "explanation": "The town lies west of London, in the county of Berkshire.",
+      "tags": [
+        "places",
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-x-014",
+      "difficulty": "expert",
+      "prompt": "Who composed the show's theme music?",
+      "answer": "Jay Ferguson",
+      "aliases": [],
+      "distractors": [
+        "Mike Post",
+        "Mark Mothersbaugh",
+        "W. G. Snuffy Walden"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a member of the rock bands Spirit and Jo Jo Gunne.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-x-015",
+      "difficulty": "expert",
+      "prompt": "Who directed the first episode of the American series?",
+      "answer": "Ken Kwapis",
+      "aliases": [
+        "Kwapis"
+      ],
+      "distractors": [
+        "Paul Feig",
+        "Randall Einhorn",
+        "Ken Whittingham"
+      ],
+      "fillIn": true,
+      "explanation": "He also directed the final episode, which was broadcast in May 2013.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-x-016",
+      "difficulty": "expert",
+      "prompt": "In the season 9 episode title \"A.A.R.M.\", what do the two letter As stand for?",
+      "answer": "Assistant to the assistant",
+      "aliases": [
+        "Assistant Assistant",
+        "Assistant to the Assistant to the"
+      ],
+      "distractors": [
+        "Acting and administrative",
+        "Angela and Andy",
+        "All-American"
+      ],
+      "fillIn": false,
+      "explanation": "Jim designs the contests for the job, and Dwight turns out to be the best candidate himself.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Academy Award-winning film do Michael and Holly parody in a skit at the season 5 company picnic?",
+      "answer": "Slumdog Millionaire",
+      "aliases": [],
+      "distractors": [
+        "Gladiator",
+        "The Departed",
+        "Titanic"
+      ],
+      "fillIn": true,
+      "explanation": "They use it to tell the history of Dunder Mifflin, in the form of quiz questions.",
+      "tags": [
+        "parties",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-x-018",
+      "difficulty": "expert",
+      "prompt": "Which co-worker from Michael's old evening job joins his new company in season 5, only to leave the same day?",
+      "answer": "Vikram",
+      "aliases": [],
+      "distractors": [
+        "Nate",
+        "Ravi",
+        "Sadiq"
+      ],
+      "fillIn": true,
+      "explanation": "He sits through the pitch to Michael's grandmother, decides the venture is impractical and quits.",
+      "tags": [
+        "characters",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-x-019",
+      "difficulty": "expert",
+      "prompt": "From which Dunder Mifflin branch is Harry Jannerone, the salesman who squares up to Jim and Dwight in \"Turf War\"?",
+      "answer": "Syracuse",
+      "aliases": [
+        "Syracuse branch"
+      ],
+      "distractors": [
+        "Akron",
+        "Rochester",
+        "Nashua"
+      ],
+      "fillIn": true,
+      "explanation": "All of them want the clients of a branch that has just been closed.",
+      "tags": [
+        "places",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-x-020",
+      "difficulty": "expert",
+      "prompt": "What is the name of the man Dwight introduces as his best friend?",
+      "answer": "Rolf",
+      "aliases": [
+        "Rolf Ahl"
+      ],
+      "distractors": [
+        "Gabor",
+        "Trevor",
+        "Nate"
+      ],
+      "fillIn": true,
+      "explanation": "He is among the friends and relatives Dwight lines up to apply for a part-time sales job in season 9.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-021",
+      "difficulty": "expert",
+      "prompt": "Which rock band's songs does Kevin's group Scrantonicity specialize in covering?",
+      "answer": "The Police",
+      "aliases": [
+        "Police"
+      ],
+      "distractors": [
+        "The Eagles",
+        "Genesis",
+        "Steely Dan"
+      ],
+      "fillIn": true,
+      "explanation": "The group's name plays on the title of their 1983 album Synchronicity.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-022",
+      "difficulty": "expert",
+      "prompt": "Which brand of mint does Jim offer Dwight again and again in a conditioning experiment?",
+      "answer": "Altoids",
+      "aliases": [
+        "Altoid"
+      ],
+      "distractors": [
+        "Tic Tac",
+        "Life Savers",
+        "Mentos"
+      ],
+      "fillIn": true,
+      "explanation": "He does it whenever his computer makes its restart sound, until Dwight holds out his hand unprompted.",
+      "tags": [
+        "pranks",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-x-023",
+      "difficulty": "expert",
+      "prompt": "Which employee, laid off at Halloween in season 2, turns out in the finale to have been rehired?",
+      "answer": "Devon White",
+      "aliases": [
+        "Devon"
+      ],
+      "distractors": [
+        "Tony Gardner",
+        "Martin Nash",
+        "Louanne Kelley"
+      ],
+      "fillIn": true,
+      "explanation": "On the day he was let go he was dressed as a hobo.",
+      "tags": [
+        "characters",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-x-024",
+      "difficulty": "expert",
+      "prompt": "To which New York region does Jim Carrey's character keep saying he must return in \"Search Committee\"?",
+      "answer": "The Finger Lakes",
+      "aliases": [
+        "Finger Lakes"
+      ],
+      "distractors": [
+        "The Catskills",
+        "The Hamptons",
+        "The Adirondacks"
+      ],
+      "fillIn": true,
+      "explanation": "He sneaked away from a family vacation there for a job interview.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Paul Simon song has Andy's singing group recorded for his planned wedding, as heard in season 5?",
+      "answer": "You Can Call Me Al",
+      "aliases": [
+        "Call Me Al"
+      ],
+      "distractors": [
+        "Graceland",
+        "Kodachrome",
+        "Mother and Child Reunion"
+      ],
+      "fillIn": true,
+      "explanation": "The wedding is off, so he tries to pass the arrangements on to Jim and Pam.",
+      "tags": [
+        "romance",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-x-026",
+      "difficulty": "expert",
+      "prompt": "In \"Chair Model\", what do Andy and Kevin call the heads of the five firms in the business park?",
+      "answer": "The Five Families",
+      "aliases": [
+        "Five Families"
+      ],
+      "distractors": [
+        "The Big Five",
+        "The Council of Elders",
+        "The Fab Five"
+      ],
+      "fillIn": true,
+      "explanation": "The meeting is about parking spaces, and the name is borrowed from the New York Mafia.",
+      "tags": [
+        "business",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-027",
+      "difficulty": "expert",
+      "prompt": "Which branch's closure do Michael and Holly reveal by mistake during a picnic skit?",
+      "answer": "Buffalo",
+      "aliases": [
+        "Buffalo branch"
+      ],
+      "distractors": [
+        "Albany",
+        "Yonkers",
+        "Camden"
+      ],
+      "fillIn": true,
+      "explanation": "Its manager, Dan Gore, had been to several of the company's meetings of branch managers.",
+      "tags": [
+        "business",
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-x-028",
+      "difficulty": "expert",
+      "prompt": "What is the name of the party boat that Michael takes the office out on in the middle of winter in season 2?",
+      "answer": "Princess",
+      "aliases": [
+        "The Princess",
+        "Lake Wallenpaupack Princess"
+      ],
+      "distractors": [
+        "Duchess",
+        "Empress",
+        "Queen"
+      ],
+      "fillIn": true,
+      "explanation": "Its captain, Jack, lets Dwight steer with a fake wheel.",
+      "tags": [
+        "objects",
+        "places"
+      ]
+    },
+    {
+      "id": "ofc-x-029",
+      "difficulty": "expert",
+      "prompt": "Which of Dwight's cousins applies to be a part-time salesman in season 9, along with Mose?",
+      "answer": "Zeke Schrute",
+      "aliases": [
+        "Zeke"
+      ],
+      "distractors": [
+        "Jeb Schrute",
+        "Heindl Schrute",
+        "Cameron Whitman"
+      ],
+      "fillIn": true,
+      "explanation": "He says that he heard about the opening when Dwight was telling Mose about it.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-030",
+      "difficulty": "expert",
+      "prompt": "Who is the older woman Dwight brings to a couples-only evening at Michael and Jan's condo?",
+      "answer": "His former babysitter",
+      "aliases": [
+        "Babysitter",
+        "His babysitter",
+        "His old babysitter"
+      ],
+      "distractors": [
+        "His aunt Shirley",
+        "His karate teacher",
+        "His piano teacher"
+      ],
+      "fillIn": false,
+      "explanation": "The two of them bring their own glasses, because Michael had said there were not enough.",
+      "tags": [
+        "characters",
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the name of Pam's sister, who is her maid of honor at the wedding in season 6?",
+      "answer": "Penny",
+      "aliases": [
+        "Penny Beesly"
+      ],
+      "distractors": [
+        "Isabel",
+        "Megan",
+        "Julia"
+      ],
+      "fillIn": true,
+      "explanation": "At the wedding she mistakes Kevin for a colleague's boyfriend.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-032",
+      "difficulty": "expert",
+      "prompt": "Which art school friend urges Pam to stay in New York in season 5?",
+      "answer": "Alex",
+      "aliases": [],
+      "distractors": [
+        "Troy",
+        "Danny",
+        "Eric"
+      ],
+      "fillIn": false,
+      "explanation": "Jim hears the whole conversation through his Bluetooth earpiece.",
+      "tags": [
+        "characters",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-x-033",
+      "difficulty": "expert",
+      "prompt": "As which fantasy creature does Dwight insist on seeing Ryan's friend Troy?",
+      "answer": "A hobbit",
+      "aliases": [
+        "Hobbit",
+        "Halfling"
+      ],
+      "distractors": [
+        "A troll",
+        "An elf",
+        "A goblin"
+      ],
+      "fillIn": true,
+      "explanation": "He meets Troy in New York in the season 4 episode \"Night Out\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-034",
+      "difficulty": "expert",
+      "prompt": "Who sits at the reception desk while Pam is at art school, until Michael replaces her with Ryan?",
+      "answer": "Ronni",
+      "aliases": [
+        "Ronnie"
+      ],
+      "distractors": [
+        "Stephanie",
+        "Louanne",
+        "Madge"
+      ],
+      "fillIn": false,
+      "explanation": "Michael lets her go because he finds her dull.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-035",
+      "difficulty": "expert",
+      "prompt": "What does Dwight hire Nate to remove from the parking lot in his first appearance?",
+      "answer": "A hornets' nest",
+      "aliases": [
+        "Hornets nest",
+        "Hornet's nest",
+        "Hornet nest"
+      ],
+      "distractors": [
+        "A fallen tree",
+        "A family of raccoons",
+        "An abandoned car"
+      ],
+      "fillIn": true,
+      "explanation": "Nate goes at it with a baseball bat, with painful results.",
+      "tags": [
+        "characters",
+        "storylines"
+      ]
+    },
+    {
+      "id": "ofc-x-036",
+      "difficulty": "expert",
+      "prompt": "What does Val knit for Darryl, and for the rest of the warehouse, in season 8?",
+      "answer": "A hat",
+      "aliases": [
+        "Hat",
+        "Beanie",
+        "Woolly hat"
+      ],
+      "distractors": [
+        "A scarf",
+        "A pair of mittens",
+        "A sweater"
+      ],
+      "fillIn": false,
+      "explanation": "Darryl first takes his as a sign of love, and then finds that she has made one for everybody.",
+      "tags": [
+        "romance",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-x-037",
+      "difficulty": "expert",
+      "prompt": "Which billionaire investor has a cameo as a job applicant who haggles over mileage expenses?",
+      "answer": "Warren Buffett",
+      "aliases": [
+        "Buffett",
+        "Warren Buffet"
+      ],
+      "distractors": [
+        "Mark Cuban",
+        "T. Boone Pickens",
+        "Carl Icahn"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in the season 7 finale, \"Search Committee\".",
+      "tags": [
+        "production",
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-x-038",
+      "difficulty": "expert",
+      "prompt": "Which writer and producer for the show also plays Dwight's cousin Mose?",
+      "answer": "Michael Schur",
+      "aliases": [
+        "Mike Schur",
+        "Schur"
+      ],
+      "distractors": [
+        "Paul Lieberstein",
+        "Gene Stupnitsky",
+        "Justin Spitzer"
+      ],
+      "fillIn": true,
+      "explanation": "He went on to co-create Parks and Recreation and to create The Good Place.",
+      "tags": [
+        "production"
+      ]
+    },
+    {
+      "id": "ofc-x-039",
+      "difficulty": "expert",
+      "prompt": "Which organization does IT worker Nick leave to join in the season 6 finale?",
+      "answer": "Teach for America",
+      "aliases": [
+        "Teach for America in Detroit"
+      ],
+      "distractors": [
+        "The Peace Corps",
+        "Habitat for Humanity",
+        "Doctors Without Borders"
+      ],
+      "fillIn": true,
+      "explanation": "Before going he reveals secrets he has found on his colleagues' computers.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-x-040",
+      "difficulty": "expert",
+      "prompt": "Which club do Pam, Oscar and Toby form in \"Branch Wars\" to discuss books and art?",
+      "answer": "Finer Things Club",
+      "aliases": [
+        "The Finer Things"
+      ],
+      "distractors": [
+        "Dead Poets Society",
+        "The Algonquin Round Table",
+        "The Junto"
+      ],
+      "fillIn": true,
+      "explanation": "The members meet once a month, with tea and classical music.",
+      "tags": [
+        "parties",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-041",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Office Olympics race run with boxes of paper strapped to the feet?",
+      "answer": "Flonkerton",
+      "aliases": [],
+      "distractors": [
+        "Paper football",
+        "Hateball",
+        "Curling"
+      ],
+      "fillIn": false,
+      "explanation": "Phyllis beats Kevin in it by a nose.",
+      "tags": [
+        "pranks",
+        "parties"
+      ]
+    },
+    {
+      "id": "ofc-x-042",
+      "difficulty": "expert",
+      "prompt": "Which misspelling in Michael's screenplay shows that the foolish sidekick was once named after Dwight?",
+      "answer": "Dwigt",
+      "aliases": [],
+      "distractors": [
+        "Dwite",
+        "Dwihgt",
+        "Dwhite"
+      ],
+      "fillIn": false,
+      "explanation": "A search-and-replace missed it when he changed the character's name to Samuel L. Chang.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-x-043",
+      "difficulty": "expert",
+      "prompt": "Who is the Scranton branch's acting manager at the start of the season 7 finale?",
+      "answer": "Creed",
+      "aliases": [
+        "Creed Bratton"
+      ],
+      "distractors": [
+        "Gabe",
+        "Stanley",
+        "Phyllis"
+      ],
+      "fillIn": true,
+      "explanation": "He gets the job through seniority, and Pam has to stop him from calling the clients.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "ofc-x-044",
+      "difficulty": "expert",
+      "prompt": "Under what pen name does Jim write the fake garden party guide that Dwight buys?",
+      "answer": "James Trickington",
+      "aliases": [
+        "Trickington",
+        "J. Trickington"
+      ],
+      "distractors": [
+        "Michael Scarn",
+        "Chad Flenderman",
+        "Lloyd Gross"
+      ],
+      "fillIn": false,
+      "explanation": "One of its tips is to shout out the name of every guest who arrives.",
+      "tags": [
+        "pranks",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-x-045",
+      "difficulty": "expert",
+      "prompt": "In the costume contest of season 7, what does Oscar say he is after taking off his outfit?",
+      "answer": "A rational consumer",
+      "aliases": [
+        "Rational consumer"
+      ],
+      "distractors": [
+        "A senator",
+        "A tax return",
+        "The invisible man"
+      ],
+      "fillIn": false,
+      "explanation": "He is making a point about the prize, and then finds he has won it.",
+      "tags": [
+        "parties",
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-046",
+      "difficulty": "expert",
+      "prompt": "What name does Robert California reveal in season 8 that he also goes by?",
+      "answer": "Bob Kazamakis",
+      "aliases": [
+        "Robert Kazamakis",
+        "Kazamakis"
+      ],
+      "distractors": [
+        "Bob Vance",
+        "Robert Lipton",
+        "Bert California"
+      ],
+      "fillIn": false,
+      "explanation": "He introduces himself this way to David Wallace, who is buying the company.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-047",
+      "difficulty": "expert",
+      "prompt": "In which southern city is the murder mystery game played by the staff in season 6 set?",
+      "answer": "Savannah",
+      "aliases": [
+        "Savannah, Georgia"
+      ],
+      "distractors": [
+        "Charleston",
+        "New Orleans",
+        "Atlanta"
+      ],
+      "fillIn": true,
+      "explanation": "Michael starts the game to distract everybody from bad news about the company.",
+      "tags": [
+        "places",
+        "objects"
+      ]
+    },
+    {
+      "id": "ofc-x-048",
+      "difficulty": "expert",
+      "prompt": "Who is the property manager of Scranton Business Park, first seen in season 2?",
+      "answer": "Billy Merchant",
+      "aliases": [
+        "Billy",
+        "William Merchant"
+      ],
+      "distractors": [
+        "Hank Tate",
+        "Paul Faust",
+        "Nate Nickerson"
+      ],
+      "fillIn": true,
+      "explanation": "He uses a wheelchair, and Michael invites him to a meeting on disability in \"The Injury\".",
+      "tags": [
+        "characters",
+        "business"
+      ]
+    },
+    {
+      "id": "ofc-x-049",
+      "difficulty": "expert",
+      "prompt": "Who comes to teach Michael how to read his employees' emails in season 2?",
+      "answer": "Sadiq",
+      "aliases": [
+        "The IT guy Sadiq"
+      ],
+      "distractors": [
+        "Nick",
+        "Hank",
+        "Troy"
+      ],
+      "fillIn": true,
+      "explanation": "He works in tech support, and is also a guest at Jim's barbecue.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ofc-x-050",
+      "difficulty": "expert",
+      "prompt": "What is the relationship to Angela of Rachael, her maid of honor in the final episode?",
+      "answer": "Sister",
+      "aliases": [
+        "Her sister"
+      ],
+      "distractors": [
+        "Cousin",
+        "College roommate",
+        "Niece"
+      ],
+      "fillIn": true,
+      "explanation": "The two had not spoken for years over a disagreement whose cause Angela had forgotten.",
+      "tags": [
+        "family",
+        "characters"
+      ]
+    }
+  ]
+}

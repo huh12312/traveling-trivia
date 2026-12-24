@@ -1,0 +1,3859 @@
+{
+  "id": "space",
+  "name": "Space & Astronomy",
+  "category": "knowledge",
+  "description": "Planets, stars, telescopes and the people and probes that explored space.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "spc-e-001",
+      "difficulty": "easy",
+      "prompt": "Which zodiac constellation represents a pair of twins?",
+      "answer": "Gemini",
+      "aliases": [
+        "The Twins"
+      ],
+      "distractors": [
+        "Pisces",
+        "Libra",
+        "Aquarius"
+      ],
+      "fillIn": true,
+      "explanation": "Its two brightest stars are named Castor and Pollux.",
+      "tags": [
+        "stars",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-002",
+      "difficulty": "easy",
+      "prompt": "How many planets are in the solar system under the definition adopted in 2006?",
+      "answer": "8",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "9",
+        "10"
+      ],
+      "fillIn": true,
+      "explanation": "Four are rocky worlds and four are giants made mostly of gas and icy materials.",
+      "tags": [
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the name of the galaxy that contains our solar system?",
+      "answer": "Milky Way",
+      "aliases": [
+        "Milky Way Galaxy",
+        "Our Galaxy"
+      ],
+      "distractors": [
+        "Andromeda",
+        "Whirlpool",
+        "Triangulum"
+      ],
+      "fillIn": true,
+      "explanation": "From a dark place it looks like a pale band of light across the night sky.",
+      "tags": [
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the name for the glow of artificial lights that hides the stars from city dwellers?",
+      "answer": "Light pollution",
+      "aliases": [
+        "Skyglow",
+        "Sky glow"
+      ],
+      "distractors": [
+        "Solar wind",
+        "Static electricity",
+        "Light refraction"
+      ],
+      "fillIn": true,
+      "explanation": "It is one reason large observatories are built on remote mountains.",
+      "tags": [
+        "telescopes",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-005",
+      "difficulty": "easy",
+      "prompt": "What is it called when the Moon passes directly between Earth and the Sun and hides it?",
+      "answer": "Solar eclipse",
+      "aliases": [
+        "Eclipse of the Sun",
+        "Total solar eclipse"
+      ],
+      "distractors": [
+        "Lunar eclipse",
+        "Equinox",
+        "Solstice"
+      ],
+      "fillIn": true,
+      "explanation": "It can happen only at new moon, when the Moon is on the same side of Earth as the Sun.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-006",
+      "difficulty": "easy",
+      "prompt": "What is it called when Earth's shadow falls across the Moon?",
+      "answer": "Lunar eclipse",
+      "aliases": [
+        "Eclipse of the Moon",
+        "Total lunar eclipse"
+      ],
+      "distractors": [
+        "Solar eclipse",
+        "New moon",
+        "Solstice"
+      ],
+      "fillIn": true,
+      "explanation": "The Moon can turn a coppery red, because Earth's atmosphere bends some sunlight into the shadow.",
+      "tags": [
+        "how-it-works",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-e-007",
+      "difficulty": "easy",
+      "prompt": "What do we call the phase of the Moon when its whole near side is lit up?",
+      "answer": "Full moon",
+      "aliases": [],
+      "distractors": [
+        "New moon",
+        "Crescent moon",
+        "First quarter"
+      ],
+      "fillIn": true,
+      "explanation": "At this phase the Moon rises at about the time the Sun sets.",
+      "tags": [
+        "moons",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-008",
+      "difficulty": "easy",
+      "prompt": "What is a huge system of stars, gas and dust held together by gravity called?",
+      "answer": "A galaxy",
+      "aliases": [],
+      "distractors": [
+        "A constellation",
+        "A comet",
+        "An eclipse"
+      ],
+      "fillIn": true,
+      "explanation": "Many are spiral in shape, while others are elliptical or irregular.",
+      "tags": [
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-e-009",
+      "difficulty": "easy",
+      "prompt": "What instrument do astronomers use to make distant objects look closer and brighter?",
+      "answer": "Telescope",
+      "aliases": [],
+      "distractors": [
+        "Microscope",
+        "Periscope",
+        "Stethoscope"
+      ],
+      "fillIn": true,
+      "explanation": "Some collect light with lenses, and others use mirrors.",
+      "tags": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-e-010",
+      "difficulty": "easy",
+      "prompt": "What do we call a recognized pattern of stars, such as Leo or Cassiopeia?",
+      "answer": "A constellation",
+      "aliases": [],
+      "distractors": [
+        "A nebula",
+        "A galaxy",
+        "An orbit"
+      ],
+      "fillIn": true,
+      "explanation": "Astronomers officially divide the whole sky into 88 of them.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the popular name for a meteor, the streak of light made by a bit of space rock burning up?",
+      "answer": "Shooting star",
+      "aliases": [
+        "Falling star"
+      ],
+      "distractors": [
+        "Northern lights",
+        "North Star",
+        "Sundog"
+      ],
+      "fillIn": true,
+      "explanation": "Many are caused by pieces only about the size of a grain of sand.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-e-012",
+      "difficulty": "easy",
+      "prompt": "Which kind of icy object grows a glowing head and a long tail as it nears the Sun?",
+      "answer": "A comet",
+      "aliases": [],
+      "distractors": [
+        "An asteroid",
+        "A moon",
+        "A planet"
+      ],
+      "fillIn": true,
+      "explanation": "The Sun's heat turns its ice to gas, which carries dust away with it.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-e-013",
+      "difficulty": "easy",
+      "prompt": "Who followed Neil Armstrong onto the Moon's surface in July 1969?",
+      "answer": "Buzz Aldrin",
+      "aliases": [
+        "Aldrin",
+        "Edwin Aldrin"
+      ],
+      "distractors": [
+        "John Glenn",
+        "Yuri Gagarin",
+        "Alan Shepard"
+      ],
+      "fillIn": true,
+      "explanation": "He had flown in space before, on Gemini 12 in 1966.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-014",
+      "difficulty": "easy",
+      "prompt": "Which mission first landed people on the Moon?",
+      "answer": "Apollo 11",
+      "aliases": [],
+      "distractors": [
+        "Apollo 8",
+        "Apollo 13",
+        "Apollo 17"
+      ],
+      "fillIn": false,
+      "explanation": "It landed on July 20, 1969, with two of its three crew members aboard the lunar module.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-015",
+      "difficulty": "easy",
+      "prompt": "What is the backward count to zero before a rocket launch called?",
+      "answer": "Countdown",
+      "aliases": [
+        "Count down",
+        "Launch countdown"
+      ],
+      "distractors": [
+        "Splashdown",
+        "Touchdown",
+        "Docking"
+      ],
+      "fillIn": true,
+      "explanation": "The letter T in \"T minus ten\" refers to the planned time of launch.",
+      "tags": [
+        "spaceflight",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-016",
+      "difficulty": "easy",
+      "prompt": "What kind of animal was Laika, launched into orbit by the Soviet Union in November 1957?",
+      "answer": "A dog",
+      "aliases": [],
+      "distractors": [
+        "A cat",
+        "A monkey",
+        "A rabbit"
+      ],
+      "fillIn": true,
+      "explanation": "She flew aboard Sputnik 2 and had been a stray in Moscow.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-017",
+      "difficulty": "easy",
+      "prompt": "What are space travelers trained by Russia traditionally called in English?",
+      "answer": "Cosmonauts",
+      "aliases": [],
+      "distractors": [
+        "Aquanauts",
+        "Taikonauts",
+        "Aeronauts"
+      ],
+      "fillIn": true,
+      "explanation": "The word joins the Greek words for \"universe\" and \"sailor\".",
+      "tags": [
+        "names",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-018",
+      "difficulty": "easy",
+      "prompt": "Which planet is often called the Morning Star or the Evening Star?",
+      "answer": "Venus",
+      "aliases": [],
+      "distractors": [
+        "Neptune",
+        "Uranus",
+        "Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "It is the brightest planet in Earth's sky and never appears far from the Sun.",
+      "tags": [
+        "solar-system",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-019",
+      "difficulty": "easy",
+      "prompt": "On which planet is the giant storm called the Great Red Spot?",
+      "answer": "Jupiter",
+      "aliases": [],
+      "distractors": [
+        "Saturn",
+        "Neptune",
+        "Mars"
+      ],
+      "fillIn": true,
+      "explanation": "Winds in the storm blow counterclockwise in the planet's southern hemisphere.",
+      "tags": [
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-e-020",
+      "difficulty": "easy",
+      "prompt": "Which planet is the farthest from the Sun?",
+      "answer": "Neptune",
+      "aliases": [],
+      "distractors": [
+        "Uranus",
+        "Saturn",
+        "Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "It takes about 165 Earth years to go around the Sun once.",
+      "tags": [
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the proper name of the North Star?",
+      "answer": "Polaris",
+      "aliases": [],
+      "distractors": [
+        "Sirius",
+        "Vega",
+        "Betelgeuse"
+      ],
+      "fillIn": true,
+      "explanation": "It lies almost directly above Earth's North Pole, so it barely seems to move during the night.",
+      "tags": [
+        "stars",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-022",
+      "difficulty": "easy",
+      "prompt": "Which group of seven bright stars in Ursa Major is called the Plough in Britain?",
+      "answer": "The Big Dipper",
+      "aliases": [],
+      "distractors": [
+        "Orion's Belt",
+        "The Southern Cross",
+        "The Summer Triangle"
+      ],
+      "fillIn": true,
+      "explanation": "Two of its stars, Merak and Dubhe, point the way to the North Star.",
+      "tags": [
+        "stars",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-023",
+      "difficulty": "easy",
+      "prompt": "About how long does Earth take to travel once around the Sun?",
+      "answer": "One year",
+      "aliases": [
+        "A year",
+        "365 days",
+        "12 months",
+        "365 and a quarter days"
+      ],
+      "distractors": [
+        "One day",
+        "One month",
+        "One decade"
+      ],
+      "fillIn": true,
+      "explanation": "The extra quarter of a day on each trip is the reason calendars need leap years.",
+      "tags": [
+        "how-it-works",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-e-024",
+      "difficulty": "easy",
+      "prompt": "What causes day and night on Earth?",
+      "answer": "Earth spinning on its axis",
+      "aliases": [],
+      "distractors": [
+        "Earth's trip around the Sun",
+        "The Moon blocking the Sun",
+        "Clouds in the atmosphere"
+      ],
+      "fillIn": false,
+      "explanation": "The half of the planet facing the Sun has day while the other half has night.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-025",
+      "difficulty": "easy",
+      "prompt": "What is the main cause of Earth's seasons?",
+      "answer": "The tilt of Earth's axis",
+      "aliases": [],
+      "distractors": [
+        "Earth's distance from the Sun",
+        "The pull of the Moon",
+        "Changes in the Sun's heat"
+      ],
+      "fillIn": false,
+      "explanation": "When the northern half leans toward the Sun it has summer, and the southern half has winter.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-026",
+      "difficulty": "easy",
+      "prompt": "What is the main cause of the ocean tides on Earth?",
+      "answer": "The Moon's gravity",
+      "aliases": [],
+      "distractors": [
+        "The planet Jupiter",
+        "Underwater volcanoes",
+        "Winds from the poles"
+      ],
+      "fillIn": false,
+      "explanation": "The Sun also raises tides, but its effect is less than half as strong.",
+      "tags": [
+        "how-it-works",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-e-027",
+      "difficulty": "easy",
+      "prompt": "What does a light-year measure?",
+      "answer": "Distance",
+      "aliases": [
+        "Length"
+      ],
+      "distractors": [
+        "Time",
+        "Speed",
+        "Brightness"
+      ],
+      "fillIn": true,
+      "explanation": "It is how far light travels through empty space in one year.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-028",
+      "difficulty": "easy",
+      "prompt": "Which space telescope did the shuttle Discovery carry into orbit in April 1990?",
+      "answer": "Hubble Space Telescope",
+      "aliases": [
+        "Hubble",
+        "Hubble Telescope"
+      ],
+      "distractors": [
+        "Chandra X-ray Observatory",
+        "Spitzer Space Telescope",
+        "Kepler Space Telescope"
+      ],
+      "fillIn": true,
+      "explanation": "Its main mirror had a flaw, which astronauts corrected for on a repair mission in 1993.",
+      "tags": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-e-029",
+      "difficulty": "easy",
+      "prompt": "Which space telescope, launched on Christmas Day 2021, has a main mirror of 18 gold-coated segments?",
+      "answer": "James Webb Space Telescope",
+      "aliases": [
+        "James Webb",
+        "Webb",
+        "JWST",
+        "Webb Telescope",
+        "James Webb Telescope"
+      ],
+      "distractors": [
+        "Hubble Space Telescope",
+        "Spitzer Space Telescope",
+        "Kepler Space Telescope"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the man who ran NASA for most of the 1960s.",
+      "tags": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-e-030",
+      "difficulty": "easy",
+      "prompt": "What orbiting laboratory did the United States, Russia, Japan, Canada and European nations build together?",
+      "answer": "International Space Station",
+      "aliases": [
+        "ISS",
+        "The Space Station"
+      ],
+      "distractors": [
+        "Skylab Space Station",
+        "Mir Space Station",
+        "Salyut 1 Space Station"
+      ],
+      "fillIn": true,
+      "explanation": "Its first two modules were joined in orbit in December 1998.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-031",
+      "difficulty": "easy",
+      "prompt": "What are the bowl-shaped dents that impacts leave on the Moon's surface called?",
+      "answer": "Craters",
+      "aliases": [
+        "Impact craters"
+      ],
+      "distractors": [
+        "Canyons",
+        "Geysers",
+        "Glaciers"
+      ],
+      "fillIn": true,
+      "explanation": "With no wind or rain to wear them away, they can last for billions of years.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-e-032",
+      "difficulty": "easy",
+      "prompt": "Which dwarf planet has a bright, heart-shaped region on its surface?",
+      "answer": "Pluto",
+      "aliases": [],
+      "distractors": [
+        "Ceres",
+        "Eris",
+        "Haumea"
+      ],
+      "fillIn": true,
+      "explanation": "The western half of the heart is a plain of frozen nitrogen named Sputnik Planitia.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-e-033",
+      "difficulty": "easy",
+      "prompt": "Which rocky objects make up the belt between Mars and Jupiter?",
+      "answer": "Asteroids",
+      "aliases": [
+        "Asteroid"
+      ],
+      "distractors": [
+        "Comets",
+        "Moons",
+        "Stars"
+      ],
+      "fillIn": true,
+      "explanation": "All of them put together have much less mass than Earth's Moon.",
+      "tags": [
+        "small-bodies",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-e-034",
+      "difficulty": "easy",
+      "prompt": "Which gas makes up most of the Sun?",
+      "answer": "Hydrogen",
+      "aliases": [],
+      "distractors": [
+        "Oxygen",
+        "Methane",
+        "Neon"
+      ],
+      "fillIn": true,
+      "explanation": "Helium makes up most of the rest.",
+      "tags": [
+        "stars",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-e-035",
+      "difficulty": "easy",
+      "prompt": "What kind of reusable NASA spacecraft were Discovery and Atlantis?",
+      "answer": "Space shuttles",
+      "aliases": [
+        "Space shuttle",
+        "Shuttle",
+        "Orbiter",
+        "Space shuttle orbiter"
+      ],
+      "distractors": [
+        "Lunar modules",
+        "Moon rovers",
+        "Space stations"
+      ],
+      "fillIn": true,
+      "explanation": "The fleet flew its last mission in July 2011.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-036",
+      "difficulty": "easy",
+      "prompt": "Which giant rocket launched the Apollo astronauts to the Moon?",
+      "answer": "Saturn V",
+      "aliases": [
+        "Saturn 5"
+      ],
+      "distractors": [
+        "Titan II",
+        "Atlas V",
+        "Falcon 9"
+      ],
+      "fillIn": false,
+      "explanation": "It had three stages and stood taller than the Statue of Liberty.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-037",
+      "difficulty": "easy",
+      "prompt": "Which Apollo mission had to return without landing on the Moon after an oxygen tank burst in 1970?",
+      "answer": "Apollo 13",
+      "aliases": [],
+      "distractors": [
+        "Apollo 11",
+        "Apollo 12",
+        "Apollo 17"
+      ],
+      "fillIn": false,
+      "explanation": "The crew used the lunar module as a lifeboat on the way home.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-038",
+      "difficulty": "easy",
+      "prompt": "In which Texas city is NASA's Mission Control for human spaceflight?",
+      "answer": "Houston",
+      "aliases": [],
+      "distractors": [
+        "Dallas",
+        "Austin",
+        "San Antonio"
+      ],
+      "fillIn": true,
+      "explanation": "It is at the Johnson Space Center, which opened in the 1960s.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-039",
+      "difficulty": "easy",
+      "prompt": "In which US state is the Kennedy Space Center?",
+      "answer": "Florida",
+      "aliases": [],
+      "distractors": [
+        "Texas",
+        "California",
+        "Alabama"
+      ],
+      "fillIn": true,
+      "explanation": "All the crewed Apollo flights to the Moon began there.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-040",
+      "difficulty": "easy",
+      "prompt": "What is the explosion that ends the life of a massive star called?",
+      "answer": "Supernova",
+      "aliases": [
+        "Supernova explosion"
+      ],
+      "distractors": [
+        "Eclipse",
+        "Solar flare",
+        "Aurora"
+      ],
+      "fillIn": true,
+      "explanation": "It scatters elements made inside the star out into space.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-e-041",
+      "difficulty": "easy",
+      "prompt": "What color does the daytime sky look to an astronaut standing on the Moon?",
+      "answer": "Black",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "There is almost no air there to scatter sunlight across the sky.",
+      "tags": [
+        "moons",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-042",
+      "difficulty": "easy",
+      "prompt": "What do we call a space rock that has fallen to the ground on Earth?",
+      "answer": "A meteorite",
+      "aliases": [],
+      "distractors": [
+        "A comet",
+        "A satellite",
+        "A sunspot"
+      ],
+      "fillIn": false,
+      "explanation": "Many are found in Antarctica, where dark rocks stand out against the ice.",
+      "tags": [
+        "small-bodies",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-043",
+      "difficulty": "easy",
+      "prompt": "What is the curved path of a planet around the Sun called?",
+      "answer": "An orbit",
+      "aliases": [
+        "Orbital path"
+      ],
+      "distractors": [
+        "An axis",
+        "A horizon",
+        "An equator"
+      ],
+      "fillIn": true,
+      "explanation": "These paths are slightly oval rather than perfect circles.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-e-044",
+      "difficulty": "easy",
+      "prompt": "What is the floating feeling astronauts have while circling Earth called?",
+      "answer": "Weightlessness",
+      "aliases": [
+        "Microgravity",
+        "Zero gravity",
+        "Zero-g",
+        "Zero g",
+        "Free fall",
+        "Being weightless"
+      ],
+      "distractors": [
+        "Friction",
+        "Air pressure",
+        "Magnetism"
+      ],
+      "fillIn": true,
+      "explanation": "Gravity is not gone: the astronauts and their spacecraft are falling around Earth together.",
+      "tags": [
+        "how-it-works",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-045",
+      "difficulty": "easy",
+      "prompt": "Which company, founded by Elon Musk in 2002, built the Falcon 9 rocket?",
+      "answer": "SpaceX",
+      "aliases": [
+        "Space Exploration Technologies"
+      ],
+      "distractors": [
+        "Blue Origin",
+        "Boeing",
+        "Virgin Galactic"
+      ],
+      "fillIn": true,
+      "explanation": "Its Crew Dragon capsule first carried astronauts in 2020.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-046",
+      "difficulty": "easy",
+      "prompt": "What is the everyday name for the aurora borealis?",
+      "answer": "Northern lights",
+      "aliases": [],
+      "distractors": [
+        "Southern lights",
+        "Shooting stars",
+        "Harvest moon"
+      ],
+      "fillIn": true,
+      "explanation": "The glow appears when particles from space strike gases high in Earth's atmosphere.",
+      "tags": [
+        "how-it-works",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-047",
+      "difficulty": "easy",
+      "prompt": "On which planet did the rovers Spirit and Opportunity land in 2004?",
+      "answer": "Mars",
+      "aliases": [],
+      "distractors": [
+        "Venus",
+        "Mercury",
+        "Saturn"
+      ],
+      "fillIn": true,
+      "explanation": "The twin robots touched down three weeks apart, on opposite sides of the planet.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-e-048",
+      "difficulty": "easy",
+      "prompt": "What is the scientific study of stars, planets and space called?",
+      "answer": "Astronomy",
+      "aliases": [],
+      "distractors": [
+        "Astrology",
+        "Geology",
+        "Meteorology"
+      ],
+      "fillIn": false,
+      "explanation": "The word comes from the Greek for \"star\" and \"law\" or \"arrangement\".",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "spc-e-049",
+      "difficulty": "easy",
+      "prompt": "What is it called when an astronaut goes outside a spacecraft in orbit?",
+      "answer": "A spacewalk",
+      "aliases": [
+        "Space walk",
+        "EVA",
+        "Extravehicular activity",
+        "Walking in space"
+      ],
+      "distractors": [
+        "A splashdown",
+        "A flyby",
+        "A liftoff"
+      ],
+      "fillIn": true,
+      "explanation": "NASA's official term is \"extravehicular activity\", or EVA.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-e-050",
+      "difficulty": "easy",
+      "prompt": "Which is the smallest planet in the solar system?",
+      "answer": "Mercury",
+      "aliases": [],
+      "distractors": [
+        "Mars",
+        "Venus",
+        "Earth"
+      ],
+      "fillIn": true,
+      "explanation": "Its gray, cratered surface looks a lot like that of Earth's Moon.",
+      "tags": [
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-m-001",
+      "difficulty": "medium",
+      "prompt": "Who became the first woman in space in June 1963?",
+      "answer": "Valentina Tereshkova",
+      "aliases": [
+        "Tereshkova"
+      ],
+      "distractors": [
+        "Svetlana Savitskaya",
+        "Sally Ride",
+        "Yelena Kondakova"
+      ],
+      "fillIn": true,
+      "explanation": "She flew alone aboard Vostok 6 and circled Earth 48 times.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-002",
+      "difficulty": "medium",
+      "prompt": "Which Apollo 11 astronaut stayed in lunar orbit while his two crewmates landed?",
+      "answer": "Michael Collins",
+      "aliases": [
+        "Collins",
+        "Mike Collins"
+      ],
+      "distractors": [
+        "Jim Lovell",
+        "Pete Conrad",
+        "Frank Borman"
+      ],
+      "fillIn": true,
+      "explanation": "He had also flown on Gemini 10, in 1966.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-003",
+      "difficulty": "medium",
+      "prompt": "Which cosmonaut made the first spacewalk, in March 1965?",
+      "answer": "Alexei Leonov",
+      "aliases": [
+        "Leonov",
+        "Aleksei Leonov"
+      ],
+      "distractors": [
+        "Yuri Gagarin",
+        "Gherman Titov",
+        "Vladimir Komarov"
+      ],
+      "fillIn": true,
+      "explanation": "He was outside Voskhod 2 for about 12 minutes.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-004",
+      "difficulty": "medium",
+      "prompt": "Who became the first American in space in May 1961?",
+      "answer": "Alan Shepard",
+      "aliases": [
+        "Shepard",
+        "Alan B. Shepard"
+      ],
+      "distractors": [
+        "John Glenn",
+        "Gus Grissom",
+        "Scott Carpenter"
+      ],
+      "fillIn": true,
+      "explanation": "Ten years later he walked on the Moon as commander of Apollo 14.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-005",
+      "difficulty": "medium",
+      "prompt": "Which bird was the name of the Apollo 11 lunar module?",
+      "answer": "Eagle",
+      "aliases": [
+        "Bald eagle"
+      ],
+      "distractors": [
+        "Falcon",
+        "Condor",
+        "Hawk"
+      ],
+      "fillIn": true,
+      "explanation": "The bird is also shown landing on the Moon on the mission's patch.",
+      "tags": [
+        "names",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-006",
+      "difficulty": "medium",
+      "prompt": "What was the name of the first United States space station, launched in 1973?",
+      "answer": "Skylab",
+      "aliases": [],
+      "distractors": [
+        "Mir",
+        "Salyut 1",
+        "Spacelab"
+      ],
+      "fillIn": true,
+      "explanation": "Three crews of three astronauts lived aboard it in 1973 and 1974.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-007",
+      "difficulty": "medium",
+      "prompt": "Which Soviet space station, launched in 1986, was guided down into the Pacific Ocean in 2001?",
+      "answer": "Mir",
+      "aliases": [],
+      "distractors": [
+        "Skylab",
+        "Salyut 7",
+        "Almaz"
+      ],
+      "fillIn": true,
+      "explanation": "Its name can be translated as both \"peace\" and \"world\".",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-008",
+      "difficulty": "medium",
+      "prompt": "Which pair of NASA probes, launched in 1977, carry golden records of sounds and pictures from Earth?",
+      "answer": "Voyager",
+      "aliases": [
+        "Voyager 1 and 2",
+        "Voyager 1 and Voyager 2",
+        "Voyagers",
+        "Voyager probes"
+      ],
+      "distractors": [
+        "Pioneer",
+        "Mariner",
+        "Viking"
+      ],
+      "fillIn": true,
+      "explanation": "Both flew past Jupiter and Saturn, and one went on to Uranus and Neptune.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-m-009",
+      "difficulty": "medium",
+      "prompt": "Which is the largest moon of Saturn?",
+      "answer": "Titan",
+      "aliases": [],
+      "distractors": [
+        "Rhea",
+        "Iapetus",
+        "Enceladus"
+      ],
+      "fillIn": false,
+      "explanation": "It has a thick, hazy atmosphere that hides its surface from ordinary cameras.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-m-010",
+      "difficulty": "medium",
+      "prompt": "Which moon is the largest in the solar system?",
+      "answer": "Ganymede",
+      "aliases": [],
+      "distractors": [
+        "Titan",
+        "Callisto",
+        "Triton"
+      ],
+      "fillIn": true,
+      "explanation": "This moon of Jupiter is wider than the planet Mercury.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-m-011",
+      "difficulty": "medium",
+      "prompt": "Which icy moon of Jupiter has a smooth, bright surface crossed by long reddish cracks?",
+      "answer": "Europa",
+      "aliases": [],
+      "distractors": [
+        "Callisto",
+        "Ganymede",
+        "Io"
+      ],
+      "fillIn": true,
+      "explanation": "Scientists have strong evidence that a salty ocean lies beneath its ice.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-m-012",
+      "difficulty": "medium",
+      "prompt": "Mars has two small moons. One is Deimos; what is the other?",
+      "answer": "Phobos",
+      "aliases": [],
+      "distractors": [
+        "Charon",
+        "Mimas",
+        "Triton"
+      ],
+      "fillIn": true,
+      "explanation": "It is the larger of the pair and orbits closer to the planet.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-m-013",
+      "difficulty": "medium",
+      "prompt": "What is the largest object in the asteroid belt between Mars and Jupiter?",
+      "answer": "Ceres",
+      "aliases": [],
+      "distractors": [
+        "Vesta",
+        "Pallas",
+        "Hygiea"
+      ],
+      "fillIn": true,
+      "explanation": "It is classed as a dwarf planet as well as an asteroid.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-m-014",
+      "difficulty": "medium",
+      "prompt": "Which red supergiant star marks one of the shoulders of Orion?",
+      "answer": "Betelgeuse",
+      "aliases": [],
+      "distractors": [
+        "Rigel",
+        "Aldebaran",
+        "Antares"
+      ],
+      "fillIn": true,
+      "explanation": "Its brightness varies, and it faded noticeably in late 2019 and early 2020.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the brightest star in the night sky?",
+      "answer": "Sirius",
+      "aliases": [
+        "Dog Star",
+        "Sirius A",
+        "Alpha Canis Majoris"
+      ],
+      "distractors": [
+        "Polaris",
+        "Canopus",
+        "Vega"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in the constellation Canis Major and is nicknamed the Dog Star.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-m-016",
+      "difficulty": "medium",
+      "prompt": "Which red dwarf is the closest star to the Sun?",
+      "answer": "Proxima Centauri",
+      "aliases": [
+        "Proxima"
+      ],
+      "distractors": [
+        "Sirius",
+        "Barnard's Star",
+        "Wolf 359"
+      ],
+      "fillIn": true,
+      "explanation": "It was discovered in 1915 by Robert Innes in South Africa.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-m-017",
+      "difficulty": "medium",
+      "prompt": "Which large spiral galaxy, also known as M31, can be seen with the naked eye from dark places?",
+      "answer": "Andromeda Galaxy",
+      "aliases": [
+        "Andromeda"
+      ],
+      "distractors": [
+        "Whirlpool Galaxy",
+        "Sombrero Galaxy",
+        "Pinwheel Galaxy"
+      ],
+      "fillIn": true,
+      "explanation": "It is about 2.5 million light-years away.",
+      "tags": [
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-m-018",
+      "difficulty": "medium",
+      "prompt": "Three bright stars in a short, straight row form the belt of which constellation?",
+      "answer": "Orion",
+      "aliases": [],
+      "distractors": [
+        "Perseus",
+        "Hercules",
+        "Gemini"
+      ],
+      "fillIn": true,
+      "explanation": "The three stars are Alnitak, Alnilam and Mintaka.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-m-019",
+      "difficulty": "medium",
+      "prompt": "Which star cluster in Taurus is also known as the Seven Sisters?",
+      "answer": "The Pleiades",
+      "aliases": [
+        "Messier 45",
+        "M45",
+        "Subaru"
+      ],
+      "distractors": [
+        "The Hyades",
+        "The Beehive",
+        "The Jewel Box"
+      ],
+      "fillIn": true,
+      "explanation": "In Japan it is called Subaru, a name later used by a carmaker.",
+      "tags": [
+        "deep-sky",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-m-020",
+      "difficulty": "medium",
+      "prompt": "Which nebula in Taurus is the remains of a supernova seen from Earth in 1054?",
+      "answer": "Crab Nebula",
+      "aliases": [
+        "Messier 1",
+        "M1",
+        "The Crab"
+      ],
+      "distractors": [
+        "Ring Nebula",
+        "Horsehead Nebula",
+        "Orion Nebula"
+      ],
+      "fillIn": true,
+      "explanation": "Astronomers in China recorded the \"guest star\" that produced it.",
+      "tags": [
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-m-021",
+      "difficulty": "medium",
+      "prompt": "What kind of object is Sagittarius A*, at the center of the Milky Way?",
+      "answer": "A supermassive black hole",
+      "aliases": [
+        "Black hole",
+        "Supermassive blackhole"
+      ],
+      "distractors": [
+        "A star cluster",
+        "A red giant",
+        "A pulsar"
+      ],
+      "fillIn": true,
+      "explanation": "A picture of the glowing gas around it was released in 2022.",
+      "tags": [
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-m-022",
+      "difficulty": "medium",
+      "prompt": "Which American astronomer showed in the 1920s that other galaxies lie far beyond the Milky Way?",
+      "answer": "Edwin Hubble",
+      "aliases": [
+        "Hubble",
+        "Edwin Powell Hubble"
+      ],
+      "distractors": [
+        "Percival Lowell",
+        "Carl Sagan",
+        "George Ellery Hale"
+      ],
+      "fillIn": true,
+      "explanation": "He measured the distance to the Andromeda \"nebula\" using a type of pulsating star.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-m-023",
+      "difficulty": "medium",
+      "prompt": "Which Polish astronomer's 1543 book argued that Earth travels around the Sun?",
+      "answer": "Nicolaus Copernicus",
+      "aliases": [
+        "Copernicus",
+        "Nicholas Copernicus"
+      ],
+      "distractors": [
+        "Johannes Hevelius",
+        "Johannes Kepler",
+        "Tycho Brahe"
+      ],
+      "fillIn": true,
+      "explanation": "The book is called On the Revolutions of the Heavenly Spheres.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-m-024",
+      "difficulty": "medium",
+      "prompt": "Which German astronomer worked out that planets move in ellipses, not circles?",
+      "answer": "Johannes Kepler",
+      "aliases": [
+        "Kepler"
+      ],
+      "distractors": [
+        "Nicolaus Copernicus",
+        "William Herschel",
+        "Simon Marius"
+      ],
+      "fillIn": true,
+      "explanation": "He published his first two laws of planetary motion in 1609.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-m-025",
+      "difficulty": "medium",
+      "prompt": "Which German-born musician discovered the planet Uranus from his garden in Bath, England, in 1781?",
+      "answer": "William Herschel",
+      "aliases": [
+        "Herschel",
+        "Wilhelm Herschel",
+        "Friedrich Wilhelm Herschel",
+        "Sir William Herschel"
+      ],
+      "distractors": [
+        "Edmond Halley",
+        "Charles Messier",
+        "John Flamsteed"
+      ],
+      "fillIn": true,
+      "explanation": "At first he thought he had found a comet.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-m-026",
+      "difficulty": "medium",
+      "prompt": "Which astronomer of ancient Alexandria described an Earth-centered universe in the Almagest?",
+      "answer": "Ptolemy",
+      "aliases": [
+        "Claudius Ptolemy",
+        "Claudius Ptolemaeus"
+      ],
+      "distractors": [
+        "Eratosthenes",
+        "Hipparchus",
+        "Aristarchus"
+      ],
+      "fillIn": true,
+      "explanation": "His system was widely accepted in Europe for well over a thousand years.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-m-027",
+      "difficulty": "medium",
+      "prompt": "What is the ring of icy bodies beyond Neptune, where Pluto is found, called?",
+      "answer": "Kuiper Belt",
+      "aliases": [
+        "Edgeworth-Kuiper Belt"
+      ],
+      "distractors": [
+        "Van Allen Belt",
+        "Oort Cloud",
+        "Asteroid belt"
+      ],
+      "fillIn": true,
+      "explanation": "Many comets with short orbits are thought to come from the regions beyond Neptune.",
+      "tags": [
+        "small-bodies",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-m-028",
+      "difficulty": "medium",
+      "prompt": "What are the dark, cooler patches that appear on the face of the Sun called?",
+      "answer": "Sunspots",
+      "aliases": [
+        "Sun spots"
+      ],
+      "distractors": [
+        "Solar flares",
+        "Craters",
+        "Prominences"
+      ],
+      "fillIn": true,
+      "explanation": "Their number rises and falls in a cycle of about 11 years.",
+      "tags": [
+        "stars",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-m-029",
+      "difficulty": "medium",
+      "prompt": "What is the Sun's outer atmosphere, visible as a white halo during a total eclipse, called?",
+      "answer": "The corona",
+      "aliases": [
+        "Solar corona"
+      ],
+      "distractors": [
+        "The photosphere",
+        "The mantle",
+        "The ionosphere"
+      ],
+      "fillIn": true,
+      "explanation": "It is far hotter than the visible surface below it.",
+      "tags": [
+        "stars",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the stream of charged particles that flows constantly out from the Sun called?",
+      "answer": "Solar wind",
+      "aliases": [],
+      "distractors": [
+        "Jet stream",
+        "Gamma rays",
+        "Moonlight"
+      ],
+      "fillIn": true,
+      "explanation": "It pushes the gas tail of a comet away from the Sun.",
+      "tags": [
+        "how-it-works",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-m-031",
+      "difficulty": "medium",
+      "prompt": "What type of star will the Sun swell into when the hydrogen in its core runs out?",
+      "answer": "A red giant",
+      "aliases": [
+        "Red giant star"
+      ],
+      "distractors": [
+        "A neutron star",
+        "A blue supergiant",
+        "A brown dwarf"
+      ],
+      "fillIn": true,
+      "explanation": "This is expected to happen in about five billion years.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-m-032",
+      "difficulty": "medium",
+      "prompt": "What is a cloud of gas and dust in space, such as the Lagoon or the Tarantula, called?",
+      "answer": "A nebula",
+      "aliases": [],
+      "distractors": [
+        "A constellation",
+        "An asteroid",
+        "A quasar"
+      ],
+      "fillIn": true,
+      "explanation": "The word is Latin for \"cloud\" or \"mist\".",
+      "tags": [
+        "deep-sky",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-m-033",
+      "difficulty": "medium",
+      "prompt": "Which theory says that the universe has been expanding from a hot, dense state for billions of years?",
+      "answer": "The Big Bang",
+      "aliases": [
+        "Big Bang theory"
+      ],
+      "distractors": [
+        "Steady state theory",
+        "String theory",
+        "Plate tectonics"
+      ],
+      "fillIn": true,
+      "explanation": "The Belgian priest and physicist Georges Lemaître proposed an early version of it.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-m-034",
+      "difficulty": "medium",
+      "prompt": "Which astronomer presented the 1980 television series Cosmos: A Personal Voyage?",
+      "answer": "Carl Sagan",
+      "aliases": [
+        "Sagan"
+      ],
+      "distractors": [
+        "Patrick Moore",
+        "Neil deGrasse Tyson",
+        "Brian Cox"
+      ],
+      "fillIn": true,
+      "explanation": "He also led the committee that chose the contents of the Voyager Golden Record.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-m-035",
+      "difficulty": "medium",
+      "prompt": "Which NASA program put two landers on the surface of Mars in 1976?",
+      "answer": "Viking",
+      "aliases": [
+        "Viking program",
+        "Viking 1 and 2",
+        "Vikings"
+      ],
+      "distractors": [
+        "Pioneer",
+        "Surveyor",
+        "Ranger"
+      ],
+      "fillIn": true,
+      "explanation": "The landers carried experiments designed to look for signs of life in the soil.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-m-036",
+      "difficulty": "medium",
+      "prompt": "Which spacecraft orbited Saturn from 2004 until it was steered into the planet in 2017?",
+      "answer": "Cassini",
+      "aliases": [
+        "Cassini-Huygens",
+        "Cassini Huygens"
+      ],
+      "distractors": [
+        "Galileo",
+        "Magellan",
+        "Juno"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after an astronomer who discovered four of Saturn's moons.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-m-037",
+      "difficulty": "medium",
+      "prompt": "Which NASA rover landed in Gale Crater on Mars in August 2012?",
+      "answer": "Curiosity",
+      "aliases": [],
+      "distractors": [
+        "Opportunity",
+        "Perseverance",
+        "Spirit"
+      ],
+      "fillIn": true,
+      "explanation": "A rocket-powered \"sky crane\" lowered it to the ground on cables.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-m-038",
+      "difficulty": "medium",
+      "prompt": "What was the name of the small helicopter that first flew on Mars in April 2021?",
+      "answer": "Ingenuity",
+      "aliases": [],
+      "distractors": [
+        "Endurance",
+        "Discovery",
+        "InSight"
+      ],
+      "fillIn": true,
+      "explanation": "It traveled to the planet attached to the underside of a rover.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-m-039",
+      "difficulty": "medium",
+      "prompt": "Which European Space Agency probe reached Comet 67P/Churyumov-Gerasimenko in 2014?",
+      "answer": "Rosetta",
+      "aliases": [],
+      "distractors": [
+        "Giotto",
+        "Huygens",
+        "Ulysses"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the inscribed stone that helped scholars read Egyptian hieroglyphs.",
+      "tags": [
+        "robotic-missions",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-m-040",
+      "difficulty": "medium",
+      "prompt": "Which Soviet-designed spacecraft, first flown with a crew in 1967, has a name meaning \"union\"?",
+      "answer": "Soyuz",
+      "aliases": [],
+      "distractors": [
+        "Vostok",
+        "Voskhod",
+        "Progress"
+      ],
+      "fillIn": true,
+      "explanation": "One of them docked with an American Apollo spacecraft in July 1975.",
+      "tags": [
+        "spaceflight",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-m-041",
+      "difficulty": "medium",
+      "prompt": "In which present-day country is the Baikonur Cosmodrome, the launch site of Sputnik 1?",
+      "answer": "Kazakhstan",
+      "aliases": [],
+      "distractors": [
+        "Russia",
+        "Ukraine",
+        "Uzbekistan"
+      ],
+      "fillIn": true,
+      "explanation": "When the site was built in the 1950s, it was in the Soviet Union.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-042",
+      "difficulty": "medium",
+      "prompt": "Which mission in December 1972 made the final landing of the Apollo program?",
+      "answer": "Apollo 17",
+      "aliases": [],
+      "distractors": [
+        "Apollo 14",
+        "Apollo 15",
+        "Apollo 16"
+      ],
+      "fillIn": false,
+      "explanation": "Its two moonwalkers spent about three days on the surface.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-043",
+      "difficulty": "medium",
+      "prompt": "On which lunar \"sea\" did Apollo 11 land in 1969?",
+      "answer": "Sea of Tranquility",
+      "aliases": [
+        "Mare Tranquillitatis",
+        "Sea of Tranquillity",
+        "Tranquility"
+      ],
+      "distractors": [
+        "Sea of Serenity",
+        "Sea of Showers",
+        "Ocean of Storms"
+      ],
+      "fillIn": true,
+      "explanation": "The landing site was given the name Tranquility Base.",
+      "tags": [
+        "moons",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-044",
+      "difficulty": "medium",
+      "prompt": "What are the two dates each year when day and night are nearly equal in length called?",
+      "answer": "Equinoxes",
+      "aliases": [
+        "Equinox"
+      ],
+      "distractors": [
+        "Solstices",
+        "Eclipses",
+        "Leap days"
+      ],
+      "fillIn": true,
+      "explanation": "They fall in March and September, when the Sun is directly over the equator.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-m-045",
+      "difficulty": "medium",
+      "prompt": "Which is the largest moon of Neptune?",
+      "answer": "Triton",
+      "aliases": [],
+      "distractors": [
+        "Titania",
+        "Oberon",
+        "Callisto"
+      ],
+      "fillIn": false,
+      "explanation": "It circles the planet in the direction opposite to Neptune's spin.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-m-046",
+      "difficulty": "medium",
+      "prompt": "Which is the largest moon of Pluto?",
+      "answer": "Charon",
+      "aliases": [],
+      "distractors": [
+        "Nix",
+        "Hydra",
+        "Styx"
+      ],
+      "fillIn": false,
+      "explanation": "It is about half as wide as Pluto itself, and the two always keep the same faces toward each other.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-m-047",
+      "difficulty": "medium",
+      "prompt": "Which meteor shower peaks around August 12 or 13 each year?",
+      "answer": "The Perseids",
+      "aliases": [
+        "Perseid",
+        "Perseid meteor shower"
+      ],
+      "distractors": [
+        "The Geminids",
+        "The Leonids",
+        "The Orionids"
+      ],
+      "fillIn": true,
+      "explanation": "The shooting stars seem to stream from a point in the constellation Perseus.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-m-048",
+      "difficulty": "medium",
+      "prompt": "Which Canadian astronaut recorded a version of \"Space Oddity\" aboard the International Space Station in 2013?",
+      "answer": "Chris Hadfield",
+      "aliases": [
+        "Hadfield"
+      ],
+      "distractors": [
+        "Marc Garneau",
+        "Julie Payette",
+        "Roberta Bondar"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first Canadian to command the station.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-m-049",
+      "difficulty": "medium",
+      "prompt": "What fairy-tale nickname is given to the zone around a star where liquid water could exist on a planet?",
+      "answer": "Goldilocks zone",
+      "aliases": [
+        "Goldilocks"
+      ],
+      "distractors": [
+        "Cinderella zone",
+        "Rapunzel zone",
+        "Snow White zone"
+      ],
+      "fillIn": true,
+      "explanation": "Scientists more formally call it the habitable zone.",
+      "tags": [
+        "how-it-works",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-m-050",
+      "difficulty": "medium",
+      "prompt": "Which English scientist built a working reflecting telescope in 1668?",
+      "answer": "Isaac Newton",
+      "aliases": [
+        "Newton",
+        "Sir Isaac Newton"
+      ],
+      "distractors": [
+        "Robert Hooke",
+        "Edmond Halley",
+        "Christopher Wren"
+      ],
+      "fillIn": true,
+      "explanation": "It gathered light with a mirror, avoiding the color fringes seen in lens telescopes.",
+      "tags": [
+        "telescopes",
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-h-001",
+      "difficulty": "hard",
+      "prompt": "What was the name of the lander that Rosetta dropped onto a comet in November 2014?",
+      "answer": "Philae",
+      "aliases": [],
+      "distractors": [
+        "Beagle 2",
+        "Huygens",
+        "Schiaparelli"
+      ],
+      "fillIn": true,
+      "explanation": "Its harpoons did not fire, so it bounced before coming to rest.",
+      "tags": [
+        "robotic-missions",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-h-002",
+      "difficulty": "hard",
+      "prompt": "Which NASA probe entered orbit around Jupiter in July 2016?",
+      "answer": "Juno",
+      "aliases": [],
+      "distractors": [
+        "Galileo",
+        "Cassini",
+        "Dawn"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the wife of the god Jupiter in Roman myth.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-003",
+      "difficulty": "hard",
+      "prompt": "Which spacecraft released a probe that plunged into Jupiter's atmosphere in December 1995?",
+      "answer": "Galileo",
+      "aliases": [
+        "Galileo orbiter",
+        "Galileo probe"
+      ],
+      "distractors": [
+        "Ulysses",
+        "Cassini",
+        "Magellan"
+      ],
+      "fillIn": true,
+      "explanation": "On its way to Jupiter it flew past the asteroids Gaspra and Ida.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-004",
+      "difficulty": "hard",
+      "prompt": "Which NASA orbiter used radar to map the surface of Venus in the early 1990s?",
+      "answer": "Magellan",
+      "aliases": [],
+      "distractors": [
+        "Mariner",
+        "Galileo",
+        "Clementine"
+      ],
+      "fillIn": true,
+      "explanation": "Radar was needed because thick clouds always hide the ground from view.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-005",
+      "difficulty": "hard",
+      "prompt": "Which spacecraft became the first to orbit Mercury, in March 2011?",
+      "answer": "MESSENGER",
+      "aliases": [],
+      "distractors": [
+        "BepiColombo",
+        "Mariner 10",
+        "Magellan"
+      ],
+      "fillIn": true,
+      "explanation": "It hit the planet's surface in 2015, after it had run out of fuel.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-006",
+      "difficulty": "hard",
+      "prompt": "Which European probe parachuted to the surface of Titan in January 2005?",
+      "answer": "Huygens",
+      "aliases": [],
+      "distractors": [
+        "Philae",
+        "Giotto",
+        "Beagle 2"
+      ],
+      "fillIn": true,
+      "explanation": "Its pictures showed channels and rounded pebbles made of ice.",
+      "tags": [
+        "robotic-missions",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-h-007",
+      "difficulty": "hard",
+      "prompt": "Which X-ray observatory did the space shuttle Columbia carry into orbit in July 1999?",
+      "answer": "Chandra",
+      "aliases": [
+        "Chandra X-ray Observatory"
+      ],
+      "distractors": [
+        "Einstein",
+        "Swift",
+        "Compton"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the Indian-American astrophysicist Subrahmanyan Chandrasekhar.",
+      "tags": [
+        "telescopes",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-008",
+      "difficulty": "hard",
+      "prompt": "Which NASA mission deliberately struck Comet Tempel 1 with a probe in July 2005?",
+      "answer": "Deep Impact",
+      "aliases": [],
+      "distractors": [
+        "Stardust",
+        "Rosetta",
+        "Genesis"
+      ],
+      "fillIn": true,
+      "explanation": "The collision threw out material from below the comet's surface for scientists to study.",
+      "tags": [
+        "robotic-missions",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-h-009",
+      "difficulty": "hard",
+      "prompt": "From which asteroid did NASA's OSIRIS-REx spacecraft bring samples back to Earth in 2023?",
+      "answer": "Bennu",
+      "aliases": [
+        "101955 Bennu"
+      ],
+      "distractors": [
+        "Ryugu",
+        "Itokawa",
+        "Eros"
+      ],
+      "fillIn": true,
+      "explanation": "A student named the asteroid after a bird in ancient Egyptian mythology.",
+      "tags": [
+        "small-bodies",
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-010",
+      "difficulty": "hard",
+      "prompt": "Which small asteroid moon did NASA's DART spacecraft crash into on purpose in September 2022?",
+      "answer": "Dimorphos",
+      "aliases": [],
+      "distractors": [
+        "Dactyl",
+        "Didymos",
+        "Ryugu"
+      ],
+      "fillIn": true,
+      "explanation": "The impact shortened the time it takes to go around its larger partner by about half an hour.",
+      "tags": [
+        "small-bodies",
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-011",
+      "difficulty": "hard",
+      "prompt": "What was the name of the Soviet program that landed several probes on Venus in the 1970s and 1980s?",
+      "answer": "Venera",
+      "aliases": [
+        "Venera program"
+      ],
+      "distractors": [
+        "Luna",
+        "Zond",
+        "Mariner"
+      ],
+      "fillIn": true,
+      "explanation": "One of its landers sent back the first pictures from the planet's surface, in 1975.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-h-012",
+      "difficulty": "hard",
+      "prompt": "Which moon of Saturn sprays plumes of water ice into space from cracks near its south pole?",
+      "answer": "Enceladus",
+      "aliases": [],
+      "distractors": [
+        "Mimas",
+        "Dione",
+        "Tethys"
+      ],
+      "fillIn": true,
+      "explanation": "The cracks are nicknamed \"tiger stripes\".",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-h-013",
+      "difficulty": "hard",
+      "prompt": "Most of the named moons of which planet are named after characters from Shakespeare?",
+      "answer": "Uranus",
+      "aliases": [],
+      "distractors": [
+        "Neptune",
+        "Saturn",
+        "Jupiter"
+      ],
+      "fillIn": true,
+      "explanation": "Examples include Oberon, Titania, Puck and Miranda.",
+      "tags": [
+        "names",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-h-014",
+      "difficulty": "hard",
+      "prompt": "Which French mathematician's calculations led astronomers in Berlin to find Neptune in 1846?",
+      "answer": "Urbain Le Verrier",
+      "aliases": [
+        "Le Verrier",
+        "Leverrier"
+      ],
+      "distractors": [
+        "Pierre-Simon Laplace",
+        "Joseph-Louis Lagrange",
+        "Henri Poincaré"
+      ],
+      "fillIn": true,
+      "explanation": "He used oddities in the motion of Uranus to predict where the unseen planet should be.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-h-015",
+      "difficulty": "hard",
+      "prompt": "Which Italian astronomer discovered Ceres on January 1, 1801?",
+      "answer": "Giuseppe Piazzi",
+      "aliases": [
+        "Piazzi"
+      ],
+      "distractors": [
+        "Giovanni Schiaparelli",
+        "Giovanni Cassini",
+        "Angelo Secchi"
+      ],
+      "fillIn": true,
+      "explanation": "He was working at the observatory in Palermo, Sicily.",
+      "tags": [
+        "astronomers",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-h-016",
+      "difficulty": "hard",
+      "prompt": "Which Danish nobleman observed the sky from his Uraniborg observatory on the island of Hven?",
+      "answer": "Tycho Brahe",
+      "aliases": [
+        "Tycho",
+        "Brahe",
+        "Tyge Brahe"
+      ],
+      "distractors": [
+        "Ole Rømer",
+        "Christiaan Huygens",
+        "Johannes Hevelius"
+      ],
+      "fillIn": true,
+      "explanation": "He worked before the telescope, and Kepler later used his measurements of Mars.",
+      "tags": [
+        "astronomers",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-h-017",
+      "difficulty": "hard",
+      "prompt": "Which American astronomer spotted a new comet through a telescope on Nantucket in 1847 and later taught astronomy at Vassar College?",
+      "answer": "Maria Mitchell",
+      "aliases": [
+        "Mitchell"
+      ],
+      "distractors": [
+        "Williamina Fleming",
+        "Nancy Grace Roman",
+        "Antonia Maury"
+      ],
+      "fillIn": true,
+      "explanation": "She received a gold medal from the King of Denmark for the discovery.",
+      "tags": [
+        "astronomers",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-h-018",
+      "difficulty": "hard",
+      "prompt": "Whose measurements of how galaxies rotate, from the 1970s on, gave strong evidence for dark matter?",
+      "answer": "Vera Rubin",
+      "aliases": [
+        "Rubin",
+        "Vera Cooper Rubin"
+      ],
+      "distractors": [
+        "Maria Mitchell",
+        "Jocelyn Bell Burnell",
+        "Margaret Burbidge"
+      ],
+      "fillIn": true,
+      "explanation": "She worked with Kent Ford at the Carnegie Institution in Washington.",
+      "tags": [
+        "astronomers",
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-h-019",
+      "difficulty": "hard",
+      "prompt": "What did Arno Penzias and Robert Wilson detect in 1964 as a steady hiss in a radio antenna?",
+      "answer": "Cosmic microwave background",
+      "aliases": [
+        "CMB",
+        "Cosmic background radiation",
+        "Cosmic microwave background radiation",
+        "Microwave background",
+        "CMBR"
+      ],
+      "distractors": [
+        "Gravitational waves",
+        "Solar wind",
+        "Dark energy"
+      ],
+      "fillIn": true,
+      "explanation": "They first checked whether the noise came from pigeon droppings in the antenna.",
+      "tags": [
+        "astronomers",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-h-020",
+      "difficulty": "hard",
+      "prompt": "Which German-born astronomer discovered several comets while working with her brother William in England?",
+      "answer": "Caroline Herschel",
+      "aliases": [
+        "Herschel"
+      ],
+      "distractors": [
+        "Maria Mitchell",
+        "Maria Winkelmann",
+        "Williamina Fleming"
+      ],
+      "fillIn": true,
+      "explanation": "King George III paid her a salary as her brother's assistant.",
+      "tags": [
+        "astronomers",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-h-021",
+      "difficulty": "hard",
+      "prompt": "Which French comet hunter made a famous catalog of fuzzy objects that could be mistaken for comets?",
+      "answer": "Charles Messier",
+      "aliases": [
+        "Messier"
+      ],
+      "distractors": [
+        "Nicolas-Louis de Lacaille",
+        "Pierre Méchain",
+        "Jean-Dominique Cassini"
+      ],
+      "fillIn": true,
+      "explanation": "His numbers are still used as names, such as M31 for the Andromeda Galaxy.",
+      "tags": [
+        "astronomers",
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-h-022",
+      "difficulty": "hard",
+      "prompt": "Which ancient Greek astronomer from Samos proposed that Earth goes around the Sun?",
+      "answer": "Aristarchus",
+      "aliases": [
+        "Aristarchus of Samos"
+      ],
+      "distractors": [
+        "Hipparchus",
+        "Eratosthenes",
+        "Pythagoras"
+      ],
+      "fillIn": true,
+      "explanation": "He lived in the third century BC, about 1,800 years before Copernicus.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-h-023",
+      "difficulty": "hard",
+      "prompt": "Which American astronomer built an observatory in Flagstaff, Arizona, in 1894 and wrote about canals on Mars?",
+      "answer": "Percival Lowell",
+      "aliases": [
+        "Lowell"
+      ],
+      "distractors": [
+        "George Ellery Hale",
+        "Edwin Hubble",
+        "Edward Pickering"
+      ],
+      "fillIn": false,
+      "explanation": "The search he began for a \"Planet X\" led the observatory to find Pluto after his death.",
+      "tags": [
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-h-024",
+      "difficulty": "hard",
+      "prompt": "Which blue supergiant star marks one of Orion's feet?",
+      "answer": "Rigel",
+      "aliases": [
+        "Beta Orionis"
+      ],
+      "distractors": [
+        "Betelgeuse",
+        "Bellatrix",
+        "Spica"
+      ],
+      "fillIn": false,
+      "explanation": "Its name comes from an Arabic word for \"foot\".",
+      "tags": [
+        "stars",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-025",
+      "difficulty": "hard",
+      "prompt": "Which red supergiant is the brightest star in Scorpius?",
+      "answer": "Antares",
+      "aliases": [
+        "Alpha Scorpii"
+      ],
+      "distractors": [
+        "Aldebaran",
+        "Betelgeuse",
+        "Arcturus"
+      ],
+      "fillIn": true,
+      "explanation": "Its Greek name is usually explained as \"rival to Mars\", because of its reddish color.",
+      "tags": [
+        "stars",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-026",
+      "difficulty": "hard",
+      "prompt": "Which dark nebula in Orion is named for its resemblance to an animal's head?",
+      "answer": "Horsehead Nebula",
+      "aliases": [
+        "Horsehead",
+        "Barnard 33",
+        "Horse Head Nebula"
+      ],
+      "distractors": [
+        "Crab Nebula",
+        "Pelican Nebula",
+        "Tarantula Nebula"
+      ],
+      "fillIn": true,
+      "explanation": "Williamina Fleming noticed its shape on a photographic plate in 1888.",
+      "tags": [
+        "deep-sky",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-027",
+      "difficulty": "hard",
+      "prompt": "Which spiral galaxy, also called M51, is interacting with a smaller companion in Canes Venatici?",
+      "answer": "Whirlpool Galaxy",
+      "aliases": [
+        "Whirlpool",
+        "Messier 51",
+        "M51a"
+      ],
+      "distractors": [
+        "Pinwheel Galaxy",
+        "Sombrero Galaxy",
+        "Triangulum Galaxy"
+      ],
+      "fillIn": true,
+      "explanation": "In 1845 Lord Rosse saw its spiral shape through his giant telescope in Ireland.",
+      "tags": [
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the distant shell of icy bodies thought to surround the solar system called?",
+      "answer": "The Oort Cloud",
+      "aliases": [
+        "Oort",
+        "Öpik-Oort cloud"
+      ],
+      "distractors": [
+        "The Kuiper Belt",
+        "The Local Bubble",
+        "The scattered disk"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a Dutch astronomer who proposed it in 1950 as a source of comets.",
+      "tags": [
+        "small-bodies",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-029",
+      "difficulty": "hard",
+      "prompt": "What is the darkest, central part of the shadow cast in an eclipse called?",
+      "answer": "The umbra",
+      "aliases": [],
+      "distractors": [
+        "The penumbra",
+        "The corona",
+        "The zenith"
+      ],
+      "fillIn": true,
+      "explanation": "Only observers inside it see a total eclipse of the Sun.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-h-030",
+      "difficulty": "hard",
+      "prompt": "What is the stretching of light from receding galaxies toward longer wavelengths called?",
+      "answer": "Redshift",
+      "aliases": [
+        "Red shift",
+        "Cosmological redshift"
+      ],
+      "distractors": [
+        "Blueshift",
+        "Parallax",
+        "Refraction"
+      ],
+      "fillIn": true,
+      "explanation": "The effect takes its name from the long-wavelength end of the visible spectrum.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-h-031",
+      "difficulty": "hard",
+      "prompt": "What very dense object, only about as wide as a city, can be left when a massive star collapses?",
+      "answer": "A neutron star",
+      "aliases": [],
+      "distractors": [
+        "A red giant",
+        "A brown dwarf",
+        "A white dwarf"
+      ],
+      "fillIn": true,
+      "explanation": "A teaspoon of its material would weigh as much as a mountain.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-h-032",
+      "difficulty": "hard",
+      "prompt": "What is the apparent shift of a nearby star against distant ones as Earth orbits the Sun called?",
+      "answer": "Parallax",
+      "aliases": [
+        "Stellar parallax",
+        "Annual parallax"
+      ],
+      "distractors": [
+        "Precession",
+        "Redshift",
+        "Libration"
+      ],
+      "fillIn": true,
+      "explanation": "The unit of distance called the parsec takes its name partly from this effect.",
+      "tags": [
+        "how-it-works",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-h-033",
+      "difficulty": "hard",
+      "prompt": "What is the point in a planet's orbit where it is closest to the Sun called?",
+      "answer": "Perihelion",
+      "aliases": [],
+      "distractors": [
+        "Aphelion",
+        "Perigee",
+        "Apogee"
+      ],
+      "fillIn": true,
+      "explanation": "Earth reaches this point in early January, during the northern winter.",
+      "tags": [
+        "how-it-works",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-034",
+      "difficulty": "hard",
+      "prompt": "Which gas makes up most of the atmosphere of Saturn's moon Titan?",
+      "answer": "Nitrogen",
+      "aliases": [],
+      "distractors": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Helium"
+      ],
+      "fillIn": true,
+      "explanation": "The same gas makes up most of Earth's air. Titan's atmosphere also has some methane.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-h-035",
+      "difficulty": "hard",
+      "prompt": "Which mission carried the first people to orbit the Moon, in December 1968?",
+      "answer": "Apollo 8",
+      "aliases": [],
+      "distractors": [
+        "Apollo 7",
+        "Apollo 9",
+        "Apollo 10"
+      ],
+      "fillIn": false,
+      "explanation": "The crew took the famous \"Earthrise\" photograph on Christmas Eve.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-036",
+      "difficulty": "hard",
+      "prompt": "Who commanded the Apollo 13 mission in April 1970?",
+      "answer": "Jim Lovell",
+      "aliases": [
+        "James Lovell",
+        "Lovell",
+        "James A. Lovell"
+      ],
+      "distractors": [
+        "Jack Swigert",
+        "Fred Haise",
+        "Pete Conrad"
+      ],
+      "fillIn": false,
+      "explanation": "He had already gone around the Moon on Apollo 8.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-037",
+      "difficulty": "hard",
+      "prompt": "Which astronaut made the first American spacewalk, during Gemini 4 in June 1965?",
+      "answer": "Ed White",
+      "aliases": [
+        "Edward White",
+        "Edward H. White",
+        "White"
+      ],
+      "distractors": [
+        "Jim McDivitt",
+        "Gene Cernan",
+        "Wally Schirra"
+      ],
+      "fillIn": true,
+      "explanation": "He moved around with the help of a hand-held gas gun.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-038",
+      "difficulty": "hard",
+      "prompt": "Who commanded Apollo 17 and was the last of its crew to climb back into the lunar module?",
+      "answer": "Eugene Cernan",
+      "aliases": [
+        "Gene Cernan",
+        "Cernan"
+      ],
+      "distractors": [
+        "John Young",
+        "Alan Bean",
+        "Charles Duke"
+      ],
+      "fillIn": true,
+      "explanation": "He had already come close to the Moon's surface on Apollo 10.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-039",
+      "difficulty": "hard",
+      "prompt": "Who became the first woman to command a space shuttle mission, in 1999?",
+      "answer": "Eileen Collins",
+      "aliases": [
+        "Collins"
+      ],
+      "distractors": [
+        "Pamela Melroy",
+        "Shannon Lucid",
+        "Kathryn Sullivan"
+      ],
+      "fillIn": true,
+      "explanation": "She had been the first woman to pilot a shuttle, in 1995.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-040",
+      "difficulty": "hard",
+      "prompt": "Which \"Chief Designer\" led the Soviet space program that launched Sputnik and Yuri Gagarin?",
+      "answer": "Sergei Korolev",
+      "aliases": [
+        "Korolev",
+        "Sergey Korolev",
+        "Sergei Korolyov",
+        "Korolyov"
+      ],
+      "distractors": [
+        "Valentin Glushko",
+        "Andrei Tupolev",
+        "Mikhail Tikhonravov"
+      ],
+      "fillIn": true,
+      "explanation": "His name was kept secret during his lifetime, and he was known publicly only by his title.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-041",
+      "difficulty": "hard",
+      "prompt": "Which American launched the first liquid-fueled rocket, in Massachusetts in 1926?",
+      "answer": "Robert Goddard",
+      "aliases": [
+        "Goddard",
+        "Robert H. Goddard"
+      ],
+      "distractors": [
+        "Wernher von Braun",
+        "Theodore von Kármán",
+        "Hermann Oberth"
+      ],
+      "fillIn": true,
+      "explanation": "A NASA space flight center in Maryland is named after him.",
+      "tags": [
+        "spaceflight",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-042",
+      "difficulty": "hard",
+      "prompt": "What was the name of the first space station, launched by the Soviet Union in April 1971?",
+      "answer": "Salyut 1",
+      "aliases": [
+        "Salyut"
+      ],
+      "distractors": [
+        "Mir",
+        "Skylab",
+        "Almaz"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"salute\" or \"firework\" in Russian.",
+      "tags": [
+        "spaceflight",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-043",
+      "difficulty": "hard",
+      "prompt": "In which South American territory is Kourou, the launch site of Europe's Ariane rockets?",
+      "answer": "French Guiana",
+      "aliases": [
+        "Guiana"
+      ],
+      "distractors": [
+        "Suriname",
+        "Guyana",
+        "Venezuela"
+      ],
+      "fillIn": false,
+      "explanation": "It is close to the equator, where Earth's spin gives eastbound rockets a larger boost.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-044",
+      "difficulty": "hard",
+      "prompt": "From which observatory was a coded radio message sent toward star cluster M13 in 1974?",
+      "answer": "Arecibo",
+      "aliases": [
+        "Arecibo Observatory"
+      ],
+      "distractors": [
+        "Jodrell Bank",
+        "Parkes",
+        "Green Bank"
+      ],
+      "fillIn": true,
+      "explanation": "The dish was built into a natural hollow in the hills of Puerto Rico.",
+      "tags": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-h-045",
+      "difficulty": "hard",
+      "prompt": "Pieces of which comet struck Jupiter in July 1994?",
+      "answer": "Shoemaker-Levy 9",
+      "aliases": [
+        "Shoemaker Levy",
+        "Comet Shoemaker-Levy 9"
+      ],
+      "distractors": [
+        "Hyakutake",
+        "Swift-Tuttle",
+        "Tempel 1"
+      ],
+      "fillIn": true,
+      "explanation": "The planet's gravity had already pulled it apart into a string of fragments.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the name of the enormous canyon system that stretches along the equator of Mars?",
+      "answer": "Valles Marineris",
+      "aliases": [
+        "Mariner Valley",
+        "Mariner Valleys"
+      ],
+      "distractors": [
+        "Gale Crater",
+        "Hellas Planitia",
+        "Syrtis Major"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Mariner 9, the spacecraft that revealed it in the early 1970s.",
+      "tags": [
+        "solar-system",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-h-047",
+      "difficulty": "hard",
+      "prompt": "On which Hawaiian volcano do the twin Keck telescopes stand?",
+      "answer": "Mauna Kea",
+      "aliases": [
+        "Maunakea"
+      ],
+      "distractors": [
+        "Mauna Loa",
+        "Kilauea",
+        "Haleakala"
+      ],
+      "fillIn": false,
+      "explanation": "The main mirror of each telescope is made of 36 six-sided segments.",
+      "tags": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-h-048",
+      "difficulty": "hard",
+      "prompt": "At which California observatory did Edwin Hubble use the 100-inch Hooker Telescope?",
+      "answer": "Mount Wilson",
+      "aliases": [
+        "Mount Wilson Observatory",
+        "Mt. Wilson",
+        "Mt Wilson"
+      ],
+      "distractors": [
+        "Palomar",
+        "Lick",
+        "Griffith"
+      ],
+      "fillIn": true,
+      "explanation": "George Ellery Hale founded the observatory in 1904.",
+      "tags": [
+        "telescopes",
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-h-049",
+      "difficulty": "hard",
+      "prompt": "Who became the first astronaut launched by China's own space program, in October 2003?",
+      "answer": "Yang Liwei",
+      "aliases": [
+        "Yang"
+      ],
+      "distractors": [
+        "Zhai Zhigang",
+        "Fei Junlong",
+        "Nie Haisheng"
+      ],
+      "fillIn": true,
+      "explanation": "He circled Earth 14 times aboard Shenzhou 5.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-h-050",
+      "difficulty": "hard",
+      "prompt": "Which space shuttle was named after a ship commanded by James Cook and first flew in 1992?",
+      "answer": "Endeavour",
+      "aliases": [
+        "Endeavor"
+      ],
+      "distractors": [
+        "Discovery",
+        "Atlantis",
+        "Challenger"
+      ],
+      "fillIn": true,
+      "explanation": "American schoolchildren suggested the name in a national competition.",
+      "tags": [
+        "names",
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-x-001",
+      "difficulty": "expert",
+      "prompt": "Which American astronomer discovered the two moons of Mars in 1877?",
+      "answer": "Asaph Hall",
+      "aliases": [
+        "Hall"
+      ],
+      "distractors": [
+        "Edward Barnard",
+        "William Pickering",
+        "Simon Newcomb"
+      ],
+      "fillIn": false,
+      "explanation": "He found them with the large refracting telescope of the US Naval Observatory in Washington.",
+      "tags": [
+        "astronomers",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-x-002",
+      "difficulty": "expert",
+      "prompt": "Which cosmonaut became the first woman to walk in space, in July 1984?",
+      "answer": "Svetlana Savitskaya",
+      "aliases": [
+        "Savitskaya"
+      ],
+      "distractors": [
+        "Valentina Tereshkova",
+        "Yelena Kondakova",
+        "Kathryn Sullivan"
+      ],
+      "fillIn": true,
+      "explanation": "She worked outside the Salyut 7 station and tried out a welding tool.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Russian schoolteacher published a famous equation of rocket motion in 1903?",
+      "answer": "Konstantin Tsiolkovsky",
+      "aliases": [
+        "Tsiolkovsky",
+        "Tsiolkovskiy",
+        "Tsiolkovskii"
+      ],
+      "distractors": [
+        "Sergei Korolev",
+        "Friedrich Zander",
+        "Valentin Glushko"
+      ],
+      "fillIn": true,
+      "explanation": "He taught in Kaluga, where a museum of space history bears his name.",
+      "tags": [
+        "spaceflight",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-x-004",
+      "difficulty": "expert",
+      "prompt": "Which geologist walked on the Moon as a member of the Apollo 17 crew?",
+      "answer": "Harrison Schmitt",
+      "aliases": [
+        "Schmitt",
+        "Jack Schmitt",
+        "Harrison \"Jack\" Schmitt"
+      ],
+      "distractors": [
+        "Ronald Evans",
+        "Edgar Mitchell",
+        "Stuart Roosa"
+      ],
+      "fillIn": false,
+      "explanation": "He later served one term as a United States senator from New Mexico.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-x-005",
+      "difficulty": "expert",
+      "prompt": "Whose 1925 thesis showed that stars are made mostly of hydrogen and helium?",
+      "answer": "Cecilia Payne-Gaposchkin",
+      "aliases": [
+        "Cecilia Payne",
+        "Payne",
+        "Payne-Gaposchkin"
+      ],
+      "distractors": [
+        "Annie Jump Cannon",
+        "Henrietta Swan Leavitt",
+        "Antonia Maury"
+      ],
+      "fillIn": true,
+      "explanation": "In 1956 she became the first woman promoted to full professor from within Harvard's faculty.",
+      "tags": [
+        "astronomers",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-006",
+      "difficulty": "expert",
+      "prompt": "Which Harvard astronomer arranged the star classes in the order O, B, A, F, G, K, M?",
+      "answer": "Annie Jump Cannon",
+      "aliases": [
+        "Annie Cannon",
+        "Cannon"
+      ],
+      "distractors": [
+        "Williamina Fleming",
+        "Maria Mitchell",
+        "Vera Rubin"
+      ],
+      "fillIn": true,
+      "explanation": "She classified several hundred thousand stars in the course of her career.",
+      "tags": [
+        "astronomers",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-007",
+      "difficulty": "expert",
+      "prompt": "Which English brewer and amateur astronomer discovered Neptune's moon Triton in 1846?",
+      "answer": "William Lassell",
+      "aliases": [
+        "Lassell"
+      ],
+      "distractors": [
+        "John Couch Adams",
+        "George Airy",
+        "James Challis"
+      ],
+      "fillIn": false,
+      "explanation": "He found it just 17 days after the planet itself was discovered.",
+      "tags": [
+        "astronomers",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Swiss astronomer inferred unseen \"dark matter\" in the Coma Cluster in 1933?",
+      "answer": "Fritz Zwicky",
+      "aliases": [
+        "Zwicky"
+      ],
+      "distractors": [
+        "Walter Baade",
+        "Jan Oort",
+        "Knut Lundmark"
+      ],
+      "fillIn": true,
+      "explanation": "He worked at the California Institute of Technology.",
+      "tags": [
+        "astronomers",
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-x-009",
+      "difficulty": "expert",
+      "prompt": "Which Bell Labs engineer first detected radio waves from the Milky Way in the early 1930s?",
+      "answer": "Karl Jansky",
+      "aliases": [
+        "Jansky",
+        "Karl Guthe Jansky"
+      ],
+      "distractors": [
+        "Arno Penzias",
+        "Bernard Lovell",
+        "Martin Ryle"
+      ],
+      "fillIn": true,
+      "explanation": "A unit used to measure the strength of radio sources is named after him.",
+      "tags": [
+        "astronomers",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "spc-x-010",
+      "difficulty": "expert",
+      "prompt": "Who built a radio telescope dish in his yard in Wheaton, Illinois, in 1937?",
+      "answer": "Grote Reber",
+      "aliases": [
+        "Reber"
+      ],
+      "distractors": [
+        "Frank Drake",
+        "John Kraus",
+        "Bernard Lovell"
+      ],
+      "fillIn": false,
+      "explanation": "He used it to make early radio maps of the sky.",
+      "tags": [
+        "telescopes",
+        "astronomers"
+      ]
+    },
+    {
+      "id": "spc-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Dutch-born astronomer worked out in 1963 that the quasar 3C 273 is extremely distant?",
+      "answer": "Maarten Schmidt",
+      "aliases": [
+        "Schmidt"
+      ],
+      "distractors": [
+        "Jan Oort",
+        "Gerard Kuiper",
+        "Bart Bok"
+      ],
+      "fillIn": false,
+      "explanation": "He recognized ordinary hydrogen lines in its spectrum, shifted far toward the red.",
+      "tags": [
+        "astronomers",
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-x-012",
+      "difficulty": "expert",
+      "prompt": "Who published the first reliable distance to a star other than the Sun, 61 Cygni, in 1838?",
+      "answer": "Friedrich Bessel",
+      "aliases": [
+        "Bessel",
+        "Friedrich Wilhelm Bessel"
+      ],
+      "distractors": [
+        "Wilhelm Struve",
+        "Thomas Henderson",
+        "Joseph von Fraunhofer"
+      ],
+      "fillIn": true,
+      "explanation": "He directed the observatory at Königsberg in Prussia.",
+      "tags": [
+        "astronomers",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-013",
+      "difficulty": "expert",
+      "prompt": "Which Danish astronomer used eclipses of Jupiter's moon Io to show in 1676 that light has a finite speed?",
+      "answer": "Ole Rømer",
+      "aliases": [
+        "Rømer",
+        "Roemer",
+        "Ole Roemer",
+        "Ole Christensen Rømer"
+      ],
+      "distractors": [
+        "Tycho Brahe",
+        "Christiaan Huygens",
+        "Caspar Bartholin"
+      ],
+      "fillIn": true,
+      "explanation": "He was working at the Paris Observatory at the time.",
+      "tags": [
+        "astronomers",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-x-014",
+      "difficulty": "expert",
+      "prompt": "Which Persian astronomer described the Andromeda Galaxy as a \"small cloud\" in his tenth-century Book of Fixed Stars?",
+      "answer": "al-Sufi",
+      "aliases": [
+        "Abd al-Rahman al-Sufi",
+        "Azophi",
+        "Abd ar-Rahman as-Sufi",
+        "as-Sufi"
+      ],
+      "distractors": [
+        "al-Battani",
+        "Ulugh Beg",
+        "Nasir al-Din al-Tusi"
+      ],
+      "fillIn": true,
+      "explanation": "His name in Latin, Azophi, was given to a crater on the Moon.",
+      "tags": [
+        "astronomers",
+        "deep-sky"
+      ]
+    },
+    {
+      "id": "spc-x-015",
+      "difficulty": "expert",
+      "prompt": "What is the distance from a planet inside which tides would pull a loosely held moon apart?",
+      "answer": "The Roche limit",
+      "aliases": [
+        "Roche radius"
+      ],
+      "distractors": [
+        "The Hill sphere",
+        "The Lagrange point",
+        "The heliopause"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the French astronomer Édouard Roche.",
+      "tags": [
+        "how-it-works",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-016",
+      "difficulty": "expert",
+      "prompt": "What is the nearly straight-line arrangement of three bodies, such as the Sun, Earth and Moon, called?",
+      "answer": "Syzygy",
+      "aliases": [],
+      "distractors": [
+        "Libration",
+        "Precession",
+        "Quadrature"
+      ],
+      "fillIn": true,
+      "explanation": "The Sun, Earth and Moon come roughly into this kind of line at every new moon and full moon.",
+      "tags": [
+        "how-it-works",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the figure-eight traced by the Sun's position at the same clock time through the year?",
+      "answer": "Analemma",
+      "aliases": [],
+      "distractors": [
+        "Ecliptic",
+        "Meridian",
+        "Terminator"
+      ],
+      "fillIn": true,
+      "explanation": "Its shape comes from Earth's tilt and its slightly oval orbit.",
+      "tags": [
+        "how-it-works",
+        "solar-system"
+      ]
+    },
+    {
+      "id": "spc-x-018",
+      "difficulty": "expert",
+      "prompt": "Which German's 1603 atlas Uranometria began labeling stars with Greek letters, as in Alpha Centauri?",
+      "answer": "Johann Bayer",
+      "aliases": [
+        "Bayer"
+      ],
+      "distractors": [
+        "Johann Bode",
+        "Johannes Hevelius",
+        "Simon Marius"
+      ],
+      "fillIn": false,
+      "explanation": "He was a lawyer in Augsburg by profession.",
+      "tags": [
+        "astronomers",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-019",
+      "difficulty": "expert",
+      "prompt": "Which French astronomer named 14 southern constellations, among them the Microscope and the Air Pump?",
+      "answer": "Nicolas-Louis de Lacaille",
+      "aliases": [
+        "Lacaille",
+        "Nicolas Louis de Lacaille",
+        "de Lacaille",
+        "La Caille"
+      ],
+      "distractors": [
+        "Charles Messier",
+        "Joseph-Nicolas Delisle",
+        "Pierre Méchain"
+      ],
+      "fillIn": true,
+      "explanation": "He observed from the Cape of Good Hope in the early 1750s.",
+      "tags": [
+        "astronomers",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-020",
+      "difficulty": "expert",
+      "prompt": "Which ancient constellation was broken up into Carina, Puppis and Vela?",
+      "answer": "Argo Navis",
+      "aliases": [
+        "Argo"
+      ],
+      "distractors": [
+        "Quadrans Muralis",
+        "Antinous",
+        "Taurus Poniatovii"
+      ],
+      "fillIn": true,
+      "explanation": "The three modern names stand for the keel, the stern and the sails of a ship.",
+      "tags": [
+        "stars",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-021",
+      "difficulty": "expert",
+      "prompt": "Which nearby red dwarf in Ophiuchus was found in 1916 to move across our sky unusually fast?",
+      "answer": "Barnard's Star",
+      "aliases": [
+        "Barnard Star",
+        "Barnards Star"
+      ],
+      "distractors": [
+        "Wolf 359",
+        "Lalande 21185",
+        "Ross 128"
+      ],
+      "fillIn": true,
+      "explanation": "It moves by about the width of the full Moon every 180 years or so.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-022",
+      "difficulty": "expert",
+      "prompt": "Which star at the head of Cygnus is seen through a small telescope as a gold and blue pair?",
+      "answer": "Albireo",
+      "aliases": [
+        "Beta Cygni"
+      ],
+      "distractors": [
+        "Deneb",
+        "Sadr",
+        "Vega"
+      ],
+      "fillIn": true,
+      "explanation": "It marks the beak of the swan.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-023",
+      "difficulty": "expert",
+      "prompt": "Alcor is the faint naked-eye companion of which star in the handle of the Big Dipper?",
+      "answer": "Mizar",
+      "aliases": [],
+      "distractors": [
+        "Dubhe",
+        "Merak",
+        "Alkaid"
+      ],
+      "fillIn": false,
+      "explanation": "The pair have been called the Horse and Rider.",
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-024",
+      "difficulty": "expert",
+      "prompt": "Which bright globular cluster was once cataloged as a single star in Centaurus?",
+      "answer": "Omega Centauri",
+      "aliases": [
+        "NGC 5139"
+      ],
+      "distractors": [
+        "47 Tucanae",
+        "Messier 13",
+        "Messier 22"
+      ],
+      "fillIn": true,
+      "explanation": "It still carries the star-style name Johann Bayer gave it.",
+      "tags": [
+        "deep-sky",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-025",
+      "difficulty": "expert",
+      "prompt": "What is the name of the huge impact basin on Mercury whose Latin name refers to heat?",
+      "answer": "Caloris Basin",
+      "aliases": [
+        "Caloris",
+        "Caloris Planitia"
+      ],
+      "distractors": [
+        "Hellas Basin",
+        "Orientale Basin",
+        "Argyre Basin"
+      ],
+      "fillIn": true,
+      "explanation": "It lies near one of the two spots where the Sun is overhead when Mercury is closest to it.",
+      "tags": [
+        "solar-system",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-026",
+      "difficulty": "expert",
+      "prompt": "Which comet is the source of the Perseid meteor shower?",
+      "answer": "Swift-Tuttle",
+      "aliases": [
+        "Comet Swift-Tuttle",
+        "109P/Swift-Tuttle"
+      ],
+      "distractors": [
+        "Tempel-Tuttle",
+        "Encke",
+        "Halley's Comet"
+      ],
+      "fillIn": true,
+      "explanation": "Two American astronomers found it separately in July 1862.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-x-027",
+      "difficulty": "expert",
+      "prompt": "Which asteroid is the parent body of the Geminid meteor shower?",
+      "answer": "Phaethon",
+      "aliases": [
+        "3200 Phaethon"
+      ],
+      "distractors": [
+        "Apophis",
+        "Icarus",
+        "Vesta"
+      ],
+      "fillIn": true,
+      "explanation": "It was found in 1983 in images from the infrared satellite IRAS.",
+      "tags": [
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-x-028",
+      "difficulty": "expert",
+      "prompt": "Which dwarf planet, found shortly after Easter in 2005, is named after a creator god of Easter Island?",
+      "answer": "Makemake",
+      "aliases": [],
+      "distractors": [
+        "Haumea",
+        "Sedna",
+        "Quaoar"
+      ],
+      "fillIn": true,
+      "explanation": "Before it was named, its discoverers nicknamed it \"Easterbunny\".",
+      "tags": [
+        "small-bodies",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-029",
+      "difficulty": "expert",
+      "prompt": "Which fast-spinning, egg-shaped dwarf planet is named after a Hawaiian goddess?",
+      "answer": "Haumea",
+      "aliases": [],
+      "distractors": [
+        "Makemake",
+        "Sedna",
+        "Orcus"
+      ],
+      "fillIn": true,
+      "explanation": "It turns once in about four hours, and its two moons are named after the goddess's daughters.",
+      "tags": [
+        "small-bodies",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-030",
+      "difficulty": "expert",
+      "prompt": "Which NASA mission brought dust from Comet Wild 2 back to Earth in 2006?",
+      "answer": "Stardust",
+      "aliases": [],
+      "distractors": [
+        "Genesis",
+        "Deep Impact",
+        "Hayabusa"
+      ],
+      "fillIn": true,
+      "explanation": "It caught the particles in a very light material called aerogel.",
+      "tags": [
+        "robotic-missions",
+        "small-bodies"
+      ]
+    },
+    {
+      "id": "spc-x-031",
+      "difficulty": "expert",
+      "prompt": "Which NASA probe's capsule crashed in the Utah desert in 2004 with samples of the solar wind?",
+      "answer": "Genesis",
+      "aliases": [],
+      "distractors": [
+        "Stardust",
+        "Ulysses",
+        "Contour"
+      ],
+      "fillIn": true,
+      "explanation": "Its parachutes failed to open, but scientists still recovered usable samples.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-x-032",
+      "difficulty": "expert",
+      "prompt": "From which asteroid did Japan's first Hayabusa probe return grains to Earth in 2010?",
+      "answer": "Itokawa",
+      "aliases": [
+        "25143 Itokawa"
+      ],
+      "distractors": [
+        "Ryugu",
+        "Bennu",
+        "Eros"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Hideo Itokawa, a pioneer of Japanese rocketry.",
+      "tags": [
+        "small-bodies",
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-x-033",
+      "difficulty": "expert",
+      "prompt": "Which Soviet probe took the first photographs of the far side of the Moon, in October 1959?",
+      "answer": "Luna 3",
+      "aliases": [],
+      "distractors": [
+        "Luna 1",
+        "Luna 9",
+        "Zond 5"
+      ],
+      "fillIn": false,
+      "explanation": "It developed its film on board, then scanned the pictures and sent them by radio.",
+      "tags": [
+        "robotic-missions",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-x-034",
+      "difficulty": "expert",
+      "prompt": "What was the name of the eight-wheeled Soviet rover that began driving on the Moon in November 1970?",
+      "answer": "Lunokhod 1",
+      "aliases": [
+        "Lunokhod"
+      ],
+      "distractors": [
+        "Sojourner",
+        "Marsokhod",
+        "Yutu"
+      ],
+      "fillIn": true,
+      "explanation": "Operators on Earth steered it by remote control for most of a year.",
+      "tags": [
+        "robotic-missions",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-x-035",
+      "difficulty": "expert",
+      "prompt": "Which joint ESA and NASA probe, launched in 1990, flew over the poles of the Sun?",
+      "answer": "Ulysses",
+      "aliases": [],
+      "distractors": [
+        "SOHO",
+        "Helios",
+        "Giotto"
+      ],
+      "fillIn": true,
+      "explanation": "It used Jupiter's gravity to swing out of the plane in which the planets orbit.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Japanese spacecraft unfurled a solar sail on its way toward Venus in 2010?",
+      "answer": "IKAROS",
+      "aliases": [],
+      "distractors": [
+        "Akatsuki",
+        "Hayabusa",
+        "Hiten"
+      ],
+      "fillIn": false,
+      "explanation": "It was launched on the same rocket as the Venus probe Akatsuki.",
+      "tags": [
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-x-037",
+      "difficulty": "expert",
+      "prompt": "Which ESA satellite, launched in 1989, measured the positions of more than 100,000 stars?",
+      "answer": "Hipparcos",
+      "aliases": [],
+      "distractors": [
+        "Uhuru",
+        "Planck",
+        "Herschel"
+      ],
+      "fillIn": false,
+      "explanation": "Its name echoes that of the Greek astronomer Hipparchus, who compiled an early star catalog.",
+      "tags": [
+        "telescopes",
+        "stars"
+      ]
+    },
+    {
+      "id": "spc-x-038",
+      "difficulty": "expert",
+      "prompt": "Which X-ray satellite launched off the coast of Kenya in 1970 has a Swahili name meaning \"freedom\"?",
+      "answer": "Uhuru",
+      "aliases": [
+        "SAS-1",
+        "Small Astronomical Satellite 1"
+      ],
+      "distractors": [
+        "Ariel",
+        "Einstein",
+        "Rosat"
+      ],
+      "fillIn": true,
+      "explanation": "It was launched on the anniversary of Kenya's independence.",
+      "tags": [
+        "telescopes",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-039",
+      "difficulty": "expert",
+      "prompt": "Which NASA satellite, launched in 1989, first mapped tiny ripples in the Big Bang's leftover glow?",
+      "answer": "COBE",
+      "aliases": [
+        "Cosmic Background Explorer"
+      ],
+      "distractors": [
+        "WMAP",
+        "Planck",
+        "IRAS"
+      ],
+      "fillIn": true,
+      "explanation": "John Mather and George Smoot shared the 2006 Nobel Prize in Physics for the work.",
+      "tags": [
+        "telescopes",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-x-040",
+      "difficulty": "expert",
+      "prompt": "Which cartoon character gave his name to the Apollo 10 lunar module?",
+      "answer": "Snoopy",
+      "aliases": [],
+      "distractors": [
+        "Charlie Brown",
+        "Woodstock",
+        "Mickey Mouse"
+      ],
+      "fillIn": true,
+      "explanation": "The command module was called Charlie Brown.",
+      "tags": [
+        "spaceflight",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-041",
+      "difficulty": "expert",
+      "prompt": "Which moon of Saturn has one side as dark as coal and the other bright as snow?",
+      "answer": "Iapetus",
+      "aliases": [],
+      "distractors": [
+        "Rhea",
+        "Dione",
+        "Tethys"
+      ],
+      "fillIn": true,
+      "explanation": "Giovanni Cassini noticed that he could see it on only one side of the planet.",
+      "tags": [
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-x-042",
+      "difficulty": "expert",
+      "prompt": "Which iron mineral is concentrated in the \"blueberries\" that the rover Opportunity found on Mars?",
+      "answer": "Hematite",
+      "aliases": [
+        "Haematite",
+        "Gray hematite",
+        "Grey hematite"
+      ],
+      "distractors": [
+        "Olivine",
+        "Pyrite",
+        "Gypsum"
+      ],
+      "fillIn": true,
+      "explanation": "On Earth this mineral often forms in the presence of water.",
+      "tags": [
+        "solar-system",
+        "robotic-missions"
+      ]
+    },
+    {
+      "id": "spc-x-043",
+      "difficulty": "expert",
+      "prompt": "Which mountain range, the highest on Venus, is named after a Scottish physicist?",
+      "answer": "Maxwell Montes",
+      "aliases": [
+        "Maxwell",
+        "Maxwell Mountains"
+      ],
+      "distractors": [
+        "Freyja Montes",
+        "Akna Montes",
+        "Danu Montes"
+      ],
+      "fillIn": true,
+      "explanation": "Almost all other features on Venus are named after women or goddesses.",
+      "tags": [
+        "solar-system",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-044",
+      "difficulty": "expert",
+      "prompt": "What are the sparsely filled zones in the asteroid belt caused by Jupiter's gravity called?",
+      "answer": "Kirkwood gaps",
+      "aliases": [
+        "Kirkwood gap"
+      ],
+      "distractors": [
+        "Cassini divisions",
+        "Encke gaps",
+        "Hill spheres"
+      ],
+      "fillIn": true,
+      "explanation": "They are named after the American astronomer who noticed them in the 19th century.",
+      "tags": [
+        "small-bodies",
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the cycle of about 18 years after which very similar eclipses repeat called?",
+      "answer": "The saros",
+      "aliases": [
+        "Saros cycle"
+      ],
+      "distractors": [
+        "The Metonic cycle",
+        "The Callippic cycle",
+        "The Sothic cycle"
+      ],
+      "fillIn": true,
+      "explanation": "Eclipses one cycle apart fall about 120 degrees of longitude farther west.",
+      "tags": [
+        "how-it-works"
+      ]
+    },
+    {
+      "id": "spc-x-046",
+      "difficulty": "expert",
+      "prompt": "Which Apollo 15 astronaut dropped a hammer and a feather on the Moon to test Galileo's idea about falling?",
+      "answer": "David Scott",
+      "aliases": [
+        "Dave Scott",
+        "Scott",
+        "David R. Scott"
+      ],
+      "distractors": [
+        "Jim Irwin",
+        "Alfred Worden",
+        "Alan Bean"
+      ],
+      "fillIn": true,
+      "explanation": "With no air to slow the feather, the two objects hit the ground together.",
+      "tags": [
+        "spaceflight",
+        "moons"
+      ]
+    },
+    {
+      "id": "spc-x-047",
+      "difficulty": "expert",
+      "prompt": "Which cosmonaut flew Vostok 2 in August 1961 and spent more than a day in orbit?",
+      "answer": "Gherman Titov",
+      "aliases": [
+        "Titov",
+        "German Titov"
+      ],
+      "distractors": [
+        "Andriyan Nikolayev",
+        "Pavel Popovich",
+        "Valery Bykovsky"
+      ],
+      "fillIn": false,
+      "explanation": "He was 25 years old when he flew.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-x-048",
+      "difficulty": "expert",
+      "prompt": "Which cosmonaut from Czechoslovakia flew to the Salyut 6 station in March 1978?",
+      "answer": "Vladimír Remek",
+      "aliases": [
+        "Remek"
+      ],
+      "distractors": [
+        "Mirosław Hermaszewski",
+        "Sigmund Jähn",
+        "Bertalan Farkas"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first person in space who was from neither the Soviet Union nor the United States.",
+      "tags": [
+        "spaceflight"
+      ]
+    },
+    {
+      "id": "spc-x-049",
+      "difficulty": "expert",
+      "prompt": "What was the name of the first module of the International Space Station, launched in November 1998?",
+      "answer": "Zarya",
+      "aliases": [],
+      "distractors": [
+        "Unity",
+        "Zvezda",
+        "Destiny"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"dawn\" or \"sunrise\" in Russian.",
+      "tags": [
+        "spaceflight",
+        "names"
+      ]
+    },
+    {
+      "id": "spc-x-050",
+      "difficulty": "expert",
+      "prompt": "The four main telescopes of the Very Large Telescope in Chile have names from which Indigenous language?",
+      "answer": "Mapuche",
+      "aliases": [
+        "Mapudungun",
+        "Mapuzugun"
+      ],
+      "distractors": [
+        "Quechua",
+        "Aymara",
+        "Guarani"
+      ],
+      "fillIn": true,
+      "explanation": "The names, such as Antu and Yepun, refer to the Sun, the Moon, the Southern Cross and Venus.",
+      "tags": [
+        "telescopes",
+        "names"
+      ]
+    }
+  ]
+}

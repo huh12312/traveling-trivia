@@ -1,0 +1,3946 @@
+{
+  "id": "friends",
+  "name": "Friends",
+  "category": "tv",
+  "description": "Six friends, one coffee house and ten seasons of New York apartments, jobs, weddings and mishaps.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "frd-e-001",
+      "difficulty": "easy",
+      "prompt": "What is Ross's scientific profession?",
+      "answer": "Paleontologist",
+      "aliases": [
+        "Palaeontologist",
+        "Paleontology",
+        "Palaeontology"
+      ],
+      "distractors": [
+        "Astronomer",
+        "Botanist",
+        "Physicist"
+      ],
+      "fillIn": true,
+      "explanation": "He works at a museum and later teaches at a university.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-e-002",
+      "difficulty": "easy",
+      "prompt": "What does Monica do for a living?",
+      "answer": "Chef",
+      "aliases": [
+        "Cook",
+        "Head chef"
+      ],
+      "distractors": [
+        "Florist",
+        "Architect",
+        "Accountant"
+      ],
+      "fillIn": true,
+      "explanation": "She runs the kitchens of several New York restaurants during the series.",
+      "tags": [
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-e-003",
+      "difficulty": "easy",
+      "prompt": "Which instrument does Phoebe usually play when she performs in the coffee house?",
+      "answer": "Guitar",
+      "aliases": [
+        "Acoustic guitar"
+      ],
+      "distractors": [
+        "Accordion",
+        "Banjo",
+        "Harmonica"
+      ],
+      "fillIn": true,
+      "explanation": "She writes her own songs and also plays them on the street.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-004",
+      "difficulty": "easy",
+      "prompt": "What is the title of Phoebe's best-known song, about an unpopular pet?",
+      "answer": "Smelly Cat",
+      "aliases": [],
+      "distractors": [
+        "Stray Cat Strut",
+        "Hound Dog",
+        "Honky Cat"
+      ],
+      "fillIn": true,
+      "explanation": "A record producer turns it into a music video in season 2.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-005",
+      "difficulty": "easy",
+      "prompt": "In which daytime soap opera does Joey get his big break in season 2?",
+      "answer": "Days of Our Lives",
+      "aliases": [],
+      "distractors": [
+        "General Hospital",
+        "One Life to Live",
+        "Guiding Light"
+      ],
+      "fillIn": true,
+      "explanation": "The show loses patience with him after he boasts in a magazine interview.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the name of the soap opera doctor played by Joey?",
+      "answer": "Dr. Drake Ramoray",
+      "aliases": [
+        "Drake Ramoray",
+        "Dr. Ramoray",
+        "Ramoray",
+        "Drake"
+      ],
+      "distractors": [
+        "Dr. Mark Greene",
+        "Dr. Doug Ross",
+        "Dr. Derek Shepherd"
+      ],
+      "fillIn": true,
+      "explanation": "The character is a neurosurgeon.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-e-007",
+      "difficulty": "easy",
+      "prompt": "Which on-and-off girlfriend of Chandler is known for her nasal voice and machine-gun laugh?",
+      "answer": "Janice",
+      "aliases": [],
+      "distractors": [
+        "Joanna",
+        "Kathy",
+        "Aurora"
+      ],
+      "fillIn": false,
+      "explanation": "She turns up in every one of the ten seasons, if only as a voice on a tape.",
+      "tags": [
+        "chandler",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-008",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Marcel, the pet Ross keeps in season 1?",
+      "answer": "A monkey",
+      "aliases": [
+        "Capuchin monkey",
+        "Capuchin"
+      ],
+      "distractors": [
+        "A parrot",
+        "An iguana",
+        "A ferret"
+      ],
+      "fillIn": true,
+      "explanation": "Ross has to give him up when the animal reaches maturity.",
+      "tags": [
+        "ross",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-009",
+      "difficulty": "easy",
+      "prompt": "Which two birds do Joey and Chandler keep as pets?",
+      "answer": "A chick and a duck",
+      "aliases": [
+        "Duck and chick",
+        "Chicken and duck",
+        "Duck and chicken",
+        "Rooster and duck"
+      ],
+      "distractors": [
+        "A parrot and a canary",
+        "A goose and a pigeon",
+        "An owl and a crow"
+      ],
+      "fillIn": true,
+      "explanation": "The birds arrive in season 3, and one of them grows up into a noisy rooster.",
+      "tags": [
+        "objects",
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-e-010",
+      "difficulty": "easy",
+      "prompt": "What is the name of Ross's first wife, who left him for Susan?",
+      "answer": "Carol",
+      "aliases": [
+        "Carol Willick"
+      ],
+      "distractors": [
+        "Emily",
+        "Julie",
+        "Mindy"
+      ],
+      "fillIn": false,
+      "explanation": "She and Susan raise a son with Ross's help.",
+      "tags": [
+        "ross",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-011",
+      "difficulty": "easy",
+      "prompt": "What is the name of Ross's son?",
+      "answer": "Ben",
+      "aliases": [
+        "Ben Geller"
+      ],
+      "distractors": [
+        "Jack",
+        "Frank",
+        "Max"
+      ],
+      "fillIn": false,
+      "explanation": "He is born near the end of season 1.",
+      "tags": [
+        "ross",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-012",
+      "difficulty": "easy",
+      "prompt": "What do Ross and Rachel name their baby daughter?",
+      "answer": "Emma",
+      "aliases": [
+        "Emma Geller-Green"
+      ],
+      "distractors": [
+        "Isabella",
+        "Delilah",
+        "Ruth"
+      ],
+      "fillIn": true,
+      "explanation": "She is born at the end of season 8.",
+      "tags": [
+        "storylines",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-013",
+      "difficulty": "easy",
+      "prompt": "How are Ross and Monica related?",
+      "answer": "Brother and sister",
+      "aliases": [
+        "Siblings",
+        "Sister and brother",
+        "They are siblings"
+      ],
+      "distractors": [
+        "Cousins",
+        "Uncle and niece",
+        "Stepbrother and stepsister"
+      ],
+      "fillIn": true,
+      "explanation": "Ross is the older of the two, and their mother clearly favors him.",
+      "tags": [
+        "monica",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the name of Phoebe's identical twin?",
+      "answer": "Ursula",
+      "aliases": [
+        "Ursula Buffay"
+      ],
+      "distractors": [
+        "Lily",
+        "Alice",
+        "Leslie"
+      ],
+      "fillIn": true,
+      "explanation": "The sisters do not get along well.",
+      "tags": [
+        "phoebe",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-015",
+      "difficulty": "easy",
+      "prompt": "In which city do the six friends live?",
+      "answer": "New York City",
+      "aliases": [
+        "New York",
+        "NYC",
+        "Manhattan",
+        "New York, New York"
+      ],
+      "distractors": [
+        "Chicago",
+        "Boston",
+        "Philadelphia"
+      ],
+      "fillIn": true,
+      "explanation": "Their favorite coffee house is a short walk from most of their homes.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "frd-e-016",
+      "difficulty": "easy",
+      "prompt": "In which European city does Ross marry Emily in season 4?",
+      "answer": "London",
+      "aliases": [],
+      "distractors": [
+        "Dublin",
+        "Edinburgh",
+        "Rome"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe misses the trip because she is too far along in her pregnancy to fly.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-017",
+      "difficulty": "easy",
+      "prompt": "In which city do Ross and Rachel get married on impulse in season 5?",
+      "answer": "Las Vegas",
+      "aliases": [
+        "Vegas"
+      ],
+      "distractors": [
+        "Atlantic City",
+        "Reno",
+        "Miami"
+      ],
+      "fillIn": true,
+      "explanation": "Neither of them remembers the ceremony the next morning.",
+      "tags": [
+        "places",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-018",
+      "difficulty": "easy",
+      "prompt": "What mistake does Ross make at the altar in the season 4 finale?",
+      "answer": "He says the wrong name",
+      "aliases": [
+        "Says the wrong name",
+        "Wrong name",
+        "Says Rachel's name"
+      ],
+      "distractors": [
+        "He loses the ring",
+        "He faints",
+        "He laughs out loud"
+      ],
+      "fillIn": false,
+      "explanation": "The minister has to ask whether he should go on.",
+      "tags": [
+        "ross",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-019",
+      "difficulty": "easy",
+      "prompt": "Which blond coffee house manager has a long-running crush on Rachel?",
+      "answer": "Gunther",
+      "aliases": [],
+      "distractors": [
+        "Gavin",
+        "Barry",
+        "Joshua"
+      ],
+      "fillIn": true,
+      "explanation": "He finally admits his feelings to her in the last episode.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-020",
+      "difficulty": "easy",
+      "prompt": "Which household chore is Monica famously obsessed with?",
+      "answer": "Cleaning",
+      "aliases": [
+        "Tidying",
+        "Tidying up",
+        "Cleaning up",
+        "Cleanliness",
+        "Neatness",
+        "Organizing",
+        "Organising"
+      ],
+      "distractors": [
+        "Gardening",
+        "Knitting",
+        "Painting"
+      ],
+      "fillIn": true,
+      "explanation": "In season 8 Chandler finds that even she keeps a locked closet full of clutter.",
+      "tags": [
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-e-021",
+      "difficulty": "easy",
+      "prompt": "What job does Rachel take at the coffee house in season 1?",
+      "answer": "Waitress",
+      "aliases": [
+        "Waiter",
+        "Server",
+        "Waiting tables"
+      ],
+      "distractors": [
+        "Cashier",
+        "Pastry chef",
+        "Cleaner"
+      ],
+      "fillIn": true,
+      "explanation": "It is the first job she has ever had.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-e-022",
+      "difficulty": "easy",
+      "prompt": "What is Rachel wearing when she first walks into the coffee house in the pilot?",
+      "answer": "A wedding dress",
+      "aliases": [
+        "Wedding gown",
+        "Bridal gown",
+        "Her wedding dress"
+      ],
+      "distractors": [
+        "A cheerleader uniform",
+        "A ski suit",
+        "A nurse's uniform"
+      ],
+      "fillIn": true,
+      "explanation": "She has just run away from her own wedding.",
+      "tags": [
+        "rachel",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-023",
+      "difficulty": "easy",
+      "prompt": "What does Phoebe do for a living?",
+      "answer": "Masseuse",
+      "aliases": [
+        "Massage therapist",
+        "Massages",
+        "Gives massages",
+        "Massage"
+      ],
+      "distractors": [
+        "Hairdresser",
+        "Fortune teller",
+        "Dog walker"
+      ],
+      "fillIn": true,
+      "explanation": "In season 9 she admits to working at a chain she had told her friends to avoid.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-e-024",
+      "difficulty": "easy",
+      "prompt": "What is Joey's favorite chat-up line?",
+      "answer": "How you doin'?",
+      "aliases": [
+        "How you doing",
+        "How are you doing"
+      ],
+      "distractors": [
+        "What's up, buttercup?",
+        "Hey there, good-looking",
+        "Come here often?"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel's assistant Tag later borrows the line in season 7.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-e-025",
+      "difficulty": "easy",
+      "prompt": "What does Joey famously refuse to share with a date?",
+      "answer": "Food",
+      "aliases": [
+        "His food"
+      ],
+      "distractors": [
+        "Money",
+        "His umbrella",
+        "His phone number"
+      ],
+      "fillIn": true,
+      "explanation": "A season 10 date annoys him by reaching over to his plate.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-e-026",
+      "difficulty": "easy",
+      "prompt": "What is the name of the older eye doctor Monica dates in season 2?",
+      "answer": "Richard",
+      "aliases": [
+        "Richard Burke",
+        "Dr. Richard Burke",
+        "Dr. Burke"
+      ],
+      "distractors": [
+        "Roger",
+        "Russell",
+        "Raymond"
+      ],
+      "fillIn": true,
+      "explanation": "He is a close friend of her father.",
+      "tags": [
+        "monica",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-027",
+      "difficulty": "easy",
+      "prompt": "Ross insists for years that he and Rachel were on a what?",
+      "answer": "Break",
+      "aliases": [
+        "On a break"
+      ],
+      "distractors": [
+        "Diet",
+        "Mission",
+        "Roll"
+      ],
+      "fillIn": true,
+      "explanation": "The argument starts in season 3 and is mentioned in the final episode too.",
+      "tags": [
+        "ross",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-028",
+      "difficulty": "easy",
+      "prompt": "What does Monica put on her head to make Chandler laugh in a season 5 Thanksgiving episode?",
+      "answer": "A turkey",
+      "aliases": [
+        "Raw turkey",
+        "Thanksgiving turkey"
+      ],
+      "distractors": [
+        "A pumpkin",
+        "A mixing bowl",
+        "A pie"
+      ],
+      "fillIn": true,
+      "explanation": "She adds a hat and a big pair of glasses.",
+      "tags": [
+        "monica",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-029",
+      "difficulty": "easy",
+      "prompt": "Which word does Ross shout over and over as he moves a couch up a staircase in season 5?",
+      "answer": "Pivot",
+      "aliases": [],
+      "distractors": [
+        "Lift",
+        "Heave",
+        "Push"
+      ],
+      "fillIn": true,
+      "explanation": "The couch gets stuck and ends up cut in two.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-030",
+      "difficulty": "easy",
+      "prompt": "Which musician does Phoebe marry in season 10?",
+      "answer": "Mike Hannigan",
+      "aliases": [
+        "Mike"
+      ],
+      "distractors": [
+        "David",
+        "Gary",
+        "Duncan"
+      ],
+      "fillIn": true,
+      "explanation": "The two of them meet on a blind date in season 9.",
+      "tags": [
+        "phoebe",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-031",
+      "difficulty": "easy",
+      "prompt": "At which fashion company does Rachel work from season 5 to season 10?",
+      "answer": "Ralph Lauren",
+      "aliases": [
+        "Polo Ralph Lauren",
+        "Polo"
+      ],
+      "distractors": [
+        "Calvin Klein",
+        "Donna Karan",
+        "Tommy Hilfiger"
+      ],
+      "fillIn": true,
+      "explanation": "She kisses her interviewer by mistake while trying to get the job.",
+      "tags": [
+        "rachel",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-e-032",
+      "difficulty": "easy",
+      "prompt": "A new job in which city is Rachel about to take at the end of season 10?",
+      "answer": "Paris",
+      "aliases": [
+        "Paris, France"
+      ],
+      "distractors": [
+        "Milan",
+        "Tokyo",
+        "Madrid"
+      ],
+      "fillIn": true,
+      "explanation": "Ross races to the airport to tell her how he feels.",
+      "tags": [
+        "rachel",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-e-033",
+      "difficulty": "easy",
+      "prompt": "In the final scene, what do the six friends each leave on the counter of Monica's apartment?",
+      "answer": "Their keys",
+      "aliases": [
+        "Keys",
+        "Apartment keys",
+        "Door keys",
+        "A key"
+      ],
+      "distractors": [
+        "Their coffee cups",
+        "Their photos",
+        "Their rings"
+      ],
+      "fillIn": true,
+      "explanation": "They then go out together for one last cup of coffee.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-034",
+      "difficulty": "easy",
+      "prompt": "What surprise do Monica and Chandler get at the birth of the baby they adopt?",
+      "answer": "Twins",
+      "aliases": [
+        "There are two babies",
+        "It's twins",
+        "Two babies"
+      ],
+      "distractors": [
+        "The baby has red hair",
+        "The baby arrives in a taxi",
+        "The birth mother is famous"
+      ],
+      "fillIn": true,
+      "explanation": "They had not realized that a second baby was on the way.",
+      "tags": [
+        "storylines",
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-e-035",
+      "difficulty": "easy",
+      "prompt": "How many babies does Phoebe carry for her brother and his wife?",
+      "answer": "Three",
+      "aliases": [
+        "Triplets"
+      ],
+      "distractors": [
+        "One",
+        "Two",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "She gives birth to them early in season 5.",
+      "tags": [
+        "phoebe",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-e-036",
+      "difficulty": "easy",
+      "prompt": "What color are the living room walls of Monica's apartment?",
+      "answer": "Purple",
+      "aliases": [
+        "Lilac",
+        "Lavender",
+        "Violet"
+      ],
+      "distractors": [
+        "Yellow",
+        "Red",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "The apartment used to be her grandmother's.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "frd-e-037",
+      "difficulty": "easy",
+      "prompt": "What hangs around the peephole on the inside of Monica's front door?",
+      "answer": "A picture frame",
+      "aliases": [
+        "Frame",
+        "Yellow frame",
+        "Yellow picture frame",
+        "Photo frame"
+      ],
+      "distractors": [
+        "A horseshoe",
+        "A wreath",
+        "A clock"
+      ],
+      "fillIn": true,
+      "explanation": "It is yellow and has no picture in it.",
+      "tags": [
+        "places",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-038",
+      "difficulty": "easy",
+      "prompt": "Which tabletop sport do Joey and Chandler play in their apartment?",
+      "answer": "Foosball",
+      "aliases": [
+        "Table football",
+        "Table soccer",
+        "Fussball"
+      ],
+      "distractors": [
+        "Table tennis",
+        "Air hockey",
+        "Billiards"
+      ],
+      "fillIn": true,
+      "explanation": "They bought the game table together instead of an ordinary kitchen table.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-039",
+      "difficulty": "easy",
+      "prompt": "What is Joey's last name?",
+      "answer": "Tribbiani",
+      "aliases": [],
+      "distractors": [
+        "Tortelli",
+        "Soprano",
+        "Barone"
+      ],
+      "fillIn": true,
+      "explanation": "He has a big family in Queens.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-e-040",
+      "difficulty": "easy",
+      "prompt": "What last name do Ross and Monica share?",
+      "answer": "Geller",
+      "aliases": [],
+      "distractors": [
+        "Buchman",
+        "Costanza",
+        "Crane"
+      ],
+      "fillIn": true,
+      "explanation": "Their parents are called Jack and Judy.",
+      "tags": [
+        "ross",
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-e-041",
+      "difficulty": "easy",
+      "prompt": "What is Phoebe's last name before she marries?",
+      "answer": "Buffay",
+      "aliases": [],
+      "distractors": [
+        "Benes",
+        "Bunch",
+        "Barone"
+      ],
+      "fillIn": true,
+      "explanation": "Her half-brother shares both his first and last name with their father.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-e-042",
+      "difficulty": "easy",
+      "prompt": "Which tight item of clothing causes Ross trouble in a date's bathroom in season 5?",
+      "answer": "Leather pants",
+      "aliases": [
+        "Leather trousers",
+        "Pants",
+        "Trousers"
+      ],
+      "distractors": [
+        "A silk shirt",
+        "Cowboy boots",
+        "A wool sweater"
+      ],
+      "fillIn": true,
+      "explanation": "He had promised himself to try one new thing every day that year.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-043",
+      "difficulty": "easy",
+      "prompt": "Which part of his body does Ross whiten far too much before a date in season 6?",
+      "answer": "His teeth",
+      "aliases": [
+        "Teeth"
+      ],
+      "distractors": [
+        "His hair",
+        "His nails",
+        "His eyebrows"
+      ],
+      "fillIn": true,
+      "explanation": "They glow when his date turns on a black light.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-e-044",
+      "difficulty": "easy",
+      "prompt": "Which beauty treatment goes badly wrong for Ross in season 10?",
+      "answer": "A spray tan",
+      "aliases": [
+        "Spray-on tan",
+        "Fake tan",
+        "Tanning",
+        "Tan"
+      ],
+      "distractors": [
+        "An eyebrow wax",
+        "A perm",
+        "A mud bath"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps facing the wrong way in the booth.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-e-045",
+      "difficulty": "easy",
+      "prompt": "As which animal does Ross dress up to teach his son about Hanukkah in season 7?",
+      "answer": "An armadillo",
+      "aliases": [
+        "Holiday Armadillo"
+      ],
+      "distractors": [
+        "A kangaroo",
+        "A moose",
+        "A porcupine"
+      ],
+      "fillIn": true,
+      "explanation": "Every Santa costume in the store had already been taken.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-046",
+      "difficulty": "easy",
+      "prompt": "Where do the six friends dance and splash about during the opening titles?",
+      "answer": "In a fountain",
+      "aliases": [
+        "Fountain"
+      ],
+      "distractors": [
+        "In a swimming pool",
+        "In a lake",
+        "On a beach"
+      ],
+      "fillIn": true,
+      "explanation": "The sequence was filmed at a Warner Bros. lot in California.",
+      "tags": [
+        "behind-the-scenes",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-e-047",
+      "difficulty": "easy",
+      "prompt": "What do Monica and Rachel lose to Joey and Chandler in a season 4 trivia game?",
+      "answer": "Their apartment",
+      "aliases": [
+        "Apartment",
+        "The flat",
+        "Their home"
+      ],
+      "distractors": [
+        "Their television",
+        "Their car",
+        "Their jobs"
+      ],
+      "fillIn": true,
+      "explanation": "They trade homes until the women find a way to move back.",
+      "tags": [
+        "storylines",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-e-048",
+      "difficulty": "easy",
+      "prompt": "What color is the big couch where the friends sit in the coffee house?",
+      "answer": "Orange",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Blue",
+        "Black"
+      ],
+      "fillIn": true,
+      "explanation": "Two bullies try to claim it for themselves in season 2.",
+      "tags": [
+        "places",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-e-049",
+      "difficulty": "easy",
+      "prompt": "What is the name of the orthodontist Rachel leaves at the altar before the first episode?",
+      "answer": "Barry",
+      "aliases": [
+        "Barry Farber",
+        "Dr. Barry Farber"
+      ],
+      "distractors": [
+        "Larry",
+        "Harold",
+        "Howard"
+      ],
+      "fillIn": false,
+      "explanation": "He takes her maid of honor on the honeymoon.",
+      "tags": [
+        "rachel",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-e-050",
+      "difficulty": "easy",
+      "prompt": "Which actress plays both Phoebe and her twin sister?",
+      "answer": "Lisa Kudrow",
+      "aliases": [
+        "Kudrow"
+      ],
+      "distractors": [
+        "Courteney Cox",
+        "Jennifer Aniston",
+        "Helen Hunt"
+      ],
+      "fillIn": true,
+      "explanation": "She played both sisters in several scenes together.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-m-001",
+      "difficulty": "medium",
+      "prompt": "Which country does Chandler pretend to be moving to in season 4 so he can escape from Janice?",
+      "answer": "Yemen",
+      "aliases": [],
+      "distractors": [
+        "Bolivia",
+        "Finland",
+        "Kenya"
+      ],
+      "fillIn": true,
+      "explanation": "She insists on seeing him off, so he has to board the plane.",
+      "tags": [
+        "chandler",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-002",
+      "difficulty": "medium",
+      "prompt": "In which Oklahoma city does Chandler have to work for part of season 9?",
+      "answer": "Tulsa",
+      "aliases": [],
+      "distractors": [
+        "Norman",
+        "Lawton",
+        "Enid"
+      ],
+      "fillIn": true,
+      "explanation": "He falls asleep in a meeting and accidentally agrees to go.",
+      "tags": [
+        "chandler",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-003",
+      "difficulty": "medium",
+      "prompt": "What is Chandler's middle name?",
+      "answer": "Muriel",
+      "aliases": [],
+      "distractors": [
+        "Myron",
+        "Milton",
+        "Morris"
+      ],
+      "fillIn": true,
+      "explanation": "Ross works it out in season 8 after Chandler lets a clue slip.",
+      "tags": [
+        "chandler"
+      ]
+    },
+    {
+      "id": "frd-m-004",
+      "difficulty": "medium",
+      "prompt": "Which of Rachel's sisters goes on dates with Ross in season 6?",
+      "answer": "Jill",
+      "aliases": [
+        "Jill Green"
+      ],
+      "distractors": [
+        "Amy",
+        "Cassie",
+        "Dina"
+      ],
+      "fillIn": true,
+      "explanation": "Their father has cut her off, so she comes to the city to learn to support herself.",
+      "tags": [
+        "rachel",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-005",
+      "difficulty": "medium",
+      "prompt": "To which city does Phoebe's scientist boyfriend David move in season 1?",
+      "answer": "Minsk",
+      "aliases": [],
+      "distractors": [
+        "Kiev",
+        "Warsaw",
+        "Prague"
+      ],
+      "fillIn": true,
+      "explanation": "He leaves for a research project, and she tells him to take the chance.",
+      "tags": [
+        "phoebe",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-006",
+      "difficulty": "medium",
+      "prompt": "What is the name of the artificial chocolate Monica invents recipes for in season 2?",
+      "answer": "Mockolate",
+      "aliases": [],
+      "distractors": [
+        "Fishtachios",
+        "Olestra",
+        "Carob"
+      ],
+      "fillIn": true,
+      "explanation": "It tastes awful, and she is hired to invent Thanksgiving dishes that use it.",
+      "tags": [
+        "monica",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-007",
+      "difficulty": "medium",
+      "prompt": "At which 1950s-style diner does Monica wear a costume and dance on the counter?",
+      "answer": "Moondance Diner",
+      "aliases": [
+        "Moondance"
+      ],
+      "distractors": [
+        "Arnold's Drive-In",
+        "Monk's Cafe",
+        "Mel's Drive-In"
+      ],
+      "fillIn": true,
+      "explanation": "She takes the job after losing her money on the stock market.",
+      "tags": [
+        "monica",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-008",
+      "difficulty": "medium",
+      "prompt": "Which odd roommate moves in with Chandler after Joey leaves in season 2?",
+      "answer": "Eddie",
+      "aliases": [],
+      "distractors": [
+        "Kip",
+        "Russell",
+        "Danny"
+      ],
+      "fillIn": true,
+      "explanation": "He dislikes foosball and imagines a trip to Las Vegas that never happened.",
+      "tags": [
+        "chandler",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-009",
+      "difficulty": "medium",
+      "prompt": "Which dancer becomes Joey's roommate in season 6?",
+      "answer": "Janine",
+      "aliases": [
+        "Janine Lecroix"
+      ],
+      "distractors": [
+        "Aurora",
+        "Charlie",
+        "Erin"
+      ],
+      "fillIn": false,
+      "explanation": "She was played by the model Elle Macpherson.",
+      "tags": [
+        "joey",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-010",
+      "difficulty": "medium",
+      "prompt": "Which royal title does Phoebe put at the front of her new name when she changes it in season 10?",
+      "answer": "Princess",
+      "aliases": [],
+      "distractors": [
+        "Duchess",
+        "Countess",
+        "Queen"
+      ],
+      "fillIn": true,
+      "explanation": "She calls herself Princess Consuela Banana-Hammock until Mike picks an even sillier name.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-m-011",
+      "difficulty": "medium",
+      "prompt": "Which false name does Phoebe use in the Las Vegas casino, and at other times when she needs an alias?",
+      "answer": "Regina Phalange",
+      "aliases": [
+        "Phalange",
+        "Dr. Phalange",
+        "Doctor Phalange"
+      ],
+      "distractors": [
+        "Amanda Buffamonteezi",
+        "Phoebe Abbott",
+        "Susie Moss"
+      ],
+      "fillIn": true,
+      "explanation": "The last name is the word for a finger or toe bone.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-m-012",
+      "difficulty": "medium",
+      "prompt": "What does Monica's Thanksgiving sandwich recipe hide in the middle, according to Ross?",
+      "answer": "An extra slice of bread soaked in gravy",
+      "aliases": [
+        "Moist Maker"
+      ],
+      "distractors": [
+        "A layer of mashed potato",
+        "A fried egg",
+        "A spoonful of cranberry jelly"
+      ],
+      "fillIn": false,
+      "explanation": "Someone at the museum eats Ross's sandwich, and he loses his temper.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-013",
+      "difficulty": "medium",
+      "prompt": "Which instrument does Ross try to learn for Monica and Chandler's wedding?",
+      "answer": "Bagpipes",
+      "aliases": [
+        "Bagpipe"
+      ],
+      "distractors": [
+        "Harp",
+        "Trombone",
+        "Banjo"
+      ],
+      "fillIn": true,
+      "explanation": "The couple ask him not to play it at the ceremony.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-014",
+      "difficulty": "medium",
+      "prompt": "In season 6, Joey is cast in a TV series as the crime-fighting partner of what?",
+      "answer": "A robot",
+      "aliases": [
+        "C.H.E.E.S.E.",
+        "Cheese"
+      ],
+      "distractors": [
+        "A talking car",
+        "A ghost",
+        "A police dog"
+      ],
+      "fillIn": true,
+      "explanation": "His character is a detective called Mac.",
+      "tags": [
+        "joey",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-m-015",
+      "difficulty": "medium",
+      "prompt": "For which baffling game show does Joey audition as host in season 8?",
+      "answer": "Bamboozled",
+      "aliases": [],
+      "distractors": [
+        "Wipeout",
+        "Press Your Luck",
+        "Win, Lose or Draw"
+      ],
+      "fillIn": true,
+      "explanation": "Chandler and Ross play it with him so he can practice.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-016",
+      "difficulty": "medium",
+      "prompt": "At which department store does Rachel work before she joins Ralph Lauren?",
+      "answer": "Bloomingdale's",
+      "aliases": [
+        "Bloomingdales"
+      ],
+      "distractors": [
+        "Macy's",
+        "Barneys",
+        "Bergdorf Goodman"
+      ],
+      "fillIn": true,
+      "explanation": "She starts as an assistant and is later made a personal shopper.",
+      "tags": [
+        "rachel",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-017",
+      "difficulty": "medium",
+      "prompt": "What new career does Monica's billionaire boyfriend Pete try in season 3?",
+      "answer": "Ultimate fighting",
+      "aliases": [
+        "Ultimate Fighting Champion",
+        "UFC",
+        "UFC fighter",
+        "Cage fighting",
+        "Mixed martial arts",
+        "MMA"
+      ],
+      "distractors": [
+        "Racing driving",
+        "Stand-up comedy",
+        "Bullfighting"
+      ],
+      "fillIn": true,
+      "explanation": "Monica leaves him because she cannot bear to watch him get hurt.",
+      "tags": [
+        "monica",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-m-018",
+      "difficulty": "medium",
+      "prompt": "What is the name of the football trophy, a troll doll on a piece of wood, in season 3?",
+      "answer": "The Geller Cup",
+      "aliases": [],
+      "distractors": [
+        "The Turkey Bowl",
+        "The Lincoln High Shield",
+        "The Long Island Cup"
+      ],
+      "fillIn": true,
+      "explanation": "Ross and Monica's father once threw it into a lake to stop their fighting.",
+      "tags": [
+        "objects",
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Stephen King novel does Joey keep in the freezer when it scares him?",
+      "answer": "The Shining",
+      "aliases": [],
+      "distractors": [
+        "It",
+        "Carrie",
+        "Misery"
+      ],
+      "fillIn": true,
+      "explanation": "He swaps books with Rachel in season 3.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-020",
+      "difficulty": "medium",
+      "prompt": "How many pages long is the letter Rachel makes Ross read at the start of season 4?",
+      "answer": "18",
+      "aliases": [
+        "18 pages",
+        "Eighteen pages"
+      ],
+      "distractors": [
+        "8",
+        "28",
+        "38"
+      ],
+      "fillIn": false,
+      "explanation": "He falls asleep over it and then agrees to something he has not read.",
+      "tags": [
+        "rachel",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-021",
+      "difficulty": "medium",
+      "prompt": "Which Japanese word does Ross use for what he calls a state of total awareness?",
+      "answer": "Unagi",
+      "aliases": [],
+      "distractors": [
+        "Karaoke",
+        "Wasabi",
+        "Tsunami"
+      ],
+      "fillIn": true,
+      "explanation": "The word really means eel, as his friends point out.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-m-022",
+      "difficulty": "medium",
+      "prompt": "Which meat does Rachel put in her Thanksgiving trifle in season 6?",
+      "answer": "Beef",
+      "aliases": [
+        "Ground beef",
+        "Minced beef",
+        "Mince",
+        "Beef with peas and onions"
+      ],
+      "distractors": [
+        "Lamb",
+        "Turkey",
+        "Bacon"
+      ],
+      "fillIn": true,
+      "explanation": "Two pages of her recipe book were stuck together.",
+      "tags": [
+        "rachel",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-023",
+      "difficulty": "medium",
+      "prompt": "Which make of sports car does Monica's father give her in season 7?",
+      "answer": "Porsche",
+      "aliases": [],
+      "distractors": [
+        "Ferrari",
+        "Jaguar",
+        "Corvette"
+      ],
+      "fillIn": true,
+      "explanation": "He is making up for the damage done to her childhood boxes in a flood.",
+      "tags": [
+        "monica",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-024",
+      "difficulty": "medium",
+      "prompt": "How does Joey become qualified to marry Monica and Chandler?",
+      "answer": "He is ordained on the Internet",
+      "aliases": [
+        "Ordained online",
+        "Internet",
+        "Online",
+        "He gets ordained online",
+        "He became a minister online"
+      ],
+      "distractors": [
+        "He becomes a judge",
+        "He joins a monastery",
+        "He is made a ship's captain"
+      ],
+      "fillIn": false,
+      "explanation": "He performs another wedding for his friends in season 10.",
+      "tags": [
+        "joey",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-m-025",
+      "difficulty": "medium",
+      "prompt": "What was the real source of Phoebe's grandmother's secret cookie recipe?",
+      "answer": "A bag of Nestlé chocolate chips",
+      "aliases": [
+        "Nestle Toll House",
+        "Toll House",
+        "Nestle",
+        "Nestle Tollhouse",
+        "Nestlé"
+      ],
+      "distractors": [
+        "A Betty Crocker cookbook",
+        "A box of Girl Scout cookies",
+        "The coffee house menu"
+      ],
+      "fillIn": false,
+      "explanation": "Monica bakes batch after batch in season 7 trying to work it out.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-026",
+      "difficulty": "medium",
+      "prompt": "What kind of vehicle does Phoebe get from her grandmother and drive around New York?",
+      "answer": "A taxi",
+      "aliases": [
+        "Taxicab",
+        "Cab",
+        "Yellow cab",
+        "Taxi cab"
+      ],
+      "distractors": [
+        "A motorcycle",
+        "A fire engine",
+        "A hearse"
+      ],
+      "fillIn": true,
+      "explanation": "Joey takes it to Las Vegas in season 5.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-027",
+      "difficulty": "medium",
+      "prompt": "What name does Joey give his recliner?",
+      "answer": "Rosita",
+      "aliases": [],
+      "distractors": [
+        "Carmelita",
+        "Conchita",
+        "Juanita"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel breaks it in season 7 while trying to move it.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-028",
+      "difficulty": "medium",
+      "prompt": "Part of what did Chandler lose in a Thanksgiving accident with one of Monica's knives?",
+      "answer": "A toe",
+      "aliases": [
+        "His toe",
+        "Tip of his toe"
+      ],
+      "distractors": [
+        "A finger",
+        "An ear",
+        "An eyebrow"
+      ],
+      "fillIn": true,
+      "explanation": "It happened in the 1980s and is shown in a season 5 flashback.",
+      "tags": [
+        "chandler",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-m-029",
+      "difficulty": "medium",
+      "prompt": "Which household pets does Chandler admit he cannot stand in a season 7 Thanksgiving episode?",
+      "answer": "Dogs",
+      "aliases": [
+        "Dog"
+      ],
+      "distractors": [
+        "Cats",
+        "Hamsters",
+        "Goldfish"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe has been hiding one in the apartment.",
+      "tags": [
+        "chandler"
+      ]
+    },
+    {
+      "id": "frd-m-030",
+      "difficulty": "medium",
+      "prompt": "What does Chandler's mother, Nora Bing, do for a living?",
+      "answer": "She writes romance novels",
+      "aliases": [
+        "Novelist",
+        "Author",
+        "Writer",
+        "Romance novelist",
+        "Romance writer"
+      ],
+      "distractors": [
+        "She hosts a cooking show",
+        "She designs jewelry",
+        "She runs an art gallery"
+      ],
+      "fillIn": true,
+      "explanation": "She visits New York on a book tour in season 1.",
+      "tags": [
+        "chandler",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-031",
+      "difficulty": "medium",
+      "prompt": "At which university does Ross get a teaching job in season 6?",
+      "answer": "New York University",
+      "aliases": [
+        "NYU"
+      ],
+      "distractors": [
+        "Columbia University",
+        "Fordham University",
+        "Yale University"
+      ],
+      "fillIn": true,
+      "explanation": "He nervously speaks in a false accent at his first lecture.",
+      "tags": [
+        "ross",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-032",
+      "difficulty": "medium",
+      "prompt": "What is the name of the student Ross dates in season 6?",
+      "answer": "Elizabeth",
+      "aliases": [
+        "Elizabeth Stevens"
+      ],
+      "distractors": [
+        "Hayley",
+        "Chloe",
+        "Melissa"
+      ],
+      "fillIn": true,
+      "explanation": "Her father is played by Bruce Willis.",
+      "tags": [
+        "ross",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-033",
+      "difficulty": "medium",
+      "prompt": "How many times has Ross been divorced by the end of the series?",
+      "answer": "Three",
+      "aliases": [
+        "3 times",
+        "Three times"
+      ],
+      "distractors": [
+        "One",
+        "Two",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "The marriages were to Carol, Emily and Rachel.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-m-034",
+      "difficulty": "medium",
+      "prompt": "Which visiting professor dates Joey first and then Ross in seasons 9 and 10?",
+      "answer": "Charlie Wheeler",
+      "aliases": [
+        "Charlie",
+        "Professor Wheeler",
+        "Dr. Wheeler"
+      ],
+      "distractors": [
+        "Bonnie",
+        "Mona",
+        "Wendy"
+      ],
+      "fillIn": true,
+      "explanation": "She goes back to an old boyfriend, a Nobel Prize winner.",
+      "tags": [
+        "recurring-characters",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-m-035",
+      "difficulty": "medium",
+      "prompt": "What is the name of Joey's longtime talent agent?",
+      "answer": "Estelle Leonard",
+      "aliases": [
+        "Estelle"
+      ],
+      "distractors": [
+        "Lorraine",
+        "Bernice",
+        "Roberta"
+      ],
+      "fillIn": true,
+      "explanation": "Joey believes her only other client is a man who eats paper.",
+      "tags": [
+        "joey",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-036",
+      "difficulty": "medium",
+      "prompt": "Which grumpy downstairs neighbor often complains about noise from Monica's apartment?",
+      "answer": "Mr. Heckles",
+      "aliases": [
+        "Heckles"
+      ],
+      "distractors": [
+        "Mr. Treeger",
+        "Mr. Kaplan",
+        "Mr. Douglas"
+      ],
+      "fillIn": true,
+      "explanation": "He dies in season 2 and leaves the women everything he owned.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-037",
+      "difficulty": "medium",
+      "prompt": "What was the name of the superintendent of Monica and Joey's building?",
+      "answer": "Mr. Treeger",
+      "aliases": [
+        "Treeger"
+      ],
+      "distractors": [
+        "Mr. Waltham",
+        "Mr. Zelner",
+        "Mr. Tilden"
+      ],
+      "fillIn": true,
+      "explanation": "Joey helps him practice ballroom dancing in season 4.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-m-038",
+      "difficulty": "medium",
+      "prompt": "Which animal costume does Monica choose for Chandler for their season 8 Halloween party?",
+      "answer": "A pink bunny",
+      "aliases": [
+        "Pink rabbit",
+        "Bunny",
+        "Rabbit",
+        "Bunny costume",
+        "Bunny rabbit"
+      ],
+      "distractors": [
+        "A yellow duck",
+        "A gray mouse",
+        "A green frog"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe comes as Supergirl and Monica as Catwoman.",
+      "tags": [
+        "chandler",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-039",
+      "difficulty": "medium",
+      "prompt": "On which Caribbean island does Ross give a speech at a conference in season 9?",
+      "answer": "Barbados",
+      "aliases": [],
+      "distractors": [
+        "Jamaica",
+        "Aruba",
+        "Antigua"
+      ],
+      "fillIn": true,
+      "explanation": "The damp air there makes Monica's hair frizz out in all directions.",
+      "tags": [
+        "places",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-m-040",
+      "difficulty": "medium",
+      "prompt": "What do Ross and Monica perform to get on camera at a New Year's Eve TV taping in season 6?",
+      "answer": "A dance routine",
+      "aliases": [
+        "The Routine",
+        "Dance"
+      ],
+      "distractors": [
+        "A magic act",
+        "A puppet show",
+        "A comedy sketch"
+      ],
+      "fillIn": true,
+      "explanation": "They made it up when they were in school.",
+      "tags": [
+        "monica",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-m-041",
+      "difficulty": "medium",
+      "prompt": "What is the only volume of an encyclopedia that Joey can afford to buy in season 4?",
+      "answer": "V",
+      "aliases": [
+        "The letter V",
+        "Volume V"
+      ],
+      "distractors": [
+        "A",
+        "M",
+        "Z"
+      ],
+      "fillIn": false,
+      "explanation": "He then tries to steer every conversation to subjects that begin with it.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-042",
+      "difficulty": "medium",
+      "prompt": "Down what does Joey's character fall when he is written out of his soap opera in season 2?",
+      "answer": "An elevator shaft",
+      "aliases": [
+        "Elevator",
+        "Lift shaft",
+        "Lift"
+      ],
+      "distractors": [
+        "A flight of stairs",
+        "A well",
+        "A ski slope"
+      ],
+      "fillIn": true,
+      "explanation": "The writers were angry because he said he made up his own lines.",
+      "tags": [
+        "joey",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-m-043",
+      "difficulty": "medium",
+      "prompt": "What nonsense job title does Rachel guess for Chandler at the end of the season 4 trivia game?",
+      "answer": "Transponster",
+      "aliases": [
+        "Transpondster"
+      ],
+      "distractors": [
+        "Computician",
+        "Statisticator",
+        "Processorist"
+      ],
+      "fillIn": true,
+      "explanation": "The wrong answer costs her team the game.",
+      "tags": [
+        "rachel",
+        "chandler"
+      ]
+    },
+    {
+      "id": "frd-m-044",
+      "difficulty": "medium",
+      "prompt": "Which rap song does Ross use to make baby Emma laugh in season 9?",
+      "answer": "Baby Got Back",
+      "aliases": [],
+      "distractors": [
+        "Ice Ice Baby",
+        "U Can't Touch This",
+        "Bust a Move"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel is horrified, until she needs to make the baby laugh too.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-m-045",
+      "difficulty": "medium",
+      "prompt": "Which sea creature does Phoebe compare Rachel and Ross to because she believes it mates for life?",
+      "answer": "A lobster",
+      "aliases": [
+        "Lobsters"
+      ],
+      "distractors": [
+        "A seahorse",
+        "A dolphin",
+        "A penguin"
+      ],
+      "fillIn": true,
+      "explanation": "She explains the idea in season 2.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-m-046",
+      "difficulty": "medium",
+      "prompt": "Which furniture store does Phoebe dislike, so that Rachel lies about where she bought a table?",
+      "answer": "Pottery Barn",
+      "aliases": [],
+      "distractors": [
+        "Crate & Barrel",
+        "Pier 1 Imports",
+        "Ethan Allen"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel pretends that the table came from a flea market.",
+      "tags": [
+        "phoebe",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-m-047",
+      "difficulty": "medium",
+      "prompt": "What kind of animal is Joey's stuffed bedtime toy, Hugsy?",
+      "answer": "A penguin",
+      "aliases": [],
+      "distractors": [
+        "A walrus",
+        "A koala",
+        "A giraffe"
+      ],
+      "fillIn": true,
+      "explanation": "Joey tries to get it back after Emma takes a liking to it in season 9.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-048",
+      "difficulty": "medium",
+      "prompt": "Which unusual pet does Rachel buy for $1,000 in season 5 and quickly regret?",
+      "answer": "A hairless cat",
+      "aliases": [
+        "Sphynx cat",
+        "Sphynx",
+        "Hairless Sphynx cat",
+        "Sphinx cat",
+        "Sphinx"
+      ],
+      "distractors": [
+        "A miniature pig",
+        "A talking parrot",
+        "A sheepdog"
+      ],
+      "fillIn": true,
+      "explanation": "She ends up selling it to Gunther.",
+      "tags": [
+        "rachel",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-m-049",
+      "difficulty": "medium",
+      "prompt": "Which singer's concert tickets does Phoebe try to get in season 8 through a boy in Ben's class?",
+      "answer": "Sting",
+      "aliases": [],
+      "distractors": [
+        "Bono",
+        "Prince",
+        "Billy Joel"
+      ],
+      "fillIn": true,
+      "explanation": "The singer's real wife, Trudie Styler, appears in the episode.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-m-050",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Phoebe's husband, Mike?",
+      "answer": "Paul Rudd",
+      "aliases": [
+        "Rudd"
+      ],
+      "distractors": [
+        "Hank Azaria",
+        "Jon Favreau",
+        "Tate Donovan"
+      ],
+      "fillIn": true,
+      "explanation": "He first appears in the third episode of season 9.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-h-001",
+      "difficulty": "hard",
+      "prompt": "Which zoo takes in Marcel when Ross gives him up at the end of season 1?",
+      "answer": "San Diego Zoo",
+      "aliases": [
+        "San Diego"
+      ],
+      "distractors": [
+        "Bronx Zoo",
+        "Philadelphia Zoo",
+        "St. Louis Zoo"
+      ],
+      "fillIn": true,
+      "explanation": "The friends say goodbye to him at the airport.",
+      "tags": [
+        "places",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-h-002",
+      "difficulty": "hard",
+      "prompt": "What unpleasant thing does Phoebe find in a can of soda in season 1?",
+      "answer": "A thumb",
+      "aliases": [
+        "Severed thumb",
+        "A human thumb"
+      ],
+      "distractors": [
+        "A tooth",
+        "A spider",
+        "A fishhook"
+      ],
+      "fillIn": true,
+      "explanation": "The soda company pays her $7,000 because of it.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-003",
+      "difficulty": "hard",
+      "prompt": "Which White House aide's pizza is delivered to the women by mistake in season 1?",
+      "answer": "George Stephanopoulos",
+      "aliases": [
+        "Stephanopoulos"
+      ],
+      "distractors": [
+        "James Carville",
+        "Dee Dee Myers",
+        "Rahm Emanuel"
+      ],
+      "fillIn": true,
+      "explanation": "They find out he is staying across the street and spend the evening watching his window.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-004",
+      "difficulty": "hard",
+      "prompt": "Which model is trapped in an ATM vestibule with Chandler during the season 1 blackout?",
+      "answer": "Jill Goodacre",
+      "aliases": [
+        "Goodacre"
+      ],
+      "distractors": [
+        "Cindy Crawford",
+        "Christie Brinkley",
+        "Naomi Campbell"
+      ],
+      "fillIn": true,
+      "explanation": "She offers him gum, and he panics over how to answer.",
+      "tags": [
+        "chandler",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-005",
+      "difficulty": "hard",
+      "prompt": "Which cartoon character's giant balloon breaks loose from the Thanksgiving parade in season 1?",
+      "answer": "Underdog",
+      "aliases": [],
+      "distractors": [
+        "Garfield",
+        "Snoopy",
+        "Woody Woodpecker"
+      ],
+      "fillIn": true,
+      "explanation": "The friends run to the roof to see it and get locked out.",
+      "tags": [
+        "storylines",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-006",
+      "difficulty": "hard",
+      "prompt": "Which famous thinker does Joey play in a stage musical in season 1?",
+      "answer": "Sigmund Freud",
+      "aliases": [
+        "Freud"
+      ],
+      "distractors": [
+        "Charles Darwin",
+        "Karl Marx",
+        "Albert Einstein"
+      ],
+      "fillIn": true,
+      "explanation": "His future agent sees the show and decides to sign him.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-h-007",
+      "difficulty": "hard",
+      "prompt": "Which dictator's name does Chandler jokingly suggest as a stage name for Joey?",
+      "answer": "Joseph Stalin",
+      "aliases": [
+        "Stalin",
+        "Joe Stalin"
+      ],
+      "distractors": [
+        "Benito Mussolini",
+        "Francisco Franco",
+        "Fidel Castro"
+      ],
+      "fillIn": true,
+      "explanation": "Joey does not recognize the name and decides he likes the sound of it.",
+      "tags": [
+        "joey",
+        "chandler"
+      ]
+    },
+    {
+      "id": "frd-h-008",
+      "difficulty": "hard",
+      "prompt": "Who was Chandler's roommate before Joey?",
+      "answer": "Kip",
+      "aliases": [],
+      "distractors": [
+        "Lowell",
+        "Rory",
+        "Roger"
+      ],
+      "fillIn": false,
+      "explanation": "Rachel fears in season 5 that she will be phased out of the group just as he was.",
+      "tags": [
+        "chandler",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Canadian ice dancer Phoebe married so that he could get a green card?",
+      "answer": "Duncan",
+      "aliases": [
+        "Duncan Sullivan"
+      ],
+      "distractors": [
+        "Malcolm",
+        "Vince",
+        "Ryan"
+      ],
+      "fillIn": true,
+      "explanation": "He comes back in season 2 to ask her for a divorce.",
+      "tags": [
+        "phoebe",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-010",
+      "difficulty": "hard",
+      "prompt": "Which band do Monica, Ross and Chandler see in concert for Ross's birthday in season 2?",
+      "answer": "Hootie & the Blowfish",
+      "aliases": [
+        "Hootie and the Blowfish",
+        "Hootie"
+      ],
+      "distractors": [
+        "Counting Crows",
+        "Spin Doctors",
+        "Gin Blossoms"
+      ],
+      "fillIn": true,
+      "explanation": "Their three friends stay behind because they cannot afford the evening.",
+      "tags": [
+        "ross",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-011",
+      "difficulty": "hard",
+      "prompt": "Which fruit in one of Monica's pies sends Ross to the emergency room in season 2?",
+      "answer": "Kiwi",
+      "aliases": [
+        "Kiwi fruit",
+        "Kiwis"
+      ],
+      "distractors": [
+        "Mango",
+        "Pineapple",
+        "Strawberry"
+      ],
+      "fillIn": true,
+      "explanation": "It is an ingredient in her version of key lime pie.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-012",
+      "difficulty": "hard",
+      "prompt": "Which action star do Monica and Rachel fight over in season 2?",
+      "answer": "Jean-Claude Van Damme",
+      "aliases": [
+        "Van Damme"
+      ],
+      "distractors": [
+        "Steven Seagal",
+        "Dolph Lundgren",
+        "Chuck Norris"
+      ],
+      "fillIn": true,
+      "explanation": "They meet him on the set of a film in which Marcel is also appearing.",
+      "tags": [
+        "monica",
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-h-013",
+      "difficulty": "hard",
+      "prompt": "Which actress walks into the coffee house just after Ross drops her from his list of five celebrities?",
+      "answer": "Isabella Rossellini",
+      "aliases": [
+        "Rossellini"
+      ],
+      "distractors": [
+        "Uma Thurman",
+        "Michelle Pfeiffer",
+        "Elizabeth Hurley"
+      ],
+      "fillIn": true,
+      "explanation": "He shows her the list, but it is laminated and her name is not on it.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-h-014",
+      "difficulty": "hard",
+      "prompt": "What is the name of Rachel's boss at Bloomingdale's who also dates Chandler?",
+      "answer": "Joanna",
+      "aliases": [],
+      "distractors": [
+        "Sophie",
+        "Marjorie",
+        "Caitlin"
+      ],
+      "fillIn": true,
+      "explanation": "She gives Rachel the job after Mark arranges the interview.",
+      "tags": [
+        "rachel",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-015",
+      "difficulty": "hard",
+      "prompt": "By what title does Janice's first husband advertise his bedding business?",
+      "answer": "The Mattress King",
+      "aliases": [],
+      "distractors": [
+        "The Sultan of Sleep",
+        "The Pillow Prince",
+        "The Bed Baron"
+      ],
+      "fillIn": true,
+      "explanation": "Monica orders a bed from his store in season 3 and gets the wrong one.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-016",
+      "difficulty": "hard",
+      "prompt": "Which classmate took Rachel to her high school prom?",
+      "answer": "Chip Matthews",
+      "aliases": [
+        "Chip"
+      ],
+      "distractors": [
+        "Will Colbert",
+        "Billy Dreskin",
+        "Roy Gublik"
+      ],
+      "fillIn": true,
+      "explanation": "Monica goes out with him in season 4 and finds that he has never grown up.",
+      "tags": [
+        "rachel",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-017",
+      "difficulty": "hard",
+      "prompt": "What does Ross try to help a young cookie seller with a broken leg win in season 3?",
+      "answer": "A trip to Space Camp",
+      "aliases": [
+        "Space Camp",
+        "Spacecamp"
+      ],
+      "distractors": [
+        "A trip to Disneyland",
+        "A new bicycle",
+        "A pony"
+      ],
+      "fillIn": true,
+      "explanation": "When he fails, he builds a homemade version for her.",
+      "tags": [
+        "ross",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-018",
+      "difficulty": "hard",
+      "prompt": "In which Long Island town does Phoebe meet the woman who turns out to be her birth mother?",
+      "answer": "Montauk",
+      "aliases": [],
+      "distractors": [
+        "Massapequa",
+        "Southampton",
+        "Oyster Bay"
+      ],
+      "fillIn": true,
+      "explanation": "The group spends a rainy weekend at a beach house there at the end of season 3.",
+      "tags": [
+        "places",
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-h-019",
+      "difficulty": "hard",
+      "prompt": "Which of Joey's girlfriends does Chandler fall for in season 4?",
+      "answer": "Kathy",
+      "aliases": [
+        "Cathy"
+      ],
+      "distractors": [
+        "Kate",
+        "Erin",
+        "Angela"
+      ],
+      "fillIn": false,
+      "explanation": "Chandler gives her an early edition of a book she loved as a child.",
+      "tags": [
+        "chandler",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Italian restaurant hires Monica as head chef after she gives it a bad review?",
+      "answer": "Alessandro's",
+      "aliases": [
+        "Allessandro's",
+        "Alessandros"
+      ],
+      "distractors": [
+        "Carmine's",
+        "Lombardi's",
+        "Patsy's"
+      ],
+      "fillIn": true,
+      "explanation": "The staff resent her, so she arranges to fire Joey in front of them.",
+      "tags": [
+        "monica",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-h-021",
+      "difficulty": "hard",
+      "prompt": "Which film legend catches Joey using his dressing room shower in season 4?",
+      "answer": "Charlton Heston",
+      "aliases": [
+        "Heston"
+      ],
+      "distractors": [
+        "Paul Newman",
+        "Kirk Douglas",
+        "Clint Eastwood"
+      ],
+      "fillIn": true,
+      "explanation": "Joey had come straight to the set after a fishing trip with his father.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-h-022",
+      "difficulty": "hard",
+      "prompt": "What is the last name of Emily, Ross's second wife?",
+      "answer": "Waltham",
+      "aliases": [],
+      "distractors": [
+        "Wadham",
+        "Wheeler",
+        "Westbrook"
+      ],
+      "fillIn": false,
+      "explanation": "Rachel meets her because Emily's uncle is her boss.",
+      "tags": [
+        "ross",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-023",
+      "difficulty": "hard",
+      "prompt": "What does Joey and Chandler's duck swallow just before Ross goes to London in season 4?",
+      "answer": "The wedding ring",
+      "aliases": [
+        "Ring",
+        "Wedding band",
+        "Ross's wedding ring"
+      ],
+      "distractors": [
+        "A plane ticket",
+        "A door key",
+        "A cufflink"
+      ],
+      "fillIn": true,
+      "explanation": "The bird is rushed to a vet, who gets it back.",
+      "tags": [
+        "objects",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-024",
+      "difficulty": "hard",
+      "prompt": "Phoebe's doctor in season 5 keeps talking about which sitcom character?",
+      "answer": "Fonzie",
+      "aliases": [
+        "The Fonz",
+        "Arthur Fonzarelli"
+      ],
+      "distractors": [
+        "Gilligan",
+        "Barney Fife",
+        "Archie Bunker"
+      ],
+      "fillIn": true,
+      "explanation": "She asks for another doctor, but the replacement looks far too young.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-h-025",
+      "difficulty": "hard",
+      "prompt": "What medical problem puts Joey in the hospital while Phoebe is giving birth?",
+      "answer": "Kidney stones",
+      "aliases": [
+        "Kidney stone"
+      ],
+      "distractors": [
+        "A broken arm",
+        "Appendicitis",
+        "Food poisoning"
+      ],
+      "fillIn": true,
+      "explanation": "His friends think at first that he is having sympathy pains.",
+      "tags": [
+        "joey",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-026",
+      "difficulty": "hard",
+      "prompt": "On which bridge does Joey leave Chandler during their drive to Las Vegas?",
+      "answer": "George Washington Bridge",
+      "aliases": [
+        "George Washington"
+      ],
+      "distractors": [
+        "Brooklyn Bridge",
+        "Verrazzano-Narrows Bridge",
+        "Queensboro Bridge"
+      ],
+      "fillIn": true,
+      "explanation": "Chandler had said he did not think the film would be Joey's big break.",
+      "tags": [
+        "places",
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-h-027",
+      "difficulty": "hard",
+      "prompt": "At which casino does Joey work as a costumed gladiator in season 5?",
+      "answer": "Caesars Palace",
+      "aliases": [
+        "Caesar's Palace",
+        "Caesars"
+      ],
+      "distractors": [
+        "Luxor",
+        "Excalibur",
+        "The Mirage"
+      ],
+      "fillIn": true,
+      "explanation": "He needs the money because his independent film has been shut down.",
+      "tags": [
+        "joey",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-h-028",
+      "difficulty": "hard",
+      "prompt": "Which TV host's New Year's Eve special do Joey, Ross and Monica help to tape in season 6?",
+      "answer": "Dick Clark",
+      "aliases": [
+        "Dick Clark's New Year's Rockin' Eve"
+      ],
+      "distractors": [
+        "Ed McMahon",
+        "Casey Kasem",
+        "Regis Philbin"
+      ],
+      "fillIn": true,
+      "explanation": "Joey's roommate, a dancer on the show, gets them in.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-029",
+      "difficulty": "hard",
+      "prompt": "In the season 6 episode that imagines different lives for the friends, what is Phoebe's job?",
+      "answer": "Stockbroker",
+      "aliases": [
+        "Stock broker",
+        "Trader",
+        "Stock trader",
+        "Broker"
+      ],
+      "distractors": [
+        "Surgeon",
+        "Lawyer",
+        "News anchor"
+      ],
+      "fillIn": true,
+      "explanation": "She loses her firm millions and is fired.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-h-030",
+      "difficulty": "hard",
+      "prompt": "Which card game does Chandler make up so that Joey can win money from him in season 6?",
+      "answer": "Cups",
+      "aliases": [],
+      "distractors": [
+        "Fizzbin",
+        "Mornington Crescent",
+        "Fireball"
+      ],
+      "fillIn": false,
+      "explanation": "Joey then loses all of it to Ross in the same game.",
+      "tags": [
+        "chandler",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-031",
+      "difficulty": "hard",
+      "prompt": "Which state does Ross finally remember after a long struggle to name all 50 in season 7?",
+      "answer": "Delaware",
+      "aliases": [],
+      "distractors": [
+        "Arkansas",
+        "Idaho",
+        "Nebraska"
+      ],
+      "fillIn": true,
+      "explanation": "He had vowed not to eat his Thanksgiving dinner until he could name every state.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-h-032",
+      "difficulty": "hard",
+      "prompt": "What does Ross buy for Phoebe in season 7 because she never had one as a child?",
+      "answer": "A bicycle",
+      "aliases": [
+        "Bike"
+      ],
+      "distractors": [
+        "A dollhouse",
+        "A sled",
+        "A pair of roller skates"
+      ],
+      "fillIn": true,
+      "explanation": "He then finds out that she has no idea how to use it.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-033",
+      "difficulty": "hard",
+      "prompt": "Which James Bond actor's tuxedo does Chandler plan to wear at his wedding?",
+      "answer": "Pierce Brosnan",
+      "aliases": [
+        "Brosnan"
+      ],
+      "distractors": [
+        "Roger Moore",
+        "Sean Connery",
+        "Timothy Dalton"
+      ],
+      "fillIn": true,
+      "explanation": "Ross counters with a tuxedo that Val Kilmer wore as Batman.",
+      "tags": [
+        "chandler",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-034",
+      "difficulty": "hard",
+      "prompt": "What do the friends go up to the roof to see at the start of a long, sleepless night in season 7?",
+      "answer": "A comet",
+      "aliases": [],
+      "distractors": [
+        "A meteor shower",
+        "A lunar eclipse",
+        "A space shuttle"
+      ],
+      "fillIn": true,
+      "explanation": "Joey and Ross end up trapped up there.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-035",
+      "difficulty": "hard",
+      "prompt": "What does Phoebe try to sell over the phone in her season 7 telemarketing job?",
+      "answer": "Printer toner",
+      "aliases": [
+        "Toner",
+        "Ink toner",
+        "Printer ink"
+      ],
+      "distractors": [
+        "Life insurance",
+        "Vacuum cleaners",
+        "Magazine subscriptions"
+      ],
+      "fillIn": true,
+      "explanation": "Jason Alexander plays Earl, a customer she decides to help.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-036",
+      "difficulty": "hard",
+      "prompt": "During which war is the film set that Joey is shooting on Monica's wedding day?",
+      "answer": "World War I",
+      "aliases": [
+        "First World War",
+        "World War One",
+        "WWI",
+        "The Great War"
+      ],
+      "distractors": [
+        "World War II",
+        "The Korean War",
+        "The American Civil War"
+      ],
+      "fillIn": false,
+      "explanation": "He conducts the ceremony still dressed in his costume.",
+      "tags": [
+        "joey",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-037",
+      "difficulty": "hard",
+      "prompt": "What strange sound is recorded as baby Emma's first word in season 9?",
+      "answer": "Gleba",
+      "aliases": [],
+      "distractors": [
+        "Bagoo",
+        "Dooba",
+        "Moopa"
+      ],
+      "fillIn": true,
+      "explanation": "Ross insists it is not a word until Rachel finds it in the dictionary.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-h-038",
+      "difficulty": "hard",
+      "prompt": "From which airport does Rachel's flight to France leave in the final episode?",
+      "answer": "Newark",
+      "aliases": [
+        "Newark Airport",
+        "Newark International",
+        "Newark Liberty"
+      ],
+      "distractors": [
+        "LaGuardia",
+        "John F. Kennedy",
+        "Long Island MacArthur"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe first drives Ross to the wrong airport.",
+      "tags": [
+        "places",
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-h-039",
+      "difficulty": "hard",
+      "prompt": "In which county outside New York City do Monica and Chandler buy a house?",
+      "answer": "Westchester",
+      "aliases": [
+        "Westchester County"
+      ],
+      "distractors": [
+        "Nassau",
+        "Suffolk",
+        "Rockland"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel and Phoebe follow Chandler there and jump to the wrong conclusion.",
+      "tags": [
+        "places",
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-h-040",
+      "difficulty": "hard",
+      "prompt": "From which state is Erica, the birth mother who picks Monica and Chandler?",
+      "answer": "Ohio",
+      "aliases": [],
+      "distractors": [
+        "Iowa",
+        "Indiana",
+        "Kentucky"
+      ],
+      "fillIn": false,
+      "explanation": "At first she takes them for another couple, a doctor and a minister.",
+      "tags": [
+        "places",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-h-041",
+      "difficulty": "hard",
+      "prompt": "Which luxury fashion house offers Rachel a job in France in season 10?",
+      "answer": "Louis Vuitton",
+      "aliases": [
+        "Vuitton"
+      ],
+      "distractors": [
+        "Chanel",
+        "Hermès",
+        "Christian Dior"
+      ],
+      "fillIn": true,
+      "explanation": "Her old colleague Mark helps to arrange the interview.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-h-042",
+      "difficulty": "hard",
+      "prompt": "What name does Phoebe give the frightening homemade artwork she offers Monica in season 10?",
+      "answer": "Gladys",
+      "aliases": [],
+      "distractors": [
+        "Mildred",
+        "Agnes",
+        "Ethel"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel uses it to scare Joey in the middle of the night.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-043",
+      "difficulty": "hard",
+      "prompt": "Which sugary treat makes Ross overexcited on a trip to Vermont in season 9?",
+      "answer": "Maple candy",
+      "aliases": [
+        "Maple sugar candy",
+        "Maple sweets"
+      ],
+      "distractors": [
+        "Saltwater taffy",
+        "Cotton candy",
+        "Peanut brittle"
+      ],
+      "fillIn": true,
+      "explanation": "He goes there with Chandler after Monica has to drop out.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-044",
+      "difficulty": "hard",
+      "prompt": "What is the title of the comic book Ross created when he was young?",
+      "answer": "Science Boy",
+      "aliases": [],
+      "distractors": [
+        "Astro Boy",
+        "Kid Flash",
+        "Captain Planet"
+      ],
+      "fillIn": true,
+      "explanation": "It was in his backpack when he was mugged as a teenager.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-h-045",
+      "difficulty": "hard",
+      "prompt": "Rachel says her favorite film is Dangerous Liaisons. What is it really, according to the season 4 trivia game?",
+      "answer": "Weekend at Bernie's",
+      "aliases": [],
+      "distractors": [
+        "Mannequin",
+        "Caddyshack",
+        "Ghost"
+      ],
+      "fillIn": true,
+      "explanation": "Joey gets the answer right during the lightning round.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-h-046",
+      "difficulty": "hard",
+      "prompt": "Which arcade game does Phoebe give Monica and Chandler as a late wedding present?",
+      "answer": "Ms. Pac-Man",
+      "aliases": [
+        "Ms Pacman",
+        "Miss Pac-Man"
+      ],
+      "distractors": [
+        "Donkey Kong",
+        "Centipede",
+        "Galaga"
+      ],
+      "fillIn": true,
+      "explanation": "Chandler gets so hooked on it that he plays for hours on end.",
+      "tags": [
+        "objects",
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-h-047",
+      "difficulty": "hard",
+      "prompt": "Phoebe's mother always turned off which sad dog film before the end, as Phoebe learns in season 2?",
+      "answer": "Old Yeller",
+      "aliases": [],
+      "distractors": [
+        "Lassie Come Home",
+        "Where the Red Fern Grows",
+        "Benji"
+      ],
+      "fillIn": true,
+      "explanation": "Seeing how it really finishes makes her gloomy about everything.",
+      "tags": [
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-h-048",
+      "difficulty": "hard",
+      "prompt": "Which actor played the coffee house manager in all ten seasons?",
+      "answer": "James Michael Tyler",
+      "aliases": [
+        "Michael Tyler"
+      ],
+      "distractors": [
+        "Larry Hankin",
+        "Mitchell Whitfield",
+        "Michael Hagerty"
+      ],
+      "fillIn": true,
+      "explanation": "He was picked partly because he could work the cappuccino machine on the set.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-h-049",
+      "difficulty": "hard",
+      "prompt": "Under what working title was Friends first pitched to NBC in 1993?",
+      "answer": "Insomnia Cafe",
+      "aliases": [
+        "Insomnia Café"
+      ],
+      "distractors": [
+        "These Friends of Mine",
+        "Living Single",
+        "Singles"
+      ],
+      "fillIn": true,
+      "explanation": "It was also called Friends Like Us and Six of One before it reached the screen.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-h-050",
+      "difficulty": "hard",
+      "prompt": "Which future star of The Suite Life of Zack & Cody played Ross's son in seasons 6 to 8?",
+      "answer": "Cole Sprouse",
+      "aliases": [
+        "Sprouse"
+      ],
+      "distractors": [
+        "Dylan Sprouse",
+        "Frankie Muniz",
+        "Daryl Sabara"
+      ],
+      "fillIn": false,
+      "explanation": "He was the last of several young actors to take the role.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-x-001",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Dr. Drake Ramoray's twin brother, the part Joey refuses to audition for?",
+      "answer": "Stryker",
+      "aliases": [
+        "Dr. Stryker Ramoray",
+        "Stryker Ramoray"
+      ],
+      "distractors": [
+        "Dirk",
+        "Dax",
+        "Colt"
+      ],
+      "fillIn": true,
+      "explanation": "Once his cable series is canceled, Joey comes back asking for work.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-x-002",
+      "difficulty": "expert",
+      "prompt": "Whose brain is given to Joey's soap opera character in season 7?",
+      "answer": "Jessica Lockhart",
+      "aliases": [
+        "Jessica",
+        "Jessica Lockhart's"
+      ],
+      "distractors": [
+        "Hope Brady",
+        "Marlena Evans",
+        "Kristen DiMera"
+      ],
+      "fillIn": true,
+      "explanation": "Cecilia, the actress losing her part, is played by Susan Sarandon.",
+      "tags": [
+        "joey",
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-x-003",
+      "difficulty": "expert",
+      "prompt": "What is the title of the independent film that takes Joey to Las Vegas in season 5?",
+      "answer": "Shutter Speed",
+      "aliases": [],
+      "distractors": [
+        "Boxing Day",
+        "Focal Length",
+        "Double Exposure"
+      ],
+      "fillIn": true,
+      "explanation": "He had agreed to work without pay in return for a share of the profits.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-x-004",
+      "difficulty": "expert",
+      "prompt": "Which kitchen gadget does Joey promote in a season 3 infomercial?",
+      "answer": "Milk Master 2000",
+      "aliases": [
+        "Milk Master"
+      ],
+      "distractors": [
+        "Juice Tiger",
+        "Veg-O-Matic",
+        "Salad Shooter"
+      ],
+      "fillIn": true,
+      "explanation": "He plays a man who cannot open a carton without making a mess.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-005",
+      "difficulty": "expert",
+      "prompt": "At his department store job in season 2, Joey sprays Bijan for Men. Which rival scent is sprayed by a cowboy?",
+      "answer": "Hombre",
+      "aliases": [],
+      "distractors": [
+        "Brut",
+        "Stetson",
+        "Aramis"
+      ],
+      "fillIn": true,
+      "explanation": "The two men are also competing for the attention of a coworker, Annabelle.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the brand name of the men's lipstick Joey advertises in Japan?",
+      "answer": "Ichiban",
+      "aliases": [],
+      "distractors": [
+        "Kirei",
+        "Sakura",
+        "Kuchibeni"
+      ],
+      "fillIn": true,
+      "explanation": "Chandler wears some to say sorry for lying about Joey's tape.",
+      "tags": [
+        "joey",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-007",
+      "difficulty": "expert",
+      "prompt": "What was the name of Joey's imaginary childhood friend?",
+      "answer": "Maurice",
+      "aliases": [],
+      "distractors": [
+        "Horace",
+        "Clarence",
+        "Bernard"
+      ],
+      "fillIn": true,
+      "explanation": "His profession was space cowboy.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-x-008",
+      "difficulty": "expert",
+      "prompt": "Which dancer frightens Chandler, according to the season 4 trivia game?",
+      "answer": "Michael Flatley",
+      "aliases": [
+        "Flatley"
+      ],
+      "distractors": [
+        "Gregory Hines",
+        "Rudolf Nureyev",
+        "Mikhail Baryshnikov"
+      ],
+      "fillIn": true,
+      "explanation": "Chandler is unsettled by the way his legs move on their own.",
+      "tags": [
+        "chandler"
+      ]
+    },
+    {
+      "id": "frd-x-009",
+      "difficulty": "expert",
+      "prompt": "What was the first name of Ross and Monica's grandmother, known as Nana?",
+      "answer": "Althea",
+      "aliases": [],
+      "distractors": [
+        "Augusta",
+        "Adelaide",
+        "Agatha"
+      ],
+      "fillIn": true,
+      "explanation": "Joey guesses it correctly in the season 4 trivia game.",
+      "tags": [
+        "recurring-characters",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-x-010",
+      "difficulty": "expert",
+      "prompt": "Into how many categories does Monica sort her towels?",
+      "answer": "11",
+      "aliases": [
+        "Eleven"
+      ],
+      "distractors": [
+        "7",
+        "9",
+        "14"
+      ],
+      "fillIn": false,
+      "explanation": "Joey blurts out the number just before the time runs out.",
+      "tags": [
+        "monica",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-011",
+      "difficulty": "expert",
+      "prompt": "In which part of her body did Monica get a pencil stuck at the age of 14?",
+      "answer": "Her ear",
+      "aliases": [
+        "Ear"
+      ],
+      "distractors": [
+        "Her nose",
+        "Her hand",
+        "Her knee"
+      ],
+      "fillIn": true,
+      "explanation": "The question comes up in the lightning round in season 4.",
+      "tags": [
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-x-012",
+      "difficulty": "expert",
+      "prompt": "What is Monica's biggest pet peeve, according to the season 4 trivia game?",
+      "answer": "Animals dressed as humans",
+      "aliases": [],
+      "distractors": [
+        "People who chew loudly",
+        "Unmatched socks",
+        "Crooked pictures"
+      ],
+      "fillIn": false,
+      "explanation": "Joey gives the answer at once.",
+      "tags": [
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-x-013",
+      "difficulty": "expert",
+      "prompt": "Which New York restaurant hires Monica as head chef while Chandler is moving to Oklahoma?",
+      "answer": "Javu",
+      "aliases": [],
+      "distractors": [
+        "Lutèce",
+        "Balthazar",
+        "Nobu"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe later performs her music there, to Monica's annoyance.",
+      "tags": [
+        "monica",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-x-014",
+      "difficulty": "expert",
+      "prompt": "Which clothing company gives Rachel the job she leaves the coffee house for in season 3?",
+      "answer": "Fortunata Fashions",
+      "aliases": [
+        "Fortunata"
+      ],
+      "distractors": [
+        "Donna Karan",
+        "Perry Ellis",
+        "Liz Claiborne"
+      ],
+      "fillIn": true,
+      "explanation": "Joey's father helped her get it, but she ends up making coffee there too.",
+      "tags": [
+        "rachel",
+        "places"
+      ]
+    },
+    {
+      "id": "frd-x-015",
+      "difficulty": "expert",
+      "prompt": "What is the title of the poem Julio the busboy writes for Monica?",
+      "answer": "The Empty Vase",
+      "aliases": [],
+      "distractors": [
+        "The Broken Glass",
+        "The Silent Bell",
+        "The Hollow Tree"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe has to explain to her that it is not a compliment.",
+      "tags": [
+        "monica",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-016",
+      "difficulty": "expert",
+      "prompt": "Which pediatrician from Ross's childhood is found to have kept him as a patient?",
+      "answer": "Dr. Gettleman",
+      "aliases": [
+        "Gettleman"
+      ],
+      "distractors": [
+        "Dr. Weiner",
+        "Dr. Harad",
+        "Dr. Zane"
+      ],
+      "fillIn": true,
+      "explanation": "Rachel takes Emma there after losing another doctor by calling him too often.",
+      "tags": [
+        "ross",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-017",
+      "difficulty": "expert",
+      "prompt": "What is the name of the girlfriend Mike has to break up with in season 10?",
+      "answer": "Precious",
+      "aliases": [],
+      "distractors": [
+        "Candy",
+        "Sunshine",
+        "Honey"
+      ],
+      "fillIn": true,
+      "explanation": "She arrives at Mike's apartment and finds Phoebe there instead.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-018",
+      "difficulty": "expert",
+      "prompt": "Ross invents a six-year relationship for Phoebe in season 9. What is the made-up boyfriend's name?",
+      "answer": "Vikram",
+      "aliases": [],
+      "distractors": [
+        "Rajesh",
+        "Sanjay",
+        "Anil"
+      ],
+      "fillIn": true,
+      "explanation": "Ross is trying to make up for telling Mike that she had never had a serious boyfriend.",
+      "tags": [
+        "phoebe",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-x-019",
+      "difficulty": "expert",
+      "prompt": "By what wrong name does a coworker call Chandler for years?",
+      "answer": "Toby",
+      "aliases": [],
+      "distractors": [
+        "Tyler",
+        "Chester",
+        "Charlie"
+      ],
+      "fillIn": false,
+      "explanation": "Chandler has let it go on for so long that he cannot face correcting him.",
+      "tags": [
+        "chandler"
+      ]
+    },
+    {
+      "id": "frd-x-020",
+      "difficulty": "expert",
+      "prompt": "How did the character Gunther once played on All My Children die?",
+      "answer": "In an avalanche",
+      "aliases": [
+        "Avalanche",
+        "Buried in an avalanche"
+      ],
+      "distractors": [
+        "In a plane crash",
+        "In a shark attack",
+        "In a house fire"
+      ],
+      "fillIn": true,
+      "explanation": "The character was called Bryce.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-021",
+      "difficulty": "expert",
+      "prompt": "Which comic actor plays the zoo official who gives Ross bad news about Marcel in season 2?",
+      "answer": "Fred Willard",
+      "aliases": [
+        "Willard"
+      ],
+      "distractors": [
+        "Martin Mull",
+        "Eugene Levy",
+        "Chevy Chase"
+      ],
+      "fillIn": true,
+      "explanation": "Dan Castellaneta, the voice of Homer Simpson, plays a janitor who tells Ross a different story.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-022",
+      "difficulty": "expert",
+      "prompt": "Which virus movie is Marcel shooting when Ross finds him in New York?",
+      "answer": "Outbreak 2",
+      "aliases": [
+        "Outbreak II",
+        "Outbreak 2: The Virus Takes Manhattan",
+        "Outbreak II: The Virus Takes Manhattan"
+      ],
+      "distractors": [
+        "The Hot Zone",
+        "The Andromeda Strain",
+        "Contagion"
+      ],
+      "fillIn": true,
+      "explanation": "The full title adds The Virus Takes Manhattan, and Joey lands a bit part as a dying patient.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-x-023",
+      "difficulty": "expert",
+      "prompt": "What is Susan's last name?",
+      "answer": "Bunch",
+      "aliases": [],
+      "distractors": [
+        "Burch",
+        "Brandt",
+        "Barnes"
+      ],
+      "fillIn": false,
+      "explanation": "At one point she wants it to be part of the baby's name.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-024",
+      "difficulty": "expert",
+      "prompt": "What is the title of the play Joey performs in with Kate in season 3?",
+      "answer": "Boxing Day",
+      "aliases": [],
+      "distractors": [
+        "The Iceman Cometh",
+        "Our Town",
+        "True West"
+      ],
+      "fillIn": true,
+      "explanation": "It ends with his character leaving in a spaceship.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-x-025",
+      "difficulty": "expert",
+      "prompt": "What was the first name of the adoptive mother who raised Phoebe and Ursula?",
+      "answer": "Lily",
+      "aliases": [],
+      "distractors": [
+        "Iris",
+        "Rose",
+        "Violet"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe thinks a stray cat may be her spirit in season 4.",
+      "tags": [
+        "phoebe",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-026",
+      "difficulty": "expert",
+      "prompt": "Which former singing partner wants Phoebe to join her again in season 3?",
+      "answer": "Leslie",
+      "aliases": [],
+      "distractors": [
+        "Stephanie",
+        "Jasmine",
+        "Marjorie"
+      ],
+      "fillIn": false,
+      "explanation": "The reunion sours when Leslie tries to sell Smelly Cat as a cat litter jingle.",
+      "tags": [
+        "phoebe",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-027",
+      "difficulty": "expert",
+      "prompt": "What is Mike's mother called?",
+      "answer": "Bitsy",
+      "aliases": [
+        "Bitsy Hannigan"
+      ],
+      "distractors": [
+        "Muffy",
+        "Bunny",
+        "Kiki"
+      ],
+      "fillIn": true,
+      "explanation": "Phoebe tries to impress her by putting on an upper-class accent.",
+      "tags": [
+        "recurring-characters",
+        "phoebe"
+      ]
+    },
+    {
+      "id": "frd-x-028",
+      "difficulty": "expert",
+      "prompt": "What was Janice's last name before she was married?",
+      "answer": "Hosenstein",
+      "aliases": [],
+      "distractors": [
+        "Rosenbaum",
+        "Finkelstein",
+        "Goldberg"
+      ],
+      "fillIn": true,
+      "explanation": "Chandler recites her whole name in season 10 when he pretends to love her.",
+      "tags": [
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-029",
+      "difficulty": "expert",
+      "prompt": "To which youth group, known for selling cookies, did Monica belong as a girl?",
+      "answer": "Brown Birds",
+      "aliases": [
+        "Brown Birds of America"
+      ],
+      "distractors": [
+        "Blue Jays",
+        "Green Robins",
+        "Red Hawks"
+      ],
+      "fillIn": true,
+      "explanation": "Monica recalls that her father bought all her boxes of cookies and she ate them.",
+      "tags": [
+        "monica"
+      ]
+    },
+    {
+      "id": "frd-x-030",
+      "difficulty": "expert",
+      "prompt": "Which 300-pound street fighter does Pete face in the ring in season 3?",
+      "answer": "Tank Abbott",
+      "aliases": [
+        "Abbott"
+      ],
+      "distractors": [
+        "Ken Shamrock",
+        "Royce Gracie",
+        "Dan Severn"
+      ],
+      "fillIn": true,
+      "explanation": "Pete loses badly but wants to carry on.",
+      "tags": [
+        "storylines"
+      ]
+    },
+    {
+      "id": "frd-x-031",
+      "difficulty": "expert",
+      "prompt": "In which branch of medicine does Rachel's father specialize?",
+      "answer": "Vascular surgery",
+      "aliases": [
+        "Vascular surgeon",
+        "Vascular",
+        "Vascular medicine"
+      ],
+      "distractors": [
+        "Dermatology",
+        "Orthopedics",
+        "Cardiology"
+      ],
+      "fillIn": true,
+      "explanation": "Ross nervously tries to make small talk with him about it in season 2.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-x-032",
+      "difficulty": "expert",
+      "prompt": "To which sorority did Rachel belong?",
+      "answer": "Kappa Kappa Delta",
+      "aliases": [
+        "Kappa",
+        "Kappas"
+      ],
+      "distractors": [
+        "Delta Delta Delta",
+        "Alpha Chi Omega",
+        "Zeta Tau Alpha"
+      ],
+      "fillIn": true,
+      "explanation": "She greets some members at Ross's university in season 6 and is ignored.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-x-033",
+      "difficulty": "expert",
+      "prompt": "What was the name of the childhood dog Ross was told had gone to live on a farm?",
+      "answer": "Chi-Chi",
+      "aliases": [
+        "Chichi"
+      ],
+      "distractors": [
+        "Sparky",
+        "Coco",
+        "Fluffy"
+      ],
+      "fillIn": true,
+      "explanation": "Ross works out the truth in season 1 when Chandler mentions parents claiming a dog went to live on a farm.",
+      "tags": [
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-x-034",
+      "difficulty": "expert",
+      "prompt": "What is the nickname of the old friend Ross and Chandler plan a wild night out with in season 4?",
+      "answer": "Gandalf",
+      "aliases": [
+        "Gandalf the party wizard",
+        "Gandolf"
+      ],
+      "distractors": [
+        "Yoda",
+        "Merlin",
+        "Zorro"
+      ],
+      "fillIn": true,
+      "explanation": "His real name is Mike, and he cancels at the last minute.",
+      "tags": [
+        "chandler",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-x-035",
+      "difficulty": "expert",
+      "prompt": "What free gift does Phoebe's bank send her along with $500 when it makes an error?",
+      "answer": "A football phone",
+      "aliases": [
+        "Football telephone",
+        "Football-shaped phone",
+        "Football shaped telephone",
+        "Phone",
+        "Telephone"
+      ],
+      "distractors": [
+        "A toaster",
+        "An umbrella",
+        "An alarm clock"
+      ],
+      "fillIn": true,
+      "explanation": "She had only wanted the bank to take back money that was not hers.",
+      "tags": [
+        "phoebe",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-036",
+      "difficulty": "expert",
+      "prompt": "Which stock does Monica buy because its symbol matches her initials?",
+      "answer": "MEG",
+      "aliases": [],
+      "distractors": [
+        "MOG",
+        "MAG",
+        "MGG"
+      ],
+      "fillIn": false,
+      "explanation": "She soon drops it for other stocks and ends up losing her money.",
+      "tags": [
+        "monica",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-037",
+      "difficulty": "expert",
+      "prompt": "What is the name of the scientist who tries to win Charlie back while judging Ross's grant application?",
+      "answer": "Benjamin Hobart",
+      "aliases": [
+        "Hobart",
+        "Dr. Hobart",
+        "Dr. Benjamin Hobart"
+      ],
+      "distractors": [
+        "Albert Wintermeyer",
+        "Phil Huntley",
+        "Donald Winter"
+      ],
+      "fillIn": true,
+      "explanation": "He is played by Greg Kinnear.",
+      "tags": [
+        "recurring-characters",
+        "ross"
+      ]
+    },
+    {
+      "id": "frd-x-038",
+      "difficulty": "expert",
+      "prompt": "Which aunt leaves Monica an antique dollhouse in season 3?",
+      "answer": "Aunt Sylvia",
+      "aliases": [
+        "Sylvia",
+        "Silvia"
+      ],
+      "distractors": [
+        "Aunt Lillian",
+        "Aunt Iris",
+        "Aunt Millie"
+      ],
+      "fillIn": true,
+      "explanation": "Monica has strict rules about how to play with it, so Phoebe makes one of her own.",
+      "tags": [
+        "monica",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-039",
+      "difficulty": "expert",
+      "prompt": "What misprint of Rachel's name appears on the pros-and-cons list that Chandler types for Ross on his new computer?",
+      "answer": "Rachem",
+      "aliases": [],
+      "distractors": [
+        "Racher",
+        "Raquel",
+        "Rashel"
+      ],
+      "fillIn": false,
+      "explanation": "Rachel wonders whether it is some scientific term.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-040",
+      "difficulty": "expert",
+      "prompt": "What name does Rachel give her hairless cat?",
+      "answer": "Mrs. Whiskerson",
+      "aliases": [
+        "Whiskerson"
+      ],
+      "distractors": [
+        "Mrs. Fluffington",
+        "Mrs. Pawsworth",
+        "Mrs. Mittens"
+      ],
+      "fillIn": true,
+      "explanation": "She had loved a similar cat that belonged to her grandmother.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-x-041",
+      "difficulty": "expert",
+      "prompt": "Which song made Rachel run off stage in a school show and is sung by her at Barry's wedding?",
+      "answer": "Copacabana",
+      "aliases": [],
+      "distractors": [
+        "Mandy",
+        "Dancing Queen",
+        "I Will Survive"
+      ],
+      "fillIn": true,
+      "explanation": "She sings it in front of the guests in the season 2 finale.",
+      "tags": [
+        "rachel"
+      ]
+    },
+    {
+      "id": "frd-x-042",
+      "difficulty": "expert",
+      "prompt": "Which film star is Joey hired to double for in season 1 before he is fired for overacting?",
+      "answer": "Al Pacino",
+      "aliases": [
+        "Pacino"
+      ],
+      "distractors": [
+        "Robert De Niro",
+        "Dustin Hoffman",
+        "Jack Nicholson"
+      ],
+      "fillIn": true,
+      "explanation": "Joey says the star is the reason he became an actor.",
+      "tags": [
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-x-043",
+      "difficulty": "expert",
+      "prompt": "What punning name does Ross give his season 8 Halloween costume, a potato crossed with a satellite?",
+      "answer": "Spudnik",
+      "aliases": [],
+      "distractors": [
+        "Tater Trek",
+        "Apotato 11",
+        "Star Mash"
+      ],
+      "fillIn": false,
+      "explanation": "Chandler and Ross settle an argument at the same party by arm wrestling.",
+      "tags": [
+        "ross",
+        "objects"
+      ]
+    },
+    {
+      "id": "frd-x-044",
+      "difficulty": "expert",
+      "prompt": "What sleep problem does Marjorie, the woman Chandler meets at a clinic in season 4, have?",
+      "answer": "She talks in her sleep",
+      "aliases": [
+        "Sleep talking",
+        "Talking in her sleep",
+        "Talks in her sleep"
+      ],
+      "distractors": [
+        "She walks in her sleep",
+        "She grinds her teeth",
+        "She cannot fall asleep"
+      ],
+      "fillIn": false,
+      "explanation": "He was at the clinic only to bring Joey, who snores.",
+      "tags": [
+        "chandler",
+        "recurring-characters"
+      ]
+    },
+    {
+      "id": "frd-x-045",
+      "difficulty": "expert",
+      "prompt": "Which actor plays Leonard Hayes, the stage star Joey auditions for in season 9?",
+      "answer": "Jeff Goldblum",
+      "aliases": [
+        "Goldblum"
+      ],
+      "distractors": [
+        "Greg Kinnear",
+        "Gary Oldman",
+        "Alec Baldwin"
+      ],
+      "fillIn": true,
+      "explanation": "The character complains that Joey's reading lacks urgency.",
+      "tags": [
+        "behind-the-scenes",
+        "joey"
+      ]
+    },
+    {
+      "id": "frd-x-046",
+      "difficulty": "expert",
+      "prompt": "On which other NBC sitcom was the season 1 New York blackout caused?",
+      "answer": "Mad About You",
+      "aliases": [],
+      "distractors": [
+        "Seinfeld",
+        "Frasier",
+        "Wings"
+      ],
+      "fillIn": true,
+      "explanation": "Two of its characters also visit the coffee house in another season 1 episode.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-x-047",
+      "difficulty": "expert",
+      "prompt": "Which last name was added to everyone's in the opening credits of the season 6 premiere?",
+      "answer": "Arquette",
+      "aliases": [],
+      "distractors": [
+        "Pitt",
+        "Perry",
+        "Bright"
+      ],
+      "fillIn": true,
+      "explanation": "It was a joke marking Courteney Cox's change of name.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-x-048",
+      "difficulty": "expert",
+      "prompt": "Who directed the pilot episode of Friends?",
+      "answer": "James Burrows",
+      "aliases": [
+        "Burrows"
+      ],
+      "distractors": [
+        "Kevin Bright",
+        "David Crane",
+        "Michael Lembeck"
+      ],
+      "fillIn": true,
+      "explanation": "He was also a co-creator of Cheers.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-x-049",
+      "difficulty": "expert",
+      "prompt": "Which Warner Bros. sound stage was renamed The Friends Stage after the series ended?",
+      "answer": "Stage 24",
+      "aliases": [
+        "24"
+      ],
+      "distractors": [
+        "Stage 5",
+        "Stage 16",
+        "Stage 32"
+      ],
+      "fillIn": false,
+      "explanation": "Production had moved there at the start of the second season.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "frd-x-050",
+      "difficulty": "expert",
+      "prompt": "What job does Ross find for Joey at his museum in season 4?",
+      "answer": "Tour guide",
+      "aliases": [
+        "Museum guide",
+        "Guide"
+      ],
+      "distractors": [
+        "Security guard",
+        "Janitor",
+        "Gift shop clerk"
+      ],
+      "fillIn": true,
+      "explanation": "Joey is hurt when Ross will not sit with him in the cafeteria.",
+      "tags": [
+        "joey",
+        "ross"
+      ]
+    }
+  ]
+}

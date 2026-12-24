@@ -1,0 +1,3775 @@
+{
+  "id": "classic-rock",
+  "name": "Classic Rock",
+  "category": "music",
+  "description": "Bands, albums, guitars and great concerts, from the British Invasion to the birth of grunge.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rock-e-001",
+      "difficulty": "easy",
+      "prompt": "From which English city did the Beatles come?",
+      "answer": "Liverpool",
+      "aliases": [],
+      "distractors": [
+        "Manchester",
+        "Birmingham",
+        "Newcastle"
+      ],
+      "fillIn": true,
+      "explanation": "All four members of the famous line-up were born there during the Second World War.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-e-002",
+      "difficulty": "easy",
+      "prompt": "Who was the Beatles' drummer from 1962 until the band split up?",
+      "answer": "Ringo Starr",
+      "aliases": [
+        "Ringo",
+        "Richard Starkey"
+      ],
+      "distractors": [
+        "George Harrison",
+        "Paul McCartney",
+        "John Lennon"
+      ],
+      "fillIn": true,
+      "explanation": "He sang lead on \"With a Little Help from My Friends\" and \"Octopus's Garden\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-003",
+      "difficulty": "easy",
+      "prompt": "Who sang lead on the Rolling Stones' 1965 hit \"(I Can't Get No) Satisfaction\"?",
+      "answer": "Mick Jagger",
+      "aliases": [
+        "Jagger"
+      ],
+      "distractors": [
+        "Keith Richards",
+        "Charlie Watts",
+        "Ronnie Wood"
+      ],
+      "fillIn": true,
+      "explanation": "He and guitarist Keith Richards wrote most of the band's songs together.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-004",
+      "difficulty": "easy",
+      "prompt": "Who was the original lead singer of Queen?",
+      "answer": "Freddie Mercury",
+      "aliases": [
+        "Freddy Mercury",
+        "Farrokh Bulsara"
+      ],
+      "distractors": [
+        "Brian May",
+        "Roger Taylor",
+        "John Deacon"
+      ],
+      "fillIn": true,
+      "explanation": "Born Farrokh Bulsara in Zanzibar, he also played piano and wrote \"Bohemian Rhapsody\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-005",
+      "difficulty": "easy",
+      "prompt": "On which London road are the Beatles using a zebra crossing on a 1969 album cover?",
+      "answer": "Abbey Road",
+      "aliases": [],
+      "distractors": [
+        "Penny Lane",
+        "Carnaby Street",
+        "Baker Street"
+      ],
+      "fillIn": true,
+      "explanation": "The album shares its name with the road, home of the EMI studios where they recorded.",
+      "tags": [
+        "cover-art",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-e-006",
+      "difficulty": "easy",
+      "prompt": "Which color is the submarine in the title of a 1966 Beatles hit?",
+      "answer": "Yellow",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Blue",
+        "Red"
+      ],
+      "fillIn": true,
+      "explanation": "Ringo Starr sang it, and an animated film with the same title followed in 1968.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-007",
+      "difficulty": "easy",
+      "prompt": "Which singer and pianist released \"Rocket Man\" in 1972?",
+      "answer": "Elton John",
+      "aliases": [],
+      "distractors": [
+        "Leon Russell",
+        "Randy Newman",
+        "Cat Stevens"
+      ],
+      "fillIn": true,
+      "explanation": "Bernie Taupin wrote the words for the song.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-008",
+      "difficulty": "easy",
+      "prompt": "What kind of outfit does AC/DC guitarist Angus Young famously wear on stage?",
+      "answer": "A school uniform",
+      "aliases": [
+        "Schoolboy uniform",
+        "Schoolboy outfit",
+        "School boy"
+      ],
+      "distractors": [
+        "A police uniform",
+        "A tuxedo",
+        "A cowboy costume"
+      ],
+      "fillIn": false,
+      "explanation": "Angus and his older brother Malcolm founded the band in Sydney in 1973.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-009",
+      "difficulty": "easy",
+      "prompt": "Which American band wore face paint to play characters such as the Demon and the Starchild?",
+      "answer": "Kiss",
+      "aliases": [],
+      "distractors": [
+        "Mötley Crüe",
+        "Twisted Sister",
+        "Alice Cooper"
+      ],
+      "fillIn": true,
+      "explanation": "Gene Simmons was the Demon and Paul Stanley the Starchild.",
+      "tags": [
+        "metal",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-e-010",
+      "difficulty": "easy",
+      "prompt": "Which band released \"Smells Like Teen Spirit\" in 1991?",
+      "answer": "Nirvana",
+      "aliases": [],
+      "distractors": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Mudhoney"
+      ],
+      "fillIn": true,
+      "explanation": "Kurt Cobain, Krist Novoselic and Dave Grohl shared the writing credit.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-011",
+      "difficulty": "easy",
+      "prompt": "Which US city was the home of Pearl Jam, Soundgarden and Alice in Chains?",
+      "answer": "Seattle",
+      "aliases": [],
+      "distractors": [
+        "Portland",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "fillIn": true,
+      "explanation": "All three bands reached a wide audience in the early 1990s as grunge took off.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-e-012",
+      "difficulty": "easy",
+      "prompt": "Which band released the album Hotel California in 1976?",
+      "answer": "Eagles",
+      "aliases": [],
+      "distractors": [
+        "America",
+        "Poco",
+        "The Doobie Brothers"
+      ],
+      "fillIn": true,
+      "explanation": "Its title track has a long guitar duet by Don Felder and Joe Walsh.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-e-013",
+      "difficulty": "easy",
+      "prompt": "What is Bruce Springsteen's famous nickname?",
+      "answer": "The Boss",
+      "aliases": [],
+      "distractors": [
+        "The Duke",
+        "The Chief",
+        "The Governor"
+      ],
+      "fillIn": true,
+      "explanation": "He made his name playing in the clubs of Asbury Park, New Jersey.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-014",
+      "difficulty": "easy",
+      "prompt": "Which August 1969 festival in New York State was billed as \"3 Days of Peace & Music\"?",
+      "answer": "Woodstock",
+      "aliases": [],
+      "distractors": [
+        "The Newport Folk Festival",
+        "Watkins Glen",
+        "Live Aid"
+      ],
+      "fillIn": true,
+      "explanation": "Santana, the Who and Sly and the Family Stone were among the performers.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-e-015",
+      "difficulty": "easy",
+      "prompt": "Which guitarist led a trio called the Experience?",
+      "answer": "Jimi Hendrix",
+      "aliases": [
+        "Hendrix",
+        "James Marshall Hendrix"
+      ],
+      "distractors": [
+        "Eric Clapton",
+        "Jeff Beck",
+        "Carlos Santana"
+      ],
+      "fillIn": true,
+      "explanation": "Bassist Noel Redding and drummer Mitch Mitchell completed the original line-up.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-016",
+      "difficulty": "easy",
+      "prompt": "Which British band recorded the 1969 rock opera Tommy?",
+      "answer": "The Who",
+      "aliases": [],
+      "distractors": [
+        "The Kinks",
+        "Small Faces",
+        "The Moody Blues"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarist Pete Townshend wrote most of it, and a film version followed in 1975.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-e-017",
+      "difficulty": "easy",
+      "prompt": "Which Los Angeles band, fronted by Jim Morrison, released \"Light My Fire\" in 1967?",
+      "answer": "The Doors",
+      "aliases": [],
+      "distractors": [
+        "The Byrds",
+        "Love",
+        "Buffalo Springfield"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarist Robby Krieger was the song's main writer.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-018",
+      "difficulty": "easy",
+      "prompt": "Which band did Sting sing and play bass for before going solo in the 1980s?",
+      "answer": "The Police",
+      "aliases": [],
+      "distractors": [
+        "Squeeze",
+        "The Jam",
+        "Madness"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarist Andy Summers and drummer Stewart Copeland completed the trio.",
+      "tags": [
+        "punk-new-wave",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-019",
+      "difficulty": "easy",
+      "prompt": "What is the stage name of U2's lead singer?",
+      "answer": "Bono",
+      "aliases": [],
+      "distractors": [
+        "Sting",
+        "The Edge",
+        "Morrissey"
+      ],
+      "fillIn": true,
+      "explanation": "His real name is Paul Hewson, and the band formed in Dublin in 1976.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-020",
+      "difficulty": "easy",
+      "prompt": "Which band features singer Steven Tyler and guitarist Joe Perry?",
+      "answer": "Aerosmith",
+      "aliases": [],
+      "distractors": [
+        "Boston",
+        "Foreigner",
+        "Cheap Trick"
+      ],
+      "fillIn": true,
+      "explanation": "Their 1975 album Toys in the Attic includes \"Walk This Way\" and \"Sweet Emotion\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-021",
+      "difficulty": "easy",
+      "prompt": "Which band released the debut album Appetite for Destruction in 1987?",
+      "answer": "Guns N' Roses",
+      "aliases": [
+        "Guns and Roses",
+        "GNR",
+        "Guns & Roses"
+      ],
+      "distractors": [
+        "Mötley Crüe",
+        "Poison",
+        "Skid Row"
+      ],
+      "fillIn": true,
+      "explanation": "Axl Rose sang on the album, which includes \"Welcome to the Jungle\".",
+      "tags": [
+        "metal",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-e-022",
+      "difficulty": "easy",
+      "prompt": "Which Texas trio is known for the long beards of two of its members?",
+      "answer": "ZZ Top",
+      "aliases": [],
+      "distractors": [
+        "Foghat",
+        "Cream",
+        "Grand Funk Railroad"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarist Billy Gibbons and bassist Dusty Hill matched each other with long beards and sunglasses.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-023",
+      "difficulty": "easy",
+      "prompt": "Which heavy metal band did Ozzy Osbourne sing with in the 1970s?",
+      "answer": "Black Sabbath",
+      "aliases": [
+        "Sabbath"
+      ],
+      "distractors": [
+        "Judas Priest",
+        "Uriah Heep",
+        "Motörhead"
+      ],
+      "fillIn": true,
+      "explanation": "Their second album, Paranoid, came out in 1970.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-024",
+      "difficulty": "easy",
+      "prompt": "Which 1979 Pink Floyd double album tells the story of a rock star named Pink?",
+      "answer": "The Wall",
+      "aliases": [],
+      "distractors": [
+        "Animals",
+        "Wish You Were Here",
+        "Meddle"
+      ],
+      "fillIn": true,
+      "explanation": "The 1982 film version starred Bob Geldof as Pink.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-e-025",
+      "difficulty": "easy",
+      "prompt": "Which guitarist, nicknamed \"Slowhand\", recorded \"Layla\" with Derek and the Dominos?",
+      "answer": "Eric Clapton",
+      "aliases": [
+        "Clapton"
+      ],
+      "distractors": [
+        "Jeff Beck",
+        "Jimmy Page",
+        "Peter Green"
+      ],
+      "fillIn": true,
+      "explanation": "The song came out in 1970, and he recorded a new acoustic version for MTV Unplugged in 1992.",
+      "tags": [
+        "songs",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-026",
+      "difficulty": "easy",
+      "prompt": "Which 1985 charity concert took place on the same day in London and Philadelphia?",
+      "answer": "Live Aid",
+      "aliases": [],
+      "distractors": [
+        "Farm Aid",
+        "The Concert for Bangladesh",
+        "No Nukes"
+      ],
+      "fillIn": true,
+      "explanation": "Bob Geldof and Midge Ure organized it to raise money for famine relief in Ethiopia.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-e-027",
+      "difficulty": "easy",
+      "prompt": "What fills the background on the cover of Bruce Springsteen's Born in the U.S.A.?",
+      "answer": "An American flag",
+      "aliases": [
+        "US flag",
+        "The Stars and Stripes",
+        "Flag of the United States",
+        "USA flag"
+      ],
+      "distractors": [
+        "A desert highway",
+        "A baseball crowd",
+        "A factory"
+      ],
+      "fillIn": false,
+      "explanation": "Annie Leibovitz took the photograph for the 1984 album.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-e-028",
+      "difficulty": "easy",
+      "prompt": "What does the famous Rolling Stones logo show?",
+      "answer": "Lips and a tongue",
+      "aliases": [
+        "A tongue and lips"
+      ],
+      "distractors": [
+        "A winged skull",
+        "A rolling boulder",
+        "A crowned lion"
+      ],
+      "fillIn": false,
+      "explanation": "The 1971 album Sticky Fingers was the first to carry the logo, on its record label and inside cover.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-e-029",
+      "difficulty": "easy",
+      "prompt": "Which instrument did John Bonham play in Led Zeppelin?",
+      "answer": "Drums",
+      "aliases": [
+        "Drum",
+        "Drum kit",
+        "Percussion"
+      ],
+      "distractors": [
+        "Bass guitar",
+        "Keyboards",
+        "Harmonica"
+      ],
+      "fillIn": true,
+      "explanation": "His long solo feature \"Moby Dick\" is on the band's second album.",
+      "tags": [
+        "members",
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-e-030",
+      "difficulty": "easy",
+      "prompt": "Who was the lead singer of Led Zeppelin?",
+      "answer": "Robert Plant",
+      "aliases": [],
+      "distractors": [
+        "Jimmy Page",
+        "Paul Rodgers",
+        "Roger Daltrey"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier sung in the Band of Joy with drummer John Bonham.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-031",
+      "difficulty": "easy",
+      "prompt": "What is pictured on the cover of Led Zeppelin's 1969 debut album?",
+      "answer": "A burning airship",
+      "aliases": [
+        "The Hindenburg",
+        "A zeppelin"
+      ],
+      "distractors": [
+        "A sinking ship",
+        "A crashed plane",
+        "A rocket launch"
+      ],
+      "fillIn": false,
+      "explanation": "It is based on a famous photograph of the Hindenburg taken in 1937.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-e-032",
+      "difficulty": "easy",
+      "prompt": "Which heavy metal band released \"Enter Sandman\" in 1991?",
+      "answer": "Metallica",
+      "aliases": [],
+      "distractors": [
+        "Megadeth",
+        "Anthrax",
+        "Slayer"
+      ],
+      "fillIn": true,
+      "explanation": "It opens the band's self-titled fifth album, widely known as the Black Album.",
+      "tags": [
+        "metal",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-033",
+      "difficulty": "easy",
+      "prompt": "Which New Jersey band released \"Livin' on a Prayer\" in 1986?",
+      "answer": "Bon Jovi",
+      "aliases": [],
+      "distractors": [
+        "Cinderella",
+        "Def Leppard",
+        "Europe"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on the album Slippery When Wet.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-034",
+      "difficulty": "easy",
+      "prompt": "Which band released \"Don't Stop Believin'\" in 1981?",
+      "answer": "Journey",
+      "aliases": [],
+      "distractors": [
+        "Styx",
+        "REO Speedwagon",
+        "Foreigner"
+      ],
+      "fillIn": true,
+      "explanation": "Steve Perry sang it, and it opens the album Escape.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-035",
+      "difficulty": "easy",
+      "prompt": "Which Southern rock band released \"Sweet Home Alabama\" in 1974?",
+      "answer": "Lynyrd Skynyrd",
+      "aliases": [
+        "Skynyrd",
+        "Lynard Skynard",
+        "Leonard Skynyrd"
+      ],
+      "distractors": [
+        "The Allman Brothers Band",
+        "Molly Hatchet",
+        "The Marshall Tucker Band"
+      ],
+      "fillIn": true,
+      "explanation": "The band came from Jacksonville, Florida, not Alabama.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-036",
+      "difficulty": "easy",
+      "prompt": "Who sang lead for the new wave band Blondie?",
+      "answer": "Debbie Harry",
+      "aliases": [
+        "Deborah Harry"
+      ],
+      "distractors": [
+        "Pat Benatar",
+        "Joan Jett",
+        "Siouxsie Sioux"
+      ],
+      "fillIn": true,
+      "explanation": "She and guitarist Chris Stein founded the band in New York in the 1970s.",
+      "tags": [
+        "punk-new-wave",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-037",
+      "difficulty": "easy",
+      "prompt": "Which New York punk band, whose members all used the same surname, recorded \"Blitzkrieg Bop\"?",
+      "answer": "Ramones",
+      "aliases": [],
+      "distractors": [
+        "New York Dolls",
+        "The Dictators",
+        "Dead Boys"
+      ],
+      "fillIn": true,
+      "explanation": "Joey, Johnny, Dee Dee and Tommy were not related.",
+      "tags": [
+        "punk-new-wave",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-038",
+      "difficulty": "easy",
+      "prompt": "Which Queen song is built on a \"stomp-stomp-clap\" beat?",
+      "answer": "We Will Rock You",
+      "aliases": [],
+      "distractors": [
+        "Another One Bites the Dust",
+        "Killer Queen",
+        "Somebody to Love"
+      ],
+      "fillIn": true,
+      "explanation": "Brian May wrote it so that audiences could join in with the band.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-039",
+      "difficulty": "easy",
+      "prompt": "Which California group released \"Surfin' U.S.A.\" in 1963?",
+      "answer": "The Beach Boys",
+      "aliases": [
+        "Beachboys"
+      ],
+      "distractors": [
+        "Jan and Dean",
+        "The Surfaris",
+        "The Ventures"
+      ],
+      "fillIn": true,
+      "explanation": "Brothers Brian, Dennis and Carl Wilson formed the group with Mike Love and Al Jardine.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-040",
+      "difficulty": "easy",
+      "prompt": "Which 1968 Beatles single runs over seven minutes and ends with a long singalong?",
+      "answer": "Hey Jude",
+      "aliases": [],
+      "distractors": [
+        "Let It Be",
+        "Get Back",
+        "Lady Madonna"
+      ],
+      "fillIn": true,
+      "explanation": "It was the band's first single on their own Apple label.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-041",
+      "difficulty": "easy",
+      "prompt": "Which former Beatle formed the band Wings in 1971?",
+      "answer": "Paul McCartney",
+      "aliases": [
+        "McCartney"
+      ],
+      "distractors": [
+        "John Lennon",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "His wife Linda played keyboards in the band.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-e-042",
+      "difficulty": "easy",
+      "prompt": "Which American band had a 1984 hit with the synthesizer-driven \"Jump\"?",
+      "answer": "Van Halen",
+      "aliases": [],
+      "distractors": [
+        "Quiet Riot",
+        "Ratt",
+        "Whitesnake"
+      ],
+      "fillIn": true,
+      "explanation": "David Lee Roth sang it on the album 1984.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-043",
+      "difficulty": "easy",
+      "prompt": "Which Fleetwood Mac singer wrote and sang \"Rhiannon\"?",
+      "answer": "Stevie Nicks",
+      "aliases": [
+        "Nicks"
+      ],
+      "distractors": [
+        "Christine McVie",
+        "Linda Ronstadt",
+        "Ann Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "She joined in 1975 along with guitarist Lindsey Buckingham.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-044",
+      "difficulty": "easy",
+      "prompt": "Which color completes the title of the 1966 Rolling Stones hit \"Paint It, ...\"?",
+      "answer": "Black",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Gold",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "Brian Jones played the sitar on the recording.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-045",
+      "difficulty": "easy",
+      "prompt": "Who wrote and recorded \"Piano Man\", the title song of a 1973 album?",
+      "answer": "Billy Joel",
+      "aliases": [],
+      "distractors": [
+        "Barry Manilow",
+        "Jackson Browne",
+        "Harry Nilsson"
+      ],
+      "fillIn": true,
+      "explanation": "He based it on his time playing in a Los Angeles piano bar.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-e-046",
+      "difficulty": "easy",
+      "prompt": "Which guitarist, known for his black top hat, plays the solo on \"Sweet Child o' Mine\"?",
+      "answer": "Slash",
+      "aliases": [
+        "Saul Hudson"
+      ],
+      "distractors": [
+        "Izzy Stradlin",
+        "Mick Mars",
+        "Richie Sambora"
+      ],
+      "fillIn": true,
+      "explanation": "His real name is Saul Hudson, and he was born in London.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-047",
+      "difficulty": "easy",
+      "prompt": "What name is given to the wave of UK groups that swept the American charts from 1964?",
+      "answer": "The British Invasion",
+      "aliases": [],
+      "distractors": [
+        "The Mersey Tide",
+        "The Summer of Love",
+        "The New Wave"
+      ],
+      "fillIn": true,
+      "explanation": "The Dave Clark Five, the Animals and Herman's Hermits were all part of it.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-e-048",
+      "difficulty": "easy",
+      "prompt": "Which guitarist founded Led Zeppelin in 1968 and produced their albums?",
+      "answer": "Jimmy Page",
+      "aliases": [
+        "Page"
+      ],
+      "distractors": [
+        "John Paul Jones",
+        "Ritchie Blackmore",
+        "Jeff Beck"
+      ],
+      "fillIn": true,
+      "explanation": "He played a double-neck guitar on stage for \"Stairway to Heaven\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-e-049",
+      "difficulty": "easy",
+      "prompt": "In which US city is the Rock and Roll Hall of Fame museum?",
+      "answer": "Cleveland",
+      "aliases": [
+        "Cleveland, Ohio"
+      ],
+      "distractors": [
+        "Detroit",
+        "Memphis",
+        "Philadelphia"
+      ],
+      "fillIn": true,
+      "explanation": "The lakefront building, designed by I. M. Pei, opened in 1995.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "rock-e-050",
+      "difficulty": "easy",
+      "prompt": "Which singer released the 1977 album Bat Out of Hell?",
+      "answer": "Meat Loaf",
+      "aliases": [
+        "Meatloaf",
+        "Marvin Lee Aday"
+      ],
+      "distractors": [
+        "Alice Cooper",
+        "Ted Nugent",
+        "Bob Seger"
+      ],
+      "fillIn": true,
+      "explanation": "Jim Steinman wrote the songs and Todd Rundgren produced the album.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-m-001",
+      "difficulty": "medium",
+      "prompt": "Which band recorded \"Smoke on the Water\"?",
+      "answer": "Deep Purple",
+      "aliases": [],
+      "distractors": [
+        "Uriah Heep",
+        "Black Sabbath",
+        "Bad Company"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarist Ritchie Blackmore's riff first appeared on the 1972 album Machine Head.",
+      "tags": [
+        "metal",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-002",
+      "difficulty": "medium",
+      "prompt": "Which instrument does Flea play in the Red Hot Chili Peppers?",
+      "answer": "Bass guitar",
+      "aliases": [
+        "Bass",
+        "Electric bass"
+      ],
+      "distractors": [
+        "Drums",
+        "Lead guitar",
+        "Keyboards"
+      ],
+      "fillIn": true,
+      "explanation": "His real name is Michael Balzary, and he co-founded the band with singer Anthony Kiedis.",
+      "tags": [
+        "members",
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-m-003",
+      "difficulty": "medium",
+      "prompt": "Which Queen guitarist plays a home-made guitar called the Red Special?",
+      "answer": "Brian May",
+      "aliases": [],
+      "distractors": [
+        "John Deacon",
+        "Roger Taylor",
+        "Mick Ronson"
+      ],
+      "fillIn": true,
+      "explanation": "He built it with his father in the 1960s, using wood from an old fireplace.",
+      "tags": [
+        "gear",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-004",
+      "difficulty": "medium",
+      "prompt": "What is the stage name of U2's guitarist, David Evans?",
+      "answer": "The Edge",
+      "aliases": [
+        "Edge"
+      ],
+      "distractors": [
+        "Sting",
+        "Slash",
+        "Buckethead"
+      ],
+      "fillIn": true,
+      "explanation": "He was given the nickname as a teenager in Dublin.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-005",
+      "difficulty": "medium",
+      "prompt": "What is the name of Bruce Springsteen's longtime backing band?",
+      "answer": "The E Street Band",
+      "aliases": [
+        "E-Street Band"
+      ],
+      "distractors": [
+        "The Silver Bullet Band",
+        "The Asbury Jukes",
+        "The Rumour"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a street in Belmar, New Jersey.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-m-006",
+      "difficulty": "medium",
+      "prompt": "Which 1980 AC/DC album was the first with Brian Johnson as singer?",
+      "answer": "Back in Black",
+      "aliases": [],
+      "distractors": [
+        "Highway to Hell",
+        "Powerage",
+        "For Those About to Rock"
+      ],
+      "fillIn": true,
+      "explanation": "Johnson had earlier sung with the British band Geordie.",
+      "tags": [
+        "metal",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-m-007",
+      "difficulty": "medium",
+      "prompt": "Which instrument does Ian Anderson, the voice of the 1971 album Aqualung, play while standing on one leg?",
+      "answer": "Flute",
+      "aliases": [
+        "The flute"
+      ],
+      "distractors": [
+        "Violin",
+        "Saxophone",
+        "Harmonica"
+      ],
+      "fillIn": true,
+      "explanation": "He was also the band's main songwriter.",
+      "tags": [
+        "gear",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-008",
+      "difficulty": "medium",
+      "prompt": "What was the name of Tom Petty's longtime backing band?",
+      "answer": "The Heartbreakers",
+      "aliases": [
+        "Heartbreakers"
+      ],
+      "distractors": [
+        "The Blackhearts",
+        "The Attractions",
+        "The Silver Bullet Band"
+      ],
+      "fillIn": true,
+      "explanation": "Their guitarist Mike Campbell also co-wrote Don Henley's \"The Boys of Summer\".",
+      "tags": [
+        "band-history",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-009",
+      "difficulty": "medium",
+      "prompt": "Which band recorded \"Eye of the Tiger\" for the film Rocky III?",
+      "answer": "Survivor",
+      "aliases": [],
+      "distractors": [
+        "Night Ranger",
+        "Kansas",
+        "Loverboy"
+      ],
+      "fillIn": true,
+      "explanation": "Sylvester Stallone asked for a new song after he could not use a Queen track.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-010",
+      "difficulty": "medium",
+      "prompt": "Which guitarist and singer fronted Dire Straits?",
+      "answer": "Mark Knopfler",
+      "aliases": [
+        "Knopfler"
+      ],
+      "distractors": [
+        "Chris Rea",
+        "Peter Frampton",
+        "Mark King"
+      ],
+      "fillIn": true,
+      "explanation": "He formed the band in London in 1977 with his brother David, John Illsley and Pick Withers.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-011",
+      "difficulty": "medium",
+      "prompt": "Which drummer also wrote most of the lyrics for the Canadian trio Rush?",
+      "answer": "Neil Peart",
+      "aliases": [
+        "Peart"
+      ],
+      "distractors": [
+        "Bill Bruford",
+        "Carl Palmer",
+        "Alex Lifeson"
+      ],
+      "fillIn": true,
+      "explanation": "He joined in 1974, shortly before the band's first US tour.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-012",
+      "difficulty": "medium",
+      "prompt": "Which London band had a 1964 hit with \"You Really Got Me\"?",
+      "answer": "The Kinks",
+      "aliases": [],
+      "distractors": [
+        "The Hollies",
+        "The Troggs",
+        "The Zombies"
+      ],
+      "fillIn": true,
+      "explanation": "Ray Davies wrote it, and his brother Dave played the distorted guitar riff.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-013",
+      "difficulty": "medium",
+      "prompt": "Which band released \"A Whiter Shade of Pale\" in 1967?",
+      "answer": "Procol Harum",
+      "aliases": [],
+      "distractors": [
+        "The Moody Blues",
+        "Traffic",
+        "The Zombies"
+      ],
+      "fillIn": true,
+      "explanation": "Gary Brooker sang it, and Matthew Fisher played the Hammond organ part.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-014",
+      "difficulty": "medium",
+      "prompt": "Which California band recorded \"Proud Mary\" and \"Bad Moon Rising\"?",
+      "answer": "Creedence Clearwater Revival",
+      "aliases": [
+        "CCR",
+        "Creedence"
+      ],
+      "distractors": [
+        "Canned Heat",
+        "Buffalo Springfield",
+        "The Grass Roots"
+      ],
+      "fillIn": true,
+      "explanation": "John Fogerty wrote both songs, which came out in 1969.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-015",
+      "difficulty": "medium",
+      "prompt": "Which San Francisco band did singer Grace Slick join in 1966?",
+      "answer": "Jefferson Airplane",
+      "aliases": [
+        "The Airplane"
+      ],
+      "distractors": [
+        "Quicksilver Messenger Service",
+        "Moby Grape",
+        "Country Joe and the Fish"
+      ],
+      "fillIn": true,
+      "explanation": "She brought \"White Rabbit\" with her from her previous band, the Great Society.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-m-016",
+      "difficulty": "medium",
+      "prompt": "Which guitarist's band released the album Abraxas in 1970?",
+      "answer": "Carlos Santana",
+      "aliases": [
+        "Santana"
+      ],
+      "distractors": [
+        "José Feliciano",
+        "Duane Allman",
+        "Robin Trower"
+      ],
+      "fillIn": true,
+      "explanation": "The album includes the band's versions of \"Black Magic Woman\" and \"Oye Como Va\".",
+      "tags": [
+        "albums",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-017",
+      "difficulty": "medium",
+      "prompt": "Which trio released \"Sunshine of Your Love\" in 1967?",
+      "answer": "Cream",
+      "aliases": [],
+      "distractors": [
+        "Mountain",
+        "Traffic",
+        "Blue Cheer"
+      ],
+      "fillIn": false,
+      "explanation": "Jack Bruce played bass and Ginger Baker played drums.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-018",
+      "difficulty": "medium",
+      "prompt": "Which band did sisters Ann and Nancy Wilson front from the 1970s?",
+      "answer": "Heart",
+      "aliases": [],
+      "distractors": [
+        "The Bangles",
+        "Fanny",
+        "The Go-Go's"
+      ],
+      "fillIn": false,
+      "explanation": "Their 1975 debut album, Dreamboat Annie, includes \"Crazy on You\" and \"Magic Man\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Dire Straits song won Video of the Year at the 1986 MTV Video Music Awards?",
+      "answer": "Money for Nothing",
+      "aliases": [],
+      "distractors": [
+        "Walk of Life",
+        "Sultans of Swing",
+        "So Far Away"
+      ],
+      "fillIn": true,
+      "explanation": "Steve Barron directed the video, known for its early computer animation.",
+      "tags": [
+        "honors",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-020",
+      "difficulty": "medium",
+      "prompt": "Which bassist and songwriter left Pink Floyd in the 1980s?",
+      "answer": "Roger Waters",
+      "aliases": [],
+      "distractors": [
+        "David Gilmour",
+        "Nick Mason",
+        "Richard Wright"
+      ],
+      "fillIn": true,
+      "explanation": "He rejoined the others for one performance at the Live 8 concert in 2005.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-m-021",
+      "difficulty": "medium",
+      "prompt": "On the cover of Pink Floyd's Wish You Were Here, what is unusual about one of the men shaking hands?",
+      "answer": "He is on fire",
+      "aliases": [
+        "His suit is on fire",
+        "He is burning"
+      ],
+      "distractors": [
+        "He is invisible",
+        "He is upside down",
+        "He has no shoes"
+      ],
+      "fillIn": false,
+      "explanation": "Stuntman Ronnie Rondell posed for the photograph in a protective suit.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-m-022",
+      "difficulty": "medium",
+      "prompt": "Which inflatable animal floats over Battersea Power Station on a 1977 Pink Floyd album cover?",
+      "answer": "A pig",
+      "aliases": [
+        "Pig",
+        "Flying pig"
+      ],
+      "distractors": [
+        "An elephant",
+        "A sheep",
+        "A whale"
+      ],
+      "fillIn": true,
+      "explanation": "The balloon broke loose during the shoot and drifted into flight paths near Heathrow.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-m-023",
+      "difficulty": "medium",
+      "prompt": "Which real, working fastener was fitted to the original cover of the Rolling Stones' Sticky Fingers?",
+      "answer": "A zipper",
+      "aliases": [
+        "Zip",
+        "Zip fastener",
+        "Jeans zipper"
+      ],
+      "distractors": [
+        "A button",
+        "A belt buckle",
+        "A safety pin"
+      ],
+      "fillIn": false,
+      "explanation": "Andy Warhol came up with the idea for the 1971 cover.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-m-024",
+      "difficulty": "medium",
+      "prompt": "Under which name did singer Declan MacManus release \"Alison\" in 1977?",
+      "answer": "Elvis Costello",
+      "aliases": [],
+      "distractors": [
+        "Nick Lowe",
+        "Joe Jackson",
+        "Graham Parker"
+      ],
+      "fillIn": true,
+      "explanation": "It came from his debut album, My Aim Is True.",
+      "tags": [
+        "punk-new-wave",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-025",
+      "difficulty": "medium",
+      "prompt": "Which band did singer and guitarist Robert Smith front in the 1980s?",
+      "answer": "The Cure",
+      "aliases": [],
+      "distractors": [
+        "Bauhaus",
+        "The Smiths",
+        "Echo & the Bunnymen"
+      ],
+      "fillIn": false,
+      "explanation": "They formed in Crawley, England, and released the album Disintegration in 1989.",
+      "tags": [
+        "punk-new-wave",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-026",
+      "difficulty": "medium",
+      "prompt": "Which band won a 1990 Grammy for Best Hard Rock Performance with \"Cult of Personality\"?",
+      "answer": "Living Colour",
+      "aliases": [
+        "Living Color"
+      ],
+      "distractors": [
+        "Faith No More",
+        "Mötley Crüe",
+        "Great White"
+      ],
+      "fillIn": true,
+      "explanation": "The song appears on the band's 1988 debut album, Vivid.",
+      "tags": [
+        "honors",
+        "metal"
+      ]
+    },
+    {
+      "id": "rock-m-027",
+      "difficulty": "medium",
+      "prompt": "Which American singer from Ohio formed the Pretenders in 1978?",
+      "answer": "Chrissie Hynde",
+      "aliases": [
+        "Hynde"
+      ],
+      "distractors": [
+        "Pat Benatar",
+        "Exene Cervenka",
+        "Tina Weymouth"
+      ],
+      "fillIn": true,
+      "explanation": "She was born in Akron and formed the band after moving to England.",
+      "tags": [
+        "punk-new-wave",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-028",
+      "difficulty": "medium",
+      "prompt": "Who had a hit in 1982 with a cover of \"I Love Rock 'n' Roll\"?",
+      "answer": "Joan Jett",
+      "aliases": [
+        "Joan Jett and the Blackhearts",
+        "Joan Jett & the Blackhearts"
+      ],
+      "distractors": [
+        "Suzi Quatro",
+        "Lita Ford",
+        "Pat Benatar"
+      ],
+      "fillIn": true,
+      "explanation": "The song was first recorded by the Arrows in 1975.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-029",
+      "difficulty": "medium",
+      "prompt": "Which band did guitarist and engineer Tom Scholz, a graduate of MIT, found?",
+      "answer": "Boston",
+      "aliases": [],
+      "distractors": [
+        "Kansas",
+        "Chicago",
+        "Styx"
+      ],
+      "fillIn": true,
+      "explanation": "He recorded much of their 1976 debut album in his basement.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the name of Iron Maiden's mascot?",
+      "answer": "Eddie",
+      "aliases": [
+        "Eddie the Head"
+      ],
+      "distractors": [
+        "Snaggletooth",
+        "Vic Rattlehead",
+        "Murray"
+      ],
+      "fillIn": true,
+      "explanation": "He appeared on the cover of the band's debut album in 1980.",
+      "tags": [
+        "metal",
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-m-031",
+      "difficulty": "medium",
+      "prompt": "Which bassist and singer founded Motörhead in 1975?",
+      "answer": "Lemmy",
+      "aliases": [
+        "Lemmy Kilmister",
+        "Ian Kilmister"
+      ],
+      "distractors": [
+        "Geezer Butler",
+        "Steve Harris",
+        "Cronos"
+      ],
+      "fillIn": true,
+      "explanation": "The band's 1980 album Ace of Spades opens with its title song.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-032",
+      "difficulty": "medium",
+      "prompt": "Which 1987 Def Leppard album took more than three years to make?",
+      "answer": "Hysteria",
+      "aliases": [],
+      "distractors": [
+        "Pyromania",
+        "High 'n' Dry",
+        "Adrenalize"
+      ],
+      "fillIn": true,
+      "explanation": "It includes the singles \"Animal\", \"Love Bites\" and \"Armageddon It\".",
+      "tags": [
+        "metal",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-m-033",
+      "difficulty": "medium",
+      "prompt": "Who was the singer and guitarist of the glam rock band T. Rex?",
+      "answer": "Marc Bolan",
+      "aliases": [
+        "Bolan"
+      ],
+      "distractors": [
+        "Noddy Holder",
+        "Bryan Ferry",
+        "Steve Harley"
+      ],
+      "fillIn": true,
+      "explanation": "The band had earlier been an acoustic duo called Tyrannosaurus Rex.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-034",
+      "difficulty": "medium",
+      "prompt": "Which guitarist and singer was a founding member of the Grateful Dead?",
+      "answer": "Jerry Garcia",
+      "aliases": [
+        "Garcia"
+      ],
+      "distractors": [
+        "Jorma Kaukonen",
+        "John Cipollina",
+        "Robbie Robertson"
+      ],
+      "fillIn": true,
+      "explanation": "He also played pedal steel guitar on Crosby, Stills, Nash & Young's \"Teach Your Children\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-035",
+      "difficulty": "medium",
+      "prompt": "Who sang lead with Big Brother and the Holding Company on the 1968 album Cheap Thrills?",
+      "answer": "Janis Joplin",
+      "aliases": [
+        "Joplin"
+      ],
+      "distractors": [
+        "Grace Slick",
+        "Mama Cass",
+        "Bonnie Bramlett"
+      ],
+      "fillIn": true,
+      "explanation": "Cartoonist Robert Crumb drew the album's cover.",
+      "tags": [
+        "members",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-m-036",
+      "difficulty": "medium",
+      "prompt": "Which Canadian joined Crosby, Stills & Nash as a full member in 1969?",
+      "answer": "Neil Young",
+      "aliases": [],
+      "distractors": [
+        "Gordon Lightfoot",
+        "Robbie Robertson",
+        "Randy Bachman"
+      ],
+      "fillIn": true,
+      "explanation": "He and Stephen Stills had already played together in Buffalo Springfield.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-m-037",
+      "difficulty": "medium",
+      "prompt": "Which California pop festival was held in June 1967, with Otis Redding and Ravi Shankar among the performers?",
+      "answer": "Monterey",
+      "aliases": [
+        "Monterey Pop",
+        "Monterey Pop Festival",
+        "Monterey International Pop Festival"
+      ],
+      "distractors": [
+        "Newport",
+        "Big Sur",
+        "Atlantic City"
+      ],
+      "fillIn": true,
+      "explanation": "John Phillips of the Mamas & the Papas was one of its organizers.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-m-038",
+      "difficulty": "medium",
+      "prompt": "In which cellar club on Mathew Street did Brian Epstein first see the Beatles play?",
+      "answer": "The Cavern Club",
+      "aliases": [
+        "The Cavern"
+      ],
+      "distractors": [
+        "The Marquee Club",
+        "The 100 Club",
+        "The Casbah Coffee Club"
+      ],
+      "fillIn": true,
+      "explanation": "Epstein visited at lunchtime in November 1961 and soon became their manager.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-m-039",
+      "difficulty": "medium",
+      "prompt": "Which club on New York's Bowery helped to launch Talking Heads, Blondie and Patti Smith?",
+      "answer": "CBGB",
+      "aliases": [
+        "CBGBs",
+        "CBGB and OMFUG"
+      ],
+      "distractors": [
+        "The Bottom Line",
+        "The Mudd Club",
+        "The Peppermint Lounge"
+      ],
+      "fillIn": true,
+      "explanation": "Its owner, Hilly Kristal, had planned to feature country, bluegrass and blues music.",
+      "tags": [
+        "punk-new-wave",
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-m-040",
+      "difficulty": "medium",
+      "prompt": "Who produced most of the Beatles' recordings?",
+      "answer": "George Martin",
+      "aliases": [
+        "Sir George Martin"
+      ],
+      "distractors": [
+        "Phil Spector",
+        "Glyn Johns",
+        "Norman Smith"
+      ],
+      "fillIn": true,
+      "explanation": "He ran EMI's Parlophone label when it signed the band in 1962.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-m-041",
+      "difficulty": "medium",
+      "prompt": "Which company makes the Les Paul and SG electric guitars?",
+      "answer": "Gibson",
+      "aliases": [],
+      "distractors": [
+        "Fender",
+        "Gretsch",
+        "Ibanez"
+      ],
+      "fillIn": true,
+      "explanation": "The Les Paul was introduced in 1952.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-m-042",
+      "difficulty": "medium",
+      "prompt": "Which Fender guitar, launched in 1954, did David Gilmour play with Pink Floyd?",
+      "answer": "Stratocaster",
+      "aliases": [
+        "Strat",
+        "Fender Stratocaster"
+      ],
+      "distractors": [
+        "Precision",
+        "Jazzmaster",
+        "Mustang"
+      ],
+      "fillIn": true,
+      "explanation": "Its three pickups and double-cutaway body set it apart from the earlier Telecaster.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-m-043",
+      "difficulty": "medium",
+      "prompt": "What is the common nickname of the Beatles' 1968 double album, officially titled The Beatles?",
+      "answer": "The White Album",
+      "aliases": [
+        "White Album"
+      ],
+      "distractors": [
+        "The Blue Album",
+        "The Black Album",
+        "The Red Album"
+      ],
+      "fillIn": true,
+      "explanation": "Artist Richard Hamilton designed its plain sleeve.",
+      "tags": [
+        "albums",
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-m-044",
+      "difficulty": "medium",
+      "prompt": "Which 1988 supergroup included George Harrison, Bob Dylan and Roy Orbison?",
+      "answer": "Traveling Wilburys",
+      "aliases": [
+        "Travelling Wilburys",
+        "The Wilburys"
+      ],
+      "distractors": [
+        "The Highwaymen",
+        "The Firm",
+        "Asia"
+      ],
+      "fillIn": true,
+      "explanation": "Tom Petty and Jeff Lynne completed the line-up, and each member used a false name.",
+      "tags": [
+        "band-history",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-m-045",
+      "difficulty": "medium",
+      "prompt": "Which band, led by Jeff Lynne, mixed rock with cellos and violins on songs such as \"Mr. Blue Sky\"?",
+      "answer": "Electric Light Orchestra",
+      "aliases": [
+        "ELO",
+        "E.L.O."
+      ],
+      "distractors": [
+        "The Moody Blues",
+        "Supertramp",
+        "Wizzard"
+      ],
+      "fillIn": false,
+      "explanation": "The song closes the \"Concerto for a Rainy Day\" suite on the 1977 album Out of the Blue.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-046",
+      "difficulty": "medium",
+      "prompt": "Which Indian instrument did George Harrison play on the Beatles' \"Norwegian Wood\"?",
+      "answer": "Sitar",
+      "aliases": [
+        "The sitar"
+      ],
+      "distractors": [
+        "Tabla",
+        "Sarod",
+        "Tambura"
+      ],
+      "fillIn": true,
+      "explanation": "The song appeared on the 1965 album Rubber Soul.",
+      "tags": [
+        "gear",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-m-047",
+      "difficulty": "medium",
+      "prompt": "What is the title of Pearl Jam's 1991 debut album?",
+      "answer": "Ten",
+      "aliases": [],
+      "distractors": [
+        "Vs.",
+        "Vitalogy",
+        "Yield"
+      ],
+      "fillIn": false,
+      "explanation": "It takes its name from the jersey number of the basketball player Mookie Blaylock.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-m-048",
+      "difficulty": "medium",
+      "prompt": "Which U2 album won Album of the Year at the 1988 Grammy Awards?",
+      "answer": "The Joshua Tree",
+      "aliases": [
+        "Joshua Tree"
+      ],
+      "distractors": [
+        "War",
+        "Achtung Baby",
+        "The Unforgettable Fire"
+      ],
+      "fillIn": true,
+      "explanation": "Brian Eno and Daniel Lanois produced it.",
+      "tags": [
+        "honors",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-m-049",
+      "difficulty": "medium",
+      "prompt": "Which honor did each of the Beatles receive from Queen Elizabeth II in 1965?",
+      "answer": "MBE",
+      "aliases": [
+        "Member of the British Empire",
+        "Member of the Order of the British Empire"
+      ],
+      "distractors": [
+        "Knighthood",
+        "OBE",
+        "Victoria Cross"
+      ],
+      "fillIn": false,
+      "explanation": "The ceremony took place at Buckingham Palace that October.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "rock-m-050",
+      "difficulty": "medium",
+      "prompt": "Which song gave the Irish band Thin Lizzy a hit on both sides of the Atlantic in 1976?",
+      "answer": "The Boys Are Back in Town",
+      "aliases": [
+        "Boys Are Back in Town"
+      ],
+      "distractors": [
+        "Rosalie",
+        "Whiskey in the Jar",
+        "Don't Believe a Word"
+      ],
+      "fillIn": false,
+      "explanation": "It was released on the album Jailbreak.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-h-001",
+      "difficulty": "hard",
+      "prompt": "Which Georgia college town was home to both R.E.M. and the B-52's?",
+      "answer": "Athens",
+      "aliases": [
+        "Athens, Georgia"
+      ],
+      "distractors": [
+        "Savannah",
+        "Augusta",
+        "Decatur"
+      ],
+      "fillIn": true,
+      "explanation": "R.E.M. played their first concert there in April 1980.",
+      "tags": [
+        "punk-new-wave",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-002",
+      "difficulty": "hard",
+      "prompt": "Which British amplifier brand is named after the London drum-shop owner who founded it in the 1960s?",
+      "answer": "Marshall",
+      "aliases": [],
+      "distractors": [
+        "Vox",
+        "Orange",
+        "Hiwatt"
+      ],
+      "fillIn": true,
+      "explanation": "Jim Marshall sold drums before local guitarists asked him for louder amplifiers.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-h-003",
+      "difficulty": "hard",
+      "prompt": "Which Supertramp album cover shows a waitress posing as the Statue of Liberty?",
+      "answer": "Breakfast in America",
+      "aliases": [],
+      "distractors": [
+        "Crime of the Century",
+        "Crisis? What Crisis?",
+        "Even in the Quietest Moments"
+      ],
+      "fillIn": true,
+      "explanation": "The New York skyline behind her is built from objects such as cereal boxes and cutlery.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-h-004",
+      "difficulty": "hard",
+      "prompt": "Which singer and bassist led the Irish rock band Thin Lizzy?",
+      "answer": "Phil Lynott",
+      "aliases": [
+        "Philip Lynott",
+        "Lynott"
+      ],
+      "distractors": [
+        "Rory Gallagher",
+        "Gary Moore",
+        "Van Morrison"
+      ],
+      "fillIn": true,
+      "explanation": "A life-size bronze statue of him was unveiled in Dublin in 2005.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-005",
+      "difficulty": "hard",
+      "prompt": "Which synthesizer player left Roxy Music in 1973 after two albums?",
+      "answer": "Brian Eno",
+      "aliases": [
+        "Eno"
+      ],
+      "distractors": [
+        "Phil Manzanera",
+        "Andy Mackay",
+        "Eddie Jobson"
+      ],
+      "fillIn": true,
+      "explanation": "He went on to produce albums for Talking Heads, Devo and U2.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-006",
+      "difficulty": "hard",
+      "prompt": "In which British band did Eric Clapton, Jeff Beck and Jimmy Page each play lead guitar in the 1960s?",
+      "answer": "The Yardbirds",
+      "aliases": [
+        "Yardbirds"
+      ],
+      "distractors": [
+        "The Animals",
+        "Manfred Mann",
+        "The Pretty Things"
+      ],
+      "fillIn": true,
+      "explanation": "Their singer was Keith Relf, and \"For Your Love\" was a hit for them in 1965.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-007",
+      "difficulty": "hard",
+      "prompt": "Which Swiss lakeside town, home of a jazz festival, saw a 1971 casino fire that inspired a Deep Purple song?",
+      "answer": "Montreux",
+      "aliases": [],
+      "distractors": [
+        "Lausanne",
+        "Vevey",
+        "Lugano"
+      ],
+      "fillIn": true,
+      "explanation": "The fire broke out during a concert by Frank Zappa and the Mothers of Invention.",
+      "tags": [
+        "songs",
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-h-008",
+      "difficulty": "hard",
+      "prompt": "Which artist painted the dreamlike landscapes on 1970s Yes album covers such as Close to the Edge?",
+      "answer": "Roger Dean",
+      "aliases": [],
+      "distractors": [
+        "Storm Thorgerson",
+        "Hugh Syme",
+        "Ralph Steadman"
+      ],
+      "fillIn": true,
+      "explanation": "He also designed the band's bubble-style logo.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-h-009",
+      "difficulty": "hard",
+      "prompt": "Which London design group made the covers of Atom Heart Mother and Houses of the Holy?",
+      "answer": "Hipgnosis",
+      "aliases": [],
+      "distractors": [
+        "Pentagram",
+        "Assorted Images",
+        "Stylorouge"
+      ],
+      "fillIn": false,
+      "explanation": "Storm Thorgerson and Aubrey Powell founded it in the late 1960s.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-h-010",
+      "difficulty": "hard",
+      "prompt": "Which natural landmark in Northern Ireland appears on the cover of Led Zeppelin's Houses of the Holy?",
+      "answer": "Giant's Causeway",
+      "aliases": [
+        "The Giants Causeway"
+      ],
+      "distractors": [
+        "The Mourne Mountains",
+        "Cave Hill",
+        "Fair Head"
+      ],
+      "fillIn": true,
+      "explanation": "The children on the cover were photographed there and combined into one picture.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-h-011",
+      "difficulty": "hard",
+      "prompt": "Which animal stands in a field on the cover of Pink Floyd's Atom Heart Mother?",
+      "answer": "A cow",
+      "aliases": [
+        "Cow",
+        "Friesian cow",
+        "Holstein cow"
+      ],
+      "distractors": [
+        "A horse",
+        "A bull",
+        "A donkey"
+      ],
+      "fillIn": true,
+      "explanation": "Neither the band's name nor the album title appears on the front of the 1970 sleeve.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-h-012",
+      "difficulty": "hard",
+      "prompt": "Which guitarist was the only constant member of King Crimson from 1968 onward?",
+      "answer": "Robert Fripp",
+      "aliases": [
+        "Fripp"
+      ],
+      "distractors": [
+        "Adrian Belew",
+        "Steve Howe",
+        "Steve Hackett"
+      ],
+      "fillIn": true,
+      "explanation": "He also played the soaring guitar line on David Bowie's \"Heroes\".",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-013",
+      "difficulty": "hard",
+      "prompt": "Which founding member of Emerson, Lake & Palmer had sung on King Crimson's first album?",
+      "answer": "Greg Lake",
+      "aliases": [],
+      "distractors": [
+        "Keith Emerson",
+        "Carl Palmer",
+        "John Wetton"
+      ],
+      "fillIn": false,
+      "explanation": "Emerson came from the Nice, and Palmer from Atomic Rooster.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-014",
+      "difficulty": "hard",
+      "prompt": "Which space rock band had a 1972 UK hit with \"Silver Machine\"?",
+      "answer": "Hawkwind",
+      "aliases": [],
+      "distractors": [
+        "Gong",
+        "Soft Machine",
+        "Pink Fairies"
+      ],
+      "fillIn": true,
+      "explanation": "Dave Brock co-founded the group in London in 1969.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-h-015",
+      "difficulty": "hard",
+      "prompt": "Which band did Steve Winwood form in 1967 after leaving the Spencer Davis Group?",
+      "answer": "Traffic",
+      "aliases": [],
+      "distractors": [
+        "Blind Faith",
+        "Spooky Tooth",
+        "Family"
+      ],
+      "fillIn": true,
+      "explanation": "Jim Capaldi, Chris Wood and Dave Mason were the other founders.",
+      "tags": [
+        "band-history",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-016",
+      "difficulty": "hard",
+      "prompt": "Which 1969 supergroup united Steve Winwood, Ginger Baker, Ric Grech and Eric Clapton?",
+      "answer": "Blind Faith",
+      "aliases": [],
+      "distractors": [
+        "Humble Pie",
+        "Bad Company",
+        "Beck, Bogert & Appice"
+      ],
+      "fillIn": true,
+      "explanation": "They made one album and played their first concert in London's Hyde Park.",
+      "tags": [
+        "band-history",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-017",
+      "difficulty": "hard",
+      "prompt": "Which tape-based keyboard plays the flute sounds that open \"Strawberry Fields Forever\"?",
+      "answer": "Mellotron",
+      "aliases": [
+        "The Mellotron"
+      ],
+      "distractors": [
+        "Clavinet",
+        "Moog synthesizer",
+        "Harmonium"
+      ],
+      "fillIn": true,
+      "explanation": "Each key sets off a strip of tape holding a recorded note.",
+      "tags": [
+        "gear",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-h-018",
+      "difficulty": "hard",
+      "prompt": "Which company made the 12-string electric guitar Roger McGuinn played on \"Mr. Tambourine Man\"?",
+      "answer": "Rickenbacker",
+      "aliases": [],
+      "distractors": [
+        "Gretsch",
+        "Guild",
+        "Danelectro"
+      ],
+      "fillIn": true,
+      "explanation": "McGuinn chose one after seeing George Harrison's in the film A Hard Day's Night.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Martin Scorsese film documents the farewell concert given by the Band in 1976?",
+      "answer": "The Last Waltz",
+      "aliases": [
+        "Last Waltz"
+      ],
+      "distractors": [
+        "Gimme Shelter",
+        "Rust Never Sleeps",
+        "Don't Look Back"
+      ],
+      "fillIn": true,
+      "explanation": "The guests on stage included Muddy Waters, Joni Mitchell and Van Morrison.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-h-020",
+      "difficulty": "hard",
+      "prompt": "Which guitarist wrote \"Ramblin' Man\" for the Allman Brothers Band?",
+      "answer": "Dickey Betts",
+      "aliases": [
+        "Betts",
+        "Dicky Betts"
+      ],
+      "distractors": [
+        "Duane Allman",
+        "Warren Haynes",
+        "Gregg Allman"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote the instrumental \"Jessica\" for the same 1973 album, Brothers and Sisters.",
+      "tags": [
+        "members",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-h-021",
+      "difficulty": "hard",
+      "prompt": "Which New York recording studio was built for Jimi Hendrix and opened in 1970?",
+      "answer": "Electric Lady Studios",
+      "aliases": [
+        "Electric Lady"
+      ],
+      "distractors": [
+        "The Record Plant",
+        "The Hit Factory",
+        "The Power Station"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on West 8th Street in Greenwich Village.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-h-022",
+      "difficulty": "hard",
+      "prompt": "Who produced Foreigner's 4 and Def Leppard's Pyromania?",
+      "answer": "Robert John \"Mutt\" Lange",
+      "aliases": [
+        "Mutt Lange",
+        "Robert Lange",
+        "Lange",
+        "Robert John Lange"
+      ],
+      "distractors": [
+        "Bob Rock",
+        "Roy Thomas Baker",
+        "Bob Ezrin"
+      ],
+      "fillIn": false,
+      "explanation": "He also worked with AC/DC on three albums between 1979 and 1981.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-h-023",
+      "difficulty": "hard",
+      "prompt": "At which Alabama studio did the Rolling Stones record \"Brown Sugar\" in December 1969?",
+      "answer": "Muscle Shoals Sound Studio",
+      "aliases": [
+        "Muscle Shoals",
+        "Muscle Shoals Sound",
+        "Muscle Shoals Studio"
+      ],
+      "distractors": [
+        "Stax",
+        "Sun Studio",
+        "American Sound Studio"
+      ],
+      "fillIn": false,
+      "explanation": "The studio was in Sheffield, Alabama, and the song later appeared on the 1971 album Sticky Fingers.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-h-024",
+      "difficulty": "hard",
+      "prompt": "Which American producer made the Rolling Stones' albums Beggars Banquet and Let It Bleed?",
+      "answer": "Jimmy Miller",
+      "aliases": [
+        "Miller"
+      ],
+      "distractors": [
+        "Andrew Loog Oldham",
+        "Glyn Johns",
+        "Jack Nitzsche"
+      ],
+      "fillIn": true,
+      "explanation": "He went on to produce Sticky Fingers and Exile on Main St. for the band too.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-h-025",
+      "difficulty": "hard",
+      "prompt": "Which one-album project of 1991 united Chris Cornell with musicians who formed Pearl Jam?",
+      "answer": "Temple of the Dog",
+      "aliases": [],
+      "distractors": [
+        "Mother Love Bone",
+        "Mad Season",
+        "Audioslave"
+      ],
+      "fillIn": true,
+      "explanation": "Cornell and Eddie Vedder sing together on \"Hunger Strike\".",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-026",
+      "difficulty": "hard",
+      "prompt": "Which touring festival did Perry Farrell launch in 1991 as a farewell tour for Jane's Addiction?",
+      "answer": "Lollapalooza",
+      "aliases": [],
+      "distractors": [
+        "Ozzfest",
+        "Horde",
+        "The Warped Tour"
+      ],
+      "fillIn": true,
+      "explanation": "Nine Inch Nails and Siouxsie and the Banshees were also on the first bill.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-h-027",
+      "difficulty": "hard",
+      "prompt": "Under which stage name did Charles Thompson IV sing with the Pixies?",
+      "answer": "Black Francis",
+      "aliases": [
+        "Frank Black"
+      ],
+      "distractors": [
+        "Joey Santiago",
+        "Evan Dando",
+        "Bob Mould"
+      ],
+      "fillIn": true,
+      "explanation": "He and guitarist Joey Santiago had met at university in Massachusetts.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-028",
+      "difficulty": "hard",
+      "prompt": "Which New York band released the double album Daydream Nation in 1988?",
+      "answer": "Sonic Youth",
+      "aliases": [],
+      "distractors": [
+        "Swans",
+        "Helmet",
+        "Dinosaur Jr."
+      ],
+      "fillIn": true,
+      "explanation": "Thurston Moore, Kim Gordon and Lee Ranaldo all sing on it.",
+      "tags": [
+        "punk-new-wave",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-h-029",
+      "difficulty": "hard",
+      "prompt": "Which guitarist co-wrote the songs of the Smiths with Morrissey?",
+      "answer": "Johnny Marr",
+      "aliases": [
+        "Marr"
+      ],
+      "distractors": [
+        "Andy Rourke",
+        "Bernard Sumner",
+        "Will Sergeant"
+      ],
+      "fillIn": true,
+      "explanation": "He also played on Talking Heads' 1988 album Naked.",
+      "tags": [
+        "punk-new-wave",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-030",
+      "difficulty": "hard",
+      "prompt": "Which New York band released the album Marquee Moon in 1977?",
+      "answer": "Television",
+      "aliases": [],
+      "distractors": [
+        "Suicide",
+        "The Dictators",
+        "The Feelies"
+      ],
+      "fillIn": true,
+      "explanation": "Guitarists Tom Verlaine and Richard Lloyd shared the solos.",
+      "tags": [
+        "punk-new-wave",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-h-031",
+      "difficulty": "hard",
+      "prompt": "Which photographer took the cover portrait for Patti Smith's 1975 album Horses?",
+      "answer": "Robert Mapplethorpe",
+      "aliases": [
+        "Mapplethorpe"
+      ],
+      "distractors": [
+        "Annie Leibovitz",
+        "Mick Rock",
+        "Lynn Goldsmith"
+      ],
+      "fillIn": true,
+      "explanation": "She wore a white shirt with a black jacket slung over her shoulder.",
+      "tags": [
+        "cover-art",
+        "punk-new-wave"
+      ]
+    },
+    {
+      "id": "rock-h-032",
+      "difficulty": "hard",
+      "prompt": "Which Ohio band wore red \"energy dome\" hats in the 1980 video for \"Whip It\"?",
+      "answer": "Devo",
+      "aliases": [],
+      "distractors": [
+        "Pere Ubu",
+        "Oingo Boingo",
+        "The Waitresses"
+      ],
+      "fillIn": true,
+      "explanation": "Brothers named Mothersbaugh and Casale made up most of the line-up.",
+      "tags": [
+        "punk-new-wave",
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-h-033",
+      "difficulty": "hard",
+      "prompt": "Which 1976 Rush album opens with a 20-minute science fiction suite?",
+      "answer": "2112",
+      "aliases": [],
+      "distractors": [
+        "Hemispheres",
+        "A Farewell to Kings",
+        "Caress of Steel"
+      ],
+      "fillIn": false,
+      "explanation": "The suite is set in the year of the title and fills the whole first side.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-h-034",
+      "difficulty": "hard",
+      "prompt": "Which 1974 Genesis double album follows a New York youth named Rael?",
+      "answer": "The Lamb Lies Down on Broadway",
+      "aliases": [
+        "The Lamb"
+      ],
+      "distractors": [
+        "Selling England by the Pound",
+        "Foxtrot",
+        "Trespass"
+      ],
+      "fillIn": false,
+      "explanation": "It was the last studio album Peter Gabriel made with the group.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-h-035",
+      "difficulty": "hard",
+      "prompt": "Which band, led by Donald Fagen and Walter Becker, released the album Aja in 1977?",
+      "answer": "Steely Dan",
+      "aliases": [],
+      "distractors": [
+        "Little Feat",
+        "The Doobie Brothers",
+        "Ambrosia"
+      ],
+      "fillIn": true,
+      "explanation": "Saxophonist Wayne Shorter plays a solo on the album's title track.",
+      "tags": [
+        "albums",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-036",
+      "difficulty": "hard",
+      "prompt": "Which Detroit band recorded the live album Kick Out the Jams?",
+      "answer": "MC5",
+      "aliases": [
+        "Motor City Five",
+        "The MC5"
+      ],
+      "distractors": [
+        "The Stooges",
+        "The Amboy Dukes",
+        "Mitch Ryder and the Detroit Wheels"
+      ],
+      "fillIn": false,
+      "explanation": "It was recorded at the city's Grande Ballroom in October 1968.",
+      "tags": [
+        "albums",
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-h-037",
+      "difficulty": "hard",
+      "prompt": "Which band did Ritchie Blackmore form after leaving Deep Purple in 1975?",
+      "answer": "Rainbow",
+      "aliases": [],
+      "distractors": [
+        "Whitesnake",
+        "Gillan",
+        "Trapeze"
+      ],
+      "fillIn": true,
+      "explanation": "Its first line-up drew on members of the American band Elf.",
+      "tags": [
+        "metal",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-038",
+      "difficulty": "hard",
+      "prompt": "Who was the lead singer on Black Sabbath's 1981 album Mob Rules?",
+      "answer": "Ronnie James Dio",
+      "aliases": [
+        "Dio",
+        "Ronnie Dio"
+      ],
+      "distractors": [
+        "Ian Gillan",
+        "Glenn Hughes",
+        "Tony Martin"
+      ],
+      "fillIn": true,
+      "explanation": "He left soon after to start a band under his own surname.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-039",
+      "difficulty": "hard",
+      "prompt": "Which singer joined Iron Maiden in 1981 after leaving the band Samson?",
+      "answer": "Bruce Dickinson",
+      "aliases": [
+        "Dickinson"
+      ],
+      "distractors": [
+        "Rob Halford",
+        "Biff Byford",
+        "Blaze Bayley"
+      ],
+      "fillIn": true,
+      "explanation": "His first album with them was The Number of the Beast.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-040",
+      "difficulty": "hard",
+      "prompt": "Which guitarist, an early member of Metallica, founded Megadeth in 1983?",
+      "answer": "Dave Mustaine",
+      "aliases": [
+        "Mustaine"
+      ],
+      "distractors": [
+        "Kirk Hammett",
+        "Scott Ian",
+        "Kerry King"
+      ],
+      "fillIn": true,
+      "explanation": "He has co-writing credits on four songs on Metallica's first album, Kill 'Em All.",
+      "tags": [
+        "metal",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-041",
+      "difficulty": "hard",
+      "prompt": "In which English city was Black Sabbath formed?",
+      "answer": "Birmingham",
+      "aliases": [],
+      "distractors": [
+        "Sheffield",
+        "Wolverhampton",
+        "Coventry"
+      ],
+      "fillIn": true,
+      "explanation": "Tony Iommi, Bill Ward, Geezer Butler and Ozzy Osbourne came from in and around Aston.",
+      "tags": [
+        "metal",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-042",
+      "difficulty": "hard",
+      "prompt": "Which guitarist founded Fleetwood Mac in 1967?",
+      "answer": "Peter Green",
+      "aliases": [],
+      "distractors": [
+        "Danny Kirwan",
+        "Lindsey Buckingham",
+        "Bob Welch"
+      ],
+      "fillIn": false,
+      "explanation": "He wrote the band's early songs \"Albatross\" and \"Black Magic Woman\".",
+      "tags": [
+        "band-history",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-h-043",
+      "difficulty": "hard",
+      "prompt": "Who was Pink Floyd's original lead singer and main songwriter?",
+      "answer": "Syd Barrett",
+      "aliases": [
+        "Barrett"
+      ],
+      "distractors": [
+        "Roger Waters",
+        "Richard Wright",
+        "David Gilmour"
+      ],
+      "fillIn": true,
+      "explanation": "He wrote most of their 1967 debut album, The Piper at the Gates of Dawn.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-044",
+      "difficulty": "hard",
+      "prompt": "Which Welsh member of the Velvet Underground played the viola?",
+      "answer": "John Cale",
+      "aliases": [
+        "Cale"
+      ],
+      "distractors": [
+        "Sterling Morrison",
+        "Lou Reed",
+        "Doug Yule"
+      ],
+      "fillIn": true,
+      "explanation": "He later produced the first albums by the Stooges and Patti Smith.",
+      "tags": [
+        "members",
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-h-045",
+      "difficulty": "hard",
+      "prompt": "Which co-founder of Apple Computer paid for the US Festival in California in 1982 and 1983?",
+      "answer": "Steve Wozniak",
+      "aliases": [
+        "Wozniak"
+      ],
+      "distractors": [
+        "Steve Jobs",
+        "Ronald Wayne",
+        "Mike Markkula"
+      ],
+      "fillIn": false,
+      "explanation": "Van Halen, the Clash and U2 all played at the 1983 event.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-h-046",
+      "difficulty": "hard",
+      "prompt": "Which concert promoter ran both the Fillmore West in San Francisco and the Fillmore East?",
+      "answer": "Bill Graham",
+      "aliases": [],
+      "distractors": [
+        "Chet Helms",
+        "Don Kirshner",
+        "Sid Bernstein"
+      ],
+      "fillIn": true,
+      "explanation": "The New York venue opened in 1968, and both of them closed in 1971.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-h-047",
+      "difficulty": "hard",
+      "prompt": "Which British pop artist created the Sgt. Pepper album cover with Jann Haworth?",
+      "answer": "Peter Blake",
+      "aliases": [
+        "Sir Peter Blake"
+      ],
+      "distractors": [
+        "Richard Hamilton",
+        "David Hockney",
+        "Allen Jones"
+      ],
+      "fillIn": true,
+      "explanation": "He and Haworth won a Grammy Award for the 1967 sleeve.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-h-048",
+      "difficulty": "hard",
+      "prompt": "What was the name of the skiffle group John Lennon started before the Beatles?",
+      "answer": "The Quarrymen",
+      "aliases": [
+        "Quarrymen",
+        "The Quarry Men"
+      ],
+      "distractors": [
+        "The Hurricanes",
+        "The Remo Four",
+        "The Pacemakers"
+      ],
+      "fillIn": true,
+      "explanation": "It was named after his school, Quarry Bank.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-h-049",
+      "difficulty": "hard",
+      "prompt": "Which band won Album of the Year at the 1983 Grammy Awards for its fourth album?",
+      "answer": "Toto",
+      "aliases": [],
+      "distractors": [
+        "Asia",
+        "Men at Work",
+        "Steely Dan"
+      ],
+      "fillIn": true,
+      "explanation": "The album includes \"Rosanna\" and \"Africa\".",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "rock-h-050",
+      "difficulty": "hard",
+      "prompt": "Which band won the first Grammy for hard rock/metal performance in 1989, with Metallica among the nominees?",
+      "answer": "Jethro Tull",
+      "aliases": [],
+      "distractors": [
+        "AC/DC",
+        "Iggy Pop",
+        "Jane's Addiction"
+      ],
+      "fillIn": true,
+      "explanation": "They won with the album Crest of a Knave.",
+      "tags": [
+        "honors",
+        "metal"
+      ]
+    },
+    {
+      "id": "rock-x-001",
+      "difficulty": "expert",
+      "prompt": "Which artist painted the covers of Iron Maiden's albums of the early 1980s?",
+      "answer": "Derek Riggs",
+      "aliases": [
+        "Riggs"
+      ],
+      "distractors": [
+        "Rodney Matthews",
+        "Joe Petagno",
+        "Ed Repka"
+      ],
+      "fillIn": true,
+      "explanation": "His work for the band includes The Number of the Beast, Piece of Mind and Powerslave.",
+      "tags": [
+        "cover-art",
+        "metal"
+      ]
+    },
+    {
+      "id": "rock-x-002",
+      "difficulty": "expert",
+      "prompt": "Which art student designed the Rolling Stones' lips and tongue logo in 1970?",
+      "answer": "John Pasche",
+      "aliases": [
+        "Pasche"
+      ],
+      "distractors": [
+        "Alan Aldridge",
+        "Craig Braun",
+        "Barney Bubbles"
+      ],
+      "fillIn": true,
+      "explanation": "He was studying at the Royal College of Art in London at the time.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-x-003",
+      "difficulty": "expert",
+      "prompt": "Which German musician and artist drew the cover of the Beatles' Revolver?",
+      "answer": "Klaus Voormann",
+      "aliases": [
+        "Voormann",
+        "Voorman"
+      ],
+      "distractors": [
+        "Jürgen Vollmer",
+        "Heinz Edelmann",
+        "Horst Fascher"
+      ],
+      "fillIn": false,
+      "explanation": "He later played bass with John Lennon's Plastic Ono Band.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-x-004",
+      "difficulty": "expert",
+      "prompt": "In which studio beside the Berlin Wall did David Bowie record the album \"Heroes\"?",
+      "answer": "Hansa",
+      "aliases": [
+        "Hansa Studios",
+        "Hansa Tonstudio",
+        "Hansa Studio by the Wall"
+      ],
+      "distractors": [
+        "Musicland",
+        "Conny's Studio",
+        "Trident"
+      ],
+      "fillIn": true,
+      "explanation": "Bowie co-produced the 1977 album with Tony Visconti.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-005",
+      "difficulty": "expert",
+      "prompt": "At which San Francisco venue did the Band give their farewell concert in 1976?",
+      "answer": "Winterland Ballroom",
+      "aliases": [
+        "Winterland"
+      ],
+      "distractors": [
+        "The Avalon Ballroom",
+        "The Fillmore West",
+        "The Cow Palace"
+      ],
+      "fillIn": true,
+      "explanation": "The former ice rink also hosted concerts recorded for the album Frampton Comes Alive!",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-x-006",
+      "difficulty": "expert",
+      "prompt": "Which record label in Macon, Georgia, released the Allman Brothers Band's albums of the 1970s?",
+      "answer": "Capricorn",
+      "aliases": [
+        "Capricorn Records"
+      ],
+      "distractors": [
+        "Stax",
+        "Shelter",
+        "Bearsville"
+      ],
+      "fillIn": true,
+      "explanation": "Phil Walden, a co-founder of the label, also managed the band.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-007",
+      "difficulty": "expert",
+      "prompt": "Which Manchester punk band released the self-funded Spiral Scratch EP in 1977?",
+      "answer": "Buzzcocks",
+      "aliases": [],
+      "distractors": [
+        "Slaughter & the Dogs",
+        "The Drones",
+        "Magazine"
+      ],
+      "fillIn": true,
+      "explanation": "Howard Devoto sang on the record, then left and formed Magazine.",
+      "tags": [
+        "punk-new-wave"
+      ]
+    },
+    {
+      "id": "rock-x-008",
+      "difficulty": "expert",
+      "prompt": "Which British band packed 21 short songs into the 1977 album Pink Flag?",
+      "answer": "Wire",
+      "aliases": [],
+      "distractors": [
+        "The Adverts",
+        "Gang of Four",
+        "The Fall"
+      ],
+      "fillIn": false,
+      "explanation": "The whole record lasts about 35 minutes.",
+      "tags": [
+        "punk-new-wave",
+        "albums"
+      ]
+    },
+    {
+      "id": "rock-x-009",
+      "difficulty": "expert",
+      "prompt": "From which English town did the new wave band XTC come?",
+      "answer": "Swindon",
+      "aliases": [],
+      "distractors": [
+        "Reading",
+        "Luton",
+        "Crawley"
+      ],
+      "fillIn": false,
+      "explanation": "Andy Partridge and Colin Moulding were the band's songwriters.",
+      "tags": [
+        "punk-new-wave",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-x-010",
+      "difficulty": "expert",
+      "prompt": "Who sang on Iron Maiden's first two albums?",
+      "answer": "Paul Di'Anno",
+      "aliases": [
+        "Di'Anno",
+        "Paul Dianno"
+      ],
+      "distractors": [
+        "Dennis Stratton",
+        "Paul Day",
+        "Dennis Wilcock"
+      ],
+      "fillIn": false,
+      "explanation": "The albums were Iron Maiden in 1980 and Killers in 1981.",
+      "tags": [
+        "metal",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-x-011",
+      "difficulty": "expert",
+      "prompt": "In which former Hampshire workhouse did Led Zeppelin record much of their fourth album?",
+      "answer": "Headley Grange",
+      "aliases": [],
+      "distractors": [
+        "Bron-Yr-Aur",
+        "Stargroves",
+        "Clearwell Castle"
+      ],
+      "fillIn": true,
+      "explanation": "The drums of \"When the Levee Breaks\" were recorded in its hallway.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-012",
+      "difficulty": "expert",
+      "prompt": "Which 1972 Elton John album was named after the French country house where it was recorded?",
+      "answer": "Honky Château",
+      "aliases": [
+        "Honky Chateau"
+      ],
+      "distractors": [
+        "Madman Across the Water",
+        "Caribou",
+        "Tumbleweed Connection"
+      ],
+      "fillIn": true,
+      "explanation": "The house was the Château d'Hérouville, north of Paris.",
+      "tags": [
+        "albums",
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-013",
+      "difficulty": "expert",
+      "prompt": "At which Welsh studio did Queen begin recording \"Bohemian Rhapsody\" in 1975?",
+      "answer": "Rockfield",
+      "aliases": [
+        "Rockfield Studios"
+      ],
+      "distractors": [
+        "Sawmills",
+        "Wool Hall",
+        "The Manor"
+      ],
+      "fillIn": true,
+      "explanation": "The studio is on a farm near Monmouth.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-014",
+      "difficulty": "expert",
+      "prompt": "Which American producer worked on both the Who's \"My Generation\" and the Kinks' \"All Day and All of the Night\"?",
+      "answer": "Shel Talmy",
+      "aliases": [
+        "Talmy"
+      ],
+      "distractors": [
+        "Kit Lambert",
+        "Joe Boyd",
+        "Mickie Most"
+      ],
+      "fillIn": true,
+      "explanation": "Born in Chicago, he had moved to London in the early 1960s.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-015",
+      "difficulty": "expert",
+      "prompt": "Which singer and bassist produced Elvis Costello's first five albums?",
+      "answer": "Nick Lowe",
+      "aliases": [
+        "Lowe"
+      ],
+      "distractors": [
+        "Dave Edmunds",
+        "Ian Dury",
+        "Wreckless Eric"
+      ],
+      "fillIn": false,
+      "explanation": "He also wrote \"(What's So Funny 'Bout) Peace, Love, and Understanding\".",
+      "tags": [
+        "studio",
+        "punk-new-wave"
+      ]
+    },
+    {
+      "id": "rock-x-016",
+      "difficulty": "expert",
+      "prompt": "Which label released the Damned's \"New Rose\", often called the first British punk single, in 1976?",
+      "answer": "Stiff",
+      "aliases": [
+        "Stiff Records"
+      ],
+      "distractors": [
+        "Chiswick",
+        "Rough Trade",
+        "Beggars Banquet"
+      ],
+      "fillIn": true,
+      "explanation": "Dave Robinson and Jake Riviera had founded the label that year.",
+      "tags": [
+        "punk-new-wave",
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-017",
+      "difficulty": "expert",
+      "prompt": "What was the name of the record label Led Zeppelin launched in 1974?",
+      "answer": "Swan Song",
+      "aliases": [
+        "Swan Song Records"
+      ],
+      "distractors": [
+        "Manticore",
+        "Threshold",
+        "Purple"
+      ],
+      "fillIn": true,
+      "explanation": "Bad Company and Dave Edmunds also made records for it.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-018",
+      "difficulty": "expert",
+      "prompt": "Who announces the instruments on side one of Mike Oldfield's Tubular Bells?",
+      "answer": "Vivian Stanshall",
+      "aliases": [
+        "Viv Stanshall",
+        "Stanshall"
+      ],
+      "distractors": [
+        "Neil Innes",
+        "Richard Branson",
+        "Kevin Ayers"
+      ],
+      "fillIn": false,
+      "explanation": "He was the singer of the Bonzo Dog Doo-Dah Band.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-019",
+      "difficulty": "expert",
+      "prompt": "Who sang the wordless vocal on Pink Floyd's \"The Great Gig in the Sky\"?",
+      "answer": "Clare Torry",
+      "aliases": [
+        "Torry"
+      ],
+      "distractors": [
+        "Doris Troy",
+        "Lesley Duncan",
+        "Liza Strike"
+      ],
+      "fillIn": true,
+      "explanation": "She improvised it at Abbey Road in January 1973.",
+      "tags": [
+        "songs",
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-020",
+      "difficulty": "expert",
+      "prompt": "Which American singer performs the powerful guest vocal on the Rolling Stones' \"Gimme Shelter\"?",
+      "answer": "Merry Clayton",
+      "aliases": [
+        "Clayton"
+      ],
+      "distractors": [
+        "Claudia Lennear",
+        "P. P. Arnold",
+        "Madeline Bell"
+      ],
+      "fillIn": true,
+      "explanation": "She was called to a Los Angeles studio late at night to record it in 1969.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-x-021",
+      "difficulty": "expert",
+      "prompt": "Which young session guitarist ended up playing the organ on Bob Dylan's \"Like a Rolling Stone\"?",
+      "answer": "Al Kooper",
+      "aliases": [
+        "Kooper"
+      ],
+      "distractors": [
+        "Mike Bloomfield",
+        "Paul Griffin",
+        "Robbie Robertson"
+      ],
+      "fillIn": false,
+      "explanation": "He went on to found Blood, Sweat & Tears and to produce Lynyrd Skynyrd.",
+      "tags": [
+        "songs",
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-022",
+      "difficulty": "expert",
+      "prompt": "Which keyboard player is credited alongside the Beatles on the 1969 single \"Get Back\"?",
+      "answer": "Billy Preston",
+      "aliases": [
+        "Preston"
+      ],
+      "distractors": [
+        "Nicky Hopkins",
+        "Gary Wright",
+        "Ian Stewart"
+      ],
+      "fillIn": true,
+      "explanation": "George Harrison invited him to the sessions at the band's Apple headquarters.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-x-023",
+      "difficulty": "expert",
+      "prompt": "Which future Yes keyboard player performed the piano part on David Bowie's \"Life on Mars?\"",
+      "answer": "Rick Wakeman",
+      "aliases": [
+        "Wakeman"
+      ],
+      "distractors": [
+        "Tony Kaye",
+        "Patrick Moraz",
+        "Mike Garson"
+      ],
+      "fillIn": true,
+      "explanation": "It was recorded at Trident Studios in London for the 1971 album Hunky Dory.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-x-024",
+      "difficulty": "expert",
+      "prompt": "Who played the saxophone riff on Gerry Rafferty's 1978 hit \"Baker Street\"?",
+      "answer": "Raphael Ravenscroft",
+      "aliases": [
+        "Ravenscroft"
+      ],
+      "distractors": [
+        "Dick Parry",
+        "Mel Collins",
+        "Bobby Keys"
+      ],
+      "fillIn": false,
+      "explanation": "The song appeared on Rafferty's album City to City.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "rock-x-025",
+      "difficulty": "expert",
+      "prompt": "Under which name were Black Sabbath performing in 1969, just before they took their famous name?",
+      "answer": "Earth",
+      "aliases": [],
+      "distractors": [
+        "Tea",
+        "Mythology",
+        "Band of Joy"
+      ],
+      "fillIn": true,
+      "explanation": "They changed it because another group was already using the name.",
+      "tags": [
+        "band-history",
+        "metal"
+      ]
+    },
+    {
+      "id": "rock-x-026",
+      "difficulty": "expert",
+      "prompt": "In which band did Brian May and Roger Taylor play before Queen?",
+      "answer": "Smile",
+      "aliases": [],
+      "distractors": [
+        "Ibex",
+        "Sour Milk Sea",
+        "Wreckage"
+      ],
+      "fillIn": true,
+      "explanation": "Their singer and bassist was Tim Staffell.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-x-027",
+      "difficulty": "expert",
+      "prompt": "What did the Grateful Dead call themselves before changing their name in 1965?",
+      "answer": "The Warlocks",
+      "aliases": [
+        "Warlocks"
+      ],
+      "distractors": [
+        "The Charlatans",
+        "The Great Society",
+        "Mojo Navigator"
+      ],
+      "fillIn": true,
+      "explanation": "They formed in Palo Alto, California, and found that another group had already used the name.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-x-028",
+      "difficulty": "expert",
+      "prompt": "In which Florida band did Tom Petty play with Mike Campbell and Benmont Tench before the Heartbreakers?",
+      "answer": "Mudcrutch",
+      "aliases": [],
+      "distractors": [
+        "The Outlaws",
+        "Blackfoot",
+        "The Sundowners"
+      ],
+      "fillIn": true,
+      "explanation": "The members reunited to make an album in 2008.",
+      "tags": [
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-x-029",
+      "difficulty": "expert",
+      "prompt": "Who directed Dont Look Back, the 1967 film about Bob Dylan's tour of England?",
+      "answer": "D. A. Pennebaker",
+      "aliases": [
+        "Pennebaker",
+        "Donn Alan Pennebaker"
+      ],
+      "distractors": [
+        "Albert Maysles",
+        "Murray Lerner",
+        "Michael Wadleigh"
+      ],
+      "fillIn": true,
+      "explanation": "It opens with Dylan flipping through cue cards to \"Subterranean Homesick Blues\".",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-x-030",
+      "difficulty": "expert",
+      "prompt": "Which British company made the AC30 amplifiers used by the Beatles and the Shadows?",
+      "answer": "Vox",
+      "aliases": [],
+      "distractors": [
+        "Selmer",
+        "Watkins",
+        "Orange"
+      ],
+      "fillIn": true,
+      "explanation": "Dick Denney designed the amplifier for the company, whose founder was Tom Jennings.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-x-031",
+      "difficulty": "expert",
+      "prompt": "What is the nickname of the red, white and black striped guitar that Eddie Van Halen put together himself?",
+      "answer": "Frankenstrat",
+      "aliases": [
+        "Frankenstein"
+      ],
+      "distractors": [
+        "Blackie",
+        "Red Special",
+        "Trigger"
+      ],
+      "fillIn": false,
+      "explanation": "He fitted a Gibson humbucker pickup to a Stratocaster-style body.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-x-032",
+      "difficulty": "expert",
+      "prompt": "What was the name of Eric Clapton's guitar assembled from the best parts of three 1950s Stratocasters?",
+      "answer": "Blackie",
+      "aliases": [],
+      "distractors": [
+        "Brownie",
+        "Lucille",
+        "Old Black"
+      ],
+      "fillIn": false,
+      "explanation": "He played it on stage for years, and it was sold at auction in 2004.",
+      "tags": [
+        "gear"
+      ]
+    },
+    {
+      "id": "rock-x-033",
+      "difficulty": "expert",
+      "prompt": "Which cartoonist created the drawings and animation for Pink Floyd's The Wall?",
+      "answer": "Gerald Scarfe",
+      "aliases": [
+        "Scarfe"
+      ],
+      "distractors": [
+        "Ralph Steadman",
+        "Ronald Searle",
+        "Terry Gilliam"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier drawn political caricatures for The Sunday Times.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-x-034",
+      "difficulty": "expert",
+      "prompt": "Which computer programmer painted the screaming face on King Crimson's 1969 debut album?",
+      "answer": "Barry Godber",
+      "aliases": [
+        "Godber"
+      ],
+      "distractors": [
+        "Marcus Keef",
+        "Peter Sinfield",
+        "Phil Travers"
+      ],
+      "fillIn": true,
+      "explanation": "The album is In the Court of the Crimson King.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-x-035",
+      "difficulty": "expert",
+      "prompt": "Who took the cover photo of Paul Simonon smashing his bass on the Clash's London Calling?",
+      "answer": "Pennie Smith",
+      "aliases": [
+        "Penny Smith"
+      ],
+      "distractors": [
+        "Kate Simon",
+        "Jill Furmanovsky",
+        "Sheila Rock"
+      ],
+      "fillIn": false,
+      "explanation": "She took it at the Palladium in New York in September 1979.",
+      "tags": [
+        "cover-art",
+        "punk-new-wave"
+      ]
+    },
+    {
+      "id": "rock-x-036",
+      "difficulty": "expert",
+      "prompt": "Which artist painted the covers of the Genesis albums Nursery Cryme and Foxtrot?",
+      "answer": "Paul Whitehead",
+      "aliases": [
+        "Whitehead"
+      ],
+      "distractors": [
+        "Rodney Matthews",
+        "Patrick Woodroffe",
+        "Colin Elgie"
+      ],
+      "fillIn": true,
+      "explanation": "His cover for Nursery Cryme shows a croquet game on a lawn.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Australian artist designed the cover of Cream's Disraeli Gears?",
+      "answer": "Martin Sharp",
+      "aliases": [
+        "Sharp"
+      ],
+      "distractors": [
+        "Rick Griffin",
+        "Wes Wilson",
+        "Victor Moscoso"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-wrote the song \"Tales of Brave Ulysses\" on the album.",
+      "tags": [
+        "cover-art"
+      ]
+    },
+    {
+      "id": "rock-x-038",
+      "difficulty": "expert",
+      "prompt": "Which progressive rock band did Stewart Copeland play drums for before the Police?",
+      "answer": "Curved Air",
+      "aliases": [],
+      "distractors": [
+        "Caravan",
+        "Gentle Giant",
+        "Renaissance"
+      ],
+      "fillIn": true,
+      "explanation": "Its singer was Sonja Kristina and the group was named after a work by Terry Riley.",
+      "tags": [
+        "members",
+        "band-history"
+      ]
+    },
+    {
+      "id": "rock-x-039",
+      "difficulty": "expert",
+      "prompt": "Which drummer left Yes in 1972 to join King Crimson?",
+      "answer": "Bill Bruford",
+      "aliases": [
+        "Bruford"
+      ],
+      "distractors": [
+        "Alan White",
+        "Michael Giles",
+        "Ian Wallace"
+      ],
+      "fillIn": true,
+      "explanation": "His last studio album with Yes before the move was Close to the Edge.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-x-040",
+      "difficulty": "expert",
+      "prompt": "Which Memphis band, featuring Alex Chilton and Chris Bell, released #1 Record in 1972?",
+      "answer": "Big Star",
+      "aliases": [],
+      "distractors": [
+        "The Box Tops",
+        "Moloch",
+        "The Raspberries"
+      ],
+      "fillIn": true,
+      "explanation": "It was recorded at Ardent Studios, whose own label released it.",
+      "tags": [
+        "albums",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-x-041",
+      "difficulty": "expert",
+      "prompt": "Which Texas psychedelic band featured Tommy Hall playing an electrically amplified jug?",
+      "answer": "13th Floor Elevators",
+      "aliases": [
+        "Thirteenth Floor Elevators"
+      ],
+      "distractors": [
+        "Moving Sidewalks",
+        "Bubble Puppy",
+        "Red Krayola"
+      ],
+      "fillIn": false,
+      "explanation": "Roky Erickson sang on their 1966 single \"You're Gonna Miss Me\".",
+      "tags": [
+        "gear",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Canterbury band, named after a William S. Burroughs novel, had Robert Wyatt on drums?",
+      "answer": "Soft Machine",
+      "aliases": [
+        "The Soft Machine"
+      ],
+      "distractors": [
+        "Caravan",
+        "Gong",
+        "Hatfield and the North"
+      ],
+      "fillIn": true,
+      "explanation": "The band toured the United States with the Jimi Hendrix Experience in 1968.",
+      "tags": [
+        "band-history",
+        "members"
+      ]
+    },
+    {
+      "id": "rock-x-043",
+      "difficulty": "expert",
+      "prompt": "Which record label did Greg Ginn of Black Flag run from California?",
+      "answer": "SST",
+      "aliases": [
+        "SST Records"
+      ],
+      "distractors": [
+        "Dischord",
+        "Slash",
+        "Alternative Tentacles"
+      ],
+      "fillIn": false,
+      "explanation": "It released albums by Hüsker Dü, the Minutemen and Sonic Youth in the 1980s.",
+      "tags": [
+        "studio",
+        "punk-new-wave"
+      ]
+    },
+    {
+      "id": "rock-x-044",
+      "difficulty": "expert",
+      "prompt": "Which British label released the Pixies' first album, Surfer Rosa, in 1988?",
+      "answer": "4AD",
+      "aliases": [
+        "4 A.D."
+      ],
+      "distractors": [
+        "Creation",
+        "Mute",
+        "Factory"
+      ],
+      "fillIn": false,
+      "explanation": "Ivo Watts-Russell and Peter Kent had founded the label.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-045",
+      "difficulty": "expert",
+      "prompt": "In which country did AC/DC record their first album with singer Brian Johnson?",
+      "answer": "The Bahamas",
+      "aliases": [
+        "Bahamas"
+      ],
+      "distractors": [
+        "Jamaica",
+        "France",
+        "Montserrat"
+      ],
+      "fillIn": true,
+      "explanation": "They worked at Compass Point Studios in Nassau in the spring of 1980.",
+      "tags": [
+        "studio",
+        "metal"
+      ]
+    },
+    {
+      "id": "rock-x-046",
+      "difficulty": "expert",
+      "prompt": "Which folk singer opened the 1969 Woodstock festival?",
+      "answer": "Richie Havens",
+      "aliases": [
+        "Havens"
+      ],
+      "distractors": [
+        "Tim Hardin",
+        "Arlo Guthrie",
+        "John Sebastian"
+      ],
+      "fillIn": true,
+      "explanation": "He improvised his song \"Freedom\" on stage, building on the spiritual \"Motherless Child\".",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-x-047",
+      "difficulty": "expert",
+      "prompt": "At which Toronto venue did John Lennon's Plastic Ono Band make its concert debut in September 1969?",
+      "answer": "Varsity Stadium",
+      "aliases": [
+        "Varsity"
+      ],
+      "distractors": [
+        "Maple Leaf Gardens",
+        "Massey Hall",
+        "Exhibition Stadium"
+      ],
+      "fillIn": true,
+      "explanation": "Eric Clapton played guitar in the quickly assembled line-up, and the set was released as Live Peace in Toronto 1969.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "rock-x-048",
+      "difficulty": "expert",
+      "prompt": "Who played drums on Rush's 1974 debut album?",
+      "answer": "John Rutsey",
+      "aliases": [
+        "Rutsey"
+      ],
+      "distractors": [
+        "Neil Peart",
+        "Jerry Mercer",
+        "Skip Prokop"
+      ],
+      "fillIn": true,
+      "explanation": "He left the band that summer, and his replacement joined shortly before a US tour.",
+      "tags": [
+        "members"
+      ]
+    },
+    {
+      "id": "rock-x-049",
+      "difficulty": "expert",
+      "prompt": "Who was the engineer on Pink Floyd's The Dark Side of the Moon before leading a \"Project\" of his own?",
+      "answer": "Alan Parsons",
+      "aliases": [
+        "Parsons"
+      ],
+      "distractors": [
+        "Geoff Emerick",
+        "Ken Scott",
+        "Eddie Kramer"
+      ],
+      "fillIn": true,
+      "explanation": "As an assistant he had also worked on the Beatles' Abbey Road.",
+      "tags": [
+        "studio"
+      ]
+    },
+    {
+      "id": "rock-x-050",
+      "difficulty": "expert",
+      "prompt": "For which 1970 film did the Beatles win an Academy Award for its original song score?",
+      "answer": "Let It Be",
+      "aliases": [],
+      "distractors": [
+        "Yellow Submarine",
+        "Help!",
+        "Magical Mystery Tour"
+      ],
+      "fillIn": true,
+      "explanation": "Quincy Jones accepted the Oscar for them at the 1971 ceremony.",
+      "tags": [
+        "honors"
+      ]
+    }
+  ]
+}

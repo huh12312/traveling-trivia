@@ -1,0 +1,3816 @@
+{
+  "id": "hip-hop",
+  "name": "Hip-Hop & R&B",
+  "category": "music",
+  "description": "From Bronx block parties to neo soul: the DJs, rappers, singers, producers and albums.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hh-e-001",
+      "difficulty": "easy",
+      "prompt": "In which borough of New York City did hip-hop begin in the 1970s?",
+      "answer": "The Bronx",
+      "aliases": [
+        "South Bronx"
+      ],
+      "distractors": [
+        "Queens",
+        "Staten Island",
+        "Manhattan"
+      ],
+      "fillIn": true,
+      "explanation": "Its first block parties and rec-room dances were held there in the early 1970s.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-e-002",
+      "difficulty": "easy",
+      "prompt": "What do the letters R&B stand for?",
+      "answer": "Rhythm and blues",
+      "aliases": [],
+      "distractors": [
+        "Rock and ballads",
+        "Ragtime and blues",
+        "Rhythm and bass"
+      ],
+      "fillIn": false,
+      "explanation": "The term came into use in the American music business in the 1940s.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-e-003",
+      "difficulty": "easy",
+      "prompt": "Which rapper's real name is Marshall Mathers?",
+      "answer": "Eminem",
+      "aliases": [
+        "Slim Shady"
+      ],
+      "distractors": [
+        "Macklemore",
+        "Kid Rock",
+        "Mac Miller"
+      ],
+      "fillIn": true,
+      "explanation": "His stage name comes from his initials, M and M.",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-004",
+      "difficulty": "easy",
+      "prompt": "Which rapper's real name is Calvin Broadus?",
+      "answer": "Snoop Dogg",
+      "aliases": [
+        "Snoop Doggy Dogg",
+        "Snoop",
+        "Snoop Lion"
+      ],
+      "distractors": [
+        "Busta Rhymes",
+        "Ludacris",
+        "LL Cool J"
+      ],
+      "fillIn": true,
+      "explanation": "He grew up in Long Beach, California.",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-005",
+      "difficulty": "easy",
+      "prompt": "Which Brooklyn-born rapper released The Blueprint in 2001 and The Black Album in 2003?",
+      "answer": "Jay-Z",
+      "aliases": [
+        "Shawn Carter",
+        "Jay Z",
+        "Hova"
+      ],
+      "distractors": [
+        "Nas",
+        "DMX",
+        "Kanye West"
+      ],
+      "fillIn": true,
+      "explanation": "The Library of Congress chose The Blueprint for its National Recording Registry.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-006",
+      "difficulty": "easy",
+      "prompt": "Which singer released her first solo album, Dangerously in Love, in 2003?",
+      "answer": "Beyoncé",
+      "aliases": [
+        "Beyoncé Knowles"
+      ],
+      "distractors": [
+        "Alicia Keys",
+        "Ashanti",
+        "Kelly Rowland"
+      ],
+      "fillIn": true,
+      "explanation": "The album includes \"Crazy in Love\" and \"Baby Boy\".",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-007",
+      "difficulty": "easy",
+      "prompt": "Whose 2004 album Confessions includes the hit \"Yeah!\"?",
+      "answer": "Usher",
+      "aliases": [
+        "Usher Raymond"
+      ],
+      "distractors": [
+        "Ne-Yo",
+        "Mario",
+        "Omarion"
+      ],
+      "fillIn": true,
+      "explanation": "It was the singer's fourth studio album.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-008",
+      "difficulty": "easy",
+      "prompt": "What do DJs call moving a record back and forth under the needle to make rhythmic sounds?",
+      "answer": "Scratching",
+      "aliases": [
+        "Scratch"
+      ],
+      "distractors": [
+        "Fading",
+        "Looping",
+        "Sampling"
+      ],
+      "fillIn": true,
+      "explanation": "The technique was developed by hip-hop DJs in the 1970s.",
+      "tags": [
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the popular name for the acrobatic hip-hop dance style with head spins, windmills and freezes?",
+      "answer": "Breakdancing",
+      "aliases": [
+        "Breaking",
+        "B-boying",
+        "Breakdance",
+        "Break dancing",
+        "Break dance",
+        "B-girling"
+      ],
+      "distractors": [
+        "Krumping",
+        "Voguing",
+        "Line dancing"
+      ],
+      "fillIn": true,
+      "explanation": "Its male and female dancers are called b-boys and b-girls.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-e-010",
+      "difficulty": "easy",
+      "prompt": "Which actor first became famous as a rapper with DJ Jazzy Jeff?",
+      "answer": "Will Smith",
+      "aliases": [
+        "The Fresh Prince",
+        "Fresh Prince"
+      ],
+      "distractors": [
+        "Jamie Foxx",
+        "Ice-T",
+        "Mark Wahlberg"
+      ],
+      "fillIn": true,
+      "explanation": "The duo's other hits include \"Summertime\", released in 1991.",
+      "tags": [
+        "screen",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-011",
+      "difficulty": "easy",
+      "prompt": "Which rapper, famous for his baggy pants, had a 1990 hit with \"U Can't Touch This\"?",
+      "answer": "MC Hammer",
+      "aliases": [
+        "Hammer",
+        "Stanley Burrell"
+      ],
+      "distractors": [
+        "Tone Lōc",
+        "Young MC",
+        "Heavy D"
+      ],
+      "fillIn": true,
+      "explanation": "The song is built on Rick James's \"Super Freak\".",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-012",
+      "difficulty": "easy",
+      "prompt": "Which group recorded the 1979 single \"Rapper's Delight\"?",
+      "answer": "The Sugarhill Gang",
+      "aliases": [
+        "Sugar Hill Gang"
+      ],
+      "distractors": [
+        "The Furious Five",
+        "Whodini",
+        "The Cold Crush Brothers"
+      ],
+      "fillIn": true,
+      "explanation": "The trio was Wonder Mike, Big Bank Hank and Master Gee.",
+      "tags": [
+        "songs",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-e-013",
+      "difficulty": "easy",
+      "prompt": "Which duo from Georgia recorded \"Hey Ya!\" and \"Ms. Jackson\"?",
+      "answer": "Outkast",
+      "aliases": [],
+      "distractors": [
+        "Kris Kross",
+        "Ying Yang Twins",
+        "Black Star"
+      ],
+      "fillIn": true,
+      "explanation": "The two rappers met as high school students in the Atlanta area.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-014",
+      "difficulty": "easy",
+      "prompt": "Which trio released a hit version of \"Killing Me Softly\" in 1996?",
+      "answer": "Fugees",
+      "aliases": [],
+      "distractors": [
+        "Destiny's Child",
+        "Digable Planets",
+        "En Vogue"
+      ],
+      "fillIn": true,
+      "explanation": "It appears on their second album, The Score.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-015",
+      "difficulty": "easy",
+      "prompt": "Which piano-playing singer broke through in 2001 with \"Fallin'\"?",
+      "answer": "Alicia Keys",
+      "aliases": [],
+      "distractors": [
+        "Norah Jones",
+        "Vanessa Carlton",
+        "Mýa"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from her first album, Songs in A Minor.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-016",
+      "difficulty": "easy",
+      "prompt": "Which singer is widely known as the \"Queen of Hip-Hop Soul\"?",
+      "answer": "Mary J. Blige",
+      "aliases": [],
+      "distractors": [
+        "Faith Evans",
+        "Chaka Khan",
+        "Patti LaBelle"
+      ],
+      "fillIn": true,
+      "explanation": "Her first album, What's the 411?, came out in 1992.",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-017",
+      "difficulty": "easy",
+      "prompt": "Which vocal group from Philadelphia recorded the 1992 ballad \"End of the Road\"?",
+      "answer": "Boyz II Men",
+      "aliases": [
+        "Boys II Men",
+        "Boyz 2 Men"
+      ],
+      "distractors": [
+        "Color Me Badd",
+        "All-4-One",
+        "Jodeci"
+      ],
+      "fillIn": true,
+      "explanation": "The song was written for the soundtrack of the film Boomerang.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-018",
+      "difficulty": "easy",
+      "prompt": "Who released the 1976 double album Songs in the Key of Life?",
+      "answer": "Stevie Wonder",
+      "aliases": [],
+      "distractors": [
+        "Marvin Gaye",
+        "Smokey Robinson",
+        "Curtis Mayfield"
+      ],
+      "fillIn": true,
+      "explanation": "It includes \"Sir Duke\", a tribute to Duke Ellington and other jazz musicians.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-019",
+      "difficulty": "easy",
+      "prompt": "Which rapper and actress had a 1993 hit with \"U.N.I.T.Y.\"?",
+      "answer": "Queen Latifah",
+      "aliases": [
+        "Dana Owens"
+      ],
+      "distractors": [
+        "MC Lyte",
+        "Da Brat",
+        "Eve"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Grammy for Best Rap Solo Performance in 1995.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-020",
+      "difficulty": "easy",
+      "prompt": "Which technology company bought the headphone brand Beats by Dr. Dre in 2014?",
+      "answer": "Apple",
+      "aliases": [
+        "Apple Inc."
+      ],
+      "distractors": [
+        "Samsung",
+        "Microsoft",
+        "Sony"
+      ],
+      "fillIn": true,
+      "explanation": "Dre and the music executive Jimmy Iovine had founded Beats in 2006.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-e-021",
+      "difficulty": "easy",
+      "prompt": "Which rapper from Queens had a 2003 hit with \"In da Club\"?",
+      "answer": "50 Cent",
+      "aliases": [
+        "Fifty Cent",
+        "Curtis Jackson",
+        "Fiddy"
+      ],
+      "distractors": [
+        "Ja Rule",
+        "Fabolous",
+        "DMX"
+      ],
+      "fillIn": true,
+      "explanation": "Dr. Dre was one of the producers of the track.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-022",
+      "difficulty": "easy",
+      "prompt": "Which rapper from St. Louis sang \"Dilemma\" with Kelly Rowland in 2002?",
+      "answer": "Nelly",
+      "aliases": [
+        "Cornell Haynes"
+      ],
+      "distractors": [
+        "Ludacris",
+        "Chingy",
+        "Fat Joe"
+      ],
+      "fillIn": true,
+      "explanation": "\"Dilemma\" won the Grammy for Best Rap/Sung Collaboration.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-023",
+      "difficulty": "easy",
+      "prompt": "In which country was the rapper Drake born?",
+      "answer": "Canada",
+      "aliases": [],
+      "distractors": [
+        "United States",
+        "Jamaica",
+        "England"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Toronto.",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-024",
+      "difficulty": "easy",
+      "prompt": "Which rapper mixed country and hip-hop on \"Old Town Road\"?",
+      "answer": "Lil Nas X",
+      "aliases": [],
+      "distractors": [
+        "Lil Wayne",
+        "Post Malone",
+        "Childish Gambino"
+      ],
+      "fillIn": true,
+      "explanation": "A remix features the country singer Billy Ray Cyrus.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-025",
+      "difficulty": "easy",
+      "prompt": "Which actor and writer has made music under the name Childish Gambino?",
+      "answer": "Donald Glover",
+      "aliases": [],
+      "distractors": [
+        "Jamie Foxx",
+        "Idris Elba",
+        "Lakeith Stanfield"
+      ],
+      "fillIn": true,
+      "explanation": "He took the name from an online Wu-Tang Clan name generator.",
+      "tags": [
+        "artists",
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-e-026",
+      "difficulty": "easy",
+      "prompt": "What machine for playing records do hip-hop DJs traditionally use in pairs?",
+      "answer": "Turntable",
+      "aliases": [
+        "Turntables",
+        "Record player",
+        "Record players",
+        "Record deck",
+        "Decks"
+      ],
+      "distractors": [
+        "Drum machine",
+        "Synthesizer",
+        "Tape recorder"
+      ],
+      "fillIn": true,
+      "explanation": "Two of them let a DJ switch between copies of the same record.",
+      "tags": [
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-e-027",
+      "difficulty": "easy",
+      "prompt": "What is a piece of an older recording reused in a new song called?",
+      "answer": "A sample",
+      "aliases": [
+        "Sampling"
+      ],
+      "distractors": [
+        "A bridge",
+        "A demo",
+        "A remix"
+      ],
+      "fillIn": true,
+      "explanation": "Early hip-hop producers took many of theirs from funk and soul records.",
+      "tags": [
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-e-028",
+      "difficulty": "easy",
+      "prompt": "In music and radio, what do the letters DJ stand for?",
+      "answer": "Disc jockey",
+      "aliases": [
+        "Disk jockey"
+      ],
+      "distractors": [
+        "Dance judge",
+        "Digital jukebox",
+        "Drum jammer"
+      ],
+      "fillIn": true,
+      "explanation": "The term was used for radio presenters long before hip-hop existed.",
+      "tags": [
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-e-029",
+      "difficulty": "easy",
+      "prompt": "Which art form, often spray-painted on walls and trains, is counted among the elements of hip-hop?",
+      "answer": "Graffiti",
+      "aliases": [
+        "Graffiti art",
+        "Graffiti writing",
+        "Tagging"
+      ],
+      "distractors": [
+        "Origami",
+        "Mosaic",
+        "Calligraphy"
+      ],
+      "fillIn": true,
+      "explanation": "Its artists are often called writers, and their signatures are known as tags.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-e-030",
+      "difficulty": "easy",
+      "prompt": "What is making drum sounds with the mouth called?",
+      "answer": "Beatboxing",
+      "aliases": [
+        "Beatbox",
+        "Human beatboxing"
+      ],
+      "distractors": [
+        "Yodeling",
+        "Humming",
+        "Scatting"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from early drum machines, which were known as beatboxes.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-e-031",
+      "difficulty": "easy",
+      "prompt": "Which New York trio was made up of Ad-Rock, MCA and Mike D?",
+      "answer": "Beastie Boys",
+      "aliases": [],
+      "distractors": [
+        "House of Pain",
+        "Run-DMC",
+        "De La Soul"
+      ],
+      "fillIn": true,
+      "explanation": "They began as a punk band before turning to hip-hop.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-032",
+      "difficulty": "easy",
+      "prompt": "Which group, completed by DJ Spinderella, had a 1990s hit with \"Whatta Man\"?",
+      "answer": "Salt-N-Pepa",
+      "aliases": [
+        "Salt and Pepper",
+        "Salt 'n' Pepa",
+        "Salt and Pepa"
+      ],
+      "distractors": [
+        "TLC",
+        "SWV",
+        "Xscape"
+      ],
+      "fillIn": true,
+      "explanation": "The song was a collaboration with the vocal group En Vogue.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-e-033",
+      "difficulty": "easy",
+      "prompt": "Which rapper stars as Calvin, the owner of a Chicago haircutting business, in Barbershop (2002)?",
+      "answer": "Ice Cube",
+      "aliases": [
+        "O'Shea Jackson"
+      ],
+      "distractors": [
+        "Ice-T",
+        "Common",
+        "Bow Wow"
+      ],
+      "fillIn": true,
+      "explanation": "The film was followed by sequels in 2004 and 2016.",
+      "tags": [
+        "screen",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-034",
+      "difficulty": "easy",
+      "prompt": "What oversized object does Flavor Flav of Public Enemy famously wear around his neck?",
+      "answer": "A clock",
+      "aliases": [
+        "Clock on a chain"
+      ],
+      "distractors": [
+        "A padlock",
+        "A telephone",
+        "A compass"
+      ],
+      "fillIn": true,
+      "explanation": "He is the hype man of the group, urging on the crowd between lines.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-035",
+      "difficulty": "easy",
+      "prompt": "Which group recorded the 1978 hit \"September\"?",
+      "answer": "Earth, Wind & Fire",
+      "aliases": [],
+      "distractors": [
+        "The Commodores",
+        "The O'Jays",
+        "The Isley Brothers"
+      ],
+      "fillIn": true,
+      "explanation": "Maurice White, the band's founder, wrote it with Al McKay and Allee Willis.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-036",
+      "difficulty": "easy",
+      "prompt": "Which group recorded the 1980 party song \"Celebration\"?",
+      "answer": "Kool & the Gang",
+      "aliases": [],
+      "distractors": [
+        "Sly and the Family Stone",
+        "Chic",
+        "The Gap Band"
+      ],
+      "fillIn": true,
+      "explanation": "The Library of Congress chose the song for its National Recording Registry.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-037",
+      "difficulty": "easy",
+      "prompt": "Which group recorded \"Say My Name\" and \"Survivor\"?",
+      "answer": "Destiny's Child",
+      "aliases": [],
+      "distractors": [
+        "TLC",
+        "Xscape",
+        "SWV"
+      ],
+      "fillIn": true,
+      "explanation": "The group began in Houston under the name Girl's Tyme.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-038",
+      "difficulty": "easy",
+      "prompt": "Which singer and pianist had a 2013 hit with the ballad \"All of Me\"?",
+      "answer": "John Legend",
+      "aliases": [],
+      "distractors": [
+        "Usher",
+        "Bruno Mars",
+        "Robin Thicke"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from his fourth studio album, Love in the Future.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-039",
+      "difficulty": "easy",
+      "prompt": "How did the young 1990s duo Kris Kross famously wear their clothes?",
+      "answer": "Backwards",
+      "aliases": [
+        "Back to front",
+        "Backward"
+      ],
+      "distractors": [
+        "Inside out",
+        "Painted gold",
+        "Covered in fur"
+      ],
+      "fillIn": false,
+      "explanation": "They were 13-year-olds when \"Jump\" came out in 1992.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-040",
+      "difficulty": "easy",
+      "prompt": "Which wind instrument does the singer and rapper Lizzo play?",
+      "answer": "Flute",
+      "aliases": [],
+      "distractors": [
+        "Clarinet",
+        "Saxophone",
+        "Trumpet"
+      ],
+      "fillIn": true,
+      "explanation": "She studied classical music at the University of Houston.",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-041",
+      "difficulty": "easy",
+      "prompt": "In which city is the rap film 8 Mile (2002) set?",
+      "answer": "Detroit",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "Cleveland",
+        "Philadelphia"
+      ],
+      "fillIn": true,
+      "explanation": "The title comes from 8 Mile Road, on the city's northern edge.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-e-042",
+      "difficulty": "easy",
+      "prompt": "What is making up raps on the spot called?",
+      "answer": "Freestyling",
+      "aliases": [
+        "Freestyle",
+        "Freestyle rap",
+        "Freestyle rapping"
+      ],
+      "distractors": [
+        "Ghostwriting",
+        "Overdubbing",
+        "Lip-syncing"
+      ],
+      "fillIn": true,
+      "explanation": "The word once also meant written verses with no particular subject.",
+      "tags": [
+        "street-arts",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-e-043",
+      "difficulty": "easy",
+      "prompt": "Which singer had a backing group called the Pips?",
+      "answer": "Gladys Knight",
+      "aliases": [],
+      "distractors": [
+        "Diana Ross",
+        "Patti LaBelle",
+        "Dionne Warwick"
+      ],
+      "fillIn": true,
+      "explanation": "Her brother Merald, known as Bubba, was one of the Pips.",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-044",
+      "difficulty": "easy",
+      "prompt": "Which Seattle duo recorded \"Thrift Shop\"?",
+      "answer": "Macklemore & Ryan Lewis",
+      "aliases": [
+        "Macklemore",
+        "Ryan Lewis and Macklemore"
+      ],
+      "distractors": [
+        "Rae Sremmurd",
+        "Twenty One Pilots",
+        "LMFAO"
+      ],
+      "fillIn": true,
+      "explanation": "Their album The Heist won the Grammy for Best Rap Album in 2014.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-e-045",
+      "difficulty": "easy",
+      "prompt": "Which rapper from Compton curated the soundtrack album of Black Panther (2018)?",
+      "answer": "Kendrick Lamar",
+      "aliases": [],
+      "distractors": [
+        "Jay Rock",
+        "Drake",
+        "J. Cole"
+      ],
+      "fillIn": true,
+      "explanation": "It includes \"All the Stars\", which he recorded with SZA.",
+      "tags": [
+        "screen",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-046",
+      "difficulty": "easy",
+      "prompt": "Which rapper and producer from Virginia made \"The Rain (Supa Dupa Fly)\" and \"Lose Control\"?",
+      "answer": "Missy Elliott",
+      "aliases": [
+        "Missy Misdemeanor Elliott"
+      ],
+      "distractors": [
+        "Lauryn Hill",
+        "Eve",
+        "Trina"
+      ],
+      "fillIn": true,
+      "explanation": "Her first solo album, Supa Dupa Fly, was released in 1997.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-047",
+      "difficulty": "easy",
+      "prompt": "In hip-hop, what were the letters MC originally short for?",
+      "answer": "Master of ceremonies",
+      "aliases": [
+        "Master of ceremony"
+      ],
+      "distractors": [
+        "Music composer",
+        "Main character",
+        "Microphone champion"
+      ],
+      "fillIn": true,
+      "explanation": "Early MCs introduced the DJ and spoke to the crowd between records.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-e-048",
+      "difficulty": "easy",
+      "prompt": "Which singer was Brandy's duet partner on \"The Boy Is Mine\" in 1998?",
+      "answer": "Monica",
+      "aliases": [
+        "Monica Denise",
+        "Monica Brown"
+      ],
+      "distractors": [
+        "Mýa",
+        "Ashanti",
+        "Aaliyah"
+      ],
+      "fillIn": true,
+      "explanation": "The song won a Grammy for its two singers in 1999.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-049",
+      "difficulty": "easy",
+      "prompt": "Who had a 1996 hit with the ballad \"Un-Break My Heart\"?",
+      "answer": "Toni Braxton",
+      "aliases": [],
+      "distractors": [
+        "Mariah Carey",
+        "Whitney Houston",
+        "Anita Baker"
+      ],
+      "fillIn": true,
+      "explanation": "The song was written by Diane Warren.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-e-050",
+      "difficulty": "easy",
+      "prompt": "Which rapper plays Tej Parker in the Fast & Furious films?",
+      "answer": "Ludacris",
+      "aliases": [
+        "Chris Bridges"
+      ],
+      "distractors": [
+        "Ja Rule",
+        "Bow Wow",
+        "Nelly"
+      ],
+      "fillIn": true,
+      "explanation": "He first appeared in the role in 2 Fast 2 Furious (2003).",
+      "tags": [
+        "screen",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-001",
+      "difficulty": "medium",
+      "prompt": "Which DJ's sound system powered the August 1973 party often called the birth of hip-hop?",
+      "answer": "DJ Kool Herc",
+      "aliases": [
+        "Kool Herc",
+        "Clive Campbell"
+      ],
+      "distractors": [
+        "Grandmaster Flash",
+        "DJ Hollywood",
+        "Jam Master Jay"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Jamaica and moved to New York as a boy.",
+      "tags": [
+        "origins",
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-m-002",
+      "difficulty": "medium",
+      "prompt": "At which university was Rick Rubin a student when he started Def Jam in his dorm room?",
+      "answer": "New York University",
+      "aliases": [
+        "NYU"
+      ],
+      "distractors": [
+        "Columbia University",
+        "Fordham University",
+        "Howard University"
+      ],
+      "fillIn": true,
+      "explanation": "One of the label's first singles was LL Cool J's \"I Need a Beat\", in 1984.",
+      "tags": [
+        "labels",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-m-003",
+      "difficulty": "medium",
+      "prompt": "Which former member of New Edition had a 1988 solo hit with \"My Prerogative\"?",
+      "answer": "Bobby Brown",
+      "aliases": [],
+      "distractors": [
+        "Ralph Tresvant",
+        "Ronnie DeVoe",
+        "Michael Bivins"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from his second solo album, Don't Be Cruel.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-004",
+      "difficulty": "medium",
+      "prompt": "Which group recorded \"No Diggity\" in 1996?",
+      "answer": "Blackstreet",
+      "aliases": [
+        "Black Street"
+      ],
+      "distractors": [
+        "Jodeci",
+        "Guy",
+        "112"
+      ],
+      "fillIn": true,
+      "explanation": "The song is built on a sample of \"Grandma's Hands\" by Bill Withers.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-005",
+      "difficulty": "medium",
+      "prompt": "Under what name did Pharrell Williams and Chad Hugo work as a production duo?",
+      "answer": "The Neptunes",
+      "aliases": [
+        "Neptunes"
+      ],
+      "distractors": [
+        "The Bomb Squad",
+        "The Trackmasters",
+        "The Dust Brothers"
+      ],
+      "fillIn": true,
+      "explanation": "They first met at a summer camp in Virginia, where Hugo played saxophone and Williams played drums.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-m-006",
+      "difficulty": "medium",
+      "prompt": "Which member of Outkast recorded The Love Below, one half of the duo's 2003 double album?",
+      "answer": "André 3000",
+      "aliases": [
+        "André Benjamin",
+        "Andre Three Thousand"
+      ],
+      "distractors": [
+        "Big Boi",
+        "CeeLo Green",
+        "Sleepy Brown"
+      ],
+      "fillIn": true,
+      "explanation": "The other half of the set is called Speakerboxxx.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-007",
+      "difficulty": "medium",
+      "prompt": "Who is the lead rapper of Public Enemy, known for his booming voice?",
+      "answer": "Chuck D",
+      "aliases": [
+        "Carlton Ridenhour"
+      ],
+      "distractors": [
+        "Flavor Flav",
+        "Professor Griff",
+        "Terminator X"
+      ],
+      "fillIn": true,
+      "explanation": "He studied graphic design at Adelphi University on Long Island.",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-008",
+      "difficulty": "medium",
+      "prompt": "Which rapper and producer formed A Tribe Called Quest with Phife Dawg and Ali Shaheed Muhammad?",
+      "answer": "Q-Tip",
+      "aliases": [
+        "Kamaal Fareed",
+        "Jonathan Davis",
+        "Kamaal"
+      ],
+      "distractors": [
+        "Busta Rhymes",
+        "Pete Rock",
+        "Common"
+      ],
+      "fillIn": true,
+      "explanation": "He released a solo album, Amplified, in 1999.",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-009",
+      "difficulty": "medium",
+      "prompt": "Which trio released the 1989 album 3 Feet High and Rising?",
+      "answer": "De La Soul",
+      "aliases": [],
+      "distractors": [
+        "Jungle Brothers",
+        "A Tribe Called Quest",
+        "Digable Planets"
+      ],
+      "fillIn": true,
+      "explanation": "The Library of Congress added it to the National Recording Registry in 2010.",
+      "tags": [
+        "albums",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-010",
+      "difficulty": "medium",
+      "prompt": "In which 1990s sitcom did Queen Latifah play magazine editor Khadijah James?",
+      "answer": "Living Single",
+      "aliases": [],
+      "distractors": [
+        "Martin",
+        "Girlfriends",
+        "A Different World"
+      ],
+      "fillIn": true,
+      "explanation": "She also sang the show's theme song.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-m-011",
+      "difficulty": "medium",
+      "prompt": "Which singer released the neo-soul album Voodoo in 2000?",
+      "answer": "D'Angelo",
+      "aliases": [],
+      "distractors": [
+        "Maxwell",
+        "Musiq Soulchild",
+        "Raphael Saadiq"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Grammy for Best R&B Album in 2001.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-012",
+      "difficulty": "medium",
+      "prompt": "Which singer from Dallas broke through in 1997 with \"On & On\"?",
+      "answer": "Erykah Badu",
+      "aliases": [],
+      "distractors": [
+        "Jill Scott",
+        "Macy Gray",
+        "India.Arie"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first single from her debut album, Baduizm.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-013",
+      "difficulty": "medium",
+      "prompt": "Which rapper from Queensbridge released Illmatic in 1994?",
+      "answer": "Nas",
+      "aliases": [
+        "Nasir Jones"
+      ],
+      "distractors": [
+        "Mobb Deep",
+        "Jay-Z",
+        "Big L"
+      ],
+      "fillIn": false,
+      "explanation": "The Library of Congress chose it for its National Recording Registry.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-014",
+      "difficulty": "medium",
+      "prompt": "Which producer founded the label Aftermath Entertainment in 1996?",
+      "answer": "Dr. Dre",
+      "aliases": [
+        "Andre Young"
+      ],
+      "distractors": [
+        "Timbaland",
+        "Jermaine Dupri",
+        "Swizz Beatz"
+      ],
+      "fillIn": true,
+      "explanation": "The label began as part of Interscope Records.",
+      "tags": [
+        "labels",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-m-015",
+      "difficulty": "medium",
+      "prompt": "Which Brooklyn rapper released the single \"Juicy\" in 1994?",
+      "answer": "The Notorious B.I.G.",
+      "aliases": [
+        "Notorious BIG",
+        "Biggie Smalls",
+        "Biggie",
+        "Christopher Wallace"
+      ],
+      "distractors": [
+        "Big Daddy Kane",
+        "Jay-Z",
+        "Busta Rhymes"
+      ],
+      "fillIn": true,
+      "explanation": "The track is built on Mtume's 1983 song \"Juicy Fruit\".",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-016",
+      "difficulty": "medium",
+      "prompt": "Who released \"Dear Mama\", a 1995 tribute to his mother?",
+      "answer": "Tupac Shakur",
+      "aliases": [
+        "2Pac",
+        "Tupac"
+      ],
+      "distractors": [
+        "Nas",
+        "Coolio",
+        "Ice Cube"
+      ],
+      "fillIn": true,
+      "explanation": "The Library of Congress chose the song for its National Recording Registry.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-017",
+      "difficulty": "medium",
+      "prompt": "In which country was Wyclef Jean of the Fugees born?",
+      "answer": "Haiti",
+      "aliases": [],
+      "distractors": [
+        "Jamaica",
+        "Dominican Republic",
+        "Trinidad and Tobago"
+      ],
+      "fillIn": true,
+      "explanation": "The group's name is short for \"refugees\".",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-018",
+      "difficulty": "medium",
+      "prompt": "In the stage name LL Cool J, what do the letters LL stand for?",
+      "answer": "Ladies Love",
+      "aliases": [],
+      "distractors": [
+        "Long Lines",
+        "Lyrical Legend",
+        "Lucky Lad"
+      ],
+      "fillIn": false,
+      "explanation": "The full version of his stage name ends with \"Cool James\".",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-019",
+      "difficulty": "medium",
+      "prompt": "In which city was Cash Money Records, first home of Juvenile and Lil Wayne, founded?",
+      "answer": "New Orleans",
+      "aliases": [],
+      "distractors": [
+        "Memphis",
+        "Houston",
+        "Atlanta"
+      ],
+      "fillIn": true,
+      "explanation": "The brothers Bryan and Ronald Williams started the label in 1991.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-m-020",
+      "difficulty": "medium",
+      "prompt": "Which hip-hop band became the house band of Late Night with Jimmy Fallon in 2009?",
+      "answer": "The Roots",
+      "aliases": [],
+      "distractors": [
+        "N.E.R.D.",
+        "Jurassic 5",
+        "Arrested Development"
+      ],
+      "fillIn": true,
+      "explanation": "The band began when two students met at a Philadelphia arts high school.",
+      "tags": [
+        "groups",
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-m-021",
+      "difficulty": "medium",
+      "prompt": "Which instrument does the bandleader Questlove play?",
+      "answer": "Drums",
+      "aliases": [
+        "Drum kit",
+        "Drum set"
+      ],
+      "distractors": [
+        "Bass guitar",
+        "Keyboards",
+        "Turntables"
+      ],
+      "fillIn": true,
+      "explanation": "He is also one of the producers of the cast album of Hamilton.",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-022",
+      "difficulty": "medium",
+      "prompt": "Which producer, half of a duo with the rapper Magoo, made the 1998 hit \"Are You That Somebody?\"?",
+      "answer": "Timbaland",
+      "aliases": [
+        "Timothy Mosley"
+      ],
+      "distractors": [
+        "Babyface",
+        "Rodney Jerkins",
+        "Pharrell Williams"
+      ],
+      "fillIn": true,
+      "explanation": "He was born and raised in Norfolk, Virginia.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-m-023",
+      "difficulty": "medium",
+      "prompt": "Who sang \"Try Again\", from the soundtrack of Romeo Must Die (2000)?",
+      "answer": "Aaliyah",
+      "aliases": [],
+      "distractors": [
+        "Brandy",
+        "Mýa",
+        "Ciara"
+      ],
+      "fillIn": true,
+      "explanation": "She also starred in the film opposite Jet Li.",
+      "tags": [
+        "songs",
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-m-024",
+      "difficulty": "medium",
+      "prompt": "What was the name of the 1996-2001 sitcom that starred the singer Brandy?",
+      "answer": "Moesha",
+      "aliases": [],
+      "distractors": [
+        "Sister, Sister",
+        "Half & Half",
+        "The Parkers"
+      ],
+      "fillIn": true,
+      "explanation": "The spin-off series The Parkers grew out of it.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-m-025",
+      "difficulty": "medium",
+      "prompt": "Which vocal group released \"Free Your Mind\" in 1992?",
+      "answer": "En Vogue",
+      "aliases": [],
+      "distractors": [
+        "SWV",
+        "Xscape",
+        "Salt-N-Pepa"
+      ],
+      "fillIn": true,
+      "explanation": "The group was put together in Oakland, California, in 1989.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-026",
+      "difficulty": "medium",
+      "prompt": "What do the initials of the R&B trio SWV stand for?",
+      "answer": "Sisters with Voices",
+      "aliases": [],
+      "distractors": [
+        "Singers with Vision",
+        "Soul Without Violence",
+        "Swing with Vocals"
+      ],
+      "fillIn": false,
+      "explanation": "The trio recorded the 1993 hit \"Weak\".",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-027",
+      "difficulty": "medium",
+      "prompt": "By what name is the singer, songwriter and producer Kenneth Edmonds better known?",
+      "answer": "Babyface",
+      "aliases": [
+        "Baby Face"
+      ],
+      "distractors": [
+        "Montell Jordan",
+        "Keith Sweat",
+        "Al B. Sure!"
+      ],
+      "fillIn": true,
+      "explanation": "Bootsy Collins gave him the nickname because of his youthful looks.",
+      "tags": [
+        "producers",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-028",
+      "difficulty": "medium",
+      "prompt": "Which singer had his first big solo hit in 1981 with \"Never Too Much\"?",
+      "answer": "Luther Vandross",
+      "aliases": [],
+      "distractors": [
+        "Peabo Bryson",
+        "Freddie Jackson",
+        "Teddy Pendergrass"
+      ],
+      "fillIn": true,
+      "explanation": "He had earlier sung backing vocals on David Bowie's album Young Americans.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-029",
+      "difficulty": "medium",
+      "prompt": "Which singer, born in Nigeria and raised in England, fronts the band behind \"Smooth Operator\"?",
+      "answer": "Sade",
+      "aliases": [
+        "Sade Adu"
+      ],
+      "distractors": [
+        "Des'ree",
+        "Corinne Bailey Rae",
+        "Gabrielle"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from the band's first album, Diamond Life.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-030",
+      "difficulty": "medium",
+      "prompt": "Which group did Lionel Richie leave for a solo career in the early 1980s?",
+      "answer": "Commodores",
+      "aliases": [],
+      "distractors": [
+        "The Spinners",
+        "Kool & the Gang",
+        "The Temptations"
+      ],
+      "fillIn": true,
+      "explanation": "With them he wrote and sang \"Easy\" and \"Three Times a Lady\".",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-031",
+      "difficulty": "medium",
+      "prompt": "What was the stage name of Run-DMC's DJ, Jason Mizell?",
+      "answer": "Jam Master Jay",
+      "aliases": [],
+      "distractors": [
+        "Mix Master Mike",
+        "DJ Premier",
+        "Terminator X"
+      ],
+      "fillIn": true,
+      "explanation": "Run-DMC formed in the Hollis neighborhood of Queens.",
+      "tags": [
+        "djing",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-032",
+      "difficulty": "medium",
+      "prompt": "Which Ohio vocal group had a hit in 1973 with \"Love Train\"?",
+      "answer": "The O'Jays",
+      "aliases": [
+        "O Jays"
+      ],
+      "distractors": [
+        "The Isley Brothers",
+        "The Spinners",
+        "The Stylistics"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from the group's album Back Stabbers.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-033",
+      "difficulty": "medium",
+      "prompt": "Which band's 1979 hit \"Good Times\" supplied the bass line of \"Rapper's Delight\"?",
+      "answer": "Chic",
+      "aliases": [],
+      "distractors": [
+        "Parliament",
+        "The Trammps",
+        "Rose Royce"
+      ],
+      "fillIn": true,
+      "explanation": "Nile Rodgers and Bernard Edwards wrote \"Good Times\".",
+      "tags": [
+        "songs",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-m-034",
+      "difficulty": "medium",
+      "prompt": "Which rap duo starred in the 1990 comedy House Party?",
+      "answer": "Kid 'n Play",
+      "aliases": [
+        "Kid and Play"
+      ],
+      "distractors": [
+        "Kris Kross",
+        "Nice & Smooth",
+        "Black Sheep"
+      ],
+      "fillIn": true,
+      "explanation": "One half of the duo wore a very tall high-top fade haircut.",
+      "tags": [
+        "screen",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-035",
+      "difficulty": "medium",
+      "prompt": "Which company made the TR-808 drum machine, often just called \"the 808\"?",
+      "answer": "Roland",
+      "aliases": [
+        "Roland Corporation"
+      ],
+      "distractors": [
+        "Yamaha",
+        "Casio",
+        "Moog"
+      ],
+      "fillIn": true,
+      "explanation": "It was manufactured from 1980 to 1983.",
+      "tags": [
+        "producers",
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-m-036",
+      "difficulty": "medium",
+      "prompt": "Which Texas city is the home of the slowed-down \"chopped and screwed\" style of remixing?",
+      "answer": "Houston",
+      "aliases": [],
+      "distractors": [
+        "Dallas",
+        "San Antonio",
+        "Austin"
+      ],
+      "fillIn": true,
+      "explanation": "The style was developed in the early 1990s by the city's DJ Screw.",
+      "tags": [
+        "origins",
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-m-037",
+      "difficulty": "medium",
+      "prompt": "Which British singer recorded \"American Boy\" with a guest verse by Kanye West?",
+      "answer": "Estelle",
+      "aliases": [
+        "Estelle Swaray"
+      ],
+      "distractors": [
+        "Jamelia",
+        "Ms. Dynamite",
+        "Leona Lewis"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Grammy for Best Rap/Sung Collaboration in 2009.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-038",
+      "difficulty": "medium",
+      "prompt": "Which rapper won the Grammy for Best New Artist in 2017?",
+      "answer": "Chance the Rapper",
+      "aliases": [
+        "Chancelor Bennett"
+      ],
+      "distractors": [
+        "Anderson .Paak",
+        "Macklemore",
+        "Travis Scott"
+      ],
+      "fillIn": true,
+      "explanation": "His Coloring Book was named Best Rap Album the same night.",
+      "tags": [
+        "awards",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-039",
+      "difficulty": "medium",
+      "prompt": "Which singer released the album Channel Orange in 2012?",
+      "answer": "Frank Ocean",
+      "aliases": [],
+      "distractors": [
+        "Miguel",
+        "The Weeknd",
+        "Bryson Tiller"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a member of the Los Angeles collective Odd Future.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-040",
+      "difficulty": "medium",
+      "prompt": "Which singer released the 2016 album A Seat at the Table?",
+      "answer": "Solange",
+      "aliases": [
+        "Solange Knowles"
+      ],
+      "distractors": [
+        "Kehlani",
+        "Jhené Aiko",
+        "Kelela"
+      ],
+      "fillIn": true,
+      "explanation": "Its song \"Cranes in the Sky\" won a Grammy in 2017.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-041",
+      "difficulty": "medium",
+      "prompt": "Which actress plays Cookie Lyon in Empire, the TV drama about a hip-hop record company?",
+      "answer": "Taraji P. Henson",
+      "aliases": [
+        "Taraji Henson"
+      ],
+      "distractors": [
+        "Gabrielle Union",
+        "Regina King",
+        "Kerry Washington"
+      ],
+      "fillIn": false,
+      "explanation": "Terrence Howard plays her former husband, Lucious.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-m-042",
+      "difficulty": "medium",
+      "prompt": "Who won an Oscar for playing Effie White, a singer in a 1960s girl group, in Dreamgirls (2006)?",
+      "answer": "Jennifer Hudson",
+      "aliases": [],
+      "distractors": [
+        "Anika Noni Rose",
+        "Beyoncé",
+        "Fantasia"
+      ],
+      "fillIn": true,
+      "explanation": "She had been a finalist on American Idol in 2004.",
+      "tags": [
+        "screen",
+        "awards"
+      ]
+    },
+    {
+      "id": "hh-m-043",
+      "difficulty": "medium",
+      "prompt": "Who won Record of the Year at the 1974 Grammys with \"Killing Me Softly with His Song\"?",
+      "answer": "Roberta Flack",
+      "aliases": [],
+      "distractors": [
+        "Aretha Franklin",
+        "Gladys Knight",
+        "Minnie Riperton"
+      ],
+      "fillIn": true,
+      "explanation": "She had won the same award the year before.",
+      "tags": [
+        "awards",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-m-044",
+      "difficulty": "medium",
+      "prompt": "Which bandleader created the linked funk groups Parliament and Funkadelic?",
+      "answer": "George Clinton",
+      "aliases": [],
+      "distractors": [
+        "Bootsy Collins",
+        "James Brown",
+        "Rick James"
+      ],
+      "fillIn": true,
+      "explanation": "Parliament's Mothership Connection album came out in 1975.",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-045",
+      "difficulty": "medium",
+      "prompt": "Which trio of New Edition members recorded \"Poison\" in 1990?",
+      "answer": "Bell Biv DeVoe",
+      "aliases": [
+        "BBD"
+      ],
+      "distractors": [
+        "Tony! Toni! Toné!",
+        "Hi-Five",
+        "Color Me Badd"
+      ],
+      "fillIn": true,
+      "explanation": "Ricky Bell, Michael Bivins and Ronnie DeVoe made up the trio.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-m-046",
+      "difficulty": "medium",
+      "prompt": "Which group recorded the 1992 hit \"Jump Around\"?",
+      "answer": "House of Pain",
+      "aliases": [],
+      "distractors": [
+        "Cypress Hill",
+        "Onyx",
+        "Naughty by Nature"
+      ],
+      "fillIn": true,
+      "explanation": "DJ Muggs of Cypress Hill produced the track.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-m-047",
+      "difficulty": "medium",
+      "prompt": "Which rapper and beatboxer sang the chorus of his 1989 hit \"Just a Friend\"?",
+      "answer": "Biz Markie",
+      "aliases": [],
+      "distractors": [
+        "Doug E. Fresh",
+        "Slick Rick",
+        "Rob Base"
+      ],
+      "fillIn": true,
+      "explanation": "He was a member of the Juice Crew in New York.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-m-048",
+      "difficulty": "medium",
+      "prompt": "Which Southern rap style is Lil Jon most associated with?",
+      "answer": "Crunk",
+      "aliases": [
+        "Crunk music"
+      ],
+      "distractors": [
+        "Drill",
+        "Bounce",
+        "Grime"
+      ],
+      "fillIn": true,
+      "explanation": "His group the East Side Boyz helped bring it to a wide audience in the early 2000s.",
+      "tags": [
+        "origins",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-m-049",
+      "difficulty": "medium",
+      "prompt": "Who created and first hosted the TV music and dance show Soul Train?",
+      "answer": "Don Cornelius",
+      "aliases": [],
+      "distractors": [
+        "Dick Clark",
+        "Berry Gordy",
+        "Arsenio Hall"
+      ],
+      "fillIn": true,
+      "explanation": "The show began on local television in Chicago in 1970.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-m-050",
+      "difficulty": "medium",
+      "prompt": "In which New York City borough was the Wu-Tang Clan formed?",
+      "answer": "Staten Island",
+      "aliases": [],
+      "distractors": [
+        "The Bronx",
+        "Queens",
+        "Manhattan"
+      ],
+      "fillIn": true,
+      "explanation": "The group's first album, Enter the Wu-Tang (36 Chambers), came out in 1993.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-001",
+      "difficulty": "hard",
+      "prompt": "The 1973 party often called the birth of hip-hop took place at 1520 on which Bronx avenue?",
+      "answer": "Sedgwick Avenue",
+      "aliases": [
+        "Sedgwick"
+      ],
+      "distractors": [
+        "Jerome Avenue",
+        "Webster Avenue",
+        "Boston Road"
+      ],
+      "fillIn": false,
+      "explanation": "The party was held in the recreation room of an apartment building there.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-h-002",
+      "difficulty": "hard",
+      "prompt": "Which Bronx DJ is generally credited with inventing the scratch in the 1970s?",
+      "answer": "Grand Wizzard Theodore",
+      "aliases": [
+        "Theodore Livingston",
+        "Grand Wizard Theodore"
+      ],
+      "distractors": [
+        "Afrika Islam",
+        "Kurtis Mantronik",
+        "Jam Master Jay"
+      ],
+      "fillIn": true,
+      "explanation": "His brother Mean Gene taught him to DJ.",
+      "tags": [
+        "djing",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-h-003",
+      "difficulty": "hard",
+      "prompt": "Which singer turned executive co-founded the pioneering rap label Sugar Hill Records?",
+      "answer": "Sylvia Robinson",
+      "aliases": [],
+      "distractors": [
+        "Millie Jackson",
+        "Sylvia Rhone",
+        "Cathy Hughes"
+      ],
+      "fillIn": true,
+      "explanation": "As half of the duo Mickey & Sylvia she had a 1950s hit with \"Love Is Strange\".",
+      "tags": [
+        "labels",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-h-004",
+      "difficulty": "hard",
+      "prompt": "Which German electronic group's music was reworked for the 1982 electro single \"Planet Rock\"?",
+      "answer": "Kraftwerk",
+      "aliases": [],
+      "distractors": [
+        "Tangerine Dream",
+        "Can",
+        "Neu!"
+      ],
+      "fillIn": true,
+      "explanation": "The track draws on two of their pieces, \"Trans-Europe Express\" and \"Numbers\".",
+      "tags": [
+        "origins",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-005",
+      "difficulty": "hard",
+      "prompt": "Which jazz pianist brought turntable scratching to MTV with the 1983 instrumental \"Rockit\"?",
+      "answer": "Herbie Hancock",
+      "aliases": [],
+      "distractors": [
+        "Chick Corea",
+        "Bob James",
+        "Joe Sample"
+      ],
+      "fillIn": true,
+      "explanation": "The dancing-robot video was directed by Kevin Godley and Lol Creme.",
+      "tags": [
+        "djing",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-006",
+      "difficulty": "hard",
+      "prompt": "Who was the first regular host of Yo! MTV Raps, which began on American TV in 1988?",
+      "answer": "Fab 5 Freddy",
+      "aliases": [
+        "Fab Five Freddy",
+        "Fred Brathwaite"
+      ],
+      "distractors": [
+        "Doctor Dré",
+        "Ed Lover",
+        "Big Tigger"
+      ],
+      "fillIn": true,
+      "explanation": "He is also a painter and is named in Blondie's 1981 song \"Rapture\".",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-h-007",
+      "difficulty": "hard",
+      "prompt": "Which early hip-hop film by Charlie Ahearn features real rappers, DJs, breakers and graffiti artists?",
+      "answer": "Wild Style",
+      "aliases": [],
+      "distractors": [
+        "Beat Street",
+        "Krush Groove",
+        "Breakin'"
+      ],
+      "fillIn": true,
+      "explanation": "The graffiti artist Lee Quiñones plays the main character, Zoro.",
+      "tags": [
+        "screen",
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-h-008",
+      "difficulty": "hard",
+      "prompt": "Which 1985 film is based on the early days of Def Jam Recordings?",
+      "answer": "Krush Groove",
+      "aliases": [],
+      "distractors": [
+        "Wild Style",
+        "Beat Street",
+        "Tougher Than Leather"
+      ],
+      "fillIn": true,
+      "explanation": "Blair Underwood plays the young record producer Russell Walker in his first film role.",
+      "tags": [
+        "screen",
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-h-009",
+      "difficulty": "hard",
+      "prompt": "The dancer Crazy Legs became the president of which breaking crew?",
+      "answer": "Rock Steady Crew",
+      "aliases": [],
+      "distractors": [
+        "New York City Breakers",
+        "Dynamic Rockers",
+        "Mighty Zulu Kings"
+      ],
+      "fillIn": true,
+      "explanation": "The crew was founded in the Bronx in 1977.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-h-010",
+      "difficulty": "hard",
+      "prompt": "Which duo released the 1987 album Paid in Full?",
+      "answer": "Eric B. & Rakim",
+      "aliases": [
+        "Eric B and Rakim"
+      ],
+      "distractors": [
+        "Gang Starr",
+        "EPMD",
+        "Pete Rock & CL Smooth"
+      ],
+      "fillIn": true,
+      "explanation": "It was the pair's debut, released on the 4th & B'way label.",
+      "tags": [
+        "albums",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-011",
+      "difficulty": "hard",
+      "prompt": "Which group did KRS-One form with DJ Scott La Rock?",
+      "answer": "Boogie Down Productions",
+      "aliases": [
+        "BDP"
+      ],
+      "distractors": [
+        "Stetsasonic",
+        "Ultramagnetic MCs",
+        "Juice Crew"
+      ],
+      "fillIn": true,
+      "explanation": "\"Boogie Down\" is a nickname for the Bronx.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-012",
+      "difficulty": "hard",
+      "prompt": "What does the name of the rap duo EPMD stand for?",
+      "answer": "Erick and Parrish Making Dollars",
+      "aliases": [],
+      "distractors": [
+        "East Point Music Department",
+        "Every Party Moves Dancers",
+        "Electric People Making Drums"
+      ],
+      "fillIn": false,
+      "explanation": "Erick Sermon and Parrish Smith both come from Brentwood, New York.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-013",
+      "difficulty": "hard",
+      "prompt": "De La Soul, A Tribe Called Quest and the Jungle Brothers belonged to which hip-hop collective?",
+      "answer": "Native Tongues",
+      "aliases": [
+        "Native Tongue"
+      ],
+      "distractors": [
+        "Dungeon Family",
+        "Hieroglyphics",
+        "Soulquarians"
+      ],
+      "fillIn": true,
+      "explanation": "The rappers Chi-Ali and Black Sheep belonged to it as well.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-014",
+      "difficulty": "hard",
+      "prompt": "Which duo was made up of the rapper Guru and the producer DJ Premier?",
+      "answer": "Gang Starr",
+      "aliases": [
+        "Gangstarr"
+      ],
+      "distractors": [
+        "Black Moon",
+        "Mobb Deep",
+        "Group Home"
+      ],
+      "fillIn": true,
+      "explanation": "Their albums include Step in the Arena and Moment of Truth.",
+      "tags": [
+        "groups",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-h-015",
+      "difficulty": "hard",
+      "prompt": "Which trio won a Grammy with the jazzy 1992 single \"Rebirth of Slick (Cool Like Dat)\"?",
+      "answer": "Digable Planets",
+      "aliases": [],
+      "distractors": [
+        "Arrested Development",
+        "The Pharcyde",
+        "Us3"
+      ],
+      "fillIn": true,
+      "explanation": "Butterfly, Ladybug Mecca and Doodlebug made up the trio.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-016",
+      "difficulty": "hard",
+      "prompt": "Us3 made \"Cantaloop (Flip Fantasia)\" with samples from the catalog of which jazz label?",
+      "answer": "Blue Note",
+      "aliases": [
+        "Blue Note Records"
+      ],
+      "distractors": [
+        "Verve",
+        "Impulse!",
+        "Prestige"
+      ],
+      "fillIn": true,
+      "explanation": "The title is a play on \"Cantaloupe Island\", the jazz tune that it samples.",
+      "tags": [
+        "labels",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-017",
+      "difficulty": "hard",
+      "prompt": "Whose 1972 record \"Think (About It)\" supplies the famous loop in \"It Takes Two\" by Rob Base & DJ E-Z Rock?",
+      "answer": "Lyn Collins",
+      "aliases": [],
+      "distractors": [
+        "Marva Whitney",
+        "Vicki Anderson",
+        "Betty Wright"
+      ],
+      "fillIn": true,
+      "explanation": "James Brown wrote and produced \"Think (About It)\" for the soul singer Lyn Collins.",
+      "tags": [
+        "songs",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-h-018",
+      "difficulty": "hard",
+      "prompt": "Which song won the first Grammy for Best Rap Performance, presented in 1989?",
+      "answer": "Parents Just Don't Understand",
+      "aliases": [
+        "Parents Just Dont Understand"
+      ],
+      "distractors": [
+        "Push It",
+        "Going Back to Cali",
+        "Supersonic"
+      ],
+      "fillIn": false,
+      "explanation": "It was a single by DJ Jazzy Jeff & the Fresh Prince.",
+      "tags": [
+        "awards",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-019",
+      "difficulty": "hard",
+      "prompt": "Which group, known for \"Tennessee\", won the Grammy for Best New Artist in 1993?",
+      "answer": "Arrested Development",
+      "aliases": [],
+      "distractors": [
+        "Digable Planets",
+        "Fugees",
+        "Goodie Mob"
+      ],
+      "fillIn": true,
+      "explanation": "Speech, the lead rapper, formed the group in Atlanta.",
+      "tags": [
+        "awards",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-020",
+      "difficulty": "hard",
+      "prompt": "Which rapper began his career in the group Leaders of the New School?",
+      "answer": "Busta Rhymes",
+      "aliases": [
+        "Trevor Smith"
+      ],
+      "distractors": [
+        "Redman",
+        "Q-Tip",
+        "Common"
+      ],
+      "fillIn": true,
+      "explanation": "His stage name was inspired by the football player George \"Buster\" Rhymes.",
+      "tags": [
+        "artists",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-021",
+      "difficulty": "hard",
+      "prompt": "Which producer, a member of Guy, is known as a leading creator of New Jack Swing?",
+      "answer": "Teddy Riley",
+      "aliases": [],
+      "distractors": [
+        "Dallas Austin",
+        "Jermaine Dupri",
+        "Darryl Simmons"
+      ],
+      "fillIn": true,
+      "explanation": "He grew up in Harlem and later co-produced Michael Jackson's album Dangerous.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-h-022",
+      "difficulty": "hard",
+      "prompt": "The producers Jimmy Jam and Terry Lewis were members of which Minneapolis band?",
+      "answer": "The Time",
+      "aliases": [
+        "Morris Day and the Time"
+      ],
+      "distractors": [
+        "The Revolution",
+        "Mint Condition",
+        "Lipps Inc."
+      ],
+      "fillIn": false,
+      "explanation": "They went on to write and produce most of Janet Jackson's Control.",
+      "tags": [
+        "producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-023",
+      "difficulty": "hard",
+      "prompt": "Which song, written in 1814, is referred to in the title of Janet Jackson's 1989 album Rhythm Nation 1814?",
+      "answer": "The Star-Spangled Banner",
+      "aliases": [
+        "Star Spangled Banner",
+        "US national anthem",
+        "The national anthem",
+        "American national anthem"
+      ],
+      "distractors": [
+        "America the Beautiful",
+        "Amazing Grace",
+        "Yankee Doodle"
+      ],
+      "fillIn": false,
+      "explanation": "The album was produced mainly by Jimmy Jam and Terry Lewis with Jackson.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-h-024",
+      "difficulty": "hard",
+      "prompt": "Which singer, a founding member of Tony! Toni! Toné!, later formed the group Lucy Pearl?",
+      "answer": "Raphael Saadiq",
+      "aliases": [
+        "Raphael Wiggins",
+        "Charles Ray Wiggins"
+      ],
+      "distractors": [
+        "D'Angelo",
+        "Dwayne Wiggins",
+        "Keith Sweat"
+      ],
+      "fillIn": true,
+      "explanation": "Lucy Pearl also included Dawn Robinson and Ali Shaheed Muhammad.",
+      "tags": [
+        "artists",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-025",
+      "difficulty": "hard",
+      "prompt": "Which London collective, led by Jazzie B, had a 1989 hit with \"Back to Life\"?",
+      "answer": "Soul II Soul",
+      "aliases": [
+        "Soul 2 Soul"
+      ],
+      "distractors": [
+        "Loose Ends",
+        "Brand New Heavies",
+        "Incognito"
+      ],
+      "fillIn": true,
+      "explanation": "The group started out as a sound system playing at parties in London.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-026",
+      "difficulty": "hard",
+      "prompt": "Which producer, founder of So So Def, wrote and produced Kris Kross's \"Jump\"?",
+      "answer": "Jermaine Dupri",
+      "aliases": [],
+      "distractors": [
+        "Dallas Austin",
+        "Teddy Riley",
+        "L.A. Reid"
+      ],
+      "fillIn": true,
+      "explanation": "He discovered the duo at an Atlanta shopping mall.",
+      "tags": [
+        "producers",
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-h-027",
+      "difficulty": "hard",
+      "prompt": "Which executive founded Uptown Records, the first home of Mary J. Blige and Jodeci?",
+      "answer": "Andre Harrell",
+      "aliases": [],
+      "distractors": [
+        "Clive Davis",
+        "L.A. Reid",
+        "Lyor Cohen"
+      ],
+      "fillIn": true,
+      "explanation": "He had been half of the rap duo Dr. Jeckyll & Mr. Hyde.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-h-028",
+      "difficulty": "hard",
+      "prompt": "Under what name did Mos Def and Talib Kweli release a joint album in 1998?",
+      "answer": "Black Star",
+      "aliases": [
+        "Blackstar"
+      ],
+      "distractors": [
+        "Reflection Eternal",
+        "Company Flow",
+        "Little Brother"
+      ],
+      "fillIn": true,
+      "explanation": "The name refers to the Black Star Line, the shipping company of Marcus Garvey.",
+      "tags": [
+        "groups",
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-h-029",
+      "difficulty": "hard",
+      "prompt": "Which producer teamed up with MF DOOM for the 2004 album Madvillainy?",
+      "answer": "Madlib",
+      "aliases": [
+        "Otis Jackson Jr."
+      ],
+      "distractors": [
+        "Danger Mouse",
+        "9th Wonder",
+        "Alchemist"
+      ],
+      "fillIn": true,
+      "explanation": "The pair recorded it under the name Madvillain for the label Stones Throw.",
+      "tags": [
+        "albums",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-h-030",
+      "difficulty": "hard",
+      "prompt": "Which DJ and producer released Endtroducing....., an album built almost wholly from samples, in 1996?",
+      "answer": "DJ Shadow",
+      "aliases": [
+        "Josh Davis"
+      ],
+      "distractors": [
+        "DJ Krush",
+        "Cut Chemist",
+        "RJD2"
+      ],
+      "fillIn": true,
+      "explanation": "He made it with an Akai MPC60 sampler, a turntable and a tape recorder.",
+      "tags": [
+        "albums",
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-h-031",
+      "difficulty": "hard",
+      "prompt": "Who played the much-sampled drum break in James Brown's \"Funky Drummer\"?",
+      "answer": "Clyde Stubblefield",
+      "aliases": [],
+      "distractors": [
+        "Bernard Purdie",
+        "John \"Jabo\" Starks",
+        "Ziggy Modeliste"
+      ],
+      "fillIn": true,
+      "explanation": "Stubblefield joined James Brown's band in 1965.",
+      "tags": [
+        "djing",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-032",
+      "difficulty": "hard",
+      "prompt": "Whose 1973 version of \"Apache\" became a favorite break record of early hip-hop DJs?",
+      "answer": "Incredible Bongo Band",
+      "aliases": [
+        "Michael Viner's Incredible Bongo Band",
+        "Bongo Band"
+      ],
+      "distractors": [
+        "The Shadows",
+        "Booker T. & the M.G.'s",
+        "The Ventures"
+      ],
+      "fillIn": true,
+      "explanation": "The studio group was put together by the producer Michael Viner.",
+      "tags": [
+        "djing",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-h-033",
+      "difficulty": "hard",
+      "prompt": "Which Oakland group made the 1993 album and song \"93 'til Infinity\"?",
+      "answer": "Souls of Mischief",
+      "aliases": [],
+      "distractors": [
+        "The Pharcyde",
+        "Digital Underground",
+        "The Coup"
+      ],
+      "fillIn": true,
+      "explanation": "They are part of the Hieroglyphics collective, alongside Del the Funky Homosapien.",
+      "tags": [
+        "groups",
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-h-034",
+      "difficulty": "hard",
+      "prompt": "Which energetic San Francisco Bay Area rap style did E-40's 2006 hit \"Tell Me When to Go\" spread?",
+      "answer": "Hyphy",
+      "aliases": [],
+      "distractors": [
+        "Crunk",
+        "Snap",
+        "Jerkin'"
+      ],
+      "fillIn": false,
+      "explanation": "Lil Jon produced the song, which also features Keak da Sneak.",
+      "tags": [
+        "origins",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-035",
+      "difficulty": "hard",
+      "prompt": "Which rapper named a 2014 album after the address of his childhood home in Fayetteville?",
+      "answer": "J. Cole",
+      "aliases": [
+        "Jermaine Cole"
+      ],
+      "distractors": [
+        "Big K.R.I.T.",
+        "Kendrick Lamar",
+        "Wale"
+      ],
+      "fillIn": true,
+      "explanation": "2014 Forest Hills Drive is a street address in Fayetteville, North Carolina.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-036",
+      "difficulty": "hard",
+      "prompt": "Which 2019 Tyler, the Creator album won the Grammy for Best Rap Album in 2020?",
+      "answer": "Igor",
+      "aliases": [],
+      "distractors": [
+        "Flower Boy",
+        "Wolf",
+        "Cherry Bomb"
+      ],
+      "fillIn": true,
+      "explanation": "It was the rapper's first Grammy win.",
+      "tags": [
+        "awards",
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-h-037",
+      "difficulty": "hard",
+      "prompt": "Which singer released The ArchAndroid, a science-fiction concept album, in 2010?",
+      "answer": "Janelle Monáe",
+      "aliases": [],
+      "distractors": [
+        "Kelis",
+        "Solange",
+        "Santigold"
+      ],
+      "fillIn": true,
+      "explanation": "The album continues the story of an android named Cindi Mayweather.",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-038",
+      "difficulty": "hard",
+      "prompt": "Which singer's first studio album, released in 2017, is called Ctrl?",
+      "answer": "SZA",
+      "aliases": [
+        "Solána Rowe"
+      ],
+      "distractors": [
+        "Kehlani",
+        "H.E.R.",
+        "Ella Mai"
+      ],
+      "fillIn": false,
+      "explanation": "The title is pronounced \"control\".",
+      "tags": [
+        "albums",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-039",
+      "difficulty": "hard",
+      "prompt": "Which London rapper won the 2003 Mercury Prize with Boy in da Corner?",
+      "answer": "Dizzee Rascal",
+      "aliases": [
+        "Dylan Mills"
+      ],
+      "distractors": [
+        "Wiley",
+        "Kano",
+        "Skepta"
+      ],
+      "fillIn": true,
+      "explanation": "He was a teenager when the album was released.",
+      "tags": [
+        "awards",
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-h-040",
+      "difficulty": "hard",
+      "prompt": "Which film-maker co-created The Get Down, a 2016 Netflix drama set in the Bronx of the 1970s?",
+      "answer": "Baz Luhrmann",
+      "aliases": [],
+      "distractors": [
+        "Spike Lee",
+        "John Singleton",
+        "Ava DuVernay"
+      ],
+      "fillIn": true,
+      "explanation": "He created the series with the playwright Stephen Adly Guirgis.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-h-041",
+      "difficulty": "hard",
+      "prompt": "Which actor plays the rapper Paper Boi in the TV series Atlanta?",
+      "answer": "Brian Tyree Henry",
+      "aliases": [],
+      "distractors": [
+        "LaKeith Stanfield",
+        "Donald Glover",
+        "Mahershala Ali"
+      ],
+      "fillIn": true,
+      "explanation": "The character's everyday name is Alfred Miles.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-h-042",
+      "difficulty": "hard",
+      "prompt": "Which Philadelphia studio band recorded \"TSOP\", the theme of Soul Train?",
+      "answer": "MFSB",
+      "aliases": [
+        "Mother Father Sister Brother"
+      ],
+      "distractors": [
+        "The Funk Brothers",
+        "Booker T. & the M.G.'s",
+        "The Meters"
+      ],
+      "fillIn": false,
+      "explanation": "The Three Degrees add their voices to the 1974 single.",
+      "tags": [
+        "groups",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-h-043",
+      "difficulty": "hard",
+      "prompt": "Who founded Philadelphia International Records with Kenneth Gamble in 1971?",
+      "answer": "Leon Huff",
+      "aliases": [
+        "Huff"
+      ],
+      "distractors": [
+        "Norman Whitfield",
+        "Bobby Eli",
+        "Dexter Wansel"
+      ],
+      "fillIn": true,
+      "explanation": "They wrote and produced hits for the O'Jays, Billy Paul and others.",
+      "tags": [
+        "labels",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-h-044",
+      "difficulty": "hard",
+      "prompt": "Which singer began as the drummer of Harold Melvin & the Blue Notes before becoming its lead voice?",
+      "answer": "Teddy Pendergrass",
+      "aliases": [],
+      "distractors": [
+        "Eddie Levert",
+        "Philippé Wynne",
+        "Russell Thompkins Jr."
+      ],
+      "fillIn": true,
+      "explanation": "He sings the lead on \"If You Don't Know Me by Now\" and \"Wake Up Everybody\".",
+      "tags": [
+        "artists",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-h-045",
+      "difficulty": "hard",
+      "prompt": "Who sang the 1975 hit \"Lovin' You\", famous for its very high notes?",
+      "answer": "Minnie Riperton",
+      "aliases": [
+        "Minnie Ripperton"
+      ],
+      "distractors": [
+        "Deniece Williams",
+        "Syreeta Wright",
+        "Phoebe Snow"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from her 1974 album Perfect Angel, which Stevie Wonder co-produced.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-046",
+      "difficulty": "hard",
+      "prompt": "Which Stevie Wonder album won Album of the Year at the 1974 Grammys?",
+      "answer": "Innervisions",
+      "aliases": [
+        "Inner Visions"
+      ],
+      "distractors": [
+        "Talking Book",
+        "Music of My Mind",
+        "Hotter than July"
+      ],
+      "fillIn": true,
+      "explanation": "\"Living for the City\" and \"Higher Ground\" come from the album.",
+      "tags": [
+        "awards",
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-h-047",
+      "difficulty": "hard",
+      "prompt": "Who wrote \"I Feel for You\", a hit for Chaka Khan in 1984?",
+      "answer": "Prince",
+      "aliases": [],
+      "distractors": [
+        "Stevie Wonder",
+        "Rick James",
+        "Babyface"
+      ],
+      "fillIn": true,
+      "explanation": "Melle Mel raps on her version, and Stevie Wonder plays harmonica.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-048",
+      "difficulty": "hard",
+      "prompt": "Which singer co-wrote Mario's \"Let Me Love You\" and Beyoncé's \"Irreplaceable\"?",
+      "answer": "Ne-Yo",
+      "aliases": [
+        "Shaffer Smith"
+      ],
+      "distractors": [
+        "Usher",
+        "Bryan-Michael Cox",
+        "Trey Songz"
+      ],
+      "fillIn": true,
+      "explanation": "His own first album, In My Own Words, came out in 2006.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-049",
+      "difficulty": "hard",
+      "prompt": "Which Chicago rapper's 2006 single \"Kick, Push\" tells a story about skateboarding?",
+      "answer": "Lupe Fiasco",
+      "aliases": [
+        "Wasalu Jaco"
+      ],
+      "distractors": [
+        "Common",
+        "Twista",
+        "Rhymefest"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first single from his debut album, Food & Liquor.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-h-050",
+      "difficulty": "hard",
+      "prompt": "Which member of the Wu-Tang Clan wrote the score for Jim Jarmusch's film Ghost Dog (1999)?",
+      "answer": "RZA",
+      "aliases": [
+        "The RZA",
+        "Robert Diggs"
+      ],
+      "distractors": [
+        "GZA",
+        "Raekwon",
+        "Ghostface Killah"
+      ],
+      "fillIn": false,
+      "explanation": "He also appears briefly in the film, as a samurai in camouflage.",
+      "tags": [
+        "producers",
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-x-001",
+      "difficulty": "expert",
+      "prompt": "Who organized the August 1973 back-to-school party, with her brother as DJ, where hip-hop is said to have begun?",
+      "answer": "Cindy Campbell",
+      "aliases": [],
+      "distractors": [
+        "Cindy Birdsong",
+        "Naomi Campbell",
+        "Sharon Green"
+      ],
+      "fillIn": true,
+      "explanation": "She held it to raise money for new school clothes.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-x-002",
+      "difficulty": "expert",
+      "prompt": "What did DJ Kool Herc call his way of moving from one drum break straight to another?",
+      "answer": "The Merry-Go-Round",
+      "aliases": [
+        "Merry Go Round"
+      ],
+      "distractors": [
+        "The Carousel",
+        "The Clock Theory",
+        "The Ferris Wheel"
+      ],
+      "fillIn": false,
+      "explanation": "He used it to keep dancers moving through the parts of records they liked most.",
+      "tags": [
+        "djing",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-x-003",
+      "difficulty": "expert",
+      "prompt": "Which funk band released \"King Tim III (Personality Jock)\", a rap record that predates \"Rapper's Delight\"?",
+      "answer": "The Fatback Band",
+      "aliases": [
+        "Fatback"
+      ],
+      "distractors": [
+        "Brass Construction",
+        "Cameo",
+        "Mandrill"
+      ],
+      "fillIn": true,
+      "explanation": "King Tim III was Tim Washington, the rapper featured on the track.",
+      "tags": [
+        "origins",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-x-004",
+      "difficulty": "expert",
+      "prompt": "Whose rhymes did Big Bank Hank use in his verse on the Sugarhill Gang's \"Rapper's Delight\"?",
+      "answer": "Grandmaster Caz",
+      "aliases": [
+        "Curtis Brown",
+        "Casanova Fly"
+      ],
+      "distractors": [
+        "Melle Mel",
+        "Kool Moe Dee",
+        "Lovebug Starski"
+      ],
+      "fillIn": true,
+      "explanation": "He was a member of the Cold Crush Brothers.",
+      "tags": [
+        "origins",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-x-005",
+      "difficulty": "expert",
+      "prompt": "Which rap group appeared on Saturday Night Live in February 1981, with Debbie Harry as host?",
+      "answer": "Funky 4 + 1",
+      "aliases": [
+        "Funky Four Plus One",
+        "Funky 4 Plus 1",
+        "Funky 4"
+      ],
+      "distractors": [
+        "Treacherous Three",
+        "The Furious Five",
+        "The Fearless Four"
+      ],
+      "fillIn": false,
+      "explanation": "The \"plus one\" was the pioneering woman MC Sha-Rock.",
+      "tags": [
+        "origins",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-006",
+      "difficulty": "expert",
+      "prompt": "Who produced the 1982 single \"Planet Rock\"?",
+      "answer": "Arthur Baker",
+      "aliases": [],
+      "distractors": [
+        "Jellybean Benitez",
+        "Kurtis Mantronik",
+        "Larry Smith"
+      ],
+      "fillIn": true,
+      "explanation": "He later worked with New Order on the 1983 single \"Confusion\".",
+      "tags": [
+        "producers",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-x-007",
+      "difficulty": "expert",
+      "prompt": "Which turntablist does the scratching on the 1983 hit \"Rockit\"?",
+      "answer": "GrandMixer DXT",
+      "aliases": [
+        "GrandMixer D.ST",
+        "Grand Mixer DST",
+        "Derek Showard"
+      ],
+      "distractors": [
+        "Grandmaster Flash",
+        "DJ Cheese",
+        "Mix Master Mike"
+      ],
+      "fillIn": true,
+      "explanation": "He was earlier known as GrandMixer D.ST, a name that refers to Delancey Street in Manhattan.",
+      "tags": [
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-x-008",
+      "difficulty": "expert",
+      "prompt": "Who founded the Electric Boogaloos, the dance group that helped spread popping?",
+      "answer": "Boogaloo Sam",
+      "aliases": [
+        "Sam Solomon"
+      ],
+      "distractors": [
+        "Shabba-Doo",
+        "Boogaloo Shrimp",
+        "Crazy Legs"
+      ],
+      "fillIn": true,
+      "explanation": "He founded the group in Fresno, California, in 1977.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-x-009",
+      "difficulty": "expert",
+      "prompt": "Which dancer invented the style known as locking?",
+      "answer": "Don Campbell",
+      "aliases": [
+        "Campbellock"
+      ],
+      "distractors": [
+        "Toni Basil",
+        "Fred Berry",
+        "Jeffrey Daniel"
+      ],
+      "fillIn": true,
+      "explanation": "His dance group, the Lockers, was formed in Los Angeles in the early 1970s.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-x-010",
+      "difficulty": "expert",
+      "prompt": "Who directed Style Wars, the 1983 documentary about New York graffiti?",
+      "answer": "Tony Silver",
+      "aliases": [],
+      "distractors": [
+        "Charlie Ahearn",
+        "Stan Lathan",
+        "Joel Silberg"
+      ],
+      "fillIn": false,
+      "explanation": "The film won a top documentary prize at the festival now known as Sundance.",
+      "tags": [
+        "street-arts",
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-x-011",
+      "difficulty": "expert",
+      "prompt": "Which photographer made the 1984 graffiti book Subway Art with Martha Cooper?",
+      "answer": "Henry Chalfant",
+      "aliases": [],
+      "distractors": [
+        "Jamel Shabazz",
+        "Ricky Powell",
+        "Janette Beckman"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-produced the documentary Style Wars.",
+      "tags": [
+        "street-arts"
+      ]
+    },
+    {
+      "id": "hh-x-012",
+      "difficulty": "expert",
+      "prompt": "Which company made the SP-1200, a sampler beloved of 1980s and 1990s New York producers?",
+      "answer": "E-mu Systems",
+      "aliases": [
+        "E-mu",
+        "Emu"
+      ],
+      "distractors": [
+        "Akai",
+        "Ensoniq",
+        "Oberheim"
+      ],
+      "fillIn": false,
+      "explanation": "The machine was released in 1987 as a successor to the SP-12.",
+      "tags": [
+        "producers",
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-x-013",
+      "difficulty": "expert",
+      "prompt": "Which producer led the Juice Crew of rappers, including Big Daddy Kane and Roxanne Shanté?",
+      "answer": "Marley Marl",
+      "aliases": [
+        "Marlon Williams"
+      ],
+      "distractors": [
+        "Large Professor",
+        "Hank Shocklee",
+        "Kurtis Mantronik"
+      ],
+      "fillIn": true,
+      "explanation": "He came from the Queensbridge Houses in Queens.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-014",
+      "difficulty": "expert",
+      "prompt": "The producer Prince Paul began his career as DJ in which band-like Brooklyn rap group?",
+      "answer": "Stetsasonic",
+      "aliases": [],
+      "distractors": [
+        "Whodini",
+        "Full Force",
+        "Mantronix"
+      ],
+      "fillIn": true,
+      "explanation": "Their 1988 single \"Talkin' All That Jazz\" answered critics of sampling.",
+      "tags": [
+        "groups",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-015",
+      "difficulty": "expert",
+      "prompt": "On which 1991 Main Source song did Nas make his recording debut?",
+      "answer": "Live at the Barbeque",
+      "aliases": [
+        "Live at the BBQ"
+      ],
+      "distractors": [
+        "Looking at the Front Door",
+        "Just Hangin' Out",
+        "Peace Is Not the Word to Play"
+      ],
+      "fillIn": false,
+      "explanation": "The song comes from the group's album Breaking Atoms.",
+      "tags": [
+        "songs",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-x-016",
+      "difficulty": "expert",
+      "prompt": "Whose recording supplies the saxophone sample in Pete Rock & CL Smooth's \"They Reminisce Over You\"?",
+      "answer": "Tom Scott",
+      "aliases": [],
+      "distractors": [
+        "Grover Washington Jr.",
+        "Ronnie Laws",
+        "Lou Donaldson"
+      ],
+      "fillIn": false,
+      "explanation": "The sample comes from a 1967 cover of the Jefferson Airplane song \"Today\".",
+      "tags": [
+        "songs",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-017",
+      "difficulty": "expert",
+      "prompt": "Before MF DOOM, the rapper Daniel Dumile was Zev Love X in which group?",
+      "answer": "KMD",
+      "aliases": [],
+      "distractors": [
+        "Black Sheep",
+        "Brand Nubian",
+        "Leaders of the New School"
+      ],
+      "fillIn": false,
+      "explanation": "Their first album, Mr. Hood, was released in 1991.",
+      "tags": [
+        "groups",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-x-018",
+      "difficulty": "expert",
+      "prompt": "Who founded the independent hip-hop label Stones Throw in 1996?",
+      "answer": "Peanut Butter Wolf",
+      "aliases": [
+        "Chris Manak"
+      ],
+      "distractors": [
+        "Madlib",
+        "El-P",
+        "DJ Shadow"
+      ],
+      "fillIn": true,
+      "explanation": "The first release was his album with the rapper Charizma.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-x-019",
+      "difficulty": "expert",
+      "prompt": "Which music journalist founded Tommy Boy Records in New York in 1981?",
+      "answer": "Tom Silverman",
+      "aliases": [
+        "Thomas Silverman"
+      ],
+      "distractors": [
+        "Cory Robbins",
+        "Aaron Fuchs",
+        "Barry Weiss"
+      ],
+      "fillIn": true,
+      "explanation": "He had started the newsletter Dance Music Report in 1978.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-x-020",
+      "difficulty": "expert",
+      "prompt": "Which independent label released Run-DMC's first albums?",
+      "answer": "Profile",
+      "aliases": [
+        "Profile Records"
+      ],
+      "distractors": [
+        "Def Jam",
+        "Tommy Boy",
+        "Jive"
+      ],
+      "fillIn": true,
+      "explanation": "The New York label was co-founded by Cory Robbins and Steve Plotnicki.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Los Angeles label released Young MC's \"Bust a Move\" in 1989?",
+      "answer": "Delicious Vinyl",
+      "aliases": [],
+      "distractors": [
+        "Priority",
+        "Ruthless",
+        "Macola"
+      ],
+      "fillIn": false,
+      "explanation": "Matt Dike and Michael Ross founded the label in 1987.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-x-022",
+      "difficulty": "expert",
+      "prompt": "Which South African-born businessman founded the hip-hop and R&B label Jive Records?",
+      "answer": "Clive Calder",
+      "aliases": [],
+      "distractors": [
+        "Seymour Stein",
+        "Jerry Heller",
+        "Barry Weiss"
+      ],
+      "fillIn": true,
+      "explanation": "He started Jive in 1981 as part of his Zomba Group.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-x-023",
+      "difficulty": "expert",
+      "prompt": "Which Atlanta production team made TLC's \"Waterfalls\" and much of Outkast's early music?",
+      "answer": "Organized Noize",
+      "aliases": [
+        "Organised Noize",
+        "Organized Noise"
+      ],
+      "distractors": [
+        "The Bomb Squad",
+        "The Trackmasters",
+        "The Hitmen"
+      ],
+      "fillIn": true,
+      "explanation": "Rico Wade, Ray Murray and Sleepy Brown started the team in the early 1990s.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Chicago producer made Common's early albums and mentored Kanye West?",
+      "answer": "No I.D.",
+      "aliases": [
+        "Dion Wilson",
+        "Ernest Dion Wilson"
+      ],
+      "distractors": [
+        "9th Wonder",
+        "Pete Rock",
+        "Just Blaze"
+      ],
+      "fillIn": true,
+      "explanation": "His stage name is \"Dion\", the name he goes by, spelled backward.",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-025",
+      "difficulty": "expert",
+      "prompt": "In which city was the independent hip-hop label Rhymesayers founded?",
+      "answer": "Minneapolis",
+      "aliases": [],
+      "distractors": [
+        "Milwaukee",
+        "Cincinnati",
+        "Denver"
+      ],
+      "fillIn": true,
+      "explanation": "Its co-founders include Slug, the rapper of the duo Atmosphere.",
+      "tags": [
+        "labels"
+      ]
+    },
+    {
+      "id": "hh-x-026",
+      "difficulty": "expert",
+      "prompt": "From which Texas city did the duo UGK come?",
+      "answer": "Port Arthur",
+      "aliases": [],
+      "distractors": [
+        "Galveston",
+        "Beaumont",
+        "Corpus Christi"
+      ],
+      "fillIn": false,
+      "explanation": "The initials stand for Underground Kingz.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-027",
+      "difficulty": "expert",
+      "prompt": "Which journalist is credited with coining the term \"new jack swing\" in a 1987 Village Voice article?",
+      "answer": "Barry Michael Cooper",
+      "aliases": [],
+      "distractors": [
+        "Nelson George",
+        "Greg Tate",
+        "Harry Allen"
+      ],
+      "fillIn": true,
+      "explanation": "The article was a profile of the producer Teddy Riley.",
+      "tags": [
+        "origins",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-028",
+      "difficulty": "expert",
+      "prompt": "Which executive, D'Angelo's manager, is credited with coining the marketing term \"neo soul\"?",
+      "answer": "Kedar Massenburg",
+      "aliases": [],
+      "distractors": [
+        "Andre Harrell",
+        "Chris Lighty",
+        "Steve Stoute"
+      ],
+      "fillIn": false,
+      "explanation": "His label Kedar Entertainment released Erykah Badu's first album.",
+      "tags": [
+        "labels",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-x-029",
+      "difficulty": "expert",
+      "prompt": "At which studio were D'Angelo's Voodoo and Common's Like Water for Chocolate mainly recorded?",
+      "answer": "Electric Lady",
+      "aliases": [
+        "Electric Lady Studios"
+      ],
+      "distractors": [
+        "Sigma Sound",
+        "Record Plant",
+        "Battery Studios"
+      ],
+      "fillIn": true,
+      "explanation": "Jimi Hendrix founded the studio in New York's Greenwich Village.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-x-030",
+      "difficulty": "expert",
+      "prompt": "Which neo-soul singer was once \"Angie B\" in the pioneering all-female rap trio the Sequence?",
+      "answer": "Angie Stone",
+      "aliases": [
+        "Angela Brown"
+      ],
+      "distractors": [
+        "Jill Scott",
+        "Macy Gray",
+        "Lalah Hathaway"
+      ],
+      "fillIn": true,
+      "explanation": "The trio came from Columbia, South Carolina, and recorded for Sugar Hill.",
+      "tags": [
+        "artists",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-031",
+      "difficulty": "expert",
+      "prompt": "Which singer from the British duo Floetry co-wrote Michael Jackson's 2001 song \"Butterflies\"?",
+      "answer": "Marsha Ambrosius",
+      "aliases": [],
+      "distractors": [
+        "Natalie Stewart",
+        "Beverley Knight",
+        "Corinne Bailey Rae"
+      ],
+      "fillIn": true,
+      "explanation": "She wrote it with Andre Harris, who produced it with Jackson.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-x-032",
+      "difficulty": "expert",
+      "prompt": "Which songwriter from the band Heatwave wrote \"Rock with You\" and \"Off the Wall\" for Michael Jackson?",
+      "answer": "Rod Temperton",
+      "aliases": [],
+      "distractors": [
+        "Johnnie Wilder Jr.",
+        "Greg Phillinganes",
+        "Louis Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Cleethorpes, England, and played keyboards in Heatwave.",
+      "tags": [
+        "songs",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-033",
+      "difficulty": "expert",
+      "prompt": "Which husband-and-wife songwriting team wrote Chaka Khan's \"I'm Every Woman\"?",
+      "answer": "Ashford & Simpson",
+      "aliases": [
+        "Nickolas Ashford and Valerie Simpson"
+      ],
+      "distractors": [
+        "Gamble & Huff",
+        "McFadden & Whitehead",
+        "Womack & Womack"
+      ],
+      "fillIn": true,
+      "explanation": "They also wrote \"Ain't No Mountain High Enough\" for Motown.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-x-034",
+      "difficulty": "expert",
+      "prompt": "The Gap Band took its name from the initials of three streets in which city?",
+      "answer": "Tulsa",
+      "aliases": [
+        "Tulsa, Oklahoma"
+      ],
+      "distractors": [
+        "Memphis",
+        "Birmingham",
+        "Kansas City"
+      ],
+      "fillIn": true,
+      "explanation": "The streets are Greenwood, Archer and Pine.",
+      "tags": [
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-035",
+      "difficulty": "expert",
+      "prompt": "Which effect made Roger Troutman's singing on Zapp records sound like a robot?",
+      "answer": "Talk box",
+      "aliases": [
+        "Talkbox"
+      ],
+      "distractors": [
+        "Theremin",
+        "Wah-wah pedal",
+        "Leslie speaker"
+      ],
+      "fillIn": false,
+      "explanation": "Troutman led Zapp, an Ohio band that included several of his brothers.",
+      "tags": [
+        "groups",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-036",
+      "difficulty": "expert",
+      "prompt": "Who sang lead on Soul II Soul's \"Keep On Movin'\" and \"Back to Life\"?",
+      "answer": "Caron Wheeler",
+      "aliases": [],
+      "distractors": [
+        "Mica Paris",
+        "Des'ree",
+        "Rose Windross"
+      ],
+      "fillIn": true,
+      "explanation": "She had earlier been a member of the vocal trio Afrodiziak.",
+      "tags": [
+        "artists",
+        "songs"
+      ]
+    },
+    {
+      "id": "hh-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Boston songwriter and producer put New Edition on record with \"Candy Girl\"?",
+      "answer": "Maurice Starr",
+      "aliases": [
+        "Larry Johnson"
+      ],
+      "distractors": [
+        "Kashif",
+        "Nick Martinelli",
+        "Teddy Riley"
+      ],
+      "fillIn": true,
+      "explanation": "He discovered the group at a talent show in Boston.",
+      "tags": [
+        "producers",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-038",
+      "difficulty": "expert",
+      "prompt": "Who directed the 1995 video for the Pharcyde's \"Drop\", filmed in reverse?",
+      "answer": "Spike Jonze",
+      "aliases": [],
+      "distractors": [
+        "Michel Gondry",
+        "Hype Williams",
+        "F. Gary Gray"
+      ],
+      "fillIn": true,
+      "explanation": "The group performed the song backward, working from cue cards.",
+      "tags": [
+        "screen",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-039",
+      "difficulty": "expert",
+      "prompt": "In which DJ crew did Mix Master Mike play alongside DJ Qbert before joining the Beastie Boys?",
+      "answer": "Invisibl Skratch Piklz",
+      "aliases": [
+        "Invisible Scratch Pickles"
+      ],
+      "distractors": [
+        "The X-Ecutioners",
+        "Beat Junkies",
+        "The Allies"
+      ],
+      "fillIn": false,
+      "explanation": "The crew came from the San Francisco Bay Area.",
+      "tags": [
+        "djing",
+        "groups"
+      ]
+    },
+    {
+      "id": "hh-x-040",
+      "difficulty": "expert",
+      "prompt": "What do the initials of the DMC World DJ Championships stand for?",
+      "answer": "Disco Mix Club",
+      "aliases": [],
+      "distractors": [
+        "Digital Music Collective",
+        "Deck Masters' Contest",
+        "Dance Music Council"
+      ],
+      "fillIn": false,
+      "explanation": "The British company began staging the DJ contest in the 1980s.",
+      "tags": [
+        "djing"
+      ]
+    },
+    {
+      "id": "hh-x-041",
+      "difficulty": "expert",
+      "prompt": "In which country was the French rapper MC Solaar, known for \"Bouge de là\", born?",
+      "answer": "Senegal",
+      "aliases": [],
+      "distractors": [
+        "Mali",
+        "Algeria",
+        "Cameroon"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Dakar to parents from Chad.",
+      "tags": [
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Japanese producer made music for the hip-hop-flavored samurai anime Samurai Champloo?",
+      "answer": "Nujabes",
+      "aliases": [
+        "Jun Seba"
+      ],
+      "distractors": [
+        "DJ Krush",
+        "Nobukazu Takemura",
+        "Cornelius"
+      ],
+      "fillIn": true,
+      "explanation": "His stage name is his name in Japanese order, Seba Jun, spelled backward.",
+      "tags": [
+        "producers",
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-x-043",
+      "difficulty": "expert",
+      "prompt": "Which group won the first Grammy for Best Rap Album, in 1996, with Poverty's Paradise?",
+      "answer": "Naughty by Nature",
+      "aliases": [],
+      "distractors": [
+        "Bone Thugs-n-Harmony",
+        "Cypress Hill",
+        "Mobb Deep"
+      ],
+      "fillIn": true,
+      "explanation": "The New Jersey trio was made up of Treach, Vin Rock and DJ Kay Gee.",
+      "tags": [
+        "awards",
+        "albums"
+      ]
+    },
+    {
+      "id": "hh-x-044",
+      "difficulty": "expert",
+      "prompt": "Which London-born rapper joined Queen Latifah on the 1989 track \"Ladies First\"?",
+      "answer": "Monie Love",
+      "aliases": [
+        "Simone Johnson"
+      ],
+      "distractors": [
+        "MC Lyte",
+        "Cookie Crew",
+        "Neneh Cherry"
+      ],
+      "fillIn": true,
+      "explanation": "The song comes from Latifah's debut album, All Hail the Queen.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-x-045",
+      "difficulty": "expert",
+      "prompt": "Which French film-maker directed Dave Chappelle's Block Party (2005)?",
+      "answer": "Michel Gondry",
+      "aliases": [],
+      "distractors": [
+        "Mathieu Kassovitz",
+        "Luc Besson",
+        "Spike Jonze"
+      ],
+      "fillIn": true,
+      "explanation": "The concert it records, held in Brooklyn, featured a Fugees reunion.",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "id": "hh-x-046",
+      "difficulty": "expert",
+      "prompt": "Which production duo made the sample-packed Beastie Boys album Paul's Boutique with the group?",
+      "answer": "The Dust Brothers",
+      "aliases": [],
+      "distractors": [
+        "The Neptunes",
+        "The Beatnuts",
+        "Da Beatminerz"
+      ],
+      "fillIn": true,
+      "explanation": "The album came out in 1989, three years after Licensed to Ill.",
+      "tags": [
+        "albums",
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-047",
+      "difficulty": "expert",
+      "prompt": "Which singer's \"Forget Me Nots\" (1982) is the source of the music in Will Smith's \"Men in Black\"?",
+      "answer": "Patrice Rushen",
+      "aliases": [],
+      "distractors": [
+        "Evelyn \"Champagne\" King",
+        "Cheryl Lynn",
+        "Angela Bofill"
+      ],
+      "fillIn": true,
+      "explanation": "She is also known as a jazz pianist.",
+      "tags": [
+        "songs",
+        "artists"
+      ]
+    },
+    {
+      "id": "hh-x-048",
+      "difficulty": "expert",
+      "prompt": "Which producer made Amerie's \"1 Thing\" and co-produced Beyoncé's \"Crazy in Love\"?",
+      "answer": "Rich Harrison",
+      "aliases": [
+        "Richard Harrison"
+      ],
+      "distractors": [
+        "Rodney Jerkins",
+        "Scott Storch",
+        "Just Blaze"
+      ],
+      "fillIn": true,
+      "explanation": "\"1 Thing\" is built on a drum break from the Meters' version of \"Oh, Calcutta!\".",
+      "tags": [
+        "producers"
+      ]
+    },
+    {
+      "id": "hh-x-049",
+      "difficulty": "expert",
+      "prompt": "In which group did Kool Moe Dee rap before going solo?",
+      "answer": "Treacherous Three",
+      "aliases": [],
+      "distractors": [
+        "Cold Crush Brothers",
+        "Fantastic Five",
+        "Furious Five"
+      ],
+      "fillIn": true,
+      "explanation": "Special K and L.A. Sunshine were his partners in the group.",
+      "tags": [
+        "groups",
+        "origins"
+      ]
+    },
+    {
+      "id": "hh-x-050",
+      "difficulty": "expert",
+      "prompt": "Which production team, led by Hank Shocklee, built the dense sound of Public Enemy's early albums?",
+      "answer": "The Bomb Squad",
+      "aliases": [
+        "Bomb Squad"
+      ],
+      "distractors": [
+        "The Hitmen",
+        "Da Beatminerz",
+        "The Beatnuts"
+      ],
+      "fillIn": true,
+      "explanation": "The team also worked on Ice Cube's first solo album in 1990.",
+      "tags": [
+        "producers"
+      ]
+    }
+  ]
+}
