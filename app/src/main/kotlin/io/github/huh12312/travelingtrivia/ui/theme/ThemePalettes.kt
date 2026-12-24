@@ -11,10 +11,13 @@ import androidx.compose.material.icons.rounded.Biotech
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.BusinessCenter
 import androidx.compose.material.icons.rounded.Castle
+import androidx.compose.material.icons.rounded.Cottage
 import androidx.compose.material.icons.rounded.CrueltyFree
 import androidx.compose.material.icons.rounded.Cyclone
 import androidx.compose.material.icons.rounded.Devices
+import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.Fort
+import androidx.compose.material.icons.rounded.Forum
 import androidx.compose.material.icons.rounded.Gamepad
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.HistoryEdu
@@ -155,6 +158,9 @@ class ThemePalettes private constructor(private val byId: Map<String, ThemePalet
             "technology" to Curated(0xFF79CAA8, 0xFF116F5E, 0xFF10292B, 0xFFE3F5B8, Icons.Rounded.Devices),
             "nfl" to Curated(0xFFC98F3E, 0xFF66451F, 0xFF2B1D12, 0xFFF5E9D0, Icons.Rounded.SportsFootball),
             "soccer" to Curated(0xFF58FDB7, 0xFF13703E, 0xFF12291F, 0xFFF3F0C4, Icons.Rounded.SportsSoccer),
+            "bluey" to Curated(0xFFA6CBFF, 0xFF2F6FB5, 0xFF14233F, 0xFFFFE3B8, Icons.Rounded.Cottage),
+            "the-mummy" to Curated(0xFFBFBBA3, 0xFF7A6A3A, 0xFF2A2418, 0xFFF4E6C2, Icons.Rounded.Explore),
+            "corporate-jargon" to Curated(0xFF2693FF, 0xFF1D5FBF, 0xFF121E3A, 0xFFFFDDB8, Icons.Rounded.Forum),
         )
 
         /** The bundled themes with a look of their own. */

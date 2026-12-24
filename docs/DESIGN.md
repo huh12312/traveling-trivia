@@ -128,6 +128,9 @@ filled with the palette's first colour and the icon takes its lightest.
 | Technology & the Internet | jade #79CAA8 | jade #116F5E, deep teal #10292B, lime #E3F5B8 | screen and phone (`Devices`) |
 | NFL Football | leather #C98F3E | saddle #66451F, peat #2B1D12, chalk #F5E9D0 | American football (`SportsFootball`) |
 | World Soccer | turf #58FDB7 | pitch green #13703E, hedge #12291F, floodlight #F3F0C4 | soccer ball (`SportsSoccer`) |
+| Bluey | sky #A6CBFF | heeler blue #2F6FB5, dusk #14233F, biscuit #FFE3B8 | family house (`Cottage`) |
+| The Mummy | linen #BFBBA3 | sandstone #7A6A3A, tomb #2A2418, papyrus #F4E6C2 | compass (`Explore`) |
+| Corporate Jargon | memo blue #2693FF | boardroom blue #1D5FBF, after hours #121E3A, sticky note #FFDDB8 | speech bubbles (`Forum`) |
 
 Each neon colour is at least 4.5:1 on every dark surface, so it can also be text. Each light primary takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
 red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp, a

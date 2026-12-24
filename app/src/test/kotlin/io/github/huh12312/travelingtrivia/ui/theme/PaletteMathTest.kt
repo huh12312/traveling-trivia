@@ -168,10 +168,10 @@ class PaletteMathTest {
 
     /** The themes with a look of their own by the section of the theme list they appear in. Their packs may still be on the way. */
     private val shelves = listOf(
-        listOf("cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek", "the-simpsons"),
+        listOf("bluey", "cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek", "the-simpsons"),
         listOf(
             "dc", "entertainment", "harry-potter", "lord-of-the-rings", "marvel", "movies-2000s", "pop-culture", "pop-culture-80s", "pop-culture-90s",
-            "star-wars", "the-matrix",
+            "star-wars", "the-matrix", "the-mummy",
         ),
         listOf("battlestar-galactica", "big-bang-theory", "breaking-bad", "friends", "game-of-thrones", "the-office"),
         listOf("mario", "pokemon", "video-games", "zelda"),
@@ -181,7 +181,7 @@ class PaletteMathTest {
             "american-history", "animals", "artificial-intelligence", "arts-and-literature", "general-knowledge", "geography", "human-body",
             "international-cuisines", "mythology", "science", "space", "technology", "world-history",
         ),
-        listOf("corporate-america", "financial-services"),
+        listOf("corporate-america", "corporate-jargon", "financial-services"),
     )
     private val bundled = shelves.flatten()
 
