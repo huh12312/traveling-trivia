@@ -125,7 +125,8 @@ class RoomServer(
         private set
 
     /** Codes of the rooms that are open right now. */
-    val roomCodes: Set<String> get() = rooms.keys.toSet()
+    // Not toSet(): it reads the size first and then takes "the one element", which a room closing in between takes away.
+    val roomCodes: Set<String> get() = rooms.keys.toCollection(HashSet())
 
     /**
      * Binds and starts serving. Blocks briefly; call it off the main thread.
@@ -199,7 +200,8 @@ class RoomServer(
         if (!stopped.compareAndSet(false, true)) return
         // The host's own goodbye may already have closed the room, so go by the connections, not the rooms.
         val hadCompany = connections.get() + tvConnections.get() > 0
-        for (room in rooms.values.toList()) room.close(message)
+        // A copy that does not trust the size it read: rooms can close by themselves while this runs.
+        for (room in ArrayList(rooms.values)) room.close(message)
         val running = synchronized(this) { server.also { server = null } }
         if (running != null) {
             quietly {
