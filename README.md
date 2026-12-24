@@ -156,6 +156,12 @@ looks and plays like the app, and there is nothing to install.
 2. Friends point their camera at the QR code, or you send them the link with **Share link**.
 3. They type a name, and appear in your lobby with a small globe next to it.
 
+<p>
+  <img src="docs/screenshots/invite-sheet.png" width="24%" alt="The Invite by link or QR code sheet in the host's lobby, with a QR code, the link, Share and Copy">
+  <img src="docs/screenshots/web-question.png" width="24%" alt="A question in a phone's web browser, with the same four answer tiles as the app">
+  <img src="docs/screenshots/web-answer.png" width="24%" alt="The answer in the browser: correct, the points gained and the explanation">
+</p>
+
 - It works in options 1, 2, 4 and 5 above. A browser can't join over Bluetooth: with no network around, turn on the phone's
   hotspot. The link only opens for friends on the same Wi-Fi or hotspot, in your Tailscale network, or anywhere if the game runs on a
   room server.
