@@ -48,6 +48,12 @@ object Net {
     /** Path of the WebSocket endpoint that page listens to, with the same `?code=`. */
     const val TV_WS_PATH = "/tv/ws"
 
+    /** Path of the page on which people without the app play; it takes the room code as `?code=`. */
+    const val PLAY_PATH = "/play"
+
+    /** Path of the WebSocket endpoint that page plays over. It speaks [Protocol], for guests only. */
+    const val PLAY_WS_PATH = "/play/ws"
+
     private const val SECURE_PORT = 443
     private val hostPattern = Regex("^[A-Za-z0-9]([A-Za-z0-9._-]*[A-Za-z0-9])?$")
     private val ipv6Pattern = Regex("^[0-9A-Fa-f:.]+(%[A-Za-z0-9._-]+)?$")
@@ -172,14 +178,23 @@ object Net {
      */
     fun tvUrl(address: String, roomCode: String): String? = parseAddress(address)?.let { tvUrl(it, roomCode) }
 
-    fun tvUrl(endpoint: Endpoint, roomCode: String): String {
+    fun tvUrl(endpoint: Endpoint, roomCode: String): String = pageUrl(endpoint, TV_PATH, roomCode)
+
+    /**
+     * The page to play in a browser in room [roomCode], e.g. `http://192.168.1.20:47600/play?code=BCDF`.
+     *
+     * @param address where the room server is, as in [parseAddress]; null comes back if it is not an address
+     */
+    fun playUrl(address: String, roomCode: String): String? = parseAddress(address)?.let { pageUrl(it, PLAY_PATH, roomCode) }
+
+    private fun pageUrl(endpoint: Endpoint, page: String, roomCode: String): String {
         val (scheme, usualPort) = if (endpoint.secure) "https" to SECURE_PORT else "http" to 80
         val host = if (':' in endpoint.host) "[${endpoint.host}]" else endpoint.host
         val port = if (endpoint.port == usualPort) "" else ":${endpoint.port}"
         // A proxy may serve the room server under a path of its own.
         val path = endpoint.url.substringAfter("://").substringAfter('/', "").substringBefore('?')
         val base = if ("/$path".endsWith(WS_PATH)) "/$path".removeSuffix(WS_PATH) else ""
-        return "$scheme://$host$port$base$TV_PATH?code=${roomCode.trim().uppercase()}"
+        return "$scheme://$host$port$base$page?code=${roomCode.trim().uppercase()}"
     }
 
     /** The shortest text that [parseAddress] turns back into [endpoint], for people to type. */

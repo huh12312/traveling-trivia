@@ -81,7 +81,8 @@ class RoomEngine(
         data class Rejected(val message: String) : JoinResult
     }
 
-    private class Player(val id: String, val name: String, var sink: Sink?) {
+    /** [web]: whether [sink], or the last one there was, leads to a browser. */
+    private class Player(val id: String, val name: String, var sink: Sink?, var web: Boolean) {
         var score = 0
         var streak = 0
         var correctCount = 0
@@ -99,6 +100,7 @@ class RoomEngine(
     /** Fed from the start, whether or not anyone watches, so that the awards are right however late a TV comes. */
     private val tvFrames = TvFrames(clock)
     private var tvView = false
+    private var webPlay = false
     private val spectators = LinkedHashSet<Spectator>()
     private val players = LinkedHashMap<String, Player>()
     private var hostId: String = ""
@@ -186,11 +188,15 @@ class RoomEngine(
     /**
      * Adds a player, or reattaches one who was here before (same [playerId]): their score is restored,
      * they are marked connected, and any previous connection of theirs is closed.
+     *
+     * @param web they play in a browser, which is only for guests, and only while [setWebPlay] is on
      */
-    fun join(playerId: String, name: String, sink: Sink): JoinResult = synchronized(lock) {
+    fun join(playerId: String, name: String, sink: Sink, web: Boolean = false): JoinResult = synchronized(lock) {
         if (closed) return JoinResult.Rejected(closedMessage ?: ENDED)
         if (playerId.isBlank() || playerId.length > MAX_ID_LENGTH) return JoinResult.Rejected("Could not join this game")
         if (playerId in removed) return JoinResult.Rejected(REMOVED)
+        if (web && !webPlay) return JoinResult.Rejected(WEB_CLOSED)
+        if (web && playerId == hostId) return JoinResult.Rejected("Could not join this game")
         lastActivityAt = clock()
         droppedAt -= playerId
 
@@ -199,6 +205,7 @@ class RoomEngine(
             val old = existing.sink
             if (old != null && old !== sink) old.closed("You joined this game from somewhere else")
             existing.sink = sink
+            existing.web = web
             if (playerId == hostId) {
                 hostGrace?.cancel()
                 hostGrace = null
@@ -210,7 +217,7 @@ class RoomEngine(
         val capacity = if (solo) 1 else GameConfig.MAX_PLAYERS
         if (players.size >= capacity) return JoinResult.Rejected("This room is full (${GameConfig.MAX_PLAYERS} players)")
 
-        val player = Player(playerId, uniqueName(name), sink)
+        val player = Player(playerId, uniqueName(name), sink, web)
         players[playerId] = player
         if (hostId.isEmpty()) hostId = playerId else hadCompany = true
         broadcast()
@@ -324,6 +331,23 @@ class RoomEngine(
         tvView = on
         if (!on) dismissSpectators(TvClosed.OFF, null)
         broadcast()
+    }
+
+    /**
+     * Host only, in any phase: whether people may play in a browser. Off to begin with. Switching it off ends the connections
+     * of those who do, as if they had dropped out: during a game they keep their place, for when it is on again.
+     */
+    fun setWebPlay(playerId: String, on: Boolean): Unit = synchronized(lock) {
+        if (closed || solo || playerId != hostId || on == webPlay) return
+        lastActivityAt = clock()
+        webPlay = on
+        val leaving = if (on) emptyList() else players.values.filter { it.web && it.connected }
+        for (p in leaving) {
+            p.sink?.closed(WEB_CLOSED)
+            p.sink = null
+        }
+        // Tells the others as well.
+        if (leaving.isEmpty()) broadcast() else leaving.forEach(::detach)
     }
 
     /**
@@ -686,6 +710,7 @@ class RoomEngine(
                 correctCount = p.correctCount,
                 answered = inRound && p.answer != null,
                 lastRound = if (showResults) p.lastRound else null,
+                web = p.web,
             )
         }
         val round = if (inRound) roundState(now) else null
@@ -704,6 +729,7 @@ class RoomEngine(
             planned = if (phase == RoomPhase.LOBBY) planned else null,
             sharedThemes = sharing,
             tvView = if (solo) null else tvView,
+            webPlay = if (solo) null else webPlay,
         )
         if (!solo) tvFrames.record(room)
         for (p in players.values) p.sink?.snapshot(room.copy(youId = p.id, round = round?.copy(yourAnswer = p.answer)))
@@ -759,6 +785,7 @@ class RoomEngine(
         const val MAX_SPECTATORS = 4
 
         const val REMOVED = "The host removed you from the game"
+        const val WEB_CLOSED = "This game isn’t open to web browsers. Ask the host to switch on “Play in a browser”."
         internal const val MAX_REMOVED = 32
 
         /** Each player may ask for this many themes per [THEME_REQUEST_WINDOW_MS]: all of them, and a few again. */

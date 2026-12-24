@@ -46,6 +46,11 @@ data class RoomSnapshot(
      * serve a TV.
      */
     val tvView: Boolean? = null,
+    /**
+     * Whether people may join from a web browser; see `GameSession.setWebPlay`. Null in solo games and from a server too old
+     * to let them.
+     */
+    val webPlay: Boolean? = null,
 ) {
     val isHost: Boolean get() = youId == hostId
     val you: PlayerState? get() = players.firstOrNull { it.id == youId }
@@ -67,6 +72,8 @@ data class PlayerState(
      * Also null for a player who took no part in that round, such as one sitting out a tie-break.
      */
     val lastRound: RoundResult? = null,
+    /** Plays in a web browser rather than the app. */
+    val web: Boolean = false,
 )
 
 @Serializable

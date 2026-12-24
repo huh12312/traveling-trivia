@@ -199,6 +199,10 @@ class RemoteGameSession private constructor(
     /** The latest from [setTvView]; null until the first call. */
     @Volatile
     private var tvView: Boolean? = null
+
+    /** The same from [setWebPlay]. */
+    @Volatile
+    private var webPlay: Boolean? = null
     private val tvFrames = TvFrames()
 
     /** Counts what [tvFrames] has recorded; [TV_OVER] once the session has closed. */
@@ -300,6 +304,11 @@ class RemoteGameSession private constructor(
     override fun setTvView(on: Boolean) {
         tvView = on
         send(ClientMessage.SetTvView(on))
+    }
+
+    override fun setWebPlay(on: Boolean) {
+        webPlay = on
+        send(ClientMessage.SetWebPlay(on))
     }
 
     override fun tvMessages(): Flow<TvMessage> = tvChanges.transformWhile { change ->
@@ -435,6 +444,7 @@ class RemoteGameSession private constructor(
                                     if (first) openSharing(room)
                                     // Said before the room existed, or lost with the last connection.
                                     if (first && room.isHost && room.tvView != null) tvView?.let { if (it != room.tvView) send(ClientMessage.SetTvView(it)) }
+                                    if (first && room.isHost && room.webPlay != null) webPlay?.let { if (it != room.webPlay) send(ClientMessage.SetWebPlay(it)) }
                                     lostAnswer?.let(::send)
                                 }
                                 is ServerMessage.Theme -> {
@@ -442,6 +452,7 @@ class RemoteGameSession private constructor(
                                     val reply = if (pack != null) ThemeReply.Content(pack) else ThemeReply.Refused(message.refusal ?: ThemeRefusal.NO_ANSWER)
                                     themeRequests.remove(message.id)?.complete(reply)
                                 }
+                                ServerMessage.Beat -> Unit
                                 is ServerMessage.Closed -> {
                                     // Coming back to find the room gone is, to the player, a lost game, and so is
                                     // a host hearing that the room gave up waiting for it. A guest who missed the

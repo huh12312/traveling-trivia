@@ -93,6 +93,13 @@ interface GameSession {
     fun setTvView(on: Boolean) {}
 
     /**
+     * Host only, in any phase: lets people without the app join from a web browser (see `Net.playUrl`), or closes that
+     * entrance again and disconnects those who came through it. Off in a new room. [RoomSnapshot.webPlay] says how it stands;
+     * while that is null, the server cannot do it and this has no effect. The setting outlasts a dropped connection.
+     */
+    fun setWebPlay(on: Boolean) {}
+
+    /**
      * What a TV should show of this room, for passing on to a screen by other means, such as Google Cast: send each
      * message on as `TvMessage.toJson()`. Contains nothing personal to this player, their own answer included.
      *

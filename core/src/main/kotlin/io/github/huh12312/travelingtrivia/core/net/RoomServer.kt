@@ -55,7 +55,8 @@ import kotlin.random.Random
 
 /**
  * The game server: a WebSocket endpoint at `/ws` (see [Protocol]) and a plain `GET /health`. For TVs there is a web
- * page at `/tv` and the endpoint it listens to, `/tv/ws`; see [TvPage].
+ * page at `/tv` and the endpoint it listens to, `/tv/ws`; see [TvPage]. For people without the app there is one to play on at
+ * `/play`, with its endpoint `/play/ws`; see [PlayPage].
  * Players on any other transport come in through [attach], and can share a room with the WebSocket ones.
  * It runs unchanged inside the Android app (the host's phone) and headless on a PC or in Docker.
  *
@@ -69,7 +70,7 @@ import kotlin.random.Random
  * @param requestedPort port to listen on; if taken, the next [PORT_ATTEMPTS] - 1 ports are tried. 0 = any free port
  * @param maxRooms 1 for a phone hosting its own game; more for a shared server
  * @param clients how to tell clients apart for limits per client
- * @param publicHosts names, lower case and without a port, under which the TV page may be opened besides IP addresses,
+ * @param publicHosts names, lower case and without a port, under which the web pages may be opened besides IP addresses,
  * `*.ts.net` and local names
  * @param clock monotonic milliseconds; tests move it on
  * @param log receives one-line operational messages (room opened/closed, listening port)
@@ -118,6 +119,10 @@ class RoomServer(
     /** How often a TV is sent a frame even if nothing happens, which is how it knows that we are still here. */
     @Volatile
     internal var tvHeartbeatMs = TvFeed.HEARTBEAT_MS
+
+    /** How often a browser is told that we are still here. */
+    @Volatile
+    internal var webBeatMs = WEB_BEAT_MS
 
     /** The port actually bound. 0 until [start] has returned. */
     @Volatile
@@ -275,6 +280,14 @@ class RoomServer(
                 with(guard) { appsOnly() }
                 webSocket { accept(WebSocketLink(this), clientOf(call)) }
             }
+            route(Net.PLAY_PATH) {
+                with(guard) { samePageOnly() }
+                with(PlayPage) { serve() }
+                route(Net.PLAY_WS_PATH.removePrefix(Net.PLAY_PATH)) {
+                    with(guard) { ownPageOnly() }
+                    webSocket { accept(WebSocketLink(this), clientOf(call), web = true) }
+                }
+            }
             route(Net.TV_PATH) {
                 with(guard) { samePageOnly() }
                 with(TvPage) { serve() }
@@ -372,11 +385,11 @@ class RoomServer(
     /** For clips to the TVs that watch room [code] through this server. */
     internal fun tvAudio(code: String): TvAudio = tvAudience(code)
 
-    /** A new connection of any kind. Returns when it is over, with [link] closed. */
-    private suspend fun accept(link: MessageLink, client: String? = null) {
+    /** A new connection of any kind. Returns when it is over, with [link] closed. [web]: it comes from the page at [Net.PLAY_PATH]. */
+    private suspend fun accept(link: MessageLink, client: String? = null, web: Boolean = false) {
         try {
             // Beyond the cap, hang up at once: a phone should not hold connections open for a flood.
-            if (connections.incrementAndGet() <= maxConnections(maxRooms)) serve(link, client)
+            if (connections.incrementAndGet() <= maxConnections(maxRooms)) serve(link, client, web)
         } finally {
             withContext(NonCancellable) { hangUp(link) }
             connections.decrementAndGet()
@@ -392,15 +405,16 @@ class RoomServer(
     }
 
     /** The next message, or null once the client is gone or has sent more than it may. */
-    private suspend fun receive(link: MessageLink): String? = link.receive()?.takeUnless(MessageLinks::isOversized)
+    private suspend fun receive(link: MessageLink, web: Boolean): String? =
+        link.receive()?.takeUnless { if (web) it.length > MAX_WEB_MESSAGE else MessageLinks.isOversized(it) }
 
     /** The first message, or null if none came in time or the wait had to be cut short to make room for others. */
-    private suspend fun receiveHello(link: MessageLink, client: String?): String? {
-        if (maxRooms == 1) return withTimeoutOrNull(helloTimeoutMs) { receive(link) }
+    private suspend fun receiveHello(link: MessageLink, client: String?, web: Boolean): String? {
+        if (maxRooms == 1) return withTimeoutOrNull(helloTimeoutMs) { receive(link, web) }
         val visitor = waiting.enter(client)
         return try {
             coroutineScope {
-                val hello = async { withTimeoutOrNull(helloTimeoutMs) { receive(link) } }
+                val hello = async { withTimeoutOrNull(helloTimeoutMs) { receive(link, web) } }
                 select {
                     hello.onAwait { it }
                     visitor.evicted.onAwait { null }
@@ -412,7 +426,7 @@ class RoomServer(
     }
 
     /** One connection, from its first message to its last. */
-    private suspend fun serve(link: MessageLink, client: String?): Unit = coroutineScope {
+    private suspend fun serve(link: MessageLink, client: String?, web: Boolean): Unit = coroutineScope {
         val outbox = Channel<ServerMessage>(Channel.UNLIMITED)
         val sink = object : RoomEngine.Sink {
             override fun snapshot(room: RoomSnapshot) {
@@ -447,11 +461,18 @@ class RoomServer(
             }
         }
 
+        val beat = if (web) launch {
+            while (true) {
+                delay(webBeatMs)
+                if (outbox.trySend(ServerMessage.Beat).isFailure) break
+            }
+        } else null
+
         var room: RoomEngine? = null
         var playerId = ""
         try {
-            val hello = receiveHello(link, client)
-            val entered = if (hello == null) null else enter(hello, client, sink) { message ->
+            val hello = receiveHello(link, client, web)
+            val entered = if (hello == null) null else enter(hello, client, web, sink) { message ->
                 outbox.trySend(ServerMessage.Closed(message, unknownRoom = true))
                 outbox.close()
             }
@@ -466,7 +487,10 @@ class RoomServer(
 
             val reader = launch {
                 try {
-                    while (true) handle(receive(link) ?: break, entered.first, entered.second)
+                    while (true) {
+                        val message = Protocol.decodeClient(receive(link, web) ?: break)
+                        if (!web || isForGuests(message)) handle(message, entered.first, entered.second)
+                    }
                 } catch (e: CancellationException) {
                     throw e
                 } catch (_: Exception) {
@@ -486,13 +510,17 @@ class RoomServer(
             // The connection broke before the player was in.
         } finally {
             room?.disconnect(playerId, sink)
+            beat?.cancel()
             outbox.close()
             writer.cancel()
         }
     }
 
-    private fun handle(text: String, room: RoomEngine, playerId: String) {
-        when (val message = Protocol.decodeClient(text)) {
+    /** All that a browser may do. Nothing else on its page needs, so nothing else gets through, whoever it turns out to be. */
+    private fun isForGuests(message: ClientMessage?): Boolean = message is ClientMessage.SubmitAnswer || message == ClientMessage.Leave
+
+    private fun handle(message: ClientMessage?, room: RoomEngine, playerId: String) {
+        when (message) {
             is ClientMessage.PlanGame -> room.planGame(playerId, message.planned)
             is ClientMessage.StartGame -> room.startGame(playerId, message.config, message.questions)
             is ClientMessage.SubmitAnswer -> room.submitAnswer(playerId, message.answer, message.questionIndex)
@@ -503,6 +531,7 @@ class RoomServer(
             is ClientMessage.KeepShared -> room.keepShared(playerId, message.ids)
             is ClientMessage.RequestTheme -> room.requestTheme(playerId, message.id)
             is ClientMessage.SetTvView -> room.setTvView(playerId, message.on)
+            is ClientMessage.SetWebPlay -> room.setWebPlay(playerId, message.on)
             is ClientMessage.SetLeadIn -> room.setLeadIn(playerId, message.questionIndex, message.ms)
             ClientMessage.Leave -> room.leave(playerId)
             // One room per connection, and only with the first message.
@@ -511,7 +540,7 @@ class RoomServer(
     }
 
     /** Handles the first message. Returns the room and player id, or null after telling the player why not. */
-    private suspend fun enter(text: String, client: String?, sink: RoomEngine.Sink, unknownRoom: (String) -> Unit): Pair<RoomEngine, String>? {
+    private suspend fun enter(text: String, client: String?, web: Boolean, sink: RoomEngine.Sink, unknownRoom: (String) -> Unit): Pair<RoomEngine, String>? {
         val version = runCatching {
             Protocol.json.parseToJsonElement(text).jsonObject["protocol"]?.jsonPrimitive?.intOrNull
         }.getOrNull()
@@ -520,14 +549,14 @@ class RoomServer(
             return null
         }
         if (version != Protocol.VERSION) {
-            sink.closed(if (version < Protocol.VERSION) Protocol.UPDATE_APP else Protocol.UPDATE_HOST)
+            sink.closed(if (web) Protocol.RELOAD_PAGE else if (version < Protocol.VERSION) Protocol.UPDATE_APP else Protocol.UPDATE_HOST)
             return null
         }
 
         val room: RoomEngine
         val playerId: String
         val name: String
-        when (val message = Protocol.decodeClient(text)) {
+        when (val message = Protocol.decodeClient(text).takeIf { !web || it is ClientMessage.JoinRoom }) {
             is ClientMessage.CreateRoom -> {
                 playerId = message.playerId
                 name = message.name
@@ -565,7 +594,7 @@ class RoomServer(
         }
 
         val seat = if (playerId.isBlank() || playerId.length > MAX_PLAYER_ID) "" else publicId(room.roomCode, playerId)
-        return when (val result = room.join(seat, name, sink)) {
+        return when (val result = room.join(seat, name, sink, web)) {
             is RoomEngine.JoinResult.Joined -> room to seat
             is RoomEngine.JoinResult.Rejected -> {
                 if (room.playerCount == 0) room.close(null) // a room nobody managed to enter
@@ -646,6 +675,10 @@ class RoomServer(
         internal const val BUSY = "This game can't let anyone new in just now. Wait a few seconds and try again."
 
         private const val MAX_PLAYER_ID = 64
+
+        /** Several times what the page has to say at most. */
+        internal const val MAX_WEB_MESSAGE = 4096
+        private const val WEB_BEAT_MS = 5_000L
         private const val CODE_ATTEMPTS = 50
         private const val HELLO_TIMEOUT_MS = 10_000L
         private const val PING_PERIOD_MS = 5_000L

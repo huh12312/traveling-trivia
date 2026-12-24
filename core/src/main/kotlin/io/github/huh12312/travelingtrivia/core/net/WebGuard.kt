@@ -14,10 +14,13 @@ import io.ktor.server.routing.RoutingNode
  * any address on the local network, and a WebSocket is not subject to the same-origin policy, so it is up to the server to check.
  *
  * - **The game** (`/ws`) is for apps. Browsers always send `Origin` with a WebSocket and apps never do, so anything with one is refused.
- * - **The TV page** may only be used from the address it was loaded from, and only under a name that cannot belong to a
- *   stranger. Otherwise a page at `evil.example` could change what its name resolves to and be "same-origin" with a phone
- *   (DNS rebinding). An IP address has no DNS, `*.ts.net` belongs to Tailscale, and local names are not on the internet.
- *   A server with a public name of its own has to be told it: [publicHosts].
+ * - **The web player** (`/play/ws`) is the way in for browsers. It takes a connection only from the page that this server
+ *   serves at `/play`, by the rules below, and then only as a guest of a room whose host has opened it to browsers
+ *   (`RoomEngine.setWebPlay`).
+ * - **The pages** (`/tv`, `/play`) may only be used from the address they were loaded from, and only under a name that cannot
+ *   belong to a stranger. Otherwise a page at `evil.example` could change what its name resolves to and be "same-origin"
+ *   with a phone (DNS rebinding). An IP address has no DNS, `*.ts.net` belongs to Tailscale, and local names are not on the
+ *   internet. A server with a public name of its own has to be told it: [publicHosts].
  *
  * None of this stops a program that lies about its headers. It protects against browsers, which do not.
  */
@@ -26,22 +29,41 @@ internal class WebGuard(private val publicHosts: Set<String>, private val behind
 
     fun Route.appsOnly() = check { if (request.headers.contains(HttpHeaders.Origin)) "Only the app can connect here" else null }
 
+    /** For the pages and what belongs to them. */
     fun Route.samePageOnly() = check {
+        val host = host()
+        val origins = request.headers.getAll(HttpHeaders.Origin).orEmpty()
+        strangeHost(host) ?: when {
+            host == null || origins.any { !isSame(it, host) } -> FOREIGN
+            // Links from elsewhere are fine. Taking pieces of the page is not.
+            request.headers["Sec-Fetch-Site"] in setOf("cross-site", "same-site") && request.headers["Sec-Fetch-Mode"] != "navigate" -> FOREIGN
+            else -> null
+        }
+    }
+
+    /**
+     * For the connection a page plays over. On top of [samePageOnly] it has to say where it is from, as every browser does, and
+     * other ports of the same machine do not count as the same page: something else may be running there.
+     */
+    fun Route.ownPageOnly() = check {
+        val host = host()
+        val origin = request.headers.getAll(HttpHeaders.Origin)?.singleOrNull()
+        strangeHost(host) ?: if (host == null || origin == null || !isExactly(origin, host)) FOREIGN else null
+    }
+
+    private fun ApplicationCall.host(): Pair<String, String>? {
         // Set by the proxy that is in front, if it does not pass on Host.
         val forwarded = if (behindProxy) request.headers["X-Forwarded-Host"]?.substringAfterLast(',')?.trim() else null
-        val host = hostAndPort(forwarded ?: request.headers[HttpHeaders.Host].orEmpty())
-        val origins = request.headers.getAll(HttpHeaders.Origin).orEmpty()
-        when {
-            host == null -> "Unknown address"
-            !isOurs(host.first) -> {
-                report(host.first)
-                "This server does not know the address ${host.first}. If it is yours, start the server with PUBLIC_HOST=${host.first}"
-            }
-            origins.any { !isSame(it, host) } -> "This page belongs to another site"
-            // Links from elsewhere are fine. Taking pieces of the page is not.
-            request.headers["Sec-Fetch-Site"] in setOf("cross-site", "same-site") && request.headers["Sec-Fetch-Mode"] != "navigate" ->
-                "This page belongs to another site"
-            else -> null
+        return hostAndPort(forwarded ?: request.headers[HttpHeaders.Host].orEmpty())
+    }
+
+    /** Why nothing should be served under the name [host], or null if it is a good one. */
+    private fun strangeHost(host: Pair<String, String>?): String? = when {
+        host == null -> "Unknown address"
+        isOurs(host.first) -> null
+        else -> {
+            report(host.first)
+            "This server does not know the address ${host.first}. If it is yours, start the server with PUBLIC_HOST=${host.first}"
         }
     }
 
@@ -59,14 +81,23 @@ internal class WebGuard(private val publicHosts: Set<String>, private val behind
         return from == host || from.first in publicHosts
     }
 
+    private fun isExactly(origin: String, host: Pair<String, String>): Boolean {
+        val scheme = origin.substringBefore("://", "")
+        if (scheme != "http" && scheme != "https") return false
+        val from = hostAndPort(origin.substringAfter("://")) ?: return false
+        // The same exception for a proxy that puts in a Host of its own, but not for just any port.
+        return from == host || host.first !in publicHosts && from.first in publicHosts && from.second.isEmpty()
+    }
+
     private fun isOurs(host: String): Boolean = host in publicHosts || isUnclaimable(host)
 
     private fun report(host: String) {
         val isNew = synchronized(reported) { reported.size < MAX_REPORTED && reported.add(host) }
-        if (isNew) log("Refused to show the TV page under the unknown name $host. If it is this server's, set PUBLIC_HOST=$host")
+        if (isNew) log("Refused to show a page under the unknown name $host. If it is this server's, set PUBLIC_HOST=$host")
     }
 
     companion object {
+        private const val FOREIGN = "This page belongs to another site"
         private const val MAX_REPORTED = 20
 
         /** Reserved for local use, or on every router. */

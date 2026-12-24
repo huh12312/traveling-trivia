@@ -24,12 +24,15 @@ import kotlinx.serialization.json.Json
  * reads along on an unencrypted connection can still do. To a server it is just some text of up to 64 characters.
  *
  * TVs are not players and speak something else, on their own endpoint: see `TvMessage` and [Net.TV_WS_PATH].
+ * The web player (docs/WEB.md) does speak this, but on [Net.PLAY_WS_PATH] and only as a guest: of the messages below it can send
+ * [ClientMessage.JoinRoom], [ClientMessage.SubmitAnswer] and [ClientMessage.Leave].
  */
 object Protocol {
     /** Bump on any change an older app could not understand. */
     const val VERSION = 2
 
     const val UPDATE_APP = "Update the app to join this game"
+    const val RELOAD_PAGE = "This page is out of date. Reload it to join."
     const val UPDATE_HOST = "The host needs to update the app before you can join"
 
     val json: Json = Json {
@@ -112,6 +115,11 @@ sealed interface ClientMessage {
     @SerialName("tvView")
     data class SetTvView(val on: Boolean) : ClientMessage
 
+    /** Host only, in any phase: whether people may join from a web browser. Older servers ignore it. */
+    @Serializable
+    @SerialName("webPlay")
+    data class SetWebPlay(val on: Boolean) : ClientMessage
+
     /** Host only: how long a question's clock should wait. See `GameSession.setLeadIn`. Older servers ignore it. */
     @Serializable
     @SerialName("leadIn")
@@ -132,6 +140,14 @@ sealed interface ServerMessage {
     @Serializable
     @SerialName("theme")
     data class Theme(val id: String, val pack: Pack? = null, val refusal: ThemeRefusal? = null) : ServerMessage
+
+    /**
+     * Only to browsers, every few seconds: a page cannot see the pings of a WebSocket, so this is how it knows that the
+     * connection is alive.
+     */
+    @Serializable
+    @SerialName("beat")
+    data object Beat : ServerMessage
 
     /**
      * Terminal. [message] is shown to the player; null means an ordinary goodbye. [unknownRoom] says there is

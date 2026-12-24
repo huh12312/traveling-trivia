@@ -14,8 +14,8 @@ import kotlin.system.exitProcess
  * Environment:
  * - `PORT`: port to listen on (default 47600). If it is busy the next nine are tried.
  * - `MAX_ROOMS`: how many games may run at once (default 100).
- * - `PUBLIC_HOST`: the public name of this server, or several separated by commas. The TV page only opens under these, IP
- *   addresses, `*.ts.net` and local names. Playing works without it.
+ * - `PUBLIC_HOST`: the public name of this server, or several separated by commas. The pages for
+ *   playing in a browser and for a TV only open under these, IP addresses, `*.ts.net` and local names. The app works without it.
  * - `TRUSTED_PROXY`: `true` if all connections come through a proxy or tunnel that adds the client's address to
  *   `X-Forwarded-For`. Limits then also apply to each client by itself. Leave it off if the port can be reached any other way,
  *   as anyone could then pretend to be anyone.
@@ -38,7 +38,8 @@ fun main() {
     log("Traveling Trivia room server ready: ws://<this-host>:$actualPort${Net.WS_PATH}  (health: http://<this-host>:$actualPort/health)")
     log("TV page, once a host switches it on: http://<this-host>:$actualPort${Net.TV_PATH}?code=<room code>")
 
-    if (publicHosts.isNotEmpty()) log("The TV page also opens under ${publicHosts.joinToString()}")
+    log("Page for players without the app, once a host switches it on: http://<this-host>:$actualPort${Net.PLAY_PATH}?code=<room code>")
+    if (publicHosts.isNotEmpty()) log("Both pages also open under ${publicHosts.joinToString()}")
     if (clients == ClientAddresses.FORWARDED) log("Telling clients apart by X-Forwarded-For")
 
     // SIGTERM (docker stop) and Ctrl-C both land here: tell the players, then let the JVM exit.
