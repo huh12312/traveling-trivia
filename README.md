@@ -6,7 +6,7 @@
 
 Themed trivia for Android phones and tablets. Play solo, or with up to eight friends: one phone hosts
 the game and everyone else joins it over Wi-Fi, Bluetooth or the internet, with no account and no server
-you have to set up.
+you have to set up. Friends with an iPhone, or without the app, can play in a web browser.
 
 - **55 bundled themes**, 200 fact-checked questions each (11,000 in all):
   - *Animation:* Disney, Pixar, Frozen, Cars, Shrek, Sailor Moon, Futurama, Rick and Morty,
@@ -30,6 +30,8 @@ you have to set up.
   typed answers, or a mix.
 - **Play with friends**: live rooms, a timer, a speed bonus, a scoreboard after every question, a
   tie-break if scores are level, and a podium with awards at the end.
+- **iPhones welcome**: friends without the app [play in their browser](#play-from-an-iphone-or-any-browser); they scan a
+  code or open a link.
 - **Fair questions**: a game never includes one question that gives away another, and you can flag
   anything that looks wrong and send the report back.
 - **Neon by default, light when you need it**: a dark, high-contrast look, with a light one in Settings for bright sunlight.
@@ -145,6 +147,29 @@ always-on computer and give it a public address. Every phone, the host's include
 so it works from any Wi-Fi or mobile data. Setup is under
 [A room server for friends anywhere](#optional-a-room-server-for-friends-anywhere) below.
 
+### Play from an iPhone or any browser
+
+Friends without the app can play in the web browser of an iPhone, a tablet, a laptop or another Android phone. The page
+looks and plays like the app, and there is nothing to install.
+
+1. Host a game and tap **Invite by link or QR code** in the lobby. This lets browsers into this game; it is off until you do.
+2. Friends point their camera at the QR code, or you send them the link with **Share link**.
+3. They type a name, and appear in your lobby with a small globe next to it.
+
+- It works in options 1, 2, 4 and 5 above. A browser can't join over Bluetooth: with no network around, turn on the phone's
+  hotspot. The link only opens for friends on the same Wi-Fi or hotspot, in your Tailscale network, or anywhere if the game runs on a
+  room server.
+- If your phone is on several networks, the sheet has a code for each.
+- If a friend's browser reloads or loses its connection, it goes back to the same seat with the same points.
+- Anyone who has the link can join while the switch **Play in a browser** is on. Turning it off sends browser players away; people with
+  the app stay.
+- A browser can only be a guest. Hosting, making or keeping themes, and flagging a question need the app. The page makes no sound.
+- On Wi-Fi the page's address starts with `http://`, so a browser may warn that it is not secure. The connection is indeed not
+  encrypted, as with the app; play on networks you trust.
+
+This has been tested in Chromium on a computer, not yet on an iPhone. How it works, and what keeps other websites out, is in
+[docs/WEB.md](docs/WEB.md).
+
 ### Show the game on a TV
 
 <p align="center">
@@ -240,7 +265,7 @@ below the address. A bare public IP address is never encrypted, and the app says
 |---|---|---|
 | `PORT` | `47600` | Port to listen on. If it is busy the next nine are tried. |
 | `MAX_ROOMS` | `100` | How many games may run at once. |
-| `PUBLIC_HOST` | none | The public name of your server, such as `trivia.example.com`; several with commas between them. The [TV page](#show-the-game-on-a-tv) only opens under names the server knows. IP addresses, `*.ts.net` and local names such as `my-pc` or `my-pc.local` always work, so with Tailscale Funnel you don't need this. With a domain of your own you do, for example behind a Cloudflare Tunnel. Playing works either way. |
+| `PUBLIC_HOST` | none | The public name of your server, such as `trivia.example.com`; several with commas between them. [Playing in a browser](#play-from-an-iphone-or-any-browser) and the [TV page](#show-the-game-on-a-tv) only work under names the server knows. IP addresses, `*.ts.net` and local names such as `my-pc` or `my-pc.local` always work, so with Tailscale Funnel you don't need this. With a domain of your own you do, for example behind a Cloudflare Tunnel. Playing with the app works either way. |
 | `TRUSTED_PROXY` | `false` | Set it to `true` if every connection comes through a tunnel or proxy that adds the visitor's address to `X-Forwarded-For`, as Tailscale Funnel and Cloudflare Tunnel do. The limits below then also apply to each visitor. |
 
 With Funnel, for example, let only the tunnel reach the port and switch the limits per visitor on:
@@ -260,7 +285,8 @@ people you want to play with. To keep strangers from spoiling it for everyone, t
   where nothing happens closes after three hours, or two if no game was started; sooner when the server is half full.
 - **Guessing codes:** after 30 wrong codes in quick succession, everyone who is new gets a turn only every half second, so
   trying them all takes most of a day. Players who lose their connection get back in without waiting.
-- **Web pages:** other websites cannot connect to it through a visitor's browser.
+- **Web pages:** other websites cannot connect to it through a visitor's browser. Only the server's own pages can, and only to rooms
+  whose host has allowed it.
 
 These limits are for all visitors together unless `TRUSTED_PROXY` is on. Somebody determined can then still keep
 newcomers out for as long as they keep trying, though not disturb games that are on.
@@ -346,6 +372,7 @@ releases of its own, from tags such as `voice-v1.0.0`.
 | `content/packs/` | The bundled question packs. Format: [`content/SCHEMA.md`](content/SCHEMA.md). |
 | `web/` | The project's web pages, with the Chromecast receiver. `web/assemble.sh` puts the site together. |
 | `docs/TV.md` | How the TV view and Chromecast work. |
+| `docs/WEB.md` | How playing in a browser works, and who may connect. |
 | `docs/DESIGN.md` | The visual and interaction design reference. |
 | `docs/VOICE.md` | How questions are read aloud, and how to add another voice, and the voice pack. |
 | `tools/validate_packs.py` | Structural checks for question packs. |

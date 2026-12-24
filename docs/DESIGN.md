@@ -366,6 +366,10 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   because someone will type it with a remote. While a TV is being fed the row says how ("Showing on Living room TV", "TV page is
   on") and the button is filled; nothing else is added to the screen. Without Play services the Chromecast part says so.
   Opening the sheet during a question does not stop the clock.
+- **Invite by link or QR code:** host only, in the lobby. A sheet with the switch, one QR code (black on white in both schemes, 280 dp at
+  most), the link, **Share link** and **Copy link**. Several networks are chips above the code, never two codes at once. Without a network it
+  says that browsers can't use Bluetooth, and shows no code. A browser player's chip has a small globe.
+- **In a browser:** the guest's screens as a web page, in both schemes, with the same tiles, shapes and type. See [WEB.md](WEB.md).
 
 ## 7. Accessibility and pitfalls
 
