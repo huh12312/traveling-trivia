@@ -1,0 +1,3993 @@
+{
+  "id": "corporate-jargon",
+  "name": "Corporate Jargon",
+  "category": "business",
+  "description": "Buzzwords, acronyms, frameworks and office slang, decoded without a single slide deck.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "jarg-e-001",
+      "difficulty": "easy",
+      "prompt": "In a work email, what do the letters ASAP stand for?",
+      "answer": "As soon as possible",
+      "aliases": [],
+      "distractors": [
+        "Always stay and plan",
+        "After sales and pricing",
+        "All staff attend promptly"
+      ],
+      "fillIn": true,
+      "explanation": "People say it either letter by letter or as a single word.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-002",
+      "difficulty": "easy",
+      "prompt": "In business, what do the letters KPI stand for?",
+      "answer": "Key performance indicator",
+      "aliases": [
+        "Key performance indicators"
+      ],
+      "distractors": [
+        "Known profit increase",
+        "Knowledge planning index",
+        "Key product inventory"
+      ],
+      "fillIn": true,
+      "explanation": "It is a measurement used to judge how well a company, team or project is meeting its goals.",
+      "tags": [
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-e-003",
+      "difficulty": "easy",
+      "prompt": "When a manager asks about the ROI of a project, what do the letters stand for?",
+      "answer": "Return on investment",
+      "aliases": [
+        "Return on investments"
+      ],
+      "distractors": [
+        "Rate of inflation",
+        "Record of income",
+        "Risk of insolvency"
+      ],
+      "fillIn": true,
+      "explanation": "It compares what an investment gains with what it cost.",
+      "tags": [
+        "acronyms",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-e-004",
+      "difficulty": "easy",
+      "prompt": "At the top of an office memo, what do the letters FYI stand for?",
+      "answer": "For your information",
+      "aliases": [],
+      "distractors": [
+        "File your invoice",
+        "Forward yesterday's items",
+        "From your inbox"
+      ],
+      "fillIn": true,
+      "explanation": "It marks something as worth knowing without asking for any action.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-005",
+      "difficulty": "easy",
+      "prompt": "On a team calendar, what do the letters WFH stand for?",
+      "answer": "Work from home",
+      "aliases": [
+        "Working from home"
+      ],
+      "distractors": [
+        "Weekly finance hour",
+        "Waiting for help",
+        "Working full hours"
+      ],
+      "fillIn": true,
+      "explanation": "Someone who does this is also said to be working remotely.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-006",
+      "difficulty": "easy",
+      "prompt": "In PTO, the allowance of vacation and other days away from work, what does the T stand for?",
+      "answer": "Time",
+      "aliases": [],
+      "distractors": [
+        "Travel",
+        "Training",
+        "Tax"
+      ],
+      "fillIn": true,
+      "explanation": "Employers that use it often combine vacation, sick and personal days in one bank of hours.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-007",
+      "difficulty": "easy",
+      "prompt": "In an automatic email reply, what do the letters OOO stand for?",
+      "answer": "Out of office",
+      "aliases": [
+        "Out of the office"
+      ],
+      "distractors": [
+        "Open on occasion",
+        "Only on order",
+        "Off our operations"
+      ],
+      "fillIn": true,
+      "explanation": "Automatic replies like this usually say when the person will be back.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-008",
+      "difficulty": "easy",
+      "prompt": "If the boss wants a report by EOD, what do the letters stand for?",
+      "answer": "End of day",
+      "aliases": [
+        "End of the day",
+        "End of business day"
+      ],
+      "distractors": [
+        "Early on delivery",
+        "Extension of deadline",
+        "Email or document"
+      ],
+      "fillIn": true,
+      "explanation": "The exact hour is open to argument, especially when colleagues are in different time zones.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-009",
+      "difficulty": "easy",
+      "prompt": "When the venue of a meeting is marked TBA, what do the letters stand for?",
+      "answer": "To be announced",
+      "aliases": [
+        "To be arranged",
+        "To be advised"
+      ],
+      "distractors": [
+        "To be audited",
+        "Tell by afternoon",
+        "Time before arrival"
+      ],
+      "fillIn": true,
+      "explanation": "It shows that the detail will be shared later.",
+      "tags": [
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-e-010",
+      "difficulty": "easy",
+      "prompt": "Which two activities make up a company's R&D department?",
+      "answer": "Research and development",
+      "aliases": [
+        "Research & development"
+      ],
+      "distractors": [
+        "Recruiting and deployment",
+        "Reporting and data",
+        "Retail and distribution"
+      ],
+      "fillIn": true,
+      "explanation": "Its job is to come up with new products and improve existing ones.",
+      "tags": [
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-e-011",
+      "difficulty": "easy",
+      "prompt": "In the job title CFO, what does the F stand for?",
+      "answer": "Financial",
+      "aliases": [
+        "Finance"
+      ],
+      "distractors": [
+        "Functional",
+        "Founding",
+        "Federal"
+      ],
+      "fillIn": true,
+      "explanation": "This executive is in charge of a company's money matters.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-012",
+      "difficulty": "easy",
+      "prompt": "In the marketing label B2B, what does each letter B stand for?",
+      "answer": "Business",
+      "aliases": [
+        "Businesses"
+      ],
+      "distractors": [
+        "Buyer",
+        "Brand",
+        "Budget"
+      ],
+      "fillIn": true,
+      "explanation": "It describes companies that sell to other companies rather than to the public.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-e-013",
+      "difficulty": "easy",
+      "prompt": "A creative worker is urged to think outside the what?",
+      "answer": "Box",
+      "aliases": [
+        "The box"
+      ],
+      "distractors": [
+        "Lines",
+        "Office",
+        "Circle"
+      ],
+      "fillIn": true,
+      "explanation": "It means looking past the usual assumptions to find a fresh idea.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-014",
+      "difficulty": "easy",
+      "prompt": "Making a noticeable difference to results is called moving the what?",
+      "answer": "Needle",
+      "aliases": [
+        "The needle",
+        "Dial",
+        "The dial"
+      ],
+      "distractors": [
+        "Ladder",
+        "Curtain",
+        "Mountain"
+      ],
+      "fillIn": true,
+      "explanation": "The picture is of the pointer on a gauge.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-015",
+      "difficulty": "easy",
+      "prompt": "Taking on a hopelessly large task is known in meetings as boiling the what?",
+      "answer": "Ocean",
+      "aliases": [
+        "The ocean",
+        "Sea",
+        "The sea"
+      ],
+      "distractors": [
+        "Kettle",
+        "River",
+        "Rain"
+      ],
+      "fillIn": true,
+      "explanation": "The phrase is a warning to cut a project down to a manageable size.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-016",
+      "difficulty": "easy",
+      "prompt": "Making brief contact with a colleague is known as touching what?",
+      "answer": "Base",
+      "aliases": [],
+      "distractors": [
+        "Wood",
+        "Down",
+        "Glass"
+      ],
+      "fillIn": true,
+      "explanation": "It usually means a quick call or message to stay in contact.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-017",
+      "difficulty": "easy",
+      "prompt": "When someone in a meeting offers to \"circle back\" to a question, what will they do?",
+      "answer": "Return to it later",
+      "aliases": [],
+      "distractors": [
+        "Vote on it at once",
+        "Pass it to a rival",
+        "Write it on a wheel"
+      ],
+      "fillIn": false,
+      "explanation": "In its plain sense, the phrase simply means to go back to a place.",
+      "tags": [
+        "buzzwords",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-018",
+      "difficulty": "easy",
+      "prompt": "A new hire flooded with information is said to be drinking from which piece of firefighting equipment?",
+      "answer": "Firehose",
+      "aliases": [
+        "Fire hose",
+        "The firehose",
+        "Hose"
+      ],
+      "distractors": [
+        "Bucket",
+        "Hydrant",
+        "Sprinkler"
+      ],
+      "fillIn": true,
+      "explanation": "The image is of far more arriving at once than anyone could swallow.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-019",
+      "difficulty": "easy",
+      "prompt": "In office slang, which orchard phrase names the easiest tasks or targets to go after first?",
+      "answer": "Low-hanging fruit",
+      "aliases": [
+        "Low hanging fruits"
+      ],
+      "distractors": [
+        "Bad apple",
+        "Cherry on top",
+        "Family tree"
+      ],
+      "fillIn": true,
+      "explanation": "A picker can reach it without climbing a ladder.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-020",
+      "difficulty": "easy",
+      "prompt": "Which radio and networking term, literally the width of a range of frequencies, is office slang for a worker's spare time and energy?",
+      "answer": "Bandwidth",
+      "aliases": [],
+      "distractors": [
+        "Backlog",
+        "Throughput",
+        "Download"
+      ],
+      "fillIn": true,
+      "explanation": "A person who has none left cannot take on another project.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-021",
+      "difficulty": "easy",
+      "prompt": "Which buzzword describes parts working together to produce more than the sum of their separate effects?",
+      "answer": "Synergy",
+      "aliases": [
+        "Synergies"
+      ],
+      "distractors": [
+        "Inertia",
+        "Liquidity",
+        "Redundancy"
+      ],
+      "fillIn": true,
+      "explanation": "Companies planning a merger often promise it.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-022",
+      "difficulty": "easy",
+      "prompt": "Which verb, also a basketball move with one foot planted, describes a start-up switching to a new strategy?",
+      "answer": "Pivot",
+      "aliases": [
+        "Pivoting",
+        "To pivot"
+      ],
+      "distractors": [
+        "Dribble",
+        "Rebound",
+        "Dunk"
+      ],
+      "fillIn": true,
+      "explanation": "The original sense was to turn around a fixed central point.",
+      "tags": [
+        "startups",
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-023",
+      "difficulty": "easy",
+      "prompt": "A very short summary of a business idea is a pitch named after which machine?",
+      "answer": "Elevator",
+      "aliases": [
+        "Lift",
+        "Elevator pitch",
+        "Elevators"
+      ],
+      "distractors": [
+        "Escalator",
+        "Copier",
+        "Typewriter"
+      ],
+      "fillIn": true,
+      "explanation": "It should be brief enough to finish during a ride between floors.",
+      "tags": [
+        "sales",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-e-024",
+      "difficulty": "easy",
+      "prompt": "Which mythical creature is the nickname for a privately held start-up valued at a billion dollars or more?",
+      "answer": "Unicorn",
+      "aliases": [
+        "Unicorns"
+      ],
+      "distractors": [
+        "Phoenix",
+        "Griffin",
+        "Mermaid"
+      ],
+      "fillIn": true,
+      "explanation": "The name suggests how rare such companies were when the term was coined.",
+      "tags": [
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-e-025",
+      "difficulty": "easy",
+      "prompt": "\"Hackathon\" is a blend of the word \"hack\" and the name of which race?",
+      "answer": "Marathon",
+      "aliases": [
+        "A marathon"
+      ],
+      "distractors": [
+        "Decathlon",
+        "Triathlon",
+        "Steeplechase"
+      ],
+      "fillIn": true,
+      "explanation": "At one of these events, programmers work together intensively for a set stretch of time.",
+      "tags": [
+        "startups",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-e-026",
+      "difficulty": "easy",
+      "prompt": "\"Freemium\" is a blend of \"free\" and which other word?",
+      "answer": "Premium",
+      "aliases": [],
+      "distractors": [
+        "Medium",
+        "Minimum",
+        "Platinum"
+      ],
+      "fillIn": true,
+      "explanation": "The basic version costs nothing, while extra features must be paid for.",
+      "tags": [
+        "startups",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-e-027",
+      "difficulty": "easy",
+      "prompt": "Which weather word completes the name of a group session for coming up with lots of ideas: brain...?",
+      "answer": "Storm",
+      "aliases": [
+        "Storming",
+        "Brainstorm",
+        "Brainstorming"
+      ],
+      "distractors": [
+        "Cloud",
+        "Thunder",
+        "Breeze"
+      ],
+      "fillIn": true,
+      "explanation": "The usual rule is to collect ideas first and criticize them later.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-028",
+      "difficulty": "easy",
+      "prompt": "What is the invisible barrier said to keep women and minorities from top jobs called?",
+      "answer": "Glass ceiling",
+      "aliases": [
+        "The glass ceiling"
+      ],
+      "distractors": [
+        "Paper wall",
+        "Iron curtain",
+        "Velvet rope"
+      ],
+      "fillIn": true,
+      "explanation": "You can see through it to the next level, but you cannot get past it.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-029",
+      "difficulty": "easy",
+      "prompt": "What does a human-resources department call the process of settling a new hire into the company?",
+      "answer": "Onboarding",
+      "aliases": [
+        "On-boarding",
+        "Employee onboarding"
+      ],
+      "distractors": [
+        "Outsourcing",
+        "Benchmarking",
+        "Rightsizing"
+      ],
+      "fillIn": false,
+      "explanation": "It can include paperwork, training and meeting the team.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-030",
+      "difficulty": "easy",
+      "prompt": "What is the final meeting in which a departing employee is asked about their experience of the job called?",
+      "answer": "Exit interview",
+      "aliases": [
+        "Exit interviews"
+      ],
+      "distractors": [
+        "Job fair",
+        "Town hall",
+        "Trial period"
+      ],
+      "fillIn": true,
+      "explanation": "Companies use the answers to learn why people leave.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-031",
+      "difficulty": "easy",
+      "prompt": "Which word, as if someone were counting noggins, means the number of people a company employs?",
+      "answer": "Headcount",
+      "aliases": [
+        "Head count"
+      ],
+      "distractors": [
+        "Payroll",
+        "Turnover",
+        "Overtime"
+      ],
+      "fillIn": true,
+      "explanation": "A freeze on it means that no extra staff can be hired.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-032",
+      "difficulty": "easy",
+      "prompt": "A company that is losing money is said to be in the what color?",
+      "answer": "Red",
+      "aliases": [
+        "The red"
+      ],
+      "distractors": [
+        "Gray",
+        "Purple",
+        "Brown"
+      ],
+      "fillIn": true,
+      "explanation": "Accountants traditionally used ink of this color for losses.",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-e-033",
+      "difficulty": "easy",
+      "prompt": "Which phrase for a company's net profit comes from its position on an income statement?",
+      "answer": "Bottom line",
+      "aliases": [
+        "The bottom line"
+      ],
+      "distractors": [
+        "Finish line",
+        "Party line",
+        "Front line"
+      ],
+      "fillIn": true,
+      "explanation": "It has grown to mean the final result or the most important point of anything.",
+      "tags": [
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-e-034",
+      "difficulty": "easy",
+      "prompt": "In a SWOT analysis, what does the S stand for?",
+      "answer": "Strengths",
+      "aliases": [
+        "Strength"
+      ],
+      "distractors": [
+        "Sales",
+        "Systems",
+        "Solutions"
+      ],
+      "fillIn": true,
+      "explanation": "The other letters cover weaknesses, opportunities and threats.",
+      "tags": [
+        "frameworks",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-e-035",
+      "difficulty": "easy",
+      "prompt": "When goals are described as SMART, what does the S stand for?",
+      "answer": "Specific",
+      "aliases": [],
+      "distractors": [
+        "Speedy",
+        "Secure",
+        "Shared"
+      ],
+      "fillIn": true,
+      "explanation": "A specific goal says clearly what is to be achieved; what the later letters stand for varies between versions.",
+      "tags": [
+        "frameworks",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-e-036",
+      "difficulty": "easy",
+      "prompt": "A root-cause technique from the Toyota factories has you ask which one-word question five times?",
+      "answer": "Why",
+      "aliases": [],
+      "distractors": [
+        "Who",
+        "When",
+        "Where"
+      ],
+      "fillIn": true,
+      "explanation": "Each answer becomes the subject of the next question.",
+      "tags": [
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-e-037",
+      "difficulty": "easy",
+      "prompt": "Which heavenly being names a wealthy person who puts their own money into a young company?",
+      "answer": "Angel",
+      "aliases": [
+        "Angel investor",
+        "Angels"
+      ],
+      "distractors": [
+        "Cherub",
+        "Saint",
+        "Star"
+      ],
+      "fillIn": true,
+      "explanation": "These backers often come in before the professional venture funds do.",
+      "tags": [
+        "startups",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-e-038",
+      "difficulty": "easy",
+      "prompt": "What do you call an employee who reports wrongdoing inside their own organization?",
+      "answer": "Whistleblower",
+      "aliases": [
+        "Whistle blower",
+        "Whistle-blower"
+      ],
+      "distractors": [
+        "Gatekeeper",
+        "Figurehead",
+        "Troubleshooter"
+      ],
+      "fillIn": true,
+      "explanation": "Many countries have laws that protect such people from retaliation.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-039",
+      "difficulty": "easy",
+      "prompt": "What do you call a boss who insists on controlling every tiny detail of the staff's work?",
+      "answer": "Micromanager",
+      "aliases": [
+        "Micro manager",
+        "Control freak"
+      ],
+      "distractors": [
+        "Headhunter",
+        "Freelancer",
+        "Figurehead"
+      ],
+      "fillIn": true,
+      "explanation": "The opposite approach is to delegate and leave people to get on with it.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-040",
+      "difficulty": "easy",
+      "prompt": "Working a second job, often in the evening, is known by which word that suggests a night sky?",
+      "answer": "Moonlighting",
+      "aliases": [
+        "Moonlight"
+      ],
+      "distractors": [
+        "Stargazing",
+        "Skylarking",
+        "Daydreaming"
+      ],
+      "fillIn": true,
+      "explanation": "Some employment contracts limit it.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-041",
+      "difficulty": "easy",
+      "prompt": "Which office drink dispenser is a byword for casual chat among co-workers?",
+      "answer": "Water cooler",
+      "aliases": [
+        "Watercooler"
+      ],
+      "distractors": [
+        "Tea urn",
+        "Soda fountain",
+        "Juice bar"
+      ],
+      "fillIn": true,
+      "explanation": "A TV show that everyone discusses the next day is said to have moments named after it.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-e-042",
+      "difficulty": "easy",
+      "prompt": "Which colorful phrase for excessive official rules refers to the ribbon once used to tie up official documents?",
+      "answer": "Red tape",
+      "aliases": [],
+      "distractors": [
+        "White noise",
+        "Black mark",
+        "Blue ribbon"
+      ],
+      "fillIn": true,
+      "explanation": "By the 1800s the phrase was being used for fussy, slow-moving officialdom.",
+      "tags": [
+        "origins",
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-043",
+      "difficulty": "easy",
+      "prompt": "A colleague who must skip lunch but wants another invitation asks for which kind of check?",
+      "answer": "Rain check",
+      "aliases": [
+        "Rain",
+        "Raincheck"
+      ],
+      "distractors": [
+        "Spot check",
+        "Sound check",
+        "Coat check"
+      ],
+      "fillIn": true,
+      "explanation": "The original was a ticket good for another baseball game if bad weather stopped play.",
+      "tags": [
+        "origins",
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-044",
+      "difficulty": "easy",
+      "prompt": "Which kitchen tool gives its name to the path that narrows from many possible customers to a few buyers?",
+      "answer": "Funnel",
+      "aliases": [
+        "Sales funnel",
+        "A funnel"
+      ],
+      "distractors": [
+        "Colander",
+        "Ladle",
+        "Whisk"
+      ],
+      "fillIn": true,
+      "explanation": "People drop out at each stage, so the shape gets thinner toward the end.",
+      "tags": [
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-e-045",
+      "difficulty": "easy",
+      "prompt": "What is a phone call from a salesperson to a stranger who did not ask for it called?",
+      "answer": "Cold call",
+      "aliases": [
+        "Cold calling",
+        "A cold call"
+      ],
+      "distractors": [
+        "Conference call",
+        "Roll call",
+        "Curtain call"
+      ],
+      "fillIn": true,
+      "explanation": "If the person has already shown some interest, it is described as warm instead.",
+      "tags": [
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-e-046",
+      "difficulty": "easy",
+      "prompt": "An obvious problem that no one in the meeting will mention is which animal in the room?",
+      "answer": "Elephant",
+      "aliases": [
+        "The elephant"
+      ],
+      "distractors": [
+        "Tiger",
+        "Giraffe",
+        "Camel"
+      ],
+      "fillIn": true,
+      "explanation": "The joke is that something so large could hardly be overlooked.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-047",
+      "difficulty": "easy",
+      "prompt": "Getting organized before a project is called getting which birds in a row?",
+      "answer": "Ducks",
+      "aliases": [
+        "Duck",
+        "Your ducks"
+      ],
+      "distractors": [
+        "Geese",
+        "Penguins",
+        "Sparrows"
+      ],
+      "fillIn": true,
+      "explanation": "It means having all the arrangements in place before you start.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-048",
+      "difficulty": "easy",
+      "prompt": "Managing a group of people who will not be organized is compared to herding which animals?",
+      "answer": "Cats",
+      "aliases": [
+        "Cat"
+      ],
+      "distractors": [
+        "Sheep",
+        "Horses",
+        "Goats"
+      ],
+      "fillIn": true,
+      "explanation": "The animal is famous for ignoring instructions.",
+      "tags": [
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-e-049",
+      "difficulty": "easy",
+      "prompt": "In the word \"C-suite\", what does the C stand for?",
+      "answer": "Chief",
+      "aliases": [],
+      "distractors": [
+        "Corporate",
+        "Corner",
+        "Company"
+      ],
+      "fillIn": true,
+      "explanation": "The top job titles in a company usually begin with that word.",
+      "tags": [
+        "workplace",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-e-050",
+      "difficulty": "easy",
+      "prompt": "From which language did English borrow the word \"entrepreneur\"?",
+      "answer": "French",
+      "aliases": [],
+      "distractors": [
+        "Italian",
+        "Latin",
+        "German"
+      ],
+      "fillIn": true,
+      "explanation": "It is related to a verb meaning \"to undertake\".",
+      "tags": [
+        "origins",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-001",
+      "difficulty": "medium",
+      "prompt": "In goal setting, what do the letters OKR stand for?",
+      "answer": "Objectives and key results",
+      "aliases": [
+        "Objective and key result",
+        "Objectives & key results",
+        "Objectives key results"
+      ],
+      "distractors": [
+        "Operations and known risks",
+        "Orders, keys and returns",
+        "Output, knowledge and review"
+      ],
+      "fillIn": false,
+      "explanation": "Each goal is paired with a few measurable outcomes that show whether it was reached.",
+      "tags": [
+        "acronyms",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-002",
+      "difficulty": "medium",
+      "prompt": "In the start-up world, what do the letters MVP stand for?",
+      "answer": "Minimum viable product",
+      "aliases": [],
+      "distractors": [
+        "Most valuable patent",
+        "Market value projection",
+        "Maximum venture profit"
+      ],
+      "fillIn": true,
+      "explanation": "It is a simple early version, released to learn what customers want.",
+      "tags": [
+        "acronyms",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-003",
+      "difficulty": "medium",
+      "prompt": "On a project team, what is the person described as the SME?",
+      "answer": "Subject matter expert",
+      "aliases": [
+        "Subject-matter expert"
+      ],
+      "distractors": [
+        "Senior marketing executive",
+        "Schedule and money editor",
+        "Sales meeting examiner"
+      ],
+      "fillIn": true,
+      "explanation": "This person is brought in for deep knowledge of one area.",
+      "tags": [
+        "acronyms",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-004",
+      "difficulty": "medium",
+      "prompt": "In a RACI chart, which sets out who does what on a project, what does the I stand for?",
+      "answer": "Informed",
+      "aliases": [
+        "Inform"
+      ],
+      "distractors": [
+        "Involved",
+        "Independent",
+        "Invoiced"
+      ],
+      "fillIn": true,
+      "explanation": "These people are kept up to date but are not asked to do the work.",
+      "tags": [
+        "acronyms",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-005",
+      "difficulty": "medium",
+      "prompt": "On a financial report, what do the letters P&L stand for?",
+      "answer": "Profit and loss",
+      "aliases": [
+        "Profits and losses",
+        "Profit & loss",
+        "Profit and loss statement"
+      ],
+      "distractors": [
+        "Pricing and leasing",
+        "Payments and loans",
+        "Property and land"
+      ],
+      "fillIn": true,
+      "explanation": "It is another name for an income statement.",
+      "tags": [
+        "acronyms",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-m-006",
+      "difficulty": "medium",
+      "prompt": "A company looking for a supplier sends out an RFP. What do the letters stand for?",
+      "answer": "Request for proposal",
+      "aliases": [
+        "Request for proposals"
+      ],
+      "distractors": [
+        "Report for purchasing",
+        "Record of final price",
+        "Review of future plans"
+      ],
+      "fillIn": false,
+      "explanation": "Suppliers reply with an offer that explains how they would do the work and what it would cost.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-007",
+      "difficulty": "medium",
+      "prompt": "Before hearing a trade secret you may have to sign an NDA. What do the letters stand for?",
+      "answer": "Non-disclosure agreement",
+      "aliases": [
+        "Nondisclosure agreement"
+      ],
+      "distractors": [
+        "New dealer application",
+        "National data act",
+        "Notice of delayed action"
+      ],
+      "fillIn": true,
+      "explanation": "It is also called a confidentiality agreement.",
+      "tags": [
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-m-008",
+      "difficulty": "medium",
+      "prompt": "What do the letters CRM stand for in the name of software that sales teams use?",
+      "answer": "Customer relationship management",
+      "aliases": [],
+      "distractors": [
+        "Corporate revenue model",
+        "Credit risk monitoring",
+        "Contract review machine"
+      ],
+      "fillIn": false,
+      "explanation": "It keeps track of contacts, conversations and deals.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-009",
+      "difficulty": "medium",
+      "prompt": "What do marketers mean by the letters CTA, as on a \"Buy now\" button?",
+      "answer": "Call to action",
+      "aliases": [],
+      "distractors": [
+        "Cost to advertise",
+        "Click through average",
+        "Customer trust award"
+      ],
+      "fillIn": true,
+      "explanation": "It tells the reader what to do next.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-010",
+      "difficulty": "medium",
+      "prompt": "At the top of a long message, what do the letters TL;DR stand for?",
+      "answer": "Too long; didn't read",
+      "aliases": [
+        "Too long didn't read",
+        "Too long, did not read",
+        "Too long, don't read"
+      ],
+      "distractors": [
+        "Team leader, daily report",
+        "Task list, due right away",
+        "To leadership, direct reply"
+      ],
+      "fillIn": false,
+      "explanation": "It often introduces a one-line summary.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-011",
+      "difficulty": "medium",
+      "prompt": "In a warehouse or shop, what do the letters SKU stand for?",
+      "answer": "Stock-keeping unit",
+      "aliases": [
+        "Stockkeeping unit",
+        "Stock keeping units"
+      ],
+      "distractors": [
+        "Standard kit update",
+        "Sales key utility",
+        "Shelf knowledge unit"
+      ],
+      "fillIn": false,
+      "explanation": "Each distinct product a store carries, such as one size and color of a shirt, gets its own.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Japanese word for \"improvement\" names the practice of constantly making small changes for the better at work?",
+      "answer": "Kaizen",
+      "aliases": [],
+      "distractors": [
+        "Ikigai",
+        "Tsunami",
+        "Bonsai"
+      ],
+      "fillIn": true,
+      "explanation": "Everyone from the factory floor to the top office is expected to suggest changes.",
+      "tags": [
+        "frameworks",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-m-013",
+      "difficulty": "medium",
+      "prompt": "At the end of a meeting agenda, what do the letters AOB stand for?",
+      "answer": "Any other business",
+      "aliases": [],
+      "distractors": [
+        "All officers back",
+        "Approval of budget",
+        "Action on backlog"
+      ],
+      "fillIn": false,
+      "explanation": "It is the slot for matters that were not on the list.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-014",
+      "difficulty": "medium",
+      "prompt": "In the software label SaaS, what does the final S stand for?",
+      "answer": "Service",
+      "aliases": [
+        "A service"
+      ],
+      "distractors": [
+        "System",
+        "Solution",
+        "Subscription"
+      ],
+      "fillIn": true,
+      "explanation": "Customers use the program over the internet, often for a regular fee.",
+      "tags": [
+        "acronyms",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-015",
+      "difficulty": "medium",
+      "prompt": "Product, price and promotion are three of the traditional \"four Ps\" of marketing. What is the fourth?",
+      "answer": "Place",
+      "aliases": [],
+      "distractors": [
+        "People",
+        "Profit",
+        "Packaging"
+      ],
+      "fillIn": true,
+      "explanation": "It covers where and how the product reaches the customer.",
+      "tags": [
+        "sales",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-016",
+      "difficulty": "medium",
+      "prompt": "Which chart shows a project schedule as horizontal bars along a timeline?",
+      "answer": "Gantt chart",
+      "aliases": [
+        "Gantt",
+        "Gantt charts"
+      ],
+      "distractors": [
+        "Pie chart",
+        "Scatter plot",
+        "Flowchart"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after Henry Gantt, an American engineer.",
+      "tags": [
+        "projects",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-017",
+      "difficulty": "medium",
+      "prompt": "What is the gradual, uncontrolled growth of a project beyond its original goals called?",
+      "answer": "Scope creep",
+      "aliases": [
+        "Feature creep",
+        "Requirement creep",
+        "Requirements creep",
+        "Mission creep"
+      ],
+      "distractors": [
+        "Critical mass",
+        "Domino effect",
+        "Sticker shock"
+      ],
+      "fillIn": true,
+      "explanation": "Small extra requests add up until the plan no longer fits the budget.",
+      "tags": [
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-018",
+      "difficulty": "medium",
+      "prompt": "In project management, what is the longest sequence of dependent tasks, which sets the finish date, called?",
+      "answer": "Critical path",
+      "aliases": [
+        "The critical path"
+      ],
+      "distractors": [
+        "Supply chain",
+        "Red line",
+        "Main street"
+      ],
+      "fillIn": true,
+      "explanation": "A delay to any task on it delays the whole project.",
+      "tags": [
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-019",
+      "difficulty": "medium",
+      "prompt": "Which word for an important checkpoint in a project was first a roadside marker showing distance?",
+      "answer": "Milestone",
+      "aliases": [
+        "Milestones"
+      ],
+      "distractors": [
+        "Cornerstone",
+        "Signpost",
+        "Landmark"
+      ],
+      "fillIn": true,
+      "explanation": "Roman roads had stone markers of this kind.",
+      "tags": [
+        "projects",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Japanese-named system moves work cards across a board in columns such as \"to do\" and \"done\"?",
+      "answer": "Kanban",
+      "aliases": [
+        "Kanban board"
+      ],
+      "distractors": [
+        "Origami",
+        "Sudoku",
+        "Ikebana"
+      ],
+      "fillIn": true,
+      "explanation": "It began as a way of signaling when parts were needed in Toyota's factories.",
+      "tags": [
+        "frameworks",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-021",
+      "difficulty": "medium",
+      "prompt": "In the Scrum framework, what is a fixed period of a month or less in which work gets done called?",
+      "answer": "Sprint",
+      "aliases": [
+        "A sprint",
+        "Sprints"
+      ],
+      "distractors": [
+        "Relay",
+        "Lap",
+        "Hurdle"
+      ],
+      "fillIn": true,
+      "explanation": "A new one starts as soon as the last one ends.",
+      "tags": [
+        "projects",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-022",
+      "difficulty": "medium",
+      "prompt": "The project framework Scrum takes its name from a formation in which sport?",
+      "answer": "Rugby",
+      "aliases": [
+        "Rugby football",
+        "Rugby union"
+      ],
+      "distractors": [
+        "Cricket",
+        "Ice hockey",
+        "Rowing"
+      ],
+      "fillIn": true,
+      "explanation": "In the sport, the forwards of both teams bind together to contest the ball.",
+      "tags": [
+        "origins",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-023",
+      "difficulty": "medium",
+      "prompt": "According to the Scrum Guide, how many minutes long is the Daily Scrum?",
+      "answer": "15",
+      "aliases": [],
+      "distractors": [
+        "5",
+        "30",
+        "60"
+      ],
+      "fillIn": true,
+      "explanation": "The developers use it to check progress and plan the next day of work.",
+      "tags": [
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-024",
+      "difficulty": "medium",
+      "prompt": "Which Greek letter follows the word \"Six\" in the name of a well-known quality-improvement method?",
+      "answer": "Sigma",
+      "aliases": [],
+      "distractors": [
+        "Omega",
+        "Delta",
+        "Alpha"
+      ],
+      "fillIn": true,
+      "explanation": "Statisticians use the lowercase letter for standard deviation.",
+      "tags": [
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-025",
+      "difficulty": "medium",
+      "prompt": "The 80/20 rule is also known as the principle of which Italian economist?",
+      "answer": "Vilfredo Pareto",
+      "aliases": [
+        "Pareto"
+      ],
+      "distractors": [
+        "Franco Modigliani",
+        "Piero Sraffa",
+        "Cesare Beccaria"
+      ],
+      "fillIn": true,
+      "explanation": "He observed that about 80 percent of Italy's land belonged to about 20 percent of the people.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-026",
+      "difficulty": "medium",
+      "prompt": "Whose \"law\" says that work expands to fill the time available for it?",
+      "answer": "Parkinson's",
+      "aliases": [
+        "Parkinson",
+        "Parkinson's law",
+        "C. Northcote Parkinson",
+        "Cyril Northcote Parkinson"
+      ],
+      "distractors": [
+        "Newton's",
+        "Ohm's",
+        "Hooke's"
+      ],
+      "fillIn": true,
+      "explanation": "It opened a humorous essay in The Economist in 1955.",
+      "tags": [
+        "frameworks",
+        "people"
+      ]
+    },
+    {
+      "id": "jarg-m-027",
+      "difficulty": "medium",
+      "prompt": "Which US president gives his name to a grid that sorts tasks by urgency and importance?",
+      "answer": "Dwight D. Eisenhower",
+      "aliases": [
+        "Eisenhower",
+        "Dwight Eisenhower",
+        "Ike"
+      ],
+      "distractors": [
+        "Harry S. Truman",
+        "Herbert Hoover",
+        "Calvin Coolidge"
+      ],
+      "fillIn": true,
+      "explanation": "Tasks that are both urgent and important come first.",
+      "tags": [
+        "frameworks",
+        "people"
+      ]
+    },
+    {
+      "id": "jarg-m-028",
+      "difficulty": "medium",
+      "prompt": "In the Boston Consulting Group's growth-share matrix, which animal is a unit with low growth and a low share?",
+      "answer": "Dog",
+      "aliases": [
+        "Dogs",
+        "Pet",
+        "Pets"
+      ],
+      "distractors": [
+        "Mouse",
+        "Sheep",
+        "Donkey"
+      ],
+      "fillIn": true,
+      "explanation": "The usual advice was to sell such units off or shut them down.",
+      "tags": [
+        "frameworks",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-m-029",
+      "difficulty": "medium",
+      "prompt": "Which farm-animal phrase describes a mature product that brings in steady money with little investment?",
+      "answer": "Cash cow",
+      "aliases": [
+        "Cash cows"
+      ],
+      "distractors": [
+        "Golden goose",
+        "Dark horse",
+        "Black sheep"
+      ],
+      "fillIn": true,
+      "explanation": "The profits can be used to pay for newer ventures.",
+      "tags": [
+        "finance",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-m-030",
+      "difficulty": "medium",
+      "prompt": "Which word, also a way of making butter, is used for the rate at which a business loses customers?",
+      "answer": "Churn",
+      "aliases": [
+        "Churn rate",
+        "Customer churn"
+      ],
+      "distractors": [
+        "Whip",
+        "Curdle",
+        "Skim"
+      ],
+      "fillIn": true,
+      "explanation": "Subscription companies watch this figure closely.",
+      "tags": [
+        "sales",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-031",
+      "difficulty": "medium",
+      "prompt": "What is persuading a customer to buy a more expensive version of a product called?",
+      "answer": "Upselling",
+      "aliases": [
+        "Upsell",
+        "Up-selling"
+      ],
+      "distractors": [
+        "Bartering",
+        "Haggling",
+        "Shoplifting"
+      ],
+      "fillIn": true,
+      "explanation": "Offering a larger size or a deluxe model is a typical example.",
+      "tags": [
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-032",
+      "difficulty": "medium",
+      "prompt": "What is the speed at which a young company spends its cash before it makes a profit called?",
+      "answer": "Burn rate",
+      "aliases": [
+        "Cash burn",
+        "Cash burn rate"
+      ],
+      "distractors": [
+        "Boiling point",
+        "Flash point",
+        "Heat index"
+      ],
+      "fillIn": true,
+      "explanation": "Investors compare it with the money left in the bank.",
+      "tags": [
+        "startups",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-m-033",
+      "difficulty": "medium",
+      "prompt": "Which airport word describes how many months a start-up can last before its money runs out?",
+      "answer": "Runway",
+      "aliases": [
+        "A runway",
+        "Cash runway"
+      ],
+      "distractors": [
+        "Hangar",
+        "Terminal",
+        "Tarmac"
+      ],
+      "fillIn": true,
+      "explanation": "It is worked out by dividing cash in hand by monthly losses.",
+      "tags": [
+        "startups",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-m-034",
+      "difficulty": "medium",
+      "prompt": "Which word, from an item of footwear, means building a company without outside investors?",
+      "answer": "Bootstrapping",
+      "aliases": [
+        "Bootstrap",
+        "Bootstrapped"
+      ],
+      "distractors": [
+        "Shoehorning",
+        "Lacing",
+        "Cobbling"
+      ],
+      "fillIn": true,
+      "explanation": "It recalls the idea of pulling yourself up without anyone's help.",
+      "tags": [
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-035",
+      "difficulty": "medium",
+      "prompt": "A software company that uses its own products every day is said to be eating its own what?",
+      "answer": "Dog food",
+      "aliases": [
+        "Dogfood"
+      ],
+      "distractors": [
+        "Leftovers",
+        "Breakfast",
+        "Cat litter"
+      ],
+      "fillIn": true,
+      "explanation": "Staff find the faults before the customers do.",
+      "tags": [
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-036",
+      "difficulty": "medium",
+      "prompt": "Which money word completes the software term for the future cost of quick, sloppy coding: technical...?",
+      "answer": "Debt",
+      "aliases": [
+        "Technical debt"
+      ],
+      "distractors": [
+        "Tax",
+        "Rent",
+        "Fee"
+      ],
+      "fillIn": true,
+      "explanation": "As with a loan, putting off the repayment makes the total cost grow.",
+      "tags": [
+        "startups",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-m-037",
+      "difficulty": "medium",
+      "prompt": "What word describes software that is announced to the public but arrives very late or never?",
+      "answer": "Vaporware",
+      "aliases": [
+        "Vapourware"
+      ],
+      "distractors": [
+        "Freeware",
+        "Malware",
+        "Firmware"
+      ],
+      "fillIn": true,
+      "explanation": "It vanishes into thin air, much like steam.",
+      "tags": [
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-038",
+      "difficulty": "medium",
+      "prompt": "Which shiny restraints name the pay and benefits meant to stop a key employee from leaving?",
+      "answer": "Golden handcuffs",
+      "aliases": [
+        "Gold handcuffs"
+      ],
+      "distractors": [
+        "Silver chains",
+        "Diamond rings",
+        "Platinum collars"
+      ],
+      "fillIn": true,
+      "explanation": "Stock options that take years to earn are a common example.",
+      "tags": [
+        "workplace",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-m-039",
+      "difficulty": "medium",
+      "prompt": "The word \"nepotism\" goes back to an Italian word for which relative?",
+      "answer": "Nephew",
+      "aliases": [
+        "A nephew",
+        "Nephews"
+      ],
+      "distractors": [
+        "Cousin",
+        "Brother",
+        "Uncle"
+      ],
+      "fillIn": true,
+      "explanation": "It first described favors that popes gave to members of their families.",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-040",
+      "difficulty": "medium",
+      "prompt": "What does the Latin phrase \"per diem\", used for a travel allowance, mean?",
+      "answer": "By the day",
+      "aliases": [
+        "Per day",
+        "For the day",
+        "For each day",
+        "Each day",
+        "Daily"
+      ],
+      "distractors": [
+        "By the mile",
+        "For the meal",
+        "On the road"
+      ],
+      "fillIn": true,
+      "explanation": "It is a fixed daily sum for expenses such as meals.",
+      "tags": [
+        "origins",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-m-041",
+      "difficulty": "medium",
+      "prompt": "From which language did American English borrow the word \"boss\"?",
+      "answer": "Dutch",
+      "aliases": [],
+      "distractors": [
+        "Swedish",
+        "Polish",
+        "Portuguese"
+      ],
+      "fillIn": true,
+      "explanation": "The original word, \"baas\", means \"master\".",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-042",
+      "difficulty": "medium",
+      "prompt": "What is an office system in which workers have no assigned place and use whichever seat is free called?",
+      "answer": "Hot-desking",
+      "aliases": [
+        "Hot desking",
+        "Hot desk",
+        "Hotdesking",
+        "Desk sharing",
+        "Hoteling",
+        "Hotelling"
+      ],
+      "distractors": [
+        "Job sharing",
+        "Flextime",
+        "Shadowing"
+      ],
+      "fillIn": true,
+      "explanation": "It lets a company manage with fewer places than people.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-043",
+      "difficulty": "medium",
+      "prompt": "Which term describes an item sold below cost to bring shoppers into a store?",
+      "answer": "Loss leader",
+      "aliases": [
+        "Loss leaders"
+      ],
+      "distractors": [
+        "Blue chip",
+        "Dead stock",
+        "Sleeping partner"
+      ],
+      "fillIn": true,
+      "explanation": "The store hopes that visitors will buy other goods at full price.",
+      "tags": [
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-044",
+      "difficulty": "medium",
+      "prompt": "Which word describes a new product stealing sales from the same company's older product?",
+      "answer": "Cannibalization",
+      "aliases": [
+        "Cannibalisation",
+        "Cannibalizing",
+        "Cannibalize",
+        "Market cannibalization"
+      ],
+      "distractors": [
+        "Diversification",
+        "Hibernation",
+        "Liquidation"
+      ],
+      "fillIn": true,
+      "explanation": "A cheaper model can do this to an expensive one.",
+      "tags": [
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-m-045",
+      "difficulty": "medium",
+      "prompt": "Which farm storage tower gives its name to a department that does not share information with others?",
+      "answer": "Silo",
+      "aliases": [
+        "Silos",
+        "A silo"
+      ],
+      "distractors": [
+        "Barn",
+        "Stable",
+        "Granary"
+      ],
+      "fillIn": true,
+      "explanation": "Managers who want teams to cooperate talk about breaking these down.",
+      "tags": [
+        "buzzwords",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-046",
+      "difficulty": "medium",
+      "prompt": "A review that gathers opinions from a worker's boss, peers and staff is named after how many degrees?",
+      "answer": "360",
+      "aliases": [
+        "360 degrees"
+      ],
+      "distractors": [
+        "90",
+        "180",
+        "270"
+      ],
+      "fillIn": true,
+      "explanation": "The number stands for feedback from every direction around the employee.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-m-047",
+      "difficulty": "medium",
+      "prompt": "Whose 2000 bestseller made \"the tipping point\" a popular business phrase?",
+      "answer": "Malcolm Gladwell",
+      "aliases": [
+        "Gladwell"
+      ],
+      "distractors": [
+        "Michael Lewis",
+        "Thomas Friedman",
+        "Daniel Kahneman"
+      ],
+      "fillIn": true,
+      "explanation": "The book looks at how ideas and trends spread like epidemics.",
+      "tags": [
+        "books",
+        "people"
+      ]
+    },
+    {
+      "id": "jarg-m-048",
+      "difficulty": "medium",
+      "prompt": "Whose 1989 book The 7 Habits of Highly Effective People made \"be proactive\" a workplace motto?",
+      "answer": "Stephen Covey",
+      "aliases": [
+        "Stephen R. Covey",
+        "Covey"
+      ],
+      "distractors": [
+        "Tony Robbins",
+        "Zig Ziglar",
+        "Norman Vincent Peale"
+      ],
+      "fillIn": true,
+      "explanation": "Being proactive is the first habit in the book.",
+      "tags": [
+        "books",
+        "people"
+      ]
+    },
+    {
+      "id": "jarg-m-049",
+      "difficulty": "medium",
+      "prompt": "Which entrepreneur's 2011 book was The Lean Startup?",
+      "answer": "Eric Ries",
+      "aliases": [
+        "Ries"
+      ],
+      "distractors": [
+        "Peter Thiel",
+        "Reid Hoffman",
+        "Ben Horowitz"
+      ],
+      "fillIn": true,
+      "explanation": "It encourages founders to build, measure and learn in quick cycles.",
+      "tags": [
+        "books",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-m-050",
+      "difficulty": "medium",
+      "prompt": "Whose 1961 novel gave us the name for a no-win situation created by contradictory rules?",
+      "answer": "Joseph Heller",
+      "aliases": [
+        "Heller"
+      ],
+      "distractors": [
+        "Kurt Vonnegut",
+        "Norman Mailer",
+        "Ken Kesey"
+      ],
+      "fillIn": true,
+      "explanation": "In Catch-22, airmen can be excused from combat only by a request that proves they are fit to fly.",
+      "tags": [
+        "books",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-001",
+      "difficulty": "hard",
+      "prompt": "When a presentation gives a growth figure as a CAGR, what do the letters stand for?",
+      "answer": "Compound annual growth rate",
+      "aliases": [
+        "Compounded annual growth rate"
+      ],
+      "distractors": [
+        "Corporate average gross return",
+        "Current assets growth ratio",
+        "Cumulative adjusted gain report"
+      ],
+      "fillIn": false,
+      "explanation": "It gives the steady yearly rate that would link the starting value to the final one.",
+      "tags": [
+        "acronyms",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-h-002",
+      "difficulty": "hard",
+      "prompt": "In the profit measure EBITDA, what does the final A stand for?",
+      "answer": "Amortization",
+      "aliases": [
+        "Amortisation"
+      ],
+      "distractors": [
+        "Allocation",
+        "Adjustment",
+        "Accrual"
+      ],
+      "fillIn": true,
+      "explanation": "It means spreading the cost of an intangible asset, such as a patent, over its useful life.",
+      "tags": [
+        "acronyms",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-h-003",
+      "difficulty": "hard",
+      "prompt": "Start-ups compare a customer's lifetime value with their CAC. What do the letters CAC stand for?",
+      "answer": "Customer acquisition cost",
+      "aliases": [
+        "Customer acquisition costs"
+      ],
+      "distractors": [
+        "Capital allocation charge",
+        "Company advertising credit",
+        "Current account cash"
+      ],
+      "fillIn": false,
+      "explanation": "It counts the sales and marketing money spent to win each new buyer.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-h-004",
+      "difficulty": "hard",
+      "prompt": "Investors ask a start-up about its TAM. What do the letters stand for?",
+      "answer": "Total addressable market",
+      "aliases": [
+        "Total available market"
+      ],
+      "distractors": [
+        "Target annual margin",
+        "Trial account model",
+        "Typical asset multiple"
+      ],
+      "fillIn": false,
+      "explanation": "It estimates the most a product could earn if everyone who might use it did so.",
+      "tags": [
+        "acronyms",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-h-005",
+      "difficulty": "hard",
+      "prompt": "Negotiators are told to know their BATNA. What does the B stand for?",
+      "answer": "Best",
+      "aliases": [],
+      "distractors": [
+        "Basic",
+        "Balanced",
+        "Binding"
+      ],
+      "fillIn": true,
+      "explanation": "The other letters stand for \"alternative to a negotiated agreement\".",
+      "tags": [
+        "acronyms",
+        "books"
+      ]
+    },
+    {
+      "id": "jarg-h-006",
+      "difficulty": "hard",
+      "prompt": "In Built to Last, by Jim Collins and Jerry Porras, what does the H in BHAG stand for?",
+      "answer": "Hairy",
+      "aliases": [],
+      "distractors": [
+        "Honest",
+        "High",
+        "Heroic"
+      ],
+      "fillIn": true,
+      "explanation": "The letters describe a bold long-term goal that is also \"big\" and \"audacious\".",
+      "tags": [
+        "acronyms",
+        "books"
+      ]
+    },
+    {
+      "id": "jarg-h-007",
+      "difficulty": "hard",
+      "prompt": "What do the letters NPS stand for in the name of a customer-loyalty measure?",
+      "answer": "Net promoter score",
+      "aliases": [],
+      "distractors": [
+        "New product sales",
+        "Normal purchase size",
+        "National performance standard"
+      ],
+      "fillIn": false,
+      "explanation": "Customers rate from 0 to 10 how likely they are to recommend a company.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-h-008",
+      "difficulty": "hard",
+      "prompt": "In the classic marketing model AIDA, what does the D stand for?",
+      "answer": "Desire",
+      "aliases": [],
+      "distractors": [
+        "Delivery",
+        "Discount",
+        "Decision"
+      ],
+      "fillIn": true,
+      "explanation": "The other steps are attention, interest and action.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-h-009",
+      "difficulty": "hard",
+      "prompt": "In VUCA, a label for confusing business conditions, what does the V stand for?",
+      "answer": "Volatility",
+      "aliases": [
+        "Volatile"
+      ],
+      "distractors": [
+        "Value",
+        "Velocity",
+        "Variety"
+      ],
+      "fillIn": true,
+      "explanation": "The other letters stand for uncertainty, complexity and ambiguity.",
+      "tags": [
+        "acronyms",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-010",
+      "difficulty": "hard",
+      "prompt": "The management style MBWA has bosses leave their desks for informal chats with staff. What does the W stand for?",
+      "answer": "Walking",
+      "aliases": [
+        "Wandering"
+      ],
+      "distractors": [
+        "Working",
+        "Watching",
+        "Writing"
+      ],
+      "fillIn": true,
+      "explanation": "The practice was widely associated with Hewlett-Packard.",
+      "tags": [
+        "acronyms",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-h-011",
+      "difficulty": "hard",
+      "prompt": "A project plan may include a WBS. What do the letters stand for?",
+      "answer": "Work breakdown structure",
+      "aliases": [
+        "Work breakdown structures"
+      ],
+      "distractors": [
+        "Weekly budget summary",
+        "Workforce benefits scheme",
+        "Written business specification"
+      ],
+      "fillIn": false,
+      "explanation": "It splits the whole job into smaller and smaller pieces that can be managed.",
+      "tags": [
+        "acronyms",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-012",
+      "difficulty": "hard",
+      "prompt": "In BANT, a checklist for judging sales leads, what does the B stand for?",
+      "answer": "Budget",
+      "aliases": [],
+      "distractors": [
+        "Brand",
+        "Benefit",
+        "Buyer"
+      ],
+      "fillIn": true,
+      "explanation": "The other letters stand for authority, need and time frame.",
+      "tags": [
+        "acronyms",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-h-013",
+      "difficulty": "hard",
+      "prompt": "In the MoSCoW method of setting priorities, which two words do the letters M and o stand for?",
+      "answer": "Must have",
+      "aliases": [
+        "Must-have",
+        "Must haves"
+      ],
+      "distractors": [
+        "May offer",
+        "Make one",
+        "Move on"
+      ],
+      "fillIn": false,
+      "explanation": "The other groups are \"should have\", \"could have\" and \"won't have\".",
+      "tags": [
+        "frameworks",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-014",
+      "difficulty": "hard",
+      "prompt": "Which Japanese professor gave his name to the cause-and-effect chart also known as the fishbone diagram?",
+      "answer": "Kaoru Ishikawa",
+      "aliases": [
+        "Ishikawa"
+      ],
+      "distractors": [
+        "Genichi Taguchi",
+        "Shigeo Shingo",
+        "Akio Morita"
+      ],
+      "fillIn": true,
+      "explanation": "Possible causes branch off a central spine that points to the problem.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-015",
+      "difficulty": "hard",
+      "prompt": "Which Harvard professor introduced the \"five forces\" of industry competition in 1979?",
+      "answer": "Michael Porter",
+      "aliases": [
+        "Michael E. Porter",
+        "Porter"
+      ],
+      "distractors": [
+        "Theodore Levitt",
+        "John Kotter",
+        "Rosabeth Moss Kanter"
+      ],
+      "fillIn": true,
+      "explanation": "They include the threat of new entrants and the bargaining power of buyers.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-016",
+      "difficulty": "hard",
+      "prompt": "Whose \"law\" says that adding people to a late software project makes it later?",
+      "answer": "Fred Brooks",
+      "aliases": [
+        "Brooks",
+        "Brooks's law",
+        "Brooks' law",
+        "Frederick Brooks"
+      ],
+      "distractors": [
+        "Alan Kay",
+        "Niklaus Wirth",
+        "Gene Amdahl"
+      ],
+      "fillIn": true,
+      "explanation": "He set it out in his 1975 book The Mythical Man-Month.",
+      "tags": [
+        "people",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-017",
+      "difficulty": "hard",
+      "prompt": "Which British economist's \"law\" warns that a measure stops being useful once it becomes a target?",
+      "answer": "Charles Goodhart",
+      "aliases": [
+        "Goodhart",
+        "Goodhart's law"
+      ],
+      "distractors": [
+        "Arthur Pigou",
+        "Nicholas Kaldor",
+        "Joan Robinson"
+      ],
+      "fillIn": true,
+      "explanation": "He first made the point in 1975, in a paper about British monetary policy.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-018",
+      "difficulty": "hard",
+      "prompt": "In Bruce Tuckman's model of team development, which stage comes between \"forming\" and \"norming\"?",
+      "answer": "Storming",
+      "aliases": [
+        "Storm"
+      ],
+      "distractors": [
+        "Reforming",
+        "Performing",
+        "Conforming"
+      ],
+      "fillIn": false,
+      "explanation": "This is when members of the group clash over how things should be done.",
+      "tags": [
+        "frameworks",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-h-019",
+      "difficulty": "hard",
+      "prompt": "The Hawthorne effect is named after a factory near Chicago that belonged to which company?",
+      "answer": "Western Electric",
+      "aliases": [],
+      "distractors": [
+        "Zenith",
+        "Motorola",
+        "Sunbeam"
+      ],
+      "fillIn": true,
+      "explanation": "The term describes people changing their behavior because they know they are being studied.",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-h-020",
+      "difficulty": "hard",
+      "prompt": "At which American electronics company was the Six Sigma quality method developed in the 1980s?",
+      "answer": "Motorola",
+      "aliases": [],
+      "distractors": [
+        "Texas Instruments",
+        "Raytheon",
+        "Honeywell"
+      ],
+      "fillIn": true,
+      "explanation": "General Electric later became one of the best-known users of the method.",
+      "tags": [
+        "frameworks",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-021",
+      "difficulty": "hard",
+      "prompt": "Which software developer created Scrum with Jeff Sutherland in the 1990s?",
+      "answer": "Ken Schwaber",
+      "aliases": [
+        "Schwaber"
+      ],
+      "distractors": [
+        "Kent Beck",
+        "Martin Fowler",
+        "Alistair Cockburn"
+      ],
+      "fillIn": true,
+      "explanation": "The two men also wrote the Scrum Guide together.",
+      "tags": [
+        "people",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-022",
+      "difficulty": "hard",
+      "prompt": "In which US state did 17 software developers write the Agile Manifesto in February 2001?",
+      "answer": "Utah",
+      "aliases": [],
+      "distractors": [
+        "Oregon",
+        "Vermont",
+        "Nevada"
+      ],
+      "fillIn": true,
+      "explanation": "They met at the Snowbird ski resort.",
+      "tags": [
+        "projects",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-023",
+      "difficulty": "hard",
+      "prompt": "Which investor's 2013 article gave billion-dollar start-ups their nickname taken from a mythical beast?",
+      "answer": "Aileen Lee",
+      "aliases": [],
+      "distractors": [
+        "Mary Meeker",
+        "Marc Andreessen",
+        "Esther Dyson"
+      ],
+      "fillIn": true,
+      "explanation": "Her article on the website TechCrunch counted 39 companies that fitted the description.",
+      "tags": [
+        "people",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-h-024",
+      "difficulty": "hard",
+      "prompt": "Which programmer first compared hurried software to borrowing money, in 1992?",
+      "answer": "Ward Cunningham",
+      "aliases": [
+        "Howard Cunningham",
+        "Cunningham"
+      ],
+      "distractors": [
+        "Grady Booch",
+        "Erich Gamma",
+        "Bill Joy"
+      ],
+      "fillIn": true,
+      "explanation": "He used it to explain to his managers why code needed reworking.",
+      "tags": [
+        "people",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-h-025",
+      "difficulty": "hard",
+      "prompt": "Which management thinker is credited with coining the term \"knowledge worker\"?",
+      "answer": "Peter Drucker",
+      "aliases": [
+        "Peter F. Drucker",
+        "Drucker"
+      ],
+      "distractors": [
+        "Tom Peters",
+        "Warren Bennis",
+        "Chester Barnard"
+      ],
+      "fillIn": true,
+      "explanation": "He used it for people whose main tool is what they know, not manual skill.",
+      "tags": [
+        "people",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-h-026",
+      "difficulty": "hard",
+      "prompt": "Which journalist brought the word \"crowdsourcing\" into print in Wired magazine in June 2006?",
+      "answer": "Jeff Howe",
+      "aliases": [
+        "Howe"
+      ],
+      "distractors": [
+        "Kara Swisher",
+        "Steven Levy",
+        "Kevin Kelly"
+      ],
+      "fillIn": true,
+      "explanation": "The word blends \"crowd\" with \"outsourcing\".",
+      "tags": [
+        "people",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-027",
+      "difficulty": "hard",
+      "prompt": "Whose 1962 book The Structure of Scientific Revolutions made \"paradigm shift\" famous?",
+      "answer": "Thomas Kuhn",
+      "aliases": [
+        "Thomas S. Kuhn",
+        "Kuhn"
+      ],
+      "distractors": [
+        "Karl Popper",
+        "Paul Feyerabend",
+        "Imre Lakatos"
+      ],
+      "fillIn": true,
+      "explanation": "He was describing changes in science, long before consultants took up the phrase.",
+      "tags": [
+        "books",
+        "people"
+      ]
+    },
+    {
+      "id": "jarg-h-028",
+      "difficulty": "hard",
+      "prompt": "Which economist popularized the phrase \"creative destruction\" in a 1942 book?",
+      "answer": "Joseph Schumpeter",
+      "aliases": [
+        "Schumpeter"
+      ],
+      "distractors": [
+        "Friedrich Hayek",
+        "Milton Friedman",
+        "Thorstein Veblen"
+      ],
+      "fillIn": true,
+      "explanation": "The book was Capitalism, Socialism and Democracy.",
+      "tags": [
+        "people",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-029",
+      "difficulty": "hard",
+      "prompt": "Which Intel leader developed the goal-setting system now called OKRs?",
+      "answer": "Andy Grove",
+      "aliases": [
+        "Andrew Grove",
+        "Andrew S. Grove",
+        "Grove"
+      ],
+      "distractors": [
+        "Gordon Moore",
+        "Robert Noyce",
+        "Craig Barrett"
+      ],
+      "fillIn": true,
+      "explanation": "John Doerr learned the system from him at Intel and later introduced it to Google.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-030",
+      "difficulty": "hard",
+      "prompt": "Which word for a due date once meant a line around a prison that inmates were forbidden to cross?",
+      "answer": "Deadline",
+      "aliases": [
+        "Dead line",
+        "Deadlines"
+      ],
+      "distractors": [
+        "Curfew",
+        "Cutoff",
+        "Lockdown"
+      ],
+      "fillIn": true,
+      "explanation": "The older prison sense is recorded from camps of the American Civil War.",
+      "tags": [
+        "origins",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-031",
+      "difficulty": "hard",
+      "prompt": "Which kind of marketing did Jay Conrad Levinson name in the title of a 1984 book?",
+      "answer": "Guerrilla marketing",
+      "aliases": [
+        "Guerrilla",
+        "Guerilla"
+      ],
+      "distractors": [
+        "Viral marketing",
+        "Network marketing",
+        "Affiliate marketing"
+      ],
+      "fillIn": true,
+      "explanation": "It favors imagination and surprise over a big advertising budget.",
+      "tags": [
+        "books",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-h-032",
+      "difficulty": "hard",
+      "prompt": "Which advertising executive, the O in the agency name BBDO, developed a well-known method for coming up with ideas in groups?",
+      "answer": "Alex Osborn",
+      "aliases": [
+        "Alex F. Osborn",
+        "Osborn"
+      ],
+      "distractors": [
+        "Leo Burnett",
+        "Rosser Reeves",
+        "Raymond Rubicam"
+      ],
+      "fillIn": true,
+      "explanation": "He described the method in books in the 1940s.",
+      "tags": [
+        "people",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-033",
+      "difficulty": "hard",
+      "prompt": "In the title of a 2003 marketing book by Seth Godin, what color is the remarkable cow?",
+      "answer": "Purple",
+      "aliases": [
+        "Purple cow"
+      ],
+      "distractors": [
+        "Blue",
+        "Orange",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "His point was that a product must stand out to get people talking.",
+      "tags": [
+        "books",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-h-034",
+      "difficulty": "hard",
+      "prompt": "In Kim and Mauborgne's 2005 strategy book, what color are the waters crowded with fierce competitors?",
+      "answer": "Red",
+      "aliases": [
+        "Red ocean"
+      ],
+      "distractors": [
+        "Black",
+        "Gray",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "The authors advised firms to look for calm blue waters instead.",
+      "tags": [
+        "books",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-035",
+      "difficulty": "hard",
+      "prompt": "What must a new technology cross to reach mainstream buyers, according to Geoffrey Moore's 1991 book?",
+      "answer": "The chasm",
+      "aliases": [
+        "Chasm",
+        "A chasm"
+      ],
+      "distractors": [
+        "The desert",
+        "The bridge",
+        "The border"
+      ],
+      "fillIn": true,
+      "explanation": "It is the gap between enthusiastic early customers and the more cautious majority.",
+      "tags": [
+        "books",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-h-036",
+      "difficulty": "hard",
+      "prompt": "In Good to Great, Jim Collins built a business \"concept\" around which small, spiny animal?",
+      "answer": "Hedgehog",
+      "aliases": [
+        "The hedgehog"
+      ],
+      "distractors": [
+        "Porcupine",
+        "Sea urchin",
+        "Armadillo"
+      ],
+      "fillIn": true,
+      "explanation": "It alludes to an essay by Isaiah Berlin, who contrasted the animal with the fox.",
+      "tags": [
+        "books",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-037",
+      "difficulty": "hard",
+      "prompt": "Which desktop card file has a brand name that blends \"rolling\" and \"index\"?",
+      "answer": "Rolodex",
+      "aliases": [
+        "Rolodexes"
+      ],
+      "distractors": [
+        "Filofax",
+        "Dictaphone",
+        "Moleskine"
+      ],
+      "fillIn": true,
+      "explanation": "The name became shorthand for a person's whole network of business contacts.",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-h-038",
+      "difficulty": "hard",
+      "prompt": "Which author proposed the \"Six Thinking Hats\" method for meetings and coined the term \"lateral thinking\"?",
+      "answer": "Edward de Bono",
+      "aliases": [
+        "de Bono"
+      ],
+      "distractors": [
+        "Tony Buzan",
+        "Howard Gardner",
+        "Arthur Koestler"
+      ],
+      "fillIn": true,
+      "explanation": "Each color of hat stands for a different way of looking at a problem.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-h-039",
+      "difficulty": "hard",
+      "prompt": "The numbered cards software teams use to estimate the size of tasks are often based on which famous number sequence?",
+      "answer": "Fibonacci",
+      "aliases": [
+        "Fibonacci sequence",
+        "Fibonacci numbers",
+        "The Fibonacci sequence"
+      ],
+      "distractors": [
+        "Prime numbers",
+        "Square numbers",
+        "Triangular numbers"
+      ],
+      "fillIn": true,
+      "explanation": "The growing gaps reflect how uncertain guesses about big tasks are.",
+      "tags": [
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-040",
+      "difficulty": "hard",
+      "prompt": "Which chart used by agile teams slopes downward to show how much work is left?",
+      "answer": "Burndown chart",
+      "aliases": [
+        "Burn down chart",
+        "Burndown",
+        "Burn-down"
+      ],
+      "distractors": [
+        "Bubble chart",
+        "Radar chart",
+        "Organization chart"
+      ],
+      "fillIn": true,
+      "explanation": "If all goes to plan, the line reaches zero at the end of the period.",
+      "tags": [
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-041",
+      "difficulty": "hard",
+      "prompt": "In the Scrum Guide, who is accountable for ordering the items in the Product Backlog?",
+      "answer": "Product Owner",
+      "aliases": [
+        "The Product Owner"
+      ],
+      "distractors": [
+        "Scrum Master",
+        "Release manager",
+        "Chief architect"
+      ],
+      "fillIn": true,
+      "explanation": "The guide says this must be one person, not a committee.",
+      "tags": [
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-h-042",
+      "difficulty": "hard",
+      "prompt": "In lean management, what does the Japanese word \"muda\" mean?",
+      "answer": "Waste",
+      "aliases": [
+        "Wastefulness"
+      ],
+      "distractors": [
+        "Speed",
+        "Teamwork",
+        "Quality"
+      ],
+      "fillIn": true,
+      "explanation": "Lean methods aim to remove any activity that adds no value for the customer.",
+      "tags": [
+        "frameworks",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-043",
+      "difficulty": "hard",
+      "prompt": "Which term blends two words to describe buying a company mainly to get its staff?",
+      "answer": "Acqui-hire",
+      "aliases": [
+        "Acquihire",
+        "Acqhire",
+        "Acqui-hiring"
+      ],
+      "distractors": [
+        "Spin-off",
+        "Joint venture",
+        "Carve-out"
+      ],
+      "fillIn": false,
+      "explanation": "The bought company's products are often shut down.",
+      "tags": [
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-h-044",
+      "difficulty": "hard",
+      "prompt": "Which shaggy animal is \"shaved\" in tech slang for a string of small jobs needed before the real one?",
+      "answer": "Yak",
+      "aliases": [
+        "A yak"
+      ],
+      "distractors": [
+        "Alpaca",
+        "Bison",
+        "Llama"
+      ],
+      "fillIn": true,
+      "explanation": "The phrase is linked to the MIT artificial intelligence lab and a cartoon episode.",
+      "tags": [
+        "startups",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-045",
+      "difficulty": "hard",
+      "prompt": "Before it meant unfinished work, what was a \"backlog\"?",
+      "answer": "A log at the back of a fire",
+      "aliases": [],
+      "distractors": [
+        "A ship's spare diary",
+        "A fallen tree on a road",
+        "A pile of old letters"
+      ],
+      "fillIn": false,
+      "explanation": "Dictionaries date the fireplace sense to the late 1600s.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-046",
+      "difficulty": "hard",
+      "prompt": "Which word for standard, reusable text first named the metal used to make steam boilers?",
+      "answer": "Boilerplate",
+      "aliases": [
+        "Boiler plate"
+      ],
+      "distractors": [
+        "Templet",
+        "Hardcopy",
+        "Letterhead"
+      ],
+      "fillIn": true,
+      "explanation": "Newspapers used the word for ready-made text supplied to them on metal plates.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-047",
+      "difficulty": "hard",
+      "prompt": "The word \"company\" goes back to Latin words meaning \"together with\" and which food?",
+      "answer": "Bread",
+      "aliases": [],
+      "distractors": [
+        "Salt",
+        "Wine",
+        "Cheese"
+      ],
+      "fillIn": true,
+      "explanation": "The related word \"companion\" once meant a person who shared your meals.",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-h-048",
+      "difficulty": "hard",
+      "prompt": "Which word, often placed after \"head\", comes from the Japanese for \"squad leader\"?",
+      "answer": "Honcho",
+      "aliases": [],
+      "distractors": [
+        "Hunter",
+        "Coach",
+        "Teacher"
+      ],
+      "fillIn": true,
+      "explanation": "The original word is \"hanchō\".",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-h-049",
+      "difficulty": "hard",
+      "prompt": "To \"pass the buck\" is to dodge responsibility. The phrase is usually traced to which card game?",
+      "answer": "Poker",
+      "aliases": [],
+      "distractors": [
+        "Bridge",
+        "Cribbage",
+        "Rummy"
+      ],
+      "fillIn": true,
+      "explanation": "In that account, the buck was a marker that showed whose turn it was to deal.",
+      "tags": [
+        "origins",
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-h-050",
+      "difficulty": "hard",
+      "prompt": "Which outdoor phrase describes paying a departing employee to stay away during the notice period?",
+      "answer": "Garden leave",
+      "aliases": [
+        "Gardening leave"
+      ],
+      "distractors": [
+        "Field trip",
+        "Fresh air",
+        "Grass roots"
+      ],
+      "fillIn": true,
+      "explanation": "It keeps the person from starting at a rival right away with fresh inside knowledge.",
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-001",
+      "difficulty": "expert",
+      "prompt": "Which Polish engineer devised the \"harmonogram\", an early kind of project bar chart, in the 1890s?",
+      "answer": "Karol Adamiecki",
+      "aliases": [
+        "Adamiecki"
+      ],
+      "distractors": [
+        "Stefan Banach",
+        "Ignacy Łukasiewicz",
+        "Jan Czochralski"
+      ],
+      "fillIn": false,
+      "explanation": "He published in Polish and Russian, so his work was little known in the West.",
+      "tags": [
+        "people",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-x-002",
+      "difficulty": "expert",
+      "prompt": "Whose 1960s \"law\" says organizations design systems that copy their own communication structures?",
+      "answer": "Melvin Conway",
+      "aliases": [
+        "Conway",
+        "Conway's law",
+        "Mel Conway"
+      ],
+      "distractors": [
+        "Edward Yourdon",
+        "Tony Hoare",
+        "Barry Boehm"
+      ],
+      "fillIn": true,
+      "explanation": "His article was called \"How Do Committees Invent?\"",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-003",
+      "difficulty": "expert",
+      "prompt": "Whose joking \"law\" says a task always takes longer than you expect, even when you take the law into account?",
+      "answer": "Douglas Hofstadter",
+      "aliases": [
+        "Hofstadter",
+        "Hofstadter's law"
+      ],
+      "distractors": [
+        "Martin Gardner",
+        "Isaac Asimov",
+        "Carl Sagan"
+      ],
+      "fillIn": true,
+      "explanation": "It appears in his 1979 book Gödel, Escher, Bach.",
+      "tags": [
+        "people",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-x-004",
+      "difficulty": "expert",
+      "prompt": "Hirotaka Takeuchi and which co-author wrote the 1986 article \"The New New Product Development Game\"?",
+      "answer": "Ikujiro Nonaka",
+      "aliases": [
+        "Nonaka"
+      ],
+      "distractors": [
+        "Kenichi Ohmae",
+        "Noriaki Kano",
+        "Taiichi Ohno"
+      ],
+      "fillIn": false,
+      "explanation": "It appeared in the Harvard Business Review and helped to inspire the Scrum framework.",
+      "tags": [
+        "people",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-x-005",
+      "difficulty": "expert",
+      "prompt": "Whose 1970 paper is usually cited as the first description of the \"waterfall\" model of software projects?",
+      "answer": "Winston Royce",
+      "aliases": [
+        "Winston W. Royce",
+        "Royce"
+      ],
+      "distractors": [
+        "Harlan Mills",
+        "Peter Naur",
+        "David Parnas"
+      ],
+      "fillIn": true,
+      "explanation": "He did not use the word \"waterfall\", and he warned that the simple version was risky.",
+      "tags": [
+        "people",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-x-006",
+      "difficulty": "expert",
+      "prompt": "Which consultant, a co-founder of the firm SyncDev, is credited with coining the term \"MVP\" in 2001?",
+      "answer": "Frank Robinson",
+      "aliases": [
+        "Robinson"
+      ],
+      "distractors": [
+        "Marty Cagan",
+        "Alan Cooper",
+        "Clayton Christensen"
+      ],
+      "fillIn": true,
+      "explanation": "The idea of a pared-down early release was later popularized by the lean start-up movement.",
+      "tags": [
+        "people",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-x-007",
+      "difficulty": "expert",
+      "prompt": "In the example behind the word \"bikeshedding\", a committee quickly approves plans for what costly project?",
+      "answer": "A nuclear reactor",
+      "aliases": [
+        "Nuclear reactor",
+        "Atomic reactor",
+        "Nuclear power plant",
+        "Nuclear plant",
+        "Reactor"
+      ],
+      "distractors": [
+        "A suspension bridge",
+        "An ocean liner",
+        "A concert hall"
+      ],
+      "fillIn": true,
+      "explanation": "In the original example, the committee then argues at length about a shed for bicycles.",
+      "tags": [
+        "origins",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-x-008",
+      "difficulty": "expert",
+      "prompt": "At which company did a 1988 email from manager Paul Maritz help spread the phrase for using your own products?",
+      "answer": "Microsoft",
+      "aliases": [],
+      "distractors": [
+        "Lotus",
+        "Oracle",
+        "Novell"
+      ],
+      "fillIn": true,
+      "explanation": "He was urging a colleague to increase use of the firm's own networking software.",
+      "tags": [
+        "origins",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-x-009",
+      "difficulty": "expert",
+      "prompt": "Which psychologist's 1972 book Victims of Groupthink made its title word widely known?",
+      "answer": "Irving Janis",
+      "aliases": [
+        "Irving L. Janis",
+        "Janis"
+      ],
+      "distractors": [
+        "Stanley Milgram",
+        "Philip Zimbardo",
+        "Solomon Asch"
+      ],
+      "fillIn": true,
+      "explanation": "He studied how close-knit groups talk themselves into poor decisions.",
+      "tags": [
+        "people",
+        "books"
+      ]
+    },
+    {
+      "id": "jarg-x-010",
+      "difficulty": "expert",
+      "prompt": "Which consultant is credited with naming the invisible barrier to women's promotion while speaking at a 1978 event?",
+      "answer": "Marilyn Loden",
+      "aliases": [
+        "Loden"
+      ],
+      "distractors": [
+        "Sheila Wellington",
+        "Mary Parker Follett",
+        "Lillian Gilbreth"
+      ],
+      "fillIn": true,
+      "explanation": "She was speaking on a panel in New York.",
+      "tags": [
+        "people",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-011",
+      "difficulty": "expert",
+      "prompt": "Which American pastoral counselor's 1971 book helped make the word \"workaholic\" well known?",
+      "answer": "Wayne Oates",
+      "aliases": [
+        "Wayne E. Oates",
+        "Oates"
+      ],
+      "distractors": [
+        "Rollo May",
+        "Carl Rogers",
+        "Eric Berne"
+      ],
+      "fillIn": true,
+      "explanation": "His book was called Confessions of a Workaholic.",
+      "tags": [
+        "people",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-012",
+      "difficulty": "expert",
+      "prompt": "Which psychologist brought the word \"burnout\" into the study of work with a 1974 paper?",
+      "answer": "Herbert Freudenberger",
+      "aliases": [
+        "Freudenberger"
+      ],
+      "distractors": [
+        "Abraham Maslow",
+        "Frederick Herzberg",
+        "Kurt Lewin"
+      ],
+      "fillIn": false,
+      "explanation": "He had seen it among the staff of a free clinic in New York.",
+      "tags": [
+        "people",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-013",
+      "difficulty": "expert",
+      "prompt": "Which British sociologist put the word \"meritocracy\" in the title of a 1958 satire?",
+      "answer": "Michael Young",
+      "aliases": [
+        "Young"
+      ],
+      "distractors": [
+        "Richard Hoggart",
+        "Anthony Giddens",
+        "Stuart Hall"
+      ],
+      "fillIn": true,
+      "explanation": "He meant the word as a warning, not as praise.",
+      "tags": [
+        "people",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-014",
+      "difficulty": "expert",
+      "prompt": "Which American physicist coined the word \"telecommuting\" in the 1970s?",
+      "answer": "Jack Nilles",
+      "aliases": [
+        "Jack M. Nilles",
+        "Nilles"
+      ],
+      "distractors": [
+        "Alvin Toffler",
+        "Stewart Brand",
+        "Ivan Sutherland"
+      ],
+      "fillIn": true,
+      "explanation": "He led a study of the idea while at the University of Southern California.",
+      "tags": [
+        "people",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-015",
+      "difficulty": "expert",
+      "prompt": "C. K. Prahalad and which co-author introduced \"core competence\" in a 1990 article?",
+      "answer": "Gary Hamel",
+      "aliases": [
+        "Hamel"
+      ],
+      "distractors": [
+        "Henry Mintzberg",
+        "Richard Rumelt",
+        "Kenneth Andrews"
+      ],
+      "fillIn": true,
+      "explanation": "\"The Core Competence of the Corporation\" appeared in the Harvard Business Review.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-016",
+      "difficulty": "expert",
+      "prompt": "Which word for a powerful business leader comes from a title used for Japan's shogun?",
+      "answer": "Tycoon",
+      "aliases": [
+        "Taikun"
+      ],
+      "distractors": [
+        "Mogul",
+        "Magnate",
+        "Baron"
+      ],
+      "fillIn": true,
+      "explanation": "The Japanese \"taikun\" was built from Chinese words for \"great\" and \"ruler\".",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-017",
+      "difficulty": "expert",
+      "prompt": "The meeting term \"quorum\" is a Latin word with what literal meaning?",
+      "answer": "Of whom",
+      "aliases": [],
+      "distractors": [
+        "By vote",
+        "In council",
+        "Enough seats"
+      ],
+      "fillIn": false,
+      "explanation": "It came from the wording of commissions that named the justices who had to be present.",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-018",
+      "difficulty": "expert",
+      "prompt": "Who set out the SMART way of writing objectives in a 1981 issue of Management Review?",
+      "answer": "George T. Doran",
+      "aliases": [
+        "George Doran",
+        "Doran"
+      ],
+      "distractors": [
+        "Edwin Locke",
+        "Igor Ansoff",
+        "Russell Ackoff"
+      ],
+      "fillIn": true,
+      "explanation": "In his version the A stood for \"assignable\" and the R for \"realistic\".",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-019",
+      "difficulty": "expert",
+      "prompt": "Which Boston Consulting Group founder popularized the growth-share matrix in a 1970 essay?",
+      "answer": "Bruce Henderson",
+      "aliases": [
+        "Bruce D. Henderson",
+        "Henderson"
+      ],
+      "distractors": [
+        "Marvin Bower",
+        "Bill Bain",
+        "James McKinsey"
+      ],
+      "fillIn": true,
+      "explanation": "The essay was called \"The Product Portfolio\".",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-020",
+      "difficulty": "expert",
+      "prompt": "The word \"incentive\" goes back to a Latin verb with what meaning?",
+      "answer": "To set the tune",
+      "aliases": [],
+      "distractors": [
+        "To pay in gold",
+        "To push a cart",
+        "To light a lamp"
+      ],
+      "fillIn": false,
+      "explanation": "The Latin verb \"incinere\" is built on \"canere\", meaning \"to sing\".",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-021",
+      "difficulty": "expert",
+      "prompt": "Which engineer is often called the father of the Toyota Production System?",
+      "answer": "Taiichi Ohno",
+      "aliases": [
+        "Ohno"
+      ],
+      "distractors": [
+        "Soichiro Honda",
+        "Shoichiro Irimajiri",
+        "Masaru Ibuka"
+      ],
+      "fillIn": true,
+      "explanation": "He said American supermarkets had given him the idea for restocking parts only as they were used.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-022",
+      "difficulty": "expert",
+      "prompt": "The word \"budget\" goes back to an old French word for what small item?",
+      "answer": "A leather bag",
+      "aliases": [
+        "Bag",
+        "Leather pouch",
+        "Pouch",
+        "Purse",
+        "Small bag",
+        "Wallet"
+      ],
+      "distractors": [
+        "A silver coin",
+        "A wax candle",
+        "An iron key"
+      ],
+      "fillIn": false,
+      "explanation": "The French word was \"bougette\".",
+      "tags": [
+        "origins",
+        "finance"
+      ]
+    },
+    {
+      "id": "jarg-x-023",
+      "difficulty": "expert",
+      "prompt": "Which grid for exploring self-awareness at work has a name that blends the first names of its two inventors?",
+      "answer": "Johari window",
+      "aliases": [
+        "The Johari window",
+        "Johari",
+        "Johari's window"
+      ],
+      "distractors": [
+        "Punnett square",
+        "Overton window",
+        "Skinner box"
+      ],
+      "fillIn": true,
+      "explanation": "Joseph Luft and Harrington Ingham created it in 1955.",
+      "tags": [
+        "frameworks",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-024",
+      "difficulty": "expert",
+      "prompt": "Whose matrix, based on a 1957 article, compares new and existing products with new and existing markets?",
+      "answer": "Igor Ansoff",
+      "aliases": [
+        "H. Igor Ansoff",
+        "Ansoff"
+      ],
+      "distractors": [
+        "Alfred Chandler",
+        "Michael Porter",
+        "Philip Kotler"
+      ],
+      "fillIn": true,
+      "explanation": "Its four strategies include market penetration and diversification.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-025",
+      "difficulty": "expert",
+      "prompt": "The factory-floor alert known as an \"andon\" takes its name from what traditional Japanese object?",
+      "answer": "Lantern",
+      "aliases": [
+        "A lantern",
+        "Paper lantern",
+        "Lamp",
+        "A lamp"
+      ],
+      "distractors": [
+        "Fan",
+        "Drum",
+        "Kite"
+      ],
+      "fillIn": true,
+      "explanation": "Workers can use it to call for help or stop the line when they spot a fault.",
+      "tags": [
+        "origins",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-026",
+      "difficulty": "expert",
+      "prompt": "What did the Japanese business term \"nemawashi\" originally refer to?",
+      "answer": "Digging around a tree's roots",
+      "aliases": [],
+      "distractors": [
+        "Pouring tea for a guest",
+        "Folding a letter twice",
+        "Sharpening a blade"
+      ],
+      "fillIn": false,
+      "explanation": "In the office it means quietly winning people over before a formal decision.",
+      "tags": [
+        "origins",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-027",
+      "difficulty": "expert",
+      "prompt": "In the lean term \"poka-yoke\", which means mistake-proofing, what does \"yoke\" roughly mean?",
+      "answer": "Avoiding",
+      "aliases": [
+        "Avoid",
+        "Avoidance",
+        "Prevention",
+        "Preventing",
+        "Prevent",
+        "To avoid"
+      ],
+      "distractors": [
+        "Harnessing",
+        "Counting",
+        "Polishing"
+      ],
+      "fillIn": false,
+      "explanation": "The method was first called \"baka-yoke\", or fool-proofing, before the name was softened.",
+      "tags": [
+        "origins",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Italian devised the Pomodoro Technique, which splits work into 25-minute sessions?",
+      "answer": "Francesco Cirillo",
+      "aliases": [
+        "Cirillo"
+      ],
+      "distractors": [
+        "Umberto Eco",
+        "Bruno Munari",
+        "Carlo Petrini"
+      ],
+      "fillIn": true,
+      "explanation": "He named it after the tomato-shaped kitchen timer he used as a student.",
+      "tags": [
+        "people",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-029",
+      "difficulty": "expert",
+      "prompt": "Which consultant wrote the 2003 article \"The One Number You Need to Grow\", introducing a measure of customer loyalty?",
+      "answer": "Fred Reichheld",
+      "aliases": [
+        "Frederick Reichheld",
+        "Frederick F. Reichheld",
+        "Reichheld"
+      ],
+      "distractors": [
+        "Don Peppers",
+        "Patrick Lencioni",
+        "Regis McKenna"
+      ],
+      "fillIn": true,
+      "explanation": "The measure it put forward is now usually known by the initials NPS.",
+      "tags": [
+        "people",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-x-030",
+      "difficulty": "expert",
+      "prompt": "At which company did Peter Pyhrr develop zero-based budgeting, described in a 1970 article?",
+      "answer": "Texas Instruments",
+      "aliases": [],
+      "distractors": [
+        "Westinghouse",
+        "Procter & Gamble",
+        "Eastman Kodak"
+      ],
+      "fillIn": true,
+      "explanation": "The method makes managers justify every expense from scratch.",
+      "tags": [
+        "finance",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-031",
+      "difficulty": "expert",
+      "prompt": "The \"paradox\" of a group agreeing to a plan that no member wants is named after which Texas city?",
+      "answer": "Abilene",
+      "aliases": [],
+      "distractors": [
+        "Lubbock",
+        "Amarillo",
+        "Laredo"
+      ],
+      "fillIn": true,
+      "explanation": "In Jerry Harvey's story, a family makes a hot, dusty trip there that nobody wanted.",
+      "tags": [
+        "frameworks",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-032",
+      "difficulty": "expert",
+      "prompt": "Which psychologist gave the \"halo effect\", a source of bias in job ratings, its name in 1920?",
+      "answer": "Edward Thorndike",
+      "aliases": [
+        "Edward L. Thorndike",
+        "Thorndike"
+      ],
+      "distractors": [
+        "John B. Watson",
+        "William James",
+        "Carl Jung"
+      ],
+      "fillIn": true,
+      "explanation": "He noticed it in the ratings that superiors gave to army officers.",
+      "tags": [
+        "people",
+        "workplace"
+      ]
+    },
+    {
+      "id": "jarg-x-033",
+      "difficulty": "expert",
+      "prompt": "The project-planning method PERT was developed in the 1950s for which US Navy missile program?",
+      "answer": "Polaris",
+      "aliases": [],
+      "distractors": [
+        "Trident",
+        "Minuteman",
+        "Tomahawk"
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for \"program evaluation and review technique\".",
+      "tags": [
+        "projects",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-034",
+      "difficulty": "expert",
+      "prompt": "Which chemical company developed the project-scheduling technique known as CPM with Remington Rand in the late 1950s?",
+      "answer": "DuPont",
+      "aliases": [
+        "Du Pont",
+        "E. I. du Pont de Nemours"
+      ],
+      "distractors": [
+        "Dow Chemical",
+        "Monsanto",
+        "Union Carbide"
+      ],
+      "fillIn": true,
+      "explanation": "Morgan Walker and James Kelley led the work.",
+      "tags": [
+        "projects",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-035",
+      "difficulty": "expert",
+      "prompt": "Which former McKinsey consultant wrote The Pyramid Principle and is credited with the term MECE?",
+      "answer": "Barbara Minto",
+      "aliases": [
+        "Minto"
+      ],
+      "distractors": [
+        "Meg Whitman",
+        "Anita Roddick",
+        "Frances Hesselbein"
+      ],
+      "fillIn": true,
+      "explanation": "The letters stand for \"mutually exclusive, collectively exhaustive\".",
+      "tags": [
+        "people",
+        "acronyms"
+      ]
+    },
+    {
+      "id": "jarg-x-036",
+      "difficulty": "expert",
+      "prompt": "Which management writer popularized \"intrapreneur\", a word for an innovator inside a big company?",
+      "answer": "Gifford Pinchot III",
+      "aliases": [
+        "Gifford Pinchot",
+        "Pinchot"
+      ],
+      "distractors": [
+        "Guy Kawasaki",
+        "Charles Handy",
+        "Warren Bennis"
+      ],
+      "fillIn": false,
+      "explanation": "His 1985 book on the subject was called Intrapreneuring.",
+      "tags": [
+        "people",
+        "startups"
+      ]
+    },
+    {
+      "id": "jarg-x-037",
+      "difficulty": "expert",
+      "prompt": "Economist David Birch used the name of which fast animal for rapidly growing companies?",
+      "answer": "Gazelle",
+      "aliases": [
+        "Gazelles"
+      ],
+      "distractors": [
+        "Cheetah",
+        "Greyhound",
+        "Falcon"
+      ],
+      "fillIn": true,
+      "explanation": "He contrasted them with large \"elephants\" and small \"mice\".",
+      "tags": [
+        "startups",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-038",
+      "difficulty": "expert",
+      "prompt": "Which American think tank developed the Delphi method, which polls experts in anonymous rounds?",
+      "answer": "RAND Corporation",
+      "aliases": [
+        "RAND",
+        "The RAND Corporation"
+      ],
+      "distractors": [
+        "Brookings Institution",
+        "Hoover Institution",
+        "Hudson Institute"
+      ],
+      "fillIn": true,
+      "explanation": "It takes its name from the oracle of ancient Greece.",
+      "tags": [
+        "frameworks",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-039",
+      "difficulty": "expert",
+      "prompt": "The word \"negotiate\" comes from Latin words meaning \"not\" and what else?",
+      "answer": "Leisure",
+      "aliases": [
+        "Ease",
+        "Idleness",
+        "Rest",
+        "Free time"
+      ],
+      "distractors": [
+        "War",
+        "Silence",
+        "Gift"
+      ],
+      "fillIn": true,
+      "explanation": "The Latin word \"negotium\" meant \"business\".",
+      "tags": [
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-040",
+      "difficulty": "expert",
+      "prompt": "Which phrase for being very keen comes from a short Chinese name for industrial cooperatives?",
+      "answer": "Gung ho",
+      "aliases": [
+        "Gung-ho"
+      ],
+      "distractors": [
+        "Feng shui",
+        "Chop-chop",
+        "Dim sum"
+      ],
+      "fillIn": true,
+      "explanation": "Evans Carlson of the US Marines adopted it as a slogan in the Second World War.",
+      "tags": [
+        "origins",
+        "buzzwords"
+      ]
+    },
+    {
+      "id": "jarg-x-041",
+      "difficulty": "expert",
+      "prompt": "How many principles accompany the four values of the Agile Manifesto?",
+      "answer": "12",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "10",
+        "14"
+      ],
+      "fillIn": true,
+      "explanation": "The first is to satisfy the customer through early and continuous delivery of valuable software.",
+      "tags": [
+        "projects",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-042",
+      "difficulty": "expert",
+      "prompt": "Which environmentalist is credited with coining \"greenwashing\" in a 1986 essay?",
+      "answer": "Jay Westerveld",
+      "aliases": [
+        "Westerveld"
+      ],
+      "distractors": [
+        "Paul Hawken",
+        "Amory Lovins",
+        "Stewart Brand"
+      ],
+      "fillIn": false,
+      "explanation": "He was writing about hotels that asked guests to reuse their towels.",
+      "tags": [
+        "people",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-x-043",
+      "difficulty": "expert",
+      "prompt": "Which anthropologist's 1997 paper is often cited for the wording \"When a measure becomes a target, it ceases to be a good measure\"?",
+      "answer": "Marilyn Strathern",
+      "aliases": [
+        "Strathern"
+      ],
+      "distractors": [
+        "Margaret Mead",
+        "Mary Douglas",
+        "Ruth Benedict"
+      ],
+      "fillIn": false,
+      "explanation": "Her paper on audit in British universities drew on the work of Keith Hoskin.",
+      "tags": [
+        "people",
+        "frameworks"
+      ]
+    },
+    {
+      "id": "jarg-x-044",
+      "difficulty": "expert",
+      "prompt": "Which computer designer is linked with the first use of \"fear, uncertainty and doubt\" for a sales tactic?",
+      "answer": "Gene Amdahl",
+      "aliases": [
+        "Amdahl"
+      ],
+      "distractors": [
+        "Seymour Cray",
+        "Gordon Bell",
+        "Ken Olsen"
+      ],
+      "fillIn": true,
+      "explanation": "He said IBM's sales staff used it on customers who were considering his machines.",
+      "tags": [
+        "people",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-x-045",
+      "difficulty": "expert",
+      "prompt": "Which former head of Avis wrote the 1970 management book Up the Organization?",
+      "answer": "Robert Townsend",
+      "aliases": [
+        "Townsend"
+      ],
+      "distractors": [
+        "Harold Geneen",
+        "Victor Kiam",
+        "Lee Iacocca"
+      ],
+      "fillIn": true,
+      "explanation": "He ran the car-rental company from 1962 to 1965.",
+      "tags": [
+        "books",
+        "people"
+      ]
+    },
+    {
+      "id": "jarg-x-046",
+      "difficulty": "expert",
+      "prompt": "Which marketing professor set out the \"four Ps\" in a 1960 textbook?",
+      "answer": "E. Jerome McCarthy",
+      "aliases": [
+        "Jerome McCarthy",
+        "Edmund Jerome McCarthy",
+        "McCarthy"
+      ],
+      "distractors": [
+        "Philip Kotler",
+        "Theodore Levitt",
+        "Neil Borden"
+      ],
+      "fillIn": false,
+      "explanation": "The book was called Basic Marketing: A Managerial Approach.",
+      "tags": [
+        "people",
+        "sales"
+      ]
+    },
+    {
+      "id": "jarg-x-047",
+      "difficulty": "expert",
+      "prompt": "Which comic strip's foul-smelling \"Skonk Works\" lies behind a nickname for a secret research team?",
+      "answer": "Li'l Abner",
+      "aliases": [
+        "Lil Abner",
+        "Little Abner"
+      ],
+      "distractors": [
+        "Pogo",
+        "Krazy Kat",
+        "Beetle Bailey"
+      ],
+      "fillIn": true,
+      "explanation": "Al Capp's strip was set in the mountain village of Dogpatch.",
+      "tags": [
+        "origins",
+        "projects"
+      ]
+    },
+    {
+      "id": "jarg-x-048",
+      "difficulty": "expert",
+      "prompt": "Which cartoonist's 1941 New Yorker drawing of a plane crash popularized \"back to the old drawing board\"?",
+      "answer": "Peter Arno",
+      "aliases": [
+        "Arno"
+      ],
+      "distractors": [
+        "Charles Addams",
+        "James Thurber",
+        "Saul Steinberg"
+      ],
+      "fillIn": true,
+      "explanation": "The words are spoken by a man walking away with rolled-up plans under his arm.",
+      "tags": [
+        "people",
+        "origins"
+      ]
+    },
+    {
+      "id": "jarg-x-049",
+      "difficulty": "expert",
+      "prompt": "Which Walter Scott novel uses \"free lances\" for soldiers who would fight for whoever paid them?",
+      "answer": "Ivanhoe",
+      "aliases": [],
+      "distractors": [
+        "Waverley",
+        "Rob Roy",
+        "Kenilworth"
+      ],
+      "fillIn": true,
+      "explanation": "The word \"freelance\" later came to mean someone who works for many clients.",
+      "tags": [
+        "origins",
+        "books"
+      ]
+    },
+    {
+      "id": "jarg-x-050",
+      "difficulty": "expert",
+      "prompt": "In lean management, a manager who does a \"gemba walk\" goes to see what?",
+      "answer": "The place where the work is done",
+      "aliases": [],
+      "distractors": [
+        "The books of a rival firm",
+        "The homes of customers",
+        "The offices of investors"
+      ],
+      "fillIn": false,
+      "explanation": "The Japanese word \"gemba\" means \"the actual place\".",
+      "tags": [
+        "frameworks",
+        "origins"
+      ]
+    }
+  ]
+}
