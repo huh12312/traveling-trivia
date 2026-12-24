@@ -43,6 +43,14 @@ class NetTest {
             "[fe80::1]:5000" to "ws://[fe80::1]:5000/ws",
             "fd7a:115c:a1e0::1" to "ws://[fd7a:115c:a1e0::1]:47600/ws",
             "ws://[::1]" to "ws://[::1]:47600/ws",
+            "trivia.example.com" to "wss://trivia.example.com:443/ws",
+            "Trivia.Example.com/" to "wss://trivia.example.com:443/ws",
+            "trivia.example.com:8443" to "wss://trivia.example.com:8443/ws",
+            "trivia.example.com:47600" to "wss://trivia.example.com:47600/ws",
+            "ws://trivia.example.com" to "ws://trivia.example.com:47600/ws",
+            "http://trivia.example.com:5000" to "ws://trivia.example.com:5000/ws",
+            "203.0.113.7" to "ws://203.0.113.7:47600/ws",
+            "203.0.113.7:5000" to "ws://203.0.113.7:5000/ws",
         )
         val wrong = cases.filter { (input, expected) -> Net.parseAddress(input)?.url != expected }
         if (wrong.isNotEmpty()) fail(wrong.joinToString("\n") { (i, e) -> "'$i' -> ${Net.parseAddress(i)?.url}, expected $e" })
@@ -51,10 +59,11 @@ class NetTest {
     @Test
     fun `an address on the internet without encryption is recognised as such`() {
         val exposed = listOf(
-            "trivia.example.com", "trivia.example.com:5000", "http://trivia.example.com", "ws://trivia.example.com:443", "8.8.4.4", "172.32.0.1", "100.128.0.1",
-            "192.169.1.1", "2001:db8::1", "::ffff:8.8.4.4", "ts.net.example.com",
+            "ws://trivia.example.com", "ws://trivia.example.com:5000", "http://trivia.example.com", "ws://trivia.example.com:443", "8.8.4.4", "172.32.0.1",
+            "100.128.0.1", "192.169.1.1", "2001:db8::1", "::ffff:8.8.4.4", "ws://ts.net.example.com",
         )
         val fine = listOf(
+            "trivia.example.com", "trivia.example.com:5000", "ts.net.example.com",
             "https://trivia.example.com", "wss://8.8.4.4", "192.168.1.20", "10.1.2.3", "172.16.0.9", "172.31.255.1", "127.0.0.1", "169.254.3.3", "100.64.0.1",
             "100.127.1.1", "phone.tailnet.ts.net", "my-pc", "my-pc.local", "localhost", "::1", "fe80::1", "fd7a:115c:a1e0::1", "::ffff:192.168.1.20",
         )
@@ -66,8 +75,33 @@ class NetTest {
         assertEquals("wss://trivia.example.com:443/ws", Net.parseAddress("trivia.example.com:443")?.url)
         assertEquals("ws://trivia.example.com:443/ws", Net.parseAddress("ws://trivia.example.com:443")?.url)
         assertEquals("ws://192.168.1.20:443/ws", Net.parseAddress("192.168.1.20:443")?.url)
-        // Working today without a scheme, through a forwarded port, so left alone.
-        assertEquals("ws://trivia.example.com:47600/ws", Net.parseAddress("trivia.example.com")?.url)
+        assertEquals("wss://8.8.4.4:443/ws", Net.parseAddress("8.8.4.4:443")?.url)
+    }
+
+    @Test
+    fun `a name on the internet means encryption unless told otherwise, and an address for typing says which`() {
+        assertEquals("wss://trivia.example.com:443/ws", Net.parseAddress("trivia.example.com")?.url)
+        assertEquals("wss://trivia.example.com:5000/ws", Net.parseAddress("trivia.example.com:5000")?.url)
+        // A forwarded port without TLS still works, for those who say so.
+        assertEquals("ws://trivia.example.com:5000/ws", Net.parseAddress("ws://trivia.example.com:5000")?.url)
+        // Local names, Tailscale and bare IP addresses are as before.
+        for (plain in listOf("my-pc", "my-pc.local", "phone.tailnet.ts.net", "192.168.1.20", "8.8.4.4", "2001:db8::1")) {
+            assertEquals(false, Net.parseAddress(plain)!!.secure, plain)
+        }
+        assertEquals(
+            listOf("trivia.example.com", "trivia.example.com:5000", "8.8.4.4:443"),
+            listOf("trivia.example.com", "trivia.example.com:5000", "8.8.4.4:443", "https://trivia.example.com", "ws://trivia.example.com", "8.8.4.4", "my-pc", "not an address")
+                .filter(Net::isEncryptedByDefault),
+        )
+        val typed = listOf(
+            "ws://trivia.example.com", "ws://trivia.example.com:5000", "https://trivia.example.com", "https://trivia.example.com:8443",
+            "ws://8.8.4.4:443", "8.8.4.4", "8.8.4.4:5000", "my-pc", "phone.tailnet.ts.net", "192.168.1.20:5000",
+        )
+        for (address in typed) {
+            val endpoint = Net.parseAddress(address)!!
+            assertEquals(address, Net.typedAddress(endpoint), address)
+            assertEquals(endpoint, Net.parseAddress(Net.typedAddress(endpoint)), address)
+        }
     }
 
     @Test

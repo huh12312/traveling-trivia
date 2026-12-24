@@ -226,8 +226,10 @@ Then in the app choose **Host a game → Friends on a different network? → Hos
 and enter the address the tunnel printed (for example `https://my-pc.tailnet-name.ts.net`). Friends
 type the same address and the room code.
 
-Use the `https://` address. Without it (say, `my-server.example.com` through a port forwarded on your router) the
-connection is not encrypted, which the app points out below the address.
+Use the `https://` address. A public name typed without one, such as `my-server.example.com`, is connected to with
+encryption as well. If your server has none (say, through a port forwarded on your router), type `ws://` in front of the
+address, for example `ws://my-server.example.com:47600`; the connection is then not encrypted, which the app points out
+below the address. A bare public IP address is never encrypted, and the app says so too.
 
 | Setting (environment variable) | Default | What it does |
 |---|---|---|

@@ -64,11 +64,16 @@ object Net {
      * | `http://host`                | `ws://host:47600/ws`                  |
      * | `wss://host/path`            | `wss://host:443/path`                 |
      * | `https://host`               | `wss://host:443/ws`                   |
-     * | `trivia.example.com:443`     | `wss://trivia.example.com:443/ws`     |
+     * | `trivia.example.com`         | `wss://trivia.example.com:443/ws`     |
+     * | `trivia.example.com:8443`    | `wss://trivia.example.com:8443/ws`    |
+     * | `ws://trivia.example.com`    | `ws://trivia.example.com:47600/ws`    |
+     * | `203.0.113.7`                | `ws://203.0.113.7:47600/ws`           |
      *
-     * An address given as `wss` or `https` is only ever connected to with TLS. One without a scheme means plain `ws`, also when
-     * it is on the internet (see [Endpoint.isExposed]), because servers reached through a forwarded port have no TLS.
-     * Port 443 of a public host is the exception: nothing there would understand plain `ws`.
+     * An address given as `wss` or `https` is only ever connected to with TLS. One without a scheme means plain `ws` on the
+     * local network, over Tailscale (which encrypts by itself) and for a bare IP address, which cannot have a certificate.
+     * A name on the internet without a scheme means `wss`: nobody should have to know to ask for encryption. A server behind a
+     * forwarded port, without TLS, has to be given as `ws://`, and is then pointed out as such (see [Endpoint.isExposed]).
+     * Port 443 of a public address always means `wss` unless told otherwise: nothing there would understand plain `ws`.
      *
      * Returns null when the text cannot be an address.
      */
@@ -122,6 +127,7 @@ object Net {
             }
         }
 
+        if (schemeEnd < 0 && isPublic(host) && !isIpAddress(host)) secure = true
         val port = when (portText) {
             null -> if (secure) SECURE_PORT else DEFAULT_PORT
             else -> portText.toIntOrNull()?.takeIf { portText.length <= 5 && it in 1..65535 } ?: return null
@@ -131,6 +137,9 @@ object Net {
         val scheme = if (secure) "wss" else "ws"
         return Endpoint(url = "$scheme://$urlHost:$port$path", host = host.lowercase(), port = port, secure = secure)
     }
+
+    /** True if [input] names no scheme and is connected to with TLS all the same, which is worth telling whoever typed it. */
+    fun isEncryptedByDefault(input: String): Boolean = "://" !in input && parseAddress(input)?.secure == true
 
     private val ipv4Pattern = Regex("""(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})""")
 
@@ -177,7 +186,10 @@ object Net {
     internal fun typedAddress(endpoint: Endpoint): String {
         val host = if (':' in endpoint.host) "[${endpoint.host}]" else endpoint.host
         if (endpoint.secure) return if (endpoint.port == SECURE_PORT) "https://$host" else "https://$host:${endpoint.port}"
-        return if (endpoint.port == DEFAULT_PORT) host else "$host:${endpoint.port}"
+        val plain = if (endpoint.port == DEFAULT_PORT) host else "$host:${endpoint.port}"
+        // Without the scheme these would mean an encrypted connection.
+        val needsScheme = isPublic(endpoint.host) && (!isIpAddress(endpoint.host) || endpoint.port == SECURE_PORT)
+        return if (needsScheme) "ws://$plain" else plain
     }
 
     /**

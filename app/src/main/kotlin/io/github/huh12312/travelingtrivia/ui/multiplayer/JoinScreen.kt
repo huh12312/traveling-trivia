@@ -175,6 +175,7 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
                                 when {
                                     addressError -> R.string.join_address_error
                                     Net.parseAddress(address)?.isExposed == true -> R.string.address_not_encrypted
+                                    Net.isEncryptedByDefault(address) -> R.string.address_encrypted_by_default
                                     else -> R.string.join_address_support
                                 },
                             ))

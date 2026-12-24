@@ -358,6 +358,7 @@ private fun RoomServerCard(draft: HostServerDraft, valid: Boolean, onChange: (Ho
                                 when {
                                     showError -> R.string.setup_server_error
                                     Net.parseAddress(draft.address)?.isExposed == true -> R.string.address_not_encrypted
+                                    Net.isEncryptedByDefault(draft.address) -> R.string.address_encrypted_by_default
                                     else -> R.string.setup_server_support
                                 },
                             ))
