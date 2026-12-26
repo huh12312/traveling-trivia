@@ -102,6 +102,25 @@ class PaletteMathTest {
     }
 
     @Test
+    fun `calmed for a badge, neighbouring themes still differ and their icons still read`() {
+        val palettes = ThemePalettes.of(bundled.map { it to it })
+        val closest = shelves.flatMap { shelf -> shelf.flatMapIndexed { i, a -> shelf.drop(i + 1).map { b -> Triple(a, b, difference(rgb(palettes[a].calm), rgb(palettes[b].calm))) } } }
+            .minBy { it.third }
+        assertTrue(closest.third >= 0.055, "$closest")
+        // The icon on its own plate: a card with a breath of the icon's colour in it (ThemeBadge).
+        val cards = listOf(NeonColors.surface, NeonColors.surfaceContainer, NeonColors.surfaceContainerHigh, NeonColors.surfaceContainerHighest).map { rgb(it) }
+        for (id in bundled) {
+            val calm = rgb(palettes[id].calm)
+            for (card in cards) assertTrue(PaletteMath.contrast(calm, PaletteMath.mix(card, calm, 0.13)) >= 4.5, "$id on ${card.toString(16)}")
+        }
+        // Colourless stays colourless, and a calmed colour is weaker than the original.
+        assertEquals(0.0, PaletteMath.oklab(PaletteMath.calm(0x808080)).let { kotlin.math.hypot(it.second, it.third) }, 0.005)
+        val full = PaletteMath.oklab(0xFF28FF)
+        val soft = PaletteMath.oklab(PaletteMath.calm(0xFF28FF))
+        assertTrue(kotlin.math.hypot(soft.second, soft.third) < 0.7 * kotlin.math.hypot(full.second, full.third))
+    }
+
+    @Test
     fun `answer tiles read in both schemes`() {
         for (tile in AnswerTileStyle.entries) {
             for ((scheme, colors) in listOf(NeonColors to tile.dark, DaylightColors to tile.light)) {

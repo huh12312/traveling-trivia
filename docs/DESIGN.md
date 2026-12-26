@@ -73,8 +73,8 @@ colour. The badge is always filled.
 - No tile is green, so none reads as "correct" before the reveal. None is orange, which means "now".
 
 **Bundled themes [J].** On dark surfaces a theme's badge is one step of the surface with a breath of its colour, and the icon takes that colour
-*calmed*: same hue, saturation at most 0.55, lightness 0.75 (`PaletteMath.calm`). Fifty at full strength side by side are a rainbow; calmed, they are a set
-and still tell themes apart. The table's neon colour at full strength is for where one theme stands alone. On light surfaces the icon takes the
+*calmed*: six tenths of its strength and half as far from a shared brightness, measured in OKLab (`PaletteMath.calm`). Sixty at full strength side by side are a rainbow; calmed, they are a set,
+and themes under the same heading still differ, also the pale ones that differ by brightness and not by hue (`PaletteMathTest`). The table's neon colour at full strength is for where one theme stands alone. On light surfaces the icon takes the
 palette's first colour, over a breath of it. Every badge has the banner's two cuts in proportion to its size, and the same faint edge of its own colour.
 
 | Theme | Neon | Light palette (primary, dark, accent) | Icon |

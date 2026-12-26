@@ -87,18 +87,51 @@ object PaletteMath {
     }
 
     /**
-     * [rgb] as one of a set: the same hue at the brightness and strength every badge shares, so that a list of fifty themes reads
-     * as a family instead of a rainbow. Greys stay grey.
+     * [rgb] as one of a set: six tenths of its colour, and half as far from the brightness all badges share, so that a list of
+     * sixty themes reads as a family instead of a rainbow. Measured in OKLab, where equal steps look equal: two themes that differ
+     * at full strength still differ here, also when they differ by how pale they are and not by hue. Greys stay grey.
      */
     fun calm(rgb: Int): Int {
-        val r = (rgb shr 16 and 0xFF) / 255.0
-        val g = (rgb shr 8 and 0xFF) / 255.0
-        val b = (rgb and 0xFF) / 255.0
-        val max = maxOf(r, g, b)
-        val min = minOf(r, g, b)
-        val lightness = (max + min) / 2
-        val saturation = if (max == min) 0.0 else (max - min) / (1 - abs(2 * lightness - 1))
-        return hslToRgb(hueOf(rgb).toDouble(), minOf(saturation, 0.55), 0.75)
+        val (l, a, b) = oklab(rgb)
+        return fromOklab(CALM_LIGHTNESS + (l - CALM_LIGHTNESS) * 0.5, a * CALM_STRENGTH, b * CALM_STRENGTH)
+    }
+
+    private const val CALM_LIGHTNESS = 0.80
+    private const val CALM_STRENGTH = 0.6
+
+    private fun linear(c: Int): Double {
+        val v = c / 255.0
+        return if (v <= 0.04045) v / 12.92 else ((v + 0.055) / 1.055).pow(2.4)
+    }
+
+    /** OKLab (Ottosson, 2020): lightness 0..1, then green to red and blue to yellow. */
+    internal fun oklab(rgb: Int): Triple<Double, Double, Double> {
+        val r = linear(rgb shr 16 and 0xFF)
+        val g = linear(rgb shr 8 and 0xFF)
+        val b = linear(rgb and 0xFF)
+        val l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b)
+        val m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b)
+        val s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b)
+        return Triple(
+            0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+            1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+            0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s,
+        )
+    }
+
+    /** The sRGB colour nearest to an OKLab one; channels out of range are clipped. */
+    private fun fromOklab(lightness: Double, a: Double, b: Double): Int {
+        val l = (lightness + 0.3963377774 * a + 0.2158037573 * b).pow(3)
+        val m = (lightness - 0.1055613458 * a - 0.0638541728 * b).pow(3)
+        val s = (lightness - 0.0894841775 * a - 1.2914855480 * b).pow(3)
+        fun channel(v: Double): Int {
+            val c = v.coerceIn(0.0, 1.0)
+            val encoded = if (c <= 0.0031308) 12.92 * c else 1.055 * c.pow(1 / 2.4) - 0.055
+            return (encoded * 255).roundToInt().coerceIn(0, 255)
+        }
+        return (channel(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s) shl 16) or
+            (channel(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s) shl 8) or
+            channel(-0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s)
     }
 
     /** What a neon outline or icon encloses on a dark ground: the night with a breath of [neon] in it. */

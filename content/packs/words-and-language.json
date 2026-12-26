@@ -1,0 +1,3739 @@
+{
+  "id": "words-and-language",
+  "name": "Words & Language",
+  "category": "knowledge",
+  "description": "Word origins, idioms, grammar, scripts and the languages of the world.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "word-e-001",
+      "difficulty": "easy",
+      "prompt": "From which language did English borrow the words \"karaoke\", \"karate\" and \"sudoku\"?",
+      "answer": "Japanese",
+      "aliases": [],
+      "distractors": [
+        "Chinese",
+        "Korean",
+        "Thai"
+      ],
+      "fillIn": true,
+      "explanation": "\"Karaoke\" combines words for \"empty\" and \"orchestra\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-e-002",
+      "difficulty": "easy",
+      "prompt": "The \"-naut\" in \"astronaut\" comes from the Greek word for what?",
+      "answer": "Sailor",
+      "aliases": [],
+      "distractors": [
+        "Pilot",
+        "Traveler",
+        "Explorer"
+      ],
+      "fillIn": true,
+      "explanation": "The word was built on the pattern of \"aeronaut\", an air sailor.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-e-003",
+      "difficulty": "easy",
+      "prompt": "The name \"hippopotamus\" comes from Greek words meaning \"horse\" and what?",
+      "answer": "River",
+      "aliases": [],
+      "distractors": [
+        "Mud",
+        "Marsh",
+        "Giant"
+      ],
+      "fillIn": true,
+      "explanation": "Greek \"hippos\" means horse and \"potamos\" means river.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-e-004",
+      "difficulty": "easy",
+      "prompt": "\"Alphabet\" is made from \"alpha\" and the name of which other Greek letter?",
+      "answer": "Beta",
+      "aliases": [],
+      "distractors": [
+        "Gamma",
+        "Delta",
+        "Omega"
+      ],
+      "fillIn": false,
+      "explanation": "Alpha and beta are the first two letters of the Greek alphabet.",
+      "tags": [
+        "word-origins",
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-e-005",
+      "difficulty": "easy",
+      "prompt": "\"Goodbye\" is a shortened form of which old farewell?",
+      "answer": "God be with you",
+      "aliases": [],
+      "distractors": [
+        "Good day to you",
+        "Go by safely",
+        "May good befall you"
+      ],
+      "fillIn": false,
+      "explanation": "The \"good\" part was influenced by greetings such as \"good day\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-e-006",
+      "difficulty": "easy",
+      "prompt": "Which yellow flower's name comes from a French phrase meaning \"lion's tooth\"?",
+      "answer": "Dandelion",
+      "aliases": [],
+      "distractors": [
+        "Sunflower",
+        "Daffodil",
+        "Buttercup"
+      ],
+      "fillIn": true,
+      "explanation": "The French \"dent de lion\" is usually explained by the jagged, tooth-like edges of the leaves.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-e-007",
+      "difficulty": "easy",
+      "prompt": "From which African language did English borrow the word \"safari\"?",
+      "answer": "Swahili",
+      "aliases": [
+        "Kiswahili"
+      ],
+      "distractors": [
+        "Zulu",
+        "Yoruba",
+        "Hausa"
+      ],
+      "fillIn": true,
+      "explanation": "In that language the word means a journey, and it goes back to Arabic.",
+      "tags": [
+        "word-origins",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-008",
+      "difficulty": "easy",
+      "prompt": "What word describes someone who can use the right and left hands equally well?",
+      "answer": "Ambidextrous",
+      "aliases": [
+        "Ambidexterous"
+      ],
+      "distractors": [
+        "Ambivalent",
+        "Ambiguous",
+        "Amphibious"
+      ],
+      "fillIn": true,
+      "explanation": "The Latin parts of the word mean \"both\" and \"right-handed\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-009",
+      "difficulty": "easy",
+      "prompt": "What does a person with insomnia have trouble doing?",
+      "answer": "Sleeping",
+      "aliases": [
+        "Sleep",
+        "Falling asleep",
+        "Getting to sleep",
+        "Staying asleep"
+      ],
+      "distractors": [
+        "Eating",
+        "Remembering",
+        "Hearing"
+      ],
+      "fillIn": true,
+      "explanation": "The word comes from Latin \"somnus\", meaning sleep.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-010",
+      "difficulty": "easy",
+      "prompt": "How many languages does a trilingual person speak?",
+      "answer": "3",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "4",
+        "5"
+      ],
+      "fillIn": true,
+      "explanation": "The prefix \"tri-\" is also found in \"triangle\" and \"tricycle\".",
+      "tags": [
+        "meanings",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-011",
+      "difficulty": "easy",
+      "prompt": "What does a bibliophile love?",
+      "answer": "Books",
+      "aliases": [
+        "Reading books"
+      ],
+      "distractors": [
+        "Maps",
+        "Wine",
+        "Music"
+      ],
+      "fillIn": true,
+      "explanation": "Greek \"biblion\", also the root of \"Bible\", is combined here with a word for loving.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-012",
+      "difficulty": "easy",
+      "prompt": "In British English, how many days are there in a fortnight?",
+      "answer": "14",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "10",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "\"Fortnight\" is a shortened form of the Old English for \"fourteen nights\".",
+      "tags": [
+        "british-american",
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-013",
+      "difficulty": "easy",
+      "prompt": "What do you call a person who always expects the worst?",
+      "answer": "Pessimist",
+      "aliases": [],
+      "distractors": [
+        "Optimist",
+        "Perfectionist",
+        "Narcissist"
+      ],
+      "fillIn": true,
+      "explanation": "The word goes back to Latin \"pessimus\", meaning \"worst\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-014",
+      "difficulty": "easy",
+      "prompt": "What is an intense fear of spiders called?",
+      "answer": "Arachnophobia",
+      "aliases": [],
+      "distractors": [
+        "Claustrophobia",
+        "Agoraphobia",
+        "Hydrophobia"
+      ],
+      "fillIn": true,
+      "explanation": "In Greek myth Arachne was a weaver who was turned into a spider.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-015",
+      "difficulty": "easy",
+      "prompt": "What does the word \"stationery\", spelled with \"-ery\", mean?",
+      "answer": "Writing paper and envelopes",
+      "aliases": [],
+      "distractors": [
+        "Not moving",
+        "A row of train platforms",
+        "A police headquarters"
+      ],
+      "fillIn": false,
+      "explanation": "\"Stationary\", spelled with \"-ary\", describes something that is not moving.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-e-016",
+      "difficulty": "easy",
+      "prompt": "What part of speech is the word \"quickly\" in \"She ran quickly\"?",
+      "answer": "Adverb",
+      "aliases": [],
+      "distractors": [
+        "Adjective",
+        "Verb",
+        "Preposition"
+      ],
+      "fillIn": false,
+      "explanation": "It tells us how she ran. Many English words of this kind end in \"-ly\".",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-e-017",
+      "difficulty": "easy",
+      "prompt": "Which punctuation mark shows possession in \"the dog's bowl\"?",
+      "answer": "Apostrophe",
+      "aliases": [],
+      "distractors": [
+        "Comma",
+        "Hyphen",
+        "Colon"
+      ],
+      "fillIn": true,
+      "explanation": "The same mark shows missing letters in contractions such as \"don't\".",
+      "tags": [
+        "punctuation",
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-e-018",
+      "difficulty": "easy",
+      "prompt": "What do you call a word that names a person, place or thing?",
+      "answer": "Noun",
+      "aliases": [],
+      "distractors": [
+        "Adjective",
+        "Conjunction",
+        "Pronoun"
+      ],
+      "fillIn": true,
+      "explanation": "When the name is a particular one, such as \"London\" or \"Maria\", it is called \"proper\".",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-e-019",
+      "difficulty": "easy",
+      "prompt": "American English calls it a period. What do the British usually call the same punctuation mark?",
+      "answer": "Full stop",
+      "aliases": [
+        "Fullstop"
+      ],
+      "distractors": [
+        "Comma",
+        "Colon",
+        "Dash"
+      ],
+      "fillIn": true,
+      "explanation": "Telegrams once spelled out the word \"stop\" where a sentence ended.",
+      "tags": [
+        "british-american",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-e-020",
+      "difficulty": "easy",
+      "prompt": "What kind of letter does a written English sentence normally begin with?",
+      "answer": "A capital letter",
+      "aliases": [
+        "Capital",
+        "Upper case",
+        "Uppercase letter",
+        "Upper-case letter"
+      ],
+      "distractors": [
+        "A silent letter",
+        "A small letter",
+        "A double letter"
+      ],
+      "fillIn": true,
+      "explanation": "\"Upper case\" comes from the two cases in which printers kept their metal type.",
+      "tags": [
+        "punctuation",
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-e-021",
+      "difficulty": "easy",
+      "prompt": "If something is very expensive, the saying goes that it costs an arm and a what?",
+      "answer": "Leg",
+      "aliases": [],
+      "distractors": [
+        "Foot",
+        "Hand",
+        "Nose"
+      ],
+      "fillIn": true,
+      "explanation": "The phrase means a very large amount of money.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-022",
+      "difficulty": "easy",
+      "prompt": "When you ask someone to be patient, which animals do you tell them to hold?",
+      "answer": "Horses",
+      "aliases": [],
+      "distractors": [
+        "Dogs",
+        "Camels",
+        "Bulls"
+      ],
+      "fillIn": true,
+      "explanation": "The image is of a rider or driver keeping an animal in check.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-023",
+      "difficulty": "easy",
+      "prompt": "What are you wishing an actor when you say \"break a leg\"?",
+      "answer": "Good luck",
+      "aliases": [
+        "Luck"
+      ],
+      "distractors": [
+        "Get well soon",
+        "Goodbye",
+        "Happy birthday"
+      ],
+      "fillIn": true,
+      "explanation": "Theater superstition says that wishing a performer well directly has the opposite effect.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-024",
+      "difficulty": "easy",
+      "prompt": "According to the proverb, what should people who live in glass houses not throw?",
+      "answer": "Stones",
+      "aliases": [
+        "Stone",
+        "Rocks"
+      ],
+      "distractors": [
+        "Parties",
+        "Plates",
+        "Tantrums"
+      ],
+      "fillIn": true,
+      "explanation": "It warns people with faults of their own not to criticize others.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-025",
+      "difficulty": "easy",
+      "prompt": "In the saying about seeing your own fault in others, what does the pot call black?",
+      "answer": "The kettle",
+      "aliases": [],
+      "distractors": [
+        "The stove",
+        "The pan",
+        "The coal"
+      ],
+      "fillIn": true,
+      "explanation": "Both would have been blackened by the same cooking fire.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-026",
+      "difficulty": "easy",
+      "prompt": "Which city, according to the proverb, was not built in a day?",
+      "answer": "Rome",
+      "aliases": [],
+      "distractors": [
+        "Athens",
+        "Paris",
+        "London"
+      ],
+      "fillIn": true,
+      "explanation": "The proverb means that important work takes time.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-027",
+      "difficulty": "easy",
+      "prompt": "How often does something happen if it happens \"once in a blue moon\"?",
+      "answer": "Very rarely",
+      "aliases": [],
+      "distractors": [
+        "Every night",
+        "Once a month",
+        "Every full moon"
+      ],
+      "fillIn": false,
+      "explanation": "The name \"blue moon\" is also given to a second full moon in one calendar month.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-e-028",
+      "difficulty": "easy",
+      "prompt": "Which figure of speech compares two things using \"like\" or \"as\", such as \"as brave as a lion\"?",
+      "answer": "Simile",
+      "aliases": [],
+      "distractors": [
+        "Metaphor",
+        "Hyperbole",
+        "Alliteration"
+      ],
+      "fillIn": false,
+      "explanation": "The name comes from Latin \"similis\", meaning \"like\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-e-029",
+      "difficulty": "easy",
+      "prompt": "Rearrange the letters of \"listen\" and you can make which word that means \"making no sound\"?",
+      "answer": "Silent",
+      "aliases": [],
+      "distractors": [
+        "Tinsel",
+        "Enlist",
+        "Inlets"
+      ],
+      "fillIn": true,
+      "explanation": "\"Tinsel\", \"enlist\" and \"inlets\" use exactly the same six letters.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-e-030",
+      "difficulty": "easy",
+      "prompt": "In the tongue twister, what did Peter Piper pick a peck of?",
+      "answer": "Pickled peppers",
+      "aliases": [
+        "Peppers",
+        "Pickled pepper"
+      ],
+      "distractors": [
+        "Purple plums",
+        "Prickly pears",
+        "Potted palms"
+      ],
+      "fillIn": true,
+      "explanation": "Nearly every main word in the rhyme starts with the letter P.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-e-031",
+      "difficulty": "easy",
+      "prompt": "Which word do you get if you spell \"drawer\" backward?",
+      "answer": "Reward",
+      "aliases": [],
+      "distractors": [
+        "Warder",
+        "Redraw",
+        "Warred"
+      ],
+      "fillIn": true,
+      "explanation": "A word that spells a different word in reverse is sometimes called a semordnilap.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-e-032",
+      "difficulty": "easy",
+      "prompt": "What is a joke that plays on two meanings of a word, or on words that sound alike?",
+      "answer": "Pun",
+      "aliases": [
+        "Play on words"
+      ],
+      "distractors": [
+        "Riddle",
+        "Limerick",
+        "Proverb"
+      ],
+      "fillIn": true,
+      "explanation": "Shakespeare's plays are full of them.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-e-033",
+      "difficulty": "easy",
+      "prompt": "Which alphabet is used to write Russian?",
+      "answer": "Cyrillic",
+      "aliases": [
+        "Cyrillic alphabet",
+        "Cyrillic script",
+        "Russian alphabet"
+      ],
+      "distractors": [
+        "Greek",
+        "Latin",
+        "Armenian"
+      ],
+      "fillIn": true,
+      "explanation": "Bulgarian and Ukrainian are written with versions of the same alphabet.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-e-034",
+      "difficulty": "easy",
+      "prompt": "In which direction are Arabic and Hebrew normally written?",
+      "answer": "Right to left",
+      "aliases": [],
+      "distractors": [
+        "Left to right",
+        "Top to bottom",
+        "Bottom to top"
+      ],
+      "fillIn": false,
+      "explanation": "Numbers inside the text are written the other way.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-e-035",
+      "difficulty": "easy",
+      "prompt": "What is the picture-like writing carved on ancient Egyptian temples called?",
+      "answer": "Hieroglyphs",
+      "aliases": [
+        "Hieroglyphics",
+        "Hieroglyph",
+        "Hieroglyphic writing"
+      ],
+      "distractors": [
+        "Cuneiform",
+        "Runes",
+        "Kanji"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from Greek words meaning \"sacred carving\".",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-e-036",
+      "difficulty": "easy",
+      "prompt": "What does a person sending a message by semaphore usually hold?",
+      "answer": "Flags",
+      "aliases": [
+        "Flag",
+        "Two flags"
+      ],
+      "distractors": [
+        "Mirrors",
+        "Drums",
+        "Ropes"
+      ],
+      "fillIn": true,
+      "explanation": "The position of the sender's two arms shows each letter.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-e-037",
+      "difficulty": "easy",
+      "prompt": "Which month's name is a code word in the NATO phonetic alphabet?",
+      "answer": "November",
+      "aliases": [],
+      "distractors": [
+        "April",
+        "August",
+        "March"
+      ],
+      "fillIn": true,
+      "explanation": "It stands for the letter N and comes between Mike and Oscar.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-e-038",
+      "difficulty": "easy",
+      "prompt": "What is the official language of Brazil?",
+      "answer": "Portuguese",
+      "aliases": [
+        "Brazilian Portuguese"
+      ],
+      "distractors": [
+        "Spanish",
+        "Italian",
+        "French"
+      ],
+      "fillIn": true,
+      "explanation": "Angola and Mozambique in Africa have the same official language.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-039",
+      "difficulty": "easy",
+      "prompt": "Which Pacific island language gave English the greeting \"aloha\"?",
+      "answer": "Hawaiian",
+      "aliases": [],
+      "distractors": [
+        "Samoan",
+        "Fijian",
+        "Maori"
+      ],
+      "fillIn": true,
+      "explanation": "The word can mean love or affection as well as hello and farewell.",
+      "tags": [
+        "languages",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-e-040",
+      "difficulty": "easy",
+      "prompt": "When you count in Spanish, which word comes after \"uno, dos\"?",
+      "answer": "Tres",
+      "aliases": [],
+      "distractors": [
+        "Cuatro",
+        "Cinco",
+        "Seis"
+      ],
+      "fillIn": true,
+      "explanation": "The next two numbers are \"cuatro\" and \"cinco\".",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-041",
+      "difficulty": "easy",
+      "prompt": "What do the letters ASL stand for in the name of a language used by many deaf people?",
+      "answer": "American Sign Language",
+      "aliases": [],
+      "distractors": [
+        "Advanced Speech Learning",
+        "American Symbol Lessons",
+        "Automatic Speech Lettering"
+      ],
+      "fillIn": true,
+      "explanation": "It has its own grammar and is not a word-for-word version of English.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-042",
+      "difficulty": "easy",
+      "prompt": "Catalan is spoken in which Spanish city, the largest city in Catalonia?",
+      "answer": "Barcelona",
+      "aliases": [],
+      "distractors": [
+        "Seville",
+        "Granada",
+        "Bilbao"
+      ],
+      "fillIn": true,
+      "explanation": "Catalan is official there alongside Spanish.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-043",
+      "difficulty": "easy",
+      "prompt": "Which form of Chinese is the basis of the official standard language of mainland China?",
+      "answer": "Mandarin",
+      "aliases": [
+        "Mandarin Chinese"
+      ],
+      "distractors": [
+        "Cantonese",
+        "Hakka",
+        "Hokkien"
+      ],
+      "fillIn": true,
+      "explanation": "The standard form is called Putonghua in China, meaning \"common speech\".",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-044",
+      "difficulty": "easy",
+      "prompt": "Hebrew is an official language of which country?",
+      "answer": "Israel",
+      "aliases": [],
+      "distractors": [
+        "Lebanon",
+        "Jordan",
+        "Egypt"
+      ],
+      "fillIn": true,
+      "explanation": "Hebrew was revived as an everyday spoken language in the late 19th and early 20th centuries.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-e-045",
+      "difficulty": "easy",
+      "prompt": "Which kind of reference book lists words with similar meanings together?",
+      "answer": "Thesaurus",
+      "aliases": [],
+      "distractors": [
+        "Atlas",
+        "Almanac",
+        "Encyclopedia"
+      ],
+      "fillIn": true,
+      "explanation": "Its name goes back to a Greek word for a treasure or storehouse.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-e-046",
+      "difficulty": "easy",
+      "prompt": "Which university's name is on the English dictionary known as the OED?",
+      "answer": "Oxford",
+      "aliases": [
+        "Oxford University",
+        "University of Oxford"
+      ],
+      "distractors": [
+        "Cambridge",
+        "Harvard",
+        "Yale"
+      ],
+      "fillIn": true,
+      "explanation": "The full work records how words have been used over centuries, with dated quotations.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-e-047",
+      "difficulty": "easy",
+      "prompt": "What do Americans call the vehicle that the British call a lorry?",
+      "answer": "Truck",
+      "aliases": [],
+      "distractors": [
+        "Bus",
+        "Tractor",
+        "Ambulance"
+      ],
+      "fillIn": true,
+      "explanation": "A British \"articulated lorry\" is an American \"tractor-trailer\".",
+      "tags": [
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-e-048",
+      "difficulty": "easy",
+      "prompt": "What do the British call the machine that Americans call an elevator?",
+      "answer": "Lift",
+      "aliases": [],
+      "distractors": [
+        "Ramp",
+        "Ladder",
+        "Crane"
+      ],
+      "fillIn": true,
+      "explanation": "In both countries, a moving staircase is called an escalator.",
+      "tags": [
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-e-049",
+      "difficulty": "easy",
+      "prompt": "Which letter appears in the British spelling of \"colour\" but not in the American spelling?",
+      "answer": "U",
+      "aliases": [],
+      "distractors": [
+        "E",
+        "R",
+        "W"
+      ],
+      "fillIn": true,
+      "explanation": "The same difference is seen in \"flavour\" and \"flavor\", and in \"honour\" and \"honor\".",
+      "tags": [
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-e-050",
+      "difficulty": "easy",
+      "prompt": "What do Americans call the knitted garment that the British call a jumper?",
+      "answer": "Sweater",
+      "aliases": [],
+      "distractors": [
+        "Vest",
+        "Scarf",
+        "Mitten"
+      ],
+      "fillIn": true,
+      "explanation": "In American English, a \"jumper\" is usually a sleeveless dress worn over a blouse.",
+      "tags": [
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-m-001",
+      "difficulty": "medium",
+      "prompt": "\"Disaster\" goes back to words meaning \"bad\" and what object in the sky?",
+      "answer": "Star",
+      "aliases": [],
+      "distractors": [
+        "Moon",
+        "Sun",
+        "Cloud"
+      ],
+      "fillIn": true,
+      "explanation": "It reached English through French from Italian \"disastro\", with the idea of being ill-starred.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-002",
+      "difficulty": "medium",
+      "prompt": "The word \"muscle\" comes from a Latin word meaning \"little\" what?",
+      "answer": "Mouse",
+      "aliases": [],
+      "distractors": [
+        "Snake",
+        "Rope",
+        "Fish"
+      ],
+      "fillIn": false,
+      "explanation": "The Latin word is \"musculus\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-003",
+      "difficulty": "medium",
+      "prompt": "The word \"window\" comes from Old Norse words meaning \"wind\" and what?",
+      "answer": "Eye",
+      "aliases": [],
+      "distractors": [
+        "Door",
+        "Wall",
+        "Mouth"
+      ],
+      "fillIn": true,
+      "explanation": "The Old Norse word was \"vindauga\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-004",
+      "difficulty": "medium",
+      "prompt": "\"Candidate\" comes from a Latin word describing clothes of which color?",
+      "answer": "White",
+      "aliases": [],
+      "distractors": [
+        "Purple",
+        "Red",
+        "Gold"
+      ],
+      "fillIn": true,
+      "explanation": "Romans seeking office wore specially whitened togas.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Aztec language is the source of the words \"tomato\", \"avocado\" and \"coyote\"?",
+      "answer": "Nahuatl",
+      "aliases": [],
+      "distractors": [
+        "Quechua",
+        "Guarani",
+        "Aymara"
+      ],
+      "fillIn": true,
+      "explanation": "The words passed through Spanish on their way into English.",
+      "tags": [
+        "word-origins",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-006",
+      "difficulty": "medium",
+      "prompt": "English took \"karma\", \"nirvana\" and \"mantra\" from which ancient language of India?",
+      "answer": "Sanskrit",
+      "aliases": [],
+      "distractors": [
+        "Pali",
+        "Tamil",
+        "Prakrit"
+      ],
+      "fillIn": true,
+      "explanation": "Many Hindu scriptures, including the Vedas, are in forms of this language.",
+      "tags": [
+        "word-origins",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-007",
+      "difficulty": "medium",
+      "prompt": "From which Scandinavian language did English borrow \"ski\", \"fjord\" and \"slalom\"?",
+      "answer": "Norwegian",
+      "aliases": [],
+      "distractors": [
+        "Danish",
+        "Icelandic",
+        "Faroese"
+      ],
+      "fillIn": true,
+      "explanation": "\"Slalom\" is made of words for \"sloping\" and \"track\".",
+      "tags": [
+        "word-origins",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-008",
+      "difficulty": "medium",
+      "prompt": "Which word for a refusal to deal with someone comes from a land agent in 1880s Ireland?",
+      "answer": "Boycott",
+      "aliases": [],
+      "distractors": [
+        "Embargo",
+        "Picket",
+        "Sanction"
+      ],
+      "fillIn": true,
+      "explanation": "Tenants refused to have any dealings with Captain Charles, the agent, in a dispute over rents.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-009",
+      "difficulty": "medium",
+      "prompt": "What did the Old English word \"were\" mean, as in \"werewolf\"?",
+      "answer": "Man",
+      "aliases": [
+        "Male human",
+        "Adult man",
+        "A man",
+        "Human"
+      ],
+      "distractors": [
+        "Moon",
+        "Night",
+        "Hair"
+      ],
+      "fillIn": false,
+      "explanation": "\"Wolf\" is the second part of the word.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-010",
+      "difficulty": "medium",
+      "prompt": "Which word beginning with U means \"seeming to be everywhere at once\"?",
+      "answer": "Ubiquitous",
+      "aliases": [],
+      "distractors": [
+        "Unanimous",
+        "Unequivocal",
+        "Unilateral"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from Latin \"ubique\", meaning \"everywhere\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-011",
+      "difficulty": "medium",
+      "prompt": "Which word beginning with P means putting off things that you ought to do?",
+      "answer": "Procrastination",
+      "aliases": [
+        "Procrastinating",
+        "Procrastinate"
+      ],
+      "distractors": [
+        "Prevarication",
+        "Proliferation",
+        "Premeditation"
+      ],
+      "fillIn": true,
+      "explanation": "The word contains Latin \"cras\", meaning \"tomorrow\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-012",
+      "difficulty": "medium",
+      "prompt": "In which decade of life is an octogenarian?",
+      "answer": "Their eighties",
+      "aliases": [
+        "Eighties",
+        "80s",
+        "His eighties",
+        "Her eighties"
+      ],
+      "distractors": [
+        "Their sixties",
+        "Their seventies",
+        "Their nineties"
+      ],
+      "fillIn": true,
+      "explanation": "A person of 70 to 79 is a septuagenarian, and one of 90 to 99 is a nonagenarian.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-013",
+      "difficulty": "medium",
+      "prompt": "What is the study of where words come from called?",
+      "answer": "Etymology",
+      "aliases": [],
+      "distractors": [
+        "Entomology",
+        "Ecology",
+        "Ethnology"
+      ],
+      "fillIn": false,
+      "explanation": "The similar word \"entomology\" is the study of insects.",
+      "tags": [
+        "meanings",
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-m-014",
+      "difficulty": "medium",
+      "prompt": "Which word for a generous giver to good causes comes from Greek words meaning \"loving mankind\"?",
+      "answer": "Philanthropist",
+      "aliases": [],
+      "distractors": [
+        "Misanthrope",
+        "Philosopher",
+        "Philatelist"
+      ],
+      "fillIn": true,
+      "explanation": "A misanthrope is someone who dislikes people in general.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-015",
+      "difficulty": "medium",
+      "prompt": "Triskaidekaphobia is the fear of which number?",
+      "answer": "13",
+      "aliases": [],
+      "distractors": [
+        "7",
+        "4",
+        "666"
+      ],
+      "fillIn": true,
+      "explanation": "The word is built from the Greek for that number.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-016",
+      "difficulty": "medium",
+      "prompt": "What does the verb \"complement\", spelled with an E in the middle, mean?",
+      "answer": "To complete or go well with",
+      "aliases": [],
+      "distractors": [
+        "To praise",
+        "To complain about",
+        "To compete with"
+      ],
+      "fillIn": false,
+      "explanation": "\"Compliment\", spelled with an I, is the word for praise.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-017",
+      "difficulty": "medium",
+      "prompt": "Which word beginning with E means \"lasting for only a very short time\"?",
+      "answer": "Ephemeral",
+      "aliases": [],
+      "distractors": [
+        "Eternal",
+        "Esoteric",
+        "Erudite"
+      ],
+      "fillIn": true,
+      "explanation": "The Greek word behind it meant \"lasting a day\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-m-018",
+      "difficulty": "medium",
+      "prompt": "What do you call words such as \"and\", \"but\" and \"or\", which join parts of a sentence?",
+      "answer": "Conjunctions",
+      "aliases": [
+        "Conjunction",
+        "Connectives"
+      ],
+      "distractors": [
+        "Prepositions",
+        "Interjections",
+        "Pronouns"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from Latin for \"joining together\".",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-m-019",
+      "difficulty": "medium",
+      "prompt": "Which punctuation mark is made of a dot above a comma?",
+      "answer": "Semicolon",
+      "aliases": [
+        "Semi-colon"
+      ],
+      "distractors": [
+        "Ellipsis",
+        "Hyphen",
+        "Apostrophe"
+      ],
+      "fillIn": true,
+      "explanation": "It can link two closely related statements in one sentence.",
+      "tags": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-m-020",
+      "difficulty": "medium",
+      "prompt": "What are the three dots that show words have been left out called?",
+      "answer": "Ellipsis",
+      "aliases": [],
+      "distractors": [
+        "Parenthesis",
+        "Asterisk",
+        "Umlaut"
+      ],
+      "fillIn": false,
+      "explanation": "The name comes from a Greek word meaning \"a falling short\".",
+      "tags": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-m-021",
+      "difficulty": "medium",
+      "prompt": "What kind of noun, such as \"flock\", \"team\" or \"herd\", names a group?",
+      "answer": "Collective",
+      "aliases": [
+        "Collective noun",
+        "Group noun"
+      ],
+      "distractors": [
+        "Abstract",
+        "Proper",
+        "Compound"
+      ],
+      "fillIn": true,
+      "explanation": "British English often uses a plural verb with such words, as in \"the team are playing\".",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-m-022",
+      "difficulty": "medium",
+      "prompt": "What do Americans call the punctuation marks that the British often call round brackets?",
+      "answer": "Parentheses",
+      "aliases": [
+        "Parenthesis",
+        "Parens"
+      ],
+      "distractors": [
+        "Braces",
+        "Quotation marks",
+        "Hyphens"
+      ],
+      "fillIn": true,
+      "explanation": "In American English, \"brackets\" on its own usually means the square ones.",
+      "tags": [
+        "british-american",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-m-023",
+      "difficulty": "medium",
+      "prompt": "What two-word name do the British often use for quotation marks?",
+      "answer": "Inverted commas",
+      "aliases": [
+        "Inverted comma",
+        "Speech marks"
+      ],
+      "distractors": [
+        "Square brackets",
+        "Full stops",
+        "Bullet points"
+      ],
+      "fillIn": true,
+      "explanation": "Single marks are common for quotations in British books, and double marks in American ones.",
+      "tags": [
+        "british-american",
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-m-024",
+      "difficulty": "medium",
+      "prompt": "Which language opens a question with an upside-down question mark?",
+      "answer": "Spanish",
+      "aliases": [],
+      "distractors": [
+        "Italian",
+        "Polish",
+        "German"
+      ],
+      "fillIn": true,
+      "explanation": "Exclamations in this language open with an upside-down exclamation point.",
+      "tags": [
+        "punctuation",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-025",
+      "difficulty": "medium",
+      "prompt": "In which Shakespeare play is jealousy called \"the green-eyed monster\"?",
+      "answer": "Othello",
+      "aliases": [],
+      "distractors": [
+        "Macbeth",
+        "King Lear",
+        "Twelfth Night"
+      ],
+      "fillIn": true,
+      "explanation": "Iago speaks the words while he is making the title character jealous.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-m-026",
+      "difficulty": "medium",
+      "prompt": "The phrase \"sour grapes\" comes from an Aesop fable about which animal?",
+      "answer": "Fox",
+      "aliases": [],
+      "distractors": [
+        "Crow",
+        "Goat",
+        "Bear"
+      ],
+      "fillIn": true,
+      "explanation": "The animal cannot reach the fruit and decides that it was not worth having.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-m-027",
+      "difficulty": "medium",
+      "prompt": "Which animal, if it is white, is a costly possession that nobody really wants?",
+      "answer": "Elephant",
+      "aliases": [],
+      "distractors": [
+        "Peacock",
+        "Horse",
+        "Tiger"
+      ],
+      "fillIn": true,
+      "explanation": "The story behind the phrase is that kings of Siam gave the animals to courtiers they wished to ruin.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-m-028",
+      "difficulty": "medium",
+      "prompt": "The British talk of skeletons in the cupboard. Where do Americans usually keep theirs?",
+      "answer": "In the closet",
+      "aliases": [
+        "Closet"
+      ],
+      "distractors": [
+        "In the attic",
+        "In the basement",
+        "In the garage"
+      ],
+      "fillIn": true,
+      "explanation": "Either way, the skeleton is an embarrassing secret.",
+      "tags": [
+        "british-american",
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-m-029",
+      "difficulty": "medium",
+      "prompt": "In an American phrase made popular by a comic strip, whom do people try to keep up with?",
+      "answer": "The Joneses",
+      "aliases": [
+        "Joneses",
+        "Jones",
+        "The Jones family"
+      ],
+      "distractors": [
+        "The Smiths",
+        "The Browns",
+        "The Millers"
+      ],
+      "fillIn": true,
+      "explanation": "Pop Momand's newspaper strip Keeping Up with the Joneses began in 1913.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-m-030",
+      "difficulty": "medium",
+      "prompt": "In Britain, what does someone mean by adding \"and Bob's your uncle\"?",
+      "answer": "And there you have it",
+      "aliases": [],
+      "distractors": [
+        "And don't tell anyone",
+        "And nobody knows why",
+        "And you owe me one"
+      ],
+      "fillIn": false,
+      "explanation": "It often follows a set of simple instructions.",
+      "tags": [
+        "idioms",
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-m-031",
+      "difficulty": "medium",
+      "prompt": "What is a phrase that joins opposite ideas, such as \"deafening silence\", called?",
+      "answer": "Oxymoron",
+      "aliases": [],
+      "distractors": [
+        "Tautology",
+        "Euphemism",
+        "Metaphor"
+      ],
+      "fillIn": true,
+      "explanation": "The word itself joins Greek words meaning \"sharp\" and \"dull\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-m-032",
+      "difficulty": "medium",
+      "prompt": "Lewis Carroll's word \"chortle\" is probably a blend of \"snort\" and which other word?",
+      "answer": "Chuckle",
+      "aliases": [],
+      "distractors": [
+        "Giggle",
+        "Whistle",
+        "Hurtle"
+      ],
+      "fillIn": true,
+      "explanation": "It first appeared in the poem \"Jabberwocky\".",
+      "tags": [
+        "wordplay",
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-m-033",
+      "difficulty": "medium",
+      "prompt": "How many lines does a traditional limerick have?",
+      "answer": "5",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "6",
+        "8"
+      ],
+      "fillIn": true,
+      "explanation": "The usual rhyme scheme is AABBA.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-m-034",
+      "difficulty": "medium",
+      "prompt": "What are words such as \"flour\" and \"flower\", which sound the same, called?",
+      "answer": "Homophones",
+      "aliases": [],
+      "distractors": [
+        "Synonyms",
+        "Antonyms",
+        "Acronyms"
+      ],
+      "fillIn": false,
+      "explanation": "The name comes from Greek words meaning \"same\" and \"sound\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-m-035",
+      "difficulty": "medium",
+      "prompt": "\"Ghoti\" is a joke respelling of which common word, using odd English spellings?",
+      "answer": "Fish",
+      "aliases": [],
+      "distractors": [
+        "Goat",
+        "Ghost",
+        "Photo"
+      ],
+      "fillIn": true,
+      "explanation": "It takes the \"gh\" of \"tough\", the \"o\" of \"women\" and the \"ti\" of \"nation\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-m-036",
+      "difficulty": "medium",
+      "prompt": "What is the repeating of a sound at the start of nearby words, as in \"wild and windy\", called?",
+      "answer": "Alliteration",
+      "aliases": [],
+      "distractors": [
+        "Assonance",
+        "Personification",
+        "Repartee"
+      ],
+      "fillIn": true,
+      "explanation": "Old English poetry used this effect rather than rhyme to hold its lines together.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-m-037",
+      "difficulty": "medium",
+      "prompt": "How many dots are there in a standard Braille cell?",
+      "answer": "6",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "8",
+        "9"
+      ],
+      "fillIn": true,
+      "explanation": "The dots are set in two columns of three.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-m-038",
+      "difficulty": "medium",
+      "prompt": "What are the angular letters carved by Vikings on stones called?",
+      "answer": "Runes",
+      "aliases": [
+        "Rune",
+        "Runic",
+        "Futhark"
+      ],
+      "distractors": [
+        "Glyphs",
+        "Kanji",
+        "Logograms"
+      ],
+      "fillIn": true,
+      "explanation": "Their alphabet is known as the futhark, after its first six letters.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-m-039",
+      "difficulty": "medium",
+      "prompt": "What are the Chinese-derived characters used in Japanese writing called?",
+      "answer": "Kanji",
+      "aliases": [],
+      "distractors": [
+        "Hiragana",
+        "Katakana",
+        "Hangul"
+      ],
+      "fillIn": true,
+      "explanation": "They are used together with two sets of syllable signs.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-m-040",
+      "difficulty": "medium",
+      "prompt": "Which letter is a single dot in international Morse code?",
+      "answer": "E",
+      "aliases": [],
+      "distractors": [
+        "T",
+        "A",
+        "S"
+      ],
+      "fillIn": true,
+      "explanation": "A single dash is the letter T.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-m-041",
+      "difficulty": "medium",
+      "prompt": "Which international language did L. L. Zamenhof publish in 1887?",
+      "answer": "Esperanto",
+      "aliases": [],
+      "distractors": [
+        "Interlingua",
+        "Novial",
+        "Lojban"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from the pen name Zamenhof used, meaning \"one who hopes\".",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-042",
+      "difficulty": "medium",
+      "prompt": "Which language of northern Spain and southwestern France has no proven relatives?",
+      "answer": "Basque",
+      "aliases": [
+        "Euskara",
+        "Euskera"
+      ],
+      "distractors": [
+        "Galician",
+        "Occitan",
+        "Asturian"
+      ],
+      "fillIn": true,
+      "explanation": "Linguists call such a language an isolate.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-043",
+      "difficulty": "medium",
+      "prompt": "Which family name is given to the languages that grew out of spoken Latin?",
+      "answer": "Romance languages",
+      "aliases": [
+        "Romance"
+      ],
+      "distractors": [
+        "Germanic languages",
+        "Slavic languages",
+        "Celtic languages"
+      ],
+      "fillIn": true,
+      "explanation": "French, Italian and Romanian are among them.",
+      "tags": [
+        "languages",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-m-044",
+      "difficulty": "medium",
+      "prompt": "German, French, Italian and Romansh are the national languages of which country?",
+      "answer": "Switzerland",
+      "aliases": [],
+      "distractors": [
+        "Belgium",
+        "Austria",
+        "Luxembourg"
+      ],
+      "fillIn": true,
+      "explanation": "The country's constitution names all four.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-045",
+      "difficulty": "medium",
+      "prompt": "Farsi is another name for which language?",
+      "answer": "Persian",
+      "aliases": [
+        "Iranian Persian"
+      ],
+      "distractors": [
+        "Kurdish",
+        "Pashto",
+        "Arabic"
+      ],
+      "fillIn": true,
+      "explanation": "The poets Hafez and Rumi wrote in it.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-m-046",
+      "difficulty": "medium",
+      "prompt": "Afrikaans developed mainly from which European language?",
+      "answer": "Dutch",
+      "aliases": [],
+      "distractors": [
+        "German",
+        "Danish",
+        "English"
+      ],
+      "fillIn": true,
+      "explanation": "Settlers brought the parent language to the Cape in the 17th century.",
+      "tags": [
+        "languages",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-m-047",
+      "difficulty": "medium",
+      "prompt": "Who published A Dictionary of the English Language in London in 1755?",
+      "answer": "Samuel Johnson",
+      "aliases": [
+        "Dr Johnson",
+        "Doctor Johnson",
+        "Dr Samuel Johnson",
+        "Johnson"
+      ],
+      "distractors": [
+        "Jonathan Swift",
+        "James Boswell",
+        "Daniel Defoe"
+      ],
+      "fillIn": true,
+      "explanation": "He illustrated his definitions with quotations from literature.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-m-048",
+      "difficulty": "medium",
+      "prompt": "Which American published An American Dictionary of the English Language in 1828?",
+      "answer": "Noah Webster",
+      "aliases": [
+        "Webster"
+      ],
+      "distractors": [
+        "Benjamin Franklin",
+        "Washington Irving",
+        "Joseph Worcester"
+      ],
+      "fillIn": true,
+      "explanation": "The Merriam brothers bought the rights to the work after he died.",
+      "tags": [
+        "dictionaries",
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-m-049",
+      "difficulty": "medium",
+      "prompt": "What do you call a person who writes or edits dictionaries?",
+      "answer": "Lexicographer",
+      "aliases": [],
+      "distractors": [
+        "Cartographer",
+        "Calligrapher",
+        "Stenographer"
+      ],
+      "fillIn": true,
+      "explanation": "The Greek \"lexikon\" in the word means a word book.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-m-050",
+      "difficulty": "medium",
+      "prompt": "What is the English of Geoffrey Chaucer's time called by scholars?",
+      "answer": "Middle English",
+      "aliases": [],
+      "distractors": [
+        "Old English",
+        "Early Modern English",
+        "Anglo-Norman"
+      ],
+      "fillIn": true,
+      "explanation": "This stage of the language is usually dated from about 1100 to 1500.",
+      "tags": [
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-001",
+      "difficulty": "hard",
+      "prompt": "The word \"coach\", for a kind of carriage, comes from a village in which country?",
+      "answer": "Hungary",
+      "aliases": [],
+      "distractors": [
+        "Germany",
+        "France",
+        "Poland"
+      ],
+      "fillIn": true,
+      "explanation": "The village is Kocs, and the word reached English through German and French.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-002",
+      "difficulty": "hard",
+      "prompt": "The word \"taboo\" was recorded by James Cook in the 1770s from which Pacific language?",
+      "answer": "Tongan",
+      "aliases": [],
+      "distractors": [
+        "Fijian",
+        "Maori",
+        "Tahitian"
+      ],
+      "fillIn": true,
+      "explanation": "The original word meant something forbidden or set apart. Related words are found across Polynesia.",
+      "tags": [
+        "word-origins",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-003",
+      "difficulty": "hard",
+      "prompt": "Before it meant a hint in a mystery, a \"clue\" was a ball of what?",
+      "answer": "Thread",
+      "aliases": [
+        "Yarn",
+        "String",
+        "Twine",
+        "Ball of thread"
+      ],
+      "distractors": [
+        "Wax",
+        "Clay",
+        "Snow"
+      ],
+      "fillIn": true,
+      "explanation": "The modern sense comes from the ball that guided Theseus out of the Labyrinth in Greek myth.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-004",
+      "difficulty": "hard",
+      "prompt": "The word \"nice\" goes back to Latin \"nescius\", with what meaning?",
+      "answer": "Ignorant",
+      "aliases": [
+        "Not knowing",
+        "Unknowing",
+        "Unaware"
+      ],
+      "distractors": [
+        "Gentle",
+        "Tidy",
+        "Generous"
+      ],
+      "fillIn": true,
+      "explanation": "In medieval English \"nice\" meant foolish. The friendly sense is much later.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-005",
+      "difficulty": "hard",
+      "prompt": "Which letter did \"apron\", \"adder\" and \"umpire\" all lose from the front?",
+      "answer": "N",
+      "aliases": [],
+      "distractors": [
+        "H",
+        "S",
+        "P"
+      ],
+      "fillIn": true,
+      "explanation": "People heard \"a napron\" as \"an apron\", and the new form stuck.",
+      "tags": [
+        "word-origins",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-006",
+      "difficulty": "hard",
+      "prompt": "The word \"pedigree\" comes from a French phrase for the foot of which bird?",
+      "answer": "Crane",
+      "aliases": [],
+      "distractors": [
+        "Heron",
+        "Eagle",
+        "Goose"
+      ],
+      "fillIn": true,
+      "explanation": "Lines on a family tree were thought to look like the bird's footprint.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-007",
+      "difficulty": "hard",
+      "prompt": "The word \"galaxy\" goes back to the Greek word for which drink?",
+      "answer": "Milk",
+      "aliases": [],
+      "distractors": [
+        "Wine",
+        "Water",
+        "Honey"
+      ],
+      "fillIn": true,
+      "explanation": "The word was first used of the pale band of light seen across the night sky.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-008",
+      "difficulty": "hard",
+      "prompt": "Which word for an unstoppable force comes from the name of a Hindu god worshipped at Puri?",
+      "answer": "Juggernaut",
+      "aliases": [],
+      "distractors": [
+        "Leviathan",
+        "Titan",
+        "Behemoth"
+      ],
+      "fillIn": true,
+      "explanation": "The god is Jagannath, whose image is drawn on a huge chariot at a yearly festival.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-009",
+      "difficulty": "hard",
+      "prompt": "Which word for a dark outline comes from an 18th-century French finance minister?",
+      "answer": "Silhouette",
+      "aliases": [],
+      "distractors": [
+        "Cameo",
+        "Profile",
+        "Vignette"
+      ],
+      "fillIn": true,
+      "explanation": "Étienne de Silhouette held the post for only a few months in 1759.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-010",
+      "difficulty": "hard",
+      "prompt": "In the word \"cobweb\", the \"cob\" comes from an old word for what?",
+      "answer": "Spider",
+      "aliases": [
+        "A spider",
+        "Spiders"
+      ],
+      "distractors": [
+        "Corner",
+        "Dust",
+        "Horse"
+      ],
+      "fillIn": true,
+      "explanation": "In Middle English the creature was called a \"coppe\" or \"attercop\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-011",
+      "difficulty": "hard",
+      "prompt": "The word \"lord\" goes back to Old English words meaning the guardian of which food?",
+      "answer": "Bread",
+      "aliases": [
+        "Loaf",
+        "Loaves",
+        "A loaf"
+      ],
+      "distractors": [
+        "Honey",
+        "Meat",
+        "Cheese"
+      ],
+      "fillIn": true,
+      "explanation": "The Old English word was \"hlāford\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-012",
+      "difficulty": "hard",
+      "prompt": "Which word is popularly but wrongly said to come from \"port out, starboard home\"?",
+      "answer": "Posh",
+      "aliases": [],
+      "distractors": [
+        "Ship",
+        "Snob",
+        "Toff"
+      ],
+      "fillIn": true,
+      "explanation": "No evidence supports that story, and dictionaries do not agree on where the word really comes from.",
+      "tags": [
+        "word-origins",
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-h-013",
+      "difficulty": "hard",
+      "prompt": "The word \"noon\" goes back to the Latin word for which numbered hour of the day?",
+      "answer": "Ninth",
+      "aliases": [
+        "Nine",
+        "9",
+        "9th",
+        "Ninth hour",
+        "The ninth hour"
+      ],
+      "distractors": [
+        "Twelfth",
+        "Sixth",
+        "Third"
+      ],
+      "fillIn": false,
+      "explanation": "Counting from sunrise, it first meant about three in the afternoon.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-h-014",
+      "difficulty": "hard",
+      "prompt": "Which word means throwing a person or thing out of a window?",
+      "answer": "Defenestration",
+      "aliases": [
+        "Defenestrate",
+        "Defenestrating"
+      ],
+      "distractors": [
+        "Decapitation",
+        "Deforestation",
+        "Defamation"
+      ],
+      "fillIn": true,
+      "explanation": "Latin \"fenestra\" means \"window\". The most famous case took place in Prague in 1618.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the word for the pleasant smell of rain falling on dry ground?",
+      "answer": "Petrichor",
+      "aliases": [],
+      "distractors": [
+        "Tincture",
+        "Ozone",
+        "Humus"
+      ],
+      "fillIn": true,
+      "explanation": "Two Australian scientists coined it in a 1964 article in the journal Nature.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-h-016",
+      "difficulty": "hard",
+      "prompt": "\"Tintinnabulation\" is the sound of what?",
+      "answer": "Bells",
+      "aliases": [
+        "Bells ringing",
+        "Ringing bells",
+        "Bell",
+        "Ringing of bells"
+      ],
+      "distractors": [
+        "Drums",
+        "Waves",
+        "Horses"
+      ],
+      "fillIn": true,
+      "explanation": "Edgar Allan Poe used the word in an 1849 poem.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-h-017",
+      "difficulty": "hard",
+      "prompt": "What does the word \"pulchritude\" mean?",
+      "answer": "Beauty",
+      "aliases": [
+        "Physical beauty"
+      ],
+      "distractors": [
+        "Ugliness",
+        "Wealth",
+        "Bravery"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from Latin \"pulcher\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-h-018",
+      "difficulty": "hard",
+      "prompt": "What does the verb \"enervate\" mean?",
+      "answer": "To weaken",
+      "aliases": [],
+      "distractors": [
+        "To annoy",
+        "To energize",
+        "To encourage"
+      ],
+      "fillIn": false,
+      "explanation": "Its look suggests \"energy\", but the Latin root meant to cut the sinews.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-h-019",
+      "difficulty": "hard",
+      "prompt": "\"Antepenultimate\" describes which item in a series?",
+      "answer": "The third from last",
+      "aliases": [
+        "Third from last",
+        "Third from the end",
+        "Third to last",
+        "Last but two"
+      ],
+      "distractors": [
+        "The last",
+        "The second from last",
+        "The second"
+      ],
+      "fillIn": false,
+      "explanation": "\"Penultimate\" means the one just before the end.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-h-020",
+      "difficulty": "hard",
+      "prompt": "What is a verb form ending in \"-ing\" and used as a noun, as in \"Swimming is fun\", called?",
+      "answer": "Gerund",
+      "aliases": [],
+      "distractors": [
+        "Infinitive",
+        "Adverb",
+        "Auxiliary"
+      ],
+      "fillIn": true,
+      "explanation": "The same \"-ing\" form can also act as an adjective, as in \"a swimming dog\".",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-h-021",
+      "difficulty": "hard",
+      "prompt": "Which mood of the verb is seen in \"were\" in the phrase \"If I were you\"?",
+      "answer": "Subjunctive",
+      "aliases": [
+        "Subjunctive mood"
+      ],
+      "distractors": [
+        "Imperative",
+        "Indicative",
+        "Interrogative"
+      ],
+      "fillIn": true,
+      "explanation": "It is used here for a situation that is imagined and not real.",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-h-022",
+      "difficulty": "hard",
+      "prompt": "What two-word name is given to the \"-ing\" part of \"Walking home, the rain began\"?",
+      "answer": "Dangling participle",
+      "aliases": [
+        "Dangling modifier",
+        "Hanging participle",
+        "Misplaced modifier",
+        "Unattached participle"
+      ],
+      "distractors": [
+        "Split infinitive",
+        "Double negative",
+        "Relative clause"
+      ],
+      "fillIn": false,
+      "explanation": "As written, the sentence seems to say that the rain was walking home.",
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the small hook under the C in the French spelling of \"façade\" called?",
+      "answer": "Cedilla",
+      "aliases": [],
+      "distractors": [
+        "Tilde",
+        "Circumflex",
+        "Macron"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from Spanish and means \"little Z\".",
+      "tags": [
+        "punctuation",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-024",
+      "difficulty": "hard",
+      "prompt": "What are the small double angle marks used around quotations in French called?",
+      "answer": "Guillemets",
+      "aliases": [
+        "Guillemet"
+      ],
+      "distractors": [
+        "Virgules",
+        "Obelisks",
+        "Carets"
+      ],
+      "fillIn": true,
+      "explanation": "They are said to be named after a French printer called Guillaume.",
+      "tags": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-h-025",
+      "difficulty": "hard",
+      "prompt": "Which Shakespeare play is the source of the saying \"It was Greek to me\"?",
+      "answer": "Julius Caesar",
+      "aliases": [],
+      "distractors": [
+        "Troilus and Cressida",
+        "Antony and Cleopatra",
+        "Coriolanus"
+      ],
+      "fillIn": true,
+      "explanation": "Casca says it after Cicero has given a speech in that language.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-h-026",
+      "difficulty": "hard",
+      "prompt": "In the Spanish version of a familiar saying, how many lives does a cat have?",
+      "answer": "7",
+      "aliases": [],
+      "distractors": [
+        "6",
+        "8",
+        "12"
+      ],
+      "fillIn": true,
+      "explanation": "The English saying gives the animal nine.",
+      "tags": [
+        "idioms",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-027",
+      "difficulty": "hard",
+      "prompt": "\"Not my circus, not my monkeys\" is a translation of a proverb from which language?",
+      "answer": "Polish",
+      "aliases": [],
+      "distractors": [
+        "Romanian",
+        "Greek",
+        "Swedish"
+      ],
+      "fillIn": true,
+      "explanation": "It means that a problem is someone else's to solve.",
+      "tags": [
+        "idioms",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-028",
+      "difficulty": "hard",
+      "prompt": "Which biblical book is the source of the phrase \"the writing on the wall\"?",
+      "answer": "Daniel",
+      "aliases": [
+        "Book of Daniel"
+      ],
+      "distractors": [
+        "Exodus",
+        "Job",
+        "Isaiah"
+      ],
+      "fillIn": true,
+      "explanation": "A mysterious hand writes a warning during a feast given by King Belshazzar.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-h-029",
+      "difficulty": "hard",
+      "prompt": "What does someone offered \"Hobson's choice\" really get?",
+      "answer": "No choice at all",
+      "aliases": [],
+      "distractors": [
+        "Two equally bad options",
+        "The first pick",
+        "More options than they need"
+      ],
+      "fillIn": false,
+      "explanation": "Thomas Hobson of Cambridge made customers take the horse nearest the door or none.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-h-030",
+      "difficulty": "hard",
+      "prompt": "Mrs. Malaprop, whose muddled words gave us \"malapropism\", appears in which Sheridan play?",
+      "answer": "The Rivals",
+      "aliases": [
+        "Rivals"
+      ],
+      "distractors": [
+        "The School for Scandal",
+        "The Critic",
+        "The Duenna"
+      ],
+      "fillIn": true,
+      "explanation": "She speaks of an \"allegory on the banks of the Nile\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-h-031",
+      "difficulty": "hard",
+      "prompt": "What is a piece of writing that deliberately leaves out a certain letter called?",
+      "answer": "Lipogram",
+      "aliases": [],
+      "distractors": [
+        "Pangram",
+        "Acrostic",
+        "Palindrome"
+      ],
+      "fillIn": true,
+      "explanation": "Ernest Vincent Wright's novel Gadsby avoids the letter E.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-h-032",
+      "difficulty": "hard",
+      "prompt": "Which word for a misheard song lyric did Sylvia Wright coin in a 1954 magazine essay?",
+      "answer": "Mondegreen",
+      "aliases": [],
+      "distractors": [
+        "Clerihew",
+        "Limerick",
+        "Neologism"
+      ],
+      "fillIn": true,
+      "explanation": "As a child she heard \"laid him on the green\" in a Scottish ballad as a lady's name.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-h-033",
+      "difficulty": "hard",
+      "prompt": "What are compound metaphors in Old Norse and Old English poetry, such as \"whale-road\", called?",
+      "answer": "Kennings",
+      "aliases": [
+        "Kenning"
+      ],
+      "distractors": [
+        "Runes",
+        "Sagas",
+        "Idylls"
+      ],
+      "fillIn": true,
+      "explanation": "\"Whale-road\" means the sea.",
+      "tags": [
+        "wordplay",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-034",
+      "difficulty": "hard",
+      "prompt": "Which brother did Saint Cyril work with on the first alphabet for the Slavic languages?",
+      "answer": "Methodius",
+      "aliases": [
+        "Saint Methodius"
+      ],
+      "distractors": [
+        "Wenceslas",
+        "Clement",
+        "Boniface"
+      ],
+      "fillIn": true,
+      "explanation": "The two were Byzantine missionaries of the 9th century, born in Thessaloniki.",
+      "tags": [
+        "scripts",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-035",
+      "difficulty": "hard",
+      "prompt": "What is the first letter of the Hebrew alphabet?",
+      "answer": "Aleph",
+      "aliases": [
+        "Alef"
+      ],
+      "distractors": [
+        "Beth",
+        "Gimel",
+        "Tav"
+      ],
+      "fillIn": true,
+      "explanation": "In mathematics the letter is used for the sizes of infinite sets.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-h-036",
+      "difficulty": "hard",
+      "prompt": "Which early Irish script is made of straight strokes cut along an edge or line?",
+      "answer": "Ogham",
+      "aliases": [
+        "Ogam"
+      ],
+      "distractors": [
+        "Rongorongo",
+        "Tifinagh",
+        "Glagolitic"
+      ],
+      "fillIn": true,
+      "explanation": "Most surviving examples are carved on standing stones and give people's names.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-h-037",
+      "difficulty": "hard",
+      "prompt": "Which country switched from an Arabic-based script to a Latin alphabet in 1928?",
+      "answer": "Turkey",
+      "aliases": [
+        "Türkiye"
+      ],
+      "distractors": [
+        "Iran",
+        "Vietnam",
+        "Egypt"
+      ],
+      "fillIn": true,
+      "explanation": "The change was one of the reforms of President Mustafa Kemal Atatürk.",
+      "tags": [
+        "scripts",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-038",
+      "difficulty": "hard",
+      "prompt": "Which script is used to write Hindi, Marathi and Nepali?",
+      "answer": "Devanagari",
+      "aliases": [
+        "Nagari"
+      ],
+      "distractors": [
+        "Gurmukhi",
+        "Tamil",
+        "Bengali"
+      ],
+      "fillIn": true,
+      "explanation": "A horizontal line runs along the top of most of its letters.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-h-039",
+      "difficulty": "hard",
+      "prompt": "Finnish, Estonian and Hungarian belong to which language family?",
+      "answer": "Uralic",
+      "aliases": [
+        "Finno-Ugric",
+        "Uralic family"
+      ],
+      "distractors": [
+        "Turkic",
+        "Baltic",
+        "Slavic"
+      ],
+      "fillIn": true,
+      "explanation": "Most other languages of Europe belong to the Indo-European family.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-040",
+      "difficulty": "hard",
+      "prompt": "Which Semitic language became an official language of the European Union in 2004?",
+      "answer": "Maltese",
+      "aliases": [],
+      "distractors": [
+        "Hebrew",
+        "Amharic",
+        "Aramaic"
+      ],
+      "fillIn": true,
+      "explanation": "It is written in the Latin alphabet and has many words from Sicilian and Italian.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-041",
+      "difficulty": "hard",
+      "prompt": "Amharic has long been a working language of the federal government of which African country?",
+      "answer": "Ethiopia",
+      "aliases": [],
+      "distractors": [
+        "Kenya",
+        "Sudan",
+        "Somalia"
+      ],
+      "fillIn": true,
+      "explanation": "It is written in a script that was first used for the older language Ge'ez.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-042",
+      "difficulty": "hard",
+      "prompt": "Tok Pisin is an official language of which country?",
+      "answer": "Papua New Guinea",
+      "aliases": [],
+      "distractors": [
+        "Fiji",
+        "Samoa",
+        "Indonesia"
+      ],
+      "fillIn": true,
+      "explanation": "It grew from an English-based pidgin and is also called New Guinea Pidgin.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-043",
+      "difficulty": "hard",
+      "prompt": "American Sign Language is historically related to the sign language of which country?",
+      "answer": "France",
+      "aliases": [],
+      "distractors": [
+        "Britain",
+        "Germany",
+        "Spain"
+      ],
+      "fillIn": true,
+      "explanation": "Laurent Clerc brought his sign language to a deaf school in Connecticut that opened in 1817.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-044",
+      "difficulty": "hard",
+      "prompt": "Which South African language, famous for its clicks, was the mother tongue of Nelson Mandela?",
+      "answer": "Xhosa",
+      "aliases": [
+        "isiXhosa"
+      ],
+      "distractors": [
+        "Zulu",
+        "Swazi",
+        "Tswana"
+      ],
+      "fillIn": true,
+      "explanation": "The letters C, Q and X stand for its three basic clicks.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-h-045",
+      "difficulty": "hard",
+      "prompt": "Which Scottish editor worked on what became the Oxford English Dictionary in his \"Scriptorium\"?",
+      "answer": "James Murray",
+      "aliases": [
+        "Murray",
+        "James A. H. Murray",
+        "Sir James Murray"
+      ],
+      "distractors": [
+        "Henry Bradley",
+        "Frederick Furnivall",
+        "Robert Burchfield"
+      ],
+      "fillIn": true,
+      "explanation": "The Scriptorium was an iron building full of slips of paper with quotations.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-h-046",
+      "difficulty": "hard",
+      "prompt": "Which grain did Johnson's dictionary say is given to horses in England but feeds people in Scotland?",
+      "answer": "Oats",
+      "aliases": [
+        "Oat"
+      ],
+      "distractors": [
+        "Barley",
+        "Rye",
+        "Wheat"
+      ],
+      "fillIn": true,
+      "explanation": "Several of the assistants who helped Johnson with the dictionary came from Scotland.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-h-047",
+      "difficulty": "hard",
+      "prompt": "What name is given to the change in how English long vowels were said from about 1400 to 1700?",
+      "answer": "The Great Vowel Shift",
+      "aliases": [
+        "Great Vowel Shift",
+        "Vowel Shift"
+      ],
+      "distractors": [
+        "The High German Consonant Shift",
+        "The Norman Conquest",
+        "Vowel Harmony"
+      ],
+      "fillIn": true,
+      "explanation": "It is one reason why English spelling and pronunciation often fail to match.",
+      "tags": [
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-048",
+      "difficulty": "hard",
+      "prompt": "Which American satirist wrote The Devil's Dictionary?",
+      "answer": "Ambrose Bierce",
+      "aliases": [
+        "Bierce"
+      ],
+      "distractors": [
+        "Mark Twain",
+        "H. L. Mencken",
+        "James Thurber"
+      ],
+      "fillIn": true,
+      "explanation": "Many of its mocking definitions first appeared in newspapers.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-h-049",
+      "difficulty": "hard",
+      "prompt": "Which collector of fairy tales gave his name to a \"law\" of sound changes in Germanic languages?",
+      "answer": "Jacob Grimm",
+      "aliases": [
+        "Grimm",
+        "Jakob Grimm"
+      ],
+      "distractors": [
+        "Charles Perrault",
+        "Joseph Jacobs",
+        "Andrew Lang"
+      ],
+      "fillIn": true,
+      "explanation": "It explains why Latin \"pater\" matches English \"father\".",
+      "tags": [
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-h-050",
+      "difficulty": "hard",
+      "prompt": "Who set up the first printing press in England in 1476?",
+      "answer": "William Caxton",
+      "aliases": [
+        "Caxton"
+      ],
+      "distractors": [
+        "John Wycliffe",
+        "William Tyndale",
+        "Thomas More"
+      ],
+      "fillIn": true,
+      "explanation": "He printed The Canterbury Tales and translated many books himself.",
+      "tags": [
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-x-001",
+      "difficulty": "expert",
+      "prompt": "The form \"tea\", rather than \"cha\", reached Europe from which southern Chinese language?",
+      "answer": "Hokkien",
+      "aliases": [
+        "Min Nan",
+        "Southern Min",
+        "Amoy",
+        "Min",
+        "Fujianese",
+        "Hokkienese"
+      ],
+      "distractors": [
+        "Cantonese",
+        "Hakka",
+        "Shanghainese"
+      ],
+      "fillIn": true,
+      "explanation": "Dutch traders helped to spread the form. The same drink is \"cha\" in Portuguese.",
+      "tags": [
+        "word-origins",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-002",
+      "difficulty": "expert",
+      "prompt": "The word \"porcelain\" goes back to the Italian name of what glossy object from the sea?",
+      "answer": "Cowrie shell",
+      "aliases": [
+        "Cowrie",
+        "Cowry",
+        "Cowry shell",
+        "Cowries",
+        "Shell",
+        "A shell"
+      ],
+      "distractors": [
+        "Pearl",
+        "Coral",
+        "Amber"
+      ],
+      "fillIn": true,
+      "explanation": "Fine Chinese pottery was compared to its smooth surface.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-003",
+      "difficulty": "expert",
+      "prompt": "\"Sycophant\" comes from Greek words meaning \"one who shows\" which fruit?",
+      "answer": "Figs",
+      "aliases": [
+        "Fig"
+      ],
+      "distractors": [
+        "Olives",
+        "Grapes",
+        "Dates"
+      ],
+      "fillIn": true,
+      "explanation": "In ancient Athens the word meant an informer. How it got that sense is uncertain.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-004",
+      "difficulty": "expert",
+      "prompt": "In Latin, what did the word \"focus\" mean?",
+      "answer": "Hearth",
+      "aliases": [],
+      "distractors": [
+        "Eye",
+        "Lens",
+        "Target"
+      ],
+      "fillIn": false,
+      "explanation": "Johannes Kepler gave the word its mathematical sense in the early 1600s, writing about ellipses.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-005",
+      "difficulty": "expert",
+      "prompt": "Which word for something cheap and showy comes from lace sold at St. Audrey's fair in Ely?",
+      "answer": "Tawdry",
+      "aliases": [],
+      "distractors": [
+        "Gaudy",
+        "Shoddy",
+        "Trashy"
+      ],
+      "fillIn": true,
+      "explanation": "Audrey is another form of the name of Saint Etheldreda.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-006",
+      "difficulty": "expert",
+      "prompt": "Which word for being tearfully sentimental comes from the name of Mary Magdalene?",
+      "answer": "Maudlin",
+      "aliases": [],
+      "distractors": [
+        "Mawkish",
+        "Melancholy",
+        "Morose"
+      ],
+      "fillIn": true,
+      "explanation": "Paintings often showed her weeping.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-007",
+      "difficulty": "expert",
+      "prompt": "The word \"easel\" comes from a Dutch word for which animal?",
+      "answer": "Donkey",
+      "aliases": [
+        "Ass"
+      ],
+      "distractors": [
+        "Goat",
+        "Horse",
+        "Mule"
+      ],
+      "fillIn": true,
+      "explanation": "In a similar way, \"sawhorse\" names a frame that holds a load.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-008",
+      "difficulty": "expert",
+      "prompt": "Which word for a grammatical mistake comes from Soli, a city whose people were said to speak bad Greek?",
+      "answer": "Solecism",
+      "aliases": [],
+      "distractors": [
+        "Barbarism",
+        "Malapropism",
+        "Solipsism"
+      ],
+      "fillIn": true,
+      "explanation": "The ancient city was in Cilicia, in what is now southern Turkey.",
+      "tags": [
+        "word-origins",
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-x-009",
+      "difficulty": "expert",
+      "prompt": "The word \"yacht\" was shortened from a name for a fast ship, built on a word for which activity?",
+      "answer": "Hunting",
+      "aliases": [
+        "Hunt",
+        "Chasing",
+        "The hunt",
+        "The chase"
+      ],
+      "distractors": [
+        "Fishing",
+        "Racing",
+        "Trading"
+      ],
+      "fillIn": true,
+      "explanation": "The older \"jacht\" goes back to a Germanic verb, \"jagen\", meaning to chase or hunt.",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-010",
+      "difficulty": "expert",
+      "prompt": "What did the \"wal\" in \"walnut\" originally mean?",
+      "answer": "Foreign",
+      "aliases": [
+        "Foreigner",
+        "Strange"
+      ],
+      "distractors": [
+        "Hard",
+        "Round",
+        "Bitter"
+      ],
+      "fillIn": true,
+      "explanation": "The same root lies behind the name \"Wales\".",
+      "tags": [
+        "word-origins"
+      ]
+    },
+    {
+      "id": "word-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Hebrew word was a pronunciation test in the Book of Judges and now means a group's catchword?",
+      "answer": "Shibboleth",
+      "aliases": [],
+      "distractors": [
+        "Hallelujah",
+        "Hosanna",
+        "Selah"
+      ],
+      "fillIn": true,
+      "explanation": "The Ephraimites could not say the \"sh\" at its beginning.",
+      "tags": [
+        "word-origins",
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-x-012",
+      "difficulty": "expert",
+      "prompt": "\"Borborygmus\" is the medical name for the rumbling of which part of the body?",
+      "answer": "Stomach",
+      "aliases": [
+        "The stomach",
+        "Intestines",
+        "Belly",
+        "Gut",
+        "Guts",
+        "Tummy",
+        "Bowels",
+        "Intestine"
+      ],
+      "distractors": [
+        "Lungs",
+        "Throat",
+        "Ears"
+      ],
+      "fillIn": true,
+      "explanation": "The Greek word behind it imitates the sound.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-x-013",
+      "difficulty": "expert",
+      "prompt": "What does the adjective \"eleemosynary\" relate to?",
+      "answer": "Charity",
+      "aliases": [
+        "Alms",
+        "Charitable giving",
+        "Almsgiving"
+      ],
+      "distractors": [
+        "Marriage",
+        "Farming",
+        "Sleep"
+      ],
+      "fillIn": false,
+      "explanation": "It shares a Greek root with the word \"alms\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-x-014",
+      "difficulty": "expert",
+      "prompt": "What is the pattern of five dots on the side of a die called?",
+      "answer": "Quincunx",
+      "aliases": [],
+      "distractors": [
+        "Pentacle",
+        "Pentangle",
+        "Quintet"
+      ],
+      "fillIn": true,
+      "explanation": "The Latin word was first the name of a coin worth five twelfths of an as.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-x-015",
+      "difficulty": "expert",
+      "prompt": "In legal language, what share of something is a \"moiety\"?",
+      "answer": "Half",
+      "aliases": [
+        "One half",
+        "A half",
+        "50 percent",
+        "Fifty percent"
+      ],
+      "distractors": [
+        "A quarter",
+        "A third",
+        "A tenth"
+      ],
+      "fillIn": true,
+      "explanation": "The word reached English from French, and goes back to Latin \"medius\", meaning \"middle\".",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-x-016",
+      "difficulty": "expert",
+      "prompt": "Which adjective for long words comes from Latin meaning \"a foot and a half long\"?",
+      "answer": "Sesquipedalian",
+      "aliases": [],
+      "distractors": [
+        "Supercilious",
+        "Grandiloquent",
+        "Periphrastic"
+      ],
+      "fillIn": false,
+      "explanation": "The Roman poet Horace wrote of words of this length.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-x-017",
+      "difficulty": "expert",
+      "prompt": "Which rare word means the warmth of the sun on a winter's day?",
+      "answer": "Apricity",
+      "aliases": [],
+      "distractors": [
+        "Aestivation",
+        "Gelidity",
+        "Incandescence"
+      ],
+      "fillIn": false,
+      "explanation": "It was listed in Henry Cockeram's English dictionary of 1623.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    {
+      "id": "word-x-018",
+      "difficulty": "expert",
+      "prompt": "What does the humorous American verb \"absquatulate\" mean?",
+      "answer": "To leave in a hurry",
+      "aliases": [],
+      "distractors": [
+        "To sit down heavily",
+        "To talk nonsense",
+        "To eat greedily"
+      ],
+      "fillIn": false,
+      "explanation": "It is a jokey mock-Latin word that appeared in American English in the 1830s.",
+      "tags": [
+        "meanings",
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-x-019",
+      "difficulty": "expert",
+      "prompt": "Which punctuation mark is called a \"virgule\" in English?",
+      "answer": "Slash",
+      "aliases": [
+        "Forward slash",
+        "Stroke",
+        "Oblique",
+        "Solidus",
+        "Slant"
+      ],
+      "distractors": [
+        "Comma",
+        "Asterisk",
+        "Hyphen"
+      ],
+      "fillIn": true,
+      "explanation": "The French word \"virgule\" means a comma.",
+      "tags": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-x-020",
+      "difficulty": "expert",
+      "prompt": "What are the two dots in \"naïve\", showing that the vowels are said separately, called?",
+      "answer": "Diaeresis",
+      "aliases": [
+        "Dieresis",
+        "Trema"
+      ],
+      "distractors": [
+        "Cedilla",
+        "Macron",
+        "Breve"
+      ],
+      "fillIn": true,
+      "explanation": "The New Yorker magazine uses the mark in \"coöperate\".",
+      "tags": [
+        "punctuation"
+      ]
+    },
+    {
+      "id": "word-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Latin case is used when speaking directly to someone, as in \"Et tu, Brute?\"",
+      "answer": "Vocative",
+      "aliases": [
+        "Vocative case"
+      ],
+      "distractors": [
+        "Ablative",
+        "Locative",
+        "Dative"
+      ],
+      "fillIn": false,
+      "explanation": "The name comes from the Latin verb \"vocare\", to call.",
+      "tags": [
+        "grammar",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-022",
+      "difficulty": "expert",
+      "prompt": "In a Swedish saying, which animal is not on the ice when there is nothing to worry about?",
+      "answer": "Cow",
+      "aliases": [
+        "A cow"
+      ],
+      "distractors": [
+        "Bear",
+        "Wolf",
+        "Moose"
+      ],
+      "fillIn": true,
+      "explanation": "The Swedish words are \"Det är ingen ko på isen\".",
+      "tags": [
+        "idioms",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-023",
+      "difficulty": "expert",
+      "prompt": "A German who understands nothing may say \"I only understand\" what?",
+      "answer": "Train station",
+      "aliases": [
+        "Railway station",
+        "Station",
+        "Railroad station",
+        "Bahnhof"
+      ],
+      "distractors": [
+        "Spanish",
+        "Cabbage soup",
+        "Bird song"
+      ],
+      "fillIn": false,
+      "explanation": "The German phrase is \"Ich verstehe nur Bahnhof\".",
+      "tags": [
+        "idioms",
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-024",
+      "difficulty": "expert",
+      "prompt": "A verse in which biblical book is thought to lie behind the phrase \"a fly in the ointment\"?",
+      "answer": "Ecclesiastes",
+      "aliases": [
+        "Book of Ecclesiastes"
+      ],
+      "distractors": [
+        "Proverbs",
+        "Leviticus",
+        "Genesis"
+      ],
+      "fillIn": true,
+      "explanation": "The King James Version says that dead flies make perfumed ointment stink.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Bible translator is credited with coining the word \"scapegoat\"?",
+      "answer": "William Tyndale",
+      "aliases": [
+        "Tyndale"
+      ],
+      "distractors": [
+        "Miles Coverdale",
+        "John Wycliffe",
+        "Martin Luther"
+      ],
+      "fillIn": true,
+      "explanation": "He used it in his 1530 translation of Leviticus.",
+      "tags": [
+        "idioms",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-x-026",
+      "difficulty": "expert",
+      "prompt": "In Shakespeare's King John it is wasteful \"to gild refined gold, to\" do what to the lily?",
+      "answer": "Paint",
+      "aliases": [
+        "Paint it"
+      ],
+      "distractors": [
+        "Water",
+        "Pluck",
+        "Perfume"
+      ],
+      "fillIn": true,
+      "explanation": "The line was later shortened to the familiar phrase \"gild the lily\".",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "word-x-027",
+      "difficulty": "expert",
+      "prompt": "What term describes one word applied in two senses, as in \"He took his hat and his leave\"?",
+      "answer": "Zeugma",
+      "aliases": [
+        "Syllepsis"
+      ],
+      "distractors": [
+        "Anaphora",
+        "Metonymy",
+        "Litotes"
+      ],
+      "fillIn": true,
+      "explanation": "The Greek word behind it means \"yoking\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-x-028",
+      "difficulty": "expert",
+      "prompt": "Which figure of speech reverses the order of words or ideas, as in \"Eat to live, not live to eat\"?",
+      "answer": "Chiasmus",
+      "aliases": [
+        "Antimetabole"
+      ],
+      "distractors": [
+        "Hendiadys",
+        "Zeugma",
+        "Epistrophe"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after the X-shaped Greek letter chi.",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-x-029",
+      "difficulty": "expert",
+      "prompt": "Which term did linguist Geoffrey Pullum suggest for slips such as \"for all intensive purposes\"?",
+      "answer": "Eggcorn",
+      "aliases": [
+        "Egg corn"
+      ],
+      "distractors": [
+        "Mumpsimus",
+        "Snowclone",
+        "Backronym"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from a mishearing of \"acorn\".",
+      "tags": [
+        "wordplay"
+      ]
+    },
+    {
+      "id": "word-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the term for splitting a word with another word, as in \"abso-blooming-lutely\"?",
+      "answer": "Tmesis",
+      "aliases": [],
+      "distractors": [
+        "Ellipsis",
+        "Syncope",
+        "Elision"
+      ],
+      "fillIn": true,
+      "explanation": "The Greek word means \"a cutting\".",
+      "tags": [
+        "wordplay",
+        "grammar"
+      ]
+    },
+    {
+      "id": "word-x-031",
+      "difficulty": "expert",
+      "prompt": "Which script do scholars believe Saint Cyril himself devised for writing Slavic?",
+      "answer": "Glagolitic",
+      "aliases": [
+        "Glagolitic script",
+        "Glagolitsa"
+      ],
+      "distractors": [
+        "Cyrillic",
+        "Coptic",
+        "Gothic"
+      ],
+      "fillIn": true,
+      "explanation": "It remained in church use in parts of Croatia for centuries.",
+      "tags": [
+        "scripts",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-x-032",
+      "difficulty": "expert",
+      "prompt": "\"Boustrophedon\" writing changes direction with each line, like which farm animal pulling a plow?",
+      "answer": "Ox",
+      "aliases": [
+        "Oxen",
+        "An ox"
+      ],
+      "distractors": [
+        "Horse",
+        "Mule",
+        "Donkey"
+      ],
+      "fillIn": true,
+      "explanation": "Some early Greek inscriptions were written this way.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-x-033",
+      "difficulty": "expert",
+      "prompt": "The Thaana script, written from right to left, is used in which island country?",
+      "answer": "The Maldives",
+      "aliases": [
+        "Maldives"
+      ],
+      "distractors": [
+        "Seychelles",
+        "Mauritius",
+        "Sri Lanka"
+      ],
+      "fillIn": true,
+      "explanation": "Several of its letters were based on numerals.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-x-034",
+      "difficulty": "expert",
+      "prompt": "What is a writing system such as Arabic or Hebrew, whose letters mainly show consonants, called?",
+      "answer": "Abjad",
+      "aliases": [],
+      "distractors": [
+        "Abugida",
+        "Syllabary",
+        "Logography"
+      ],
+      "fillIn": true,
+      "explanation": "The term is made from the first letters of the traditional Arabic letter order.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-x-035",
+      "difficulty": "expert",
+      "prompt": "Rongorongo, a set of undeciphered signs carved on wood, comes from which island?",
+      "answer": "Easter Island",
+      "aliases": [
+        "Rapa Nui"
+      ],
+      "distractors": [
+        "Tahiti",
+        "Tonga",
+        "New Guinea"
+      ],
+      "fillIn": true,
+      "explanation": "The missionary Eugène Eyraud reported seeing the wooden tablets in 1864.",
+      "tags": [
+        "scripts"
+      ]
+    },
+    {
+      "id": "word-x-036",
+      "difficulty": "expert",
+      "prompt": "The Deseret alphabet was created in the 19th century in which US territory?",
+      "answer": "Utah",
+      "aliases": [
+        "Utah Territory"
+      ],
+      "distractors": [
+        "Oregon",
+        "Hawaii",
+        "Alaska"
+      ],
+      "fillIn": true,
+      "explanation": "Brigham Young, a leader of the Latter-day Saints, backed this phonetic alphabet for English.",
+      "tags": [
+        "scripts",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-x-037",
+      "difficulty": "expert",
+      "prompt": "Dolly Pentreath, who died in 1777, is remembered as a last native speaker of which language?",
+      "answer": "Cornish",
+      "aliases": [],
+      "distractors": [
+        "Manx",
+        "Pictish",
+        "Norn"
+      ],
+      "fillIn": true,
+      "explanation": "She sold fish at Mousehole. The language was revived in the 20th century.",
+      "tags": [
+        "languages",
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-x-038",
+      "difficulty": "expert",
+      "prompt": "Romansh is an official language of which Swiss canton?",
+      "answer": "Graubünden",
+      "aliases": [
+        "Grisons",
+        "Graubunden",
+        "Grigioni",
+        "Grischun"
+      ],
+      "distractors": [
+        "Ticino",
+        "Valais",
+        "Uri"
+      ],
+      "fillIn": true,
+      "explanation": "The canton has three official languages. The others are German and Italian.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-039",
+      "difficulty": "expert",
+      "prompt": "Dzongkha is the national language of which country?",
+      "answer": "Bhutan",
+      "aliases": [],
+      "distractors": [
+        "Nepal",
+        "Mongolia",
+        "Laos"
+      ],
+      "fillIn": true,
+      "explanation": "It is written in the Tibetan script.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-040",
+      "difficulty": "expert",
+      "prompt": "Tetum is an official language, together with Portuguese, of which country?",
+      "answer": "East Timor",
+      "aliases": [
+        "Timor-Leste",
+        "Timor Leste"
+      ],
+      "distractors": [
+        "Brunei",
+        "Cape Verde",
+        "Angola"
+      ],
+      "fillIn": true,
+      "explanation": "The constitution of 2002 names both languages.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-041",
+      "difficulty": "expert",
+      "prompt": "In which country did deaf schoolchildren create a new sign language from the late 1970s on?",
+      "answer": "Nicaragua",
+      "aliases": [],
+      "distractors": [
+        "Guatemala",
+        "Bolivia",
+        "Cuba"
+      ],
+      "fillIn": true,
+      "explanation": "Linguists have studied it as a rare chance to watch a language being born.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-042",
+      "difficulty": "expert",
+      "prompt": "Which minimalist constructed language did Sonja Lang introduce in 2001?",
+      "answer": "Toki Pona",
+      "aliases": [],
+      "distractors": [
+        "Lojban",
+        "Láadan",
+        "Ithkuil"
+      ],
+      "fillIn": true,
+      "explanation": "Its first official book, from 2014, uses about 120 words.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-043",
+      "difficulty": "expert",
+      "prompt": "Which constructed language did François Sudre base on the names of musical notes?",
+      "answer": "Solresol",
+      "aliases": [],
+      "distractors": [
+        "Volapük",
+        "Novial",
+        "Ido"
+      ],
+      "fillIn": true,
+      "explanation": "Its words could be spoken, sung or played on an instrument.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-044",
+      "difficulty": "expert",
+      "prompt": "Malagasy, the national language of Madagascar, belongs to which language family?",
+      "answer": "Austronesian",
+      "aliases": [],
+      "distractors": [
+        "Niger-Congo",
+        "Dravidian",
+        "Afroasiatic"
+      ],
+      "fillIn": true,
+      "explanation": "Its closest relatives are spoken on the island of Borneo.",
+      "tags": [
+        "languages"
+      ]
+    },
+    {
+      "id": "word-x-045",
+      "difficulty": "expert",
+      "prompt": "Who compiled A Table Alphabeticall, the 1604 book often called the first English dictionary?",
+      "answer": "Robert Cawdrey",
+      "aliases": [
+        "Cawdrey"
+      ],
+      "distractors": [
+        "John Bullokar",
+        "Nathan Bailey",
+        "Henry Cockeram"
+      ],
+      "fillIn": true,
+      "explanation": "It explained about 2,500 hard words for its readers.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-x-046",
+      "difficulty": "expert",
+      "prompt": "Which non-word, listed as meaning \"density\", slipped into a Webster's dictionary in 1934?",
+      "answer": "Dord",
+      "aliases": [],
+      "distractors": [
+        "Dorn",
+        "Dard",
+        "Dorse"
+      ],
+      "fillIn": false,
+      "explanation": "A note about \"D or d\" as an abbreviation for density was misread as one word.",
+      "tags": [
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-x-047",
+      "difficulty": "expert",
+      "prompt": "Which Danish linguist gave the Great Vowel Shift its name?",
+      "answer": "Otto Jespersen",
+      "aliases": [
+        "Jespersen"
+      ],
+      "distractors": [
+        "Louis Hjelmslev",
+        "Rasmus Rask",
+        "Karl Verner"
+      ],
+      "fillIn": true,
+      "explanation": "He also created the constructed language Novial.",
+      "tags": [
+        "language-history",
+        "dictionaries"
+      ]
+    },
+    {
+      "id": "word-x-048",
+      "difficulty": "expert",
+      "prompt": "Which judge in Calcutta argued in 1786 that Sanskrit, Greek and Latin had a common source?",
+      "answer": "William Jones",
+      "aliases": [
+        "Sir William Jones",
+        "Jones"
+      ],
+      "distractors": [
+        "Warren Hastings",
+        "Charles Wilkins",
+        "Henry Colebrooke"
+      ],
+      "fillIn": true,
+      "explanation": "He had founded the Asiatic Society in 1784.",
+      "tags": [
+        "language-history"
+      ]
+    },
+    {
+      "id": "word-x-049",
+      "difficulty": "expert",
+      "prompt": "Which organ of the body did Noah Webster want Americans to spell \"tung\"?",
+      "answer": "Tongue",
+      "aliases": [
+        "The tongue"
+      ],
+      "distractors": [
+        "Lung",
+        "Skin",
+        "Liver"
+      ],
+      "fillIn": true,
+      "explanation": "His 1828 dictionary gave \"tung\" as the word's proper spelling, but it never caught on.",
+      "tags": [
+        "dictionaries",
+        "british-american"
+      ]
+    },
+    {
+      "id": "word-x-050",
+      "difficulty": "expert",
+      "prompt": "Which cardinal founded the Académie française, the guardian of the French language, in 1635?",
+      "answer": "Cardinal Richelieu",
+      "aliases": [
+        "Richelieu"
+      ],
+      "distractors": [
+        "Cardinal Mazarin",
+        "Cardinal Fleury",
+        "Cardinal Wolsey"
+      ],
+      "fillIn": true,
+      "explanation": "Its members are known as \"the immortals\".",
+      "tags": [
+        "dictionaries",
+        "language-history"
+      ]
+    }
+  ]
+}
