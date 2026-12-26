@@ -38,6 +38,7 @@ import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -61,6 +62,9 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
@@ -294,6 +298,24 @@ fun SheetHandle() {
     Box(Modifier.fillMaxWidth().height(32.dp).border(Dp.Hairline, light, top), contentAlignment = Alignment.Center) {
         Box(Modifier.size(36.dp, 4.dp).background(scheme.outline.copy(alpha = 0.6f), CutCornerShape(2.dp)))
     }
+}
+
+/**
+ * Material's bottom sheet in the app's colours. It stops below the status bar: left to itself a tall one goes on behind it, with its real
+ * corners up there and the handle's lit edge drawn across the middle of it. [halfway] lets a long one open to half the screen first.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun TriviaSheet(onDismiss: () -> Unit, halfway: Boolean = false, content: @Composable ColumnScope.() -> Unit) {
+    val stops = if (halfway) setOf(SheetValue.Hidden, SheetValue.PartiallyExpanded, SheetValue.Expanded) else setOf(SheetValue.Hidden, SheetValue.Expanded)
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        modifier = Modifier.statusBarsPadding(),
+        sheetState = rememberBottomSheetState(SheetValue.Hidden, stops),
+        containerColor = sheetColor(),
+        dragHandle = { SheetHandle() },
+        content = content,
+    )
 }
 
 /** Material's dialog in the app's shape, with a lit edge that sets it off from the dark behind it. */

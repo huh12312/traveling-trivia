@@ -31,10 +31,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -64,13 +61,12 @@ import io.github.huh12312.travelingtrivia.tv.CastRadio
 import io.github.huh12312.travelingtrivia.tv.TvAddress
 import io.github.huh12312.travelingtrivia.tv.tvAddresses
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
-import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.TriviaSheet
 import io.github.huh12312.travelingtrivia.ui.components.flushStart
-import io.github.huh12312.travelingtrivia.ui.components.sheetColor
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.delay
 
@@ -147,7 +143,7 @@ fun ShowOnTvSheet(
     onDismiss: () -> Unit,
 ) {
     LaunchedEffect(Unit) { onRefreshAddresses() }
-    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded)), containerColor = sheetColor(), dragHandle = { SheetHandle() }) {
+    TriviaSheet(onDismiss) {
         Column(
             Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),

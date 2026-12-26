@@ -227,8 +227,11 @@ private fun CacheDrawScope.road(look: GroundLook, at: Offset): DrawResult {
     val sky = Brush.verticalGradient(0f to look.base, 1f to lerp(look.base, look.high, 0.75f), startY = 0f, endY = y)
     val floor = Brush.verticalGradient(0f to lerp(look.base, look.high, 0.75f), 0.55f to look.base, 1f to look.base, startY = y, endY = h)
     val reach = minOf(w, h * 0.62f)
+    // Right across, however wide: brightest under the light and gone at the edges of the screen, or beyond them on a phone.
+    val left = minOf(0f, x - reach * 0.75f)
+    val right = maxOf(w, x + reach * 0.75f)
     val rim = Brush.horizontalGradient(
-        0f to look.line.copy(alpha = 0f), 0.5f to look.line.copy(alpha = look.lineAlpha * 2.4f), 1f to look.line.copy(alpha = 0f), startX = x - reach * 0.75f, endX = x + reach * 0.75f,
+        0f to look.line.copy(alpha = 0f), (x - left) / (right - left) to look.line.copy(alpha = look.lineAlpha * 2.4f), 1f to look.line.copy(alpha = 0f), startX = left, endX = right,
     )
 
     // A floor of squares in one-point perspective: lines that meet at the vanishing point, and rows at 1/distance.

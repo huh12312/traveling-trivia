@@ -52,7 +52,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -104,7 +103,6 @@ import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
-import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
@@ -112,11 +110,11 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.components.TriviaSheet
 import io.github.huh12312.travelingtrivia.ui.components.cardColor
 import io.github.huh12312.travelingtrivia.ui.components.controlColor
 import io.github.huh12312.travelingtrivia.ui.components.fadingEdges
 import io.github.huh12312.travelingtrivia.ui.components.quietEdge
-import io.github.huh12312.travelingtrivia.ui.components.sheetColor
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
@@ -357,7 +355,7 @@ fun ThemePickerScreen(
 
     val managed = installed?.firstOrNull { it.id == manageId }
     if (managed != null) {
-        ModalBottomSheet(onDismissRequest = { manageId = null }, containerColor = sheetColor(), dragHandle = { SheetHandle() }) {
+        TriviaSheet({ manageId = null }, halfway = true) {
             ThemeDetails(
                 pack = managed,
                 palette = palettes[managed.id, managed.name],

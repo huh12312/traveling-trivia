@@ -74,8 +74,8 @@ colour. The badge is always filled.
 
 **Bundled themes [J].** On dark surfaces a theme's badge is one step of the surface with a breath of its colour, and the icon takes that colour
 *calmed*: same hue, saturation at most 0.55, lightness 0.75 (`PaletteMath.calm`). Fifty at full strength side by side are a rainbow; calmed, they are a set
-and still tell themes apart. The table's neon colour at full strength is for where one theme stands alone. On light surfaces the badge is filled with the
-palette's first colour and the icon takes its lightest. Every badge is a `TileShape` with the same quiet edge.
+and still tell themes apart. The table's neon colour at full strength is for where one theme stands alone. On light surfaces the icon takes the
+palette's first colour, over a breath of it. Every badge is a `TileShape` with the same quiet edge.
 
 | Theme | Neon | Light palette (primary, dark, accent) | Icon |
 |---|---|---|---|
@@ -162,7 +162,8 @@ within 30° (once the bundled themes fill the wheel, only past other generated o
   fields and text buttons 8). Things that hold content take the logo's banner: cut at the top start and bottom end, square at the others (rows and
   badges 14, cards, dialogs and sheets 20). Podium blocks are cut at the top. Avatars, switches, radio buttons and the four answer badges keep their own shapes.
 - **Surfaces:** ground, sheet, card, control: each a step lighter than what it lies on in Neon. In Light cards are white on a tinted ground and controls
-  are tinted on the card. Ask `cardColor()`, `sheetColor()` and `controlColor()`; do not name a scheme role.
+  are tinted on the card. Ask `cardColor()`, `sheetColor()` and `controlColor()`; do not name a scheme role. A sheet is a
+  `TriviaSheet`, which stops below the status bar, and a dialog a `TriviaDialog`.
 - **Edges:** at rest a single pixel that catches a little light along the top and fades down the sides (`quietEdge`). 1dp of primary (`litEdge`) means
   chosen, focused, or the one card that matters. A pixel of orange (`attentionEdge`) means news. Selected list rows are filled, without an edge. Answer tiles keep their 2dp.
 - **Buttons, three ranks:** *primary*, solid cyan with a glow, one per screen; *secondary* (`TONAL`), the control step with a cyan label; *tertiary*, a text
@@ -175,7 +176,7 @@ within 30° (once the bundled themes fill the wheel, only past other generated o
   one in something that clips (`Surface`, `clip`), and fade it with `CompositingStrategy.ModulateAlpha`, or it is cut off square.
 - **Ground:** every screen lies on `Modifier.nightGround`: a slow gradient, one soft light at the top right, and still grain so that neither shows bands. Home, the
   lobby and the final scores have `Modifier.neonHorizon` instead: a light behind a hairline horizon and a faint floor of squares running to it. On Home the
-  horizon is where the logo stands. Both are drawn once, into a layer, and nothing in them moves. The app has no light trails: next to the logo's own they
+  horizon is where the logo stands. It runs right across, brightest under the light and gone at the sides. Both are drawn once, into a layer, and nothing in them moves. The app has no light trails: next to the logo's own they
   looked like clip art. The TV's waiting screens still have the older horizon with trails (`tv.css`). No question screen has a horizon.
 - **The logo on Home** is the artwork as it is, 216dp, with the rest of its frame's glow drawn around it so that the light ends in the screen and not at the picture's edge.
 
@@ -195,7 +196,8 @@ Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns
 **Home** — One primary, Play solo, 68dp. Under it a quiet "Quick play" row with a summary of what it starts, once a solo game has been set
 up before; hidden until then, and its place is kept while the themes load. Hosted games keep their own settings and never change it. Then Host a game and
 Join a game as a pair, then Themes and Settings as text buttons; an update waiting is an orange badge inside Settings. On a phone the logo is up and the actions
-are down by the thumb. On its side: logo left, actions right. Tablet: logo and actions left, nearby games right so joining is one tap. Above 1.3× text the pairs stack.
+are down by the thumb. On its side: logo left, actions right. Wide tablet: the logo on the middle of the screen, under it the actions left and nearby
+games right, both starting at the top of Play solo, so joining is one tap; the right side says it is looking when there is nothing to join. Above 1.3× text the pairs stack.
 
 **Theme picker** — One theme per row, 60dp or taller: a 40dp badge, the name (up to two lines) and a quiet line with the
 question count and where an own, saved or extended theme came from. One column on phones, two on their side or on an upright

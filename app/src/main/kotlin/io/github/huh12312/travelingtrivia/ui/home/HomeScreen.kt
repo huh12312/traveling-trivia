@@ -188,9 +188,9 @@ fun HomeScreen(
             }
         }
     }
-    val header: @Composable () -> Unit = {
+    val header: @Composable (Dp) -> Unit = { logo ->
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-            Logo(if (layout.short) 132.dp else 216.dp, Modifier.onPlaced { ground = it.boundsInRoot().run { Offset(center.x, top + height * FrameBottom) } }.arrive(entrance, 0, rise = false))
+            Logo(logo, Modifier.onPlaced { ground = it.boundsInRoot().run { Offset(center.x, top + height * FrameBottom) } }.arrive(entrance, 0, rise = false))
             Spacer(Modifier.height(if (layout.short) 12.dp else 24.dp))
             Text(
                 stringResource(R.string.home_tagline),
@@ -210,26 +210,25 @@ fun HomeScreen(
         BoxWithConstraints(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing), contentAlignment = Alignment.TopCenter) {
             val height = maxHeight
             if (layout.expanded && !layout.short) {
-                Row(Modifier.widthIn(max = 1100.dp).fillMaxSize().padding(horizontal = 32.dp), horizontalArrangement = Arrangement.spacedBy(48.dp)) {
-                    Column(
-                        Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 24.dp),
-                        verticalArrangement = Arrangement.spacedBy(32.dp, Alignment.CenterVertically),
-                    ) {
-                        header()
-                        actions()
-                    }
-                    Column(
-                        Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 24.dp),
-                        verticalArrangement = Arrangement.spacedBy(20.dp, Alignment.CenterVertically),
-                    ) {
-                        generationBanner()
-                        NearbyGamesPanel(container.discovery, onJoinNearby)
+                // The logo on the middle of the screen, and under it two columns that start on one line. A low window gets it all in without scrolling.
+                val low = height < 720.dp
+                Column(
+                    Modifier.widthIn(max = 1100.dp).fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = height).padding(horizontal = 32.dp, vertical = if (low) 12.dp else 24.dp),
+                    verticalArrangement = Arrangement.spacedBy(if (low) 24.dp else 32.dp, Alignment.CenterVertically),
+                ) {
+                    header(if (low) 132.dp else 216.dp)
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(48.dp)) {
+                        Box(Modifier.weight(1f)) { actions() }
+                        Column(Modifier.weight(1f).arrive(entrance, 3), verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                            generationBanner()
+                            NearbyGamesPanel(container.discovery, onJoinNearby)
+                        }
                     }
                 }
             } else if (layout.short) {
                 Row(Modifier.fillMaxSize().padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(32.dp)) {
                     Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 12.dp), verticalArrangement = Arrangement.Center) {
-                        header()
+                        header(132.dp)
                         Spacer(Modifier.height(12.dp))
                         generationBanner()
                         if (layout.expanded) {
@@ -247,7 +246,7 @@ fun HomeScreen(
                     // On a phone the actions go to the bottom, by the thumb; on anything taller that would tear the two apart.
                     verticalArrangement = if (height < 1000.dp) TopAndBottom else Arrangement.spacedBy(40.dp, Alignment.CenterVertically),
                 ) {
-                    header()
+                    header(216.dp)
                     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
                         generationBanner()
                         actions()
