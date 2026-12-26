@@ -8,7 +8,7 @@ Themed trivia for Android phones and tablets. Play solo, or with up to eight fri
 the game and everyone else joins it over Wi-Fi, Bluetooth or the internet, with no account and no server
 you have to set up. Friends with an iPhone, or without the app, can play in a web browser.
 
-- **68 bundled themes**, 200 fact-checked questions each (13,600 in all):
+- **69 bundled themes**, 200 fact-checked questions each (13,800 in all):
   - *Animation:* Disney, Pixar, Frozen, Cars, Shrek, Sailor Moon, Futurama, Rick and Morty,
     The Simpsons, Bluey, Studio Ghibli, SpongeBob SquarePants, Avatar: The Last Airbender
   - *Movies & pop culture:* Harry Potter, Lord of the Rings, Star Wars, The Matrix, The Mummy,
@@ -19,9 +19,9 @@ you have to set up. Friends with an iPhone, or without the app, can play in a we
   - *Video games:* Pokémon, Super Mario, The Legend of Zelda, Minecraft, Video Games
   - *Music:* Classic Rock, The Beatles, Pop Hits, Hip-Hop & R&B, 2010s EDM
   - *Sports:* Sports & Leisure, NFL Football, NBA Basketball, World Soccer
-  - *Knowledge:* General Knowledge, American History, World History, Geography, Science & Nature,
-    Animals, The Human Body, Space & Astronomy, Technology & the Internet, Artificial Intelligence,
-    Arts & Literature, Words & Language, Mythology, Dinosaurs, International Cuisines
+  - *Knowledge:* General Knowledge, American History, US Presidents, World History, Geography,
+    Science & Nature, Animals, Dinosaurs, The Human Body, Space & Astronomy, Technology & the Internet,
+    Artificial Intelligence, Arts & Literature, Words & Language, Mythology, International Cuisines
   - *Business & money:* Financial Services, Corporate America, Corporate Jargon
 - **Easy to find**: themes are a compact list, grouped into categories such as Animation, TV shows and
   Knowledge that fold away with a tap. Jump to one category or search by name; themes you made are

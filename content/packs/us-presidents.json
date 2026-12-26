@@ -1,0 +1,4063 @@
+{
+  "id": "us-presidents",
+  "name": "US Presidents",
+  "category": "knowledge",
+  "description": "Presidents, elections, first ladies, White House life and the rules of the office.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pres-e-001",
+      "difficulty": "easy",
+      "prompt": "At a game of which sport did President William Howard Taft throw out a ceremonial first ball in 1910?",
+      "answer": "Baseball",
+      "aliases": [],
+      "distractors": [
+        "Tennis",
+        "American football",
+        "Golf"
+      ],
+      "fillIn": true,
+      "explanation": "Taft was watching the Washington team play on opening day.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-002",
+      "difficulty": "easy",
+      "prompt": "Which icy river did George Washington's troops cross on Christmas night in 1776?",
+      "answer": "Delaware River",
+      "aliases": [
+        "Delaware",
+        "The Delaware"
+      ],
+      "distractors": [
+        "Potomac River",
+        "Hudson River",
+        "Ohio River"
+      ],
+      "fillIn": true,
+      "explanation": "The crossing led to a surprise attack on Hessian troops in New Jersey the next morning.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-003",
+      "difficulty": "easy",
+      "prompt": "Which canal did the United States begin building in 1904, while Theodore Roosevelt was president?",
+      "answer": "Panama Canal",
+      "aliases": [
+        "Panama"
+      ],
+      "distractors": [
+        "Suez Canal",
+        "Erie Canal",
+        "Kiel Canal"
+      ],
+      "fillIn": true,
+      "explanation": "The first ships passed through it in 1914.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-e-004",
+      "difficulty": "easy",
+      "prompt": "How is Abraham Lincoln shown in the giant marble statue inside his memorial in Washington, D.C.?",
+      "answer": "Sitting in a chair",
+      "aliases": [
+        "Sitting",
+        "Seated",
+        "Sitting down"
+      ],
+      "distractors": [
+        "Standing at a desk",
+        "Riding a horse",
+        "Reading a book"
+      ],
+      "fillIn": false,
+      "explanation": "The statue is 19 feet tall, and the memorial was dedicated in May 1922.",
+      "tags": [
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-005",
+      "difficulty": "easy",
+      "prompt": "How many years are in one full term of a U.S. president?",
+      "answer": "Four",
+      "aliases": [
+        "Four years"
+      ],
+      "distractors": [
+        "Five",
+        "Six",
+        "Three"
+      ],
+      "fillIn": true,
+      "explanation": "The length is set in Article II of the Constitution.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-e-006",
+      "difficulty": "easy",
+      "prompt": "Which war followed Iraq's invasion of Kuwait, while George H. W. Bush was president?",
+      "answer": "Gulf War",
+      "aliases": [
+        "Persian Gulf War",
+        "First Gulf War",
+        "Desert Storm",
+        "Operation Desert Storm"
+      ],
+      "distractors": [
+        "Vietnam War",
+        "Korean War",
+        "Kosovo War"
+      ],
+      "fillIn": true,
+      "explanation": "The air campaign began in January 1991, and Kuwait was freed the following month.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-007",
+      "difficulty": "easy",
+      "prompt": "How many times may one person be elected president under the Constitution since 1951?",
+      "answer": "Two",
+      "aliases": [
+        "Twice",
+        "Two times"
+      ],
+      "distractors": [
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "fillIn": true,
+      "explanation": "The limit was added after one president had been elected four times.",
+      "tags": [
+        "constitution",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-e-008",
+      "difficulty": "easy",
+      "prompt": "Which word comes before \"Abe\" in a famous nickname for Abraham Lincoln?",
+      "answer": "Honest",
+      "aliases": [],
+      "distractors": [
+        "Gentle",
+        "Brave",
+        "Lucky"
+      ],
+      "fillIn": true,
+      "explanation": "His supporters also called him the Rail-Splitter in the 1860 campaign.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-009",
+      "difficulty": "easy",
+      "prompt": "In which present-day state were Washington, Jefferson, Madison and Monroe all born?",
+      "answer": "Virginia",
+      "aliases": [],
+      "distractors": [
+        "Massachusetts",
+        "Pennsylvania",
+        "New York"
+      ],
+      "fillIn": true,
+      "explanation": "All four men held the presidency before 1826.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-010",
+      "difficulty": "easy",
+      "prompt": "Which army did George Washington lead during the American Revolution?",
+      "answer": "Continental Army",
+      "aliases": [
+        "The Continentals"
+      ],
+      "distractors": [
+        "Union Army",
+        "Confederate Army",
+        "Army of the Potomac"
+      ],
+      "fillIn": true,
+      "explanation": "Congress chose him as its commander in chief in June 1775.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-011",
+      "difficulty": "easy",
+      "prompt": "Which First Lady was elected to the U.S. Senate from New York in November 2000?",
+      "answer": "Hillary Clinton",
+      "aliases": [
+        "Hillary Rodham Clinton",
+        "Hillary"
+      ],
+      "distractors": [
+        "Nancy Reagan",
+        "Rosalynn Carter",
+        "Barbara Bush"
+      ],
+      "fillIn": true,
+      "explanation": "She took her seat in January 2001.",
+      "tags": [
+        "first-ladies",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-012",
+      "difficulty": "easy",
+      "prompt": "Which holiday did Abraham Lincoln proclaim for the last Thursday of November in 1863?",
+      "answer": "Thanksgiving",
+      "aliases": [
+        "Thanksgiving Day"
+      ],
+      "distractors": [
+        "Memorial Day",
+        "Labor Day",
+        "Veterans Day"
+      ],
+      "fillIn": true,
+      "explanation": "The magazine editor Sarah Josepha Hale had written to him asking for a fixed national date.",
+      "tags": [
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-e-013",
+      "difficulty": "easy",
+      "prompt": "Who was First Lady from March 1933 until April 1945?",
+      "answer": "Eleanor Roosevelt",
+      "aliases": [
+        "Eleanor"
+      ],
+      "distractors": [
+        "Bess Truman",
+        "Mamie Eisenhower",
+        "Lou Hoover"
+      ],
+      "fillIn": true,
+      "explanation": "She later chaired the United Nations commission that drafted a declaration of human rights.",
+      "tags": [
+        "first-ladies",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-e-014",
+      "difficulty": "easy",
+      "prompt": "Which president won the elections of 1932, 1936, 1940 and 1944?",
+      "answer": "Franklin D. Roosevelt",
+      "aliases": [
+        "FDR",
+        "Franklin Roosevelt",
+        "Franklin Delano Roosevelt"
+      ],
+      "distractors": [
+        "Herbert Hoover",
+        "Harry S. Truman",
+        "Woodrow Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "He was in office from March 1933 until April 1945.",
+      "tags": [
+        "early-1900s",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-e-015",
+      "difficulty": "easy",
+      "prompt": "In which month are U.S. presidential elections held?",
+      "answer": "November",
+      "aliases": [],
+      "distractors": [
+        "September",
+        "October",
+        "December"
+      ],
+      "fillIn": true,
+      "explanation": "An 1845 law set the date as the Tuesday after the first Monday of the month.",
+      "tags": [
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-e-016",
+      "difficulty": "easy",
+      "prompt": "What were Franklin D. Roosevelt's evening radio talks to the American people called?",
+      "answer": "Fireside chats",
+      "aliases": [
+        "Fireside chat"
+      ],
+      "distractors": [
+        "Kitchen table talks",
+        "Town meetings",
+        "Whistle-stop speeches"
+      ],
+      "fillIn": true,
+      "explanation": "The first one, in March 1933, explained the banking crisis.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-e-017",
+      "difficulty": "easy",
+      "prompt": "Who was married to the first president throughout his time in office?",
+      "answer": "Martha Washington",
+      "aliases": [
+        "Martha",
+        "Martha Custis",
+        "Martha Dandridge Custis Washington"
+      ],
+      "distractors": [
+        "Abigail Adams",
+        "Betsy Ross",
+        "Dolley Madison"
+      ],
+      "fillIn": true,
+      "explanation": "She was a widow with two children when they married in January 1759.",
+      "tags": [
+        "first-ladies",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-e-018",
+      "difficulty": "easy",
+      "prompt": "Which official becomes president if the president dies in office?",
+      "answer": "Vice president",
+      "aliases": [
+        "The vice president",
+        "VP",
+        "Vice president of the United States"
+      ],
+      "distractors": [
+        "Chief justice",
+        "Secretary of state",
+        "Attorney general"
+      ],
+      "fillIn": true,
+      "explanation": "The Twenty-fifth Amendment says so in its first section.",
+      "tags": [
+        "constitution",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-e-019",
+      "difficulty": "easy",
+      "prompt": "Who became president in November 1963, taking the oath aboard an airplane in Dallas?",
+      "answer": "Lyndon B. Johnson",
+      "aliases": [
+        "LBJ",
+        "Lyndon Johnson",
+        "Lyndon Baines Johnson"
+      ],
+      "distractors": [
+        "Richard Nixon",
+        "Hubert Humphrey",
+        "Barry Goldwater"
+      ],
+      "fillIn": false,
+      "explanation": "He had been vice president since January 1961 and before that a senator from Texas.",
+      "tags": [
+        "postwar",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-e-020",
+      "difficulty": "easy",
+      "prompt": "What is the name of George Washington's estate beside the Potomac River in Virginia?",
+      "answer": "Mount Vernon",
+      "aliases": [
+        "Mt Vernon",
+        "Mt. Vernon"
+      ],
+      "distractors": [
+        "Montpelier",
+        "The Hermitage",
+        "Wheatland"
+      ],
+      "fillIn": true,
+      "explanation": "He and his wife are both buried on the grounds.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the name of the presidential retreat in the mountains of Maryland?",
+      "answer": "Camp David",
+      "aliases": [],
+      "distractors": [
+        "Blair House",
+        "Fort McHenry",
+        "Camp Pendleton"
+      ],
+      "fillIn": true,
+      "explanation": "It is run as a naval installation and lies in Catoctin Mountain Park.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-e-022",
+      "difficulty": "easy",
+      "prompt": "Which president gave his nickname to a stuffed toy bear after a hunting trip in 1902?",
+      "answer": "Theodore Roosevelt",
+      "aliases": [
+        "Teddy Roosevelt",
+        "Teddy"
+      ],
+      "distractors": [
+        "William McKinley",
+        "William Howard Taft",
+        "Woodrow Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "He had refused to shoot a bear that had been tied up for him in Mississippi.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-023",
+      "difficulty": "easy",
+      "prompt": "Who took office in 1789 as the first president of the United States?",
+      "answer": "George Washington",
+      "aliases": [
+        "Washington",
+        "General Washington"
+      ],
+      "distractors": [
+        "Benjamin Franklin",
+        "Thomas Jefferson",
+        "Patrick Henry"
+      ],
+      "fillIn": true,
+      "explanation": "He was sworn in on April 30, 1789, and served two terms.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-e-024",
+      "difficulty": "easy",
+      "prompt": "Which president asked Congress in May 1961 to commit to landing a man on the Moon within the decade?",
+      "answer": "John F. Kennedy",
+      "aliases": [
+        "JFK",
+        "John Kennedy",
+        "Kennedy",
+        "Jack Kennedy"
+      ],
+      "distractors": [
+        "Richard Nixon",
+        "Dwight D. Eisenhower",
+        "Gerald Ford"
+      ],
+      "fillIn": true,
+      "explanation": "Apollo 11 met the goal in July 1969.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-025",
+      "difficulty": "easy",
+      "prompt": "What kind of animal was Socks, a White House pet from 1993 to 2001?",
+      "answer": "Cat",
+      "aliases": [
+        "A cat"
+      ],
+      "distractors": [
+        "Rabbit",
+        "Parrot",
+        "Pony"
+      ],
+      "fillIn": false,
+      "explanation": "Socks was a black-and-white stray adopted by the Clinton family in Arkansas.",
+      "tags": [
+        "life-and-legacy",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-e-026",
+      "difficulty": "easy",
+      "prompt": "Who was first inaugurated as the 44th president on January 20, 2009?",
+      "answer": "Barack Obama",
+      "aliases": [
+        "Obama",
+        "Barack Hussein Obama"
+      ],
+      "distractors": [
+        "John Kerry",
+        "Colin Powell",
+        "Al Gore"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a U.S. senator from Illinois.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-027",
+      "difficulty": "easy",
+      "prompt": "Which agency took on full-time protection of presidents in the early 1900s?",
+      "answer": "Secret Service",
+      "aliases": [
+        "US Secret Service",
+        "United States Secret Service"
+      ],
+      "distractors": [
+        "U.S. Marshals Service",
+        "Coast Guard",
+        "Capitol Police"
+      ],
+      "fillIn": true,
+      "explanation": "It was founded in 1865 to fight counterfeit money.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-e-028",
+      "difficulty": "easy",
+      "prompt": "Who became president when Franklin D. Roosevelt died in April 1945?",
+      "answer": "Harry S. Truman",
+      "aliases": [
+        "Harry Truman",
+        "Truman"
+      ],
+      "distractors": [
+        "Dwight D. Eisenhower",
+        "Henry Wallace",
+        "Thomas Dewey"
+      ],
+      "fillIn": true,
+      "explanation": "He had held his previous post for only 82 days.",
+      "tags": [
+        "early-1900s",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-e-029",
+      "difficulty": "easy",
+      "prompt": "Which long economic slump hit the United States after the Wall Street crash of October 1929?",
+      "answer": "Great Depression",
+      "aliases": [
+        "Depression"
+      ],
+      "distractors": [
+        "Panic of 1907",
+        "Great Recession",
+        "Panic of 1893"
+      ],
+      "fillIn": true,
+      "explanation": "By 1933 about a quarter of the American labor force was out of work.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-e-030",
+      "difficulty": "easy",
+      "prompt": "Which former Union Army commander was sworn in as president in March 1869?",
+      "answer": "Ulysses S. Grant",
+      "aliases": [
+        "Ulysses Grant",
+        "Grant",
+        "General Grant",
+        "U. S. Grant"
+      ],
+      "distractors": [
+        "George McClellan",
+        "William Tecumseh Sherman",
+        "Robert E. Lee"
+      ],
+      "fillIn": true,
+      "explanation": "He served two full terms, leaving office in March 1877.",
+      "tags": [
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-e-031",
+      "difficulty": "easy",
+      "prompt": "What radio call sign is used by an Air Force plane while the president is aboard?",
+      "answer": "Air Force One",
+      "aliases": [],
+      "distractors": [
+        "Eagle One",
+        "Marine One",
+        "Sky One"
+      ],
+      "fillIn": true,
+      "explanation": "The call sign belongs to whichever Air Force aircraft is carrying the president.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-e-032",
+      "difficulty": "easy",
+      "prompt": "Which general, who led the Allied forces in Western Europe in World War II, became president in 1953?",
+      "answer": "Dwight D. Eisenhower",
+      "aliases": [
+        "Dwight Eisenhower",
+        "Eisenhower",
+        "Ike",
+        "General Eisenhower"
+      ],
+      "distractors": [
+        "Douglas MacArthur",
+        "George Patton",
+        "Omar Bradley"
+      ],
+      "fillIn": true,
+      "explanation": "\"I Like Ike\" was a slogan of his campaign.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-033",
+      "difficulty": "easy",
+      "prompt": "Who became the second president of the United States in March 1797?",
+      "answer": "John Adams",
+      "aliases": [],
+      "distractors": [
+        "James Monroe",
+        "Alexander Hamilton",
+        "Andrew Jackson"
+      ],
+      "fillIn": false,
+      "explanation": "He had already been the first vice president for eight years.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-e-034",
+      "difficulty": "easy",
+      "prompt": "In a legend made up by the biographer Mason Weems, what kind of tree does young George Washington damage?",
+      "answer": "Cherry tree",
+      "aliases": [
+        "Cherry"
+      ],
+      "distractors": [
+        "Apple tree",
+        "Oak tree",
+        "Peach tree"
+      ],
+      "fillIn": true,
+      "explanation": "The story is a myth. Weems first printed it in an 1806 edition of his book.",
+      "tags": [
+        "life-and-legacy",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-e-035",
+      "difficulty": "easy",
+      "prompt": "Which president gave the Gettysburg Address in November 1863?",
+      "answer": "Abraham Lincoln",
+      "aliases": [
+        "Lincoln",
+        "Abe Lincoln"
+      ],
+      "distractors": [
+        "Ulysses S. Grant",
+        "James Buchanan",
+        "Andrew Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "He was speaking at the dedication of a national cemetery for soldiers.",
+      "tags": [
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-e-036",
+      "difficulty": "easy",
+      "prompt": "Which war did the United States join in April 1917, while Woodrow Wilson was president?",
+      "answer": "World War I",
+      "aliases": [
+        "First World War",
+        "World War One",
+        "WWI",
+        "The Great War"
+      ],
+      "distractors": [
+        "Spanish-American War",
+        "Korean War",
+        "Mexican-American War"
+      ],
+      "fillIn": false,
+      "explanation": "Wilson had asked Congress to declare war on Germany.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-e-037",
+      "difficulty": "easy",
+      "prompt": "What is the name of the speech presidents give to Congress, usually at the start of the year?",
+      "answer": "State of the Union",
+      "aliases": [
+        "State of the Union Address"
+      ],
+      "distractors": [
+        "Farewell Address",
+        "Inaugural Address",
+        "Call to Order"
+      ],
+      "fillIn": true,
+      "explanation": "Article II tells the president to give Congress this information \"from time to time\".",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-e-038",
+      "difficulty": "easy",
+      "prompt": "What relation was President John Quincy Adams to the earlier President John Adams?",
+      "answer": "Son",
+      "aliases": [
+        "His son"
+      ],
+      "distractors": [
+        "Nephew",
+        "Grandson",
+        "Brother"
+      ],
+      "fillIn": false,
+      "explanation": "They were the first father and son to have both been president.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-039",
+      "difficulty": "easy",
+      "prompt": "What is the lowest age at which the Constitution lets someone become president?",
+      "answer": "35",
+      "aliases": [
+        "Thirty-five",
+        "35 years",
+        "Thirty-five years old"
+      ],
+      "distractors": [
+        "30",
+        "40",
+        "45"
+      ],
+      "fillIn": false,
+      "explanation": "Article II also requires a president to be a natural-born citizen.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-e-040",
+      "difficulty": "easy",
+      "prompt": "What is the name of the president's round-ended office in the West Wing?",
+      "answer": "Oval Office",
+      "aliases": [
+        "The Oval Office"
+      ],
+      "distractors": [
+        "East Room",
+        "Map Room",
+        "Situation Room"
+      ],
+      "fillIn": true,
+      "explanation": "It overlooks the Rose Garden.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-e-041",
+      "difficulty": "easy",
+      "prompt": "Which president stood in Berlin in June 1987 and called on Mikhail Gorbachev to tear down the wall?",
+      "answer": "Ronald Reagan",
+      "aliases": [
+        "Reagan"
+      ],
+      "distractors": [
+        "Jimmy Carter",
+        "George H. W. Bush",
+        "Bill Clinton"
+      ],
+      "fillIn": true,
+      "explanation": "He was speaking near the Brandenburg Gate.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-042",
+      "difficulty": "easy",
+      "prompt": "What is it called when the president refuses to sign a bill and sends it back to Congress?",
+      "answer": "Veto",
+      "aliases": [
+        "A veto",
+        "Vetoing"
+      ],
+      "distractors": [
+        "Filibuster",
+        "Recess",
+        "Injunction"
+      ],
+      "fillIn": true,
+      "explanation": "The word is Latin for \"I forbid\", though it does not appear in the Constitution.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-e-043",
+      "difficulty": "easy",
+      "prompt": "To which political party did Abraham Lincoln belong when he was elected president in 1860?",
+      "answer": "Republican Party",
+      "aliases": [
+        "Republican",
+        "Republicans",
+        "GOP"
+      ],
+      "distractors": [
+        "Democratic Party",
+        "Whig Party",
+        "Federalist Party"
+      ],
+      "fillIn": true,
+      "explanation": "The party had been founded in 1854, only six years earlier.",
+      "tags": [
+        "late-1800s",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-e-044",
+      "difficulty": "easy",
+      "prompt": "What kind of tall black hat is Abraham Lincoln famous for wearing?",
+      "answer": "Stovepipe hat",
+      "aliases": [
+        "Stovepipe",
+        "Top hat",
+        "Silk hat"
+      ],
+      "distractors": [
+        "Bowler hat",
+        "Beret",
+        "Tricorn hat"
+      ],
+      "fillIn": true,
+      "explanation": "The Smithsonian has one of his hats in its collection.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-045",
+      "difficulty": "easy",
+      "prompt": "What is the name of the president's official home on Pennsylvania Avenue?",
+      "answer": "White House",
+      "aliases": [
+        "The White House"
+      ],
+      "distractors": [
+        "Capitol Building",
+        "Blair House",
+        "Pentagon"
+      ],
+      "fillIn": true,
+      "explanation": "Its street number is 1600.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-e-046",
+      "difficulty": "easy",
+      "prompt": "Which governor of Arkansas was elected president in November 1992?",
+      "answer": "Bill Clinton",
+      "aliases": [
+        "Clinton",
+        "William Clinton",
+        "William Jefferson Clinton"
+      ],
+      "distractors": [
+        "Ross Perot",
+        "Michael Dukakis",
+        "Bob Dole"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in the small town of Hope in 1946.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-047",
+      "difficulty": "easy",
+      "prompt": "What bird do presidents ceremonially \"pardon\" at the White House before Thanksgiving?",
+      "answer": "Turkey",
+      "aliases": [
+        "A turkey"
+      ],
+      "distractors": [
+        "Goose",
+        "Duck",
+        "Pheasant"
+      ],
+      "fillIn": true,
+      "explanation": "The formal presentation of a turkey to the president each year began in 1947.",
+      "tags": [
+        "white-house",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-e-048",
+      "difficulty": "easy",
+      "prompt": "Which former peanut farmer from Georgia became president in January 1977?",
+      "answer": "Jimmy Carter",
+      "aliases": [
+        "Carter",
+        "James Carter",
+        "James Earl Carter"
+      ],
+      "distractors": [
+        "Gerald Ford",
+        "Walter Mondale",
+        "Lyndon B. Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "He had been governor of Georgia from 1971 to 1975.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-049",
+      "difficulty": "easy",
+      "prompt": "Of which state was George W. Bush governor before he was first inaugurated as president in January 2001?",
+      "answer": "Texas",
+      "aliases": [],
+      "distractors": [
+        "Florida",
+        "Oklahoma",
+        "Arizona"
+      ],
+      "fillIn": true,
+      "explanation": "He was governor there from 1995 to 2000.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-e-050",
+      "difficulty": "easy",
+      "prompt": "Which Asian country did Richard Nixon visit in February 1972, ending decades without official contact?",
+      "answer": "China",
+      "aliases": [
+        "People's Republic of China",
+        "PRC"
+      ],
+      "distractors": [
+        "India",
+        "Vietnam",
+        "Thailand"
+      ],
+      "fillIn": true,
+      "explanation": "He met Mao Zedong and Zhou Enlai during the week-long trip.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-001",
+      "difficulty": "medium",
+      "prompt": "Leaders of which two countries reached accords at Camp David with Jimmy Carter in September 1978?",
+      "answer": "Egypt and Israel",
+      "aliases": [
+        "Israel and Egypt"
+      ],
+      "distractors": [
+        "Egypt and Jordan",
+        "Israel and Syria",
+        "Iran and Iraq"
+      ],
+      "fillIn": false,
+      "explanation": "Anwar Sadat and Menachem Begin signed them after nearly two weeks of talks.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-002",
+      "difficulty": "medium",
+      "prompt": "What was the name of Franklin D. Roosevelt's Scottish Terrier?",
+      "answer": "Fala",
+      "aliases": [
+        "Murray the Outlaw of Falahill"
+      ],
+      "distractors": [
+        "Checkers",
+        "Millie",
+        "Rob Roy"
+      ],
+      "fillIn": true,
+      "explanation": "A statue of the dog sits beside the president's at his memorial in Washington.",
+      "tags": [
+        "life-and-legacy",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-m-003",
+      "difficulty": "medium",
+      "prompt": "Who was president from 1857 to 1861, right before Abraham Lincoln?",
+      "answer": "James Buchanan",
+      "aliases": [
+        "Buchanan"
+      ],
+      "distractors": [
+        "Franklin Pierce",
+        "Millard Fillmore",
+        "Stephen A. Douglas"
+      ],
+      "fillIn": true,
+      "explanation": "He was from Pennsylvania and had been secretary of state in the 1840s.",
+      "tags": [
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-m-004",
+      "difficulty": "medium",
+      "prompt": "Which British monarch sent the Resolute desk to the White House as a gift in 1880?",
+      "answer": "Queen Victoria",
+      "aliases": [
+        "Victoria"
+      ],
+      "distractors": [
+        "King Edward VII",
+        "King George III",
+        "King William IV"
+      ],
+      "fillIn": true,
+      "explanation": "It was made from the timbers of HMS Resolute, a ship sent to explore the Arctic.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-m-005",
+      "difficulty": "medium",
+      "prompt": "Who became president in September 1881 after the death of James A. Garfield?",
+      "answer": "Chester A. Arthur",
+      "aliases": [
+        "Chester Arthur",
+        "Arthur",
+        "Chester Alan Arthur"
+      ],
+      "distractors": [
+        "Rutherford B. Hayes",
+        "James G. Blaine",
+        "Roscoe Conkling"
+      ],
+      "fillIn": true,
+      "explanation": "He had been vice president for a little over six months.",
+      "tags": [
+        "late-1800s",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-m-006",
+      "difficulty": "medium",
+      "prompt": "In which year did a president first live in the White House?",
+      "answer": "1800",
+      "aliases": [],
+      "distractors": [
+        "1789",
+        "1812",
+        "1825"
+      ],
+      "fillIn": false,
+      "explanation": "John Adams moved in that November, before the building was finished.",
+      "tags": [
+        "early-republic",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-m-007",
+      "difficulty": "medium",
+      "prompt": "Which overseas volunteer program did John F. Kennedy set up by executive order in March 1961?",
+      "answer": "Peace Corps",
+      "aliases": [
+        "The Peace Corps"
+      ],
+      "distractors": [
+        "Job Corps",
+        "Red Cross",
+        "Habitat for Humanity"
+      ],
+      "fillIn": true,
+      "explanation": "Sargent Shriver was its first director.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-008",
+      "difficulty": "medium",
+      "prompt": "By what name is the peace plan Woodrow Wilson presented to Congress in January 1918 known?",
+      "answer": "Fourteen Points",
+      "aliases": [
+        "14 Points",
+        "The Fourteen Points"
+      ],
+      "distractors": [
+        "Atlantic Charter",
+        "Square Deal",
+        "Four Freedoms"
+      ],
+      "fillIn": true,
+      "explanation": "Its last item called for an association of nations.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-m-009",
+      "difficulty": "medium",
+      "prompt": "Who became the first woman to serve as U.S. secretary of state, in January 1997?",
+      "answer": "Madeleine Albright",
+      "aliases": [
+        "Albright"
+      ],
+      "distractors": [
+        "Janet Reno",
+        "Jeane Kirkpatrick",
+        "Donna Shalala"
+      ],
+      "fillIn": true,
+      "explanation": "She was born in Prague and had been ambassador to the United Nations.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-010",
+      "difficulty": "medium",
+      "prompt": "Whom did Ronald Reagan appoint in 1981 as the first woman on the Supreme Court?",
+      "answer": "Sandra Day O'Connor",
+      "aliases": [
+        "Sandra O'Connor",
+        "O'Connor"
+      ],
+      "distractors": [
+        "Ruth Bader Ginsburg",
+        "Janet Reno",
+        "Elizabeth Dole"
+      ],
+      "fillIn": true,
+      "explanation": "The Senate confirmed her by a vote of 99 to 0.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-011",
+      "difficulty": "medium",
+      "prompt": "Which future First Lady asked her husband to \"remember the ladies\" in a letter of March 1776?",
+      "answer": "Abigail Adams",
+      "aliases": [],
+      "distractors": [
+        "Martha Washington",
+        "Dolley Madison",
+        "Louisa Adams"
+      ],
+      "fillIn": true,
+      "explanation": "Her husband was then a delegate to the Continental Congress.",
+      "tags": [
+        "first-ladies",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-m-012",
+      "difficulty": "medium",
+      "prompt": "Which president, in office from 1923 to 1929, was nicknamed \"Silent Cal\"?",
+      "answer": "Calvin Coolidge",
+      "aliases": [
+        "Coolidge",
+        "Cal Coolidge"
+      ],
+      "distractors": [
+        "Warren G. Harding",
+        "Herbert Hoover",
+        "William Howard Taft"
+      ],
+      "fillIn": true,
+      "explanation": "He was known for saying little in private conversation.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-013",
+      "difficulty": "medium",
+      "prompt": "Which candidate was \"Tippecanoe\" in the 1840 campaign slogan \"Tippecanoe and Tyler Too\"?",
+      "answer": "William Henry Harrison",
+      "aliases": [
+        "William H. Harrison"
+      ],
+      "distractors": [
+        "Winfield Scott",
+        "Henry Clay",
+        "Martin Van Buren"
+      ],
+      "fillIn": false,
+      "explanation": "He had led troops at the Battle of Tippecanoe in 1811.",
+      "tags": [
+        "early-republic",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-m-014",
+      "difficulty": "medium",
+      "prompt": "Which university in Charlottesville did Thomas Jefferson found in 1819?",
+      "answer": "University of Virginia",
+      "aliases": [
+        "UVA"
+      ],
+      "distractors": [
+        "Georgetown University",
+        "Rutgers University",
+        "Princeton University"
+      ],
+      "fillIn": true,
+      "explanation": "He designed its first buildings and asked for it to be named on his gravestone.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-015",
+      "difficulty": "medium",
+      "prompt": "Which president won the elections of 1884 and 1892 but lost the one in between?",
+      "answer": "Grover Cleveland",
+      "aliases": [
+        "Cleveland",
+        "Stephen Grover Cleveland"
+      ],
+      "distractors": [
+        "James G. Blaine",
+        "William McKinley",
+        "Rutherford B. Hayes"
+      ],
+      "fillIn": true,
+      "explanation": "He won the popular vote in 1888 as well, but not the electoral vote.",
+      "tags": [
+        "late-1800s",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-m-016",
+      "difficulty": "medium",
+      "prompt": "Who faced John F. Kennedy in the televised presidential debates of 1960?",
+      "answer": "Richard Nixon",
+      "aliases": [
+        "Nixon",
+        "Richard M. Nixon"
+      ],
+      "distractors": [
+        "Barry Goldwater",
+        "Adlai Stevenson",
+        "Nelson Rockefeller"
+      ],
+      "fillIn": true,
+      "explanation": "He was the sitting vice president at the time.",
+      "tags": [
+        "postwar",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-m-017",
+      "difficulty": "medium",
+      "prompt": "What was the nickname of the volunteer cavalry regiment Theodore Roosevelt helped lead in Cuba in 1898?",
+      "answer": "Rough Riders",
+      "aliases": [
+        "The Rough Riders",
+        "Roosevelt's Rough Riders"
+      ],
+      "distractors": [
+        "Buffalo Soldiers",
+        "Green Mountain Boys",
+        "Minutemen"
+      ],
+      "fillIn": true,
+      "explanation": "Its official name was the 1st United States Volunteer Cavalry.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-018",
+      "difficulty": "medium",
+      "prompt": "Which African country named its capital after President James Monroe?",
+      "answer": "Liberia",
+      "aliases": [],
+      "distractors": [
+        "Ghana",
+        "Namibia",
+        "Sierra Leone"
+      ],
+      "fillIn": true,
+      "explanation": "The city of Monrovia was founded in 1822 by the American Colonization Society.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-019",
+      "difficulty": "medium",
+      "prompt": "If no candidate wins a majority of the electoral votes, which body chooses the president?",
+      "answer": "House of Representatives",
+      "aliases": [
+        "The House",
+        "House",
+        "US House of Representatives"
+      ],
+      "distractors": [
+        "Senate",
+        "Supreme Court",
+        "State governors"
+      ],
+      "fillIn": true,
+      "explanation": "Under the Twelfth Amendment, each state's delegation then has one vote.",
+      "tags": [
+        "elections",
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-m-020",
+      "difficulty": "medium",
+      "prompt": "Which president, in office from 1929 to 1933, has a Colorado River dam named after him?",
+      "answer": "Herbert Hoover",
+      "aliases": [
+        "Hoover"
+      ],
+      "distractors": [
+        "Calvin Coolidge",
+        "Theodore Roosevelt",
+        "Woodrow Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "For years the dam was also called Boulder Dam, until a 1947 law settled its name.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-021",
+      "difficulty": "medium",
+      "prompt": "Which message about taking responsibility stood on a sign on Harry Truman's desk?",
+      "answer": "The buck stops here",
+      "aliases": [
+        "Buck stops here"
+      ],
+      "distractors": [
+        "It can be done",
+        "Speak softly and carry a big stick",
+        "Yes we can"
+      ],
+      "fillIn": true,
+      "explanation": "The other side of the sign read \"I'm from Missouri\".",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-022",
+      "difficulty": "medium",
+      "prompt": "Who was Bill Clinton's vice president?",
+      "answer": "Al Gore",
+      "aliases": [
+        "Gore",
+        "Albert Gore",
+        "Albert Gore Jr."
+      ],
+      "distractors": [
+        "Dan Quayle",
+        "Walter Mondale",
+        "Lloyd Bentsen"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a senator from Tennessee.",
+      "tags": [
+        "vice-presidents",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-023",
+      "difficulty": "medium",
+      "prompt": "Under the 1947 succession law, who is next in line to be president after the vice president?",
+      "answer": "Speaker of the House",
+      "aliases": [
+        "House Speaker",
+        "Speaker",
+        "Speaker of the House of Representatives"
+      ],
+      "distractors": [
+        "Secretary of state",
+        "Chief justice",
+        "Senate majority leader"
+      ],
+      "fillIn": true,
+      "explanation": "The president pro tempore of the Senate comes next, followed by the cabinet.",
+      "tags": [
+        "constitution",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-m-024",
+      "difficulty": "medium",
+      "prompt": "What name did Lyndon B. Johnson give to his domestic program of the mid-1960s?",
+      "answer": "Great Society",
+      "aliases": [
+        "The Great Society"
+      ],
+      "distractors": [
+        "New Frontier",
+        "Fair Deal",
+        "Square Deal"
+      ],
+      "fillIn": true,
+      "explanation": "He set out the idea in a college commencement speech in May 1964.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-025",
+      "difficulty": "medium",
+      "prompt": "Which president told European powers in December 1823 not to plant new colonies in the Americas?",
+      "answer": "James Monroe",
+      "aliases": [
+        "Monroe"
+      ],
+      "distractors": [
+        "James Madison",
+        "Andrew Jackson",
+        "Thomas Jefferson"
+      ],
+      "fillIn": true,
+      "explanation": "The warning came in his annual message to Congress and later became known as a doctrine.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-m-026",
+      "difficulty": "medium",
+      "prompt": "Which longtime senator from Delaware became vice president on January 20, 2009?",
+      "answer": "Joe Biden",
+      "aliases": [
+        "Biden",
+        "Joseph Biden"
+      ],
+      "distractors": [
+        "Tom Carper",
+        "Dick Cheney",
+        "Tim Kaine"
+      ],
+      "fillIn": true,
+      "explanation": "He had first taken his Senate seat in January 1973.",
+      "tags": [
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-m-027",
+      "difficulty": "medium",
+      "prompt": "What was the name of the dog Richard Nixon mentioned in a famous televised speech in September 1952?",
+      "answer": "Checkers",
+      "aliases": [],
+      "distractors": [
+        "Fala",
+        "Buddy",
+        "Rover"
+      ],
+      "fillIn": true,
+      "explanation": "The cocker spaniel had been a gift from a supporter in Texas.",
+      "tags": [
+        "life-and-legacy",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-028",
+      "difficulty": "medium",
+      "prompt": "In which city did George Washington take his first oath as president in April 1789?",
+      "answer": "New York City",
+      "aliases": [
+        "New York",
+        "NYC",
+        "Manhattan"
+      ],
+      "distractors": [
+        "Philadelphia",
+        "Boston",
+        "Baltimore"
+      ],
+      "fillIn": true,
+      "explanation": "The ceremony took place on the balcony of Federal Hall.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-m-029",
+      "difficulty": "medium",
+      "prompt": "Which former president became chief justice of the United States in 1921?",
+      "answer": "William Howard Taft",
+      "aliases": [
+        "Taft",
+        "William Taft"
+      ],
+      "distractors": [
+        "Woodrow Wilson",
+        "Theodore Roosevelt",
+        "Charles Evans Hughes"
+      ],
+      "fillIn": true,
+      "explanation": "He had left the White House in 1913 and led the court until 1930.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-030",
+      "difficulty": "medium",
+      "prompt": "Of which university was Woodrow Wilson president before he entered politics?",
+      "answer": "Princeton University",
+      "aliases": [
+        "Princeton"
+      ],
+      "distractors": [
+        "Harvard University",
+        "Cornell University",
+        "Brown University"
+      ],
+      "fillIn": true,
+      "explanation": "He led it from 1902 to 1910 and had also been a student there.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-031",
+      "difficulty": "medium",
+      "prompt": "What did the \"S\" in Harry S. Truman's name stand for?",
+      "answer": "Nothing",
+      "aliases": [
+        "No name",
+        "It didn't stand for anything",
+        "Nothing at all"
+      ],
+      "distractors": [
+        "Samuel",
+        "Stephen",
+        "Simon"
+      ],
+      "fillIn": false,
+      "explanation": "His parents chose the letter to honor both grandfathers, whose names contained it.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-032",
+      "difficulty": "medium",
+      "prompt": "Which amendment, ratified in 1951, limits how many times a person can be elected president?",
+      "answer": "Twenty-second Amendment",
+      "aliases": [
+        "22nd Amendment",
+        "22nd",
+        "Twenty-second",
+        "Amendment 22"
+      ],
+      "distractors": [
+        "Twentieth Amendment",
+        "Twelfth Amendment",
+        "Sixteenth Amendment"
+      ],
+      "fillIn": false,
+      "explanation": "Congress proposed it in March 1947, and the states completed ratification in February 1951.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-m-033",
+      "difficulty": "medium",
+      "prompt": "What road network did the act Dwight D. Eisenhower signed in June 1956 pay for?",
+      "answer": "Interstate Highway System",
+      "aliases": [
+        "Interstate highways",
+        "Interstates",
+        "Interstate system",
+        "The interstates"
+      ],
+      "distractors": [
+        "Lincoln Highway",
+        "Pan-American Highway",
+        "Blue Ridge Parkway"
+      ],
+      "fillIn": true,
+      "explanation": "The system was later named after him.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-034",
+      "difficulty": "medium",
+      "prompt": "Who was president when the United States went to war with Britain in 1812?",
+      "answer": "James Madison",
+      "aliases": [
+        "Madison"
+      ],
+      "distractors": [
+        "James Monroe",
+        "Thomas Jefferson",
+        "Andrew Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "He signed the declaration of war in June 1812.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-m-035",
+      "difficulty": "medium",
+      "prompt": "Which First Lady wrote a 1990 bestseller in the voice of her springer spaniel, Millie?",
+      "answer": "Barbara Bush",
+      "aliases": [],
+      "distractors": [
+        "Nancy Reagan",
+        "Betty Ford",
+        "Rosalynn Carter"
+      ],
+      "fillIn": false,
+      "explanation": "Profits from the book went to her literacy foundation.",
+      "tags": [
+        "first-ladies",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-036",
+      "difficulty": "medium",
+      "prompt": "Which senator held seven debates with Abraham Lincoln across Illinois in 1858?",
+      "answer": "Stephen A. Douglas",
+      "aliases": [
+        "Stephen Douglas"
+      ],
+      "distractors": [
+        "William Seward",
+        "Lyman Trumbull",
+        "Jefferson Davis"
+      ],
+      "fillIn": true,
+      "explanation": "He kept his Senate seat that year but lost the presidential election of 1860.",
+      "tags": [
+        "late-1800s",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-m-037",
+      "difficulty": "medium",
+      "prompt": "Which candy did Ronald Reagan keep in a jar for visitors and cabinet meetings?",
+      "answer": "Jelly beans",
+      "aliases": [
+        "Jellybeans",
+        "Jelly Belly",
+        "Jelly Belly beans"
+      ],
+      "distractors": [
+        "Gumdrops",
+        "Licorice",
+        "Peppermints"
+      ],
+      "fillIn": true,
+      "explanation": "He took up the habit in the 1960s, around the time he first ran for governor of California.",
+      "tags": [
+        "life-and-legacy",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-m-038",
+      "difficulty": "medium",
+      "prompt": "What nickname did Andrew Jackson get from his soldiers around the time of the War of 1812?",
+      "answer": "Old Hickory",
+      "aliases": [
+        "Hickory"
+      ],
+      "distractors": [
+        "Old Buck",
+        "Honest Abe",
+        "Uncle Sam"
+      ],
+      "fillIn": true,
+      "explanation": "The men thought he was as tough as the wood.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-039",
+      "difficulty": "medium",
+      "prompt": "Which former Tennessee governor beat Henry Clay in the election of 1844?",
+      "answer": "James K. Polk",
+      "aliases": [
+        "James Polk",
+        "Polk"
+      ],
+      "distractors": [
+        "Lewis Cass",
+        "Franklin Pierce",
+        "Martin Van Buren"
+      ],
+      "fillIn": true,
+      "explanation": "He is often described as the first \"dark horse\" nominee of a major party.",
+      "tags": [
+        "early-republic",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-m-040",
+      "difficulty": "medium",
+      "prompt": "What call sign is used by a Marine Corps helicopter when it carries the president?",
+      "answer": "Marine One",
+      "aliases": [],
+      "distractors": [
+        "Navy One",
+        "Air Force One",
+        "Executive One"
+      ],
+      "fillIn": true,
+      "explanation": "The usual pickup spot is the White House's South Lawn.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-m-041",
+      "difficulty": "medium",
+      "prompt": "Which piece of music is played to announce the arrival of the president at formal events?",
+      "answer": "Hail to the Chief",
+      "aliases": [],
+      "distractors": [
+        "America the Beautiful",
+        "The Stars and Stripes Forever",
+        "Battle Hymn of the Republic"
+      ],
+      "fillIn": true,
+      "explanation": "The Marine Band often performs it, and it dates from the early 1800s.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-m-042",
+      "difficulty": "medium",
+      "prompt": "Which material was never used in George Washington's dentures, despite a popular story that it was?",
+      "answer": "Wood",
+      "aliases": [
+        "Wooden"
+      ],
+      "distractors": [
+        "Ivory",
+        "Lead",
+        "Animal teeth"
+      ],
+      "fillIn": true,
+      "explanation": "The dentures that survive contain materials such as ivory, metal and real teeth.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-043",
+      "difficulty": "medium",
+      "prompt": "How many electoral votes were needed to win each presidential election from 1964 to 2000?",
+      "answer": "270",
+      "aliases": [
+        "Two hundred seventy",
+        "Two hundred and seventy"
+      ],
+      "distractors": [
+        "218",
+        "251",
+        "300"
+      ],
+      "fillIn": false,
+      "explanation": "The total was 538 in each of those elections.",
+      "tags": [
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-m-044",
+      "difficulty": "medium",
+      "prompt": "What relation was Benjamin Harrison, who took office in 1889, to President William Henry Harrison?",
+      "answer": "Grandson",
+      "aliases": [
+        "His grandson"
+      ],
+      "distractors": [
+        "Son",
+        "Nephew",
+        "Cousin"
+      ],
+      "fillIn": false,
+      "explanation": "The elder Harrison had taken office 48 years earlier, in 1841.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-m-045",
+      "difficulty": "medium",
+      "prompt": "What share of each house of Congress must vote to pass a bill over the president's objections?",
+      "answer": "Two-thirds",
+      "aliases": [
+        "2/3",
+        "Two thirds majority"
+      ],
+      "distractors": [
+        "Three-fifths",
+        "Three-quarters",
+        "Nine-tenths"
+      ],
+      "fillIn": true,
+      "explanation": "The rule is in Article I, Section 7 of the Constitution.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-m-046",
+      "difficulty": "medium",
+      "prompt": "Which vice president became president in April 1865?",
+      "answer": "Andrew Johnson",
+      "aliases": [],
+      "distractors": [
+        "Hannibal Hamlin",
+        "Schuyler Colfax",
+        "Ulysses S. Grant"
+      ],
+      "fillIn": false,
+      "explanation": "He had been a senator from Tennessee and the state's military governor.",
+      "tags": [
+        "late-1800s",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-m-047",
+      "difficulty": "medium",
+      "prompt": "Which First Lady showed television viewers around the White House in February 1962?",
+      "answer": "Jacqueline Kennedy",
+      "aliases": [
+        "Jackie Kennedy",
+        "Jackie Kennedy Onassis",
+        "Jacqueline Kennedy Onassis",
+        "Jackie"
+      ],
+      "distractors": [
+        "Pat Nixon",
+        "Lady Bird Johnson",
+        "Mamie Eisenhower"
+      ],
+      "fillIn": true,
+      "explanation": "She had led a project to restore the house's historic rooms.",
+      "tags": [
+        "first-ladies",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-m-048",
+      "difficulty": "medium",
+      "prompt": "Who normally administers the oath of office at a presidential inauguration?",
+      "answer": "Chief justice",
+      "aliases": [
+        "Chief justice of the United States",
+        "Chief justice of the Supreme Court",
+        "The chief justice"
+      ],
+      "distractors": [
+        "Speaker of the House",
+        "Attorney general",
+        "Senate chaplain"
+      ],
+      "fillIn": true,
+      "explanation": "The Constitution gives the words of the oath but does not say who should administer it.",
+      "tags": [
+        "constitution",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-m-049",
+      "difficulty": "medium",
+      "prompt": "Theodore Roosevelt won the Nobel Peace Prize for helping to end a war between Russia and which country?",
+      "answer": "Japan",
+      "aliases": [],
+      "distractors": [
+        "China",
+        "Turkey",
+        "Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The two sides signed a treaty near Portsmouth, New Hampshire, in 1905.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-m-050",
+      "difficulty": "medium",
+      "prompt": "Against which country did the United States fight a war in 1898, under William McKinley?",
+      "answer": "Spain",
+      "aliases": [],
+      "distractors": [
+        "Mexico",
+        "Britain",
+        "Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The treaty that ended it was signed in Paris in December 1898.",
+      "tags": [
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-001",
+      "difficulty": "hard",
+      "prompt": "At which Baltimore university did Woodrow Wilson earn his doctorate?",
+      "answer": "Johns Hopkins University",
+      "aliases": [
+        "Johns Hopkins",
+        "John Hopkins"
+      ],
+      "distractors": [
+        "Georgetown University",
+        "Loyola University",
+        "Howard University"
+      ],
+      "fillIn": true,
+      "explanation": "His book Congressional Government served as his dissertation.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-002",
+      "difficulty": "hard",
+      "prompt": "Which optimistic phrase is used for the years when James Monroe was president?",
+      "answer": "Era of Good Feelings",
+      "aliases": [
+        "The Era of Good Feelings",
+        "Era of Good Feeling"
+      ],
+      "distractors": [
+        "Gilded Age",
+        "Progressive Era",
+        "Great Awakening"
+      ],
+      "fillIn": true,
+      "explanation": "A Boston newspaper used it when he visited the city in 1817.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-003",
+      "difficulty": "hard",
+      "prompt": "Which First Lady planted one of the first Japanese cherry trees in Washington in March 1912?",
+      "answer": "Helen Taft",
+      "aliases": [
+        "Nellie Taft",
+        "Helen Herron Taft"
+      ],
+      "distractors": [
+        "Edith Roosevelt",
+        "Ellen Wilson",
+        "Florence Harding"
+      ],
+      "fillIn": true,
+      "explanation": "The Japanese ambassador's wife, Viscountess Chinda, planted the second tree.",
+      "tags": [
+        "first-ladies",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-h-004",
+      "difficulty": "hard",
+      "prompt": "Which former senator from Maine narrowly lost the presidential election of 1884?",
+      "answer": "James G. Blaine",
+      "aliases": [
+        "James Blaine",
+        "Blaine"
+      ],
+      "distractors": [
+        "Roscoe Conkling",
+        "John Sherman",
+        "Thomas B. Reed"
+      ],
+      "fillIn": true,
+      "explanation": "The result turned on New York, which his opponent won by just over a thousand votes.",
+      "tags": [
+        "elections",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-005",
+      "difficulty": "hard",
+      "prompt": "Which Irish-born architect designed the White House?",
+      "answer": "James Hoban",
+      "aliases": [
+        "Hoban"
+      ],
+      "distractors": [
+        "Benjamin Latrobe",
+        "Pierre L'Enfant",
+        "William Thornton"
+      ],
+      "fillIn": true,
+      "explanation": "He won a design competition held in 1792.",
+      "tags": [
+        "white-house",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-006",
+      "difficulty": "hard",
+      "prompt": "Which poet recited \"The Gift Outright\" at John F. Kennedy's inauguration in 1961?",
+      "answer": "Robert Frost",
+      "aliases": [
+        "Frost"
+      ],
+      "distractors": [
+        "Carl Sandburg",
+        "Langston Hughes",
+        "Archibald MacLeish"
+      ],
+      "fillIn": true,
+      "explanation": "Glare from the sun stopped him reading a new poem, so he recited this one from memory.",
+      "tags": [
+        "white-house",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-007",
+      "difficulty": "hard",
+      "prompt": "Which First Lady campaigned for the Highway Beautification Act of 1965?",
+      "answer": "Lady Bird Johnson",
+      "aliases": [
+        "Lady Bird",
+        "Claudia Johnson"
+      ],
+      "distractors": [
+        "Jacqueline Kennedy",
+        "Betty Ford",
+        "Mamie Eisenhower"
+      ],
+      "fillIn": true,
+      "explanation": "She encouraged the planting of wildflowers along American roads.",
+      "tags": [
+        "first-ladies",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-008",
+      "difficulty": "hard",
+      "prompt": "Who was Abraham Lincoln's vice president during his first term?",
+      "answer": "Hannibal Hamlin",
+      "aliases": [
+        "Hamlin"
+      ],
+      "distractors": [
+        "Schuyler Colfax",
+        "Henry Wilson",
+        "Edwin Stanton"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a senator from Maine.",
+      "tags": [
+        "vice-presidents",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-009",
+      "difficulty": "hard",
+      "prompt": "Which naval officer did Millard Fillmore send to open trade with Japan?",
+      "answer": "Matthew C. Perry",
+      "aliases": [
+        "Matthew Perry",
+        "Commodore Perry",
+        "Perry",
+        "Matthew Calbraith Perry"
+      ],
+      "distractors": [
+        "Stephen Decatur",
+        "David Farragut",
+        "George Dewey"
+      ],
+      "fillIn": true,
+      "explanation": "He reached Edo Bay in 1853, after Fillmore had left office.",
+      "tags": [
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-010",
+      "difficulty": "hard",
+      "prompt": "Which future state did John Quincy Adams gain for the U.S. in an 1819 treaty with Spain?",
+      "answer": "Florida",
+      "aliases": [],
+      "distractors": [
+        "Texas",
+        "California",
+        "Louisiana"
+      ],
+      "fillIn": true,
+      "explanation": "He negotiated it with Luis de Onís while serving as secretary of state.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-011",
+      "difficulty": "hard",
+      "prompt": "For which university did Gerald Ford play football in the 1930s?",
+      "answer": "University of Michigan",
+      "aliases": [
+        "Michigan"
+      ],
+      "distractors": [
+        "Ohio State University",
+        "University of Notre Dame",
+        "University of Alabama"
+      ],
+      "fillIn": true,
+      "explanation": "He played center, and the team retired his number 48 in 1994.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-012",
+      "difficulty": "hard",
+      "prompt": "What was Ulysses S. Grant's first name at birth?",
+      "answer": "Hiram",
+      "aliases": [],
+      "distractors": [
+        "Jesse",
+        "Orville",
+        "Samuel"
+      ],
+      "fillIn": true,
+      "explanation": "A congressman's mistake on his West Point nomination gave him the name he became known by.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-013",
+      "difficulty": "hard",
+      "prompt": "Which Kansas governor won only two states against Franklin D. Roosevelt in 1936?",
+      "answer": "Alf Landon",
+      "aliases": [
+        "Alfred Landon",
+        "Landon",
+        "Alfred M. Landon"
+      ],
+      "distractors": [
+        "Wendell Willkie",
+        "Arthur Vandenberg",
+        "Robert Taft"
+      ],
+      "fillIn": true,
+      "explanation": "The two states were Maine and Vermont.",
+      "tags": [
+        "elections",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-h-014",
+      "difficulty": "hard",
+      "prompt": "Who administered the oath of office to Calvin Coolidge in Vermont in August 1923?",
+      "answer": "His father",
+      "aliases": [
+        "Father",
+        "John Coolidge",
+        "Coolidge's father",
+        "John Calvin Coolidge Sr.",
+        "His dad"
+      ],
+      "distractors": [
+        "The chief justice",
+        "A Senate clerk",
+        "The state governor"
+      ],
+      "fillIn": true,
+      "explanation": "He was a notary public, and did it by lamplight in the family home at Plymouth Notch.",
+      "tags": [
+        "early-1900s",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-h-015",
+      "difficulty": "hard",
+      "prompt": "On which date did presidential terms usually begin before the Twentieth Amendment?",
+      "answer": "March 4",
+      "aliases": [
+        "4 March",
+        "4th of March",
+        "March 4th",
+        "March fourth"
+      ],
+      "distractors": [
+        "January 1",
+        "April 30",
+        "July 4"
+      ],
+      "fillIn": true,
+      "explanation": "The amendment moved the start of the term to noon on January 20.",
+      "tags": [
+        "constitution",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-h-016",
+      "difficulty": "hard",
+      "prompt": "In which profession did Herbert Hoover work in Australia and China before World War I?",
+      "answer": "Mining engineer",
+      "aliases": [
+        "Mining engineering",
+        "Engineer",
+        "Mining",
+        "Engineering"
+      ],
+      "distractors": [
+        "Lawyer",
+        "Newspaper editor",
+        "Architect"
+      ],
+      "fillIn": true,
+      "explanation": "He had studied geology at Stanford University, graduating in 1895.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-017",
+      "difficulty": "hard",
+      "prompt": "Which president was nicknamed \"Old Rough and Ready\" for his long army career?",
+      "answer": "Zachary Taylor",
+      "aliases": [],
+      "distractors": [
+        "Winfield Scott",
+        "William Henry Harrison",
+        "Franklin Pierce"
+      ],
+      "fillIn": false,
+      "explanation": "He became famous for his victories in the war with Mexico.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-018",
+      "difficulty": "hard",
+      "prompt": "Who was George Washington's first secretary of war?",
+      "answer": "Henry Knox",
+      "aliases": [
+        "Knox"
+      ],
+      "distractors": [
+        "Nathanael Greene",
+        "Anthony Wayne",
+        "Horatio Gates"
+      ],
+      "fillIn": true,
+      "explanation": "The former Boston bookseller had been chief of artillery during the Revolution.",
+      "tags": [
+        "early-republic",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-h-019",
+      "difficulty": "hard",
+      "prompt": "What kind of animal was Rebecca, kept as a White House pet by Calvin and Grace Coolidge?",
+      "answer": "Raccoon",
+      "aliases": [
+        "A raccoon"
+      ],
+      "distractors": [
+        "Bobcat",
+        "Goose",
+        "Opossum"
+      ],
+      "fillIn": true,
+      "explanation": "She had been sent to them as food for Thanksgiving in 1926, but they kept her instead.",
+      "tags": [
+        "life-and-legacy",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-h-020",
+      "difficulty": "hard",
+      "prompt": "Which running mate tied with Thomas Jefferson at 73 electoral votes in the election of 1800?",
+      "answer": "Aaron Burr",
+      "aliases": [
+        "Burr"
+      ],
+      "distractors": [
+        "Charles C. Pinckney",
+        "John Jay",
+        "George Clinton"
+      ],
+      "fillIn": true,
+      "explanation": "The House settled the tie on its 36th ballot, in February 1801.",
+      "tags": [
+        "elections",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-021",
+      "difficulty": "hard",
+      "prompt": "Which crime does Article II name along with treason as grounds for removing a president?",
+      "answer": "Bribery",
+      "aliases": [],
+      "distractors": [
+        "Perjury",
+        "Forgery",
+        "Theft"
+      ],
+      "fillIn": true,
+      "explanation": "The full phrase is \"Treason, Bribery, or other high Crimes and Misdemeanors\".",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-h-022",
+      "difficulty": "hard",
+      "prompt": "In which Ohio city did William McKinley run his 1896 campaign from his own front porch?",
+      "answer": "Canton",
+      "aliases": [
+        "Canton, Ohio"
+      ],
+      "distractors": [
+        "Toledo",
+        "Youngstown",
+        "Cincinnati"
+      ],
+      "fillIn": true,
+      "explanation": "Hundreds of thousands of people traveled there by train to hear him.",
+      "tags": [
+        "elections",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-023",
+      "difficulty": "hard",
+      "prompt": "Who was vice president under both Thomas Jefferson and James Madison?",
+      "answer": "George Clinton",
+      "aliases": [],
+      "distractors": [
+        "Elbridge Gerry",
+        "Aaron Burr",
+        "Daniel Tompkins"
+      ],
+      "fillIn": true,
+      "explanation": "He had been governor of New York for more than twenty years in all.",
+      "tags": [
+        "vice-presidents",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-024",
+      "difficulty": "hard",
+      "prompt": "Of which state was Woodrow Wilson governor when he was elected president in 1912?",
+      "answer": "New Jersey",
+      "aliases": [],
+      "distractors": [
+        "Virginia",
+        "Delaware",
+        "Connecticut"
+      ],
+      "fillIn": true,
+      "explanation": "He had held the post since January 1911.",
+      "tags": [
+        "early-1900s",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-h-025",
+      "difficulty": "hard",
+      "prompt": "Which federal agency, proposed by Richard Nixon, opened in December 1970 to fight pollution?",
+      "answer": "Environmental Protection Agency",
+      "aliases": [
+        "EPA",
+        "US Environmental Protection Agency"
+      ],
+      "distractors": [
+        "Forest Service",
+        "Fish and Wildlife Service",
+        "Bureau of Land Management"
+      ],
+      "fillIn": true,
+      "explanation": "William Ruckelshaus was its first administrator.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-026",
+      "difficulty": "hard",
+      "prompt": "Of which labor union was Ronald Reagan president from 1947 to 1952?",
+      "answer": "Screen Actors Guild",
+      "aliases": [
+        "SAG",
+        "Actors Guild"
+      ],
+      "distractors": [
+        "Teamsters",
+        "Directors Guild of America",
+        "Writers Guild of America"
+      ],
+      "fillIn": true,
+      "explanation": "He held the post again in 1959 and 1960.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-027",
+      "difficulty": "hard",
+      "prompt": "What did Franklin D. Roosevelt call his presidential retreat in Maryland's Catoctin Mountains?",
+      "answer": "Shangri-La",
+      "aliases": [
+        "Shangri La",
+        "Shangrila"
+      ],
+      "distractors": [
+        "Xanadu",
+        "Avalon",
+        "Camelot"
+      ],
+      "fillIn": true,
+      "explanation": "He took the name from the hidden valley in the novel Lost Horizon.",
+      "tags": [
+        "white-house",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Texan was Franklin D. Roosevelt's vice president from 1933 to 1941?",
+      "answer": "John Nance Garner",
+      "aliases": [
+        "John Garner",
+        "Garner",
+        "Cactus Jack"
+      ],
+      "distractors": [
+        "Sam Rayburn",
+        "Cordell Hull",
+        "Jesse Jones"
+      ],
+      "fillIn": true,
+      "explanation": "He had been Speaker of the House before the 1932 election.",
+      "tags": [
+        "vice-presidents",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-h-029",
+      "difficulty": "hard",
+      "prompt": "What kind of business did Warren G. Harding own in Marion, Ohio, before he became president?",
+      "answer": "Newspaper",
+      "aliases": [
+        "A newspaper",
+        "Newspaper publishing",
+        "The Marion Star",
+        "Marion Star"
+      ],
+      "distractors": [
+        "Bank",
+        "Department store",
+        "Railroad"
+      ],
+      "fillIn": true,
+      "explanation": "He was 18 when he bought it with partners in 1884.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-030",
+      "difficulty": "hard",
+      "prompt": "Which president opened the White House lawn to children for Easter egg rolling in 1878?",
+      "answer": "Rutherford B. Hayes",
+      "aliases": [
+        "Rutherford Hayes",
+        "Hayes"
+      ],
+      "distractors": [
+        "Ulysses S. Grant",
+        "Grover Cleveland",
+        "Chester A. Arthur"
+      ],
+      "fillIn": true,
+      "explanation": "Congress had banned the game from the grounds of the Capitol two years earlier.",
+      "tags": [
+        "white-house",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-031",
+      "difficulty": "hard",
+      "prompt": "After serving more than how many years of someone else's term may a person be elected only once?",
+      "answer": "Two",
+      "aliases": [
+        "Two years"
+      ],
+      "distractors": [
+        "One",
+        "Three",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "The rule was ratified in 1951.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-h-032",
+      "difficulty": "hard",
+      "prompt": "What was the name of Theodore Roosevelt's home at Oyster Bay on Long Island?",
+      "answer": "Sagamore Hill",
+      "aliases": [
+        "Sagamore"
+      ],
+      "distractors": [
+        "Springwood",
+        "Lindenwald",
+        "Wheatland"
+      ],
+      "fillIn": true,
+      "explanation": "The house and its grounds became a National Historic Site.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-033",
+      "difficulty": "hard",
+      "prompt": "Which 1794 uprising in western Pennsylvania did George Washington put down with militia troops?",
+      "answer": "Whiskey Rebellion",
+      "aliases": [
+        "Whisky Rebellion",
+        "Whiskey Insurrection"
+      ],
+      "distractors": [
+        "Shays' Rebellion",
+        "Bacon's Rebellion",
+        "Dorr Rebellion"
+      ],
+      "fillIn": true,
+      "explanation": "Farmers there had been resisting a federal tax passed in 1791.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-034",
+      "difficulty": "hard",
+      "prompt": "Which state's attempt to nullify federal tariffs did Andrew Jackson oppose in 1832?",
+      "answer": "South Carolina",
+      "aliases": [],
+      "distractors": [
+        "Georgia",
+        "Kentucky",
+        "Alabama"
+      ],
+      "fillIn": true,
+      "explanation": "The dispute ended in 1833 when Congress passed a compromise tariff.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-035",
+      "difficulty": "hard",
+      "prompt": "Who was the Republican Party's first presidential nominee, in 1856?",
+      "answer": "John C. Frémont",
+      "aliases": [
+        "John Fremont",
+        "Frémont",
+        "John Charles Frémont"
+      ],
+      "distractors": [
+        "William Seward",
+        "Salmon P. Chase",
+        "Henry Clay"
+      ],
+      "fillIn": true,
+      "explanation": "He was known as \"The Pathfinder\" for his expeditions in the West.",
+      "tags": [
+        "late-1800s",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-h-036",
+      "difficulty": "hard",
+      "prompt": "Which former New York governor narrowly lost to Woodrow Wilson in the election of 1916?",
+      "answer": "Charles Evans Hughes",
+      "aliases": [
+        "Charles Hughes",
+        "Hughes"
+      ],
+      "distractors": [
+        "Elihu Root",
+        "Alton B. Parker",
+        "Al Smith"
+      ],
+      "fillIn": true,
+      "explanation": "He had left the Supreme Court to run, and later returned to it as chief justice.",
+      "tags": [
+        "elections",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-h-037",
+      "difficulty": "hard",
+      "prompt": "Which New York congresswoman was the Democratic nominee for vice president in 1984?",
+      "answer": "Geraldine Ferraro",
+      "aliases": [
+        "Ferraro"
+      ],
+      "distractors": [
+        "Shirley Chisholm",
+        "Bella Abzug",
+        "Elizabeth Holtzman"
+      ],
+      "fillIn": true,
+      "explanation": "She was the first woman on the presidential ticket of a major American party.",
+      "tags": [
+        "vice-presidents",
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-h-038",
+      "difficulty": "hard",
+      "prompt": "Who became the first vice president to take over after a president's death, in April 1841?",
+      "answer": "John Tyler",
+      "aliases": [],
+      "distractors": [
+        "Richard M. Johnson",
+        "Daniel Webster",
+        "George M. Dallas"
+      ],
+      "fillIn": false,
+      "explanation": "His opponents mocked him as \"His Accidency\".",
+      "tags": [
+        "vice-presidents",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-h-039",
+      "difficulty": "hard",
+      "prompt": "How many days, not counting Sundays, does a president have to sign or return a bill?",
+      "answer": "Ten",
+      "aliases": [
+        "10 days"
+      ],
+      "distractors": [
+        "Seven",
+        "Fifteen",
+        "Thirty"
+      ],
+      "fillIn": true,
+      "explanation": "The limit is in Article I, Section 7 of the Constitution.",
+      "tags": [
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the name of the president's official guest house, across the street from the White House?",
+      "answer": "Blair House",
+      "aliases": [
+        "The Blair House"
+      ],
+      "distractors": [
+        "Decatur House",
+        "Octagon House",
+        "Gracie Mansion"
+      ],
+      "fillIn": true,
+      "explanation": "Harry Truman lived there while the White House was rebuilt from 1948 to 1952.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Illinois governor lost to Dwight D. Eisenhower in 1952 and again in 1956?",
+      "answer": "Adlai Stevenson",
+      "aliases": [
+        "Adlai Stevenson II",
+        "Adlai E. Stevenson",
+        "Stevenson"
+      ],
+      "distractors": [
+        "Averell Harriman",
+        "Everett Dirksen",
+        "Paul Douglas"
+      ],
+      "fillIn": true,
+      "explanation": "His grandfather of the same name had been vice president in the 1890s.",
+      "tags": [
+        "elections",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-042",
+      "difficulty": "hard",
+      "prompt": "The official home for vice presidents chosen by Congress in 1974 is on the grounds of which institution?",
+      "answer": "U.S. Naval Observatory",
+      "aliases": [
+        "Naval Observatory",
+        "United States Naval Observatory",
+        "The Observatory"
+      ],
+      "distractors": [
+        "Smithsonian Institution",
+        "Georgetown University",
+        "Walter Reed Hospital"
+      ],
+      "fillIn": true,
+      "explanation": "The house was built in 1893 for the institution's superintendent.",
+      "tags": [
+        "vice-presidents",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-h-043",
+      "difficulty": "hard",
+      "prompt": "Which Union general ran against Abraham Lincoln in the election of 1864?",
+      "answer": "George B. McClellan",
+      "aliases": [
+        "George McClellan",
+        "McClellan"
+      ],
+      "distractors": [
+        "Ambrose Burnside",
+        "Joseph Hooker",
+        "Winfield Scott Hancock"
+      ],
+      "fillIn": true,
+      "explanation": "He had been removed from command of the Army of the Potomac in November 1862.",
+      "tags": [
+        "elections",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-044",
+      "difficulty": "hard",
+      "prompt": "What trade did Andrew Johnson learn as a boy and practice in Greeneville, Tennessee?",
+      "answer": "Tailor",
+      "aliases": [
+        "Tailoring"
+      ],
+      "distractors": [
+        "Blacksmith",
+        "Printer",
+        "Carpenter"
+      ],
+      "fillIn": false,
+      "explanation": "He ran his own shop there before going into politics.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-045",
+      "difficulty": "hard",
+      "prompt": "At which British university did Bill Clinton study as a Rhodes Scholar from 1968?",
+      "answer": "Oxford",
+      "aliases": [
+        "Oxford University",
+        "University of Oxford"
+      ],
+      "distractors": [
+        "Cambridge",
+        "Edinburgh",
+        "St Andrews"
+      ],
+      "fillIn": true,
+      "explanation": "He had just graduated from Georgetown University in Washington, D.C.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-h-046",
+      "difficulty": "hard",
+      "prompt": "Which Arizona senator lost to Lyndon B. Johnson in the election of 1964?",
+      "answer": "Barry Goldwater",
+      "aliases": [
+        "Goldwater"
+      ],
+      "distractors": [
+        "Carl Hayden",
+        "George Romney",
+        "William Scranton"
+      ],
+      "fillIn": true,
+      "explanation": "He won his home state and five states in the South.",
+      "tags": [
+        "elections",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-047",
+      "difficulty": "hard",
+      "prompt": "For what purpose did Abraham Lincoln use the White House room now called the Lincoln Bedroom?",
+      "answer": "Office",
+      "aliases": [
+        "His office",
+        "Study",
+        "Cabinet room",
+        "Office and cabinet room"
+      ],
+      "distractors": [
+        "Dining room",
+        "Nursery",
+        "Music room"
+      ],
+      "fillIn": true,
+      "explanation": "He also met his cabinet there.",
+      "tags": [
+        "white-house",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-h-048",
+      "difficulty": "hard",
+      "prompt": "Which Kentuckian was Harry Truman's vice president from 1949 to 1953?",
+      "answer": "Alben W. Barkley",
+      "aliases": [
+        "Alben Barkley",
+        "Barkley"
+      ],
+      "distractors": [
+        "John Sparkman",
+        "Estes Kefauver",
+        "Fred Vinson"
+      ],
+      "fillIn": true,
+      "explanation": "His grandson came up with the nickname \"Veep\".",
+      "tags": [
+        "vice-presidents",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-049",
+      "difficulty": "hard",
+      "prompt": "Which Minnesota senator became Jimmy Carter's vice president?",
+      "answer": "Walter Mondale",
+      "aliases": [
+        "Mondale",
+        "Walter F. Mondale",
+        "Fritz Mondale"
+      ],
+      "distractors": [
+        "Hubert Humphrey",
+        "Edmund Muskie",
+        "Eugene McCarthy"
+      ],
+      "fillIn": true,
+      "explanation": "He later ran for president himself, in 1984.",
+      "tags": [
+        "vice-presidents",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-h-050",
+      "difficulty": "hard",
+      "prompt": "What kind of shop did Harry Truman open with an army friend in Kansas City in 1919?",
+      "answer": "Haberdashery",
+      "aliases": [
+        "Men's clothing store",
+        "Clothing store",
+        "Men's clothing",
+        "Menswear",
+        "Clothes shop",
+        "Haberdasher"
+      ],
+      "distractors": [
+        "Bookstore",
+        "Hardware store",
+        "Bakery"
+      ],
+      "fillIn": true,
+      "explanation": "The business failed in 1922, the year he was first elected to county office.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-001",
+      "difficulty": "expert",
+      "prompt": "At which university is George H. W. Bush's presidential library, opened in 1997?",
+      "answer": "Texas A&M University",
+      "aliases": [
+        "Texas A&M",
+        "Texas A and M",
+        "Texas AM",
+        "Texas A and M University"
+      ],
+      "distractors": [
+        "Rice University",
+        "Baylor University",
+        "Yale University"
+      ],
+      "fillIn": true,
+      "explanation": "The campus is in College Station.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-002",
+      "difficulty": "expert",
+      "prompt": "Who became the first president to ride to his inauguration in an automobile, in 1921?",
+      "answer": "Warren G. Harding",
+      "aliases": [
+        "Warren Harding",
+        "Harding"
+      ],
+      "distractors": [
+        "William Howard Taft",
+        "Woodrow Wilson",
+        "Calvin Coolidge"
+      ],
+      "fillIn": true,
+      "explanation": "The car was a Packard Twin Six.",
+      "tags": [
+        "early-1900s",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-x-003",
+      "difficulty": "expert",
+      "prompt": "What type of vehicle was the invention Abraham Lincoln patented in 1849 meant to help?",
+      "answer": "Riverboats",
+      "aliases": [
+        "Boats",
+        "Steamboats",
+        "Boat",
+        "Riverboat",
+        "Ships",
+        "Steamboat"
+      ],
+      "distractors": [
+        "Locomotives",
+        "Wagons",
+        "Hot-air balloons"
+      ],
+      "fillIn": true,
+      "explanation": "Bellows on the hull were supposed to lift the craft over shallow water.",
+      "tags": [
+        "life-and-legacy",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-004",
+      "difficulty": "expert",
+      "prompt": "The White House press briefing room that opened in 1970 was built over what?",
+      "answer": "Swimming pool",
+      "aliases": [
+        "A swimming pool",
+        "Pool",
+        "Indoor swimming pool"
+      ],
+      "distractors": [
+        "Bowling alley",
+        "Tennis court",
+        "Greenhouse"
+      ],
+      "fillIn": true,
+      "explanation": "It had been put in for Franklin D. Roosevelt in 1933.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-x-005",
+      "difficulty": "expert",
+      "prompt": "Which former Indiana governor was Woodrow Wilson's vice president for eight years?",
+      "answer": "Thomas R. Marshall",
+      "aliases": [
+        "Thomas Marshall",
+        "Marshall"
+      ],
+      "distractors": [
+        "Charles Fairbanks",
+        "Albert Beveridge",
+        "Champ Clark"
+      ],
+      "fillIn": true,
+      "explanation": "He is remembered for a quip about the country needing a good five-cent cigar.",
+      "tags": [
+        "vice-presidents",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-006",
+      "difficulty": "expert",
+      "prompt": "Which vice president resigned in December 1832 to take a seat in the Senate?",
+      "answer": "John C. Calhoun",
+      "aliases": [
+        "John Calhoun",
+        "Calhoun"
+      ],
+      "distractors": [
+        "Daniel Tompkins",
+        "Martin Van Buren",
+        "Richard M. Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "He had served under two presidents, John Quincy Adams and Andrew Jackson.",
+      "tags": [
+        "vice-presidents",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-007",
+      "difficulty": "expert",
+      "prompt": "Which federal judge swore in Lyndon B. Johnson as president in Dallas?",
+      "answer": "Sarah T. Hughes",
+      "aliases": [
+        "Sarah Hughes",
+        "Judge Hughes",
+        "Judge Sarah Hughes"
+      ],
+      "distractors": [
+        "Burnita Shelton Matthews",
+        "Constance Baker Motley",
+        "Florence Allen"
+      ],
+      "fillIn": true,
+      "explanation": "She was the first woman to administer the presidential oath.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-x-008",
+      "difficulty": "expert",
+      "prompt": "Which vice president under Calvin Coolidge shared the 1925 Nobel Peace Prize?",
+      "answer": "Charles G. Dawes",
+      "aliases": [
+        "Charles Dawes",
+        "Dawes"
+      ],
+      "distractors": [
+        "Frank B. Kellogg",
+        "Elihu Root",
+        "Charles Curtis"
+      ],
+      "fillIn": true,
+      "explanation": "He was honored for a plan that eased Germany's reparations payments after World War I.",
+      "tags": [
+        "vice-presidents",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-009",
+      "difficulty": "expert",
+      "prompt": "Which two states did not use a winner-take-all system for electoral votes in the 1996 election?",
+      "answer": "Maine and Nebraska",
+      "aliases": [
+        "Nebraska and Maine"
+      ],
+      "distractors": [
+        "Vermont and Colorado",
+        "Iowa and New Hampshire",
+        "Alaska and Delaware"
+      ],
+      "fillIn": false,
+      "explanation": "They gave two votes to the statewide winner and one to the winner of each congressional district.",
+      "tags": [
+        "elections"
+      ]
+    },
+    {
+      "id": "pres-x-010",
+      "difficulty": "expert",
+      "prompt": "Which poet read \"On the Pulse of Morning\" at Bill Clinton's first inauguration in 1993?",
+      "answer": "Maya Angelou",
+      "aliases": [
+        "Angelou"
+      ],
+      "distractors": [
+        "Rita Dove",
+        "Gwendolyn Brooks",
+        "Toni Morrison"
+      ],
+      "fillIn": true,
+      "explanation": "Her recording of the poem won a Grammy Award.",
+      "tags": [
+        "white-house",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-x-011",
+      "difficulty": "expert",
+      "prompt": "What breed was Laddie Boy, Warren G. Harding's dog at the White House?",
+      "answer": "Airedale Terrier",
+      "aliases": [
+        "Airedale"
+      ],
+      "distractors": [
+        "German Shepherd",
+        "Old English Sheepdog",
+        "Beagle"
+      ],
+      "fillIn": true,
+      "explanation": "The dog had his own carved chair for cabinet meetings.",
+      "tags": [
+        "life-and-legacy",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-012",
+      "difficulty": "expert",
+      "prompt": "How many extra Supreme Court justices, at most, would Franklin D. Roosevelt's 1937 plan have allowed?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Three",
+        "Nine"
+      ],
+      "fillIn": true,
+      "explanation": "The bill would have added one for each sitting justice over 70 who did not retire.",
+      "tags": [
+        "early-1900s",
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-x-013",
+      "difficulty": "expert",
+      "prompt": "At which February 1847 battle did Zachary Taylor hold off Santa Anna's larger army?",
+      "answer": "Buena Vista",
+      "aliases": [
+        "Battle of Buena Vista"
+      ],
+      "distractors": [
+        "Palo Alto",
+        "Cerro Gordo",
+        "Chapultepec"
+      ],
+      "fillIn": true,
+      "explanation": "It was fought near the Mexican city of Saltillo.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-014",
+      "difficulty": "expert",
+      "prompt": "For which third party did Martin Van Buren run for president in 1848?",
+      "answer": "Free Soil Party",
+      "aliases": [
+        "Free Soil",
+        "Free Soilers",
+        "Free-Soil"
+      ],
+      "distractors": [
+        "Liberty Party",
+        "Anti-Masonic Party",
+        "Know Nothing Party"
+      ],
+      "fillIn": true,
+      "explanation": "It opposed letting slavery spread into the western territories.",
+      "tags": [
+        "elections",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-015",
+      "difficulty": "expert",
+      "prompt": "Which federal post in New York did Chester A. Arthur hold from 1871 to 1878?",
+      "answer": "Collector of the Port",
+      "aliases": [
+        "Port collector",
+        "Collector of customs",
+        "Customs collector",
+        "Collector of the Port of New York"
+      ],
+      "distractors": [
+        "Postmaster",
+        "U.S. attorney",
+        "Federal judge"
+      ],
+      "fillIn": false,
+      "explanation": "He was in charge of the New York Custom House, a major source of federal income.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-016",
+      "difficulty": "expert",
+      "prompt": "In which Texas city was Dwight D. Eisenhower born in 1890?",
+      "answer": "Denison",
+      "aliases": [
+        "Denison, Texas"
+      ],
+      "distractors": [
+        "Lubbock",
+        "Waco",
+        "Abilene"
+      ],
+      "fillIn": true,
+      "explanation": "His family moved to Kansas before he was three.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-017",
+      "difficulty": "expert",
+      "prompt": "On which island did William R. King take the oath as Franklin Pierce's vice president in 1853?",
+      "answer": "Cuba",
+      "aliases": [],
+      "distractors": [
+        "Jamaica",
+        "Bermuda",
+        "Puerto Rico"
+      ],
+      "fillIn": true,
+      "explanation": "Congress passed a special act so that he could be sworn in abroad.",
+      "tags": [
+        "vice-presidents",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-018",
+      "difficulty": "expert",
+      "prompt": "Along which line of latitude did the 1846 treaty signed under James K. Polk divide Oregon Country?",
+      "answer": "49th parallel",
+      "aliases": [
+        "49th",
+        "49",
+        "49 degrees north",
+        "49th parallel north",
+        "Forty-ninth parallel"
+      ],
+      "distractors": [
+        "42nd parallel",
+        "45th parallel",
+        "54th parallel"
+      ],
+      "fillIn": false,
+      "explanation": "Britain kept the whole of Vancouver Island under the agreement.",
+      "tags": [
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-019",
+      "difficulty": "expert",
+      "prompt": "Which industrial designer created the blue and white look of the presidential jet in 1962?",
+      "answer": "Raymond Loewy",
+      "aliases": [
+        "Loewy"
+      ],
+      "distractors": [
+        "Henry Dreyfuss",
+        "Norman Bel Geddes",
+        "Eliot Noyes"
+      ],
+      "fillIn": true,
+      "explanation": "President John F. Kennedy told him he liked blue, and the design used two shades of it.",
+      "tags": [
+        "white-house",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-x-020",
+      "difficulty": "expert",
+      "prompt": "In which Georgia town did Franklin D. Roosevelt have a cottage known as the Little White House?",
+      "answer": "Warm Springs",
+      "aliases": [
+        "Warm Springs, Georgia"
+      ],
+      "distractors": [
+        "Thomasville",
+        "Dahlonega",
+        "St. Marys"
+      ],
+      "fillIn": true,
+      "explanation": "He had first gone there in 1924 to swim in the naturally heated water.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-021",
+      "difficulty": "expert",
+      "prompt": "Of which islands was William Howard Taft civil governor from 1901 to 1903?",
+      "answer": "Philippines",
+      "aliases": [
+        "The Philippines",
+        "Philippine Islands"
+      ],
+      "distractors": [
+        "Hawaii",
+        "Puerto Rico",
+        "Guam"
+      ],
+      "fillIn": true,
+      "explanation": "He left the post to become Theodore Roosevelt's secretary of war.",
+      "tags": [
+        "early-1900s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-022",
+      "difficulty": "expert",
+      "prompt": "Which cabinet department was created in March 1849, the day before James K. Polk left office?",
+      "answer": "Department of the Interior",
+      "aliases": [
+        "Interior",
+        "Interior Department"
+      ],
+      "distractors": [
+        "Department of Agriculture",
+        "Department of Commerce",
+        "Department of Labor"
+      ],
+      "fillIn": true,
+      "explanation": "Thomas Ewing of Ohio was its first secretary.",
+      "tags": [
+        "white-house",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-023",
+      "difficulty": "expert",
+      "prompt": "Whose poem The Lady of the Lake supplied the words of the president's ceremonial anthem?",
+      "answer": "Sir Walter Scott",
+      "aliases": [
+        "Walter Scott",
+        "Scott"
+      ],
+      "distractors": [
+        "Robert Burns",
+        "Lord Byron",
+        "Alfred Tennyson"
+      ],
+      "fillIn": true,
+      "explanation": "The poem was published in 1810, and James Sanderson is credited with the music.",
+      "tags": [
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-x-024",
+      "difficulty": "expert",
+      "prompt": "In which California town was Richard Nixon born in 1913?",
+      "answer": "Yorba Linda",
+      "aliases": [
+        "Yorba Linda, California"
+      ],
+      "distractors": [
+        "Whittier",
+        "Pasadena",
+        "San Clemente"
+      ],
+      "fillIn": true,
+      "explanation": "His father built the family's small house there, which is now part of his library and museum.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-025",
+      "difficulty": "expert",
+      "prompt": "Who received the single electoral vote cast against James Monroe in 1820?",
+      "answer": "John Quincy Adams",
+      "aliases": [
+        "John Q. Adams",
+        "J. Q. Adams"
+      ],
+      "distractors": [
+        "Rufus King",
+        "Henry Clay",
+        "DeWitt Clinton"
+      ],
+      "fillIn": false,
+      "explanation": "It was cast by William Plumer, an elector from New Hampshire.",
+      "tags": [
+        "elections",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-026",
+      "difficulty": "expert",
+      "prompt": "In which year was the Twenty-fifth Amendment, on presidential succession and disability, ratified?",
+      "answer": "1967",
+      "aliases": [],
+      "distractors": [
+        "1951",
+        "1961",
+        "1971"
+      ],
+      "fillIn": false,
+      "explanation": "Congress had proposed it to the states in July 1965.",
+      "tags": [
+        "constitution",
+        "vice-presidents"
+      ]
+    },
+    {
+      "id": "pres-x-027",
+      "difficulty": "expert",
+      "prompt": "From which Illinois college did Ronald Reagan graduate in 1932?",
+      "answer": "Eureka College",
+      "aliases": [
+        "Eureka"
+      ],
+      "distractors": [
+        "Knox College",
+        "Wheaton College",
+        "Augustana College"
+      ],
+      "fillIn": true,
+      "explanation": "He studied economics and sociology and played on the football team.",
+      "tags": [
+        "postwar",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Massachusetts politician was James Madison's second vice president?",
+      "answer": "Elbridge Gerry",
+      "aliases": [
+        "Gerry"
+      ],
+      "distractors": [
+        "Rufus King",
+        "Daniel Tompkins",
+        "Timothy Pickering"
+      ],
+      "fillIn": true,
+      "explanation": "His name also survives in the word \"gerrymander\".",
+      "tags": [
+        "vice-presidents",
+        "early-republic"
+      ]
+    },
+    {
+      "id": "pres-x-029",
+      "difficulty": "expert",
+      "prompt": "Which Ohio governor lost to Warren G. Harding in the election of 1920?",
+      "answer": "James M. Cox",
+      "aliases": [
+        "James Cox",
+        "Cox"
+      ],
+      "distractors": [
+        "John W. Davis",
+        "Champ Clark",
+        "William McAdoo"
+      ],
+      "fillIn": true,
+      "explanation": "His running mate was the 38-year-old Franklin D. Roosevelt.",
+      "tags": [
+        "elections",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Florida island did Theodore Roosevelt make the first federal bird reservation in 1903?",
+      "answer": "Pelican Island",
+      "aliases": [
+        "Pelican"
+      ],
+      "distractors": [
+        "Sanibel Island",
+        "Amelia Island",
+        "Key Largo"
+      ],
+      "fillIn": true,
+      "explanation": "The order was meant to protect birds being hunted for their feathers.",
+      "tags": [
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-031",
+      "difficulty": "expert",
+      "prompt": "Whom did Lyndon B. Johnson appoint in 1966 as the first secretary of housing and urban development?",
+      "answer": "Robert C. Weaver",
+      "aliases": [
+        "Robert Weaver",
+        "Weaver"
+      ],
+      "distractors": [
+        "Ralph Bunche",
+        "Whitney Young",
+        "John Gardner"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first Black American to serve in a president's cabinet.",
+      "tags": [
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-x-032",
+      "difficulty": "expert",
+      "prompt": "The state flower of which state gave Dwight D. Eisenhower's planes the name Columbine?",
+      "answer": "Colorado",
+      "aliases": [],
+      "distractors": [
+        "Kansas",
+        "Utah",
+        "Idaho"
+      ],
+      "fillIn": true,
+      "explanation": "His wife, Mamie, had grown up in that state.",
+      "tags": [
+        "white-house",
+        "first-ladies"
+      ]
+    },
+    {
+      "id": "pres-x-033",
+      "difficulty": "expert",
+      "prompt": "Which South Carolina governor won 39 electoral votes as a third-party candidate in 1948?",
+      "answer": "Strom Thurmond",
+      "aliases": [
+        "Thurmond",
+        "J. Strom Thurmond"
+      ],
+      "distractors": [
+        "Henry Wallace",
+        "Harry Byrd",
+        "James F. Byrnes"
+      ],
+      "fillIn": true,
+      "explanation": "He ran for the States' Rights Democratic Party, whose supporters were called Dixiecrats.",
+      "tags": [
+        "elections",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-x-034",
+      "difficulty": "expert",
+      "prompt": "In which battle of December 1776 was the future president James Monroe badly wounded?",
+      "answer": "Trenton",
+      "aliases": [
+        "Battle of Trenton"
+      ],
+      "distractors": [
+        "Princeton",
+        "Brandywine",
+        "Monmouth"
+      ],
+      "fillIn": true,
+      "explanation": "He was an 18-year-old lieutenant at the time.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-035",
+      "difficulty": "expert",
+      "prompt": "Which flower did William McKinley often wear in his lapel for luck?",
+      "answer": "Red carnation",
+      "aliases": [
+        "Carnation",
+        "Scarlet carnation"
+      ],
+      "distractors": [
+        "White rose",
+        "Yellow daisy",
+        "Blue cornflower"
+      ],
+      "fillIn": true,
+      "explanation": "Ohio made it the state flower in 1904 in his memory.",
+      "tags": [
+        "life-and-legacy",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-036",
+      "difficulty": "expert",
+      "prompt": "What was the name of James Buchanan's estate near Lancaster, Pennsylvania?",
+      "answer": "Wheatland",
+      "aliases": [],
+      "distractors": [
+        "Lindenwald",
+        "Montpelier",
+        "Sagamore Hill"
+      ],
+      "fillIn": true,
+      "explanation": "He ran a front-porch campaign from the house and later retired to it.",
+      "tags": [
+        "late-1800s",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-037",
+      "difficulty": "expert",
+      "prompt": "Who was the first attorney general of the United States?",
+      "answer": "Edmund Randolph",
+      "aliases": [
+        "Randolph",
+        "Edmund Jennings Randolph"
+      ],
+      "distractors": [
+        "John Marshall",
+        "William Bradford",
+        "James Wilson"
+      ],
+      "fillIn": true,
+      "explanation": "He was a former governor of Virginia, and in 1794 he became secretary of state.",
+      "tags": [
+        "early-republic",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-x-038",
+      "difficulty": "expert",
+      "prompt": "At which Virginia plantation was William Henry Harrison born in 1773?",
+      "answer": "Berkeley",
+      "aliases": [
+        "Berkeley Plantation"
+      ],
+      "distractors": [
+        "Shirley",
+        "Westover",
+        "Stratford Hall"
+      ],
+      "fillIn": true,
+      "explanation": "It stands beside the James River in Charles City County.",
+      "tags": [
+        "early-republic",
+        "life-and-legacy"
+      ]
+    },
+    {
+      "id": "pres-x-039",
+      "difficulty": "expert",
+      "prompt": "Which newspaper editor ran against Ulysses S. Grant in the election of 1872?",
+      "answer": "Horace Greeley",
+      "aliases": [
+        "Greeley"
+      ],
+      "distractors": [
+        "James Gordon Bennett",
+        "Joseph Medill",
+        "Henry Raymond"
+      ],
+      "fillIn": true,
+      "explanation": "He had founded the New York Tribune in 1841.",
+      "tags": [
+        "elections",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-040",
+      "difficulty": "expert",
+      "prompt": "At a school for which group of children did Grace Coolidge teach before she married?",
+      "answer": "Deaf children",
+      "aliases": [
+        "Deaf",
+        "The deaf",
+        "Deaf students",
+        "Deaf pupils"
+      ],
+      "distractors": [
+        "Orphaned children",
+        "Blind children",
+        "Immigrant children"
+      ],
+      "fillIn": true,
+      "explanation": "She worked at the Clarke School in Northampton, Massachusetts.",
+      "tags": [
+        "first-ladies",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-041",
+      "difficulty": "expert",
+      "prompt": "Which Asian language did Lou Henry Hoover learn to speak while living abroad around 1900?",
+      "answer": "Mandarin Chinese",
+      "aliases": [
+        "Mandarin",
+        "Chinese"
+      ],
+      "distractors": [
+        "Japanese",
+        "Hindi",
+        "Malay"
+      ],
+      "fillIn": true,
+      "explanation": "She was also the first woman to earn a geology degree from Stanford University.",
+      "tags": [
+        "first-ladies",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-042",
+      "difficulty": "expert",
+      "prompt": "Which modern convenience was installed in the White House in 1891, under Benjamin Harrison?",
+      "answer": "Electric lighting",
+      "aliases": [
+        "Electricity",
+        "Electric lights",
+        "Electric light",
+        "Lights"
+      ],
+      "distractors": [
+        "Running water",
+        "Telephone",
+        "Central heating"
+      ],
+      "fillIn": true,
+      "explanation": "The Harrisons are said to have been wary of the switches, leaving staff to work them.",
+      "tags": [
+        "white-house",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-043",
+      "difficulty": "expert",
+      "prompt": "Which First Lady set up the first official White House library in the early 1850s?",
+      "answer": "Abigail Fillmore",
+      "aliases": [],
+      "distractors": [
+        "Jane Pierce",
+        "Sarah Polk",
+        "Margaret Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "She was a former schoolteacher.",
+      "tags": [
+        "first-ladies",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-x-044",
+      "difficulty": "expert",
+      "prompt": "Which Union general lost the 1880 election to James A. Garfield?",
+      "answer": "Winfield Scott Hancock",
+      "aliases": [
+        "Winfield Hancock",
+        "Hancock",
+        "Winfield S. Hancock"
+      ],
+      "distractors": [
+        "George Meade",
+        "Philip Sheridan",
+        "Daniel Sickles"
+      ],
+      "fillIn": true,
+      "explanation": "The popular vote was extremely close, though Garfield won 214 electoral votes to 155.",
+      "tags": [
+        "elections",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-045",
+      "difficulty": "expert",
+      "prompt": "Which horticulturist redesigned the White House Rose Garden for John F. Kennedy?",
+      "answer": "Rachel Lambert Mellon",
+      "aliases": [
+        "Bunny Mellon",
+        "Rachel Mellon",
+        "Mellon",
+        "Rachel \"Bunny\" Mellon"
+      ],
+      "distractors": [
+        "Beatrix Farrand",
+        "Ellen Shipman",
+        "Sister Parish"
+      ],
+      "fillIn": true,
+      "explanation": "The new layout framed a central lawn with flower beds, for use at outdoor ceremonies.",
+      "tags": [
+        "white-house",
+        "postwar"
+      ]
+    },
+    {
+      "id": "pres-x-046",
+      "difficulty": "expert",
+      "prompt": "Which president of the 1800s chose to affirm, rather than swear, his oath of office?",
+      "answer": "Franklin Pierce",
+      "aliases": [
+        "Pierce"
+      ],
+      "distractors": [
+        "Millard Fillmore",
+        "James Buchanan",
+        "James K. Polk"
+      ],
+      "fillIn": true,
+      "explanation": "Article II of the Constitution allows either word.",
+      "tags": [
+        "late-1800s",
+        "constitution"
+      ]
+    },
+    {
+      "id": "pres-x-047",
+      "difficulty": "expert",
+      "prompt": "What kind of animal was Pauline Wayne, which lived on the White House grounds under William Howard Taft?",
+      "answer": "Cow",
+      "aliases": [
+        "A cow",
+        "Dairy cow",
+        "Holstein cow",
+        "Holstein"
+      ],
+      "distractors": [
+        "Goat",
+        "Horse",
+        "Sheep"
+      ],
+      "fillIn": true,
+      "explanation": "A senator from Wisconsin had given her to the Tafts.",
+      "tags": [
+        "life-and-legacy",
+        "white-house"
+      ]
+    },
+    {
+      "id": "pres-x-048",
+      "difficulty": "expert",
+      "prompt": "Which First Lady was the first president general of the Daughters of the American Revolution?",
+      "answer": "Caroline Harrison",
+      "aliases": [
+        "Caroline Scott Harrison"
+      ],
+      "distractors": [
+        "Frances Cleveland",
+        "Lucy Hayes",
+        "Ida McKinley"
+      ],
+      "fillIn": true,
+      "explanation": "The organization was founded in Washington in 1890.",
+      "tags": [
+        "first-ladies",
+        "late-1800s"
+      ]
+    },
+    {
+      "id": "pres-x-049",
+      "difficulty": "expert",
+      "prompt": "Charles Curtis, Herbert Hoover's vice president, was a member of which Native American nation?",
+      "answer": "Kaw",
+      "aliases": [
+        "Kaw Nation",
+        "Kansa",
+        "Kanza"
+      ],
+      "distractors": [
+        "Pawnee",
+        "Choctaw",
+        "Seminole"
+      ],
+      "fillIn": true,
+      "explanation": "He spent part of his childhood on the nation's reservation in Kansas.",
+      "tags": [
+        "vice-presidents",
+        "early-1900s"
+      ]
+    },
+    {
+      "id": "pres-x-050",
+      "difficulty": "expert",
+      "prompt": "Which New Jersey politician was William McKinley's first vice president?",
+      "answer": "Garret Hobart",
+      "aliases": [
+        "Garret A. Hobart",
+        "Hobart"
+      ],
+      "distractors": [
+        "Levi Morton",
+        "William Dayton",
+        "Thomas Platt"
+      ],
+      "fillIn": true,
+      "explanation": "He died in November 1899, and the office stayed empty until March 1901.",
+      "tags": [
+        "vice-presidents",
+        "late-1800s"
+      ]
+    }
+  ]
+}
