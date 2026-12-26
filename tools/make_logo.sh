@@ -4,8 +4,9 @@
 #
 #   tools/make_logo.sh
 #
-# The artwork is a neon frame on black, 1254 px square. Its frame runs from 19 to 1235 px with corners of 218 px. Outside
-# the frame there is only glow, so there black becomes transparent and the logo can sit on any dark or light ground.
+# The artwork is a neon frame on black, 1254 px square. Its frame runs from 19 to 1235 px across and from 20 to 1216 px down,
+# with corners of about 215 px. Outside the frame there is only glow, so there black becomes transparent and the logo can sit
+# on any dark or light ground. The mask below stays a few pixels inside the frame's outer edge: any wider and black shows as a band under it.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
 art=$root/docs/brand/traveling-trivia-logo.png
@@ -19,7 +20,7 @@ trap 'rm -rf "$work"' EXIT
 magick -size 1254x1254 xc:black -fill white -draw 'rectangle 10,10 1243,1243' -blur 0x5 -alpha off "$work/fade.png"
 magick "$art" -separate -evaluate-sequence Max "$work/light.png"
 magick "$work/light.png" "$work/fade.png" -compose Multiply -composite "$work/glow.png"
-magick -size 1254x1254 xc:black -fill white -draw 'roundrectangle 20,20 1234,1234 217,217' -alpha off "$work/frame.png"
+magick -size 1254x1254 xc:black -fill white -draw 'roundrectangle 22,23 1232,1214 212,212' -alpha off "$work/frame.png"
 magick "$work/glow.png" "$work/frame.png" -compose Lighten -composite "$work/alpha.png"
 # The glow at full strength (colour divided by opacity); inside the frame the artwork as it is.
 magick "$art" "$work/light.png" -compose DivideSrc -composite "$work/bright.png"
