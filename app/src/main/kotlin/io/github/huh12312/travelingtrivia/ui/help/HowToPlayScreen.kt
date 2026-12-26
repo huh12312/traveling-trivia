@@ -37,7 +37,7 @@ fun HowToPlayScreen(onBack: () -> Unit) {
     TriviaScaffold(title = stringResource(R.string.how_title), onBack = onBack) { padding ->
         Box(Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.TopCenter) {
             Column(
-                Modifier.widthIn(max = ReadingWidth).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp),
+                Modifier.widthIn(max = ReadingWidth).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 16.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 Section(stringResource(R.string.how_basics_title)) {

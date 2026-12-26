@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -23,7 +24,6 @@ import androidx.compose.material.icons.rounded.OutlinedFlag
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -43,9 +43,11 @@ import io.github.huh12312.travelingtrivia.data.FlaggedQuestion
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.ReadingWidth
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.components.flushStart
 import io.github.huh12312.travelingtrivia.ui.game.flagReasonLabel
 
 private fun labels(res: Resources) = FlagReport.Labels(
@@ -83,7 +85,7 @@ fun FlaggedScreen(container: AppContainer, onBack: () -> Unit) {
             }
             LazyColumn(
                 Modifier.widthIn(max = ReadingWidth).fillMaxSize(),
-                contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 item(key = "actions") {
@@ -147,7 +149,7 @@ private fun FlaggedCard(q: FlaggedQuestion, modifier: Modifier = Modifier, onUnf
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            TextButton(onClick = onUnflag, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.flagged_remove)) }
+            TextButton(onClick = onUnflag, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(R.string.flagged_remove)) }
         }
     }
 }

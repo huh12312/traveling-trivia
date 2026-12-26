@@ -9,9 +9,9 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -22,8 +22,10 @@ import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.flushStart
 import io.github.huh12312.travelingtrivia.update.Release
 import io.github.huh12312.travelingtrivia.update.UpdateProblem
 import io.github.huh12312.travelingtrivia.update.UpdateState
@@ -63,7 +65,7 @@ internal fun BetterVoiceCard(pack: VoicePack, inUse: Boolean, onUse: () -> Unit)
                             Text(stringResource(R.string.better_voice_metered, size(context, s.release.apkSize)), style = MaterialTheme.typography.bodyMedium)
                         }
                         Text(stringResource(R.string.update_first_time), style = MaterialTheme.typography.bodySmall, color = muted)
-                        TriviaButton(stringResource(R.string.update_download_install), updater::update, Modifier.fillMaxWidth())
+                        TriviaButton(stringResource(R.string.update_download_install), updater::update, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL)
                     }
                 }
                 is UpdateState.Downloading -> DownloadProgress(s, updater::cancel)
@@ -75,7 +77,7 @@ internal fun BetterVoiceCard(pack: VoicePack, inUse: Boolean, onUse: () -> Unit)
                     Found(s.release, version != null)
                     s.problem?.let { Outcome(stringResource(voiceProblemText(it)), good = false) }
                         ?: Outcome(stringResource(R.string.update_ready), good = true)
-                    TriviaButton(stringResource(R.string.update_install), updater::update, Modifier.fillMaxWidth())
+                    TriviaButton(stringResource(R.string.update_install), updater::update, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL)
                 }
                 is UpdateState.Installing -> {
                     Busy(stringResource(R.string.update_installing))
@@ -91,10 +93,10 @@ internal fun BetterVoiceCard(pack: VoicePack, inUse: Boolean, onUse: () -> Unit)
             if (version == null) {
                 if (resting) {
                     val again = state is UpdateState.CheckFailed
-                    TriviaButton(stringResource(if (again) R.string.try_again else R.string.better_voice_get), updater::check, Modifier.fillMaxWidth())
+                    TriviaButton(stringResource(if (again) R.string.try_again else R.string.better_voice_get), updater::check, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL)
                 }
             } else if (resting) {
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FlowRow(Modifier.flushStart()) {
                     TextButton(onClick = updater::check, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.better_voice_check)) }
                     TextButton(onClick = { remove(context) }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.better_voice_remove)) }
                 }
@@ -114,7 +116,7 @@ private fun Found(release: Release, update: Boolean) {
 
 @Composable
 private fun CancelButton(@StringRes label: Int, onClick: () -> Unit) {
-    TextButton(onClick = onClick, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(label)) }
+    TextButton(onClick = onClick, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(label)) }
 }
 
 /** Android asks whether to uninstall it. What came of that is seen when this screen is back. */

@@ -1,6 +1,5 @@
 package io.github.huh12312.travelingtrivia.ui.multiplayer
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -10,11 +9,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Check
-import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -31,9 +28,11 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.share.SharedTheme
 import io.github.huh12312.travelingtrivia.core.share.ThemeSharing
 import io.github.huh12312.travelingtrivia.game.ThemeOffer
+import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
+import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
-import io.github.huh12312.travelingtrivia.ui.theme.ButtonShape
 
 /** "20 questions", or "5 added questions" for what the host put into a theme that everyone has. */
 @Composable
@@ -95,9 +94,7 @@ private fun OfferRow(offer: ThemeOffer, onSave: () -> Unit) {
     val button: @Composable () -> Unit = {
         if (offer.canSave) {
             val spoken = stringResource(if (failed) R.string.offer_retry_named else R.string.offer_save_named, name)
-            FilledTonalButton(onClick = onSave, shape = ButtonShape, border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary), modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = spoken }) {
-                Text(stringResource(if (failed) R.string.offer_retry else R.string.offer_save))
-            }
+            TriviaButton(stringResource(if (failed) R.string.offer_retry else R.string.offer_save), onSave, Modifier.semantics { contentDescription = spoken }, kind = ButtonKind.TONAL, minHeight = 48.dp)
         }
     }
     val text: @Composable (Modifier) -> Unit = { modifier ->

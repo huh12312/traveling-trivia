@@ -5,7 +5,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
@@ -55,11 +54,13 @@ import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.session.RoomSnapshot
 import io.github.huh12312.travelingtrivia.game.HostInfo
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.ChipRow
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.sheetColor
 
 /** The host's way in from the lobby, which also says whether browsers can join. */
 @Composable
@@ -102,7 +103,7 @@ fun InviteSheet(
     val open = openAtOnce && on == false && links.isNotEmpty()
     LaunchedEffect(open) { if (open) onWebPlay(true) }
 
-    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded)), containerColor = MaterialTheme.colorScheme.surface, dragHandle = { SheetHandle() }) {
+    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded)), containerColor = sheetColor(), dragHandle = { SheetHandle() }) {
         Column(
             Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -131,7 +132,7 @@ private fun Invitation(links: List<PlayLink>) {
     val link = links.firstOrNull { it.url == chosen } ?: links.first()
     val lan = links.filter { it.reach == PlayLink.Reach.LAN }
     if (links.size > 1) {
-        FlowRow(Modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        ChipRow(Modifier.padding(top = 4.dp)) {
             links.forEach { each ->
                 val label = when {
                     each.reach == PlayLink.Reach.TAILSCALE -> stringResource(R.string.invite_tailscale)
@@ -142,9 +143,9 @@ private fun Invitation(links: List<PlayLink>) {
             }
         }
     }
-    Column(Modifier.fillMaxWidth().padding(top = 10.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(Modifier.fillMaxWidth().padding(top = 12.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
         QrImage(link.url, Modifier.widthIn(max = 280.dp).fillMaxWidth())
-        SelectionContainer { Text(link.url, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center) }
+        SelectionContainer { Text(link.url, Modifier.padding(top = 8.dp), style = MaterialTheme.typography.titleSmall, textAlign = TextAlign.Center) }
         Text(
             stringResource(
                 when (link.reach) {
@@ -158,7 +159,7 @@ private fun Invitation(links: List<PlayLink>) {
             textAlign = TextAlign.Center,
         )
         val message = stringResource(R.string.invite_text, link.url)
-        TriviaButton(stringResource(R.string.tv_browser_share), { shareText(context, message) }, Modifier.fillMaxWidth(), icon = Icons.Rounded.Share)
+        TriviaButton(stringResource(R.string.tv_browser_share), { shareText(context, message) }, Modifier.padding(top = 8.dp).fillMaxWidth(), icon = Icons.Rounded.Share)
         TriviaButton(stringResource(R.string.tv_browser_copy), { copyLink(context, title, link.url) }, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.ContentCopy)
     }
 }

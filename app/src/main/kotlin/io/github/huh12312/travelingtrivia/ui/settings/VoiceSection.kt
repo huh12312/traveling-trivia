@@ -22,7 +22,6 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -44,11 +43,14 @@ import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.data.AppSettings
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.ChipRow
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
+import io.github.huh12312.travelingtrivia.ui.components.flushStart
 import io.github.huh12312.travelingtrivia.voice.SpeakingStyle
 import io.github.huh12312.travelingtrivia.voice.VoiceList
 import io.github.huh12312.travelingtrivia.voice.VoiceOption
@@ -118,9 +120,9 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
                         if (options.size > 1) {
                             TextButton(onClick = { choosing = true }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.voice_choose)) }
                         }
-                        VoiceSettingsButton(R.string.voice_system_settings, install = false)
                         if (test == VoiceTest.PREPARING) CircularProgressIndicator(Modifier.size(24.dp), strokeWidth = 2.dp)
                     }
+                    VoiceSettingsButton(R.string.voice_system_settings, install = false)
                     if (test == VoiceTest.FAILED) {
                         Text(
                             stringResource(R.string.voice_test_failed),
@@ -140,7 +142,7 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
             Spacer(Modifier.height(16.dp))
             Text(stringResource(R.string.voice_speed), style = MaterialTheme.typography.titleMedium)
             Spacer(Modifier.height(8.dp))
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            ChipRow {
                 Speeds.forEach { (speed, label) ->
                     ChoiceChip(stringResource(label), selected = settings.voiceSpeed == speed) { save { container.settings.setVoiceSpeed(speed) } }
                 }
@@ -225,7 +227,7 @@ fun VoiceProblemNote(problem: VoiceProblem) {
 @Composable
 private fun VoiceSettingsButton(label: Int, install: Boolean) {
     val context = LocalContext.current
-    TextButton(onClick = { openVoiceSettings(context, install) }, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(label)) }
+    TextButton(onClick = { openVoiceSettings(context, install) }, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(label)) }
 }
 
 /** The engine's own screen for downloading voices, else Android's text-to-speech settings, else its settings. */

@@ -1,12 +1,15 @@
 package io.github.huh12312.travelingtrivia.ui.setup
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -19,6 +22,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.shape.CutCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -27,15 +31,13 @@ import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Slider
-import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.SliderState
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -44,9 +46,14 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -68,23 +75,29 @@ import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.ThemeCatalog
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
+import io.github.huh12312.travelingtrivia.ui.components.ChipRow
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.OneTimeHint
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
-import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
-import io.github.huh12312.travelingtrivia.ui.components.litEdge
+import io.github.huh12312.travelingtrivia.ui.components.TriviaSwitch
+import io.github.huh12312.travelingtrivia.ui.components.controlColor
+import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 import io.github.huh12312.travelingtrivia.ui.game.hintText
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
+import io.github.huh12312.travelingtrivia.ui.theme.neonGlow
+import io.github.huh12312.travelingtrivia.ui.theme.tabular
+import kotlin.math.roundToInt
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import kotlin.math.roundToInt
 
 enum class SetupPurpose { SOLO, HOST, EDIT }
 
@@ -129,13 +142,14 @@ fun GameSetupScreen(
     fun change(transform: (GameConfig) -> GameConfig) = container.setupDraft.update(transform)
 
     val controls: @Composable () -> Unit = {
-        Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            TriviaCard(Modifier.fillMaxWidth()) {
+        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            // The button brings its own 12dp of room, which the card gives up.
+            TriviaCard(Modifier.fillMaxWidth(), padding = PaddingValues(start = 20.dp, top = 8.dp, end = 8.dp, bottom = 20.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(stringResource(R.string.summary_themes), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f).semantics { heading() })
                     TextButton(onClick = onChangeThemes, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.change)) }
                 }
-                FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     named.forEach { pack ->
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             ThemeBadge(palettes[pack.id, pack.name], size = 32.dp)
@@ -153,32 +167,15 @@ fun GameSetupScreen(
                     Text(countLabel, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f).semantics { heading() })
                     Text(draft.questionCount.toString(), style = TriviaType.bigNumber, color = MaterialTheme.colorScheme.primary)
                 }
-                val slider = remember {
-                    SliderState(
-                        value = draft.questionCount.toFloat(),
-                        steps = GameConfig.MAX_QUESTIONS - GameConfig.MIN_QUESTIONS - 1,
-                        trackRange = GameConfig.MIN_QUESTIONS.toFloat()..GameConfig.MAX_QUESTIONS.toFloat(),
-                    )
-                }
-                Slider(
-                    state = slider,
-                    onValueChange = { v ->
-                        slider.value = v
-                        change { it.copy(questionCount = v.roundToInt().coerceIn(GameConfig.MIN_QUESTIONS, GameConfig.MAX_QUESTIONS)) }
-                    },
-                    colors = SliderDefaults.colors(
-                        inactiveTrackColor = MaterialTheme.colorScheme.surfaceVariant,
-                        inactiveTickColor = MaterialTheme.colorScheme.outline,
-                    ),
-                    modifier = Modifier.fillMaxWidth().semantics {
+                Spacer(Modifier.height(4.dp))
+                CountSlider(
+                    draft.questionCount, GameConfig.MIN_QUESTIONS..GameConfig.MAX_QUESTIONS,
+                    onChange = { n -> change { it.copy(questionCount = n) } },
+                    modifier = Modifier.semantics {
                         contentDescription = countLabel
                         stateDescription = countState
                     },
                 )
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text(GameConfig.MIN_QUESTIONS.toString(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Text(GameConfig.MAX_QUESTIONS.toString(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
             }
 
             OptionCard(stringResource(R.string.summary_difficulty), stringResource(R.string.setup_difficulty_hint)) {
@@ -214,7 +211,7 @@ fun GameSetupScreen(
             ) {
                 if (!multiplayer) ChoiceChip(stringResource(R.string.timer_none), draft.secondsPerQuestion <= 0) { change { it.copy(secondsPerQuestion = 0) } }
                 TimerChoices.forEach { seconds ->
-                    ChoiceChip(timerLabel(seconds), draft.secondsPerQuestion == seconds) { change { it.copy(secondsPerQuestion = seconds) } }
+                    ChoiceChip(stringResource(R.string.timer_chip, seconds), draft.secondsPerQuestion == seconds, spoken = timerLabel(seconds)) { change { it.copy(secondsPerQuestion = seconds) } }
                 }
             }
 
@@ -286,7 +283,7 @@ fun GameSetupScreen(
         bottomBar = {
             if (!layout.expanded) {
                 BottomActionBar {
-                    Column(Modifier.widthIn(max = 640.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Column(Modifier.widthIn(max = 600.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         note()
                         confirm(Modifier.fillMaxWidth())
                     }
@@ -296,9 +293,9 @@ fun GameSetupScreen(
     ) { padding ->
         if (layout.expanded) {
             Row(Modifier.fillMaxSize().padding(padding).padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-                Column(Modifier.weight(0.7f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp)) { controls() }
-                Column(Modifier.weight(0.3f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                    TriviaCard(Modifier.fillMaxWidth(), color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer, border = litEdge()) {
+                Column(Modifier.weight(0.7f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 16.dp)) { controls() }
+                Column(Modifier.weight(0.3f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                    TriviaCard(Modifier.fillMaxWidth()) {
                         Text(stringResource(R.string.setup_summary), style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
                         Spacer(Modifier.height(12.dp))
                         ConfigSummary(draft, named.map { it.name }, multiplayer, actualQuestions = actual.takeIf { canStart })
@@ -309,7 +306,7 @@ fun GameSetupScreen(
             }
         } else {
             Box(Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.TopCenter) {
-                Column(Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp)) {
+                Column(Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 16.dp)) {
                     controls()
                 }
             }
@@ -342,27 +339,25 @@ private fun RoomServerCard(draft: HostServerDraft, valid: Boolean, onChange: (Ho
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     Text(stringResource(R.string.setup_server_switch), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
-                    Switch(checked = draft.enabled, onCheckedChange = null)
+                    TriviaSwitch(draft.enabled)
                 }
                 if (draft.enabled) {
                     val showError = !valid && draft.address.isNotBlank()
-                    OutlinedTextField(
+                    TriviaField(
                         value = draft.address,
                         onValueChange = { onChange(draft.copy(address = it.trim().take(200))) },
                         singleLine = true,
-                        label = { Text(stringResource(R.string.setup_server_address)) },
-                        placeholder = { Text(stringResource(R.string.setup_server_placeholder)) },
+                        label = stringResource(R.string.setup_server_address),
+                        placeholder = stringResource(R.string.setup_server_placeholder),
                         isError = showError,
-                        supportingText = {
-                            Text(stringResource(
+                        supporting = stringResource(
                                 when {
                                     showError -> R.string.setup_server_error
                                     Net.parseAddress(draft.address)?.isExposed == true -> R.string.address_not_encrypted
                                     Net.isEncryptedByDefault(draft.address) -> R.string.address_encrypted_by_default
                                     else -> R.string.setup_server_support
                                 },
-                            ))
-                        },
+                            ),
                         keyboardOptions = KeyboardOptions(
                             capitalization = KeyboardCapitalization.None,
                             autoCorrectEnabled = false,
@@ -380,10 +375,76 @@ private fun RoomServerCard(draft: HostServerDraft, valid: Boolean, onChange: (Ho
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun OptionCard(title: String, hint: String, choices: @Composable () -> Unit) {
-    TriviaCard(Modifier.fillMaxWidth()) {
+    // Less room on the right, where a ragged row of chips leaves plenty: it lets the four levels stand on one line.
+    TriviaCard(Modifier.fillMaxWidth(), padding = PaddingValues(start = 20.dp, top = 20.dp, end = 8.dp, bottom = 16.dp)) {
         Text(title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.semantics { heading() })
+        Spacer(Modifier.height(2.dp))
         Text(hint, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(10.dp))
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { choices() }
+        Spacer(Modifier.height(8.dp))
+        ChipRow { choices() }
     }
 }
+
+/**
+ * A slider over whole numbers: a thin track that is lit up to a cut-cornered thumb, with a mark and a number every five. The marks are
+ * drawn where the thumb stands when it is on them, which is what tells the player where they are going.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun CountSlider(value: Int, range: IntRange, onChange: (Int) -> Unit, modifier: Modifier = Modifier) {
+    val state = remember {
+        SliderState(value = value.toFloat(), steps = range.last - range.first - 1, trackRange = range.first.toFloat()..range.last.toFloat())
+    }
+    val scheme = MaterialTheme.colorScheme
+    // A quiet step on the card, except for those who need to see where the track ends.
+    val rest = if (Trivia.colors.glows) controlColor() else scheme.outlineVariant
+    val marks = range.step(MARK_EVERY).toList()
+    fun share(n: Int) = (n - range.first).toFloat() / (range.last - range.first)
+    Column {
+        Slider(
+            state = state,
+            onValueChange = { v ->
+                state.value = v
+                onChange(v.roundToInt().coerceIn(range))
+            },
+            thumb = {
+                Box(
+                    Modifier.size(ThumbWidth, 28.dp).neonGlow(ThumbShape, scheme.primary, spread = 5.dp).background(scheme.primary, ThumbShape),
+                    contentAlignment = Alignment.Center,
+                ) { Box(Modifier.size(2.dp, 12.dp).background(scheme.onPrimary.copy(alpha = 0.55f))) }
+            },
+            track = {
+                Canvas(Modifier.fillMaxWidth().height(4.dp)) {
+                    drawRect(rest)
+                    drawRect(scheme.primary, size = Size(size.width * share(it.value.roundToInt()), size.height))
+                }
+            },
+            modifier = modifier.fillMaxWidth(),
+        )
+        Layout(
+            content = { marks.forEach { Text(it.toString(), style = MaterialTheme.typography.bodySmall.tabular(), color = if (it == value) scheme.primary else scheme.onSurfaceVariant) } },
+            modifier = Modifier.fillMaxWidth().clearAndSetSemantics { }.drawBehind {
+                // Only the marks still ahead; the lit part of the track is past the others.
+                val inset = ThumbWidth.toPx() / 2
+                marks.forEach { n ->
+                    val x = inset + (size.width - 2 * inset) * share(n)
+                    drawRect(scheme.outline.copy(alpha = 0.7f), Offset((x - 0.5.dp.toPx()).roundToInt().toFloat(), 0f), Size(1.dp.toPx().roundToInt().toFloat(), 4.dp.toPx()))
+                }
+            },
+        ) { items, constraints ->
+            val placed = items.map { it.measure(constraints.copy(minWidth = 0)) }
+            val inset = ThumbWidth.toPx() / 2
+            val gap = 8.dp.roundToPx()
+            layout(constraints.maxWidth, gap + placed.maxOf { it.height }) {
+                placed.forEachIndexed { i, text ->
+                    val x = inset + (constraints.maxWidth - 2 * inset) * share(marks[i]) - text.width / 2f
+                    text.place(x.roundToInt().coerceIn(0, constraints.maxWidth - text.width), gap)
+                }
+            }
+        }
+    }
+}
+
+private const val MARK_EVERY = 5
+private val ThumbWidth = 20.dp
+private val ThumbShape = CutCornerShape(5.dp)

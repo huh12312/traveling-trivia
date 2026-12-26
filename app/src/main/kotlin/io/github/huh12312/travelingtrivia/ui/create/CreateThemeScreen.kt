@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -36,9 +35,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -69,13 +66,17 @@ import io.github.huh12312.travelingtrivia.llm.GenerationRequest
 import io.github.huh12312.travelingtrivia.llm.LlmDefaults
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
+import io.github.huh12312.travelingtrivia.ui.components.ChipRow
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.LoadingBox
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
+import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
+import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 
@@ -137,13 +138,13 @@ fun CreateThemeScreen(
                     TriviaButton(
                         stringResource(R.string.create_button),
                         onClick = { confirm = true },
-                        modifier = Modifier.widthIn(max = 480.dp).fillMaxWidth(),
+                        modifier = Modifier.widthIn(max = 600.dp).fillMaxWidth(),
                         enabled = (existing != null || name.trim().length >= 2) && (packId == null || existing != null),
                         icon = Icons.Rounded.AutoAwesome,
                     )
                 }
                 is GenerationUi.Review -> BottomActionBar {
-                    Row(Modifier.widthIn(max = 640.dp).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Row(Modifier.widthIn(max = 600.dp).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         TriviaButton(stringResource(R.string.discard), onClick = { confirmDiscard = true }, kind = ButtonKind.OUTLINED, enabled = !state.saving)
                         TriviaButton(
                             pluralStringResource(R.plurals.create_save, state.questions.size, state.questions.size),
@@ -306,7 +307,7 @@ private fun RequestForm(
     onOpenAiSettings: () -> Unit,
 ) {
     Column(
-        Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp),
+        Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         Text(
@@ -321,21 +322,21 @@ private fun RequestForm(
         TriviaCard(Modifier.fillMaxWidth()) {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 if (existingName == null) {
-                    OutlinedTextField(
+                    TriviaField(
                         value = name,
                         onValueChange = onName,
                         singleLine = true,
-                        label = { Text(stringResource(R.string.create_name_label)) },
-                        placeholder = { Text(stringResource(R.string.create_name_placeholder)) },
+                        label = stringResource(R.string.create_name_label),
+                        placeholder = stringResource(R.string.create_name_placeholder),
                         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Next),
                         modifier = Modifier.fillMaxWidth(),
                     )
                 }
-                OutlinedTextField(
+                TriviaField(
                     value = notes,
                     onValueChange = onNotes,
-                    label = { Text(stringResource(R.string.create_notes_label)) },
-                    placeholder = { Text(stringResource(R.string.create_notes_placeholder)) },
+                    label = stringResource(R.string.create_notes_label),
+                    placeholder = stringResource(R.string.create_notes_placeholder),
                     minLines = 2,
                     maxLines = 5,
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
@@ -351,7 +352,7 @@ private fun RequestForm(
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Spacer(Modifier.height(10.dp))
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            ChipRow {
                 PerDifficultyChoices.forEach { n ->
                     ChoiceChip(n.toString(), selected = perDifficulty == n) { onPerDifficulty(n) }
                 }
@@ -360,7 +361,7 @@ private fun RequestForm(
             SwitchRow(stringResource(R.string.create_web_research), stringResource(R.string.create_web_research_hint), webResearch, onWebResearch)
             SwitchRow(stringResource(R.string.create_verify), stringResource(R.string.create_verify_hint), verify, onVerify)
         }
-        TriviaCard(Modifier.fillMaxWidth()) {
+        TriviaCard(Modifier.fillMaxWidth(), padding = PaddingValues(start = 20.dp, top = 16.dp, end = 8.dp, bottom = 16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text(stringResource(R.string.create_provider), style = MaterialTheme.typography.titleMedium)
@@ -436,7 +437,7 @@ private fun ReviewList(state: GenerationUi.Review, onRemove: (String) -> Unit) {
     var expanded by rememberSaveable { mutableStateOf<String?>(null) }
     LazyColumn(
         Modifier.widthIn(max = 640.dp).fillMaxSize(),
-        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         item(key = "summary") {
@@ -455,12 +456,7 @@ private fun ReviewList(state: GenerationUi.Review, onRemove: (String) -> Unit) {
             val group = state.questions.filter { it.difficulty == level }
             if (group.isNotEmpty()) {
                 item(key = "h-${level.name}") {
-                    Text(
-                        stringResource(R.string.create_review_group, difficultyLabel(level), group.size),
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(top = 10.dp).semantics { heading() },
-                    )
+                    SectionTitle(stringResource(R.string.create_review_group, difficultyLabel(level), group.size), Modifier.padding(top = 12.dp))
                 }
                 items(group, key = { it.id }) { q ->
                     QuestionCard(

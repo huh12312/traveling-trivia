@@ -1,6 +1,7 @@
 package io.github.huh12312.travelingtrivia.ui.multiplayer
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -23,7 +24,6 @@ import androidx.compose.material.icons.rounded.Casino
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -36,10 +36,10 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -53,15 +53,19 @@ import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.data.NameGenerator
 import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.ui.components.OneTimeHint
+import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
+import io.github.huh12312.travelingtrivia.ui.components.controlColor
+import io.github.huh12312.travelingtrivia.ui.components.quietEdge
 import io.github.huh12312.travelingtrivia.ui.game.hintText
 import io.github.huh12312.travelingtrivia.ui.theme.TagShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
-import kotlinx.coroutines.launch
 import kotlin.random.Random
+import kotlinx.coroutines.launch
 
 private const val CODE_LENGTH = 4
 
@@ -120,12 +124,12 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
     }
 
     val nameCard: @Composable () -> Unit = {
-        OutlinedTextField(
+        TriviaField(
             value = name,
             onValueChange = { name = it.take(NameGenerator.MAX_LENGTH) },
             singleLine = true,
-            label = { Text(stringResource(R.string.name_label)) },
-            supportingText = { Text(stringResource(R.string.name_hint)) },
+            label = stringResource(R.string.name_label),
+            supporting = stringResource(R.string.name_hint),
             trailingIcon = {
                 IconButton(onClick = { name = NameGenerator.random(Random.Default) }) {
                     Icon(Icons.Rounded.Casino, contentDescription = stringResource(R.string.name_random))
@@ -150,36 +154,29 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
         )
     }
     val manual: @Composable () -> Unit = {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text(
-                stringResource(R.string.join_manual_title),
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.semantics { heading() },
-            )
+        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            SectionTitle(stringResource(R.string.join_manual_title))
             TriviaCard(Modifier.fillMaxWidth()) {
-                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
                     Text(stringResource(R.string.join_manual_hint), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    OutlinedTextField(
+                    TriviaField(
                         value = address,
                         onValueChange = {
                             address = it.trim().take(200)
                             addressError = false
                         },
                         singleLine = true,
-                        label = { Text(stringResource(R.string.join_address_label)) },
-                        placeholder = { Text(stringResource(R.string.join_address_placeholder)) },
+                        label = stringResource(R.string.join_address_label),
+                        placeholder = stringResource(R.string.join_address_placeholder),
                         isError = addressError,
-                        supportingText = {
-                            Text(stringResource(
+                        supporting = stringResource(
                                 when {
                                     addressError -> R.string.join_address_error
                                     Net.parseAddress(address)?.isExposed == true -> R.string.address_not_encrypted
                                     Net.isEncryptedByDefault(address) -> R.string.address_encrypted_by_default
                                     else -> R.string.join_address_support
                                 },
-                            ))
-                        },
+                            ),
                         keyboardOptions = KeyboardOptions(
                             capitalization = KeyboardCapitalization.None,
                             autoCorrectEnabled = false,
@@ -205,19 +202,19 @@ fun JoinScreen(container: AppContainer, onBack: () -> Unit, onJoining: () -> Uni
     TriviaScaffold(title = stringResource(R.string.join_title), onBack = onBack) { padding ->
         if (layout.expanded) {
             Row(Modifier.fillMaxSize().padding(padding).padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-                Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(24.dp)) {
                     nameCard()
                     nearby()
                 }
-                Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 8.dp)) {
+                Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 16.dp)) {
                     manual()
                 }
             }
         } else {
             Box(Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.TopCenter) {
                 Column(
-                    Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp),
-                    verticalArrangement = Arrangement.spacedBy(20.dp),
+                    Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 16.dp),
+                    verticalArrangement = Arrangement.spacedBy(24.dp),
                 ) {
                     nameCard()
                     nearby()
@@ -259,16 +256,13 @@ private fun CodeBoxes(code: String, onChange: (String) -> Unit, onDone: () -> Un
             Box {
                 // The real field stays in the tree (invisible) so the IME and accessibility still talk to it.
                 Box(Modifier.widthIn(max = 1.dp).heightIn(max = 1.dp)) { inner() }
-                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     repeat(CODE_LENGTH) { index ->
                         val active = focused && index == code.length.coerceAtMost(CODE_LENGTH - 1)
                         Surface(
                             shape = TagShape,
-                            color = MaterialTheme.colorScheme.surface,
-                            border = BorderStroke(
-                                if (active) 3.dp else 1.5.dp,
-                                if (active) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outline,
-                            ),
+                            color = controlColor(),
+                            border = if (active) BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary) else quietEdge(raised = true),
                             modifier = Modifier.widthIn(min = 56.dp).heightIn(min = 64.dp),
                         ) {
                             Box(contentAlignment = Alignment.Center) {

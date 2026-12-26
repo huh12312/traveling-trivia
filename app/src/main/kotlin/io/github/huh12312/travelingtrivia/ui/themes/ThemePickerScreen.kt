@@ -1,6 +1,5 @@
 package io.github.huh12312.travelingtrivia.ui.themes
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -54,10 +53,8 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -69,6 +66,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
@@ -105,17 +104,26 @@ import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
 import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
+import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
 import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.ThemeBadge
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
+import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
-import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
+import io.github.huh12312.travelingtrivia.ui.components.cardColor
+import io.github.huh12312.travelingtrivia.ui.components.controlColor
+import io.github.huh12312.travelingtrivia.ui.components.fadingEdges
+import io.github.huh12312.travelingtrivia.ui.components.quietEdge
+import io.github.huh12312.travelingtrivia.ui.components.sheetColor
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
 import io.github.huh12312.travelingtrivia.ui.theme.ThemePalette
+import io.github.huh12312.travelingtrivia.ui.theme.TileShape
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
+import io.github.huh12312.travelingtrivia.ui.theme.tabular
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -224,7 +232,7 @@ fun ThemePickerScreen(
                                 pluralStringResource(R.plurals.themes_selected, selectedIds.size, selectedIds.size) + " · " +
                                     pluralStringResource(R.plurals.questions, questions, questions)
                             },
-                            style = MaterialTheme.typography.bodyLarge,
+                            style = MaterialTheme.typography.bodyLarge.tabular(),
                             modifier = Modifier.weight(1f),
                         )
                         TriviaButton(
@@ -246,7 +254,7 @@ fun ThemePickerScreen(
             LazyVerticalGrid(
                 columns = columns,
                 modifier = Modifier.fillMaxSize().padding(padding).clearAndSetSemantics { contentDescription = loading },
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp),
                 userScrollEnabled = false,
@@ -290,14 +298,12 @@ fun ThemePickerScreen(
                     ) { setSelected(ids, !all) }
                 }
             }
-            // Rows carry 8dp of their own, so badges and headings line up with the search field's 16dp.
+            // Headings run from edge to edge, so nothing shows beside one that is stuck; rows bring their own 16dp.
             LazyVerticalGrid(
                 columns = columns,
                 state = grid,
                 modifier = Modifier.fillMaxWidth().weight(1f),
-                contentPadding = PaddingValues(start = 8.dp, end = 8.dp, bottom = 12.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(2.dp),
+                contentPadding = PaddingValues(bottom = 16.dp),
             ) {
                 // Theme ids hold no colons, so these keys never clash with a theme's.
                 fun header(key: String, content: @Composable () -> Unit) =
@@ -351,7 +357,7 @@ fun ThemePickerScreen(
 
     val managed = installed?.firstOrNull { it.id == manageId }
     if (managed != null) {
-        ModalBottomSheet(onDismissRequest = { manageId = null }, containerColor = MaterialTheme.colorScheme.surface, dragHandle = { SheetHandle() }) {
+        ModalBottomSheet(onDismissRequest = { manageId = null }, containerColor = sheetColor(), dragHandle = { SheetHandle() }) {
             ThemeDetails(
                 pack = managed,
                 palette = palettes[managed.id, managed.name],
@@ -432,24 +438,27 @@ private fun ThemeFilters(
     onShow: (group: ThemeGroup?, selection: Boolean) -> Unit,
 ) {
     val focus = LocalFocusManager.current
+    val searchLabel = stringResource(R.string.themes_search)
     val field: @Composable (Modifier) -> Unit = { modifier ->
-        OutlinedTextField(
+        TriviaField(
             value = query,
             onValueChange = { onQuery(it.take(MAX_QUERY)) },
             singleLine = true,
-            label = { Text(stringResource(R.string.themes_search)) },
+            placeholder = stringResource(R.string.themes_search),
             leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
             trailingIcon = if (query.isEmpty()) null else ({
                 IconButton(onClick = { onQuery("") }) { Icon(Icons.Rounded.Close, contentDescription = stringResource(R.string.themes_search_clear)) }
             }),
             keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search),
             keyboardActions = KeyboardActions(onSearch = { focus.clearFocus() }),
-            modifier = modifier,
+            // Said by name even once the words in it have gone.
+            modifier = modifier.semantics { contentDescription = searchLabel },
         )
     }
     val chips: @Composable (Modifier) -> Unit = { modifier ->
+        val scroll = rememberScrollState()
         Row(
-            modifier.horizontalScroll(rememberScrollState()).selectableGroup().padding(horizontal = 16.dp),
+            modifier.fadingEdges(scroll).horizontalScroll(scroll).selectableGroup().padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             @Composable
@@ -467,12 +476,12 @@ private fun ThemeFilters(
         }
     }
     if (LocalWindowLayout.current.tileGrid) {
-        Row(Modifier.fillMaxWidth().padding(start = 16.dp, bottom = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth().padding(start = 16.dp, top = 12.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             field(Modifier.width(280.dp))
             chips(Modifier.weight(1f))
         }
     } else {
-        Column(Modifier.fillMaxWidth().padding(bottom = 4.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(Modifier.fillMaxWidth().padding(top = 16.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             field(Modifier.fillMaxWidth().padding(horizontal = 16.dp))
             chips(Modifier.fillMaxWidth())
         }
@@ -506,7 +515,6 @@ private fun ThemesHeader(
     } else {
         val state = stringResource(if (expanded) R.string.themes_expanded else R.string.themes_collapsed)
         Modifier
-            .clip(MaterialTheme.shapes.small)
             .clickable(
                 onClickLabel = stringResource(if (expanded) R.string.themes_collapse else R.string.themes_expand),
                 role = Role.Button,
@@ -514,8 +522,14 @@ private fun ThemesHeader(
             )
             .semantics { stateDescription = state }
     }
+    val line = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.10f)
+    // Opaque, for the rows that pass underneath: the same step in both schemes, which is a card only in the dark.
+    val bar = MaterialTheme.colorScheme.surfaceContainer
     Row(
-        Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background).heightIn(min = 48.dp),
+        Modifier.fillMaxWidth().background(bar).drawWithContent {
+            drawContent()
+            drawRect(line, size = Size(size.width, 1f))
+        }.heightIn(min = 48.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Row(
@@ -528,9 +542,9 @@ private fun ThemesHeader(
                     contentDescription = spoken
                     if (live) liveRegion = LiveRegionMode.Polite
                 }
-                .padding(horizontal = 8.dp, vertical = 4.dp),
+                .padding(horizontal = 16.dp, vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             if (expanded != null) {
                 Icon(
@@ -545,7 +559,7 @@ private fun ThemesHeader(
                 if (count != null) {
                     Text(
                         if (selected > 0) stringResource(R.string.themes_header_selected, selected, count) else count.toString(),
-                        style = MaterialTheme.typography.bodyMedium,
+                        style = MaterialTheme.typography.bodySmall.tabular(),
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
@@ -557,7 +571,7 @@ private fun ThemesHeader(
 
 @Composable
 private fun HeaderAction(text: String, spoken: String, onClick: () -> Unit) {
-    TextButton(onClick = onClick, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = spoken }) { Text(text) }
+    TextButton(onClick = onClick, modifier = Modifier.padding(end = 4.dp).heightIn(min = 48.dp).semantics { contentDescription = spoken }) { Text(text) }
 }
 
 @Composable
@@ -637,10 +651,10 @@ private fun CreateThemeRow(onClick: () -> Unit) {
         spoken = stringResource(R.string.theme_spoken, title, hint),
         badge = {
             Box(
-                Modifier.size(40.dp).clip(MaterialTheme.shapes.small).background(MaterialTheme.colorScheme.primaryContainer).border(1.25.dp, MaterialTheme.colorScheme.primary, MaterialTheme.shapes.small),
+                Modifier.size(40.dp).clip(MaterialTheme.shapes.small).background(controlColor()).border(quietEdge(raised = true), MaterialTheme.shapes.small),
                 contentAlignment = Alignment.Center,
             ) {
-                Icon(Icons.Rounded.Add, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer)
+                Icon(Icons.Rounded.Add, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
             }
         },
         modifier = Modifier.clickable(role = Role.Button, onClick = onClick),
@@ -663,9 +677,9 @@ private fun ThemeRowLayout(
     Row(
         Modifier
             .fillMaxWidth()
-            .clip(MaterialTheme.shapes.small)
-            .background(if (highlighted) colors.primaryContainer else Color.Transparent)
-            .then(if (highlighted) Modifier.border(1.dp, colors.primary, MaterialTheme.shapes.small) else Modifier)
+            .padding(horizontal = 8.dp, vertical = 2.dp)
+            .clip(TileShape)
+            .background(if (highlighted) colors.primaryContainer.copy(alpha = 0.75f) else Color.Transparent)
             .then(modifier)
             .clearAndSetSemantics { contentDescription = spoken }
             .heightIn(min = 60.dp)
@@ -673,7 +687,7 @@ private fun ThemeRowLayout(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         badge()
-        Column(Modifier.weight(1f).padding(start = 12.dp)) {
+        Column(Modifier.weight(1f).padding(start = 16.dp)) {
             Text(
                 title,
                 style = MaterialTheme.typography.titleMedium,
@@ -721,7 +735,7 @@ private fun ThemeDetails(
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Difficulty.entries.forEach { level ->
                 val n = pack.pack.questions.count { it.difficulty == level }
-                Surface(shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceVariant, border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), modifier = Modifier.weight(1f)) {
+                Surface(shape = MaterialTheme.shapes.small, color = cardColor(), border = quietEdge(), modifier = Modifier.weight(1f)) {
                     Column(Modifier.padding(vertical = 10.dp, horizontal = 4.dp).semantics(mergeDescendants = true) { }, horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(n.toString(), style = TriviaType.scoreNumber.copy(fontSize = MaterialTheme.typography.titleLarge.fontSize))
                         Text(difficultyLabel(level), style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
