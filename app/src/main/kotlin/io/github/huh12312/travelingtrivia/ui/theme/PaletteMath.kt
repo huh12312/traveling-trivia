@@ -86,6 +86,21 @@ object PaletteMath {
         return channel(16) or channel(8) or channel(0)
     }
 
+    /**
+     * [rgb] as one of a set: the same hue at the brightness and strength every badge shares, so that a list of fifty themes reads
+     * as a family instead of a rainbow. Greys stay grey.
+     */
+    fun calm(rgb: Int): Int {
+        val r = (rgb shr 16 and 0xFF) / 255.0
+        val g = (rgb shr 8 and 0xFF) / 255.0
+        val b = (rgb and 0xFF) / 255.0
+        val max = maxOf(r, g, b)
+        val min = minOf(r, g, b)
+        val lightness = (max + min) / 2
+        val saturation = if (max == min) 0.0 else (max - min) / (1 - abs(2 * lightness - 1))
+        return hslToRgb(hueOf(rgb).toDouble(), minOf(saturation, 0.55), 0.75)
+    }
+
     /** What a neon outline or icon encloses on a dark ground: the night with a breath of [neon] in it. */
     fun unlit(neon: Int): Int = mix(NIGHT, neon, 0.16)
 
