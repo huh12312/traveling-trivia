@@ -1,0 +1,3905 @@
+{
+  "id": "the-beatles",
+  "name": "The Beatles",
+  "category": "music",
+  "description": "The songs, albums, films and people behind the four young men from Liverpool.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "beat-e-001",
+      "difficulty": "easy",
+      "prompt": "Which one-word 1965 ballad did Paul McCartney sing with an acoustic guitar and a string quartet?",
+      "answer": "Yesterday",
+      "aliases": [],
+      "distractors": [
+        "Michelle",
+        "Something",
+        "Blackbird"
+      ],
+      "fillIn": true,
+      "explanation": "He is the only Beatle who performs on the recording.",
+      "tags": [
+        "songs",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-e-002",
+      "difficulty": "easy",
+      "prompt": "Which word completes the title of the 1967 Beatles hit \"All You Need Is ...\"?",
+      "answer": "Love",
+      "aliases": [],
+      "distractors": [
+        "Time",
+        "Money",
+        "Peace"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon wrote the song, though it is credited to Lennon and McCartney.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-003",
+      "difficulty": "easy",
+      "prompt": "Which sea animal completes the 1967 Beatles title \"I Am the ...\"?",
+      "answer": "Walrus",
+      "aliases": [],
+      "distractors": [
+        "Seal",
+        "Whale",
+        "Dolphin"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon wrote the song and sings it.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-004",
+      "difficulty": "easy",
+      "prompt": "Which gemstones complete the Beatles title \"Lucy in the Sky with ...\"?",
+      "answer": "Diamonds",
+      "aliases": [
+        "Diamond"
+      ],
+      "distractors": [
+        "Rubies",
+        "Emeralds",
+        "Pearls"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on Sgt. Pepper's Lonely Hearts Club Band.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-005",
+      "difficulty": "easy",
+      "prompt": "Which age appears in the title of a jaunty song Paul McCartney sings on the 1967 album Sgt. Pepper?",
+      "answer": "Sixty-four",
+      "aliases": [
+        "64",
+        "When I'm Sixty-Four",
+        "When I'm 64"
+      ],
+      "distractors": [
+        "Fifty",
+        "Seventy-five",
+        "One hundred"
+      ],
+      "fillIn": false,
+      "explanation": "He wrote the tune as a teenager, years before the Beatles recorded it.",
+      "tags": [
+        "songs",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-006",
+      "difficulty": "easy",
+      "prompt": "Which bird gives its name to a gentle acoustic song Paul McCartney sings on the 1968 White Album?",
+      "answer": "Blackbird",
+      "aliases": [],
+      "distractors": [
+        "Nightingale",
+        "Robin",
+        "Mockingbird"
+      ],
+      "fillIn": true,
+      "explanation": "He said the guitar part grew out of a lute piece by Bach that he had tried to learn as a teenager.",
+      "tags": [
+        "songs",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-007",
+      "difficulty": "easy",
+      "prompt": "Which Beatle sings lead on \"Yellow Submarine\"?",
+      "answer": "Ringo Starr",
+      "aliases": [
+        "Ringo",
+        "Starr",
+        "Richard Starkey"
+      ],
+      "distractors": [
+        "John Lennon",
+        "Paul McCartney",
+        "George Harrison"
+      ],
+      "fillIn": true,
+      "explanation": "The song was released in 1966 and appears on the album Revolver.",
+      "tags": [
+        "songs",
+        "members"
+      ]
+    },
+    {
+      "id": "beat-e-008",
+      "difficulty": "easy",
+      "prompt": "Which word did the British press use for the screaming frenzy around the band in 1963?",
+      "answer": "Beatlemania",
+      "aliases": [
+        "Beatle mania"
+      ],
+      "distractors": [
+        "Merseybeat",
+        "Flower power",
+        "Britpop"
+      ],
+      "fillIn": true,
+      "explanation": "The craze spread around the world in 1964.",
+      "tags": [
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-e-009",
+      "difficulty": "easy",
+      "prompt": "John, Paul, George and Ringo's band name is a respelling of which insects?",
+      "answer": "Beetles",
+      "aliases": [
+        "Beetle"
+      ],
+      "distractors": [
+        "Crickets",
+        "Butterflies",
+        "Bees"
+      ],
+      "fillIn": true,
+      "explanation": "An early version of the name was a tribute to Buddy Holly's band, the Crickets.",
+      "tags": [
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-010",
+      "difficulty": "easy",
+      "prompt": "Which alliterative nickname was given to John, Paul, George and Ringo as a group?",
+      "answer": "The Fab Four",
+      "aliases": [
+        "Fab 4"
+      ],
+      "distractors": [
+        "The Four Tops",
+        "The Four Seasons",
+        "The Big Three"
+      ],
+      "fillIn": true,
+      "explanation": "\"Fab\" was short for \"fabulous\".",
+      "tags": [
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-011",
+      "difficulty": "easy",
+      "prompt": "Which cleaning tool gave its name to the Beatles' famous early haircut?",
+      "answer": "Mop",
+      "aliases": [
+        "Mop-top",
+        "Mop top"
+      ],
+      "distractors": [
+        "Sponge",
+        "Feather duster",
+        "Bucket"
+      ],
+      "fillIn": true,
+      "explanation": "The haircut was called the mop-top.",
+      "tags": [
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-012",
+      "difficulty": "easy",
+      "prompt": "Which member of the Beatles was the lead guitarist?",
+      "answer": "George Harrison",
+      "aliases": [
+        "Harrison",
+        "George"
+      ],
+      "distractors": [
+        "Paul McCartney",
+        "John Lennon",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "He was also the youngest of the four.",
+      "tags": [
+        "band-members",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-e-013",
+      "difficulty": "easy",
+      "prompt": "Which member of the Beatles was the regular bass guitarist during their years of fame?",
+      "answer": "Paul McCartney",
+      "aliases": [
+        "McCartney",
+        "Paul",
+        "Sir Paul McCartney"
+      ],
+      "distractors": [
+        "George Harrison",
+        "John Lennon",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "He is left-handed and played a violin-shaped bass on stage.",
+      "tags": [
+        "band-members",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-e-014",
+      "difficulty": "easy",
+      "prompt": "Which former Beatle released the song \"Imagine\" in 1971?",
+      "answer": "John Lennon",
+      "aliases": [
+        "Lennon",
+        "John"
+      ],
+      "distractors": [
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "It is the title song of his 1971 album.",
+      "tags": [
+        "solo-careers",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-015",
+      "difficulty": "easy",
+      "prompt": "Whose surname appears beside Lennon's in the credit for most of the Beatles' own songs?",
+      "answer": "Paul McCartney",
+      "aliases": [
+        "McCartney",
+        "Paul",
+        "Sir Paul McCartney"
+      ],
+      "distractors": [
+        "George Harrison",
+        "Ringo Starr",
+        "George Martin"
+      ],
+      "fillIn": true,
+      "explanation": "The two shared the credit even for songs that one of them had written alone.",
+      "tags": [
+        "band-members",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-e-016",
+      "difficulty": "easy",
+      "prompt": "Which former Beatle was knighted in 1997 for services to music?",
+      "answer": "Paul McCartney",
+      "aliases": [
+        "McCartney",
+        "Paul",
+        "Sir Paul McCartney"
+      ],
+      "distractors": [
+        "John Lennon",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "He had already been made an MBE along with his bandmates in the 1960s.",
+      "tags": [
+        "band-members",
+        "solo-careers"
+      ]
+    },
+    {
+      "id": "beat-e-017",
+      "difficulty": "easy",
+      "prompt": "Which children's TV series about a blue engine did Ringo Starr narrate in the 1980s?",
+      "answer": "Thomas the Tank Engine",
+      "aliases": [
+        "Thomas & Friends",
+        "Thomas and Friends",
+        "Thomas Friends",
+        "Thomas",
+        "Thomas the Tank Engine and Friends"
+      ],
+      "distractors": [
+        "Bob the Builder",
+        "Postman Pat",
+        "Fireman Sam"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first narrator of the show, which began in 1984.",
+      "tags": [
+        "solo-careers"
+      ]
+    },
+    {
+      "id": "beat-e-018",
+      "difficulty": "easy",
+      "prompt": "Which Beatle gave his name to the airport in Liverpool?",
+      "answer": "John Lennon",
+      "aliases": [
+        "Lennon",
+        "John"
+      ],
+      "distractors": [
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "The airport was renamed in his honor in 2001.",
+      "tags": [
+        "places",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-019",
+      "difficulty": "easy",
+      "prompt": "Which lonely woman gives her name to a 1966 Beatles song backed only by string players?",
+      "answer": "Eleanor Rigby",
+      "aliases": [],
+      "distractors": [
+        "Lady Madonna",
+        "Lovely Rita",
+        "Polythene Pam"
+      ],
+      "fillIn": true,
+      "explanation": "The song also mentions a priest, Father McKenzie.",
+      "tags": [
+        "songs",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-020",
+      "difficulty": "easy",
+      "prompt": "Which Liverpool street gives its name to a 1967 Beatles hit?",
+      "answer": "Penny Lane",
+      "aliases": [],
+      "distractors": [
+        "Mathew Street",
+        "Hope Street",
+        "Lime Street"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney wrote the song about a part of the city he knew well.",
+      "tags": [
+        "places",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-021",
+      "difficulty": "easy",
+      "prompt": "Which one-word plea is the title of the Beatles' second film, released in 1965?",
+      "answer": "Help!",
+      "aliases": [],
+      "distractors": [
+        "Misery",
+        "Wait",
+        "Rain"
+      ],
+      "fillIn": true,
+      "explanation": "The title song was sung by John Lennon.",
+      "tags": [
+        "films",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-022",
+      "difficulty": "easy",
+      "prompt": "Which sea creature owns the garden in the title of Ringo Starr's song on Abbey Road?",
+      "answer": "Octopus",
+      "aliases": [
+        "Octopus's Garden",
+        "An octopus"
+      ],
+      "distractors": [
+        "Lobster",
+        "Starfish",
+        "Seahorse"
+      ],
+      "fillIn": true,
+      "explanation": "A boat captain told Ringo that these animals collect stones and shiny objects on the sea bed.",
+      "tags": [
+        "song-titles",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-023",
+      "difficulty": "easy",
+      "prompt": "Which word completes the title of the Beatles' first film, \"A Hard Day's ...\"?",
+      "answer": "Night",
+      "aliases": [],
+      "distractors": [
+        "Work",
+        "Journey",
+        "Morning"
+      ],
+      "fillIn": true,
+      "explanation": "The odd phrase came from a remark by Ringo Starr.",
+      "tags": [
+        "films",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-024",
+      "difficulty": "easy",
+      "prompt": "How many \"days a week\" are there in the title of a 1964 Beatles song?",
+      "answer": "Eight",
+      "aliases": [
+        "8 Days a Week",
+        "Eight Days a Week"
+      ],
+      "distractors": [
+        "Six",
+        "Nine",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "The recording begins with a fade-in, which was very unusual for a pop song.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-025",
+      "difficulty": "easy",
+      "prompt": "Which song was the A-side of the Beatles' first single on the Parlophone label, in October 1962?",
+      "answer": "Love Me Do",
+      "aliases": [],
+      "distractors": [
+        "She Loves You",
+        "Ticket to Ride",
+        "Day Tripper"
+      ],
+      "fillIn": true,
+      "explanation": "The other side of the UK single was \"P.S. I Love You\".",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-e-026",
+      "difficulty": "easy",
+      "prompt": "Which word completes the Beatles title \"With a Little Help from My ...\"?",
+      "answer": "Friends",
+      "aliases": [
+        "Friend"
+      ],
+      "distractors": [
+        "Family",
+        "Neighbors",
+        "Teachers"
+      ],
+      "fillIn": true,
+      "explanation": "It is the second song on Sgt. Pepper.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-027",
+      "difficulty": "easy",
+      "prompt": "Which Beatle walks barefoot across the road on the cover of Abbey Road?",
+      "answer": "Paul McCartney",
+      "aliases": [
+        "McCartney",
+        "Paul",
+        "Sir Paul McCartney"
+      ],
+      "distractors": [
+        "John Lennon",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "The photo was taken on a crossing outside the recording studio in August 1969.",
+      "tags": [
+        "albums",
+        "members"
+      ]
+    },
+    {
+      "id": "beat-e-028",
+      "difficulty": "easy",
+      "prompt": "What does George Harrison's guitar gently do in the title of his song on the White Album?",
+      "answer": "Weeps",
+      "aliases": [
+        "Weep",
+        "It weeps"
+      ],
+      "distractors": [
+        "Plays",
+        "Sings",
+        "Hums"
+      ],
+      "fillIn": true,
+      "explanation": "He began the song as an exercise in chance, inspired by the Chinese I Ching.",
+      "tags": [
+        "song-titles",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-029",
+      "difficulty": "easy",
+      "prompt": "Which Beatles ballad shares its title with the last studio album they released, in 1970?",
+      "answer": "Let It Be",
+      "aliases": [],
+      "distractors": [
+        "The Long and Winding Road",
+        "Something",
+        "Across the Universe"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney said the title came from a dream about his mother, Mary.",
+      "tags": [
+        "albums",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-e-030",
+      "difficulty": "easy",
+      "prompt": "What does the Beatles title \"Drive My ...\" invite someone to drive?",
+      "answer": "Car",
+      "aliases": [],
+      "distractors": [
+        "Bus",
+        "Train",
+        "Truck"
+      ],
+      "fillIn": true,
+      "explanation": "The song opens the UK version of the band's late-1965 album.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-031",
+      "difficulty": "easy",
+      "prompt": "Which word completes the 1965 Beatles title \"Ticket to ...\"?",
+      "answer": "Ride",
+      "aliases": [],
+      "distractors": [
+        "Paradise",
+        "Heaven",
+        "London"
+      ],
+      "fillIn": true,
+      "explanation": "The song was released as a single in 1965.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-032",
+      "difficulty": "easy",
+      "prompt": "What completes the title of the Abbey Road song \"Here Comes the ...\"?",
+      "answer": "Sun",
+      "aliases": [],
+      "distractors": [
+        "Rain",
+        "Snow",
+        "Moon"
+      ],
+      "fillIn": true,
+      "explanation": "George Harrison wrote the song in April 1969.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-033",
+      "difficulty": "easy",
+      "prompt": "Which part of the body completes the Beatles title \"I Want to Hold Your ...\"?",
+      "answer": "Hand",
+      "aliases": [],
+      "distractors": [
+        "Heart",
+        "Arm",
+        "Shoulder"
+      ],
+      "fillIn": true,
+      "explanation": "It was their first number one on the US Billboard Hot 100, in 1964.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-034",
+      "difficulty": "easy",
+      "prompt": "What is \"long and winding\" in the title of a 1970 Beatles ballad?",
+      "answer": "Road",
+      "aliases": [
+        "A road"
+      ],
+      "distractors": [
+        "River",
+        "Staircase",
+        "Tunnel"
+      ],
+      "fillIn": true,
+      "explanation": "The title was thought up at a farm in Scotland.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-035",
+      "difficulty": "easy",
+      "prompt": "Which 1967 Beatles hit joins a greeting and a farewell in its title?",
+      "answer": "Hello, Goodbye",
+      "aliases": [],
+      "distractors": [
+        "Come Together",
+        "Day Tripper",
+        "We Can Work It Out"
+      ],
+      "fillIn": true,
+      "explanation": "The song grew out of a game of naming opposites.",
+      "tags": [
+        "songs",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-036",
+      "difficulty": "easy",
+      "prompt": "Which word completes the title of the Beatles song \"I Saw Her Standing ...\"?",
+      "answer": "There",
+      "aliases": [],
+      "distractors": [
+        "Alone",
+        "Outside",
+        "Waiting"
+      ],
+      "fillIn": true,
+      "explanation": "It is the opening song on their first UK album.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-e-037",
+      "difficulty": "easy",
+      "prompt": "Which word completes \"Twist and ...\", a song the Beatles recorded in 1963?",
+      "answer": "Shout",
+      "aliases": [],
+      "distractors": [
+        "Turn",
+        "Jump",
+        "Dance"
+      ],
+      "fillIn": true,
+      "explanation": "The song had been a hit for the Isley Brothers in 1962.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-038",
+      "difficulty": "easy",
+      "prompt": "Which lady is the subject and title of a piano-led 1968 Beatles single?",
+      "answer": "Lady Madonna",
+      "aliases": [
+        "Madonna"
+      ],
+      "distractors": [
+        "Eleanor Rigby",
+        "Lovely Rita",
+        "Polythene Pam"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney said he was thinking of Fats Domino when he sang it.",
+      "tags": [
+        "songs",
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-039",
+      "difficulty": "easy",
+      "prompt": "Which job completes the title of the 1966 Beatles single \"Paperback ...\"?",
+      "answer": "Writer",
+      "aliases": [],
+      "distractors": [
+        "Painter",
+        "Hero",
+        "Teacher"
+      ],
+      "fillIn": true,
+      "explanation": "The words are written like a letter to a publisher.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-040",
+      "difficulty": "easy",
+      "prompt": "Where is the fool in the title of a song from Magical Mystery Tour?",
+      "answer": "On the hill",
+      "aliases": [
+        "Hill",
+        "The Fool on the Hill",
+        "On a hill"
+      ],
+      "distractors": [
+        "On the moon",
+        "On the roof",
+        "On the bridge"
+      ],
+      "fillIn": false,
+      "explanation": "Paul McCartney wrote the song and sings it.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-041",
+      "difficulty": "easy",
+      "prompt": "What kind of film is Yellow Submarine, released in 1968?",
+      "answer": "An animated film",
+      "aliases": [
+        "Animated",
+        "Animation",
+        "Cartoon",
+        "A cartoon",
+        "Animated movie"
+      ],
+      "distractors": [
+        "A concert film",
+        "A silent film",
+        "A western"
+      ],
+      "fillIn": false,
+      "explanation": "Actors voiced the four Beatles, who appear in person only at the end.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "beat-e-042",
+      "difficulty": "easy",
+      "prompt": "In what unusual spot did the Beatles give their final public performance, in January 1969?",
+      "answer": "On a London rooftop",
+      "aliases": [],
+      "distractors": [
+        "On a Liverpool ferry",
+        "In a Paris train station",
+        "On an English beach"
+      ],
+      "fillIn": false,
+      "explanation": "They played for 42 minutes on top of their own office building.",
+      "tags": [
+        "concerts",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-e-043",
+      "difficulty": "easy",
+      "prompt": "Which former country is named in the title of the song that opens the White Album?",
+      "answer": "The Soviet Union",
+      "aliases": [
+        "USSR",
+        "U.S.S.R.",
+        "Back in the USSR",
+        "Soviet Russia"
+      ],
+      "distractors": [
+        "Yugoslavia",
+        "Czechoslovakia",
+        "East Germany"
+      ],
+      "fillIn": true,
+      "explanation": "The song was partly a playful nod to Chuck Berry and the Beach Boys.",
+      "tags": [
+        "song-titles",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-e-044",
+      "difficulty": "easy",
+      "prompt": "In which decade did the Beatles release their first single?",
+      "answer": "The 1960s",
+      "aliases": [],
+      "distractors": [
+        "The 1950s",
+        "The 1970s",
+        "The 1980s"
+      ],
+      "fillIn": false,
+      "explanation": "All of their original studio albums came out between 1963 and 1970.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-e-045",
+      "difficulty": "easy",
+      "prompt": "Which Beatle took his stage name partly from the jewelry he wore on his fingers?",
+      "answer": "Ringo Starr",
+      "aliases": [
+        "Ringo",
+        "Starr",
+        "Richard Starkey"
+      ],
+      "distractors": [
+        "John Lennon",
+        "Paul McCartney",
+        "George Harrison"
+      ],
+      "fillIn": true,
+      "explanation": "He was already using the name before he joined the band.",
+      "tags": [
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-e-046",
+      "difficulty": "easy",
+      "prompt": "What are the four Beatles wearing on the cover of Sgt. Pepper's Lonely Hearts Club Band?",
+      "answer": "Bright military-style uniforms",
+      "aliases": [],
+      "distractors": [
+        "Matching gray business suits",
+        "Furry animal costumes",
+        "Striped football shirts"
+      ],
+      "fillIn": false,
+      "explanation": "They stand in front of a crowd of famous faces.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-e-047",
+      "difficulty": "easy",
+      "prompt": "Which word completes the title of the Beatles song \"Nowhere ...\"?",
+      "answer": "Man",
+      "aliases": [],
+      "distractors": [
+        "Boy",
+        "Girl",
+        "Town"
+      ],
+      "fillIn": true,
+      "explanation": "It was one of the first Beatles songs that had nothing to do with love.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-048",
+      "difficulty": "easy",
+      "prompt": "Which syllable ends the White Album title \"Ob-La-Di, Ob-La-...\"?",
+      "answer": "Da",
+      "aliases": [],
+      "distractors": [
+        "Do",
+        "Dee",
+        "Doo"
+      ],
+      "fillIn": false,
+      "explanation": "Paul McCartney wrote it and sings it.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-e-049",
+      "difficulty": "easy",
+      "prompt": "For which 1973 James Bond film did Paul McCartney and Wings record the theme song?",
+      "answer": "Live and Let Die",
+      "aliases": [],
+      "distractors": [
+        "Moonraker",
+        "Diamonds Are Forever",
+        "The Spy Who Loved Me"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney wrote it with his wife Linda.",
+      "tags": [
+        "solo-careers",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-e-050",
+      "difficulty": "easy",
+      "prompt": "Which kind of weather completes the title of the song \"Good Day ...\" on Revolver?",
+      "answer": "Sunshine",
+      "aliases": [
+        "Sun shine"
+      ],
+      "distractors": [
+        "Raindrops",
+        "Moonlight",
+        "Snowfall"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney wrote it on a sunny day at John Lennon's house.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-m-001",
+      "difficulty": "medium",
+      "prompt": "Which drummer did Ringo Starr replace in the Beatles in August 1962?",
+      "answer": "Pete Best",
+      "aliases": [
+        "Best"
+      ],
+      "distractors": [
+        "Andy White",
+        "Jimmie Nicol",
+        "Tommy Moore"
+      ],
+      "fillIn": true,
+      "explanation": "He had joined just before the band first went to Germany in 1960.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "beat-m-002",
+      "difficulty": "medium",
+      "prompt": "What is Ringo Starr's real surname?",
+      "answer": "Starkey",
+      "aliases": [
+        "Richard Starkey"
+      ],
+      "distractors": [
+        "Sutcliffe",
+        "Aspinall",
+        "Shotton"
+      ],
+      "fillIn": true,
+      "explanation": "His real first name is Richard.",
+      "tags": [
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-m-003",
+      "difficulty": "medium",
+      "prompt": "Which Liverpool record-shop manager became the Beatles' manager?",
+      "answer": "Brian Epstein",
+      "aliases": [
+        "Epstein"
+      ],
+      "distractors": [
+        "Allan Williams",
+        "Derek Taylor",
+        "Neil Aspinall"
+      ],
+      "fillIn": true,
+      "explanation": "His family business was called NEMS, short for North End Music Stores.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "beat-m-004",
+      "difficulty": "medium",
+      "prompt": "What was the title of the first Beatles album released in the UK, in March 1963?",
+      "answer": "Please Please Me",
+      "aliases": [],
+      "distractors": [
+        "With the Beatles",
+        "Beatles for Sale",
+        "A Hard Day's Night"
+      ],
+      "fillIn": true,
+      "explanation": "Most of its songs were recorded on a single day in February 1963.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-005",
+      "difficulty": "medium",
+      "prompt": "In which German city did the Beatles play long club residencies between 1960 and 1962?",
+      "answer": "Hamburg",
+      "aliases": [],
+      "distractors": [
+        "Berlin",
+        "Munich",
+        "Cologne"
+      ],
+      "fillIn": true,
+      "explanation": "The clubs were in the St. Pauli district.",
+      "tags": [
+        "places",
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-m-006",
+      "difficulty": "medium",
+      "prompt": "At which New York ballpark did the Beatles play a famous concert in August 1965?",
+      "answer": "Shea Stadium",
+      "aliases": [
+        "Shea"
+      ],
+      "distractors": [
+        "Yankee Stadium",
+        "Ebbets Field",
+        "Polo Grounds"
+      ],
+      "fillIn": true,
+      "explanation": "The show was filmed and made into a television documentary.",
+      "tags": [
+        "concerts",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-m-007",
+      "difficulty": "medium",
+      "prompt": "Which music-hating villains attack in the film Yellow Submarine?",
+      "answer": "The Blue Meanies",
+      "aliases": [
+        "Blue Meanie",
+        "Meanies"
+      ],
+      "distractors": [
+        "The Wombles",
+        "The Clangers",
+        "The Snorks"
+      ],
+      "fillIn": true,
+      "explanation": "Their weapons include a huge flying glove.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "beat-m-008",
+      "difficulty": "medium",
+      "prompt": "Which song on Abbey Road was the first George Harrison composition to be a Beatles A-side?",
+      "answer": "Something",
+      "aliases": [],
+      "distractors": [
+        "I Me Mine",
+        "Piggies",
+        "Old Brown Shoe"
+      ],
+      "fillIn": true,
+      "explanation": "It shared a double A-side single with another track from the album.",
+      "tags": [
+        "songs",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-m-009",
+      "difficulty": "medium",
+      "prompt": "Which George Harrison song opens the 1966 UK album Revolver?",
+      "answer": "Taxman",
+      "aliases": [
+        "Tax man"
+      ],
+      "distractors": [
+        "Love You To",
+        "I Want to Tell You",
+        "If I Needed Someone"
+      ],
+      "fillIn": true,
+      "explanation": "It complains about the very high tax rates of the time in Britain.",
+      "tags": [
+        "songs",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-010",
+      "difficulty": "medium",
+      "prompt": "Which 1965 Beatles album has a stretched-looking photo of the band on its cover?",
+      "answer": "Rubber Soul",
+      "aliases": [],
+      "distractors": [
+        "Revolver",
+        "With the Beatles",
+        "Beatles for Sale"
+      ],
+      "fillIn": true,
+      "explanation": "The effect came about by accident when the photo was projected onto a tilted piece of card.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-011",
+      "difficulty": "medium",
+      "prompt": "Which song did the Beatles perform on Our World, the live international TV broadcast of June 1967?",
+      "answer": "All You Need Is Love",
+      "aliases": [],
+      "distractors": [
+        "A Day in the Life",
+        "Hey Jude",
+        "Penny Lane"
+      ],
+      "fillIn": true,
+      "explanation": "The program was broadcast live by satellite to many countries.",
+      "tags": [
+        "songs",
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-m-012",
+      "difficulty": "medium",
+      "prompt": "Which breakfast dish supplied the stand-in words for a tune Paul McCartney said he woke up with?",
+      "answer": "Scrambled eggs",
+      "aliases": [
+        "Scrambled egg"
+      ],
+      "distractors": [
+        "Buttered toast",
+        "Hot porridge",
+        "Bacon sandwich"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney dreamed the tune and used the words until he had proper lyrics.",
+      "tags": [
+        "songs",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-m-013",
+      "difficulty": "medium",
+      "prompt": "What was the real Strawberry Field in Liverpool that John Lennon remembered in song?",
+      "answer": "A children's home",
+      "aliases": [],
+      "distractors": [
+        "A fruit farm",
+        "A football ground",
+        "A seaside hotel"
+      ],
+      "fillIn": false,
+      "explanation": "It was run by the Salvation Army, and he used to play in its garden.",
+      "tags": [
+        "places",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-014",
+      "difficulty": "medium",
+      "prompt": "Which song was on the other side of the 1968 single \"Hey Jude\"?",
+      "answer": "Revolution",
+      "aliases": [],
+      "distractors": [
+        "Don't Let Me Down",
+        "Rain",
+        "The Inner Light"
+      ],
+      "fillIn": true,
+      "explanation": "A slower version called \"Revolution 1\" is on the White Album.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-015",
+      "difficulty": "medium",
+      "prompt": "Which child's nursery school drawing gave John Lennon the idea for a Sgt. Pepper song featuring a girl named Lucy?",
+      "answer": "Julian Lennon",
+      "aliases": [
+        "Julian"
+      ],
+      "distractors": [
+        "Sean Lennon",
+        "Zak Starkey",
+        "Dhani Harrison"
+      ],
+      "fillIn": true,
+      "explanation": "The Lucy in the picture was a classmate of his.",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-016",
+      "difficulty": "medium",
+      "prompt": "What kind of animal was Martha, who gave her name to the song \"Martha My Dear\"?",
+      "answer": "A sheepdog",
+      "aliases": [
+        "Dog",
+        "Old English Sheepdog",
+        "Sheep dog"
+      ],
+      "distractors": [
+        "A cat",
+        "A horse",
+        "A parrot"
+      ],
+      "fillIn": false,
+      "explanation": "She belonged to Paul McCartney.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-017",
+      "difficulty": "medium",
+      "prompt": "Where did John Lennon find most of the words for \"Being for the Benefit of Mr. Kite!\"?",
+      "answer": "On an old circus poster",
+      "aliases": [],
+      "distractors": [
+        "In a cookery book",
+        "In a comic strip",
+        "On a cereal box"
+      ],
+      "fillIn": false,
+      "explanation": "He bought it in an antiques shop in Sevenoaks in January 1967.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-018",
+      "difficulty": "medium",
+      "prompt": "Which Indian sitar master became George Harrison's teacher and friend?",
+      "answer": "Ravi Shankar",
+      "aliases": [
+        "Shankar"
+      ],
+      "distractors": [
+        "Vilayat Khan",
+        "Nikhil Banerjee",
+        "Ali Akbar Khan"
+      ],
+      "fillIn": true,
+      "explanation": "In 1971 the two organized a benefit concert together in New York.",
+      "tags": [
+        "people",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-m-019",
+      "difficulty": "medium",
+      "prompt": "George Harrison's benefit concerts of August 1971 in New York raised money for refugees from which country?",
+      "answer": "Bangladesh",
+      "aliases": [
+        "East Pakistan"
+      ],
+      "distractors": [
+        "Nepal",
+        "Cambodia",
+        "Ethiopia"
+      ],
+      "fillIn": true,
+      "explanation": "There were two shows on one day at Madison Square Garden.",
+      "tags": [
+        "solo-careers",
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-m-020",
+      "difficulty": "medium",
+      "prompt": "What is the title of the triple album George Harrison released in November 1970?",
+      "answer": "All Things Must Pass",
+      "aliases": [],
+      "distractors": [
+        "Living in the Material World",
+        "Cloud Nine",
+        "Somewhere in England"
+      ],
+      "fillIn": true,
+      "explanation": "One of its three discs was a set of jams called Apple Jam.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-021",
+      "difficulty": "medium",
+      "prompt": "Which 1973 Paul McCartney and Wings album includes the hit \"Jet\"?",
+      "answer": "Band on the Run",
+      "aliases": [],
+      "distractors": [
+        "Venus and Mars",
+        "Red Rose Speedway",
+        "Wild Life"
+      ],
+      "fillIn": true,
+      "explanation": "Its cover shows people in convict clothes caught in a spotlight.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-022",
+      "difficulty": "medium",
+      "prompt": "Which singer shares the 1982 hit \"Ebony and Ivory\" with Paul McCartney?",
+      "answer": "Stevie Wonder",
+      "aliases": [
+        "Wonder"
+      ],
+      "distractors": [
+        "Michael Jackson",
+        "Elton John",
+        "Lionel Richie"
+      ],
+      "fillIn": true,
+      "explanation": "The song is on the album Tug of War.",
+      "tags": [
+        "solo-careers"
+      ]
+    },
+    {
+      "id": "beat-m-023",
+      "difficulty": "medium",
+      "prompt": "Which 1987 George Harrison hit was a new version of an R&B song from 1962?",
+      "answer": "Got My Mind Set on You",
+      "aliases": [],
+      "distractors": [
+        "All Those Years Ago",
+        "When We Was Fab",
+        "Give Me Love"
+      ],
+      "fillIn": false,
+      "explanation": "It is on his album Cloud Nine.",
+      "tags": [
+        "solo-careers",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-024",
+      "difficulty": "medium",
+      "prompt": "Which 1977 Wings song, featuring bagpipes, is named after a Scottish headland?",
+      "answer": "Mull of Kintyre",
+      "aliases": [],
+      "distractors": [
+        "Silly Love Songs",
+        "Let 'Em In",
+        "With a Little Luck"
+      ],
+      "fillIn": true,
+      "explanation": "It was the UK Christmas number one of 1977.",
+      "tags": [
+        "solo-careers",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-025",
+      "difficulty": "medium",
+      "prompt": "What is the short title of the Beatles collection of chart-topping singles released in 2000?",
+      "answer": "1",
+      "aliases": [
+        "Number One",
+        "Number 1",
+        "Beatles 1"
+      ],
+      "distractors": [
+        "Love",
+        "Anthology",
+        "Past Masters"
+      ],
+      "fillIn": false,
+      "explanation": "It came out thirty years after the band broke up.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-026",
+      "difficulty": "medium",
+      "prompt": "What was the title of the 1995 TV documentary series in which the band's members told their own story?",
+      "answer": "The Beatles Anthology",
+      "aliases": [
+        "Anthology"
+      ],
+      "distractors": [
+        "The Compleat Beatles",
+        "All You Need Is Cash",
+        "Birth of the Beatles"
+      ],
+      "fillIn": true,
+      "explanation": "Three double albums and a book carried the same name.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "beat-m-027",
+      "difficulty": "medium",
+      "prompt": "In Britain, what is a helter skelter, as in the title of a White Album song?",
+      "answer": "A fairground slide",
+      "aliases": [],
+      "distractors": [
+        "A roller coaster",
+        "A sudden thunderstorm",
+        "A skipping rope"
+      ],
+      "fillIn": false,
+      "explanation": "It winds in a spiral around the outside of a tower.",
+      "tags": [
+        "song-titles"
+      ]
+    },
+    {
+      "id": "beat-m-028",
+      "difficulty": "medium",
+      "prompt": "Which high-pitched brass instrument plays the solo on the 1967 single about a Liverpool street?",
+      "answer": "Piccolo trumpet",
+      "aliases": [
+        "Trumpet"
+      ],
+      "distractors": [
+        "Flugelhorn",
+        "French horn",
+        "Trombone"
+      ],
+      "fillIn": true,
+      "explanation": "The player was a classical musician hired for the session.",
+      "tags": [
+        "instruments",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-m-029",
+      "difficulty": "medium",
+      "prompt": "Which German company made Paul McCartney's famous violin-shaped bass guitar?",
+      "answer": "Höfner",
+      "aliases": [
+        "Hoefner",
+        "Hofner 500/1"
+      ],
+      "distractors": [
+        "Framus",
+        "Rickenbacker",
+        "Fender"
+      ],
+      "fillIn": true,
+      "explanation": "The model is called the 500/1.",
+      "tags": [
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-m-030",
+      "difficulty": "medium",
+      "prompt": "Which American drum maker's name was on Ringo Starr's bass drum above the band's name?",
+      "answer": "Ludwig",
+      "aliases": [],
+      "distractors": [
+        "Gretsch",
+        "Slingerland",
+        "Rogers"
+      ],
+      "fillIn": true,
+      "explanation": "He liked the black oyster pearl finish of the kit.",
+      "tags": [
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-m-031",
+      "difficulty": "medium",
+      "prompt": "Which instrument does John Lennon play prominently on the Beatles' first Parlophone single?",
+      "answer": "Harmonica",
+      "aliases": [
+        "Mouth organ"
+      ],
+      "distractors": [
+        "Accordion",
+        "Ukulele",
+        "Banjo"
+      ],
+      "fillIn": true,
+      "explanation": "He sings the song together with Paul McCartney.",
+      "tags": [
+        "instruments",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-032",
+      "difficulty": "medium",
+      "prompt": "On which instruments did several people strike the long final chord of \"A Day in the Life\" at the same time?",
+      "answer": "Pianos",
+      "aliases": [
+        "Piano"
+      ],
+      "distractors": [
+        "Church organs",
+        "Harps",
+        "Electric guitars"
+      ],
+      "fillIn": false,
+      "explanation": "It is an E major chord that rings out for more than forty seconds.",
+      "tags": [
+        "recording",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-m-033",
+      "difficulty": "medium",
+      "prompt": "At which airport did the Beatles land on their first US visit as a group, in February 1964?",
+      "answer": "John F. Kennedy",
+      "aliases": [
+        "JFK",
+        "Kennedy",
+        "JFK Airport",
+        "Kennedy Airport",
+        "John F. Kennedy International Airport",
+        "New York JFK"
+      ],
+      "distractors": [
+        "LaGuardia",
+        "Newark",
+        "O'Hare"
+      ],
+      "fillIn": true,
+      "explanation": "A large crowd of fans was waiting to greet them.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "beat-m-034",
+      "difficulty": "medium",
+      "prompt": "Which American record company released the album Meet the Beatles! in January 1964?",
+      "answer": "Capitol",
+      "aliases": [
+        "Capitol Records"
+      ],
+      "distractors": [
+        "Motown",
+        "Decca",
+        "Atlantic"
+      ],
+      "fillIn": true,
+      "explanation": "It was owned by EMI, the British company behind the Parlophone label.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-035",
+      "difficulty": "medium",
+      "prompt": "At a 1963 royal show, what did John Lennon jokingly ask people in the expensive seats to do?",
+      "answer": "Rattle their jewelry",
+      "aliases": [],
+      "distractors": [
+        "Stamp their feet",
+        "Wave their programs",
+        "Throw their hats"
+      ],
+      "fillIn": false,
+      "explanation": "It was the Royal Variety Performance in London.",
+      "tags": [
+        "concerts",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-m-036",
+      "difficulty": "medium",
+      "prompt": "Which Beatle sings lead on the song that closes the UK version of their first album?",
+      "answer": "John Lennon",
+      "aliases": [
+        "Lennon",
+        "John"
+      ],
+      "distractors": [
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "The song is their version of the Isley Brothers hit \"Twist and Shout\".",
+      "tags": [
+        "band-members",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-037",
+      "difficulty": "medium",
+      "prompt": "Which broadcaster first showed the film Magical Mystery Tour, on December 26, 1967?",
+      "answer": "BBC",
+      "aliases": [
+        "BBC One",
+        "BBC1",
+        "British Broadcasting Corporation"
+      ],
+      "distractors": [
+        "ITV",
+        "Rediffusion",
+        "Radio Luxembourg"
+      ],
+      "fillIn": true,
+      "explanation": "The first showing was in black and white, although the film was made in color.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "beat-m-038",
+      "difficulty": "medium",
+      "prompt": "What color is the nickname of the Beatles compilation 1967-1970?",
+      "answer": "Blue",
+      "aliases": [
+        "The Blue Album"
+      ],
+      "distractors": [
+        "Red",
+        "Green",
+        "Gold"
+      ],
+      "fillIn": true,
+      "explanation": "Its companion, 1962-1966, is named after a different color.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Beatle is at the front of the line on the Abbey Road cover?",
+      "answer": "John Lennon",
+      "aliases": [
+        "Lennon",
+        "John"
+      ],
+      "distractors": [
+        "Paul McCartney",
+        "George Harrison",
+        "Ringo Starr"
+      ],
+      "fillIn": true,
+      "explanation": "He is dressed in white.",
+      "tags": [
+        "albums",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-m-040",
+      "difficulty": "medium",
+      "prompt": "Which model of car is parked beside the crossing at the left of the Abbey Road cover?",
+      "answer": "Volkswagen Beetle",
+      "aliases": [
+        "VW Beetle",
+        "Beetle",
+        "Volkswagen",
+        "VW",
+        "VW Bug"
+      ],
+      "distractors": [
+        "Mini Cooper",
+        "Fiat 500",
+        "Morris Minor"
+      ],
+      "fillIn": false,
+      "explanation": "The white car belonged to someone in the flats across the road.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-m-041",
+      "difficulty": "medium",
+      "prompt": "Which Lennon-McCartney song was the Rolling Stones' second UK single, in 1963?",
+      "answer": "I Wanna Be Your Man",
+      "aliases": [
+        "I Want to Be Your Man"
+      ],
+      "distractors": [
+        "Come On",
+        "Not Fade Away",
+        "It's All Over Now"
+      ],
+      "fillIn": true,
+      "explanation": "The Beatles recorded it too, with Ringo Starr singing.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-042",
+      "difficulty": "medium",
+      "prompt": "Which guest guitarist plays the lead part on the George Harrison song that he began as an I Ching experiment?",
+      "answer": "Eric Clapton",
+      "aliases": [
+        "Clapton"
+      ],
+      "distractors": [
+        "Jeff Beck",
+        "Jimmy Page",
+        "Peter Green"
+      ],
+      "fillIn": true,
+      "explanation": "His playing was not credited on the album.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-m-043",
+      "difficulty": "medium",
+      "prompt": "What sacrificial item, worn by Ringo Starr, is a cult trying to get back in the Beatles' second film?",
+      "answer": "A ring",
+      "aliases": [
+        "Rings"
+      ],
+      "distractors": [
+        "A crown",
+        "A necklace",
+        "A belt"
+      ],
+      "fillIn": false,
+      "explanation": "A fan had sent it to him.",
+      "tags": [
+        "films"
+      ]
+    },
+    {
+      "id": "beat-m-044",
+      "difficulty": "medium",
+      "prompt": "What is the job of the woman in the Beatles song \"Lovely Rita\"?",
+      "answer": "Meter maid",
+      "aliases": [
+        "Traffic warden",
+        "Parking attendant",
+        "Parking enforcement officer",
+        "Meter-maid"
+      ],
+      "distractors": [
+        "Bus driver",
+        "Nurse",
+        "Postwoman"
+      ],
+      "fillIn": true,
+      "explanation": "The term was American, and little known in Britain at the time.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-045",
+      "difficulty": "medium",
+      "prompt": "In which US city did the Beatles end their last concert tour, in August 1966?",
+      "answer": "San Francisco",
+      "aliases": [],
+      "distractors": [
+        "Los Angeles",
+        "New York",
+        "Chicago"
+      ],
+      "fillIn": true,
+      "explanation": "The show was at Candlestick Park.",
+      "tags": [
+        "concerts",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-m-046",
+      "difficulty": "medium",
+      "prompt": "Apart from English, in which language does Paul McCartney sing on \"Michelle\"?",
+      "answer": "French",
+      "aliases": [],
+      "distractors": [
+        "Italian",
+        "Spanish",
+        "German"
+      ],
+      "fillIn": true,
+      "explanation": "It grew out of a party piece in which he imitated songs in that language.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-047",
+      "difficulty": "medium",
+      "prompt": "Which song opens the album Abbey Road?",
+      "answer": "Come Together",
+      "aliases": [],
+      "distractors": [
+        "Oh! Darling",
+        "Because",
+        "Sun King"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon wrote it and sings it.",
+      "tags": [
+        "albums",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-m-048",
+      "difficulty": "medium",
+      "prompt": "What is the name of the music-loving land beneath the sea in the film Yellow Submarine?",
+      "answer": "Pepperland",
+      "aliases": [
+        "Pepper Land"
+      ],
+      "distractors": [
+        "Toyland",
+        "Neverland",
+        "Wonderland"
+      ],
+      "fillIn": true,
+      "explanation": "It is the home of Sgt. Pepper's Lonely Hearts Club Band.",
+      "tags": [
+        "films",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-m-049",
+      "difficulty": "medium",
+      "prompt": "Which art college friend of John Lennon played bass with the Beatles in Germany and then left to concentrate on painting?",
+      "answer": "Stuart Sutcliffe",
+      "aliases": [
+        "Sutcliffe",
+        "Stu Sutcliffe"
+      ],
+      "distractors": [
+        "Klaus Voormann",
+        "Pete Shotton",
+        "Bill Harry"
+      ],
+      "fillIn": true,
+      "explanation": "He left the group in 1961 and studied at an art college in Germany.",
+      "tags": [
+        "members",
+        "early-days"
+      ]
+    },
+    {
+      "id": "beat-m-050",
+      "difficulty": "medium",
+      "prompt": "Whose national anthem opens the song the Beatles performed on the Our World broadcast?",
+      "answer": "France",
+      "aliases": [
+        "French",
+        "La Marseillaise",
+        "The French anthem"
+      ],
+      "distractors": [
+        "Germany",
+        "Italy",
+        "The United States"
+      ],
+      "fillIn": true,
+      "explanation": "The end of the song also quotes \"Greensleeves\" and \"In the Mood\".",
+      "tags": [
+        "songs",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-001",
+      "difficulty": "hard",
+      "prompt": "Who plays the baroque-style piano solo on \"In My Life\"?",
+      "answer": "George Martin",
+      "aliases": [
+        "Martin",
+        "Sir George Martin"
+      ],
+      "distractors": [
+        "Billy Preston",
+        "Nicky Hopkins",
+        "Mal Evans"
+      ],
+      "fillIn": true,
+      "explanation": "He recorded it with the tape at half speed, so it plays back twice as fast and an octave higher.",
+      "tags": [
+        "recording",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-002",
+      "difficulty": "hard",
+      "prompt": "Which record company turned the Beatles down after an audition on January 1, 1962?",
+      "answer": "Decca",
+      "aliases": [
+        "Decca Records"
+      ],
+      "distractors": [
+        "Pye",
+        "Polydor",
+        "Oriole"
+      ],
+      "fillIn": true,
+      "explanation": "The label signed Brian Poole and the Tremeloes instead.",
+      "tags": [
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-003",
+      "difficulty": "hard",
+      "prompt": "Which drummer stood in for Ringo Starr when he fell ill just before a tour in June 1964?",
+      "answer": "Jimmie Nicol",
+      "aliases": [
+        "Jimmy Nicol",
+        "Nicol",
+        "Jimmy Nichol"
+      ],
+      "distractors": [
+        "Andy White",
+        "Johnny Hutchinson",
+        "Tony Meehan"
+      ],
+      "fillIn": true,
+      "explanation": "Ringo had tonsillitis and rejoined the band in Australia.",
+      "tags": [
+        "people",
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-h-004",
+      "difficulty": "hard",
+      "prompt": "Which session drummer plays on the album version of the Beatles' first Parlophone single?",
+      "answer": "Andy White",
+      "aliases": [],
+      "distractors": [
+        "Clem Cattini",
+        "Bobby Graham",
+        "Jimmie Nicol"
+      ],
+      "fillIn": false,
+      "explanation": "Ringo Starr played the tambourine on that version.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-005",
+      "difficulty": "hard",
+      "prompt": "Which engineer took over recording the Beatles with Revolver and won a Grammy for Sgt. Pepper?",
+      "answer": "Geoff Emerick",
+      "aliases": [
+        "Emerick",
+        "Jeff Emerick"
+      ],
+      "distractors": [
+        "Ken Scott",
+        "Alan Parsons",
+        "Glyn Johns"
+      ],
+      "fillIn": true,
+      "explanation": "He won further Grammys for Abbey Road and for a Wings album.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-006",
+      "difficulty": "hard",
+      "prompt": "Which director made the Beatles' first two feature films?",
+      "answer": "Richard Lester",
+      "aliases": [
+        "Lester",
+        "Dick Lester"
+      ],
+      "distractors": [
+        "John Boorman",
+        "Ken Russell",
+        "Tony Richardson"
+      ],
+      "fillIn": true,
+      "explanation": "He also cast John Lennon in the 1967 film How I Won the War.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-007",
+      "difficulty": "hard",
+      "prompt": "In what form did Magical Mystery Tour first come out in the UK, in December 1967?",
+      "answer": "A double EP",
+      "aliases": [],
+      "distractors": [
+        "A triple LP",
+        "A single LP",
+        "A boxed set of singles"
+      ],
+      "fillIn": false,
+      "explanation": "In the United States it was issued as an LP with extra songs.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-008",
+      "difficulty": "hard",
+      "prompt": "On which London street stands the building where the Beatles played their 1969 rooftop concert?",
+      "answer": "Savile Row",
+      "aliases": [
+        "3 Savile Row",
+        "Saville Row"
+      ],
+      "distractors": [
+        "Carnaby Street",
+        "Wardour Street",
+        "Denmark Street"
+      ],
+      "fillIn": true,
+      "explanation": "The keyboard player Billy Preston joined them for the show.",
+      "tags": [
+        "places",
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-h-009",
+      "difficulty": "hard",
+      "prompt": "Which track full of tape loops closes the 1966 UK album Revolver?",
+      "answer": "Tomorrow Never Knows",
+      "aliases": [],
+      "distractors": [
+        "She Said She Said",
+        "I'm Only Sleeping",
+        "And Your Bird Can Sing"
+      ],
+      "fillIn": true,
+      "explanation": "Its title was one of Ringo Starr's odd phrases and does not appear in the lyrics.",
+      "tags": [
+        "recording",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-010",
+      "difficulty": "hard",
+      "prompt": "Which signaling system are the Beatles' arm positions on the UK cover of their 1965 soundtrack album meant to suggest?",
+      "answer": "Semaphore",
+      "aliases": [
+        "Flag semaphore"
+      ],
+      "distractors": [
+        "Morse code",
+        "Sign language",
+        "Aircraft marshalling signals"
+      ],
+      "fillIn": true,
+      "explanation": "The photographer thought the arms for the real letters looked wrong, so the pose does not spell the title.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-011",
+      "difficulty": "hard",
+      "prompt": "In which Indian city did George Harrison record the music for \"The Inner Light\" in January 1968?",
+      "answer": "Bombay",
+      "aliases": [
+        "Mumbai"
+      ],
+      "distractors": [
+        "Delhi",
+        "Calcutta",
+        "Madras"
+      ],
+      "fillIn": true,
+      "explanation": "Indian musicians played on it in Bombay, and George added his vocal later in London.",
+      "tags": [
+        "recording",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-h-012",
+      "difficulty": "hard",
+      "prompt": "How many of the Beatles play an instrument on the 1966 song that features Father McKenzie?",
+      "answer": "None",
+      "aliases": [],
+      "distractors": [
+        "One",
+        "Two",
+        "Four"
+      ],
+      "fillIn": false,
+      "explanation": "A group of eight string players provides all the backing.",
+      "tags": [
+        "recording",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-h-013",
+      "difficulty": "hard",
+      "prompt": "The song \"Dear Prudence\" was written about the sister of which actress?",
+      "answer": "Mia Farrow",
+      "aliases": [
+        "Farrow"
+      ],
+      "distractors": [
+        "Julie Christie",
+        "Hayley Mills",
+        "Rita Tushingham"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon wrote it in India in 1968.",
+      "tags": [
+        "songs",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-014",
+      "difficulty": "hard",
+      "prompt": "In which Indian town, in the foothills of the Himalayas, did the Beatles write many songs in early 1968?",
+      "answer": "Rishikesh",
+      "aliases": [
+        "Rishikesh, India"
+      ],
+      "distractors": [
+        "Darjeeling",
+        "Shimla",
+        "Varanasi"
+      ],
+      "fillIn": true,
+      "explanation": "They went there to study meditation with Maharishi Mahesh Yogi.",
+      "tags": [
+        "places",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-015",
+      "difficulty": "hard",
+      "prompt": "Which song, sung by Ringo Starr with an orchestra, closes the White Album?",
+      "answer": "Good Night",
+      "aliases": [
+        "Goodnight"
+      ],
+      "distractors": [
+        "Don't Pass Me By",
+        "Honey Pie",
+        "Cry Baby Cry"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon wrote it as a lullaby for his five-year-old son.",
+      "tags": [
+        "songs",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-016",
+      "difficulty": "hard",
+      "prompt": "Which instrumental on Magical Mystery Tour is credited to all four Beatles as writers?",
+      "answer": "Flying",
+      "aliases": [],
+      "distractors": [
+        "Cry for a Shadow",
+        "12-Bar Original",
+        "Blue Jay Way"
+      ],
+      "fillIn": false,
+      "explanation": "It was the first of their songs to carry that joint credit.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-017",
+      "difficulty": "hard",
+      "prompt": "Which 1995 Beatles single was built around an old home demo by John Lennon?",
+      "answer": "Free as a Bird",
+      "aliases": [],
+      "distractors": [
+        "Real Love",
+        "Baby It's You",
+        "Leave My Kitten Alone"
+      ],
+      "fillIn": true,
+      "explanation": "The other three members added their parts in the 1990s.",
+      "tags": [
+        "songs",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-018",
+      "difficulty": "hard",
+      "prompt": "Which musician produced the 1987 album Cloud Nine with George Harrison?",
+      "answer": "Jeff Lynne",
+      "aliases": [
+        "Lynne"
+      ],
+      "distractors": [
+        "Tom Petty",
+        "Dave Edmunds",
+        "Phil Collins"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-wrote \"When We Was Fab\" with George.",
+      "tags": [
+        "solo-careers",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-019",
+      "difficulty": "hard",
+      "prompt": "Which B-side of the Beatles' June 1966 UK single includes backwards vocals?",
+      "answer": "Rain",
+      "aliases": [],
+      "distractors": [
+        "I'm Down",
+        "Yes It Is",
+        "This Boy"
+      ],
+      "fillIn": true,
+      "explanation": "The backing track was also slowed down.",
+      "tags": [
+        "recording",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-020",
+      "difficulty": "hard",
+      "prompt": "Which American rockabilly star recorded \"Matchbox\" and \"Honey Don't\" before the Beatles did?",
+      "answer": "Carl Perkins",
+      "aliases": [
+        "Perkins"
+      ],
+      "distractors": [
+        "Eddie Cochran",
+        "Gene Vincent",
+        "Buddy Holly"
+      ],
+      "fillIn": true,
+      "explanation": "Ringo Starr sings lead on the Beatles versions of both songs.",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-021",
+      "difficulty": "hard",
+      "prompt": "\"Till There Was You\", which the Beatles recorded in 1963, comes from which stage musical?",
+      "answer": "The Music Man",
+      "aliases": [
+        "Music Man"
+      ],
+      "distractors": [
+        "Oklahoma!",
+        "West Side Story",
+        "My Fair Lady"
+      ],
+      "fillIn": true,
+      "explanation": "The song was written by Meredith Willson.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-022",
+      "difficulty": "hard",
+      "prompt": "Which duo had a 1964 hit with the Lennon-McCartney song \"A World Without Love\"?",
+      "answer": "Peter and Gordon",
+      "aliases": [
+        "Peter & Gordon",
+        "Peter Gordon"
+      ],
+      "distractors": [
+        "Chad and Jeremy",
+        "David and Jonathan",
+        "The Everly Brothers"
+      ],
+      "fillIn": true,
+      "explanation": "The Beatles never released a version of their own.",
+      "tags": [
+        "songs",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Apple band had a hit with Paul McCartney's song \"Come and Get It\"?",
+      "answer": "Badfinger",
+      "aliases": [
+        "Bad Finger"
+      ],
+      "distractors": [
+        "Marmalade",
+        "The Hollies",
+        "The Fourmost"
+      ],
+      "fillIn": true,
+      "explanation": "The song was used in the 1969 film The Magic Christian, in which Ringo Starr appears.",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-024",
+      "difficulty": "hard",
+      "prompt": "Which American singer-songwriter released his debut album on Apple Records in December 1968?",
+      "answer": "James Taylor",
+      "aliases": [
+        "Taylor"
+      ],
+      "distractors": [
+        "Jackson Browne",
+        "Randy Newman",
+        "Harry Nilsson"
+      ],
+      "fillIn": true,
+      "explanation": "The producer was Peter Asher.",
+      "tags": [
+        "people",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-025",
+      "difficulty": "hard",
+      "prompt": "Which singer did the young Beatles back on a 1961 recording of \"My Bonnie\" made in Germany?",
+      "answer": "Tony Sheridan",
+      "aliases": [
+        "Sheridan"
+      ],
+      "distractors": [
+        "Johnny Gentle",
+        "Billy Fury",
+        "Vince Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "The German label Polydor released the record.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-026",
+      "difficulty": "hard",
+      "prompt": "In which Liverpool suburb did John Lennon first meet Paul McCartney at a church fair in July 1957?",
+      "answer": "Woolton",
+      "aliases": [],
+      "distractors": [
+        "Speke",
+        "Aigburth",
+        "Toxteth"
+      ],
+      "fillIn": true,
+      "explanation": "John's group was playing at the St. Peter's Church garden fete that day.",
+      "tags": [
+        "places",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-h-027",
+      "difficulty": "hard",
+      "prompt": "Which German photographer took portraits of the band at a fairground in 1960?",
+      "answer": "Astrid Kirchherr",
+      "aliases": [
+        "Kirchherr",
+        "Astrid"
+      ],
+      "distractors": [
+        "Dezo Hoffmann",
+        "Robert Freeman",
+        "Harry Benson"
+      ],
+      "fillIn": true,
+      "explanation": "She used a Rolleicord camera.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-028",
+      "difficulty": "hard",
+      "prompt": "What garden ornaments surround George Harrison on the cover of his 1970 triple album?",
+      "answer": "Gnomes",
+      "aliases": [
+        "Garden gnomes",
+        "Gnome"
+      ],
+      "distractors": [
+        "Sundials",
+        "Birdbaths",
+        "Stone lions"
+      ],
+      "fillIn": false,
+      "explanation": "The photograph was taken by Barry Feinstein.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-029",
+      "difficulty": "hard",
+      "prompt": "In which Canadian city was \"Give Peace a Chance\" recorded in a hotel room in June 1969?",
+      "answer": "Montreal",
+      "aliases": [],
+      "distractors": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa"
+      ],
+      "fillIn": true,
+      "explanation": "It was released under the name Plastic Ono Band.",
+      "tags": [
+        "solo-careers",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-030",
+      "difficulty": "hard",
+      "prompt": "Which star sings and plays piano on John Lennon's 1974 hit \"Whatever Gets You thru the Night\"?",
+      "answer": "Elton John",
+      "aliases": [],
+      "distractors": [
+        "David Bowie",
+        "Harry Nilsson",
+        "Billy Joel"
+      ],
+      "fillIn": true,
+      "explanation": "He bet John that the song would reach number one.",
+      "tags": [
+        "solo-careers",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-031",
+      "difficulty": "hard",
+      "prompt": "In which African city did Wings record most of their 1973 album that includes \"Let Me Roll It\"?",
+      "answer": "Lagos",
+      "aliases": [
+        "Lagos, Nigeria"
+      ],
+      "distractors": [
+        "Accra",
+        "Nairobi",
+        "Dakar"
+      ],
+      "fillIn": true,
+      "explanation": "Two members of Wings did not make the trip.",
+      "tags": [
+        "solo-careers",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-h-032",
+      "difficulty": "hard",
+      "prompt": "Which film company did George Harrison co-found in 1978?",
+      "answer": "HandMade Films",
+      "aliases": [
+        "HandMade",
+        "Hand Made Films"
+      ],
+      "distractors": [
+        "Goldcrest Films",
+        "Palace Pictures",
+        "Working Title Films"
+      ],
+      "fillIn": true,
+      "explanation": "Its films include Time Bandits and Withnail and I.",
+      "tags": [
+        "solo-careers",
+        "films"
+      ]
+    },
+    {
+      "id": "beat-h-033",
+      "difficulty": "hard",
+      "prompt": "Which 1968 film soundtrack was the first solo album by George Harrison?",
+      "answer": "Wonderwall Music",
+      "aliases": [
+        "Wonderwall"
+      ],
+      "distractors": [
+        "Electronic Sound",
+        "Dark Horse",
+        "Somewhere in England"
+      ],
+      "fillIn": true,
+      "explanation": "It was also the first album issued on the Apple label.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-034",
+      "difficulty": "hard",
+      "prompt": "Which 1973 Ringo Starr single is officially credited to Ringo and George Harrison as writers?",
+      "answer": "Photograph",
+      "aliases": [],
+      "distractors": [
+        "It Don't Come Easy",
+        "You're Sixteen",
+        "Oh My My"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first single from the album Ringo.",
+      "tags": [
+        "solo-careers",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-035",
+      "difficulty": "hard",
+      "prompt": "Which volume number did the Traveling Wilburys jokingly give to their second album, in 1990?",
+      "answer": "Volume 3",
+      "aliases": [],
+      "distractors": [
+        "Volume 2",
+        "Volume 5",
+        "Volume 10"
+      ],
+      "fillIn": false,
+      "explanation": "The group never released a Volume 2.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-036",
+      "difficulty": "hard",
+      "prompt": "Which 1997 Paul McCartney album takes its title from John Lennon's comic tale of how the band got its name?",
+      "answer": "Flaming Pie",
+      "aliases": [],
+      "distractors": [
+        "Off the Ground",
+        "Flowers in the Dirt",
+        "Run Devil Run"
+      ],
+      "fillIn": true,
+      "explanation": "John told the story in the magazine Mersey Beat in 1961.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-037",
+      "difficulty": "hard",
+      "prompt": "Which electronic instrument did the Beatles add to \"Because\" and other Abbey Road songs?",
+      "answer": "Moog synthesizer",
+      "aliases": [
+        "Moog",
+        "Synthesizer",
+        "Synth",
+        "Synthesiser",
+        "Moog synthesiser"
+      ],
+      "distractors": [
+        "Theremin",
+        "Vocoder",
+        "Fairlight CMI"
+      ],
+      "fillIn": false,
+      "explanation": "George Harrison played it on \"Because\".",
+      "tags": [
+        "instruments",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-h-038",
+      "difficulty": "hard",
+      "prompt": "Which Beethoven piano work did John Lennon say was the starting point for \"Because\"?",
+      "answer": "Moonlight Sonata",
+      "aliases": [
+        "Moonlight",
+        "Piano Sonata No. 14"
+      ],
+      "distractors": [
+        "Für Elise",
+        "Pathétique Sonata",
+        "Appassionata Sonata"
+      ],
+      "fillIn": true,
+      "explanation": "He asked for its chords to be played backward and wrote the song around them.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-039",
+      "difficulty": "hard",
+      "prompt": "Blue Jay Way, the title of a George Harrison song, is a street in the hills of which US city?",
+      "answer": "Los Angeles",
+      "aliases": [
+        "LA",
+        "L.A.",
+        "Hollywood"
+      ],
+      "distractors": [
+        "San Francisco",
+        "San Diego",
+        "Las Vegas"
+      ],
+      "fillIn": true,
+      "explanation": "George wrote it there on a foggy night while waiting for a friend to find the house.",
+      "tags": [
+        "places",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-040",
+      "difficulty": "hard",
+      "prompt": "Under which brand name was the Casino, a guitar that John, Paul and George all owned, sold?",
+      "answer": "Epiphone",
+      "aliases": [
+        "Epiphone Casino"
+      ],
+      "distractors": [
+        "Gretsch",
+        "Fender",
+        "Rickenbacker"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon played his at the rooftop concert after stripping off its finish.",
+      "tags": [
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-h-041",
+      "difficulty": "hard",
+      "prompt": "Which actor plays Paul's troublesome grandfather in A Hard Day's Night?",
+      "answer": "Wilfrid Brambell",
+      "aliases": [
+        "Wilfred Brambell",
+        "Brambell"
+      ],
+      "distractors": [
+        "Norman Rossington",
+        "Leo McKern",
+        "Harry H. Corbett"
+      ],
+      "fillIn": true,
+      "explanation": "In the film he slips away to gamble.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-042",
+      "difficulty": "hard",
+      "prompt": "At which Tokyo hall, built for martial arts, did the Beatles play in 1966?",
+      "answer": "Nippon Budokan",
+      "aliases": [
+        "Budokan"
+      ],
+      "distractors": [
+        "Kokugikan",
+        "Korakuen Hall",
+        "Shibuya Public Hall"
+      ],
+      "fillIn": true,
+      "explanation": "The booking upset traditionalists, and there was a heavy police guard.",
+      "tags": [
+        "concerts",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-h-043",
+      "difficulty": "hard",
+      "prompt": "Which White Album track, more than eight minutes long, is a collage of sounds and tape loops?",
+      "answer": "Revolution 9",
+      "aliases": [
+        "Revolution No. 9",
+        "Revolution Number 9"
+      ],
+      "distractors": [
+        "Helter Skelter",
+        "Wild Honey Pie",
+        "Long, Long, Long"
+      ],
+      "fillIn": false,
+      "explanation": "It is the longest track the band released while they were together.",
+      "tags": [
+        "recording",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-h-044",
+      "difficulty": "hard",
+      "prompt": "A TV commercial for which breakfast cereal gave John Lennon the idea for \"Good Morning Good Morning\"?",
+      "answer": "Corn Flakes",
+      "aliases": [
+        "Kellogg's Corn Flakes",
+        "Cornflakes",
+        "Kellogg's Cornflakes"
+      ],
+      "distractors": [
+        "Weetabix",
+        "Shredded Wheat",
+        "Rice Krispies"
+      ],
+      "fillIn": true,
+      "explanation": "The song ends with a series of animal noises.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-045",
+      "difficulty": "hard",
+      "prompt": "Which author wrote the poem that supplied the sea creature in a 1967 John Lennon song for the Beatles?",
+      "answer": "Lewis Carroll",
+      "aliases": [
+        "Carroll",
+        "Charles Dodgson"
+      ],
+      "distractors": [
+        "Edward Lear",
+        "A. A. Milne",
+        "Hilaire Belloc"
+      ],
+      "fillIn": true,
+      "explanation": "Only later did Lennon realize that he had chosen the villain of the poem.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-h-046",
+      "difficulty": "hard",
+      "prompt": "Which White Album song does John Lennon perform with no other Beatle taking part?",
+      "answer": "Julia",
+      "aliases": [],
+      "distractors": [
+        "I'm So Tired",
+        "Dear Prudence",
+        "Yer Blues"
+      ],
+      "fillIn": true,
+      "explanation": "The title is his mother's first name.",
+      "tags": [
+        "songs",
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-h-047",
+      "difficulty": "hard",
+      "prompt": "What middle name was John Lennon given at birth?",
+      "answer": "Winston",
+      "aliases": [
+        "John Winston Lennon"
+      ],
+      "distractors": [
+        "Harold",
+        "Clement",
+        "James"
+      ],
+      "fillIn": true,
+      "explanation": "He was born in Liverpool in 1940.",
+      "tags": [
+        "band-members"
+      ]
+    },
+    {
+      "id": "beat-h-048",
+      "difficulty": "hard",
+      "prompt": "With which Liverpool group was Ringo Starr playing before he joined the Beatles?",
+      "answer": "Rory Storm and the Hurricanes",
+      "aliases": [
+        "Rory Storm",
+        "The Hurricanes",
+        "Rory Storm & the Hurricanes",
+        "Hurricanes"
+      ],
+      "distractors": [
+        "Gerry and the Pacemakers",
+        "The Big Three",
+        "The Swinging Blue Jeans"
+      ],
+      "fillIn": true,
+      "explanation": "He got to know the Beatles while both groups were playing in Germany.",
+      "tags": [
+        "band-members",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-h-049",
+      "difficulty": "hard",
+      "prompt": "At which film studios do the Beatles rehearse in the first part of their 1970 documentary film?",
+      "answer": "Twickenham",
+      "aliases": [
+        "Twickenham Film Studios",
+        "Twickenham Studios"
+      ],
+      "distractors": [
+        "Pinewood",
+        "Shepperton",
+        "Elstree"
+      ],
+      "fillIn": true,
+      "explanation": "Their first two feature films were also made at these studios.",
+      "tags": [
+        "films",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-h-050",
+      "difficulty": "hard",
+      "prompt": "Which country star had a 1963 hit with \"Act Naturally\" before Ringo Starr sang it on a 1965 Beatles album?",
+      "answer": "Buck Owens",
+      "aliases": [
+        "Owens"
+      ],
+      "distractors": [
+        "Johnny Cash",
+        "Hank Snow",
+        "George Jones"
+      ],
+      "fillIn": true,
+      "explanation": "It was the singer's first number one on the Billboard country chart.",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-001",
+      "difficulty": "expert",
+      "prompt": "Which Liverpool club opened in 1959 in the cellar of a future Beatles drummer's family home?",
+      "answer": "Casbah Coffee Club",
+      "aliases": [
+        "The Casbah",
+        "Casbah Club"
+      ],
+      "distractors": [
+        "The Jacaranda",
+        "The Blue Angel",
+        "The Iron Door"
+      ],
+      "fillIn": true,
+      "explanation": "It closed in June 1962 and later became a listed building.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "beat-x-002",
+      "difficulty": "expert",
+      "prompt": "After the Beatles arrived in Germany in August 1960, in which club did they first play?",
+      "answer": "The Indra",
+      "aliases": [
+        "Indra Club"
+      ],
+      "distractors": [
+        "Kaiserkeller",
+        "Top Ten Club",
+        "Star-Club"
+      ],
+      "fillIn": true,
+      "explanation": "It was run by Bruno Koschmider.",
+      "tags": [
+        "places",
+        "concerts"
+      ]
+    },
+    {
+      "id": "beat-x-003",
+      "difficulty": "expert",
+      "prompt": "Which engineer worked on the Beatles' EMI recordings until the end of 1965 and later produced Pink Floyd?",
+      "answer": "Norman Smith",
+      "aliases": [
+        "Hurricane Smith"
+      ],
+      "distractors": [
+        "Peter Bown",
+        "Ken Scott",
+        "Joe Boyd"
+      ],
+      "fillIn": true,
+      "explanation": "He later had a transatlantic hit of his own with \"Oh Babe, What Would You Say\".",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Beatles road manager set off the alarm clock heard on \"A Day in the Life\"?",
+      "answer": "Mal Evans",
+      "aliases": [
+        "Evans",
+        "Malcolm Evans"
+      ],
+      "distractors": [
+        "Neil Aspinall",
+        "Tony Barrow",
+        "Alistair Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "He was also one of the people who struck the last chord of the song.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-005",
+      "difficulty": "expert",
+      "prompt": "Which former road manager of the band went on to run their company, Apple Corps, for decades?",
+      "answer": "Neil Aspinall",
+      "aliases": [
+        "Aspinall"
+      ],
+      "distractors": [
+        "Mal Evans",
+        "Peter Brown",
+        "Tony Bramwell"
+      ],
+      "fillIn": true,
+      "explanation": "He had driven the van that took the group to its early shows.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-006",
+      "difficulty": "expert",
+      "prompt": "Who directed the 1968 film Yellow Submarine?",
+      "answer": "George Dunning",
+      "aliases": [
+        "Dunning"
+      ],
+      "distractors": [
+        "Richard Williams",
+        "John Halas",
+        "Bob Godfrey"
+      ],
+      "fillIn": true,
+      "explanation": "He was a Canadian animator, born in Toronto.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-007",
+      "difficulty": "expert",
+      "prompt": "Which Czech-born illustrator was art director of the film Yellow Submarine?",
+      "answer": "Heinz Edelmann",
+      "aliases": [
+        "Edelmann",
+        "Heinz Edelman"
+      ],
+      "distractors": [
+        "Peter Max",
+        "Milton Glaser",
+        "Alan Aldridge"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a regular illustrator for the magazine Twen.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-008",
+      "difficulty": "expert",
+      "prompt": "Who directed the 1970 documentary showing the Beatles rehearsing and playing on their office roof?",
+      "answer": "Michael Lindsay-Hogg",
+      "aliases": [
+        "Lindsay-Hogg",
+        "Lindsay Hogg"
+      ],
+      "distractors": [
+        "Richard Lester",
+        "Peter Whitehead",
+        "Albert Maysles"
+      ],
+      "fillIn": true,
+      "explanation": "He had already directed promotional films for the band in 1966.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-009",
+      "difficulty": "expert",
+      "prompt": "Which classical musician plays the French horn solo on \"For No One\"?",
+      "answer": "Alan Civil",
+      "aliases": [
+        "Civil"
+      ],
+      "distractors": [
+        "Dennis Brain",
+        "Barry Tuckwell",
+        "Philip Jones"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney asked him for a note above the normal range of the instrument.",
+      "tags": [
+        "people",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-x-010",
+      "difficulty": "expert",
+      "prompt": "Which classical musician plays the high brass solo on the Beatles' 1967 single about a Liverpool street?",
+      "answer": "David Mason",
+      "aliases": [
+        "Mason"
+      ],
+      "distractors": [
+        "Philip Jones",
+        "John Wilbraham",
+        "Barry Tuckwell"
+      ],
+      "fillIn": true,
+      "explanation": "Paul McCartney had seen him on television playing Bach's Brandenburg Concerto No. 2.",
+      "tags": [
+        "people",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-x-011",
+      "difficulty": "expert",
+      "prompt": "Which mountain was a working title for the album that became Abbey Road?",
+      "answer": "Everest",
+      "aliases": [
+        "Mount Everest",
+        "Mt Everest"
+      ],
+      "distractors": [
+        "Kilimanjaro",
+        "Matterhorn",
+        "Snowdon"
+      ],
+      "fillIn": true,
+      "explanation": "The band did not want to travel to the Himalayas for a cover photo.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-x-012",
+      "difficulty": "expert",
+      "prompt": "Which Scottish photographer took the cover picture for Abbey Road?",
+      "answer": "Iain Macmillan",
+      "aliases": [
+        "Ian Macmillan",
+        "Macmillan",
+        "Iain McMillan",
+        "Ian McMillan"
+      ],
+      "distractors": [
+        "Robert Freeman",
+        "Robert Whitaker",
+        "Harry Benson"
+      ],
+      "fillIn": true,
+      "explanation": "He took only six pictures of the band on the crossing.",
+      "tags": [
+        "albums",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-013",
+      "difficulty": "expert",
+      "prompt": "Which EMI engineer invented artificial double tracking for the Beatles in 1966?",
+      "answer": "Ken Townsend",
+      "aliases": [
+        "Townsend"
+      ],
+      "distractors": [
+        "Alan Blumlein",
+        "Peter Vince",
+        "Richard Lush"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon had grown tired of having to sing every vocal twice.",
+      "tags": [
+        "recording",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-014",
+      "difficulty": "expert",
+      "prompt": "Which brand of boxed chocolates supplied many of the words of George Harrison's \"Savoy Truffle\"?",
+      "answer": "Good News",
+      "aliases": [
+        "Mackintosh's Good News",
+        "Mackintosh Good News"
+      ],
+      "distractors": [
+        "Milk Tray",
+        "Black Magic",
+        "Dairy Box"
+      ],
+      "fillIn": true,
+      "explanation": "The song teases a guitarist friend of his about a love of chocolate.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-015",
+      "difficulty": "expert",
+      "prompt": "Which young assistant plays the harpsichord on \"Piggies\" and largely produced the recording?",
+      "answer": "Chris Thomas",
+      "aliases": [
+        "Christopher Thomas"
+      ],
+      "distractors": [
+        "Alan Parsons",
+        "Ken Scott",
+        "John Kurlander"
+      ],
+      "fillIn": true,
+      "explanation": "He later produced albums for Roxy Music and the Pretenders.",
+      "tags": [
+        "recording",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-016",
+      "difficulty": "expert",
+      "prompt": "Which George Harrison song was the B-side of \"The Ballad of John and Yoko\" in 1969?",
+      "answer": "Old Brown Shoe",
+      "aliases": [],
+      "distractors": [
+        "The Inner Light",
+        "It's All Too Much",
+        "For You Blue"
+      ],
+      "fillIn": true,
+      "explanation": "It was later included on the compilation Hey Jude.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-017",
+      "difficulty": "expert",
+      "prompt": "Which song on the Beatles' late-1965 UK album is credited to Lennon, McCartney and their drummer?",
+      "answer": "What Goes On",
+      "aliases": [],
+      "distractors": [
+        "Wait",
+        "The Word",
+        "Run for Your Life"
+      ],
+      "fillIn": true,
+      "explanation": "It is the only song on that album on which Ringo Starr sings lead.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-018",
+      "difficulty": "expert",
+      "prompt": "Which singer first recorded \"Dizzy Miss Lizzy\" and \"Slow Down\", both later covered by the Beatles?",
+      "answer": "Larry Williams",
+      "aliases": [
+        "Williams"
+      ],
+      "distractors": [
+        "Little Richard",
+        "Lloyd Price",
+        "Fats Domino"
+      ],
+      "fillIn": true,
+      "explanation": "Another of his hits was \"Bony Moronie\".",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-019",
+      "difficulty": "expert",
+      "prompt": "Which American girl group first recorded \"Boys\", sung by Ringo Starr on the Beatles' first UK album?",
+      "answer": "The Shirelles",
+      "aliases": [
+        "Shirelles"
+      ],
+      "distractors": [
+        "The Cookies",
+        "The Crystals",
+        "The Chiffons"
+      ],
+      "fillIn": true,
+      "explanation": "It was the B-side of their single \"Will You Love Me Tomorrow\".",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Michigan girl group recorded the original of \"Devil in Her Heart\", a song on With the Beatles?",
+      "answer": "The Donays",
+      "aliases": [
+        "Donays"
+      ],
+      "distractors": [
+        "The Marvelettes",
+        "The Velvelettes",
+        "The Vandellas"
+      ],
+      "fillIn": true,
+      "explanation": "Their version was called \"Devil in His Heart\".",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-021",
+      "difficulty": "expert",
+      "prompt": "Under what name did the band later known for \"Come and Get It\" first sign to Apple Records?",
+      "answer": "The Iveys",
+      "aliases": [
+        "Iveys"
+      ],
+      "distractors": [
+        "The Merseys",
+        "The Overlanders",
+        "The Remo Four"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon had suggested Glass Onion as a new name for them.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-022",
+      "difficulty": "expert",
+      "prompt": "Which song written by Paul McCartney and George Harrison did John Lennon's early group record in 1958?",
+      "answer": "In Spite of All the Danger",
+      "aliases": [],
+      "distractors": [
+        "Like Dreamers Do",
+        "One After 909",
+        "Love of the Loved"
+      ],
+      "fillIn": false,
+      "explanation": "The other side of the disc was a version of \"That'll Be the Day\".",
+      "tags": [
+        "recording",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-023",
+      "difficulty": "expert",
+      "prompt": "Under what name were the Beatles credited on the German release of \"My Bonnie\"?",
+      "answer": "The Beat Brothers",
+      "aliases": [
+        "Beat Brothers"
+      ],
+      "distractors": [
+        "The Quarrymen",
+        "The Jets",
+        "The Rattles"
+      ],
+      "fillIn": true,
+      "explanation": "The orchestra leader Bert Kaempfert produced the session.",
+      "tags": [
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-024",
+      "difficulty": "expert",
+      "prompt": "Which singer did the young band back on a short tour of Scotland in 1960?",
+      "answer": "Johnny Gentle",
+      "aliases": [
+        "Gentle"
+      ],
+      "distractors": [
+        "Duffy Power",
+        "Dickie Pride",
+        "Vince Eager"
+      ],
+      "fillIn": true,
+      "explanation": "He came from Liverpool, just as they did.",
+      "tags": [
+        "concerts",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-025",
+      "difficulty": "expert",
+      "prompt": "Which boxer appears among the mock convicts on a 1973 Wings album cover?",
+      "answer": "John Conteh",
+      "aliases": [
+        "Conteh"
+      ],
+      "distractors": [
+        "Henry Cooper",
+        "Joe Bugner",
+        "Ken Buchanan"
+      ],
+      "fillIn": true,
+      "explanation": "The actors Christopher Lee and James Coburn are in the picture too.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-x-026",
+      "difficulty": "expert",
+      "prompt": "Which composer and conductor wrote the Liverpool Oratorio of 1991 with Paul McCartney?",
+      "answer": "Carl Davis",
+      "aliases": [
+        "Davis"
+      ],
+      "distractors": [
+        "Michael Kamen",
+        "John Tavener",
+        "Richard Rodney Bennett"
+      ],
+      "fillIn": true,
+      "explanation": "It was written for the anniversary of the Royal Liverpool Philharmonic Orchestra.",
+      "tags": [
+        "solo-careers",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-027",
+      "difficulty": "expert",
+      "prompt": "On which short-lived label did George Harrison's 1969 album Electronic Sound come out?",
+      "answer": "Zapple",
+      "aliases": [
+        "Zapple Records"
+      ],
+      "distractors": [
+        "Harvest",
+        "Deram",
+        "Vertigo"
+      ],
+      "fillIn": true,
+      "explanation": "It was a branch of Apple meant for avant-garde recordings.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-x-028",
+      "difficulty": "expert",
+      "prompt": "Which singer made the original 1962 recording of the song George Harrison revived as a hit in 1987?",
+      "answer": "James Ray",
+      "aliases": [],
+      "distractors": [
+        "Arthur Alexander",
+        "Rudy Clark",
+        "Chuck Jackson"
+      ],
+      "fillIn": true,
+      "explanation": "The song was written by Rudy Clark.",
+      "tags": [
+        "solo-careers",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-029",
+      "difficulty": "expert",
+      "prompt": "Which album of country songs did Ringo Starr record in Nashville in 1970?",
+      "answer": "Beaucoups of Blues",
+      "aliases": [
+        "Beaucoup of Blues"
+      ],
+      "distractors": [
+        "Sentimental Journey",
+        "Goodnight Vienna",
+        "Stop and Smell the Roses"
+      ],
+      "fillIn": true,
+      "explanation": "It was made with the producer Pete Drake.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-x-030",
+      "difficulty": "expert",
+      "prompt": "Which first name did George Harrison use on the first Traveling Wilburys album?",
+      "answer": "Nelson",
+      "aliases": [
+        "Nelson Wilbury"
+      ],
+      "distractors": [
+        "Lefty",
+        "Otis",
+        "Lucky"
+      ],
+      "fillIn": true,
+      "explanation": "On the second album he called himself Spike.",
+      "tags": [
+        "solo-careers"
+      ]
+    },
+    {
+      "id": "beat-x-031",
+      "difficulty": "expert",
+      "prompt": "Under which pseudonym did Paul McCartney release an orchestral version of his album Ram in 1977?",
+      "answer": "Percy Thrillington",
+      "aliases": [
+        "Thrillington",
+        "Percy Thrills Thrillington",
+        "Percy \"Thrills\" Thrillington"
+      ],
+      "distractors": [
+        "Bernard Webb",
+        "The Fireman",
+        "Apollo C. Vermouth"
+      ],
+      "fillIn": true,
+      "explanation": "Richard Hewson arranged and conducted the music.",
+      "tags": [
+        "solo-careers",
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-x-032",
+      "difficulty": "expert",
+      "prompt": "Which choir sings on the 1971 John Lennon and Yoko Ono single \"Happy Xmas (War Is Over)\"?",
+      "answer": "Harlem Community Choir",
+      "aliases": [],
+      "distractors": [
+        "Boys Choir of Harlem",
+        "London Bach Choir",
+        "Edwin Hawkins Singers"
+      ],
+      "fillIn": false,
+      "explanation": "The song was recorded at the end of October 1971.",
+      "tags": [
+        "solo-careers",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-033",
+      "difficulty": "expert",
+      "prompt": "Which English dramatist, born in the 16th century, wrote the lullaby behind \"Golden Slumbers\"?",
+      "answer": "Thomas Dekker",
+      "aliases": [
+        "Dekker"
+      ],
+      "distractors": [
+        "Ben Jonson",
+        "John Webster",
+        "Thomas Middleton"
+      ],
+      "fillIn": true,
+      "explanation": "His words come from a play called Patient Grissel.",
+      "tags": [
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-034",
+      "difficulty": "expert",
+      "prompt": "In an early demo of \"Mean Mr. Mustard\", what was his sister called before she became Pam?",
+      "answer": "Shirley",
+      "aliases": [],
+      "distractors": [
+        "Rita",
+        "Martha",
+        "Doris"
+      ],
+      "fillIn": false,
+      "explanation": "John Lennon changed the name to link the song with the one that follows it on Abbey Road.",
+      "tags": [
+        "songs",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-035",
+      "difficulty": "expert",
+      "prompt": "Which early electronic keyboard makes the oboe-like sound on \"Baby, You're a Rich Man\"?",
+      "answer": "Clavioline",
+      "aliases": [],
+      "distractors": [
+        "Ondes Martenot",
+        "Novachord",
+        "Mellotron"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon played it on the recording.",
+      "tags": [
+        "instruments",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-036",
+      "difficulty": "expert",
+      "prompt": "Which song did the Beatles record in February 1968 on a day they were being filmed for a promo?",
+      "answer": "Hey Bulldog",
+      "aliases": [],
+      "distractors": [
+        "Across the Universe",
+        "Only a Northern Song",
+        "It's All Too Much"
+      ],
+      "fillIn": true,
+      "explanation": "The recording was finished in ten takes.",
+      "tags": [
+        "recording",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-037",
+      "difficulty": "expert",
+      "prompt": "Which song does the Bonzo Dog Doo-Dah Band perform in the film Magical Mystery Tour?",
+      "answer": "Death Cab for Cutie",
+      "aliases": [],
+      "distractors": [
+        "I'm the Urban Spaceman",
+        "The Intro and the Outro",
+        "Jollity Farm"
+      ],
+      "fillIn": false,
+      "explanation": "It was written by Vivian Stanshall and Neil Innes.",
+      "tags": [
+        "films",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-038",
+      "difficulty": "expert",
+      "prompt": "Which actor appears in three Beatles films, first playing a television director?",
+      "answer": "Victor Spinetti",
+      "aliases": [
+        "Spinetti"
+      ],
+      "distractors": [
+        "Roy Kinnear",
+        "John Junkin",
+        "Ivor Cutler"
+      ],
+      "fillIn": true,
+      "explanation": "He also had roles in their second film and in their 1967 television film.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-039",
+      "difficulty": "expert",
+      "prompt": "Which Chicago label released the album Introducing... The Beatles in January 1964?",
+      "answer": "Vee-Jay",
+      "aliases": [
+        "VJ",
+        "Vee Jay Records",
+        "VeeJay"
+      ],
+      "distractors": [
+        "Swan",
+        "Tollie",
+        "Chess"
+      ],
+      "fillIn": true,
+      "explanation": "It came out just before the first Beatles album on Capitol.",
+      "tags": [
+        "albums"
+      ]
+    },
+    {
+      "id": "beat-x-040",
+      "difficulty": "expert",
+      "prompt": "At which London studio was the master recording of \"Hey Jude\" made, on eight-track equipment?",
+      "answer": "Trident",
+      "aliases": [
+        "Trident Studios"
+      ],
+      "distractors": [
+        "Olympic",
+        "AIR",
+        "Morgan"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first Beatles song recorded on eight tracks.",
+      "tags": [
+        "recording",
+        "places"
+      ]
+    },
+    {
+      "id": "beat-x-041",
+      "difficulty": "expert",
+      "prompt": "Which member of the Rolling Stones plays saxophone on \"You Know My Name (Look Up the Number)\"?",
+      "answer": "Brian Jones",
+      "aliases": [
+        "Jones"
+      ],
+      "distractors": [
+        "Charlie Watts",
+        "Bill Wyman",
+        "Keith Richards"
+      ],
+      "fillIn": true,
+      "explanation": "He recorded the part in 1967, but the song came out only in 1970, as a B-side.",
+      "tags": [
+        "people",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-x-042",
+      "difficulty": "expert",
+      "prompt": "Which comedian suggested \"Across the Universe\" for a World Wildlife Fund charity album?",
+      "answer": "Spike Milligan",
+      "aliases": [
+        "Milligan"
+      ],
+      "distractors": [
+        "Peter Sellers",
+        "Peter Cook",
+        "Dudley Moore"
+      ],
+      "fillIn": true,
+      "explanation": "Bird sounds were added to that version of the song.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-043",
+      "difficulty": "expert",
+      "prompt": "Which session musician plays electric piano on the fast 1968 B-side in which John Lennon sings about political upheaval?",
+      "answer": "Nicky Hopkins",
+      "aliases": [
+        "Hopkins"
+      ],
+      "distractors": [
+        "Billy Preston",
+        "Ian Stewart",
+        "Chris Thomas"
+      ],
+      "fillIn": true,
+      "explanation": "His part was added on July 11, 1968.",
+      "tags": [
+        "people",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-x-044",
+      "difficulty": "expert",
+      "prompt": "Who wrote the string arrangement for \"She's Leaving Home\"?",
+      "answer": "Mike Leander",
+      "aliases": [
+        "Leander"
+      ],
+      "distractors": [
+        "George Martin",
+        "Ken Thorne",
+        "Richard Hewson"
+      ],
+      "fillIn": true,
+      "explanation": "The usual arranger was busy with a Cilla Black session, and Paul McCartney did not want to wait.",
+      "tags": [
+        "people",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-045",
+      "difficulty": "expert",
+      "prompt": "Whose Circus Royal was advertised on the 1843 poster behind a song on Sgt. Pepper?",
+      "answer": "Pablo Fanque",
+      "aliases": [
+        "Fanque",
+        "Pablo Fanque's"
+      ],
+      "distractors": [
+        "Philip Astley",
+        "George Sanger",
+        "Andrew Ducrow"
+      ],
+      "fillIn": true,
+      "explanation": "The show took place in Rochdale, a town in the north of England.",
+      "tags": [
+        "people",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-046",
+      "difficulty": "expert",
+      "prompt": "Which Shakespeare play can be heard, from a radio broadcast, at the end of the 1967 Beatles song that mentions an eggman?",
+      "answer": "King Lear",
+      "aliases": [
+        "Lear"
+      ],
+      "distractors": [
+        "Macbeth",
+        "Hamlet",
+        "Othello"
+      ],
+      "fillIn": true,
+      "explanation": "John Lennon found it by turning the dial of a radio during the session.",
+      "tags": [
+        "recording",
+        "songs"
+      ]
+    },
+    {
+      "id": "beat-x-047",
+      "difficulty": "expert",
+      "prompt": "In which Surrey town was George Harrison's house where the band taped White Album demos in May 1968?",
+      "answer": "Esher",
+      "aliases": [],
+      "distractors": [
+        "Weybridge",
+        "Guildford",
+        "Epsom"
+      ],
+      "fillIn": true,
+      "explanation": "The bungalow was called Kinfauns.",
+      "tags": [
+        "places",
+        "recording"
+      ]
+    },
+    {
+      "id": "beat-x-048",
+      "difficulty": "expert",
+      "prompt": "Which jazz club owner plays the tenor saxophone solo on the Beatles' March 1968 single?",
+      "answer": "Ronnie Scott",
+      "aliases": [
+        "Scott"
+      ],
+      "distractors": [
+        "Tubby Hayes",
+        "Johnny Dankworth",
+        "Humphrey Lyttelton"
+      ],
+      "fillIn": true,
+      "explanation": "Three other horn players took part in the same overdub session.",
+      "tags": [
+        "people",
+        "instruments"
+      ]
+    },
+    {
+      "id": "beat-x-049",
+      "difficulty": "expert",
+      "prompt": "Who wrote the screenplay of the Beatles' first feature film?",
+      "answer": "Alun Owen",
+      "aliases": [
+        "Owen",
+        "Alan Owen"
+      ],
+      "distractors": [
+        "Charles Wood",
+        "Marc Behm",
+        "Johnny Speight"
+      ],
+      "fillIn": true,
+      "explanation": "The story covers about 36 hours in the lives of the band.",
+      "tags": [
+        "films",
+        "people"
+      ]
+    },
+    {
+      "id": "beat-x-050",
+      "difficulty": "expert",
+      "prompt": "Which photographer took the picture on the UK cover of the Beatles' first album, on an EMI staircase?",
+      "answer": "Angus McBean",
+      "aliases": [
+        "McBean",
+        "Angus MacBean"
+      ],
+      "distractors": [
+        "Robert Freeman",
+        "David Bailey",
+        "Norman Parkinson"
+      ],
+      "fillIn": true,
+      "explanation": "In 1969 he photographed the band in the same place and pose again.",
+      "tags": [
+        "albums",
+        "people"
+      ]
+    }
+  ]
+}

@@ -131,6 +131,20 @@ filled with the palette's first colour and the icon takes its lightest.
 | Bluey | sky #A6CBFF | heeler blue #2F6FB5, dusk #14233F, biscuit #FFE3B8 | family house (`Cottage`) |
 | The Mummy | linen #BFBBA3 | sandstone #7A6A3A, tomb #2A2418, papyrus #F4E6C2 | compass (`Explore`) |
 | Corporate Jargon | memo blue #2693FF | boardroom blue #1D5FBF, after hours #121E3A, sticky note #FFDDB8 | speech bubbles (`Forum`) |
+| Studio Ghibli | camphor leaf #30BA3C | forest #2F6B3A, shade #1B2A1E, rice paper #F3E9C6 | trees (`Forest`) |
+| Avatar: The Last Airbender | cloud #F3F6FF | saffron #A8501A, ember #2B1A12, mist #DCE9F5 | gust of wind (`Air`) |
+| SpongeBob SquarePants | kelp #24F684 | reef #0B7A4B, deep water #0F2A2A, sand #FFE49A | bubbles (`BubbleChart`) |
+| Jurassic Park | fern #9CFF2A | jungle #3F6212, undergrowth #1F2414, amber #FFC857 | fence (`Fence`) |
+| Indiana Jones | parchment #FFFFDE | saddle leather #7A4A22, crate wood #2A1C12, old map #F2DDB0 | folded map (`Map`) |
+| 90s Movies | rental-store teal #00CFE1 | grape #6A2FA0, midnight #1C1638, ice #9BF0F2 | camcorder (`Videocam`) |
+| Star Trek | console teal #06C9AE | deep space blue #1D4E8C, void #101F2B, starlight #F4E9C8 | starburst (`Flare`) |
+| Stranger Things | torch beam #FFFF87 | brick #8E1B1B, cellar #1E1418, bulb #FFF3A6 | flashlight (`FlashlightOn`) |
+| Minecraft | meadow #87DB4B | stone #4F5A63, cave #20262B, torchlight #FFD98A | cube (`ViewInAr`) |
+| The Beatles | sky #45C3FF | marine #2B4C9B, night #161B36, sunshine #FFE066 | piano keys (`Piano`) |
+| NBA Basketball | hardwood #FFAE1E | burnt orange #A8430F, scoreboard #2B1810, maple #FFD9A0 | basketball (`SportsBasketball`) |
+| Dinosaurs | cycad #63A812 | moss #4A6B0F, peat #23281A, amber #F4D27A | egg (`Egg`) |
+| US Presidents | ballot blue #0CB1FC | navy #1F3F7A, ink #141C33, ivory #F4EBD0 | ballot box (`HowToVote`) |
+| Words & Language | highlighter #FF28FF | magenta ink #A0238F, blot #2A1633, paper #FFF1C9 | two scripts (`Translate`) |
 
 Each neon colour is at least 4.5:1 on every dark surface, so it can also be text. Each light primary takes white text. Avoid trade-dress cues (bolt-and-glasses, house colour pairs,
 red-and-white ball, ring script, red cap with a letter, three stacked triangles, a desk lamp, a

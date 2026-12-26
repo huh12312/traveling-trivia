@@ -1,0 +1,4024 @@
+{
+  "id": "spongebob",
+  "name": "SpongeBob SquarePants",
+  "category": "animation",
+  "description": "Fry cooks, jellyfish and secret formulas from the bottom of the sea.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bob-e-001",
+      "difficulty": "easy",
+      "prompt": "What is SpongeBob's job at the Krusty Krab?",
+      "answer": "Fry cook",
+      "aliases": [
+        "Cook",
+        "Chef"
+      ],
+      "distractors": [
+        "Cashier",
+        "Security guard",
+        "Delivery driver"
+      ],
+      "fillIn": true,
+      "explanation": "He wins the job in the show's first episode, \"Help Wanted\".",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-e-002",
+      "difficulty": "easy",
+      "prompt": "What kind of sea creature is Patrick?",
+      "answer": "Starfish",
+      "aliases": [
+        "Sea star"
+      ],
+      "distractors": [
+        "Jellyfish",
+        "Lobster",
+        "Sea urchin"
+      ],
+      "fillIn": true,
+      "explanation": "Patrick's surname, Star, matches his species.",
+      "tags": [
+        "sea-life",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-003",
+      "difficulty": "easy",
+      "prompt": "What is the name of the underwater city where SpongeBob lives?",
+      "answer": "Bikini Bottom",
+      "aliases": [],
+      "distractors": [
+        "Rock Bottom",
+        "New Kelp City",
+        "Tentacle Acres"
+      ],
+      "fillIn": true,
+      "explanation": "Most of its citizens are fish who live in buildings made from ship funnels.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-e-004",
+      "difficulty": "easy",
+      "prompt": "What color is SpongeBob's necktie?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Black",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "He wears it with a white collared shirt.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-005",
+      "difficulty": "easy",
+      "prompt": "What sound does SpongeBob's pet Gary make?",
+      "answer": "Meow",
+      "aliases": [
+        "Miaow",
+        "Meowing",
+        "Mew"
+      ],
+      "distractors": [
+        "Woof",
+        "Oink",
+        "Quack"
+      ],
+      "fillIn": true,
+      "explanation": "Gary is a sea snail who behaves much like a house cat.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-006",
+      "difficulty": "easy",
+      "prompt": "Which musical instrument does Squidward play?",
+      "answer": "Clarinet",
+      "aliases": [],
+      "distractors": [
+        "Flute",
+        "Trumpet",
+        "Saxophone"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward thinks he is a gifted musician, but his neighbors rarely agree.",
+      "tags": [
+        "music",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-007",
+      "difficulty": "easy",
+      "prompt": "Which U.S. state does Sandy Cheeks come from?",
+      "answer": "Texas",
+      "aliases": [],
+      "distractors": [
+        "Florida",
+        "Alaska",
+        "California"
+      ],
+      "fillIn": true,
+      "explanation": "She sings about missing her home state in a season 1 episode.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-008",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Sandy Cheeks?",
+      "answer": "Squirrel",
+      "aliases": [],
+      "distractors": [
+        "Chipmunk",
+        "Otter",
+        "Beaver"
+      ],
+      "fillIn": true,
+      "explanation": "As a land animal, she needs a supply of air to live under the sea.",
+      "tags": [
+        "characters",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the name of Plankton's unpopular restaurant?",
+      "answer": "Chum Bucket",
+      "aliases": [],
+      "distractors": [
+        "Salty Spitoon",
+        "Weenie Hut Jr.'s",
+        "Goofy Goober's"
+      ],
+      "fillIn": true,
+      "explanation": "It stands across the street from the Krusty Krab and rarely has any customers.",
+      "tags": [
+        "places",
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-e-010",
+      "difficulty": "easy",
+      "prompt": "What is Plankton always trying to steal from Mr. Krabs?",
+      "answer": "The secret formula",
+      "aliases": [
+        "Krabby Patty formula",
+        "Krabby Patty secret formula",
+        "The formula",
+        "Secret recipe",
+        "Krabby Patty recipe",
+        "The recipe"
+      ],
+      "distractors": [
+        "His treasure map",
+        "His first dollar",
+        "His boat"
+      ],
+      "fillIn": true,
+      "explanation": "Plankton wants the recipe for the Krusty Krab's famous burgers.",
+      "tags": [
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-e-011",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Mr. Krabs' daughter, Pearl?",
+      "answer": "Whale",
+      "aliases": [
+        "Sperm whale"
+      ],
+      "distractors": [
+        "Dolphin",
+        "Crab",
+        "Walrus"
+      ],
+      "fillIn": true,
+      "explanation": "Pearl is a teenage sperm whale, although her father is a crab.",
+      "tags": [
+        "sea-life",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-012",
+      "difficulty": "easy",
+      "prompt": "What does Mr. Krabs love so much that he hates to spend any of it?",
+      "answer": "Money",
+      "aliases": [
+        "Cash",
+        "Dollars"
+      ],
+      "distractors": [
+        "Ketchup",
+        "Electricity",
+        "Free time"
+      ],
+      "fillIn": true,
+      "explanation": "He keeps a close eye on every cent his restaurant makes.",
+      "tags": [
+        "characters",
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-e-013",
+      "difficulty": "easy",
+      "prompt": "What does Patrick live under?",
+      "answer": "A rock",
+      "aliases": [
+        "Rock",
+        "Stone",
+        "Boulder"
+      ],
+      "distractors": [
+        "An anchor",
+        "A shipwreck",
+        "A rowing boat"
+      ],
+      "fillIn": true,
+      "explanation": "It stands on the same street as the homes of SpongeBob and Squidward.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-014",
+      "difficulty": "easy",
+      "prompt": "What color is Patrick?",
+      "answer": "Pink",
+      "aliases": [],
+      "distractors": [
+        "Orange",
+        "Purple",
+        "Blue"
+      ],
+      "fillIn": true,
+      "explanation": "He is SpongeBob's best friend and lives on the same street.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-015",
+      "difficulty": "easy",
+      "prompt": "Which creatures does SpongeBob love to catch with a net?",
+      "answer": "Jellyfish",
+      "aliases": [
+        "Jellies"
+      ],
+      "distractors": [
+        "Seahorses",
+        "Shrimp",
+        "Sea turtles"
+      ],
+      "fillIn": true,
+      "explanation": "Jellyfishing is one of the favorite hobbies he shares with Patrick.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-e-016",
+      "difficulty": "easy",
+      "prompt": "What does Mrs. Puff teach her students to do?",
+      "answer": "Drive a boat",
+      "aliases": [
+        "Drive",
+        "Driving",
+        "Boating",
+        "Boat driving",
+        "Driving boats",
+        "Steer a boat",
+        "How to drive a boat",
+        "How to drive",
+        "Drive boats"
+      ],
+      "distractors": [
+        "Swim",
+        "Cook",
+        "Dance"
+      ],
+      "fillIn": false,
+      "explanation": "SpongeBob knows the answers to the written questions but panics at the wheel.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-017",
+      "difficulty": "easy",
+      "prompt": "What happens to Mrs. Puff when SpongeBob crashes the boat?",
+      "answer": "She inflates like a balloon",
+      "aliases": [],
+      "distractors": [
+        "She turns bright green",
+        "She shrinks to a dot",
+        "She falls fast asleep"
+      ],
+      "fillIn": false,
+      "explanation": "She is a pufferfish, and she swells up much like a car's airbag.",
+      "tags": [
+        "characters",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-e-018",
+      "difficulty": "easy",
+      "prompt": "Which piece of ship's equipment is Mr. Krabs' house made from?",
+      "answer": "An anchor",
+      "aliases": [
+        "Anchor"
+      ],
+      "distractors": [
+        "A lifeboat",
+        "A ship's bell",
+        "A cannon"
+      ],
+      "fillIn": true,
+      "explanation": "He shares the hollow anchor with his daughter.",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-019",
+      "difficulty": "easy",
+      "prompt": "Complete this description of SpongeBob from the theme song: \"Absorbent and yellow and...\"",
+      "answer": "Porous",
+      "aliases": [],
+      "distractors": [
+        "Bouncy",
+        "Soapy",
+        "Square"
+      ],
+      "fillIn": true,
+      "explanation": "\"Porous\" means full of tiny holes, as a real sponge is.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bob-e-020",
+      "difficulty": "easy",
+      "prompt": "What kind of character asks \"Are ya ready, kids?\" at the start of the theme song?",
+      "answer": "A pirate",
+      "aliases": [
+        "Pirate",
+        "Painty the Pirate"
+      ],
+      "distractors": [
+        "A lifeguard",
+        "A mermaid",
+        "A robot"
+      ],
+      "fillIn": true,
+      "explanation": "He is a man in an oil painting, and a chorus of children answers him.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bob-e-021",
+      "difficulty": "easy",
+      "prompt": "Who is Barnacle Boy's elderly superhero partner?",
+      "answer": "Mermaid Man",
+      "aliases": [],
+      "distractors": [
+        "Man Ray",
+        "The Dirty Bubble",
+        "The Quickster"
+      ],
+      "fillIn": true,
+      "explanation": "The pair are the stars of SpongeBob and Patrick's favorite TV show.",
+      "tags": [
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-e-022",
+      "difficulty": "easy",
+      "prompt": "In what kind of home do SpongeBob's elderly superhero idols live?",
+      "answer": "Retirement home",
+      "aliases": [
+        "Nursing home",
+        "Rest home",
+        "Care home",
+        "Old folks' home",
+        "Old people's home",
+        "Retirement community"
+      ],
+      "distractors": [
+        "Lighthouse",
+        "Submarine",
+        "Castle"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob and Patrick first meet them there in season 1.",
+      "tags": [
+        "superheroes",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-e-023",
+      "difficulty": "easy",
+      "prompt": "Which green, glowing pirate ghost haunts the seas around SpongeBob's home?",
+      "answer": "The Flying Dutchman",
+      "aliases": [
+        "Dutchman"
+      ],
+      "distractors": [
+        "Patchy the Pirate",
+        "Burger Beard",
+        "Captain Magma"
+      ],
+      "fillIn": true,
+      "explanation": "He shares his name with a legendary ghost ship.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-024",
+      "difficulty": "easy",
+      "prompt": "What kind of bird is Potty, the pet of Patchy the Pirate?",
+      "answer": "Parrot",
+      "aliases": [],
+      "distractors": [
+        "Seagull",
+        "Pelican",
+        "Penguin"
+      ],
+      "fillIn": true,
+      "explanation": "Potty is played by an obvious puppet on strings.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-025",
+      "difficulty": "easy",
+      "prompt": "What is Squidward's job at the Krusty Krab?",
+      "answer": "Cashier",
+      "aliases": [
+        "Cash register",
+        "Taking orders",
+        "Order taker",
+        "Checkout"
+      ],
+      "distractors": [
+        "Janitor",
+        "Bouncer",
+        "Dishwasher"
+      ],
+      "fillIn": true,
+      "explanation": "He spends his days bored behind the cash register.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-e-026",
+      "difficulty": "easy",
+      "prompt": "Which kitchen tool does SpongeBob use to flip Krabby Patties?",
+      "answer": "Spatula",
+      "aliases": [
+        "Turner"
+      ],
+      "distractors": [
+        "Ladle",
+        "Whisk",
+        "Tongs"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs sends him off to buy a very special one in the first episode.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-e-027",
+      "difficulty": "easy",
+      "prompt": "What does Sandy wear so that she can breathe when she leaves her home?",
+      "answer": "A diving suit",
+      "aliases": [
+        "Diving suit",
+        "Air suit",
+        "Diving helmet",
+        "Air helmet",
+        "Helmet"
+      ],
+      "distractors": [
+        "A snorkel",
+        "Swim goggles",
+        "A life jacket"
+      ],
+      "fillIn": true,
+      "explanation": "As a land animal, she needs to carry her own air with her.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-028",
+      "difficulty": "easy",
+      "prompt": "Which martial art do Sandy and SpongeBob practice together?",
+      "answer": "Karate",
+      "aliases": [],
+      "distractors": [
+        "Judo",
+        "Fencing",
+        "Sumo wrestling"
+      ],
+      "fillIn": true,
+      "explanation": "Their sparring gets SpongeBob into trouble at work in \"Karate Choppers\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-029",
+      "difficulty": "easy",
+      "prompt": "What do SpongeBob and Patrick set out to recover in The SpongeBob SquarePants Movie (2004)?",
+      "answer": "King Neptune's crown",
+      "aliases": [
+        "Neptune's crown",
+        "The crown",
+        "Crown",
+        "A crown"
+      ],
+      "distractors": [
+        "King Neptune's trident",
+        "King Neptune's throne",
+        "King Neptune's chariot"
+      ],
+      "fillIn": true,
+      "explanation": "Plankton stole it and framed Mr. Krabs for the crime.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-e-030",
+      "difficulty": "easy",
+      "prompt": "What does SpongeBob love to blow into fancy shapes with a wand and soap?",
+      "answer": "Bubbles",
+      "aliases": [
+        "Bubble"
+      ],
+      "distractors": [
+        "Balloons",
+        "Feathers",
+        "Whistles"
+      ],
+      "fillIn": true,
+      "explanation": "He charges 25 cents a go at his stand in season 1.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-031",
+      "difficulty": "easy",
+      "prompt": "What do SpongeBob's neighbors drive along the roads instead of cars?",
+      "answer": "Boats",
+      "aliases": [
+        "Boat",
+        "Boatmobiles"
+      ],
+      "distractors": [
+        "Submarines",
+        "Tanks",
+        "Trains"
+      ],
+      "fillIn": true,
+      "explanation": "The show calls these wheeled vehicles boatmobiles.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-e-032",
+      "difficulty": "easy",
+      "prompt": "What color are SpongeBob's square pants?",
+      "answer": "Brown",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Red",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "He wears them with a black belt.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-033",
+      "difficulty": "easy",
+      "prompt": "What is Karen, the wife of Plankton?",
+      "answer": "A computer",
+      "aliases": [
+        "Computer",
+        "Supercomputer"
+      ],
+      "distractors": [
+        "A mermaid",
+        "A jellyfish",
+        "A lobster"
+      ],
+      "fillIn": true,
+      "explanation": "Plankton built her himself, and she is often smarter than he is.",
+      "tags": [
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-e-034",
+      "difficulty": "easy",
+      "prompt": "How many eyes does Plankton have?",
+      "answer": "One",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "His single red eye takes up a good part of his face.",
+      "tags": [
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-e-035",
+      "difficulty": "easy",
+      "prompt": "Which holiday do SpongeBob's friends celebrate for the first time after Sandy explains it to them?",
+      "answer": "Christmas",
+      "aliases": [
+        "Xmas"
+      ],
+      "distractors": [
+        "Halloween",
+        "Thanksgiving",
+        "Easter"
+      ],
+      "fillIn": true,
+      "explanation": "It happens in the holiday special \"Christmas Who?\".",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-e-036",
+      "difficulty": "easy",
+      "prompt": "What pattern is on Patrick's green shorts?",
+      "answer": "Flowers",
+      "aliases": [
+        "Flower",
+        "Floral",
+        "Purple flowers"
+      ],
+      "distractors": [
+        "Stripes",
+        "Spots",
+        "Stars"
+      ],
+      "fillIn": true,
+      "explanation": "The flowers are purple.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-037",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Larry, the muscular lifeguard?",
+      "answer": "Lobster",
+      "aliases": [],
+      "distractors": [
+        "Crab",
+        "Octopus",
+        "Swordfish"
+      ],
+      "fillIn": true,
+      "explanation": "Larry loves lifting heavy weights on the beach.",
+      "tags": [
+        "sea-life",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-038",
+      "difficulty": "easy",
+      "prompt": "What shape is Sandy's see-through home?",
+      "answer": "A dome",
+      "aliases": [
+        "Dome",
+        "Treedome",
+        "Half a sphere",
+        "Hemisphere"
+      ],
+      "distractors": [
+        "A pyramid",
+        "A cube",
+        "A star"
+      ],
+      "fillIn": true,
+      "explanation": "It is filled with air and has a large tree growing inside.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-e-039",
+      "difficulty": "easy",
+      "prompt": "What must SpongeBob's headgear be filled with when he visits Sandy's home?",
+      "answer": "Water",
+      "aliases": [
+        "Sea water",
+        "Seawater"
+      ],
+      "distractors": [
+        "Jelly",
+        "Sand",
+        "Bubble bath"
+      ],
+      "fillIn": true,
+      "explanation": "On his first visit he dries out because there is only air inside.",
+      "tags": [
+        "places",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-e-040",
+      "difficulty": "easy",
+      "prompt": "Which pet goes missing in the 2020 film Sponge on the Run?",
+      "answer": "Gary",
+      "aliases": [
+        "Gary the Snail"
+      ],
+      "distractors": [
+        "Wormy",
+        "Spot",
+        "Rocky"
+      ],
+      "fillIn": false,
+      "explanation": "SpongeBob sets off with Patrick to bring his snail home.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-e-041",
+      "difficulty": "easy",
+      "prompt": "On which children's TV channel did SpongeBob SquarePants begin in 1999?",
+      "answer": "Nickelodeon",
+      "aliases": [
+        "Nick"
+      ],
+      "distractors": [
+        "Cartoon Network",
+        "Disney Channel",
+        "PBS Kids"
+      ],
+      "fillIn": true,
+      "explanation": "The first episode was shown on May 1, 1999.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-e-042",
+      "difficulty": "easy",
+      "prompt": "What does SpongeBob make between his hands when he says \"Imagination\" in a famous scene?",
+      "answer": "A rainbow",
+      "aliases": [
+        "Rainbow"
+      ],
+      "distractors": [
+        "A lightning bolt",
+        "A snowball",
+        "A flame"
+      ],
+      "fillIn": true,
+      "explanation": "The moment comes from the season 3 episode \"Idiot Box\".",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-e-043",
+      "difficulty": "easy",
+      "prompt": "Which part of his own body does SpongeBob play like a flute in the opening titles?",
+      "answer": "His nose",
+      "aliases": [
+        "Nose"
+      ],
+      "distractors": [
+        "His arm",
+        "His leg",
+        "His tie"
+      ],
+      "fillIn": true,
+      "explanation": "He plays a short tune on it at the end of the theme song.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bob-e-044",
+      "difficulty": "easy",
+      "prompt": "How many big front teeth show in SpongeBob's smile?",
+      "answer": "Two",
+      "aliases": [],
+      "distractors": [
+        "One",
+        "Three",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "There is a gap between them.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-e-045",
+      "difficulty": "easy",
+      "prompt": "What kind of fast food is a Krabby Patty?",
+      "answer": "A burger",
+      "aliases": [
+        "Burger",
+        "Hamburger",
+        "Sandwich",
+        "A sandwich"
+      ],
+      "distractors": [
+        "A taco",
+        "A pizza",
+        "A hot dog"
+      ],
+      "fillIn": true,
+      "explanation": "It is the most famous item on the Krusty Krab menu.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-e-046",
+      "difficulty": "easy",
+      "prompt": "Which sweet treat do SpongeBob and Patrick feast on at Goofy Goober's in the 2004 film?",
+      "answer": "Ice cream",
+      "aliases": [
+        "Sundaes",
+        "Ice cream sundaes",
+        "Sundae"
+      ],
+      "distractors": [
+        "Doughnuts",
+        "Pancakes",
+        "Candy apples"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob is trying to cheer himself up after losing out on a promotion.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-e-047",
+      "difficulty": "easy",
+      "prompt": "What does Squidward's house look like?",
+      "answer": "A giant stone head",
+      "aliases": [
+        "Stone head",
+        "Head",
+        "A head",
+        "Giant head",
+        "Face",
+        "A face",
+        "Easter Island head",
+        "Easter Island statue",
+        "Moai",
+        "Statue"
+      ],
+      "distractors": [
+        "A teapot",
+        "A giant ship's wheel",
+        "A treasure chest"
+      ],
+      "fillIn": true,
+      "explanation": "It is modeled on the famous moai statues of Easter Island.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-e-048",
+      "difficulty": "easy",
+      "prompt": "What does SpongeBob cheerfully keep saying on his way to work or school?",
+      "answer": "I'm ready!",
+      "aliases": [
+        "I'm ready",
+        "I am ready",
+        "Ready"
+      ],
+      "distractors": [
+        "Watch out!",
+        "Good night!",
+        "Wait for me!"
+      ],
+      "fillIn": true,
+      "explanation": "He says it over and over in the very first episode.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-e-049",
+      "difficulty": "easy",
+      "prompt": "How do the show's jellyfish hurt anyone who annoys them?",
+      "answer": "They sting",
+      "aliases": [
+        "Stinging",
+        "Sting",
+        "Stings",
+        "By stinging",
+        "Electric shocks",
+        "Electric shock",
+        "They shock them",
+        "Zap"
+      ],
+      "distractors": [
+        "They bite",
+        "They pinch",
+        "They spray ink"
+      ],
+      "fillIn": false,
+      "explanation": "SpongeBob and Patrick get stung more than once in \"Jellyfishing\".",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-e-050",
+      "difficulty": "easy",
+      "prompt": "What does Mr. Krabs have at the ends of his arms?",
+      "answer": "Claws",
+      "aliases": [
+        "Pincers",
+        "Claw"
+      ],
+      "distractors": [
+        "Flippers",
+        "Hooks",
+        "Tentacles"
+      ],
+      "fillIn": true,
+      "explanation": "They suit him, since he is a red crab.",
+      "tags": [
+        "characters",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-m-001",
+      "difficulty": "medium",
+      "prompt": "Despite his name, what kind of animal is Squidward?",
+      "answer": "Octopus",
+      "aliases": [
+        "An octopus",
+        "Giant Pacific octopus"
+      ],
+      "distractors": [
+        "Squid",
+        "Cuttlefish",
+        "Nautilus"
+      ],
+      "fillIn": true,
+      "explanation": "The show's creator liked the way an octopus's big head suits someone who thinks he is an intellectual.",
+      "tags": [
+        "sea-life",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-002",
+      "difficulty": "medium",
+      "prompt": "What is the beach called where Larry works as a lifeguard?",
+      "answer": "Goo Lagoon",
+      "aliases": [],
+      "distractors": [
+        "Jellyfish Fields",
+        "Glove World",
+        "Kelp Forest"
+      ],
+      "fillIn": true,
+      "explanation": "The beach lies beside a brine pool, a real kind of extra-salty lake on the seabed.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-003",
+      "difficulty": "medium",
+      "prompt": "Who created SpongeBob SquarePants?",
+      "answer": "Stephen Hillenburg",
+      "aliases": [
+        "Hillenburg",
+        "Steve Hillenburg"
+      ],
+      "distractors": [
+        "Butch Hartman",
+        "Craig Bartlett",
+        "Joe Murray"
+      ],
+      "fillIn": true,
+      "explanation": "He was also the show's first showrunner and directed the 2004 film.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-m-004",
+      "difficulty": "medium",
+      "prompt": "Which actor voices SpongeBob?",
+      "answer": "Tom Kenny",
+      "aliases": [
+        "Kenny",
+        "Thomas Kenny"
+      ],
+      "distractors": [
+        "Billy West",
+        "Rob Paulsen",
+        "Jeff Bennett"
+      ],
+      "fillIn": true,
+      "explanation": "He also plays Patchy the Pirate and voices the narrator.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-m-005",
+      "difficulty": "medium",
+      "prompt": "Which wealthy octopus is Squidward's old high school rival?",
+      "answer": "Squilliam Fancyson",
+      "aliases": [
+        "Squilliam"
+      ],
+      "distractors": [
+        "Bubble Bass",
+        "Kelpy G",
+        "Monty P. Moneybags"
+      ],
+      "fillIn": false,
+      "explanation": "He has succeeded at everything Squidward ever dreamed of doing.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-006",
+      "difficulty": "medium",
+      "prompt": "At which big football event does Squidward's marching band perform in \"Band Geeks\"?",
+      "answer": "Bubble Bowl",
+      "aliases": [],
+      "distractors": [
+        "The Fry Cook Games",
+        "The Great Snail Race",
+        "The Cheapest Crab Awards"
+      ],
+      "fillIn": true,
+      "explanation": "The glass-domed stage rises up into a stadium full of human fans.",
+      "tags": [
+        "music",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-007",
+      "difficulty": "medium",
+      "prompt": "Which rock song does Squidward's band perform at the end of \"Band Geeks\"?",
+      "answer": "Sweet Victory",
+      "aliases": [],
+      "distractors": [
+        "Ripped Pants",
+        "Best Day Ever",
+        "Goofy Goober Rock"
+      ],
+      "fillIn": true,
+      "explanation": "The track is by David Glen Eisley and came from a music library.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bob-m-008",
+      "difficulty": "medium",
+      "prompt": "What does P.O.O.P. stand for in \"Krusty Krab Training Video\"?",
+      "answer": "People Order Our Patties",
+      "aliases": [],
+      "distractors": [
+        "Put Onions On Patties",
+        "Patties Offer Our Profits",
+        "Please Order One Patty"
+      ],
+      "fillIn": false,
+      "explanation": "The narrator presents it as one of the most important things to learn on the job.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-m-009",
+      "difficulty": "medium",
+      "prompt": "Which food does Patrick ask about when he wonders if it is a musical instrument?",
+      "answer": "Mayonnaise",
+      "aliases": [
+        "Mayo"
+      ],
+      "distractors": [
+        "Ketchup",
+        "Peanut butter",
+        "Tartar sauce"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward patiently tells him that it is not.",
+      "tags": [
+        "episodes",
+        "music"
+      ]
+    },
+    {
+      "id": "bob-m-010",
+      "difficulty": "medium",
+      "prompt": "What does Bubble Bass claim SpongeBob forgot to put in his Krabby Patty in season 1?",
+      "answer": "Pickles",
+      "aliases": [
+        "Pickle",
+        "Gherkins"
+      ],
+      "distractors": [
+        "Onions",
+        "Tomatoes",
+        "Lettuce"
+      ],
+      "fillIn": true,
+      "explanation": "The cheat had been hiding them under his tongue.",
+      "tags": [
+        "krusty-krab",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-011",
+      "difficulty": "medium",
+      "prompt": "Which amusement park do SpongeBob and Patrick visit before taking the wrong bus home in \"Rock Bottom\"?",
+      "answer": "Glove World",
+      "aliases": [],
+      "distractors": [
+        "Krabby Land",
+        "Karate Island",
+        "Goo Lagoon"
+      ],
+      "fillIn": true,
+      "explanation": "Almost everything in the park, down to the balloons, is shaped like a glove.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-012",
+      "difficulty": "medium",
+      "prompt": "What embarrassing accident first makes SpongeBob the joker of the beach while he is showing off to Sandy?",
+      "answer": "He rips his pants",
+      "aliases": [
+        "Ripped pants",
+        "Ripping his pants",
+        "Rips his pants",
+        "His pants rip",
+        "He splits his pants",
+        "He tears his pants",
+        "His pants ripped"
+      ],
+      "distractors": [
+        "He loses his shoes",
+        "He drops his ice cream",
+        "He sits on a jellyfish"
+      ],
+      "fillIn": false,
+      "explanation": "The crowd laughs until he takes the joke too far while surfing.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-013",
+      "difficulty": "medium",
+      "prompt": "What surface-world object does SpongeBob use to draw DoodleBob, who then comes to life?",
+      "answer": "A pencil",
+      "aliases": [
+        "Pencil",
+        "Magic pencil"
+      ],
+      "distractors": [
+        "A paintbrush",
+        "A crayon",
+        "A stick of chalk"
+      ],
+      "fillIn": true,
+      "explanation": "A human artist dropped it into the sea in the episode \"Frankendoodle\".",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-m-014",
+      "difficulty": "medium",
+      "prompt": "What do SpongeBob and Patrick sell door to door in order to get rich and \"live fancy\"?",
+      "answer": "Chocolate bars",
+      "aliases": [
+        "Chocolate",
+        "Chocolates",
+        "Candy bars",
+        "Chocolate with nuts"
+      ],
+      "distractors": [
+        "Cookies",
+        "Magazines",
+        "Vacuum cleaners"
+      ],
+      "fillIn": true,
+      "explanation": "One customer shouts the word \"Chocolate!\" and chases them through the town.",
+      "tags": [
+        "episodes",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-m-015",
+      "difficulty": "medium",
+      "prompt": "Why does the customer refuse the meal that SpongeBob and Squidward bring him in \"Pizza Delivery\"?",
+      "answer": "His drink is missing",
+      "aliases": [
+        "No drink",
+        "He didn't get his drink",
+        "They forgot his drink",
+        "The drink is missing",
+        "No soda",
+        "Missing drink",
+        "His soda is missing"
+      ],
+      "distractors": [
+        "The pizza is cold",
+        "It has the wrong topping",
+        "It arrived a day late"
+      ],
+      "fillIn": false,
+      "explanation": "Squidward is so angry at seeing SpongeBob cry that he throws the pizza at the man.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-016",
+      "difficulty": "medium",
+      "prompt": "Which silent-film vampire is flicking the lights on and off at the end of \"Graveyard Shift\"?",
+      "answer": "Nosferatu",
+      "aliases": [
+        "Count Orlok",
+        "Orlok"
+      ],
+      "distractors": [
+        "Dracula",
+        "The Phantom of the Opera",
+        "Dr. Caligari"
+      ],
+      "fillIn": true,
+      "explanation": "The character comes from a German film released in 1922.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-017",
+      "difficulty": "medium",
+      "prompt": "What name does Squidward give the terrifying figure in the scary story he tells on the night shift?",
+      "answer": "The Hash-Slinging Slasher",
+      "aliases": [
+        "Hash Slinging Slasher"
+      ],
+      "distractors": [
+        "The Tattletale Strangler",
+        "The Flying Dutchman",
+        "The Dirty Bubble"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob has a hard time saying the name while he shakes with fear.",
+      "tags": [
+        "episodes",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-018",
+      "difficulty": "medium",
+      "prompt": "Which gated community full of octopuses like himself does Squidward move to in \"Squidville\"?",
+      "answer": "Tentacle Acres",
+      "aliases": [],
+      "distractors": [
+        "Shady Shoals",
+        "New Kelp City",
+        "Rock Bottom"
+      ],
+      "fillIn": true,
+      "explanation": "He soon gets bored of doing exactly the same things every day.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-019",
+      "difficulty": "medium",
+      "prompt": "Which TV star plays himself and gives SpongeBob and Patrick a ride home in the 2004 film?",
+      "answer": "David Hasselhoff",
+      "aliases": [
+        "Hasselhoff",
+        "The Hoff"
+      ],
+      "distractors": [
+        "Tom Selleck",
+        "William Shatner",
+        "Mr. T"
+      ],
+      "fillIn": true,
+      "explanation": "The crew built a 12-foot model of the Baywatch actor for the scene.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-m-020",
+      "difficulty": "medium",
+      "prompt": "To which faraway place do SpongeBob and Patrick travel to complete their quest in the 2004 film?",
+      "answer": "Shell City",
+      "aliases": [],
+      "distractors": [
+        "Atlantis",
+        "New Kelp City",
+        "Karate Island"
+      ],
+      "fillIn": true,
+      "explanation": "It turns out to be a gift shop that sells dried sea creatures.",
+      "tags": [
+        "movies",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-021",
+      "difficulty": "medium",
+      "prompt": "Which tough hangout refuses to let SpongeBob in until he proves how strong he is?",
+      "answer": "Salty Spitoon",
+      "aliases": [
+        "The Salty Spittoon"
+      ],
+      "distractors": [
+        "Weenie Hut Jr.'s",
+        "The Slop Pail",
+        "The Chum Bucket"
+      ],
+      "fillIn": true,
+      "explanation": "After finally getting in, he slips on an ice cube and ends up hurt.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-022",
+      "difficulty": "medium",
+      "prompt": "What is the name of the pirate villain in The SpongeBob Movie: Sponge Out of Water (2015)?",
+      "answer": "Burger Beard",
+      "aliases": [
+        "Burger-Beard the Pirate",
+        "Burgerbeard"
+      ],
+      "distractors": [
+        "Dennis",
+        "Painty the Pirate",
+        "El Diablo"
+      ],
+      "fillIn": true,
+      "explanation": "He uses a magic book in which anything he writes comes true.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-m-023",
+      "difficulty": "medium",
+      "prompt": "What is Sage, the wise guide with a human face played by Keanu Reeves in Sponge on the Run (2020)?",
+      "answer": "A tumbleweed",
+      "aliases": [
+        "Tumbleweed"
+      ],
+      "distractors": [
+        "A cactus",
+        "A scarecrow",
+        "A vulture"
+      ],
+      "fillIn": false,
+      "explanation": "SpongeBob and Patrick meet him in a dusty Western town.",
+      "tags": [
+        "movies",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-024",
+      "difficulty": "medium",
+      "prompt": "Which villain wears a helmet shaped like a flat, winged fish and is locked up in the Mermalair?",
+      "answer": "Man Ray",
+      "aliases": [],
+      "distractors": [
+        "The Dirty Bubble",
+        "The Atomic Flounder",
+        "The Sinister Slug"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob and Patrick free him by accident and then try to teach him to be good.",
+      "tags": [
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-m-025",
+      "difficulty": "medium",
+      "prompt": "What does Sandy's pet caterpillar Wormy turn into, terrifying the whole town?",
+      "answer": "A butterfly",
+      "aliases": [
+        "Butterfly",
+        "Monarch butterfly"
+      ],
+      "distractors": [
+        "A dragonfly",
+        "A beetle",
+        "A spider"
+      ],
+      "fillIn": true,
+      "explanation": "Nobody except Sandy knows what the creature is, so they call it a monster.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-026",
+      "difficulty": "medium",
+      "prompt": "In which part of the Krusty Krab is Squidward trapped for 2,000 years in \"SB-129\"?",
+      "answer": "The freezer",
+      "aliases": [
+        "Freezer",
+        "Walk-in freezer",
+        "Refrigerator",
+        "Fridge"
+      ],
+      "distractors": [
+        "The oven",
+        "The dining room",
+        "The vault"
+      ],
+      "fillIn": true,
+      "explanation": "When it finally rusts open, he steps out into the future.",
+      "tags": [
+        "krusty-krab",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-027",
+      "difficulty": "medium",
+      "prompt": "What shape must you draw in the dirt to keep a sea bear away in \"The Camping Episode\"?",
+      "answer": "A circle",
+      "aliases": [
+        "Circle",
+        "Ring"
+      ],
+      "distractors": [
+        "A square",
+        "A triangle",
+        "A star"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward refuses to believe in sea bears until one attacks him.",
+      "tags": [
+        "episodes",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-m-028",
+      "difficulty": "medium",
+      "prompt": "Which talking toy do SpongeBob and Patrick obey when they are lost in the Kelp Forest?",
+      "answer": "The Magic Conch Shell",
+      "aliases": [
+        "Magic Conch",
+        "Conch shell",
+        "Conch",
+        "Magic shell"
+      ],
+      "distractors": [
+        "The Patty Pal",
+        "The Skill Crane",
+        "The magic pencil"
+      ],
+      "fillIn": true,
+      "explanation": "In \"Club SpongeBob\" they do whatever it says and get a feast, while Squidward goes hungry.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-029",
+      "difficulty": "medium",
+      "prompt": "Which award does SpongeBob win again and again at the Krusty Krab, until Squidward tries to take it?",
+      "answer": "Employee of the Month",
+      "aliases": [],
+      "distractors": [
+        "Fry Cook of the Year",
+        "Student of the Week",
+        "Best Waiter"
+      ],
+      "fillIn": true,
+      "explanation": "Their contest ends with the restaurant blowing up in a shower of burgers.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-m-030",
+      "difficulty": "medium",
+      "prompt": "Busloads of which hungry fish swamp the Krusty Krab in the first episode?",
+      "answer": "Anchovies",
+      "aliases": [
+        "Anchovy"
+      ],
+      "distractors": [
+        "Sardines",
+        "Tuna",
+        "Salmon"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob feeds them all and is given the job he wanted.",
+      "tags": [
+        "sea-life",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-031",
+      "difficulty": "medium",
+      "prompt": "Which word makes Mermaid Man shout and wave his arms every time he hears it?",
+      "answer": "Evil",
+      "aliases": [],
+      "distractors": [
+        "Danger",
+        "Crime",
+        "Justice"
+      ],
+      "fillIn": true,
+      "explanation": "He yells it straight back every time somebody says it.",
+      "tags": [
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-m-032",
+      "difficulty": "medium",
+      "prompt": "What is Mr. Krabs' first name?",
+      "answer": "Eugene",
+      "aliases": [],
+      "distractors": [
+        "Sheldon",
+        "Stanley",
+        "Gordon"
+      ],
+      "fillIn": true,
+      "explanation": "King Neptune calls him Eugene Krabs in the 2004 film.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-033",
+      "difficulty": "medium",
+      "prompt": "What is Plankton's first name?",
+      "answer": "Sheldon",
+      "aliases": [],
+      "distractors": [
+        "Eugene",
+        "Stanley",
+        "Gordon"
+      ],
+      "fillIn": true,
+      "explanation": "It comes up in \"Plankton's Army\", when he calls his huge family together.",
+      "tags": [
+        "plankton",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-034",
+      "difficulty": "medium",
+      "prompt": "What is Sandy doing in her snowy home when SpongeBob and Patrick sneak in during \"Survival of the Idiots\"?",
+      "answer": "Hibernating",
+      "aliases": [
+        "Hibernation",
+        "Sleeping",
+        "Sleeping for the winter"
+      ],
+      "distractors": [
+        "Building a rocket",
+        "Lifting weights",
+        "Baking acorn pies"
+      ],
+      "fillIn": true,
+      "explanation": "When the noise wakes her up, she is wild and very angry.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-035",
+      "difficulty": "medium",
+      "prompt": "SpongeBob and Patrick order a giant TV set. What do they keep for themselves after giving the TV away?",
+      "answer": "The box",
+      "aliases": [
+        "Box",
+        "Cardboard box",
+        "The cardboard box"
+      ],
+      "distractors": [
+        "The remote control",
+        "The antenna",
+        "The instructions"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward cannot work out how they make such realistic noises inside it.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-m-036",
+      "difficulty": "medium",
+      "prompt": "Which bubbly illness does SpongeBob catch after leaving his refrigerator open all night?",
+      "answer": "The Suds",
+      "aliases": [
+        "Suds"
+      ],
+      "distractors": [
+        "Mad Snail Disease",
+        "Stage fright",
+        "The hiccups"
+      ],
+      "fillIn": true,
+      "explanation": "Instead of sneezing normally, he sneezes bubbles out of his holes.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-037",
+      "difficulty": "medium",
+      "prompt": "Which explorer has a special day that SpongeBob celebrates at the start of \"Bubble Buddy\"?",
+      "answer": "Leif Erikson",
+      "aliases": [
+        "Leif Ericson",
+        "Leif Eriksson",
+        "Erikson"
+      ],
+      "distractors": [
+        "Christopher Columbus",
+        "Vasco da Gama",
+        "Marco Polo"
+      ],
+      "fillIn": true,
+      "explanation": "The real Leif Erikson Day is marked on October 9 in the United States.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-038",
+      "difficulty": "medium",
+      "prompt": "Mrs. Puff's Boating School is based in what kind of building?",
+      "answer": "A lighthouse",
+      "aliases": [
+        "Lighthouse"
+      ],
+      "distractors": [
+        "A windmill",
+        "A castle",
+        "A fire station"
+      ],
+      "fillIn": true,
+      "explanation": "The driving course lies right beside it.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-m-039",
+      "difficulty": "medium",
+      "prompt": "What accent does the show's narrator have?",
+      "answer": "French",
+      "aliases": [],
+      "distractors": [
+        "Scottish",
+        "German",
+        "Italian"
+      ],
+      "fillIn": true,
+      "explanation": "His narration imitates an old-fashioned nature documentary about the sea.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-040",
+      "difficulty": "medium",
+      "prompt": "What does Patrick answer when callers ask \"Is this the Krusty Krab?\" in \"Big Pink Loser\"?",
+      "answer": "\"No, this is Patrick!\"",
+      "aliases": [
+        "No, this is Patrick"
+      ],
+      "distractors": [
+        "\"Firmly grasp it!\"",
+        "\"Who you callin' pinhead?\"",
+        "\"Leedle leedle leedle lee!\""
+      ],
+      "fillIn": false,
+      "explanation": "He takes the question to mean that the callers are calling him the Krusty Krab.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-041",
+      "difficulty": "medium",
+      "prompt": "Which outlaw do SpongeBob and Patrick both want to be when they play cowboys in Sandy's home?",
+      "answer": "Dirty Dan",
+      "aliases": [],
+      "distractors": [
+        "Dead Eye Plankton",
+        "Jack M. Crazyfish",
+        "Sticky Fins Whiting"
+      ],
+      "fillIn": true,
+      "explanation": "Whoever loses the argument has to be Pinhead Larry.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-042",
+      "difficulty": "medium",
+      "prompt": "What does Patrick call the bad words that he and SpongeBob learn in \"Sailor Mouth\"?",
+      "answer": "Sentence enhancers",
+      "aliases": [
+        "Sentence enhancer"
+      ],
+      "distractors": [
+        "Tongue twisters",
+        "Figures of speech",
+        "Magic words"
+      ],
+      "fillIn": true,
+      "explanation": "He says people use them when they want to talk fancy.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-043",
+      "difficulty": "medium",
+      "prompt": "In which military service did Mr. Krabs serve when he was younger?",
+      "answer": "The navy",
+      "aliases": [
+        "Navy"
+      ],
+      "distractors": [
+        "The army",
+        "The air force",
+        "The coast guard"
+      ],
+      "fillIn": true,
+      "explanation": "He meets up with his old shipmates in \"Shell of a Man\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-m-044",
+      "difficulty": "medium",
+      "prompt": "Which arcade game makes Squidward lose all his money, and even his house, in a season 4 episode?",
+      "answer": "A claw machine",
+      "aliases": [
+        "Claw machine",
+        "Skill Crane",
+        "Crane game",
+        "Claw game",
+        "Claw crane",
+        "Crane machine",
+        "Grabber machine"
+      ],
+      "distractors": [
+        "A pinball machine",
+        "A racing game",
+        "An air hockey table"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob annoys him by winning prize after prize.",
+      "tags": [
+        "krusty-krab",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-m-045",
+      "difficulty": "medium",
+      "prompt": "What does Mr. Krabs open with the motto that guests must never be denied any request?",
+      "answer": "A hotel",
+      "aliases": [
+        "Hotel",
+        "Krusty Towers"
+      ],
+      "distractors": [
+        "A school",
+        "A cinema",
+        "A cruise ship"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward quits and checks in as a guest so that he can make outrageous demands.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-m-046",
+      "difficulty": "medium",
+      "prompt": "Which animals is Plankton terrified of in \"One Coarse Meal\"?",
+      "answer": "Whales",
+      "aliases": [
+        "Whale"
+      ],
+      "distractors": [
+        "Seagulls",
+        "Sharks",
+        "Snails"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs takes advantage of the fear by dressing up as his own daughter.",
+      "tags": [
+        "plankton",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-m-047",
+      "difficulty": "medium",
+      "prompt": "What does Plankton's \"Goo Goo Gas\" turn people into?",
+      "answer": "Babies",
+      "aliases": [
+        "Baby",
+        "Infants"
+      ],
+      "distractors": [
+        "Statues",
+        "Snails",
+        "Old men"
+      ],
+      "fillIn": true,
+      "explanation": "The plan goes wrong and leaves him as a microscopic infant.",
+      "tags": [
+        "plankton",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-m-048",
+      "difficulty": "medium",
+      "prompt": "What do SpongeBob and his friends become so they can battle the pirate on land in the 2015 film?",
+      "answer": "Superheroes",
+      "aliases": [
+        "Superhero",
+        "Heroes"
+      ],
+      "distractors": [
+        "Giants",
+        "Pirates",
+        "Robots"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob uses a page from a magic book to transform everyone.",
+      "tags": [
+        "movies",
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-m-049",
+      "difficulty": "medium",
+      "prompt": "Which birds gather to hear the pirate read his story in Sponge Out of Water (2015)?",
+      "answer": "Seagulls",
+      "aliases": [
+        "Gulls",
+        "Seagull"
+      ],
+      "distractors": [
+        "Parrots",
+        "Pelicans",
+        "Penguins"
+      ],
+      "fillIn": true,
+      "explanation": "One of the flock is named Kyle.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-m-050",
+      "difficulty": "medium",
+      "prompt": "What does SpongeBob invent as a snack in \"Krusty Dogs\", using leftover Krabby Patty ingredients?",
+      "answer": "A hot dog",
+      "aliases": [
+        "Hot dog",
+        "Hot dogs",
+        "Krusty Dog"
+      ],
+      "distractors": [
+        "A pretzel",
+        "A milkshake",
+        "A corn chip"
+      ],
+      "fillIn": true,
+      "explanation": "The new dish sells so well that Mr. Krabs drops Krabby Patties from the menu.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-h-001",
+      "difficulty": "hard",
+      "prompt": "What is the name of the place where Mermaid Man and Barnacle Boy live?",
+      "answer": "Shady Shoals",
+      "aliases": [
+        "Shady Shoals Rest Home"
+      ],
+      "distractors": [
+        "Tentacle Acres",
+        "Glove World",
+        "Goo Lagoon"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob crashes a boat into it in the episode \"Doing Time\".",
+      "tags": [
+        "superheroes",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-002",
+      "difficulty": "hard",
+      "prompt": "What kind of tiny creatures eat SpongeBob's house in \"Home Sweet Pineapple\"?",
+      "answer": "Nematodes",
+      "aliases": [
+        "Nematode",
+        "Nematode worms"
+      ],
+      "distractors": [
+        "Barnacles",
+        "Sea lice",
+        "Termites"
+      ],
+      "fillIn": true,
+      "explanation": "A seed left behind, watered by his tears, grows into a new pineapple.",
+      "tags": [
+        "sea-life",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-003",
+      "difficulty": "hard",
+      "prompt": "What does SpongeBob see when Patrick finally lets him look inside his secret box?",
+      "answer": "A piece of string",
+      "aliases": [
+        "String",
+        "A string",
+        "Piece of string"
+      ],
+      "distractors": [
+        "A love letter",
+        "A gold coin",
+        "A seashell"
+      ],
+      "fillIn": true,
+      "explanation": "Once SpongeBob has left, Patrick reveals that pulling it opens a hidden compartment.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-004",
+      "difficulty": "hard",
+      "prompt": "What rude noise must SpongeBob make between words so the locals of Rock Bottom can understand him?",
+      "answer": "A raspberry",
+      "aliases": [
+        "Raspberry",
+        "Blow a raspberry",
+        "Blowing raspberries",
+        "Raspberries",
+        "Blowing a raspberry"
+      ],
+      "distractors": [
+        "A burp",
+        "A hiccup",
+        "A whistle"
+      ],
+      "fillIn": true,
+      "explanation": "The deep-sea creatures who live there all talk that way.",
+      "tags": [
+        "episodes",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-005",
+      "difficulty": "hard",
+      "prompt": "Who wins the race in \"The Great Snail Race\"?",
+      "answer": "Rocky",
+      "aliases": [],
+      "distractors": [
+        "Gary",
+        "Snellie",
+        "Wormy"
+      ],
+      "fillIn": true,
+      "explanation": "The winner is a pet rock entered by Patrick, after the two real snails stop and fall in love.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-006",
+      "difficulty": "hard",
+      "prompt": "What does SpongeBob name the seahorse that he adopts in a season 3 episode?",
+      "answer": "Mystery",
+      "aliases": [],
+      "distractors": [
+        "Snellie",
+        "Wormy",
+        "Spot"
+      ],
+      "fillIn": true,
+      "explanation": "He hides her in a kitchen cupboard at work, where she causes chaos.",
+      "tags": [
+        "characters",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-h-007",
+      "difficulty": "hard",
+      "prompt": "Which famous Michelangelo work does SpongeBob's sculpture resemble in \"Artist Unknown\"?",
+      "answer": "David",
+      "aliases": [
+        "Statue of David"
+      ],
+      "distractors": [
+        "Moses",
+        "Bacchus",
+        "The Pietà"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward tries to pass it off as his own, but then it breaks.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-008",
+      "difficulty": "hard",
+      "prompt": "What is hidden in Patrick's pocket that makes Gary leave SpongeBob for him in \"Dumped\"?",
+      "answer": "A cookie",
+      "aliases": [
+        "Cookie",
+        "Biscuit"
+      ],
+      "distractors": [
+        "A lollipop",
+        "A slice of cheese",
+        "A carrot"
+      ],
+      "fillIn": true,
+      "explanation": "As soon as he has eaten it, Gary goes back home.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-009",
+      "difficulty": "hard",
+      "prompt": "What are the brightly colored burgers called that SpongeBob sells from his own stand in \"Patty Hype\"?",
+      "answer": "Pretty Patties",
+      "aliases": [
+        "Pretty Patty"
+      ],
+      "distractors": [
+        "Jelly Patties",
+        "Monster Krabby Patties",
+        "Krusty Dogs"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs takes over the stand just before customers start suffering strange side effects.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-h-010",
+      "difficulty": "hard",
+      "prompt": "What simple substance removes the supposedly permanent paint in \"Wet Painters\"?",
+      "answer": "Saliva",
+      "aliases": [
+        "Spit",
+        "Spittle",
+        "Drool"
+      ],
+      "distractors": [
+        "Vinegar",
+        "Ketchup",
+        "Lemon juice"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs lied about the paint because he enjoyed scaring SpongeBob and Patrick.",
+      "tags": [
+        "episodes",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-h-011",
+      "difficulty": "hard",
+      "prompt": "What does the villains' group E.V.I.L. stand for in \"Mermaid Man and Barnacle Boy V\"?",
+      "answer": "Every Villain Is Lemons",
+      "aliases": [],
+      "distractors": [
+        "Every Villain Is Loyal",
+        "Evil Villains Invade Land",
+        "Enemies Vowing Instant Loot"
+      ],
+      "fillIn": false,
+      "explanation": "Its founders are Man Ray, the Dirty Bubble and a sidekick who has turned bad.",
+      "tags": [
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-h-012",
+      "difficulty": "hard",
+      "prompt": "According to \"Plankton's Army\", where does Mr. Krabs really keep the secret recipe?",
+      "answer": "Under his mattress",
+      "aliases": [
+        "Mattress",
+        "Under the mattress",
+        "Under his bed",
+        "Beneath his mattress",
+        "Under his bedroom mattress"
+      ],
+      "distractors": [
+        "Inside the cash register",
+        "At the bottom of a well",
+        "Behind a painting"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward guesses the hiding place correctly.",
+      "tags": [
+        "krusty-krab",
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-h-013",
+      "difficulty": "hard",
+      "prompt": "For how much money does Mr. Krabs give SpongeBob away to a ghost in \"Born Again Krabs\"?",
+      "answer": "62 cents",
+      "aliases": [
+        "Sixty-two cents"
+      ],
+      "distractors": [
+        "15 cents",
+        "38 cents",
+        "99 cents"
+      ],
+      "fillIn": false,
+      "explanation": "The ghost soon returns SpongeBob because he will not stop talking.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-014",
+      "difficulty": "hard",
+      "prompt": "Which household appliance fills SpongeBob's pants with air so that he can fly?",
+      "answer": "A hair dryer",
+      "aliases": [
+        "Hair dryer",
+        "Hairdryer",
+        "Blow dryer"
+      ],
+      "distractors": [
+        "A vacuum cleaner",
+        "A leaf blower",
+        "A desk fan"
+      ],
+      "fillIn": true,
+      "explanation": "Soon everyone wants help from the flying sponge, leaving him no time to fly with the jellyfish.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-015",
+      "difficulty": "hard",
+      "prompt": "What is the Krusty Krab renamed after Mr. Krabs sells it to a restaurant chain in \"Selling Out\"?",
+      "answer": "Krabby O' Mondays",
+      "aliases": [
+        "Krabby O'Mondays",
+        "Krabby Mondays"
+      ],
+      "distractors": [
+        "The Kuddly Krab",
+        "The Chumporium",
+        "Krusty Towers"
+      ],
+      "fillIn": true,
+      "explanation": "He is so horrified by its artificial patties that he wrecks the place and buys it back.",
+      "tags": [
+        "krusty-krab",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-016",
+      "difficulty": "hard",
+      "prompt": "What new name does Pearl give her father's restaurant when she takes a summer job there?",
+      "answer": "The Kuddly Krab",
+      "aliases": [
+        "Cuddly Crab"
+      ],
+      "distractors": [
+        "Krabby O' Mondays",
+        "The Chumporium",
+        "Weenie Hut Jr.'s"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob pretends to fire her so that she can get back to her own life.",
+      "tags": [
+        "krusty-krab",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Old West ancestor of SpongeBob stands up to an outlaw in \"Pest of the West\"?",
+      "answer": "SpongeBuck",
+      "aliases": [],
+      "distractors": [
+        "SpongeGar",
+        "SpongeTron",
+        "BlackJack"
+      ],
+      "fillIn": false,
+      "explanation": "His enemy in the story is an ancestor of a more familiar villain.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-018",
+      "difficulty": "hard",
+      "prompt": "What is the name of SpongeBob's caveman ancestor in the special set in prehistoric times?",
+      "answer": "SpongeGar",
+      "aliases": [],
+      "distractors": [
+        "SpongeBuck",
+        "SpongeTron",
+        "Stanley"
+      ],
+      "fillIn": false,
+      "explanation": "With his friends Patar and Squog, he discovers fire after a lightning strike.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-h-019",
+      "difficulty": "hard",
+      "prompt": "Which rock star voiced Lord Royal Highness in \"Atlantis SquarePantis\" (2007)?",
+      "answer": "David Bowie",
+      "aliases": [
+        "Bowie"
+      ],
+      "distractors": [
+        "Mick Jagger",
+        "Elton John",
+        "Alice Cooper"
+      ],
+      "fillIn": true,
+      "explanation": "The character is the ruler of a legendary underwater city.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-h-020",
+      "difficulty": "hard",
+      "prompt": "Which toy keeps SpongeBob so busy that his neglected snail runs away in \"Have You Seen This Snail?\"",
+      "answer": "A paddleball",
+      "aliases": [
+        "Paddleball",
+        "Paddle ball",
+        "Bat and ball",
+        "Paddle"
+      ],
+      "distractors": [
+        "A yo-yo",
+        "A hula hoop",
+        "A jigsaw puzzle"
+      ],
+      "fillIn": true,
+      "explanation": "He is trying to complete the \"Dirty Bubble Challenge\".",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-021",
+      "difficulty": "hard",
+      "prompt": "Which sad song plays while SpongeBob searches for his missing pet in a season 4 special?",
+      "answer": "Gary Come Home",
+      "aliases": [
+        "Gary's Song"
+      ],
+      "distractors": [
+        "Ripped Pants",
+        "This Grill Is Not a Home",
+        "Loop de Loop"
+      ],
+      "fillIn": true,
+      "explanation": "The snail has been taken in by an old lady who overfeeds him.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bob-h-022",
+      "difficulty": "hard",
+      "prompt": "What gets stuck in place of Patrick's head and turns him into a genius in a season 4 episode?",
+      "answer": "Brain coral",
+      "aliases": [
+        "Coral",
+        "Piece of brain coral"
+      ],
+      "distractors": [
+        "A sea cucumber",
+        "A conch shell",
+        "A sea urchin"
+      ],
+      "fillIn": true,
+      "explanation": "Real corals of this kind get their name from their wrinkled, folded surface.",
+      "tags": [
+        "sea-life",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the name of the Krusty Krab's original fry cook, who visits in season 5?",
+      "answer": "Jim",
+      "aliases": [],
+      "distractors": [
+        "Carl",
+        "Kevin",
+        "Howard"
+      ],
+      "fillIn": false,
+      "explanation": "He left for a better career after Mr. Krabs refused to pay him more.",
+      "tags": [
+        "krusty-krab",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-h-024",
+      "difficulty": "hard",
+      "prompt": "In which big city does SpongeBob end up after losing his memory in a 2008 special?",
+      "answer": "New Kelp City",
+      "aliases": [],
+      "distractors": [
+        "Shell City",
+        "Tentacle Acres",
+        "Atlantic City"
+      ],
+      "fillIn": true,
+      "explanation": "He becomes its mayor after getting rid of a gang that hates bubbles.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-025",
+      "difficulty": "hard",
+      "prompt": "What is the name of the tough hitman hired by Plankton in the 2004 film?",
+      "answer": "Dennis",
+      "aliases": [],
+      "distractors": [
+        "Victor",
+        "Gordon",
+        "Kyle"
+      ],
+      "fillIn": true,
+      "explanation": "His job is to stop SpongeBob and Patrick from completing their quest.",
+      "tags": [
+        "movies",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-h-026",
+      "difficulty": "hard",
+      "prompt": "What fake disguise does Princess Mindy make from seaweed so SpongeBob and Patrick feel like men?",
+      "answer": "Mustaches",
+      "aliases": [
+        "Mustache",
+        "Moustaches",
+        "Moustache",
+        "Fake mustaches",
+        "Seaweed mustaches"
+      ],
+      "distractors": [
+        "Wigs",
+        "Muscles",
+        "Tattoos"
+      ],
+      "fillIn": true,
+      "explanation": "Their new courage gets them across a trench full of monsters.",
+      "tags": [
+        "movies",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-h-027",
+      "difficulty": "hard",
+      "prompt": "What is the burger-shaped car called that SpongeBob and Patrick drive in the 2004 film?",
+      "answer": "Patty Wagon",
+      "aliases": [],
+      "distractors": [
+        "Invisible Boatmobile",
+        "Batmobile",
+        "Mystery Machine"
+      ],
+      "fillIn": true,
+      "explanation": "It is stored underneath the Krusty Krab.",
+      "tags": [
+        "movies",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-h-028",
+      "difficulty": "hard",
+      "prompt": "Where do SpongeBob and Patrick have to go to find a lost pet in Sponge on the Run (2020)?",
+      "answer": "Atlantic City",
+      "aliases": [
+        "The Lost City of Atlantic City",
+        "Lost City of Atlantic City"
+      ],
+      "distractors": [
+        "Shell City",
+        "New Kelp City",
+        "Karate Island"
+      ],
+      "fillIn": true,
+      "explanation": "The place's noisy shows and games distract them from their mission.",
+      "tags": [
+        "movies",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-029",
+      "difficulty": "hard",
+      "prompt": "Which subject did the creator of SpongeBob SquarePants teach before he became an animator?",
+      "answer": "Marine biology",
+      "aliases": [
+        "Marine science",
+        "Ocean biology",
+        "Biology",
+        "Marine ecology"
+      ],
+      "distractors": [
+        "Astronomy",
+        "Chemistry",
+        "Ancient history"
+      ],
+      "fillIn": true,
+      "explanation": "He worked at an ocean education center in Dana Point, California.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-h-030",
+      "difficulty": "hard",
+      "prompt": "What was SpongeBob SquarePants originally going to be called?",
+      "answer": "SpongeBoy Ahoy!",
+      "aliases": [
+        "SpongeBoy"
+      ],
+      "distractors": [
+        "Bob the Sponge",
+        "The Intertidal Zone",
+        "Wormholes"
+      ],
+      "fillIn": false,
+      "explanation": "The title changed because the name SpongeBoy was already in use.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-h-031",
+      "difficulty": "hard",
+      "prompt": "On which earlier Nickelodeon cartoon did SpongeBob's creator work with the actor who voices SpongeBob?",
+      "answer": "Rocko's Modern Life",
+      "aliases": [
+        "Rocko"
+      ],
+      "distractors": [
+        "Hey Arnold!",
+        "Rugrats",
+        "Doug"
+      ],
+      "fillIn": true,
+      "explanation": "The creator joined it as a director, and it began airing in 1993.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-h-032",
+      "difficulty": "hard",
+      "prompt": "Which real ocean explorer and filmmaker is imitated by the show's narrator?",
+      "answer": "Jacques Cousteau",
+      "aliases": [
+        "Cousteau"
+      ],
+      "distractors": [
+        "Thor Heyerdahl",
+        "Jules Verne",
+        "Hans Hass"
+      ],
+      "fillIn": true,
+      "explanation": "His undersea films had fascinated the show's creator as a child.",
+      "tags": [
+        "behind-the-scenes",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-h-033",
+      "difficulty": "hard",
+      "prompt": "Beneath which real Pacific atoll is SpongeBob's hometown said to lie?",
+      "answer": "Bikini Atoll",
+      "aliases": [
+        "Bikini"
+      ],
+      "distractors": [
+        "Midway Atoll",
+        "Wake Atoll",
+        "Palmyra Atoll"
+      ],
+      "fillIn": false,
+      "explanation": "The real place is part of the Marshall Islands.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-034",
+      "difficulty": "hard",
+      "prompt": "What kind of natural disaster threatens the town in the SpongeBob stage musical?",
+      "answer": "A volcanic eruption",
+      "aliases": [
+        "Volcano",
+        "Volcanic eruption",
+        "A volcano",
+        "Volcano eruption"
+      ],
+      "distractors": [
+        "A tidal wave",
+        "A meteor strike",
+        "A hurricane"
+      ],
+      "fillIn": true,
+      "explanation": "The show opened on Broadway in December 2017.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "bob-h-035",
+      "difficulty": "hard",
+      "prompt": "Which star of the 1960s Batman TV series voiced the young Mermaid Man in \"Back to the Past\"?",
+      "answer": "Adam West",
+      "aliases": [],
+      "distractors": [
+        "Burt Ward",
+        "Cesar Romero",
+        "Frank Gorshin"
+      ],
+      "fillIn": true,
+      "explanation": "Burt Ward, his co-star in that series, voiced the young Barnacle Boy.",
+      "tags": [
+        "behind-the-scenes",
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-h-036",
+      "difficulty": "hard",
+      "prompt": "Which made-up word does Patrick suggest as a setting for Mermaid Man's shrinking belt?",
+      "answer": "Wumbo",
+      "aliases": [],
+      "distractors": [
+        "Mini",
+        "Reverse",
+        "Gigantor"
+      ],
+      "fillIn": true,
+      "explanation": "Turned upside down, the M for \"mini\" on the belt becomes a W.",
+      "tags": [
+        "episodes",
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-h-037",
+      "difficulty": "hard",
+      "prompt": "Which department do SpongeBob and Patrick have to pass through to escape from their cell on the ghost ship in \"Shanghaied\"?",
+      "answer": "The perfume department",
+      "aliases": [
+        "Perfume",
+        "Perfume department",
+        "Fragrance department",
+        "Perfumes"
+      ],
+      "distractors": [
+        "The toy department",
+        "The shoe department",
+        "The furniture department"
+      ],
+      "fillIn": true,
+      "explanation": "They get sprayed with all sorts of perfume as they try to run through it.",
+      "tags": [
+        "episodes",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-038",
+      "difficulty": "hard",
+      "prompt": "How many limbs, counting arms and legs, is Squidward usually drawn with?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Eight",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "The show's creator said that leaving off two of them made him easier to animate.",
+      "tags": [
+        "behind-the-scenes",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-h-039",
+      "difficulty": "hard",
+      "prompt": "What does the monstrous \"Cyclops\" turn out to be in the 2004 film?",
+      "answer": "A human diver",
+      "aliases": [
+        "Diver",
+        "A diver",
+        "Human",
+        "A human",
+        "Deep-sea diver",
+        "A man",
+        "A man in a diving suit"
+      ],
+      "distractors": [
+        "A robot shark",
+        "A giant squid",
+        "A submarine"
+      ],
+      "fillIn": true,
+      "explanation": "His single \"eye\" is the window of his old-fashioned helmet.",
+      "tags": [
+        "movies",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-h-040",
+      "difficulty": "hard",
+      "prompt": "What does Squidward trick SpongeBob into thinking he has broken in \"Funny Pants\"?",
+      "answer": "His laugh box",
+      "aliases": [
+        "Laugh box",
+        "Laughing box",
+        "His laughter box"
+      ],
+      "distractors": [
+        "His funny bone",
+        "His toenail",
+        "His spatula"
+      ],
+      "fillIn": true,
+      "explanation": "Squidward then laughs so hard at his own joke that he damages his.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-041",
+      "difficulty": "hard",
+      "prompt": "How much money does Mr. Krabs hope to save when he fires SpongeBob in the special \"SpongeBob, You're Fired\"?",
+      "answer": "Five cents",
+      "aliases": [
+        "A nickel",
+        "Nickel",
+        "5c"
+      ],
+      "distractors": [
+        "One dollar",
+        "Fifty cents",
+        "Ten dollars"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob then tries working at several other restaurants.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-h-042",
+      "difficulty": "hard",
+      "prompt": "What do SpongeBob and Patrick spray on Squidward that makes him grow to an enormous size?",
+      "answer": "Fertilizer",
+      "aliases": [
+        "Fertiliser",
+        "Plant food",
+        "Plant fertilizer",
+        "Kelp Grow"
+      ],
+      "distractors": [
+        "Radioactive waste",
+        "Shaving cream",
+        "Fizzy soda"
+      ],
+      "fillIn": true,
+      "explanation": "The product is called Kelp Grow, and the townspeople think the giant Squidward is a monster.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-043",
+      "difficulty": "hard",
+      "prompt": "How does SpongeBob travel to the vault holding a vital ingredient in \"The Great Patty Caper\"?",
+      "answer": "By train",
+      "aliases": [
+        "Train",
+        "On a train",
+        "Railway"
+      ],
+      "distractors": [
+        "By submarine",
+        "By hot-air balloon",
+        "By bicycle"
+      ],
+      "fillIn": true,
+      "explanation": "The key to the vault disappears during the journey, turning the special into a whodunit.",
+      "tags": [
+        "krusty-krab",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-044",
+      "difficulty": "hard",
+      "prompt": "What does Plankton plan to build through Jellyfish Fields in \"SpongeBob's Last Stand\"?",
+      "answer": "A highway",
+      "aliases": [
+        "Highway",
+        "Superhighway",
+        "Motorway",
+        "Freeway",
+        "A road",
+        "Road"
+      ],
+      "distractors": [
+        "An airport",
+        "A shopping mall",
+        "A dam"
+      ],
+      "fillIn": true,
+      "explanation": "It is really part of another scheme against the Krusty Krab.",
+      "tags": [
+        "plankton",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-h-045",
+      "difficulty": "hard",
+      "prompt": "Which birthday does Pearl celebrate in a season 4 episode, after warning her father not to give her cheap presents?",
+      "answer": "Her 16th",
+      "aliases": [
+        "16th",
+        "16",
+        "Sixteenth",
+        "Sweet sixteen",
+        "16th birthday"
+      ],
+      "distractors": [
+        "Her 10th",
+        "Her 18th",
+        "Her 21st"
+      ],
+      "fillIn": false,
+      "explanation": "Mr. Krabs sends SpongeBob out with a credit card to buy her presents.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-046",
+      "difficulty": "hard",
+      "prompt": "What does SpongeBob believe he has turned Squidward into with a magic set in \"Hocus Pocus\"?",
+      "answer": "An ice cream cone",
+      "aliases": [
+        "Ice cream cone",
+        "Ice cream",
+        "An ice cream"
+      ],
+      "distractors": [
+        "A rabbit",
+        "A frog",
+        "A teapot"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob only thinks that his magic has worked.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-047",
+      "difficulty": "hard",
+      "prompt": "Into what kind of business does the pirate turn his ship in Sponge Out of Water (2015)?",
+      "answer": "A food truck",
+      "aliases": [
+        "Food truck",
+        "Burger truck",
+        "Burger van"
+      ],
+      "distractors": [
+        "A floating casino",
+        "A toy shop",
+        "A fishing museum"
+      ],
+      "fillIn": false,
+      "explanation": "He serves Krabby Patties made with the stolen recipe.",
+      "tags": [
+        "movies",
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-h-048",
+      "difficulty": "hard",
+      "prompt": "Where does Sponge on the Run (2020) show SpongeBob and his friends meeting as children?",
+      "answer": "Summer camp",
+      "aliases": [
+        "Camp",
+        "At summer camp",
+        "A summer camp",
+        "Kamp Koral",
+        "Camp Coral"
+      ],
+      "distractors": [
+        "Boating school",
+        "A swimming pool",
+        "A birthday party"
+      ],
+      "fillIn": true,
+      "explanation": "Each friend tells a story about it to defend SpongeBob in front of a crowd.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-h-049",
+      "difficulty": "hard",
+      "prompt": "In \"Sailor Mouth\", how many bad words does Mr. Krabs say there are that you should never use?",
+      "answer": "Thirteen",
+      "aliases": [
+        "13"
+      ],
+      "distractors": [
+        "Seven",
+        "Nine",
+        "Twenty"
+      ],
+      "fillIn": true,
+      "explanation": "He lets all of them out himself after tripping on a stone and hurting himself.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-h-050",
+      "difficulty": "hard",
+      "prompt": "For doing what longer than anyone else does Patrick finally win an award in \"Big Pink Loser\"?",
+      "answer": "Nothing",
+      "aliases": [
+        "Absolutely nothing",
+        "Doing nothing",
+        "Nothing at all"
+      ],
+      "distractors": [
+        "Sleeping",
+        "Eating",
+        "Laughing"
+      ],
+      "fillIn": true,
+      "explanation": "Before that, he copies everything SpongeBob does in the hope of winning something.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-001",
+      "difficulty": "expert",
+      "prompt": "Which traditional sea shanty inspired the melody of the SpongeBob theme song?",
+      "answer": "Blow the Man Down",
+      "aliases": [],
+      "distractors": [
+        "Drunken Sailor",
+        "Spanish Ladies",
+        "Leave Her, Johnny"
+      ],
+      "fillIn": true,
+      "explanation": "Mark Harrison and Blaise Smith composed the theme.",
+      "tags": [
+        "behind-the-scenes",
+        "music"
+      ]
+    },
+    {
+      "id": "bob-x-002",
+      "difficulty": "expert",
+      "prompt": "What was the title of the 1980s educational comic starring Bob the Sponge, by SpongeBob's creator?",
+      "answer": "The Intertidal Zone",
+      "aliases": [
+        "Intertidal Zone"
+      ],
+      "distractors": [
+        "Wormholes",
+        "The Green Beret",
+        "Citizen Dog"
+      ],
+      "fillIn": true,
+      "explanation": "He made it to teach visitors about tide pools, and it was never commercially published.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-x-003",
+      "difficulty": "expert",
+      "prompt": "Which nautical 1997 album by the band Ween was an inspiration for SpongeBob SquarePants?",
+      "answer": "The Mollusk",
+      "aliases": [
+        "Mollusk",
+        "The Mollusc"
+      ],
+      "distractors": [
+        "Chocolate and Cheese",
+        "White Pepper",
+        "Quebec"
+      ],
+      "fillIn": true,
+      "explanation": "The band later recorded a shoe-tying song for the season 2 episode \"Your Shoe's Untied\".",
+      "tags": [
+        "behind-the-scenes",
+        "music"
+      ]
+    },
+    {
+      "id": "bob-x-004",
+      "difficulty": "expert",
+      "prompt": "What is the name of the pirate in the painting who sings at the start of every episode?",
+      "answer": "Painty the Pirate",
+      "aliases": [
+        "Painty"
+      ],
+      "distractors": [
+        "Patchy the Pirate",
+        "Burger Beard",
+        "Gordon"
+      ],
+      "fillIn": false,
+      "explanation": "The moving lips on the picture belong to the show's creator.",
+      "tags": [
+        "music",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-005",
+      "difficulty": "expert",
+      "prompt": "Which season 1 episode, shown on the show's first day, has no dialogue at all?",
+      "answer": "Reef Blower",
+      "aliases": [
+        "Reef Blowers"
+      ],
+      "distractors": [
+        "Bubblestand",
+        "Ripped Pants",
+        "Jellyfishing"
+      ],
+      "fillIn": true,
+      "explanation": "The whole short is about a single seashell that lands in Squidward's yard.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-006",
+      "difficulty": "expert",
+      "prompt": "What is the name of the robotic SpongeBob whom Squidward meets in the far future in \"SB-129\"?",
+      "answer": "SpongeTron",
+      "aliases": [],
+      "distractors": [
+        "SpongeGar",
+        "SpongeBuck",
+        "DoodleBob"
+      ],
+      "fillIn": false,
+      "explanation": "In his era, Squidward discovers, everything is chrome.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-007",
+      "difficulty": "expert",
+      "prompt": "Which minor crime does SpongeBob report before the Tattletale Strangler comes after him?",
+      "answer": "Littering",
+      "aliases": [
+        "Dropping litter",
+        "Litter"
+      ],
+      "distractors": [
+        "Jaywalking",
+        "Shoplifting",
+        "Speeding"
+      ],
+      "fillIn": true,
+      "explanation": "The crook then disguises himself as SpongeBob's own bodyguard.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-008",
+      "difficulty": "expert",
+      "prompt": "Which classmate at boating school threatens SpongeBob in \"The Bully\"?",
+      "answer": "Flats the Flounder",
+      "aliases": [
+        "Flats",
+        "Flats the flounder fish"
+      ],
+      "distractors": [
+        "Bubble Bass",
+        "Kevin",
+        "Jack M. Crazyfish"
+      ],
+      "fillIn": true,
+      "explanation": "His punches have no effect because SpongeBob's soft body soaks them up.",
+      "tags": [
+        "characters",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-x-009",
+      "difficulty": "expert",
+      "prompt": "What is the name of the expert jellyfishing club led by Kevin?",
+      "answer": "The Jellyspotters",
+      "aliases": [
+        "Jellyspotters",
+        "Jelly Spotters"
+      ],
+      "distractors": [
+        "The Cephalopod Lodge",
+        "The Wild Ones",
+        "The Pods"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob is thrilled to try out for them, but Kevin only wants to humiliate him.",
+      "tags": [
+        "sea-life",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-010",
+      "difficulty": "expert",
+      "prompt": "On which holiday are Patrick's parents due to visit him in \"I'm with Stupid\"?",
+      "answer": "Starfish Day",
+      "aliases": [],
+      "distractors": [
+        "Best Friends Day",
+        "Leif Erikson Day",
+        "April Fools' Day"
+      ],
+      "fillIn": true,
+      "explanation": "The couple he spends the day with turn out not to be his parents at all.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-011",
+      "difficulty": "expert",
+      "prompt": "In \"Life of Crime\", why were SpongeBob and Patrick never guilty of stealing a balloon?",
+      "answer": "It was Free Balloon Day",
+      "aliases": [
+        "Free Balloon Day",
+        "National Free Balloon Day",
+        "Balloons were free"
+      ],
+      "distractors": [
+        "The balloon was a birthday gift",
+        "The balloon was already broken",
+        "Mr. Krabs had paid for it"
+      ],
+      "fillIn": false,
+      "explanation": "The amused police sentence them to one second in jail.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-012",
+      "difficulty": "expert",
+      "prompt": "On which made-up workplace holiday does Squidward give SpongeBob a pie in \"Dying for Pie\"?",
+      "answer": "Employee Brotherhood Day",
+      "aliases": [
+        "Brotherhood Day"
+      ],
+      "distractors": [
+        "Starfish Day",
+        "National Free Balloon Day",
+        "Best Friends Day"
+      ],
+      "fillIn": true,
+      "explanation": "The pie is a bomb, so Squidward tries to make what he thinks is SpongeBob's last day special.",
+      "tags": [
+        "episodes",
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-x-013",
+      "difficulty": "expert",
+      "prompt": "What is the \"worm\" that Sandy ties in a knot in \"Sandy, SpongeBob, and the Worm\"?",
+      "answer": "The real worm's tongue",
+      "aliases": [
+        "Tongue",
+        "A tongue",
+        "The worm's tongue",
+        "Its tongue"
+      ],
+      "distractors": [
+        "A baby sea snake",
+        "A garden hose",
+        "The worm's own tail"
+      ],
+      "fillIn": false,
+      "explanation": "The Alaskan Bull Worm it belongs to is far bigger than they expected.",
+      "tags": [
+        "sea-life",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-014",
+      "difficulty": "expert",
+      "prompt": "Which art collector is impressed by a sculpture that Squidward claims as his own?",
+      "answer": "Monty P. Moneybags",
+      "aliases": [
+        "Moneybags",
+        "Monty Moneybags"
+      ],
+      "distractors": [
+        "Squilliam Fancyson",
+        "Don Grouper",
+        "Colonel Carper"
+      ],
+      "fillIn": true,
+      "explanation": "The statue was really made by SpongeBob, Squidward's only student.",
+      "tags": [
+        "characters",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-x-015",
+      "difficulty": "expert",
+      "prompt": "SpongeBob's essay in \"Procrastination\" is about what not to do at which road feature?",
+      "answer": "A stoplight",
+      "aliases": [
+        "Stoplight",
+        "Traffic light",
+        "Traffic lights",
+        "Red light",
+        "Stop light"
+      ],
+      "distractors": [
+        "A roundabout",
+        "A toll booth",
+        "A crosswalk"
+      ],
+      "fillIn": true,
+      "explanation": "The paper has to be 800 words long, and he puts it off all night.",
+      "tags": [
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-016",
+      "difficulty": "expert",
+      "prompt": "Which kind of doctor does Plankton pretend to be in \"Fear of a Krabby Patty\"?",
+      "answer": "A psychiatrist",
+      "aliases": [
+        "Psychiatrist",
+        "Therapist",
+        "Psychologist",
+        "Psychotherapist",
+        "Shrink"
+      ],
+      "distractors": [
+        "A dentist",
+        "A surgeon",
+        "An eye doctor"
+      ],
+      "fillIn": true,
+      "explanation": "He calls himself Dr. Peter Lankton, a name that is easy to see through.",
+      "tags": [
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-x-017",
+      "difficulty": "expert",
+      "prompt": "What does Plankton call the gift shop he opens after claiming to give up stealing in \"New Leaf\"?",
+      "answer": "The Chumporium",
+      "aliases": [
+        "Chumporium"
+      ],
+      "distractors": [
+        "The Kuddly Krab",
+        "Krabby O' Mondays",
+        "Chum Caverns"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs refuses to believe that his rival has really changed.",
+      "tags": [
+        "plankton",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-x-018",
+      "difficulty": "expert",
+      "prompt": "What nickname do dishonest strangers give SpongeBob when he loses his memory in a 2008 special?",
+      "answer": "CheeseHead BrownPants",
+      "aliases": [
+        "Cheese Head Brown Pants",
+        "Cheesehead"
+      ],
+      "distractors": [
+        "Pinhead Larry",
+        "Dirty Dan",
+        "SpongeBuck"
+      ],
+      "fillIn": false,
+      "explanation": "They use the name to trick him out of his belongings.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-019",
+      "difficulty": "expert",
+      "prompt": "Which ancient ruler does Patrick seem to be descended from in \"Rule of Dumb\"?",
+      "answer": "King Amoeba",
+      "aliases": [],
+      "distractors": [
+        "King Neptune",
+        "King Poseidon",
+        "King Triton"
+      ],
+      "fillIn": true,
+      "explanation": "It is later revealed that Gary is the rightful king.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-020",
+      "difficulty": "expert",
+      "prompt": "Which accident-prone cousin of SpongeBob destroys Plankton's restaurant on his first job there?",
+      "answer": "Stanley",
+      "aliases": [
+        "Stanley S. SquarePants",
+        "Stanley SquarePants"
+      ],
+      "distractors": [
+        "BlackJack",
+        "SpongeBuck",
+        "Harold"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs had sent him to work there on purpose.",
+      "tags": [
+        "characters",
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-x-021",
+      "difficulty": "expert",
+      "prompt": "Which thug does SpongeBob invent, before meeting him for real, to explain a black eye?",
+      "answer": "Jack M. Crazyfish",
+      "aliases": [
+        "Jack Crazyfish"
+      ],
+      "distractors": [
+        "Flats the Flounder",
+        "Sticky Fins Whiting",
+        "Dorsal Dan"
+      ],
+      "fillIn": true,
+      "explanation": "He really hurt himself while opening a tube of toothpaste.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-022",
+      "difficulty": "expert",
+      "prompt": "What is the name of the scary roller coaster in \"Roller Cowards\"?",
+      "answer": "The Fiery Fist O' Pain",
+      "aliases": [
+        "Fiery Fist of Pain",
+        "Fiery Fist"
+      ],
+      "distractors": [
+        "The Tunnel of Glove",
+        "The Rock Bottom Plunge",
+        "The Main Drain"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob and Patrick keep finding excuses to put off riding it.",
+      "tags": [
+        "objects",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-x-023",
+      "difficulty": "expert",
+      "prompt": "What name do all of Gordon's Viking crewmen share in \"Dear Vikings\"?",
+      "answer": "Olaf",
+      "aliases": [],
+      "distractors": [
+        "Erik",
+        "Sven",
+        "Thor"
+      ],
+      "fillIn": true,
+      "explanation": "The Vikings have kidnapped SpongeBob and Squidward.",
+      "tags": [
+        "characters",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-024",
+      "difficulty": "expert",
+      "prompt": "On which prison island do SpongeBob and Patrick land by mistake instead of at summer camp?",
+      "answer": "Inferno Island",
+      "aliases": [],
+      "distractors": [
+        "Sun Fun Island",
+        "Karate Island",
+        "Mussel Beach"
+      ],
+      "fillIn": true,
+      "explanation": "They think the tough warden is a camp leader and have a wonderful time.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-025",
+      "difficulty": "expert",
+      "prompt": "In \"Friend or Foe\", which popular burger stand did young Mr. Krabs and Plankton visit before going into business themselves?",
+      "answer": "Stinky's Burgers",
+      "aliases": [
+        "Stinky's",
+        "Stinky Burgers",
+        "Stinkys Burgers"
+      ],
+      "distractors": [
+        "Weenie Hut Jr.'s",
+        "The Krusty Kantina",
+        "Goofy Goober's"
+      ],
+      "fillIn": true,
+      "explanation": "After Stinky refuses to serve them like everyone else, the two friends decide to make their own burger.",
+      "tags": [
+        "krusty-krab",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-026",
+      "difficulty": "expert",
+      "prompt": "Which clay-animated monster attacks the sled racers in \"Frozen Face-Off\"?",
+      "answer": "The Abominable Snow Mollusk",
+      "aliases": [
+        "Snow mollusk",
+        "Abominable Snow Mollusc"
+      ],
+      "distractors": [
+        "The Yeti Crab",
+        "The Alaskan Bull Worm",
+        "The sea bear"
+      ],
+      "fillIn": true,
+      "explanation": "The creature looks rather like an octopus.",
+      "tags": [
+        "sea-life",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-027",
+      "difficulty": "expert",
+      "prompt": "Which fictional element makes people mean when Plankton bakes it into fruitcakes for Christmas?",
+      "answer": "Jerktonium",
+      "aliases": [],
+      "distractors": [
+        "Kryptonite",
+        "Vibranium",
+        "Unobtainium"
+      ],
+      "fillIn": true,
+      "explanation": "When SpongeBob tastes one of the fruitcakes, it has no effect on him.",
+      "tags": [
+        "plankton",
+        "objects"
+      ]
+    },
+    {
+      "id": "bob-x-028",
+      "difficulty": "expert",
+      "prompt": "What kind of creature is Spot, the pet that Plankton adopts in \"Plankton's Pet\"?",
+      "answer": "An amoeba",
+      "aliases": [
+        "Amoeba",
+        "Ameba"
+      ],
+      "distractors": [
+        "A flea",
+        "A sea slug",
+        "A tardigrade"
+      ],
+      "fillIn": true,
+      "explanation": "Although he is microscopic, Spot behaves very much like a puppy.",
+      "tags": [
+        "plankton",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-x-029",
+      "difficulty": "expert",
+      "prompt": "What was the Old West town called where SpongeBob's ancestor becomes sheriff in \"Pest of the West\"?",
+      "answer": "Dead Eye Gulch",
+      "aliases": [
+        "Deadeye Gulch",
+        "Dead Eye"
+      ],
+      "distractors": [
+        "Rock Bottom",
+        "Shell City",
+        "New Kelp City"
+      ],
+      "fillIn": true,
+      "explanation": "Sandy reads that SpongeBuck saved the whole town back in the Old West.",
+      "tags": [
+        "places",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-030",
+      "difficulty": "expert",
+      "prompt": "Which man's first name was combined with \"squid\" to create the name Squidward?",
+      "answer": "Edward",
+      "aliases": [
+        "Ed"
+      ],
+      "distractors": [
+        "Leonard",
+        "Bernard",
+        "Richard"
+      ],
+      "fillIn": true,
+      "explanation": "Actor Rodger Bumpass said that \"Octoward\" just did not work.",
+      "tags": [
+        "behind-the-scenes",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-031",
+      "difficulty": "expert",
+      "prompt": "To which animal phylum do real sea sponges, SpongeBob's wild relatives, belong?",
+      "answer": "Porifera",
+      "aliases": [
+        "Poriferans",
+        "Poriferan"
+      ],
+      "distractors": [
+        "Cnidaria",
+        "Mollusca",
+        "Annelida"
+      ],
+      "fillIn": true,
+      "explanation": "Real ones feed by filtering tiny bits of food out of the water.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-x-032",
+      "difficulty": "expert",
+      "prompt": "Which type of tiny crustacean is Plankton?",
+      "answer": "Copepod",
+      "aliases": [
+        "A copepod"
+      ],
+      "distractors": [
+        "Krill",
+        "Barnacle",
+        "Isopod"
+      ],
+      "fillIn": true,
+      "explanation": "Real animals of this group are a major part of the ocean's drifting life.",
+      "tags": [
+        "sea-life",
+        "plankton"
+      ]
+    },
+    {
+      "id": "bob-x-033",
+      "difficulty": "expert",
+      "prompt": "What kind of organism, described in 2011, was given the scientific name Spongiforma squarepantsii?",
+      "answer": "A mushroom",
+      "aliases": [
+        "Mushroom",
+        "Fungus",
+        "A fungus"
+      ],
+      "distractors": [
+        "A sea sponge",
+        "A beetle",
+        "An orchid"
+      ],
+      "fillIn": true,
+      "explanation": "It was found in the rainforest of Borneo and looks like a small orange sponge.",
+      "tags": [
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-x-034",
+      "difficulty": "expert",
+      "prompt": "In which part of Los Angeles does Patchy the Pirate live?",
+      "answer": "Encino",
+      "aliases": [],
+      "distractors": [
+        "Venice",
+        "Hollywood",
+        "Bel Air"
+      ],
+      "fillIn": true,
+      "explanation": "The whole neighborhood goes missing in the special \"Atlantis SquarePantis\".",
+      "tags": [
+        "places",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-035",
+      "difficulty": "expert",
+      "prompt": "What is the name of the rough bar where bubble-blowing is forbidden in the 2004 film?",
+      "answer": "The Thug Tug",
+      "aliases": [
+        "Thug Tug"
+      ],
+      "distractors": [
+        "The Salty Spitoon",
+        "The Slop Pail",
+        "The Bubble Bowl"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob and Patrick sneak in to get back the key to their stolen vehicle.",
+      "tags": [
+        "movies",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Twisted Sister song was rewritten as \"Goofy Goober Rock\" for the 2004 film?",
+      "answer": "I Wanna Rock",
+      "aliases": [
+        "I Want to Rock"
+      ],
+      "distractors": [
+        "We're Not Gonna Take It",
+        "The Price",
+        "Burn in Hell"
+      ],
+      "fillIn": true,
+      "explanation": "Jim Wise provides SpongeBob's singing voice for the number.",
+      "tags": [
+        "movies",
+        "music"
+      ]
+    },
+    {
+      "id": "bob-x-037",
+      "difficulty": "expert",
+      "prompt": "How many days does King Neptune finally allow for SpongeBob's quest in the 2004 film?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Eight",
+        "Twelve"
+      ],
+      "fillIn": true,
+      "explanation": "He first offers ten, but Patrick foolishly bargains the number down.",
+      "tags": [
+        "movies"
+      ]
+    },
+    {
+      "id": "bob-x-038",
+      "difficulty": "expert",
+      "prompt": "What kind of animal is Bubbles, who watches over the universe in Sponge Out of Water (2015)?",
+      "answer": "A dolphin",
+      "aliases": [
+        "Dolphin",
+        "Bottlenose dolphin"
+      ],
+      "distractors": [
+        "A pufferfish",
+        "A sea turtle",
+        "A walrus"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob accidentally gets him fired when two planets collide.",
+      "tags": [
+        "movies",
+        "sea-life"
+      ]
+    },
+    {
+      "id": "bob-x-039",
+      "difficulty": "expert",
+      "prompt": "What is the name of the robot who drives SpongeBob and Patrick in Sponge on the Run (2020)?",
+      "answer": "Otto",
+      "aliases": [],
+      "distractors": [
+        "Cashina",
+        "Sage",
+        "Chancellor"
+      ],
+      "fillIn": true,
+      "explanation": "Sandy built the machine, which is voiced by Awkwafina.",
+      "tags": [
+        "movies",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-040",
+      "difficulty": "expert",
+      "prompt": "What is the name of the egg that is a class science project in \"New Student Starfish\"?",
+      "answer": "Roger",
+      "aliases": [],
+      "distractors": [
+        "Rocky",
+        "Spot",
+        "Kevin"
+      ],
+      "fillIn": true,
+      "explanation": "Saving it helps SpongeBob and Patrick make friends again after a fight.",
+      "tags": [
+        "objects",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-041",
+      "difficulty": "expert",
+      "prompt": "What is SpongeBob doing on stage when he becomes the hit of the talent show in \"Culture Shock\"?",
+      "answer": "Mopping the floor",
+      "aliases": [
+        "Mopping",
+        "Cleaning",
+        "Cleaning up",
+        "Cleaning the stage",
+        "Mopping up",
+        "Mopping the stage",
+        "Cleaning the floor"
+      ],
+      "distractors": [
+        "Juggling spatulas",
+        "Singing a love song",
+        "Telling jokes"
+      ],
+      "fillIn": false,
+      "explanation": "The mess came from tomatoes thrown at Squidward's dance act.",
+      "tags": [
+        "episodes",
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-x-042",
+      "difficulty": "expert",
+      "prompt": "Which superhero does Squidward become when he helps Mermaid Man fight E.V.I.L.?",
+      "answer": "Captain Magma",
+      "aliases": [],
+      "distractors": [
+        "The Quickster",
+        "The Elastic Waistband",
+        "Miss Appear"
+      ],
+      "fillIn": true,
+      "explanation": "He shouts \"Krakatoa!\" to make lava shoot out.",
+      "tags": [
+        "superheroes"
+      ]
+    },
+    {
+      "id": "bob-x-043",
+      "difficulty": "expert",
+      "prompt": "Which vain ruler has SpongeBob's pet kidnapped in Sponge on the Run (2020)?",
+      "answer": "King Poseidon",
+      "aliases": [
+        "Poseidon"
+      ],
+      "distractors": [
+        "King Neptune",
+        "King Amoeba",
+        "Lord Royal Highness"
+      ],
+      "fillIn": true,
+      "explanation": "He uses snail slime on his face to keep looking young.",
+      "tags": [
+        "movies",
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-044",
+      "difficulty": "expert",
+      "prompt": "Which catchy tune gets stuck in SpongeBob's head in the episode \"Earworm\"?",
+      "answer": "Musical Doodle",
+      "aliases": [],
+      "distractors": [
+        "Sweet Victory",
+        "Bikini Bottom Boogie",
+        "Ocean Man"
+      ],
+      "fillIn": true,
+      "explanation": "His friends try to drive it out by playing him other tunes.",
+      "tags": [
+        "music",
+        "episodes"
+      ]
+    },
+    {
+      "id": "bob-x-045",
+      "difficulty": "expert",
+      "prompt": "Which karate master trains Sandy for the \"blacker belt\" in \"The Way of the Sponge\"?",
+      "answer": "Fuzzy Acorns",
+      "aliases": [
+        "Master Fuzzy Acorns"
+      ],
+      "distractors": [
+        "Master Udon",
+        "Tony Fast Jr.",
+        "Colonel Carper"
+      ],
+      "fillIn": true,
+      "explanation": "SpongeBob beats him by accident while working at the restaurant.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "bob-x-046",
+      "difficulty": "expert",
+      "prompt": "What is the name of the wrecked ship that SpongeBob and Patrick find and make their secret hideout?",
+      "answer": "The Mauna Loa",
+      "aliases": [
+        "Mauna Loa"
+      ],
+      "distractors": [
+        "The Thug Tug",
+        "The Flying Dutchman",
+        "The Bounty"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs finds out about the hideout and turns the wreck into a ride to make money.",
+      "tags": [
+        "objects",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-x-047",
+      "difficulty": "expert",
+      "prompt": "Which film star voiced the surfing guru Jack Kahuna Laguna in a 2009 special?",
+      "answer": "Johnny Depp",
+      "aliases": [
+        "Depp"
+      ],
+      "distractors": [
+        "Matthew McConaughey",
+        "Owen Wilson",
+        "Patrick Swayze"
+      ],
+      "fillIn": true,
+      "explanation": "His character teaches SpongeBob and friends to surf so they can get home.",
+      "tags": [
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "bob-x-048",
+      "difficulty": "expert",
+      "prompt": "According to \"Krusty Krab Training Video\", what was the building before Mr. Krabs made it a restaurant?",
+      "answer": "A retirement home",
+      "aliases": [
+        "Retirement home",
+        "Nursing home",
+        "Rest home",
+        "Bankrupt retirement home",
+        "Old folks' home"
+      ],
+      "distractors": [
+        "A police station",
+        "A toy factory",
+        "A fish market"
+      ],
+      "fillIn": true,
+      "explanation": "Mr. Krabs took it over after it had gone bankrupt.",
+      "tags": [
+        "krusty-krab",
+        "places"
+      ]
+    },
+    {
+      "id": "bob-x-049",
+      "difficulty": "expert",
+      "prompt": "Which made-up anniversary does the Krusty Krab celebrate in \"Truth or Square\"?",
+      "answer": "Its eleventy-seventh",
+      "aliases": [
+        "Eleventy-seventh",
+        "Eleventy seven",
+        "117th"
+      ],
+      "distractors": [
+        "Its umpteenth",
+        "Its zillionth",
+        "Its eleven-hundredth"
+      ],
+      "fillIn": false,
+      "explanation": "SpongeBob's friends get trapped in the freezer and look back on old times while crawling out through the air vents.",
+      "tags": [
+        "krusty-krab"
+      ]
+    },
+    {
+      "id": "bob-x-050",
+      "difficulty": "expert",
+      "prompt": "Which Edgar Allan Poe story is echoed in \"Squeaky Boots\", when Mr. Krabs is haunted by a noise?",
+      "answer": "The Tell-Tale Heart",
+      "aliases": [
+        "Tell Tale Heart"
+      ],
+      "distractors": [
+        "The Black Cat",
+        "The Raven",
+        "The Pit and the Pendulum"
+      ],
+      "fillIn": true,
+      "explanation": "He buries the boots under the floor, but his guilt makes him hear them everywhere.",
+      "tags": [
+        "episodes",
+        "objects"
+      ]
+    }
+  ]
+}

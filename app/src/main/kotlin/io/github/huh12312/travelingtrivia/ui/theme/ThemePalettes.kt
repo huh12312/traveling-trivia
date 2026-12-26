@@ -3,29 +3,38 @@ package io.github.huh12312.travelingtrivia.ui.theme
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AcUnit
 import androidx.compose.material.icons.rounded.AccountBalance
+import androidx.compose.material.icons.rounded.Air
 import androidx.compose.material.icons.rounded.Album
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoFixHigh
 import androidx.compose.material.icons.rounded.Bedtime
 import androidx.compose.material.icons.rounded.Biotech
 import androidx.compose.material.icons.rounded.Bolt
+import androidx.compose.material.icons.rounded.BubbleChart
 import androidx.compose.material.icons.rounded.BusinessCenter
 import androidx.compose.material.icons.rounded.Castle
 import androidx.compose.material.icons.rounded.Cottage
 import androidx.compose.material.icons.rounded.CrueltyFree
 import androidx.compose.material.icons.rounded.Cyclone
 import androidx.compose.material.icons.rounded.Devices
+import androidx.compose.material.icons.rounded.Egg
 import androidx.compose.material.icons.rounded.Explore
+import androidx.compose.material.icons.rounded.Fence
+import androidx.compose.material.icons.rounded.Flare
+import androidx.compose.material.icons.rounded.FlashlightOn
+import androidx.compose.material.icons.rounded.Forest
 import androidx.compose.material.icons.rounded.Fort
 import androidx.compose.material.icons.rounded.Forum
 import androidx.compose.material.icons.rounded.Gamepad
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.HistoryEdu
+import androidx.compose.material.icons.rounded.HowToVote
 import androidx.compose.material.icons.rounded.Hub
 import androidx.compose.material.icons.rounded.Landscape
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.LocalCafe
 import androidx.compose.material.icons.rounded.LocationCity
+import androidx.compose.material.icons.rounded.Map
 import androidx.compose.material.icons.rounded.Memory
 import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.MonitorHeart
@@ -33,6 +42,7 @@ import androidx.compose.material.icons.rounded.Movie
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Pets
+import androidx.compose.material.icons.rounded.Piano
 import androidx.compose.material.icons.rounded.Print
 import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.Radio
@@ -45,6 +55,7 @@ import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.Shield
 import androidx.compose.material.icons.rounded.SmartToy
 import androidx.compose.material.icons.rounded.Speaker
+import androidx.compose.material.icons.rounded.SportsBasketball
 import androidx.compose.material.icons.rounded.SportsEsports
 import androidx.compose.material.icons.rounded.SportsFootball
 import androidx.compose.material.icons.rounded.SportsScore
@@ -55,6 +66,9 @@ import androidx.compose.material.icons.rounded.Stars
 import androidx.compose.material.icons.rounded.Terminal
 import androidx.compose.material.icons.rounded.TheaterComedy
 import androidx.compose.material.icons.rounded.Thunderstorm
+import androidx.compose.material.icons.rounded.Translate
+import androidx.compose.material.icons.rounded.Videocam
+import androidx.compose.material.icons.rounded.ViewInAr
 import androidx.compose.material.icons.rounded.Weekend
 import androidx.compose.material.icons.rounded.Whatshot
 import androidx.compose.runtime.Immutable
@@ -161,6 +175,20 @@ class ThemePalettes private constructor(private val byId: Map<String, ThemePalet
             "bluey" to Curated(0xFFA6CBFF, 0xFF2F6FB5, 0xFF14233F, 0xFFFFE3B8, Icons.Rounded.Cottage),
             "the-mummy" to Curated(0xFFBFBBA3, 0xFF7A6A3A, 0xFF2A2418, 0xFFF4E6C2, Icons.Rounded.Explore),
             "corporate-jargon" to Curated(0xFF2693FF, 0xFF1D5FBF, 0xFF121E3A, 0xFFFFDDB8, Icons.Rounded.Forum),
+            "studio-ghibli" to Curated(0xFF30BA3C, 0xFF2F6B3A, 0xFF1B2A1E, 0xFFF3E9C6, Icons.Rounded.Forest),
+            "avatar-the-last-airbender" to Curated(0xFFF3F6FF, 0xFFA8501A, 0xFF2B1A12, 0xFFDCE9F5, Icons.Rounded.Air),
+            "spongebob" to Curated(0xFF24F684, 0xFF0B7A4B, 0xFF0F2A2A, 0xFFFFE49A, Icons.Rounded.BubbleChart),
+            "jurassic-park" to Curated(0xFF9CFF2A, 0xFF3F6212, 0xFF1F2414, 0xFFFFC857, Icons.Rounded.Fence),
+            "indiana-jones" to Curated(0xFFFFFFDE, 0xFF7A4A22, 0xFF2A1C12, 0xFFF2DDB0, Icons.Rounded.Map),
+            "movies-90s" to Curated(0xFF00CFE1, 0xFF6A2FA0, 0xFF1C1638, 0xFF9BF0F2, Icons.Rounded.Videocam),
+            "star-trek" to Curated(0xFF06C9AE, 0xFF1D4E8C, 0xFF101F2B, 0xFFF4E9C8, Icons.Rounded.Flare),
+            "stranger-things" to Curated(0xFFFFFF87, 0xFF8E1B1B, 0xFF1E1418, 0xFFFFF3A6, Icons.Rounded.FlashlightOn),
+            "minecraft" to Curated(0xFF87DB4B, 0xFF4F5A63, 0xFF20262B, 0xFFFFD98A, Icons.Rounded.ViewInAr),
+            "the-beatles" to Curated(0xFF45C3FF, 0xFF2B4C9B, 0xFF161B36, 0xFFFFE066, Icons.Rounded.Piano),
+            "nba" to Curated(0xFFFFAE1E, 0xFFA8430F, 0xFF2B1810, 0xFFFFD9A0, Icons.Rounded.SportsBasketball),
+            "dinosaurs" to Curated(0xFF63A812, 0xFF4A6B0F, 0xFF23281A, 0xFFF4D27A, Icons.Rounded.Egg),
+            "us-presidents" to Curated(0xFF0CB1FC, 0xFF1F3F7A, 0xFF141C33, 0xFFF4EBD0, Icons.Rounded.HowToVote),
+            "words-and-language" to Curated(0xFFFF28FF, 0xFFA0238F, 0xFF2A1633, 0xFFFFF1C9, Icons.Rounded.Translate),
         )
 
         /** The bundled themes with a look of their own. */

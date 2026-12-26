@@ -1,0 +1,3808 @@
+{
+  "id": "star-trek",
+  "name": "Star Trek",
+  "category": "tv",
+  "description": "Captains, crews, aliens and starships from the Star Trek series and films.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trek-e-001",
+      "difficulty": "easy",
+      "prompt": "What nickname does Captain Kirk use for Dr. Leonard McCoy in the original series?",
+      "answer": "Bones",
+      "aliases": [],
+      "distractors": [
+        "Sparks",
+        "Ace",
+        "Skip"
+      ],
+      "fillIn": true,
+      "explanation": "DeForest Kelley played McCoy in the series and in its six films.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-002",
+      "difficulty": "easy",
+      "prompt": "What is the machine that beams people between the Enterprise and a planet called?",
+      "answer": "The transporter",
+      "aliases": [
+        "Transporter beam"
+      ],
+      "distractors": [
+        "The turbolift",
+        "The tractor beam",
+        "The tricorder"
+      ],
+      "fillIn": true,
+      "explanation": "It spared the original series the cost of showing the ship land on a new planet every week.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-003",
+      "difficulty": "easy",
+      "prompt": "What color is Mr. Spock's blood?",
+      "answer": "Green",
+      "aliases": [],
+      "distractors": [
+        "Blue",
+        "Purple",
+        "Yellow"
+      ],
+      "fillIn": true,
+      "explanation": "Vulcan blood is based on copper rather than iron.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-004",
+      "difficulty": "easy",
+      "prompt": "Which small, furry, purring creatures breed out of control in a famous original series episode?",
+      "answer": "Tribbles",
+      "aliases": [],
+      "distractors": [
+        "Sehlats",
+        "Ewoks",
+        "Targs"
+      ],
+      "fillIn": true,
+      "explanation": "They overrun a space station and then the Enterprise itself.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-005",
+      "difficulty": "easy",
+      "prompt": "Which shirt color became slang for a doomed minor character because of the original series?",
+      "answer": "Red",
+      "aliases": [
+        "Redshirt",
+        "Red shirt"
+      ],
+      "distractors": [
+        "Gold",
+        "Blue",
+        "White"
+      ],
+      "fillIn": true,
+      "explanation": "In the original series, security guards and engineers wore this color.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-006",
+      "difficulty": "easy",
+      "prompt": "What is the hand-held energy weapon that Starfleet crews can set to stun called?",
+      "answer": "A phaser",
+      "aliases": [
+        "Phaser pistol"
+      ],
+      "distractors": [
+        "A disruptor",
+        "A photon torpedo",
+        "A tricorder"
+      ],
+      "fillIn": true,
+      "explanation": "Larger versions are built into the ships themselves.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-007",
+      "difficulty": "easy",
+      "prompt": "Which word completes the Vulcan greeting that begins \"Live long and\"?",
+      "answer": "Prosper",
+      "aliases": [],
+      "distractors": [
+        "Endure",
+        "Flourish",
+        "Rejoice"
+      ],
+      "fillIn": true,
+      "explanation": "Leonard Nimoy took the hand gesture that goes with it from a Jewish blessing.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-008",
+      "difficulty": "easy",
+      "prompt": "Which chief engineer, played by James Doohan, keeps the original Enterprise running?",
+      "answer": "Scotty",
+      "aliases": [
+        "Montgomery Scott",
+        "Scott",
+        "Mr. Scott",
+        "Montgomery \"Scotty\" Scott"
+      ],
+      "distractors": [
+        "Sulu",
+        "Chekov",
+        "McCoy"
+      ],
+      "fillIn": true,
+      "explanation": "Doohan was Canadian and chose the character's Scottish accent himself.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-009",
+      "difficulty": "easy",
+      "prompt": "What is the faster-than-light engine system on Starfleet ships called?",
+      "answer": "Warp drive",
+      "aliases": [
+        "Warp",
+        "Warp engines",
+        "Warp engine"
+      ],
+      "distractors": [
+        "Hyperdrive",
+        "Impulse drive",
+        "Jump drive"
+      ],
+      "fillIn": true,
+      "explanation": "For slower travel, the ships use impulse engines.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-010",
+      "difficulty": "easy",
+      "prompt": "How many years is the Enterprise's mission meant to last, according to the original opening narration?",
+      "answer": "Five",
+      "aliases": [
+        "Five years"
+      ],
+      "distractors": [
+        "Three",
+        "Seven",
+        "Ten"
+      ],
+      "fillIn": true,
+      "explanation": "William Shatner speaks the words over the opening titles.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-e-011",
+      "difficulty": "easy",
+      "prompt": "Which animals does the crew bring forward through time in Star Trek IV: The Voyage Home?",
+      "answer": "Humpback whales",
+      "aliases": [
+        "Whales",
+        "Humpbacks"
+      ],
+      "distractors": [
+        "Dolphins",
+        "Sea turtles",
+        "Elephants"
+      ],
+      "fillIn": true,
+      "explanation": "The species is extinct in the crew's own century.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-e-012",
+      "difficulty": "easy",
+      "prompt": "Which villain hunts Kirk for revenge in Star Trek II (1982)?",
+      "answer": "Khan",
+      "aliases": [
+        "Khan Noonien Singh",
+        "Khan Singh"
+      ],
+      "distractors": [
+        "Kruge",
+        "Sybok",
+        "Shinzon"
+      ],
+      "fillIn": true,
+      "explanation": "Ricardo Montalban had first played him on television in 1967.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-e-013",
+      "difficulty": "easy",
+      "prompt": "Which American city does the crew visit after travelling back to 1986 in the fourth Star Trek film?",
+      "answer": "San Francisco",
+      "aliases": [
+        "San Fran"
+      ],
+      "distractors": [
+        "Los Angeles",
+        "Seattle",
+        "New York"
+      ],
+      "fillIn": true,
+      "explanation": "In Star Trek's future, Starfleet Headquarters is in the same city.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-e-014",
+      "difficulty": "easy",
+      "prompt": "What is the planet-transforming device stolen by the villain of Star Trek II (1982) called?",
+      "answer": "The Genesis Device",
+      "aliases": [
+        "Genesis",
+        "Project Genesis",
+        "Genesis Torpedo"
+      ],
+      "distractors": [
+        "The Doomsday Machine",
+        "The Tantalus Field",
+        "The Guardian of Forever"
+      ],
+      "fillIn": true,
+      "explanation": "It can make a lifeless world bloom, but would destroy any life already there.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-e-015",
+      "difficulty": "easy",
+      "prompt": "Which part of a 1980s computer does the chief engineer try to talk into in Star Trek IV?",
+      "answer": "The mouse",
+      "aliases": [
+        "Computer mouse"
+      ],
+      "distractors": [
+        "The keyboard",
+        "The floppy disk",
+        "The printer"
+      ],
+      "fillIn": true,
+      "explanation": "Told to use the keyboard instead, he calls it quaint.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-e-016",
+      "difficulty": "easy",
+      "prompt": "What is the full title of the first Star Trek film, released in 1979?",
+      "answer": "Star Trek: The Motion Picture",
+      "aliases": [
+        "The Motion Picture"
+      ],
+      "distractors": [
+        "Star Trek: The Voyage Home",
+        "Star Trek: The Final Frontier",
+        "Star Trek: First Contact"
+      ],
+      "fillIn": false,
+      "explanation": "Robert Wise directed it, and the main cast of the 1960s series returned.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-e-017",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Captain Jean-Luc Picard?",
+      "answer": "Patrick Stewart",
+      "aliases": [
+        "Sir Patrick Stewart"
+      ],
+      "distractors": [
+        "William Shatner",
+        "Avery Brooks",
+        "Scott Bakula"
+      ],
+      "fillIn": true,
+      "explanation": "The English actor had spent years with the Royal Shakespeare Company.",
+      "tags": [
+        "next-generation",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-e-018",
+      "difficulty": "easy",
+      "prompt": "Which blind engineer sees with the help of a visor in The Next Generation?",
+      "answer": "Geordi La Forge",
+      "aliases": [
+        "Geordi",
+        "La Forge",
+        "LaForge",
+        "Geordi LaForge"
+      ],
+      "distractors": [
+        "Miles O'Brien",
+        "Wesley Crusher",
+        "Reginald Barclay"
+      ],
+      "fillIn": true,
+      "explanation": "LeVar Burton played him.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-019",
+      "difficulty": "easy",
+      "prompt": "Which Klingon serves on the bridge of Captain Picard's Enterprise throughout The Next Generation?",
+      "answer": "Worf",
+      "aliases": [
+        "Lieutenant Worf",
+        "Mr. Worf"
+      ],
+      "distractors": [
+        "Gowron",
+        "Martok",
+        "Duras"
+      ],
+      "fillIn": true,
+      "explanation": "Michael Dorn also played him in Deep Space Nine.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-020",
+      "difficulty": "easy",
+      "prompt": "Which cybernetic species tells its victims that resistance is futile?",
+      "answer": "The Borg",
+      "aliases": [
+        "Borg Collective"
+      ],
+      "distractors": [
+        "The Romulans",
+        "The Cardassians",
+        "The Tholians"
+      ],
+      "fillIn": true,
+      "explanation": "They absorb other peoples and technology into a single collective mind.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-021",
+      "difficulty": "easy",
+      "prompt": "Which all-powerful trickster puts humanity on trial in the first Next Generation episode?",
+      "answer": "Q",
+      "aliases": [],
+      "distractors": [
+        "Trelane",
+        "Lore",
+        "Armus"
+      ],
+      "fillIn": false,
+      "explanation": "John de Lancie plays him, and he returns for the final episode.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-022",
+      "difficulty": "easy",
+      "prompt": "Which room on the Enterprise-D can imitate almost any place the crew asks for?",
+      "answer": "The holodeck",
+      "aliases": [],
+      "distractors": [
+        "The shuttlebay",
+        "The observation lounge",
+        "The arboretum"
+      ],
+      "fillIn": true,
+      "explanation": "Crew members use it for training as well as for fun.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-023",
+      "difficulty": "easy",
+      "prompt": "Which kind of hot tea is Captain Picard's usual order?",
+      "answer": "Earl Grey",
+      "aliases": [
+        "Earl Grey tea"
+      ],
+      "distractors": [
+        "Darjeeling",
+        "English Breakfast",
+        "Chamomile"
+      ],
+      "fillIn": true,
+      "explanation": "Picard usually makes a point of asking for it to be served hot.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-024",
+      "difficulty": "easy",
+      "prompt": "Who is the half-Betazoid counselor on the Enterprise-D?",
+      "answer": "Deanna Troi",
+      "aliases": [
+        "Troi",
+        "Deanna",
+        "Counselor Troi"
+      ],
+      "distractors": [
+        "Tasha Yar",
+        "Ro Laren",
+        "Alyssa Ogawa"
+      ],
+      "fillIn": true,
+      "explanation": "She can sense other people's emotions.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-025",
+      "difficulty": "easy",
+      "prompt": "Which Enterprise-D bartender does Whoopi Goldberg play?",
+      "answer": "Guinan",
+      "aliases": [],
+      "distractors": [
+        "Ro Laren",
+        "Leeta",
+        "Kasidy Yates"
+      ],
+      "fillIn": true,
+      "explanation": "The character joined the show at the start of its second season.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-026",
+      "difficulty": "easy",
+      "prompt": "Which machine makes meals appear on demand on the Enterprise-D?",
+      "answer": "The replicator",
+      "aliases": [
+        "Food replicator"
+      ],
+      "distractors": [
+        "The tricorder",
+        "The deflector dish",
+        "The turbolift"
+      ],
+      "fillIn": true,
+      "explanation": "It can make tools, clothes and spare parts too.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-027",
+      "difficulty": "easy",
+      "prompt": "What surname do the ship's doctor Beverly and her son Wesley share in The Next Generation?",
+      "answer": "Crusher",
+      "aliases": [],
+      "distractors": [
+        "Pulaski",
+        "Yar",
+        "Ogawa"
+      ],
+      "fillIn": true,
+      "explanation": "Gates McFadden and Wil Wheaton played the mother and son.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-028",
+      "difficulty": "easy",
+      "prompt": "What kind of animal is Data's pet Spot in The Next Generation?",
+      "answer": "A cat",
+      "aliases": [],
+      "distractors": [
+        "A dog",
+        "A parrot",
+        "A goldfish"
+      ],
+      "fillIn": true,
+      "explanation": "Data recites a poem he has written about Spot.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-e-029",
+      "difficulty": "easy",
+      "prompt": "Which species makes peaceful contact with humans at the end of Star Trek: First Contact?",
+      "answer": "The Vulcans",
+      "aliases": [],
+      "distractors": [
+        "The Klingons",
+        "The Romulans",
+        "The Betazoids"
+      ],
+      "fillIn": true,
+      "explanation": "Their ship lands after noticing the first human flight faster than light.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-e-030",
+      "difficulty": "easy",
+      "prompt": "What title is held by the villainess who leads the cyborgs in Star Trek: First Contact?",
+      "answer": "The Queen",
+      "aliases": [
+        "Borg Queen"
+      ],
+      "distractors": [
+        "The Empress",
+        "The Duchess",
+        "The Matriarch"
+      ],
+      "fillIn": true,
+      "explanation": "Alice Krige plays her in the 1996 film.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-e-031",
+      "difficulty": "easy",
+      "prompt": "What does Data have fitted in Star Trek Generations that makes him laugh and feel fear?",
+      "answer": "An emotion chip",
+      "aliases": [],
+      "distractors": [
+        "A mobile emitter",
+        "A universal translator",
+        "A phase inverter"
+      ],
+      "fillIn": true,
+      "explanation": "Data's creator had made it for him.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-e-032",
+      "difficulty": "easy",
+      "prompt": "What effect does the Ba'ku planet have on the people living there in Star Trek: Insurrection?",
+      "answer": "It keeps them young",
+      "aliases": [],
+      "distractors": [
+        "It makes them invisible",
+        "It lets them read minds",
+        "It makes them giants"
+      ],
+      "fillIn": false,
+      "explanation": "The cause is unusual radiation from the planet's rings.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-e-033",
+      "difficulty": "easy",
+      "prompt": "What happens to the Enterprise-D's saucer section in Star Trek Generations?",
+      "answer": "It crash-lands on a planet",
+      "aliases": [],
+      "distractors": [
+        "It is captured by Romulans",
+        "It falls into a star",
+        "It becomes a space station"
+      ],
+      "fillIn": false,
+      "explanation": "The crew separates it from the rest of the ship, which then explodes.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-e-034",
+      "difficulty": "easy",
+      "prompt": "Who is in command of the space station in Star Trek: Deep Space Nine?",
+      "answer": "Benjamin Sisko",
+      "aliases": [
+        "Sisko",
+        "Ben Sisko",
+        "Captain Sisko",
+        "Commander Sisko"
+      ],
+      "distractors": [
+        "Kathryn Janeway",
+        "Jonathan Archer",
+        "Edward Jellico"
+      ],
+      "fillIn": true,
+      "explanation": "Avery Brooks played him in all seven seasons.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-e-035",
+      "difficulty": "easy",
+      "prompt": "Who owns the most popular bar on Deep Space Nine?",
+      "answer": "Quark",
+      "aliases": [],
+      "distractors": [
+        "Morn",
+        "Vic Fontaine",
+        "Julian Bashir"
+      ],
+      "fillIn": true,
+      "explanation": "Armin Shimerman played the bar owner.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-e-036",
+      "difficulty": "easy",
+      "prompt": "Which shape-shifter is head of security on Deep Space Nine?",
+      "answer": "Odo",
+      "aliases": [
+        "Constable Odo"
+      ],
+      "distractors": [
+        "Miles O'Brien",
+        "Rom",
+        "Weyoun"
+      ],
+      "fillIn": true,
+      "explanation": "His natural form is a liquid. René Auberjonois played him.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-e-037",
+      "difficulty": "easy",
+      "prompt": "Which big-eared, money-loving species lives by the Rules of Acquisition?",
+      "answer": "The Ferengi",
+      "aliases": [
+        "Ferengis"
+      ],
+      "distractors": [
+        "The Bajorans",
+        "The Klingons",
+        "The Andorians"
+      ],
+      "fillIn": true,
+      "explanation": "There are 285 rules in all.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-e-038",
+      "difficulty": "easy",
+      "prompt": "What kind of shortcut through space makes Deep Space Nine so important?",
+      "answer": "A wormhole",
+      "aliases": [
+        "Bajoran wormhole",
+        "Stable wormhole"
+      ],
+      "distractors": [
+        "A black hole",
+        "A nebula",
+        "An asteroid belt"
+      ],
+      "fillIn": true,
+      "explanation": "It leads to the distant Gamma Quadrant.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-e-039",
+      "difficulty": "easy",
+      "prompt": "Who is the captain in Star Trek: Voyager?",
+      "answer": "Kathryn Janeway",
+      "aliases": [
+        "Janeway",
+        "Captain Janeway"
+      ],
+      "distractors": [
+        "Benjamin Sisko",
+        "Kira Nerys",
+        "Philippa Georgiou"
+      ],
+      "fillIn": true,
+      "explanation": "Kate Mulgrew played her in all seven seasons.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-e-040",
+      "difficulty": "easy",
+      "prompt": "Which former drone with a number for a name joins Voyager's crew in season four?",
+      "answer": "Seven of Nine",
+      "aliases": [
+        "Seven"
+      ],
+      "distractors": [
+        "Third of Five",
+        "Locutus",
+        "Icheb"
+      ],
+      "fillIn": true,
+      "explanation": "Jeri Ryan played her.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-e-041",
+      "difficulty": "easy",
+      "prompt": "What do Voyager's crew call their holographic medical officer?",
+      "answer": "The Doctor",
+      "aliases": [
+        "Doc",
+        "EMH",
+        "Emergency Medical Hologram"
+      ],
+      "distractors": [
+        "The Professor",
+        "The Surgeon",
+        "The Medic"
+      ],
+      "fillIn": true,
+      "explanation": "Robert Picardo played the character, a computer program meant only for emergencies.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-e-042",
+      "difficulty": "easy",
+      "prompt": "In which quarter of the galaxy is Voyager stranded?",
+      "answer": "The Delta Quadrant",
+      "aliases": [
+        "Delta"
+      ],
+      "distractors": [
+        "The Alpha Quadrant",
+        "The Beta Quadrant",
+        "The Gamma Quadrant"
+      ],
+      "fillIn": false,
+      "explanation": "Getting home was expected to take about 75 years.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-e-043",
+      "difficulty": "easy",
+      "prompt": "Who is the captain in the series Star Trek: Enterprise?",
+      "answer": "Jonathan Archer",
+      "aliases": [
+        "Archer",
+        "Captain Archer",
+        "Jon Archer"
+      ],
+      "distractors": [
+        "Christopher Pike",
+        "Benjamin Sisko",
+        "Jean-Luc Picard"
+      ],
+      "fillIn": true,
+      "explanation": "Scott Bakula played him in a series set about a century before the original.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-e-044",
+      "difficulty": "easy",
+      "prompt": "Which actor plays James T. Kirk in the 2009 film Star Trek?",
+      "answer": "Chris Pine",
+      "aliases": [
+        "Christopher Pine"
+      ],
+      "distractors": [
+        "Zachary Quinto",
+        "Karl Urban",
+        "Anton Yelchin"
+      ],
+      "fillIn": false,
+      "explanation": "He returned to the role in the sequels of 2013 and 2016.",
+      "tags": [
+        "reboot-films",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-e-045",
+      "difficulty": "easy",
+      "prompt": "Who directed the 2009 film Star Trek?",
+      "answer": "J. J. Abrams",
+      "aliases": [
+        "JJ Abrams",
+        "Abrams"
+      ],
+      "distractors": [
+        "Justin Lin",
+        "Nicholas Meyer",
+        "Christopher Nolan"
+      ],
+      "fillIn": true,
+      "explanation": "He also directed its 2013 sequel, while Justin Lin made the 2016 film.",
+      "tags": [
+        "reboot-films",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-e-046",
+      "difficulty": "easy",
+      "prompt": "Which classic American car does the young Kirk send over a cliff in the 2009 film Star Trek?",
+      "answer": "Chevrolet Corvette",
+      "aliases": [
+        "Corvette",
+        "Chevy Corvette",
+        "Corvette Sting Ray",
+        "Corvette Stingray"
+      ],
+      "distractors": [
+        "Ford Mustang",
+        "Ford Thunderbird",
+        "Pontiac Firebird"
+      ],
+      "fillIn": true,
+      "explanation": "Kirk, still a boy, jumps clear at the last moment.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-e-047",
+      "difficulty": "easy",
+      "prompt": "What is the title of the Star Trek film released in 2016?",
+      "answer": "Star Trek Beyond",
+      "aliases": [
+        "Beyond"
+      ],
+      "distractors": [
+        "Star Trek Into Darkness",
+        "Star Trek: Nemesis",
+        "Star Trek: Insurrection"
+      ],
+      "fillIn": true,
+      "explanation": "Justin Lin directed it.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-e-048",
+      "difficulty": "easy",
+      "prompt": "Who is captain of the Enterprise in Star Trek: Strange New Worlds?",
+      "answer": "Christopher Pike",
+      "aliases": [
+        "Pike",
+        "Captain Pike",
+        "Chris Pike"
+      ],
+      "distractors": [
+        "Gabriel Lorca",
+        "Carol Freeman",
+        "Jonathan Archer"
+      ],
+      "fillIn": false,
+      "explanation": "Anson Mount plays him, but the character dates back to the very first Star Trek pilot.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-e-049",
+      "difficulty": "easy",
+      "prompt": "What kind of show is Star Trek: Lower Decks?",
+      "answer": "An animated comedy",
+      "aliases": [],
+      "distractors": [
+        "A live-action musical",
+        "A courtroom drama",
+        "A puppet show"
+      ],
+      "fillIn": false,
+      "explanation": "It follows junior crew members who do the less glamorous jobs.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-e-050",
+      "difficulty": "easy",
+      "prompt": "What does the family estate of the retired Starfleet officer at the heart of Star Trek: Picard produce?",
+      "answer": "Wine",
+      "aliases": [],
+      "distractors": [
+        "Cheese",
+        "Olive oil",
+        "Perfume"
+      ],
+      "fillIn": true,
+      "explanation": "Château Picard is a vineyard in France.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-m-001",
+      "difficulty": "medium",
+      "prompt": "What does the T stand for in James T. Kirk?",
+      "answer": "Tiberius",
+      "aliases": [],
+      "distractors": [
+        "Thaddeus",
+        "Theodore",
+        "Titus"
+      ],
+      "fillIn": true,
+      "explanation": "The name was first spoken in the animated Star Trek series of the 1970s.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-002",
+      "difficulty": "medium",
+      "prompt": "Which young Russian officer joins the original series in its second season?",
+      "answer": "Pavel Chekov",
+      "aliases": [
+        "Chekov",
+        "Chekhov",
+        "Pavel Chekhov",
+        "Ensign Chekov"
+      ],
+      "distractors": [
+        "Kevin Riley",
+        "Hikaru Sulu",
+        "Vincent DeSalle"
+      ],
+      "fillIn": true,
+      "explanation": "Walter Koenig played the navigator.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-003",
+      "difficulty": "medium",
+      "prompt": "Which facial feature marks out the other Spock in \"Mirror, Mirror\"?",
+      "answer": "A beard",
+      "aliases": [
+        "Goatee",
+        "A goatee beard"
+      ],
+      "distractors": [
+        "A scar",
+        "An eyepatch",
+        "A tattoo"
+      ],
+      "fillIn": true,
+      "explanation": "The episode introduced a parallel universe that later series returned to.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-004",
+      "difficulty": "medium",
+      "prompt": "What is the name of the sleeper ship found drifting in \"Space Seed\"?",
+      "answer": "SS Botany Bay",
+      "aliases": [
+        "Botany Bay"
+      ],
+      "distractors": [
+        "SS Valiant",
+        "SS Beagle",
+        "USS Constellation"
+      ],
+      "fillIn": true,
+      "explanation": "Its passengers are genetically engineered people who left Earth in the 1990s.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-005",
+      "difficulty": "medium",
+      "prompt": "Which reptilian alien does Kirk fight on a rocky world in \"Arena\"?",
+      "answer": "A Gorn",
+      "aliases": [],
+      "distractors": [
+        "A Tholian",
+        "A Mugato",
+        "A Horta"
+      ],
+      "fillIn": true,
+      "explanation": "Kirk wins with a home-made cannon and then spares his opponent.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-006",
+      "difficulty": "medium",
+      "prompt": "Who runs the 1930s mission for the poor in \"The City on the Edge of Forever\"?",
+      "answer": "Edith Keeler",
+      "aliases": [
+        "Keeler",
+        "Edith",
+        "Sister Edith Keeler"
+      ],
+      "distractors": [
+        "Janice Lester",
+        "Roberta Lincoln",
+        "Carolyn Palamas"
+      ],
+      "fillIn": true,
+      "explanation": "Joan Collins played her as a guest star.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-007",
+      "difficulty": "medium",
+      "prompt": "What do Vulcans call the powerful urge to take a mate that returns every seven years?",
+      "answer": "Pon farr",
+      "aliases": [],
+      "distractors": [
+        "Kolinahr",
+        "Kal-toh",
+        "Plomeek"
+      ],
+      "fillIn": true,
+      "explanation": "It sends Spock racing home in \"Amok Time\".",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-008",
+      "difficulty": "medium",
+      "prompt": "What is the Vulcan technique for joining two people's thoughts called?",
+      "answer": "Mind meld",
+      "aliases": [
+        "Vulcan mind meld",
+        "Mindmeld"
+      ],
+      "distractors": [
+        "Nerve pinch",
+        "Kolinahr",
+        "Kal-toh"
+      ],
+      "fillIn": true,
+      "explanation": "Spock usually does it by touching the other person's face.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-009",
+      "difficulty": "medium",
+      "prompt": "Who is the communications officer on the original Enterprise?",
+      "answer": "Uhura",
+      "aliases": [
+        "Nyota Uhura",
+        "Lieutenant Uhura"
+      ],
+      "distractors": [
+        "Christine Chapel",
+        "Janice Rand",
+        "Number One"
+      ],
+      "fillIn": true,
+      "explanation": "Nichelle Nichols played her.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-m-010",
+      "difficulty": "medium",
+      "prompt": "Who created Star Trek?",
+      "answer": "Gene Roddenberry",
+      "aliases": [
+        "Roddenberry"
+      ],
+      "distractors": [
+        "Rod Serling",
+        "Irwin Allen",
+        "Glen A. Larson"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked as a commercial airline pilot and as a Los Angeles police officer.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-m-011",
+      "difficulty": "medium",
+      "prompt": "What does the vast machine heading for Earth call itself in the first Star Trek film (1979)?",
+      "answer": "V'Ger",
+      "aliases": [
+        "Vger",
+        "Voyager 6"
+      ],
+      "distractors": [
+        "Nomad",
+        "Landru",
+        "Vaal"
+      ],
+      "fillIn": false,
+      "explanation": "At its heart is a lost space probe from Earth.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-m-012",
+      "difficulty": "medium",
+      "prompt": "What is the unwinnable training test at the start of Star Trek II (1982) called?",
+      "answer": "The Kobayashi Maru",
+      "aliases": [
+        "Kobayashi Maru test",
+        "Kobayashi Maru scenario"
+      ],
+      "distractors": [
+        "The Corbomite Maneuver",
+        "The Picard Maneuver",
+        "The Kolvoord Starburst"
+      ],
+      "fillIn": true,
+      "explanation": "Kirk once beat it by secretly reprogramming the simulation.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-m-013",
+      "difficulty": "medium",
+      "prompt": "In what kind of ship does the crew fly home at the start of Star Trek IV?",
+      "answer": "A Klingon Bird-of-Prey",
+      "aliases": [
+        "Bird-of-Prey",
+        "Klingon ship"
+      ],
+      "distractors": [
+        "A Romulan Warbird",
+        "A Ferengi Marauder",
+        "A Vulcan survey ship"
+      ],
+      "fillIn": false,
+      "explanation": "They had captured it in the previous film.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-m-014",
+      "difficulty": "medium",
+      "prompt": "What is the name of Spock's half-brother in Star Trek V?",
+      "answer": "Sybok",
+      "aliases": [],
+      "distractors": [
+        "Stonn",
+        "Soval",
+        "Sarek"
+      ],
+      "fillIn": true,
+      "explanation": "He takes over the Enterprise to look for a mythical world.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-m-015",
+      "difficulty": "medium",
+      "prompt": "Which future material does the crew reveal in exchange for plexiglass in Star Trek IV?",
+      "answer": "Transparent aluminum",
+      "aliases": [
+        "Transparent aluminium"
+      ],
+      "distractors": [
+        "Duranium",
+        "Tritanium",
+        "Dilithium"
+      ],
+      "fillIn": true,
+      "explanation": "The plexiglass is needed to build a huge water tank.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-m-016",
+      "difficulty": "medium",
+      "prompt": "What name is Picard given when he is assimilated in \"The Best of Both Worlds\"?",
+      "answer": "Locutus",
+      "aliases": [
+        "Locutus of Borg"
+      ],
+      "distractors": [
+        "Hugh",
+        "Lore",
+        "Third of Five"
+      ],
+      "fillIn": true,
+      "explanation": "The change comes in the cliffhanger that ends the third season.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-017",
+      "difficulty": "medium",
+      "prompt": "Which scientist built the android Data?",
+      "answer": "Noonien Soong",
+      "aliases": [
+        "Soong",
+        "Dr. Soong",
+        "Dr. Noonien Soong",
+        "Noonian Soong"
+      ],
+      "distractors": [
+        "Ira Graves",
+        "Bruce Maddox",
+        "Leah Brahms"
+      ],
+      "fillIn": true,
+      "explanation": "Brent Spiner plays both the android and his creator.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-018",
+      "difficulty": "medium",
+      "prompt": "Which musical instrument does William Riker play?",
+      "answer": "Trombone",
+      "aliases": [
+        "The trombone"
+      ],
+      "distractors": [
+        "Saxophone",
+        "Clarinet",
+        "Double bass"
+      ],
+      "fillIn": true,
+      "explanation": "Riker plays jazz on it.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-019",
+      "difficulty": "medium",
+      "prompt": "Which instrument does Picard learn to play in \"The Inner Light\"?",
+      "answer": "The flute",
+      "aliases": [
+        "Ressikan flute"
+      ],
+      "distractors": [
+        "The violin",
+        "The harp",
+        "The piano"
+      ],
+      "fillIn": false,
+      "explanation": "He keeps the instrument afterwards and plays it in later episodes.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-020",
+      "difficulty": "medium",
+      "prompt": "How many lights does Picard insist he can see in \"Chain of Command\"?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Six"
+      ],
+      "fillIn": true,
+      "explanation": "His Cardassian captor keeps telling him that there are five.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-021",
+      "difficulty": "medium",
+      "prompt": "What is the title of the first episode of The Next Generation (1987)?",
+      "answer": "Encounter at Farpoint",
+      "aliases": [
+        "Farpoint"
+      ],
+      "distractors": [
+        "The Naked Now",
+        "Emissary",
+        "Where No One Has Gone Before"
+      ],
+      "fillIn": false,
+      "explanation": "An elderly Dr. McCoy makes a short guest appearance in it.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-022",
+      "difficulty": "medium",
+      "prompt": "Which dead crew member is alive again in the altered timeline of \"Yesterday's Enterprise\"?",
+      "answer": "Tasha Yar",
+      "aliases": [
+        "Yar",
+        "Natasha Yar",
+        "Lieutenant Yar"
+      ],
+      "distractors": [
+        "K'Ehleyr",
+        "Jack Crusher",
+        "Ro Laren"
+      ],
+      "fillIn": true,
+      "explanation": "Denise Crosby returned to play her.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-023",
+      "difficulty": "medium",
+      "prompt": "Which of Captain Picard's organs is artificial?",
+      "answer": "His heart",
+      "aliases": [
+        "Heart"
+      ],
+      "distractors": [
+        "His kidney",
+        "His liver",
+        "His stomach"
+      ],
+      "fillIn": true,
+      "explanation": "He lost the original in a fight when he was a young officer.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-024",
+      "difficulty": "medium",
+      "prompt": "Which famous fictional detective does Data enjoy playing?",
+      "answer": "Sherlock Holmes",
+      "aliases": [
+        "Holmes"
+      ],
+      "distractors": [
+        "Hercule Poirot",
+        "Philip Marlowe",
+        "Sam Spade"
+      ],
+      "fillIn": true,
+      "explanation": "He plays the part in \"Elementary, Dear Data\".",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-025",
+      "difficulty": "medium",
+      "prompt": "What is the crew's lounge at the front of the Enterprise-D called?",
+      "answer": "Ten Forward",
+      "aliases": [
+        "10-Forward"
+      ],
+      "distractors": [
+        "The Promenade",
+        "The Mess Hall",
+        "The Captain's Table"
+      ],
+      "fillIn": true,
+      "explanation": "The name describes where it is: deck ten, forward section.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-026",
+      "difficulty": "medium",
+      "prompt": "Who leaves the Enterprise-D to become chief of operations on Deep Space Nine?",
+      "answer": "Miles O'Brien",
+      "aliases": [
+        "O'Brien",
+        "Chief O'Brien",
+        "Miles Edward O'Brien"
+      ],
+      "distractors": [
+        "Reginald Barclay",
+        "Geordi La Forge",
+        "Wesley Crusher"
+      ],
+      "fillIn": true,
+      "explanation": "Colm Meaney played him in both series.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-m-027",
+      "difficulty": "medium",
+      "prompt": "Which inventor makes humanity's first faster-than-light flight in Star Trek: First Contact?",
+      "answer": "Zefram Cochrane",
+      "aliases": [
+        "Cochrane",
+        "Zephram Cochrane",
+        "Dr. Cochrane"
+      ],
+      "distractors": [
+        "Richard Daystrom",
+        "Tolian Soran",
+        "Noonien Soong"
+      ],
+      "fillIn": true,
+      "explanation": "James Cromwell plays him in the film.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-m-028",
+      "difficulty": "medium",
+      "prompt": "What is the name of Picard's clone in Star Trek: Nemesis?",
+      "answer": "Shinzon",
+      "aliases": [
+        "Praetor Shinzon"
+      ],
+      "distractors": [
+        "Tomalak",
+        "Soran",
+        "Ru'afo"
+      ],
+      "fillIn": true,
+      "explanation": "Tom Hardy plays him.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-m-029",
+      "difficulty": "medium",
+      "prompt": "What is the timeless realm inside an energy ribbon in Star Trek Generations called?",
+      "answer": "The Nexus",
+      "aliases": [],
+      "distractors": [
+        "The Badlands",
+        "The Briar Patch",
+        "The Great Barrier"
+      ],
+      "fillIn": true,
+      "explanation": "People inside it experience a life of perfect happiness.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-m-030",
+      "difficulty": "medium",
+      "prompt": "Which cast member directed the film Star Trek: First Contact?",
+      "answer": "Jonathan Frakes",
+      "aliases": [
+        "Frakes"
+      ],
+      "distractors": [
+        "LeVar Burton",
+        "Patrick Stewart",
+        "Brent Spiner"
+      ],
+      "fillIn": true,
+      "explanation": "He directed the next film in the series, Insurrection, as well.",
+      "tags": [
+        "next-generation-films",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-m-031",
+      "difficulty": "medium",
+      "prompt": "Which old Earth sport is the captain of Deep Space Nine devoted to?",
+      "answer": "Baseball",
+      "aliases": [],
+      "distractors": [
+        "Cricket",
+        "Tennis",
+        "Golf"
+      ],
+      "fillIn": true,
+      "explanation": "He often handles a ball that he keeps on his desk.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-m-032",
+      "difficulty": "medium",
+      "prompt": "Which small, powerful warship is assigned to Deep Space Nine in season three?",
+      "answer": "USS Defiant",
+      "aliases": [
+        "Defiant"
+      ],
+      "distractors": [
+        "USS Equinox",
+        "USS Excelsior",
+        "USS Prometheus"
+      ],
+      "fillIn": true,
+      "explanation": "It carries a cloaking device borrowed from the Romulans.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-m-033",
+      "difficulty": "medium",
+      "prompt": "To which species does Jadzia Dax, who carries a long-lived symbiont, belong?",
+      "answer": "Trill",
+      "aliases": [
+        "Trills"
+      ],
+      "distractors": [
+        "Bajoran",
+        "Betazoid",
+        "El-Aurian"
+      ],
+      "fillIn": true,
+      "explanation": "The symbiont keeps the memories of all the hosts it has lived in.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-m-034",
+      "difficulty": "medium",
+      "prompt": "Which former Bajoran resistance fighter is second in command on Deep Space Nine?",
+      "answer": "Kira Nerys",
+      "aliases": [
+        "Kira",
+        "Major Kira",
+        "Nerys",
+        "Colonel Kira"
+      ],
+      "distractors": [
+        "Jadzia Dax",
+        "Ro Laren",
+        "Leeta"
+      ],
+      "fillIn": false,
+      "explanation": "Nana Visitor played her.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-m-035",
+      "difficulty": "medium",
+      "prompt": "Which valuable liquid is pressed inside gold and used as money in Deep Space Nine?",
+      "answer": "Latinum",
+      "aliases": [
+        "Gold-pressed latinum"
+      ],
+      "distractors": [
+        "Dilithium",
+        "Kanar",
+        "Tritanium"
+      ],
+      "fillIn": true,
+      "explanation": "It comes in slips, strips, bars and bricks.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-m-036",
+      "difficulty": "medium",
+      "prompt": "Which species built Deep Space Nine during its occupation of Bajor?",
+      "answer": "The Cardassians",
+      "aliases": [
+        "Cardassian"
+      ],
+      "distractors": [
+        "The Breen",
+        "The Romulans",
+        "The Klingons"
+      ],
+      "fillIn": true,
+      "explanation": "They have just withdrawn from Bajor when the series begins.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-m-037",
+      "difficulty": "medium",
+      "prompt": "Who is Voyager's first officer?",
+      "answer": "Chakotay",
+      "aliases": [
+        "Commander Chakotay"
+      ],
+      "distractors": [
+        "Harry Kim",
+        "Tuvok",
+        "Joe Carey"
+      ],
+      "fillIn": true,
+      "explanation": "Robert Beltran played him.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-m-038",
+      "difficulty": "medium",
+      "prompt": "Which Talaxian becomes Voyager's cook and morale officer?",
+      "answer": "Neelix",
+      "aliases": [
+        "Mr. Neelix"
+      ],
+      "distractors": [
+        "Icheb",
+        "Harry Kim",
+        "Joe Carey"
+      ],
+      "fillIn": true,
+      "explanation": "Ethan Phillips played him.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-m-039",
+      "difficulty": "medium",
+      "prompt": "Who is Voyager's half-Klingon chief engineer?",
+      "answer": "B'Elanna Torres",
+      "aliases": [
+        "Torres",
+        "B'Elanna",
+        "Belanna Torres"
+      ],
+      "distractors": [
+        "Samantha Wildman",
+        "K'Ehleyr",
+        "Marla Gilmore"
+      ],
+      "fillIn": true,
+      "explanation": "Roxann Dawson played her.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-m-040",
+      "difficulty": "medium",
+      "prompt": "Which group of rebels ends up serving beside Starfleet officers on Voyager?",
+      "answer": "The Maquis",
+      "aliases": [],
+      "distractors": [
+        "Terra Prime",
+        "The Orion Syndicate",
+        "The Tal Shiar"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from French Resistance fighters of World War II.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-m-041",
+      "difficulty": "medium",
+      "prompt": "Which drink is Voyager's captain famously devoted to?",
+      "answer": "Coffee",
+      "aliases": [
+        "Black coffee"
+      ],
+      "distractors": [
+        "Green tea",
+        "Hot chocolate",
+        "Root beer"
+      ],
+      "fillIn": true,
+      "explanation": "In \"The Cloud\" she hopes to find some in a nebula.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-m-042",
+      "difficulty": "medium",
+      "prompt": "What is the name of the captain's pet beagle in Star Trek: Enterprise?",
+      "answer": "Porthos",
+      "aliases": [],
+      "distractors": [
+        "Aramis",
+        "Spot",
+        "Toby"
+      ],
+      "fillIn": true,
+      "explanation": "He shares his name with one of the Three Musketeers.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-m-043",
+      "difficulty": "medium",
+      "prompt": "Which Vulcan is the science officer in Star Trek: Enterprise?",
+      "answer": "T'Pol",
+      "aliases": [
+        "Tpol",
+        "Sub-Commander T'Pol"
+      ],
+      "distractors": [
+        "Saavik",
+        "Valeris",
+        "Tuvok"
+      ],
+      "fillIn": true,
+      "explanation": "Jolene Blalock played her.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-m-044",
+      "difficulty": "medium",
+      "prompt": "Who is the ship's doctor in Star Trek: Enterprise?",
+      "answer": "Phlox",
+      "aliases": [
+        "Dr. Phlox",
+        "Doctor Phlox"
+      ],
+      "distractors": [
+        "Joseph M'Benga",
+        "Hugh Culber",
+        "Julian Bashir"
+      ],
+      "fillIn": true,
+      "explanation": "He is a Denobulan, played by John Billingsley.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-m-045",
+      "difficulty": "medium",
+      "prompt": "Which Romulan miner seeks revenge in the 2009 film Star Trek?",
+      "answer": "Nero",
+      "aliases": [
+        "Captain Nero"
+      ],
+      "distractors": [
+        "Shinzon",
+        "Krall",
+        "Tomalak"
+      ],
+      "fillIn": true,
+      "explanation": "Eric Bana plays him.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-m-046",
+      "difficulty": "medium",
+      "prompt": "Which actor plays the villain Krall in the 2016 Star Trek film?",
+      "answer": "Idris Elba",
+      "aliases": [
+        "Elba"
+      ],
+      "distractors": [
+        "Benedict Cumberbatch",
+        "Eric Bana",
+        "Tom Hardy"
+      ],
+      "fillIn": true,
+      "explanation": "Justin Lin directed the film, and Krall's makeup took hours to apply.",
+      "tags": [
+        "reboot-films",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-m-047",
+      "difficulty": "medium",
+      "prompt": "Which English actor plays the chief engineer in the 2009 film Star Trek?",
+      "answer": "Simon Pegg",
+      "aliases": [
+        "Pegg"
+      ],
+      "distractors": [
+        "Nick Frost",
+        "Martin Freeman",
+        "Benedict Cumberbatch"
+      ],
+      "fillIn": true,
+      "explanation": "He also co-wrote the script of the 2016 film.",
+      "tags": [
+        "reboot-films",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-m-048",
+      "difficulty": "medium",
+      "prompt": "Which main character of Star Trek: Discovery is Spock's adopted sister?",
+      "answer": "Michael Burnham",
+      "aliases": [
+        "Burnham"
+      ],
+      "distractors": [
+        "Sylvia Tilly",
+        "Philippa Georgiou",
+        "Keyla Detmer"
+      ],
+      "fillIn": true,
+      "explanation": "Sonequa Martin-Green plays her.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-m-049",
+      "difficulty": "medium",
+      "prompt": "On which starship is Star Trek: Lower Decks set?",
+      "answer": "USS Cerritos",
+      "aliases": [
+        "Cerritos"
+      ],
+      "distractors": [
+        "USS Titan",
+        "USS Protostar",
+        "USS Discovery"
+      ],
+      "fillIn": true,
+      "explanation": "It shares its name with a city in California.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-m-050",
+      "difficulty": "medium",
+      "prompt": "Which abandoned Starfleet ship do the young heroes of Star Trek: Prodigy find?",
+      "answer": "USS Protostar",
+      "aliases": [
+        "Protostar"
+      ],
+      "distractors": [
+        "USS Dauntless",
+        "USS Equinox",
+        "USS Cerritos"
+      ],
+      "fillIn": true,
+      "explanation": "They find it while they are captives in a mining colony.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-h-001",
+      "difficulty": "hard",
+      "prompt": "Which grain is stored on space station K-7 in the original series?",
+      "answer": "Quadrotriticale",
+      "aliases": [],
+      "distractors": [
+        "Durum wheat",
+        "Barley",
+        "Spelt"
+      ],
+      "fillIn": false,
+      "explanation": "It is a hybrid of wheat and rye.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-002",
+      "difficulty": "hard",
+      "prompt": "Who is Spock's bride-to-be in \"Amok Time\"?",
+      "answer": "T'Pring",
+      "aliases": [],
+      "distractors": [
+        "T'Pau",
+        "Saavik",
+        "Valeris"
+      ],
+      "fillIn": true,
+      "explanation": "She prefers another Vulcan, Stonn.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-003",
+      "difficulty": "hard",
+      "prompt": "What is the name of Spock's human mother?",
+      "answer": "Amanda Grayson",
+      "aliases": [
+        "Amanda",
+        "Lady Amanda"
+      ],
+      "distractors": [
+        "Carol Marcus",
+        "Winona Kirk",
+        "Miramanee"
+      ],
+      "fillIn": true,
+      "explanation": "Jane Wyatt played her in \"Journey to Babel\".",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-004",
+      "difficulty": "hard",
+      "prompt": "Which trader's furry merchandise overruns space station K-7 in the original series?",
+      "answer": "Cyrano Jones",
+      "aliases": [
+        "Jones"
+      ],
+      "distractors": [
+        "Harry Mudd",
+        "Kivas Fajo",
+        "Nilz Baris"
+      ],
+      "fillIn": true,
+      "explanation": "Stanley Adams played him.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-005",
+      "difficulty": "hard",
+      "prompt": "Which rock-like, silicon-based creature do miners fear in \"The Devil in the Dark\"?",
+      "answer": "The Horta",
+      "aliases": [],
+      "distractors": [
+        "The Mugato",
+        "The Gorn",
+        "The Sehlat"
+      ],
+      "fillIn": true,
+      "explanation": "It turns out to be a mother protecting its eggs.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-006",
+      "difficulty": "hard",
+      "prompt": "Which planet does the Enterprise visit in the first pilot, \"The Cage\"?",
+      "answer": "Talos IV",
+      "aliases": [
+        "Talos 4",
+        "Talos"
+      ],
+      "distractors": [
+        "Ceti Alpha V",
+        "Sigma Iotia II",
+        "Omicron Ceti III"
+      ],
+      "fillIn": true,
+      "explanation": "Starfleet later forbids its ships to go there.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-007",
+      "difficulty": "hard",
+      "prompt": "Which enemy species was introduced in the original series episode \"Balance of Terror\"?",
+      "answer": "The Romulans",
+      "aliases": [
+        "Romulan"
+      ],
+      "distractors": [
+        "The Klingons",
+        "The Tholians",
+        "The Gorn"
+      ],
+      "fillIn": true,
+      "explanation": "Mark Lenard, who later played Spock's father, played their commander.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-008",
+      "difficulty": "hard",
+      "prompt": "Which childish but powerful being toys with the crew in \"The Squire of Gothos\"?",
+      "answer": "Trelane",
+      "aliases": [
+        "Squire Trelane",
+        "General Trelane"
+      ],
+      "distractors": [
+        "Balok",
+        "Apollo",
+        "Charlie Evans"
+      ],
+      "fillIn": true,
+      "explanation": "William Campbell played him.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-009",
+      "difficulty": "hard",
+      "prompt": "Which substance does the creature in \"The Man Trap\" need to survive?",
+      "answer": "Salt",
+      "aliases": [
+        "Sodium chloride"
+      ],
+      "distractors": [
+        "Copper",
+        "Sugar",
+        "Gold"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first episode of the series shown in the United States, in September 1966.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-010",
+      "difficulty": "hard",
+      "prompt": "Which American president seems to come aboard the Enterprise in \"The Savage Curtain\"?",
+      "answer": "Abraham Lincoln",
+      "aliases": [
+        "Lincoln",
+        "Abe Lincoln"
+      ],
+      "distractors": [
+        "George Washington",
+        "Thomas Jefferson",
+        "Theodore Roosevelt"
+      ],
+      "fillIn": true,
+      "explanation": "He is really a copy made by rock-like aliens.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-h-011",
+      "difficulty": "hard",
+      "prompt": "Which Starfleet ship does the villain of Star Trek II (1982) capture?",
+      "answer": "USS Reliant",
+      "aliases": [
+        "Reliant"
+      ],
+      "distractors": [
+        "USS Grissom",
+        "USS Excelsior",
+        "USS Saratoga"
+      ],
+      "fillIn": false,
+      "explanation": "Paul Winfield played its captain, Clark Terrell.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-h-012",
+      "difficulty": "hard",
+      "prompt": "Which Klingon general loves to quote Shakespeare in Star Trek VI?",
+      "answer": "Chang",
+      "aliases": [
+        "General Chang"
+      ],
+      "distractors": [
+        "Martok",
+        "Kruge",
+        "Koord"
+      ],
+      "fillIn": true,
+      "explanation": "Christopher Plummer played him.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-h-013",
+      "difficulty": "hard",
+      "prompt": "On which icy prison world are Kirk and McCoy held in Star Trek VI?",
+      "answer": "Rura Penthe",
+      "aliases": [],
+      "distractors": [
+        "Delta Vega",
+        "Andoria",
+        "Elba II"
+      ],
+      "fillIn": true,
+      "explanation": "They are sent there after a Klingon court convicts them.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-h-014",
+      "difficulty": "hard",
+      "prompt": "Which marine biologist helps the time-travelling crew in Star Trek IV?",
+      "answer": "Gillian Taylor",
+      "aliases": [
+        "Gillian",
+        "Dr. Taylor",
+        "Dr. Gillian Taylor"
+      ],
+      "distractors": [
+        "Carol Marcus",
+        "Lily Sloane",
+        "Janice Lester"
+      ],
+      "fillIn": true,
+      "explanation": "Catherine Hicks played her.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-h-015",
+      "difficulty": "hard",
+      "prompt": "Which name does McCoy give the crew's captured ship in Star Trek IV?",
+      "answer": "HMS Bounty",
+      "aliases": [
+        "Bounty",
+        "The Bounty"
+      ],
+      "distractors": [
+        "HMS Victory",
+        "HMS Beagle",
+        "HMS Pinafore"
+      ],
+      "fillIn": true,
+      "explanation": "It refers to the ship of the famous mutiny of 1789.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-h-016",
+      "difficulty": "hard",
+      "prompt": "Which first name does William Riker's double, made by a beaming accident, decide to use?",
+      "answer": "Thomas",
+      "aliases": [
+        "Tom",
+        "Thomas Riker"
+      ],
+      "distractors": [
+        "Kyle",
+        "Edward",
+        "Robert"
+      ],
+      "fillIn": true,
+      "explanation": "It is the original Riker's own middle name.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-017",
+      "difficulty": "hard",
+      "prompt": "Which aliens speak only in references to their legends in \"Darmok\"?",
+      "answer": "The Tamarians",
+      "aliases": [
+        "Children of Tama",
+        "Tamarian"
+      ],
+      "distractors": [
+        "The Sheliak",
+        "The Bynars",
+        "The Pakleds"
+      ],
+      "fillIn": false,
+      "explanation": "Paul Winfield played their captain, Dathon.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-018",
+      "difficulty": "hard",
+      "prompt": "At which star is a Starfleet fleet wiped out during \"The Best of Both Worlds\"?",
+      "answer": "Wolf 359",
+      "aliases": [],
+      "distractors": [
+        "Barnard's Star",
+        "Alpha Centauri",
+        "Epsilon Eridani"
+      ],
+      "fillIn": false,
+      "explanation": "It is a real star, a red dwarf about eight light-years from Earth.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-019",
+      "difficulty": "hard",
+      "prompt": "Which Klingon commander joins the Enterprise-D as an exchange officer in \"Sins of the Father\"?",
+      "answer": "Kurn",
+      "aliases": [
+        "Commander Kurn"
+      ],
+      "distractors": [
+        "Gowron",
+        "K'mpec",
+        "Duras"
+      ],
+      "fillIn": true,
+      "explanation": "Tony Todd played him.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-020",
+      "difficulty": "hard",
+      "prompt": "What name does the Enterprise-D crew give the rescued drone called Third of Five?",
+      "answer": "Hugh",
+      "aliases": [],
+      "distractors": [
+        "Locutus",
+        "Icheb",
+        "Goval"
+      ],
+      "fillIn": true,
+      "explanation": "Jonathan Del Arco played him and returned in Star Trek: Picard.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-021",
+      "difficulty": "hard",
+      "prompt": "What does Data name the android daughter he builds in \"The Offspring\"?",
+      "answer": "Lal",
+      "aliases": [],
+      "distractors": [
+        "Juliana",
+        "Soji",
+        "Dahj"
+      ],
+      "fillIn": false,
+      "explanation": "Data says the name is Hindi for \"beloved\".",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-022",
+      "difficulty": "hard",
+      "prompt": "Who is the chief medical officer in the second season of The Next Generation?",
+      "answer": "Katherine Pulaski",
+      "aliases": [
+        "Pulaski",
+        "Dr. Pulaski",
+        "Kate Pulaski"
+      ],
+      "distractors": [
+        "Beverly Crusher",
+        "Alyssa Ogawa",
+        "Selar"
+      ],
+      "fillIn": true,
+      "explanation": "Diana Muldaur, who played her, had also been a guest star in the original series.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-023",
+      "difficulty": "hard",
+      "prompt": "Which 1940s private eye does Picard pretend to be in \"The Big Goodbye\"?",
+      "answer": "Dixon Hill",
+      "aliases": [
+        "Dix Hill",
+        "Dix"
+      ],
+      "distractors": [
+        "Philip Marlowe",
+        "Sam Spade",
+        "Mike Hammer"
+      ],
+      "fillIn": true,
+      "explanation": "Picard also uses the detective's world in the film First Contact.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-024",
+      "difficulty": "hard",
+      "prompt": "Which juice does the Klingon officer on the Enterprise-D call a warrior's drink?",
+      "answer": "Prune juice",
+      "aliases": [
+        "Prune"
+      ],
+      "distractors": [
+        "Tomato juice",
+        "Cranberry juice",
+        "Grape juice"
+      ],
+      "fillIn": true,
+      "explanation": "He tastes it for the first time in \"Yesterday's Enterprise\".",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-025",
+      "difficulty": "hard",
+      "prompt": "Which real physicist played himself in a poker game with Data in \"Descent\"?",
+      "answer": "Stephen Hawking",
+      "aliases": [
+        "Hawking",
+        "Professor Stephen Hawking"
+      ],
+      "distractors": [
+        "Carl Sagan",
+        "Roger Penrose",
+        "Richard Feynman"
+      ],
+      "fillIn": true,
+      "explanation": "Actors played the other guests, Einstein and Newton.",
+      "tags": [
+        "next-generation",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-h-026",
+      "difficulty": "hard",
+      "prompt": "Which shy engineer hides from real life in computer-made fantasies in \"Hollow Pursuits\"?",
+      "answer": "Reginald Barclay",
+      "aliases": [
+        "Barclay",
+        "Reg Barclay",
+        "Lieutenant Barclay"
+      ],
+      "distractors": [
+        "Harry Kim",
+        "Wesley Crusher",
+        "Miles O'Brien"
+      ],
+      "fillIn": true,
+      "explanation": "Dwight Schultz played him, later appearing in Voyager as well.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-h-027",
+      "difficulty": "hard",
+      "prompt": "Which scientist destroys stars to reach paradise in Star Trek Generations?",
+      "answer": "Tolian Soran",
+      "aliases": [
+        "Soran",
+        "Dr. Soran"
+      ],
+      "distractors": [
+        "Ahdar Ru'afo",
+        "Zefram Cochrane",
+        "Carol Marcus"
+      ],
+      "fillIn": false,
+      "explanation": "Malcolm McDowell played him.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-h-028",
+      "difficulty": "hard",
+      "prompt": "What is the name of Earth's first faster-than-light ship in Star Trek: First Contact?",
+      "answer": "Phoenix",
+      "aliases": [],
+      "distractors": [
+        "Friendship One",
+        "Botany Bay",
+        "Valiant"
+      ],
+      "fillIn": true,
+      "explanation": "It was built from an old nuclear missile in Montana.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-h-029",
+      "difficulty": "hard",
+      "prompt": "Which earlier android, a near-double of Data, is found in pieces in Star Trek: Nemesis?",
+      "answer": "B-4",
+      "aliases": [
+        "B4"
+      ],
+      "distractors": [
+        "Lore",
+        "Lal",
+        "Rayna"
+      ],
+      "fillIn": false,
+      "explanation": "Brent Spiner plays both androids.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-h-030",
+      "difficulty": "hard",
+      "prompt": "What was Deep Space Nine called when the Cardassians ran it?",
+      "answer": "Terok Nor",
+      "aliases": [],
+      "distractors": [
+        "Empok Nor",
+        "Regula I",
+        "Starbase 375"
+      ],
+      "fillIn": false,
+      "explanation": "Gul Dukat was in command there.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-h-031",
+      "difficulty": "hard",
+      "prompt": "Which soldiers were bred by the Dominion to fight its wars?",
+      "answer": "The Jem'Hadar",
+      "aliases": [
+        "Jemhadar",
+        "Jem'Hadars"
+      ],
+      "distractors": [
+        "The Vorta",
+        "The Hirogen",
+        "The Nausicaans"
+      ],
+      "fillIn": true,
+      "explanation": "They worship the shape-shifters who founded the Dominion.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-h-032",
+      "difficulty": "hard",
+      "prompt": "In which American city does the captain's father run a restaurant in Deep Space Nine?",
+      "answer": "New Orleans",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "Boston",
+        "Baltimore"
+      ],
+      "fillIn": true,
+      "explanation": "It serves Creole food.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-h-033",
+      "difficulty": "hard",
+      "prompt": "Which holographic 1960s Las Vegas singer gives advice to the crew of Deep Space Nine?",
+      "answer": "Vic Fontaine",
+      "aliases": [
+        "Vic"
+      ],
+      "distractors": [
+        "Dixon Hill",
+        "Sonny Clemonds",
+        "Michael Sullivan"
+      ],
+      "fillIn": true,
+      "explanation": "James Darren played him and sang the songs.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-h-034",
+      "difficulty": "hard",
+      "prompt": "Which son of Rom joins Starfleet in Deep Space Nine?",
+      "answer": "Nog",
+      "aliases": [
+        "Ensign Nog",
+        "Cadet Nog"
+      ],
+      "distractors": [
+        "Brunt",
+        "Gaila",
+        "Zek"
+      ],
+      "fillIn": true,
+      "explanation": "Aron Eisenberg played him.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-h-035",
+      "difficulty": "hard",
+      "prompt": "Which trade does the exiled spy Garak practise on Deep Space Nine?",
+      "answer": "Tailor",
+      "aliases": [
+        "Tailoring",
+        "Clothier"
+      ],
+      "distractors": [
+        "Barber",
+        "Jeweler",
+        "Bookseller"
+      ],
+      "fillIn": true,
+      "explanation": "Andrew Robinson played him.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-h-036",
+      "difficulty": "hard",
+      "prompt": "Which enemies from fluidic space are a match even for the drones in Voyager?",
+      "answer": "Species 8472",
+      "aliases": [
+        "8472"
+      ],
+      "distractors": [
+        "Species 116",
+        "Species 125",
+        "Species 5618"
+      ],
+      "fillIn": false,
+      "explanation": "They first appear in the two-part story \"Scorpion\".",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-h-037",
+      "difficulty": "hard",
+      "prompt": "Which Ocampa joins Voyager's crew in the first episode and leaves in season four?",
+      "answer": "Kes",
+      "aliases": [],
+      "distractors": [
+        "Seska",
+        "Naomi Wildman",
+        "Lyndsay Ballard"
+      ],
+      "fillIn": false,
+      "explanation": "Her species normally lives for only about nine years.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-h-038",
+      "difficulty": "hard",
+      "prompt": "What was Seven of Nine's name before she was assimilated as a child?",
+      "answer": "Annika Hansen",
+      "aliases": [
+        "Annika"
+      ],
+      "distractors": [
+        "Samantha Wildman",
+        "Marla Gilmore",
+        "Lyndsay Ballard"
+      ],
+      "fillIn": true,
+      "explanation": "Her parents were scientists who had tracked a cube-shaped alien ship in order to study it.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-h-039",
+      "difficulty": "hard",
+      "prompt": "Which black-and-white space hero does Tom Paris play in Voyager?",
+      "answer": "Captain Proton",
+      "aliases": [
+        "Proton"
+      ],
+      "distractors": [
+        "Captain Braxton",
+        "Buck Bokai",
+        "Dixon Hill"
+      ],
+      "fillIn": true,
+      "explanation": "The stories imitate old film serials such as Flash Gordon.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-h-040",
+      "difficulty": "hard",
+      "prompt": "What is the name of the special shuttle that Voyager's crew builds in season five?",
+      "answer": "Delta Flyer",
+      "aliases": [],
+      "distractors": [
+        "Galileo",
+        "Aeroshuttle",
+        "Cochrane"
+      ],
+      "fillIn": true,
+      "explanation": "It is introduced in the episode \"Extreme Risk\".",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-h-041",
+      "difficulty": "hard",
+      "prompt": "What is the nickname of chief engineer Charles Tucker in Star Trek: Enterprise?",
+      "answer": "Trip",
+      "aliases": [],
+      "distractors": [
+        "Scotty",
+        "Buck",
+        "Ace"
+      ],
+      "fillIn": true,
+      "explanation": "Connor Trinneer played him.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-h-042",
+      "difficulty": "hard",
+      "prompt": "Which Andorian commander is by turns rival and ally of the crew in Star Trek: Enterprise?",
+      "answer": "Shran",
+      "aliases": [
+        "Thy'lek Shran",
+        "Commander Shran"
+      ],
+      "distractors": [
+        "Soval",
+        "Silik",
+        "Degra"
+      ],
+      "fillIn": false,
+      "explanation": "Jeffrey Combs, who also had several roles in Deep Space Nine, played him.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-h-043",
+      "difficulty": "hard",
+      "prompt": "Which group of species attacks Earth at the end of season two of Star Trek: Enterprise?",
+      "answer": "The Xindi",
+      "aliases": [],
+      "distractors": [
+        "The Suliban",
+        "The Tholians",
+        "The Romulans"
+      ],
+      "fillIn": true,
+      "explanation": "The third season follows the mission to stop them building a bigger weapon.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-h-044",
+      "difficulty": "hard",
+      "prompt": "Which alien scavenger helps the stranded crew in the 2016 Star Trek film?",
+      "answer": "Jaylah",
+      "aliases": [
+        "Jayla"
+      ],
+      "distractors": [
+        "Kalara",
+        "Carol Marcus",
+        "Ilia"
+      ],
+      "fillIn": true,
+      "explanation": "Sofia Boutella plays her.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-h-045",
+      "difficulty": "hard",
+      "prompt": "Who plays Kirk's father, George, at the start of the 2009 film Star Trek?",
+      "answer": "Chris Hemsworth",
+      "aliases": [
+        "Christopher Hemsworth"
+      ],
+      "distractors": [
+        "Chris Evans",
+        "Chris Pratt",
+        "Tom Hiddleston"
+      ],
+      "fillIn": true,
+      "explanation": "The film came out two years before he first played Thor.",
+      "tags": [
+        "reboot-films",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-h-046",
+      "difficulty": "hard",
+      "prompt": "What is the name of the giant Romulan mining ship in the 2009 film Star Trek?",
+      "answer": "Narada",
+      "aliases": [],
+      "distractors": [
+        "Scimitar",
+        "Vengeance",
+        "Valdore"
+      ],
+      "fillIn": true,
+      "explanation": "It has come back in time from the 24th century.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-h-047",
+      "difficulty": "hard",
+      "prompt": "To which species does Saru belong in Star Trek: Discovery?",
+      "answer": "Kelpien",
+      "aliases": [
+        "Kelpiens"
+      ],
+      "distractors": [
+        "Denobulan",
+        "Saurian",
+        "Barzan"
+      ],
+      "fillIn": true,
+      "explanation": "Doug Jones plays him.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-h-048",
+      "difficulty": "hard",
+      "prompt": "What is the experimental engine that lets the USS Discovery jump across space called?",
+      "answer": "Spore drive",
+      "aliases": [
+        "Displacement-activated spore hub drive"
+      ],
+      "distractors": [
+        "Transwarp drive",
+        "Quantum slipstream drive",
+        "Coaxial drive"
+      ],
+      "fillIn": true,
+      "explanation": "It uses a vast web of fungus that runs through space.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-h-049",
+      "difficulty": "hard",
+      "prompt": "Which rebellious ensign is secretly the captain's daughter in Star Trek: Lower Decks?",
+      "answer": "Beckett Mariner",
+      "aliases": [
+        "Mariner",
+        "Ensign Mariner"
+      ],
+      "distractors": [
+        "D'Vana Tendi",
+        "T'Lyn",
+        "Jennifer Sh'reyan"
+      ],
+      "fillIn": true,
+      "explanation": "Tawny Newsome voices her.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-h-050",
+      "difficulty": "hard",
+      "prompt": "What is the name of Cristóbal Rios's ship in the first season of Star Trek: Picard?",
+      "answer": "La Sirena",
+      "aliases": [
+        "Sirena"
+      ],
+      "distractors": [
+        "Stargazer",
+        "Titan",
+        "Scimitar"
+      ],
+      "fillIn": true,
+      "explanation": "The name is Spanish for \"the mermaid\".",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-x-001",
+      "difficulty": "expert",
+      "prompt": "Which Klingon commander takes over Organia in \"Errand of Mercy\"?",
+      "answer": "Kor",
+      "aliases": [
+        "Commander Kor"
+      ],
+      "distractors": [
+        "Kang",
+        "Koloth",
+        "Kras"
+      ],
+      "fillIn": false,
+      "explanation": "John Colicos played him again in Deep Space Nine, decades later.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-002",
+      "difficulty": "expert",
+      "prompt": "Who invented the M-5 in the original series episode \"The Ultimate Computer\"?",
+      "answer": "Richard Daystrom",
+      "aliases": [
+        "Daystrom",
+        "Dr. Daystrom",
+        "Dr. Richard Daystrom"
+      ],
+      "distractors": [
+        "Roger Korby",
+        "Ira Graves",
+        "Tristan Adams"
+      ],
+      "fillIn": true,
+      "explanation": "William Marshall played him.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-003",
+      "difficulty": "expert",
+      "prompt": "In \"The Conscience of the King\", which former governor of Tarsus IV does Kirk suspect is hiding among a troupe of actors?",
+      "answer": "Kodos the Executioner",
+      "aliases": [
+        "Kodos",
+        "Governor Kodos"
+      ],
+      "distractors": [
+        "Garth of Izar",
+        "Colonel Green",
+        "John Gill"
+      ],
+      "fillIn": false,
+      "explanation": "Kirk was one of the few people who had seen the governor's face.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-004",
+      "difficulty": "expert",
+      "prompt": "Which drink does Balok offer his visitors in \"The Corbomite Maneuver\"?",
+      "answer": "Tranya",
+      "aliases": [],
+      "distractors": [
+        "Kanar",
+        "Raktajino",
+        "Romulan ale"
+      ],
+      "fillIn": true,
+      "explanation": "The child actor Clint Howard played the real Balok.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-005",
+      "difficulty": "expert",
+      "prompt": "From which planet do Bele and Lokai come in \"Let That Be Your Last Battlefield\"?",
+      "answer": "Cheron",
+      "aliases": [],
+      "distractors": [
+        "Ekos",
+        "Ardana",
+        "Eminiar VII"
+      ],
+      "fillIn": true,
+      "explanation": "Frank Gorshin played Bele and Lou Antonio played Lokai.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-006",
+      "difficulty": "expert",
+      "prompt": "Which old friend of Kirk's gains godlike powers in \"Where No Man Has Gone Before\"?",
+      "answer": "Gary Mitchell",
+      "aliases": [
+        "Mitchell"
+      ],
+      "distractors": [
+        "Ben Finney",
+        "Matt Decker",
+        "Ronald Tracey"
+      ],
+      "fillIn": true,
+      "explanation": "Gary Lockwood played him in the show's second pilot.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-007",
+      "difficulty": "expert",
+      "prompt": "Which mysterious agent arrives in 1968 with his cat in \"Assignment: Earth\"?",
+      "answer": "Gary Seven",
+      "aliases": [
+        "Mr. Seven"
+      ],
+      "distractors": [
+        "John Christopher",
+        "Roger Korby",
+        "Mark Piper"
+      ],
+      "fillIn": true,
+      "explanation": "The episode was meant to launch a separate series about him.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-008",
+      "difficulty": "expert",
+      "prompt": "Which immortal says he was both Leonardo da Vinci and Brahms in \"Requiem for Methuselah\"?",
+      "answer": "Flint",
+      "aliases": [
+        "Mr. Flint"
+      ],
+      "distractors": [
+        "Sargon",
+        "Trelane",
+        "Parmen"
+      ],
+      "fillIn": true,
+      "explanation": "James Daly played him.",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-009",
+      "difficulty": "expert",
+      "prompt": "Which author is the credited writer of \"The City on the Edge of Forever\"?",
+      "answer": "Harlan Ellison",
+      "aliases": [
+        "Ellison"
+      ],
+      "distractors": [
+        "Theodore Sturgeon",
+        "Richard Matheson",
+        "Norman Spinrad"
+      ],
+      "fillIn": true,
+      "explanation": "His own version of the script won a Writers Guild of America award.",
+      "tags": [
+        "original-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-x-010",
+      "difficulty": "expert",
+      "prompt": "What kind of fanged Vulcan animal did Spock have as a childhood pet?",
+      "answer": "A sehlat",
+      "aliases": [],
+      "distractors": [
+        "A targ",
+        "A mugato",
+        "A le-matya"
+      ],
+      "fillIn": true,
+      "explanation": "His mother mentions it in \"Journey to Babel\".",
+      "tags": [
+        "original-series"
+      ]
+    },
+    {
+      "id": "trek-x-011",
+      "difficulty": "expert",
+      "prompt": "On which planet had the villain of Star Trek II (1982) been stranded for fifteen years?",
+      "answer": "Ceti Alpha V",
+      "aliases": [
+        "Ceti Alpha 5"
+      ],
+      "distractors": [
+        "Ceti Alpha VI",
+        "Talos IV",
+        "Omicron Ceti III"
+      ],
+      "fillIn": false,
+      "explanation": "Visiting Starfleet officers mistake it for the next planet in the same system.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-x-012",
+      "difficulty": "expert",
+      "prompt": "What is the so-called Planet of Galactic Peace in Star Trek V?",
+      "answer": "Nimbus III",
+      "aliases": [
+        "Nimbus 3",
+        "Nimbus"
+      ],
+      "distractors": [
+        "Khitomer",
+        "Organia",
+        "Rura Penthe"
+      ],
+      "fillIn": false,
+      "explanation": "Three rival powers settled it together.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-x-013",
+      "difficulty": "expert",
+      "prompt": "To which species does the bald navigator Ilia belong in the first Star Trek film (1979)?",
+      "answer": "Deltan",
+      "aliases": [
+        "Deltans"
+      ],
+      "distractors": [
+        "Argelian",
+        "Orion",
+        "Elasian"
+      ],
+      "fillIn": true,
+      "explanation": "Persis Khambatta shaved her head to play her.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-x-014",
+      "difficulty": "expert",
+      "prompt": "Which Klingon commander does Christopher Lloyd play in Star Trek III?",
+      "answer": "Kruge",
+      "aliases": [
+        "Commander Kruge"
+      ],
+      "distractors": [
+        "Klaa",
+        "Maltz",
+        "Gorkon"
+      ],
+      "fillIn": true,
+      "explanation": "The film came out a year before Lloyd's first appearance as Doc Brown.",
+      "tags": [
+        "original-films"
+      ]
+    },
+    {
+      "id": "trek-x-015",
+      "difficulty": "expert",
+      "prompt": "Which tar-like creature meets the crew on Vagra II in the first season of The Next Generation?",
+      "answer": "Armus",
+      "aliases": [],
+      "distractors": [
+        "Nagilum",
+        "Gomtuu",
+        "Junior"
+      ],
+      "fillIn": true,
+      "explanation": "It appears in the episode \"Skin of Evil\".",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-016",
+      "difficulty": "expert",
+      "prompt": "Which sitcom star appears as Captain Bateson in \"Cause and Effect\"?",
+      "answer": "Kelsey Grammer",
+      "aliases": [
+        "Grammer"
+      ],
+      "distractors": [
+        "Ted Danson",
+        "John Larroquette",
+        "Bob Newhart"
+      ],
+      "fillIn": true,
+      "explanation": "He was playing Frasier Crane in Cheers at the time, in 1992.",
+      "tags": [
+        "next-generation",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-x-017",
+      "difficulty": "expert",
+      "prompt": "Which officer wants to take Data apart to study him in \"The Measure of a Man\"?",
+      "answer": "Bruce Maddox",
+      "aliases": [
+        "Maddox",
+        "Commander Maddox"
+      ],
+      "distractors": [
+        "Phillipa Louvois",
+        "Erik Pressman",
+        "Thomas Halloway"
+      ],
+      "fillIn": true,
+      "explanation": "A hearing decides whether the android has the right to refuse.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-018",
+      "difficulty": "expert",
+      "prompt": "Under what name does Picard live out a whole lifetime in \"The Inner Light\"?",
+      "answer": "Kamin",
+      "aliases": [],
+      "distractors": [
+        "Batai",
+        "Dathon",
+        "Jono"
+      ],
+      "fillIn": true,
+      "explanation": "The life takes place on Kataan, a planet lost a thousand years earlier.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-019",
+      "difficulty": "expert",
+      "prompt": "Which strict captain replaces Picard for a time in \"Chain of Command\"?",
+      "answer": "Edward Jellico",
+      "aliases": [
+        "Jellico",
+        "Captain Jellico"
+      ],
+      "distractors": [
+        "Robert DeSoto",
+        "Erik Pressman",
+        "Walker Keel"
+      ],
+      "fillIn": true,
+      "explanation": "Ronny Cox played him.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Bajoran ensign is sent on a secret mission in the Next Generation episode \"Lower Decks\"?",
+      "answer": "Sito Jaxa",
+      "aliases": [
+        "Sito",
+        "Ensign Sito"
+      ],
+      "distractors": [
+        "Ro Laren",
+        "Sonya Gomez",
+        "Robin Lefler"
+      ],
+      "fillIn": false,
+      "explanation": "She had appeared earlier as a cadet in \"The First Duty\".",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Romulan commander confronts Picard in both \"The Enemy\" and \"The Defector\"?",
+      "answer": "Tomalak",
+      "aliases": [
+        "Commander Tomalak"
+      ],
+      "distractors": [
+        "Alidar Jarok",
+        "Toreth",
+        "Sirol"
+      ],
+      "fillIn": true,
+      "explanation": "Andreas Katsulas, later known for Babylon 5, played him.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-022",
+      "difficulty": "expert",
+      "prompt": "Which aliens did Picard fight as a young officer, as shown in \"Tapestry\"?",
+      "answer": "Nausicaans",
+      "aliases": [
+        "Nausicaan"
+      ],
+      "distractors": [
+        "Chalnoth",
+        "Orions",
+        "Andorians"
+      ],
+      "fillIn": false,
+      "explanation": "The fight breaks out after a gaming quarrel at a starbase.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-023",
+      "difficulty": "expert",
+      "prompt": "On which planet was Data found by a Starfleet crew?",
+      "answer": "Omicron Theta",
+      "aliases": [],
+      "distractors": [
+        "Turkana IV",
+        "Tau Cygna V",
+        "Rana IV"
+      ],
+      "fillIn": false,
+      "explanation": "All of the colonists there had disappeared.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-024",
+      "difficulty": "expert",
+      "prompt": "Who is the captain of the Enterprise-C in \"Yesterday's Enterprise\"?",
+      "answer": "Rachel Garrett",
+      "aliases": [
+        "Garrett",
+        "Captain Garrett"
+      ],
+      "distractors": [
+        "Philippa Georgiou",
+        "Erika Hernandez",
+        "Carol Freeman"
+      ],
+      "fillIn": true,
+      "explanation": "Tricia O'Neil played her.",
+      "tags": [
+        "next-generation"
+      ]
+    },
+    {
+      "id": "trek-x-025",
+      "difficulty": "expert",
+      "prompt": "Who is the captain of the Enterprise-B at the start of Star Trek Generations?",
+      "answer": "John Harriman",
+      "aliases": [
+        "Harriman",
+        "Captain Harriman"
+      ],
+      "distractors": [
+        "Hikaru Sulu",
+        "Lawrence Styles",
+        "J. T. Esteban"
+      ],
+      "fillIn": true,
+      "explanation": "Alan Ruck played him.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-x-026",
+      "difficulty": "expert",
+      "prompt": "Who leads the Son'a in Star Trek: Insurrection?",
+      "answer": "Ahdar Ru'afo",
+      "aliases": [
+        "Ru'afo",
+        "Ruafo"
+      ],
+      "distractors": [
+        "Matthew Dougherty",
+        "Tolian Soran",
+        "Gallatin"
+      ],
+      "fillIn": false,
+      "explanation": "F. Murray Abraham played him.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the name of the huge enemy warship in Star Trek: Nemesis?",
+      "answer": "Scimitar",
+      "aliases": [
+        "The Scimitar"
+      ],
+      "distractors": [
+        "Narada",
+        "Valdore",
+        "Vengeance"
+      ],
+      "fillIn": true,
+      "explanation": "It can fire its weapons while it is cloaked.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-x-028",
+      "difficulty": "expert",
+      "prompt": "Which 21st-century woman does Picard befriend aboard the Enterprise in Star Trek: First Contact?",
+      "answer": "Lily Sloane",
+      "aliases": [
+        "Lily",
+        "Sloane"
+      ],
+      "distractors": [
+        "Gillian Taylor",
+        "Demora Sulu",
+        "Edith Keeler"
+      ],
+      "fillIn": false,
+      "explanation": "Alfre Woodard played her.",
+      "tags": [
+        "next-generation-films"
+      ]
+    },
+    {
+      "id": "trek-x-029",
+      "difficulty": "expert",
+      "prompt": "Which 1950s science-fiction writer does the captain become in \"Far Beyond the Stars\"?",
+      "answer": "Benny Russell",
+      "aliases": [
+        "Benny",
+        "Russell"
+      ],
+      "distractors": [
+        "Herbert Rossoff",
+        "Albert Macklin",
+        "Julius Eaton"
+      ],
+      "fillIn": true,
+      "explanation": "Avery Brooks, who starred in the episode, also directed it.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the name of the Vulcan team in \"Take Me Out to the Holosuite\"?",
+      "answer": "The Logicians",
+      "aliases": [],
+      "distractors": [
+        "The Niners",
+        "The Pike City Pioneers",
+        "The London Kings"
+      ],
+      "fillIn": true,
+      "explanation": "They are the crew of the USS T'Kumbra.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-031",
+      "difficulty": "expert",
+      "prompt": "Which former head of the Obsidian Order was Garak's mentor in Deep Space Nine?",
+      "answer": "Enabran Tain",
+      "aliases": [
+        "Tain"
+      ],
+      "distractors": [
+        "Corat Damar",
+        "Tekeny Ghemor",
+        "Tolan Garak"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Dooley played him.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-032",
+      "difficulty": "expert",
+      "prompt": "Which regular at the bar on Deep Space Nine is never heard to speak?",
+      "answer": "Morn",
+      "aliases": [],
+      "distractors": [
+        "Broik",
+        "Brunt",
+        "Grilka"
+      ],
+      "fillIn": false,
+      "explanation": "The name is an anagram of Norm, the barfly from the sitcom Cheers.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-033",
+      "difficulty": "expert",
+      "prompt": "What was the first name of the Dax host who came just before Jadzia?",
+      "answer": "Curzon",
+      "aliases": [
+        "Curzon Dax"
+      ],
+      "distractors": [
+        "Torias",
+        "Joran",
+        "Lela"
+      ],
+      "fillIn": true,
+      "explanation": "He was a diplomat who negotiated with the Klingons.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-034",
+      "difficulty": "expert",
+      "prompt": "Which Section 31 agent tries to recruit Dr. Bashir in \"Inquisition\"?",
+      "answer": "Sloan",
+      "aliases": [
+        "Luther Sloan"
+      ],
+      "distractors": [
+        "Eddington",
+        "Weyoun",
+        "Enabran Tain"
+      ],
+      "fillIn": false,
+      "explanation": "William Sadler played him.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Ferengi leader does Wallace Shawn play in Deep Space Nine?",
+      "answer": "Zek",
+      "aliases": [
+        "Grand Nagus Zek",
+        "Grand Nagus",
+        "The Nagus"
+      ],
+      "distractors": [
+        "Brunt",
+        "Gaila",
+        "Rom"
+      ],
+      "fillIn": true,
+      "explanation": "His title is Grand Nagus.",
+      "tags": [
+        "deep-space-nine"
+      ]
+    },
+    {
+      "id": "trek-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Krenim scientist commands a timeship in \"Year of Hell\"?",
+      "answer": "Annorax",
+      "aliases": [],
+      "distractors": [
+        "Obrist",
+        "Braxton",
+        "Culluh"
+      ],
+      "fillIn": false,
+      "explanation": "Kurtwood Smith played him.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-x-037",
+      "difficulty": "expert",
+      "prompt": "Which other Starfleet ship, commanded by Rudolph Ransom, does Voyager meet far from home?",
+      "answer": "USS Equinox",
+      "aliases": [
+        "Equinox"
+      ],
+      "distractors": [
+        "USS Dauntless",
+        "USS Prometheus",
+        "USS Relativity"
+      ],
+      "fillIn": true,
+      "explanation": "John Savage played Ransom.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-x-038",
+      "difficulty": "expert",
+      "prompt": "Who designed the holographic physician used on Voyager?",
+      "answer": "Lewis Zimmerman",
+      "aliases": [
+        "Zimmerman",
+        "Dr. Zimmerman",
+        "Dr. Lewis Zimmerman"
+      ],
+      "distractors": [
+        "Reginald Barclay",
+        "Leah Brahms",
+        "Richard Daystrom"
+      ],
+      "fillIn": true,
+      "explanation": "He gave the program his own face.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-x-039",
+      "difficulty": "expert",
+      "prompt": "Which Voyager crew member is unmasked as a Cardassian spy in \"State of Flux\"?",
+      "answer": "Seska",
+      "aliases": [],
+      "distractors": [
+        "Lon Suder",
+        "Joe Carey",
+        "Michael Jonas"
+      ],
+      "fillIn": true,
+      "explanation": "Martha Hackett played her.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-x-040",
+      "difficulty": "expert",
+      "prompt": "Which vegetable does Voyager's Talaxian cook put into much of the food he serves?",
+      "answer": "Leola root",
+      "aliases": [
+        "Leola"
+      ],
+      "distractors": [
+        "Plomeek",
+        "Hasperat",
+        "Gagh"
+      ],
+      "fillIn": true,
+      "explanation": "The crew generally dislikes its taste.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-x-041",
+      "difficulty": "expert",
+      "prompt": "Which species in Voyager suffers from a disease called the Phage?",
+      "answer": "The Vidiians",
+      "aliases": [
+        "Vidiian"
+      ],
+      "distractors": [
+        "The Kazon",
+        "The Hirogen",
+        "The Talaxians"
+      ],
+      "fillIn": true,
+      "explanation": "They replace their failing organs with ones taken from other species.",
+      "tags": [
+        "voyager"
+      ]
+    },
+    {
+      "id": "trek-x-042",
+      "difficulty": "expert",
+      "prompt": "Who sings the theme song over the opening titles of Star Trek: Enterprise?",
+      "answer": "Russell Watson",
+      "aliases": [
+        "Watson"
+      ],
+      "distractors": [
+        "Rod Stewart",
+        "Michael Bolton",
+        "Josh Groban"
+      ],
+      "fillIn": true,
+      "explanation": "Rod Stewart had recorded the song earlier, for the film Patch Adams.",
+      "tags": [
+        "enterprise-series",
+        "behind-the-scenes"
+      ]
+    },
+    {
+      "id": "trek-x-043",
+      "difficulty": "expert",
+      "prompt": "Which Klingon does the crew set out to take home in the first episode of Star Trek: Enterprise?",
+      "answer": "Klaang",
+      "aliases": [],
+      "distractors": [
+        "Kolos",
+        "Goroth",
+        "Duras"
+      ],
+      "fillIn": false,
+      "explanation": "He crash-lands on a farm in Broken Bow, Oklahoma.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-x-044",
+      "difficulty": "expert",
+      "prompt": "Who is the captain of Earth's second NX-class starship in Star Trek: Enterprise?",
+      "answer": "Erika Hernandez",
+      "aliases": [
+        "Hernandez",
+        "Captain Hernandez"
+      ],
+      "distractors": [
+        "Rachel Garrett",
+        "Hoshi Sato",
+        "Philippa Georgiou"
+      ],
+      "fillIn": true,
+      "explanation": "The ship is called Columbia. Ada Maris played the captain.",
+      "tags": [
+        "enterprise-series"
+      ]
+    },
+    {
+      "id": "trek-x-045",
+      "difficulty": "expert",
+      "prompt": "Which planet's volcano threatens its people at the start of the 2013 Star Trek film?",
+      "answer": "Nibiru",
+      "aliases": [],
+      "distractors": [
+        "Altamid",
+        "Delta Vega",
+        "Ceti Alpha V"
+      ],
+      "fillIn": true,
+      "explanation": "The crew stops the eruption, but the natives see the Enterprise.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-x-046",
+      "difficulty": "expert",
+      "prompt": "Which old wrecked starship helps the crew escape in the 2016 Star Trek film?",
+      "answer": "USS Franklin",
+      "aliases": [
+        "Franklin"
+      ],
+      "distractors": [
+        "USS Kelvin",
+        "USS Vengeance",
+        "USS Reliant"
+      ],
+      "fillIn": true,
+      "explanation": "The name honors director Justin Lin's father, Frank Lin.",
+      "tags": [
+        "reboot-films"
+      ]
+    },
+    {
+      "id": "trek-x-047",
+      "difficulty": "expert",
+      "prompt": "What is the name of Cleveland Booker's large cat in Star Trek: Discovery?",
+      "answer": "Grudge",
+      "aliases": [],
+      "distractors": [
+        "Spot",
+        "Isis",
+        "Chester"
+      ],
+      "fillIn": true,
+      "explanation": "Booker says she is a queen.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-x-048",
+      "difficulty": "expert",
+      "prompt": "Which exocomp joins Starfleet as an ensign in Star Trek: Lower Decks?",
+      "answer": "Peanut Hamper",
+      "aliases": [],
+      "distractors": [
+        "Badgey",
+        "Murf",
+        "AGIMUS"
+      ],
+      "fillIn": true,
+      "explanation": "Kether Donohue voices the character.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-x-049",
+      "difficulty": "expert",
+      "prompt": "What is the title of the musical episode of Star Trek: Strange New Worlds?",
+      "answer": "Subspace Rhapsody",
+      "aliases": [],
+      "distractors": [
+        "Those Old Scientists",
+        "Charades",
+        "The Elysian Kingdom"
+      ],
+      "fillIn": false,
+      "explanation": "It belongs to the second season, shown in 2023.",
+      "tags": [
+        "streaming-series"
+      ]
+    },
+    {
+      "id": "trek-x-050",
+      "difficulty": "expert",
+      "prompt": "Who is captain of the USS Titan-A at the start of season three of Star Trek: Picard?",
+      "answer": "Liam Shaw",
+      "aliases": [
+        "Shaw",
+        "Captain Shaw"
+      ],
+      "distractors": [
+        "Cristóbal Rios",
+        "Edward Jellico",
+        "William Riker"
+      ],
+      "fillIn": true,
+      "explanation": "Todd Stashwick plays him.",
+      "tags": [
+        "streaming-series"
+      ]
+    }
+  ]
+}

@@ -168,18 +168,21 @@ class PaletteMathTest {
 
     /** The themes with a look of their own by the section of the theme list they appear in. Their packs may still be on the way. */
     private val shelves = listOf(
-        listOf("bluey", "cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek", "the-simpsons"),
         listOf(
-            "dc", "entertainment", "harry-potter", "lord-of-the-rings", "marvel", "movies-2000s", "pop-culture", "pop-culture-80s", "pop-culture-90s",
-            "star-wars", "the-matrix", "the-mummy",
+            "avatar-the-last-airbender", "bluey", "cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek", "spongebob",
+            "studio-ghibli", "the-simpsons",
         ),
-        listOf("battlestar-galactica", "big-bang-theory", "breaking-bad", "friends", "game-of-thrones", "the-office"),
-        listOf("mario", "pokemon", "video-games", "zelda"),
-        listOf("classic-rock", "edm-2010s", "hip-hop", "pop-hits"),
-        listOf("nfl", "soccer", "sports-and-leisure"),
         listOf(
-            "american-history", "animals", "artificial-intelligence", "arts-and-literature", "general-knowledge", "geography", "human-body",
-            "international-cuisines", "mythology", "science", "space", "technology", "world-history",
+            "dc", "entertainment", "harry-potter", "indiana-jones", "jurassic-park", "lord-of-the-rings", "marvel", "movies-2000s", "movies-90s",
+            "pop-culture", "pop-culture-80s", "pop-culture-90s", "star-wars", "the-matrix", "the-mummy",
+        ),
+        listOf("battlestar-galactica", "big-bang-theory", "breaking-bad", "friends", "game-of-thrones", "star-trek", "stranger-things", "the-office"),
+        listOf("mario", "minecraft", "pokemon", "video-games", "zelda"),
+        listOf("classic-rock", "edm-2010s", "hip-hop", "pop-hits", "the-beatles"),
+        listOf("nba", "nfl", "soccer", "sports-and-leisure"),
+        listOf(
+            "american-history", "animals", "artificial-intelligence", "arts-and-literature", "dinosaurs", "general-knowledge", "geography", "human-body",
+            "international-cuisines", "mythology", "science", "space", "technology", "us-presidents", "words-and-language", "world-history",
         ),
         listOf("corporate-america", "corporate-jargon", "financial-services"),
     )

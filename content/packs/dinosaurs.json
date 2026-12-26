@@ -1,0 +1,3795 @@
+{
+  "id": "dinosaurs",
+  "name": "Dinosaurs",
+  "category": "knowledge",
+  "description": "Giants, hunters, fossils and the people who dug them up.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dino-e-001",
+      "difficulty": "easy",
+      "prompt": "Which famous dinosaur had tall, upright plates along its back and spikes on its tail?",
+      "answer": "Stegosaurus",
+      "aliases": [
+        "Stegosaur"
+      ],
+      "distractors": [
+        "Triceratops",
+        "Ankylosaurus",
+        "Diplodocus"
+      ],
+      "fillIn": true,
+      "explanation": "The plates grew in the skin and were not joined to the skeleton.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-002",
+      "difficulty": "easy",
+      "prompt": "Which armored dinosaur had a heavy bony club at the end of its tail?",
+      "answer": "Ankylosaurus",
+      "aliases": [
+        "Ankylosaur"
+      ],
+      "distractors": [
+        "Stegosaurus",
+        "Triceratops",
+        "Iguanodon"
+      ],
+      "fillIn": true,
+      "explanation": "Bony plates covered much of its body as well.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-003",
+      "difficulty": "easy",
+      "prompt": "Which period came first in the age of the dinosaurs?",
+      "answer": "Triassic",
+      "aliases": [
+        "Triassic period",
+        "The Triassic period"
+      ],
+      "distractors": [
+        "Jurassic",
+        "Cretaceous",
+        "Permian"
+      ],
+      "fillIn": true,
+      "explanation": "It began about 252 million years ago, and the dinosaurs appeared before it was over.",
+      "tags": [
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-e-004",
+      "difficulty": "easy",
+      "prompt": "In which period did Tyrannosaurus rex live?",
+      "answer": "Cretaceous",
+      "aliases": [
+        "Late Cretaceous",
+        "Cretaceous period"
+      ],
+      "distractors": [
+        "Triassic",
+        "Jurassic",
+        "Permian"
+      ],
+      "fillIn": true,
+      "explanation": "T. rex was one of the last big dinosaurs of all.",
+      "tags": [
+        "time-periods",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-005",
+      "difficulty": "easy",
+      "prompt": "About how long ago did the last dinosaurs, apart from birds, die out?",
+      "answer": "66 million years ago",
+      "aliases": [],
+      "distractors": [
+        "6 million years ago",
+        "16 million years ago",
+        "200 million years ago"
+      ],
+      "fillIn": false,
+      "explanation": "Rocks all over the world show that many other kinds of animals vanished at the same time.",
+      "tags": [
+        "extinction",
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-e-006",
+      "difficulty": "easy",
+      "prompt": "What huge object from space hit Earth at the time the big dinosaurs died out?",
+      "answer": "An asteroid",
+      "aliases": [
+        "Asteroid",
+        "Meteorite",
+        "Meteor",
+        "Space rock"
+      ],
+      "distractors": [
+        "A star",
+        "A satellite",
+        "A moon"
+      ],
+      "fillIn": true,
+      "explanation": "It is thought to have been about 10 kilometers across.",
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-e-007",
+      "difficulty": "easy",
+      "prompt": "Which living animals are descended from dinosaurs?",
+      "answer": "Birds",
+      "aliases": [
+        "Bird"
+      ],
+      "distractors": [
+        "Lizards",
+        "Crocodiles",
+        "Frogs"
+      ],
+      "fillIn": true,
+      "explanation": "They come from small two-legged dinosaurs of the same big group as Velociraptor.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-e-008",
+      "difficulty": "easy",
+      "prompt": "What do we call a scientist who studies fossils?",
+      "answer": "A paleontologist",
+      "aliases": [
+        "Palaeontologist"
+      ],
+      "distractors": [
+        "An archaeologist",
+        "A meteorologist",
+        "An astronomer"
+      ],
+      "fillIn": true,
+      "explanation": "Archaeologists study people of the past, not dinosaurs.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-009",
+      "difficulty": "easy",
+      "prompt": "What did Triceratops have at the front of its mouth, rather like a parrot?",
+      "answer": "A beak",
+      "aliases": [
+        "Beak"
+      ],
+      "distractors": [
+        "A trunk",
+        "Tusks",
+        "Whiskers"
+      ],
+      "fillIn": true,
+      "explanation": "Farther back, rows of teeth worked like shears to slice up plants.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-010",
+      "difficulty": "easy",
+      "prompt": "Which long-necked dinosaur had front legs longer than its back legs, so its back sloped down toward its tail?",
+      "answer": "Brachiosaurus",
+      "aliases": [],
+      "distractors": [
+        "Diplodocus",
+        "Apatosaurus",
+        "Brontosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"arm lizard\".",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-e-011",
+      "difficulty": "easy",
+      "prompt": "What did Diplodocus and the other giant long-necked dinosaurs eat?",
+      "answer": "Plants",
+      "aliases": [
+        "Leaves",
+        "Vegetation"
+      ],
+      "distractors": [
+        "Fish",
+        "Insects",
+        "Other dinosaurs"
+      ],
+      "fillIn": true,
+      "explanation": "Diplodocus had thin, peg-like teeth at the front of its mouth, set in rows like a comb.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-e-012",
+      "difficulty": "easy",
+      "prompt": "What did Velociraptor have on the second toe of each foot?",
+      "answer": "A large curved claw",
+      "aliases": [],
+      "distractors": [
+        "A flat hoof",
+        "A webbed paddle",
+        "A soft pad with no claw"
+      ],
+      "fillIn": false,
+      "explanation": "The claw was shaped like a sickle and was held up off the ground when the animal walked.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-013",
+      "difficulty": "easy",
+      "prompt": "What is the wide bony shield at the back of a Triceratops skull called?",
+      "answer": "The frill",
+      "aliases": [
+        "Frill",
+        "Neck frill"
+      ],
+      "distractors": [
+        "The crest",
+        "The dome",
+        "The sail"
+      ],
+      "fillIn": true,
+      "explanation": "Many of its relatives had two big openings there, but in Triceratops it was solid bone.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-014",
+      "difficulty": "easy",
+      "prompt": "Which of these prehistoric animals could fly but was not a dinosaur?",
+      "answer": "Pteranodon",
+      "aliases": [],
+      "distractors": [
+        "Velociraptor",
+        "Stegosaurus",
+        "Iguanodon"
+      ],
+      "fillIn": false,
+      "explanation": "Pteranodon was a pterosaur with a long, toothless beak.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-015",
+      "difficulty": "easy",
+      "prompt": "Where did plesiosaurs live?",
+      "answer": "In the sea",
+      "aliases": [
+        "Sea",
+        "The ocean",
+        "Ocean",
+        "In the ocean",
+        "In water",
+        "Water"
+      ],
+      "distractors": [
+        "In trees",
+        "In caves",
+        "In burrows"
+      ],
+      "fillIn": true,
+      "explanation": "They were swimming reptiles that had to come up for air.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-016",
+      "difficulty": "easy",
+      "prompt": "What does the word \"dinosaur\" mean?",
+      "answer": "Terrible lizard",
+      "aliases": [
+        "Fearfully great lizard",
+        "Terrible reptile"
+      ],
+      "distractors": [
+        "Giant dragon",
+        "Ancient beast",
+        "Stone monster"
+      ],
+      "fillIn": true,
+      "explanation": "It was made from the Greek words deinos and sauros.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "dino-e-017",
+      "difficulty": "easy",
+      "prompt": "The ending \"-saurus\" in many dinosaur names comes from the Greek word for which animal?",
+      "answer": "Lizard",
+      "aliases": [
+        "Reptile"
+      ],
+      "distractors": [
+        "Bird",
+        "Snake",
+        "Dragon"
+      ],
+      "fillIn": true,
+      "explanation": "Even so, dinosaurs were a separate group of reptiles.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "dino-e-018",
+      "difficulty": "easy",
+      "prompt": "How did baby dinosaurs come into the world?",
+      "answer": "They hatched from eggs",
+      "aliases": [],
+      "distractors": [
+        "They grew from buds",
+        "They were born in the sea",
+        "They grew inside a pouch"
+      ],
+      "fillIn": false,
+      "explanation": "Fossil nests have been found with the eggs in them.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-019",
+      "difficulty": "easy",
+      "prompt": "How many legs did Tyrannosaurus rex walk on?",
+      "answer": "Two",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Three",
+        "Six"
+      ],
+      "fillIn": true,
+      "explanation": "Its long, heavy tail balanced its big head.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-020",
+      "difficulty": "easy",
+      "prompt": "What do we call an animal, like Allosaurus, that eats meat?",
+      "answer": "A carnivore",
+      "aliases": [
+        "Carnivore",
+        "Meat-eater"
+      ],
+      "distractors": [
+        "A herbivore",
+        "An omnivore",
+        "An insectivore"
+      ],
+      "fillIn": true,
+      "explanation": "Many meat-eating dinosaurs had teeth with jagged edges like a steak knife.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-021",
+      "difficulty": "easy",
+      "prompt": "What does \"rex\" mean in the name Tyrannosaurus rex?",
+      "answer": "King",
+      "aliases": [],
+      "distractors": [
+        "Giant",
+        "Hunter",
+        "Monster"
+      ],
+      "fillIn": true,
+      "explanation": "The whole name means \"tyrant lizard king\".",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-022",
+      "difficulty": "easy",
+      "prompt": "Which big meat-eater from North Africa had a tall sail along its back?",
+      "answer": "Spinosaurus",
+      "aliases": [],
+      "distractors": [
+        "Allosaurus",
+        "Tyrannosaurus",
+        "Carnotaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It had long, narrow jaws a little like those of a crocodile.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-023",
+      "difficulty": "easy",
+      "prompt": "Which dinosaur had a thick dome of solid bone on top of its head?",
+      "answer": "Pachycephalosaurus",
+      "aliases": [],
+      "distractors": [
+        "Brachiosaurus",
+        "Velociraptor",
+        "Stegosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"thick-headed lizard\".",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-024",
+      "difficulty": "easy",
+      "prompt": "Which plant-eating dinosaur had a long, curved crest sweeping back from its head?",
+      "answer": "Parasaurolophus",
+      "aliases": [],
+      "distractors": [
+        "Ankylosaurus",
+        "Iguanodon",
+        "Triceratops"
+      ],
+      "fillIn": false,
+      "explanation": "The crest was hollow, with tubes inside it that led from the nose.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-025",
+      "difficulty": "easy",
+      "prompt": "Which plant-eating dinosaur had a big spike for a thumb?",
+      "answer": "Iguanodon",
+      "aliases": [],
+      "distractors": [
+        "Stegosaurus",
+        "Triceratops",
+        "Diplodocus"
+      ],
+      "fillIn": true,
+      "explanation": "It was one of the first dinosaurs to be given a scientific name.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-026",
+      "difficulty": "easy",
+      "prompt": "Dinosaurs such as Edmontosaurus had broad, flat beaks, so they are nicknamed after which bird?",
+      "answer": "Duck",
+      "aliases": [
+        "Ducks"
+      ],
+      "distractors": [
+        "Owl",
+        "Eagle",
+        "Penguin"
+      ],
+      "fillIn": true,
+      "explanation": "Behind the beak were hundreds of small teeth for grinding up tough plants.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-e-027",
+      "difficulty": "easy",
+      "prompt": "What body covering, found today only on birds, has been found on some dinosaur fossils?",
+      "answer": "Feathers",
+      "aliases": [
+        "Feather"
+      ],
+      "distractors": [
+        "Fur",
+        "Wool",
+        "Shells"
+      ],
+      "fillIn": true,
+      "explanation": "Many of these dinosaurs could not fly, so the covering had other uses, such as warmth.",
+      "tags": [
+        "birds",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-028",
+      "difficulty": "easy",
+      "prompt": "What kind of dinosaur is the famous skeleton nicknamed Sue?",
+      "answer": "Tyrannosaurus rex",
+      "aliases": [
+        "T. rex",
+        "T rex",
+        "Tyrannosaurus"
+      ],
+      "distractors": [
+        "Triceratops",
+        "Stegosaurus",
+        "Brachiosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Most of Sue's bones were found, which is rare for such a big dinosaur.",
+      "tags": [
+        "theropods",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-029",
+      "difficulty": "easy",
+      "prompt": "What is the name of the era made up of the Triassic, Jurassic and Cretaceous periods?",
+      "answer": "Mesozoic",
+      "aliases": [
+        "Mesozoic Era"
+      ],
+      "distractors": [
+        "Cenozoic",
+        "Paleozoic",
+        "Proterozoic"
+      ],
+      "fillIn": false,
+      "explanation": "It is often called the Age of Reptiles.",
+      "tags": [
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-e-030",
+      "difficulty": "easy",
+      "prompt": "Which period came between the Triassic and the Cretaceous?",
+      "answer": "Jurassic",
+      "aliases": [
+        "Jurassic period"
+      ],
+      "distractors": [
+        "Permian",
+        "Devonian",
+        "Cambrian"
+      ],
+      "fillIn": true,
+      "explanation": "Stegosaurus and Brachiosaurus lived near the end of it.",
+      "tags": [
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-e-031",
+      "difficulty": "easy",
+      "prompt": "Which modern sea animal did many ichthyosaurs look most like?",
+      "answer": "Dolphin",
+      "aliases": [
+        "Dolphins"
+      ],
+      "distractors": [
+        "Jellyfish",
+        "Octopus",
+        "Seahorse"
+      ],
+      "fillIn": false,
+      "explanation": "Both have smooth, streamlined bodies for fast swimming, but ichthyosaurs were reptiles.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-032",
+      "difficulty": "easy",
+      "prompt": "Which of these animals never met a T. rex, because it lived millions of years later?",
+      "answer": "Woolly mammoth",
+      "aliases": [],
+      "distractors": [
+        "Triceratops",
+        "Ankylosaurus",
+        "Edmontosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Mammoths lived during the Ice Age, long after the big dinosaurs had gone.",
+      "tags": [
+        "not-dinosaurs",
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-e-033",
+      "difficulty": "easy",
+      "prompt": "The real Velociraptor was much smaller than the ones in films. It was about as big as which bird?",
+      "answer": "Turkey",
+      "aliases": [
+        "A turkey"
+      ],
+      "distractors": [
+        "Sparrow",
+        "Ostrich",
+        "Robin"
+      ],
+      "fillIn": true,
+      "explanation": "It was nearly 2 meters long, but much of that was tail.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-034",
+      "difficulty": "easy",
+      "prompt": "The big teeth of T. rex are often compared in shape to which fruit?",
+      "answer": "Banana",
+      "aliases": [
+        "Bananas"
+      ],
+      "distractors": [
+        "Grape",
+        "Cherry",
+        "Strawberry"
+      ],
+      "fillIn": true,
+      "explanation": "They were thick and strong enough to crush bone.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-035",
+      "difficulty": "easy",
+      "prompt": "What could the giant reptile Quetzalcoatlus do that Triceratops could not?",
+      "answer": "Fly",
+      "aliases": [
+        "Flying",
+        "It could fly"
+      ],
+      "distractors": [
+        "Breathe underwater",
+        "Spin a web",
+        "Glow in the dark"
+      ],
+      "fillIn": true,
+      "explanation": "Its wings measured about 10 meters from tip to tip.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-036",
+      "difficulty": "easy",
+      "prompt": "Megalodon was a giant prehistoric kind of which fish?",
+      "answer": "Shark",
+      "aliases": [
+        "Sharks"
+      ],
+      "distractors": [
+        "Eel",
+        "Tuna",
+        "Salmon"
+      ],
+      "fillIn": true,
+      "explanation": "It lived long after the big dinosaurs had died out.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-037",
+      "difficulty": "easy",
+      "prompt": "What kind of animal was the saber-toothed Smilodon?",
+      "answer": "A cat",
+      "aliases": [
+        "Cat",
+        "Big cat",
+        "Saber-toothed cat"
+      ],
+      "distractors": [
+        "A dog",
+        "A bear",
+        "A shark"
+      ],
+      "fillIn": true,
+      "explanation": "It lived in the Americas during the Ice Age.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-038",
+      "difficulty": "easy",
+      "prompt": "What do we call hard, fossilized tree resin, which sometimes has insects trapped inside it?",
+      "answer": "Amber",
+      "aliases": [],
+      "distractors": [
+        "Coal",
+        "Flint",
+        "Marble"
+      ],
+      "fillIn": true,
+      "explanation": "Small feathers from the time of the dinosaurs have been found in it too.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-039",
+      "difficulty": "easy",
+      "prompt": "On how many of the seven continents have dinosaur fossils been found?",
+      "answer": "All seven",
+      "aliases": [
+        "Seven",
+        "All of them",
+        "All"
+      ],
+      "distractors": [
+        "Only three",
+        "Only four",
+        "Only five"
+      ],
+      "fillIn": true,
+      "explanation": "Even Antarctica has some, although the ice makes them hard to reach.",
+      "tags": [
+        "places",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-040",
+      "difficulty": "easy",
+      "prompt": "Struthiomimus had long legs, a long neck and a toothless beak. Which living bird does its name compare it to?",
+      "answer": "Ostrich",
+      "aliases": [
+        "The ostrich"
+      ],
+      "distractors": [
+        "Penguin",
+        "Parrot",
+        "Owl"
+      ],
+      "fillIn": true,
+      "explanation": "\"Mimus\" in a dinosaur name means \"mimic\".",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-e-041",
+      "difficulty": "easy",
+      "prompt": "How many legs did Diplodocus walk on?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Six",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "Its legs were thick and straight, like pillars, to hold up its heavy body.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-e-042",
+      "difficulty": "easy",
+      "prompt": "What are the flying reptiles that lived at the same time as the dinosaurs called?",
+      "answer": "Pterosaurs",
+      "aliases": [
+        "Pterosaur",
+        "Pterodactyls",
+        "Pterodactyl"
+      ],
+      "distractors": [
+        "Hadrosaurs",
+        "Stegosaurs",
+        "Ankylosaurs"
+      ],
+      "fillIn": true,
+      "explanation": "They were close cousins of the dinosaurs, but not dinosaurs themselves.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-043",
+      "difficulty": "easy",
+      "prompt": "Which group of furry animals spread and grew much bigger after the large dinosaurs died out?",
+      "answer": "Mammals",
+      "aliases": [
+        "Mammal"
+      ],
+      "distractors": [
+        "Reptiles",
+        "Amphibians",
+        "Insects"
+      ],
+      "fillIn": true,
+      "explanation": "They had already lived alongside the dinosaurs, but most of them were small.",
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-e-044",
+      "difficulty": "easy",
+      "prompt": "Which parts of a dinosaur are most likely to be found as fossils?",
+      "answer": "Bones and teeth",
+      "aliases": [
+        "Bones",
+        "Teeth",
+        "Teeth and bones",
+        "Skeleton"
+      ],
+      "distractors": [
+        "Eyes and ears",
+        "Muscles and fat",
+        "Heart and lungs"
+      ],
+      "fillIn": true,
+      "explanation": "Soft parts usually rot or are eaten before they can turn to stone.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-045",
+      "difficulty": "easy",
+      "prompt": "What word describes a kind of animal that has completely died out?",
+      "answer": "Extinct",
+      "aliases": [],
+      "distractors": [
+        "Endangered",
+        "Nocturnal",
+        "Dormant"
+      ],
+      "fillIn": true,
+      "explanation": "Most of the kinds of animals that have ever lived have died out.",
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-e-046",
+      "difficulty": "easy",
+      "prompt": "Which dinosaur's name means \"thunder lizard\"?",
+      "answer": "Brontosaurus",
+      "aliases": [],
+      "distractors": [
+        "Diplodocus",
+        "Stegosaurus",
+        "Allosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "For many years most scientists counted it as the same animal as Apatosaurus.",
+      "tags": [
+        "names",
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-e-047",
+      "difficulty": "easy",
+      "prompt": "Popular pictures of the Loch Ness Monster often look like which long-necked sea reptile?",
+      "answer": "Plesiosaur",
+      "aliases": [
+        "Plesiosaurus",
+        "Plesiosaurs"
+      ],
+      "distractors": [
+        "Ichthyosaur",
+        "Pterosaur",
+        "Hadrosaur"
+      ],
+      "fillIn": false,
+      "explanation": "The real animals died out at the same time as the big dinosaurs.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-e-048",
+      "difficulty": "easy",
+      "prompt": "Which of these was a big hunter of the Jurassic, living long before T. rex?",
+      "answer": "Allosaurus",
+      "aliases": [],
+      "distractors": [
+        "Spinosaurus",
+        "Giganotosaurus",
+        "Carnotaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It lived in the same part of North America as Stegosaurus.",
+      "tags": [
+        "theropods",
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-e-049",
+      "difficulty": "easy",
+      "prompt": "What marks, left by dinosaurs walking through mud, sometimes turned to stone?",
+      "answer": "Footprints",
+      "aliases": [
+        "Footprint",
+        "Tracks",
+        "Trackways"
+      ],
+      "distractors": [
+        "Eggshells",
+        "Nests",
+        "Burrows"
+      ],
+      "fillIn": true,
+      "explanation": "They can show how an animal moved and how long its steps were.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-e-050",
+      "difficulty": "easy",
+      "prompt": "Which part of its body helped Brachiosaurus to reach leaves high in the trees?",
+      "answer": "Its long neck",
+      "aliases": [
+        "Neck",
+        "Its neck",
+        "Long neck"
+      ],
+      "distractors": [
+        "Its tail",
+        "Its claws",
+        "Its tongue"
+      ],
+      "fillIn": true,
+      "explanation": "Its head could be held several times higher than a tall person.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-m-001",
+      "difficulty": "medium",
+      "prompt": "In which country's part of the Gobi Desert was the first Velociraptor found?",
+      "answer": "Mongolia",
+      "aliases": [],
+      "distractors": [
+        "Egypt",
+        "India",
+        "Kazakhstan"
+      ],
+      "fillIn": true,
+      "explanation": "An American Museum of Natural History team found it in 1923.",
+      "tags": [
+        "places",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-m-002",
+      "difficulty": "medium",
+      "prompt": "Which dinosaur was named \"egg thief\" because it was found beside a nest that was probably its own?",
+      "answer": "Oviraptor",
+      "aliases": [],
+      "distractors": [
+        "Velociraptor",
+        "Gallimimus",
+        "Protoceratops"
+      ],
+      "fillIn": true,
+      "explanation": "Close relatives were later found sitting on nests of the same kind of eggs.",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-m-003",
+      "difficulty": "medium",
+      "prompt": "Which meat-eating dinosaur had a thick horn above each eye?",
+      "answer": "Carnotaurus",
+      "aliases": [],
+      "distractors": [
+        "Baryonyx",
+        "Dilophosaurus",
+        "Spinosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Its name means \"meat-eating bull\".",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-m-004",
+      "difficulty": "medium",
+      "prompt": "What are the huge, long-necked, four-legged dinosaurs such as Diplodocus called as a group?",
+      "answer": "Sauropods",
+      "aliases": [
+        "Sauropod",
+        "Sauropoda"
+      ],
+      "distractors": [
+        "Theropods",
+        "Ornithopods",
+        "Ceratopsians"
+      ],
+      "fillIn": true,
+      "explanation": "Hollow spaces in their backbones helped to keep the skeleton light.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-m-005",
+      "difficulty": "medium",
+      "prompt": "Which group of mostly two-legged, meat-eating dinosaurs includes T. rex and Allosaurus?",
+      "answer": "Theropods",
+      "aliases": [
+        "Theropod",
+        "Theropoda"
+      ],
+      "distractors": [
+        "Sauropods",
+        "Ornithopods",
+        "Ankylosaurs"
+      ],
+      "fillIn": true,
+      "explanation": "A few members of the group gave up meat and ate plants.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-m-006",
+      "difficulty": "medium",
+      "prompt": "The impact crater linked with the end of the dinosaurs lies partly under which country?",
+      "answer": "Mexico",
+      "aliases": [],
+      "distractors": [
+        "Canada",
+        "Brazil",
+        "Australia"
+      ],
+      "fillIn": true,
+      "explanation": "Half of it is on land and half is under the sea, and all of it is buried.",
+      "tags": [
+        "extinction",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-007",
+      "difficulty": "medium",
+      "prompt": "What is the name of the buried crater left by the impact at the end of the Cretaceous?",
+      "answer": "Chicxulub",
+      "aliases": [],
+      "distractors": [
+        "Vredefort",
+        "Sudbury",
+        "Popigai"
+      ],
+      "fillIn": false,
+      "explanation": "It is roughly 180 kilometers or more across, and drilling has brought up rock melted by the impact.",
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-m-008",
+      "difficulty": "medium",
+      "prompt": "Which metal is unusually common in the thin rock layer that marks the end of the big dinosaurs?",
+      "answer": "Iridium",
+      "aliases": [],
+      "distractors": [
+        "Titanium",
+        "Tungsten",
+        "Cobalt"
+      ],
+      "fillIn": true,
+      "explanation": "It is rare in Earth's crust but more common in many asteroids.",
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-m-009",
+      "difficulty": "medium",
+      "prompt": "What is the scientific name for fossilized poop?",
+      "answer": "Coprolite",
+      "aliases": [
+        "Coprolites"
+      ],
+      "distractors": [
+        "Gastrolith",
+        "Stromatolite",
+        "Ammonite"
+      ],
+      "fillIn": true,
+      "explanation": "Fish scales and bits of bone inside one can show what an animal ate.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-010",
+      "difficulty": "medium",
+      "prompt": "What kind of dinosaur was Dippy, the skeleton replica that stood for many years in London's Natural History Museum?",
+      "answer": "Diplodocus",
+      "aliases": [
+        "Diplodocus carnegii"
+      ],
+      "distractors": [
+        "Brachiosaurus",
+        "Iguanodon",
+        "Stegosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "The cast was given to the museum in 1905.",
+      "tags": [
+        "sauropods",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-011",
+      "difficulty": "medium",
+      "prompt": "Which fossil hunter of Lyme Regis, England, found ichthyosaur and plesiosaur skeletons in the early 1800s?",
+      "answer": "Mary Anning",
+      "aliases": [
+        "Anning"
+      ],
+      "distractors": [
+        "Elizabeth Philpot",
+        "Mary Ann Mantell",
+        "Etheldred Benett"
+      ],
+      "fillIn": true,
+      "explanation": "She was about 12 years old when she dug out her first ichthyosaur skeleton.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-m-012",
+      "difficulty": "medium",
+      "prompt": "In which main type of rock are almost all fossils found?",
+      "answer": "Sedimentary",
+      "aliases": [
+        "Sedimentary rock"
+      ],
+      "distractors": [
+        "Igneous",
+        "Metamorphic",
+        "Volcanic"
+      ],
+      "fillIn": true,
+      "explanation": "It forms when layers of sand, mud or shell pile up and harden.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-013",
+      "difficulty": "medium",
+      "prompt": "What do fossil hunters often put around a large bone, over a layer of paper, to protect it on the way to the museum?",
+      "answer": "Plaster",
+      "aliases": [
+        "Plaster of Paris",
+        "Plaster bandages",
+        "Plaster jacket",
+        "Plaster and burlap"
+      ],
+      "distractors": [
+        "Rubber",
+        "Clay",
+        "Wax"
+      ],
+      "fillIn": true,
+      "explanation": "The hard shell is known as a field jacket.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-014",
+      "difficulty": "medium",
+      "prompt": "Dinosaurs have traditionally been split into two main groups by the shape of which bones?",
+      "answer": "Hip bones",
+      "aliases": [
+        "Hips",
+        "Hip",
+        "Pelvis",
+        "The pelvis"
+      ],
+      "distractors": [
+        "Jaw bones",
+        "Toe bones",
+        "Shoulder bones"
+      ],
+      "fillIn": true,
+      "explanation": "In one group the pubis, a hip bone, usually points forward; in the other it points back.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the scientific name for the group known as the duck-billed dinosaurs?",
+      "answer": "Hadrosaurs",
+      "aliases": [
+        "Hadrosaur",
+        "Hadrosaurids",
+        "Hadrosauridae"
+      ],
+      "distractors": [
+        "Ankylosaurs",
+        "Stegosaurs",
+        "Ceratopsians"
+      ],
+      "fillIn": true,
+      "explanation": "Some members of the group had large bony crests, and others had none.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-016",
+      "difficulty": "medium",
+      "prompt": "Triceratops and Protoceratops belong to which group of dinosaurs, most of which had horns or frills?",
+      "answer": "Ceratopsians",
+      "aliases": [
+        "Ceratopsian",
+        "Ceratopsia"
+      ],
+      "distractors": [
+        "Hadrosaurs",
+        "Ankylosaurs",
+        "Theropods"
+      ],
+      "fillIn": true,
+      "explanation": "Its members all had a special bone, the rostral, at the tip of the upper beak.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-017",
+      "difficulty": "medium",
+      "prompt": "Microraptor had long feathers on its arms and on which other limbs, giving it two pairs of \"wings\"?",
+      "answer": "Its legs",
+      "aliases": [
+        "Legs",
+        "Hind legs",
+        "Back legs",
+        "Hind limbs"
+      ],
+      "distractors": [
+        "Its fins",
+        "Its horns",
+        "Its flippers"
+      ],
+      "fillIn": true,
+      "explanation": "It was about the size of a crow.",
+      "tags": [
+        "birds",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-m-018",
+      "difficulty": "medium",
+      "prompt": "The dinosaur name Dracorex hogwartsia honors the school in which series of books?",
+      "answer": "Harry Potter",
+      "aliases": [
+        "The Harry Potter books",
+        "Harry Potter series"
+      ],
+      "distractors": [
+        "The Chronicles of Narnia",
+        "Percy Jackson",
+        "His Dark Materials"
+      ],
+      "fillIn": true,
+      "explanation": "Many scientists think its skull belonged to a young Pachycephalosaurus.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "dino-m-019",
+      "difficulty": "medium",
+      "prompt": "What is a museum's copy of a fossil bone, made by filling a mold, called?",
+      "answer": "A cast",
+      "aliases": [
+        "Cast"
+      ],
+      "distractors": [
+        "A core",
+        "A section",
+        "A matrix"
+      ],
+      "fillIn": true,
+      "explanation": "Copies are lighter than real fossils, so they are easier to mount as a skeleton.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-020",
+      "difficulty": "medium",
+      "prompt": "Which extinct sea animals, common as fossils, had bodies divided lengthwise into three parts?",
+      "answer": "Trilobites",
+      "aliases": [
+        "Trilobite"
+      ],
+      "distractors": [
+        "Ammonites",
+        "Belemnites",
+        "Graptolites"
+      ],
+      "fillIn": true,
+      "explanation": "They had died out before the first dinosaurs appeared.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-021",
+      "difficulty": "medium",
+      "prompt": "Which extinct relatives of squid left coiled shells that are common fossils in Jurassic rocks?",
+      "answer": "Ammonites",
+      "aliases": [
+        "Ammonite",
+        "Ammonoids",
+        "Ammonoid"
+      ],
+      "distractors": [
+        "Trilobites",
+        "Crinoids",
+        "Brachiopods"
+      ],
+      "fillIn": true,
+      "explanation": "They vanished around the end of the Cretaceous, when the big dinosaurs did.",
+      "tags": [
+        "not-dinosaurs",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-022",
+      "difficulty": "medium",
+      "prompt": "Which large sea reptiles of the Late Cretaceous were related to today's lizards and snakes?",
+      "answer": "Mosasaurs",
+      "aliases": [
+        "Mosasaur",
+        "Mosasaurus"
+      ],
+      "distractors": [
+        "Plesiosaurs",
+        "Ichthyosaurs",
+        "Hadrosaurs"
+      ],
+      "fillIn": false,
+      "explanation": "They swam with paddle-shaped limbs and a strong tail.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-023",
+      "difficulty": "medium",
+      "prompt": "Which giant pterosaur was named after a feathered serpent god of ancient Mexico?",
+      "answer": "Quetzalcoatlus",
+      "aliases": [],
+      "distractors": [
+        "Pteranodon",
+        "Rhamphorhynchus",
+        "Dimorphodon"
+      ],
+      "fillIn": false,
+      "explanation": "Its first fossils were found in Texas in 1971.",
+      "tags": [
+        "not-dinosaurs",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-m-024",
+      "difficulty": "medium",
+      "prompt": "In which South American country were Giganotosaurus, Carnotaurus and Herrerasaurus found?",
+      "answer": "Argentina",
+      "aliases": [],
+      "distractors": [
+        "Brazil",
+        "Chile",
+        "Peru"
+      ],
+      "fillIn": true,
+      "explanation": "The three lived tens of millions of years apart.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-025",
+      "difficulty": "medium",
+      "prompt": "In which Canadian province is Dinosaur Provincial Park?",
+      "answer": "Alberta",
+      "aliases": [],
+      "distractors": [
+        "Ontario",
+        "Manitoba",
+        "Nova Scotia"
+      ],
+      "fillIn": true,
+      "explanation": "It is a UNESCO World Heritage Site in the badlands of the Red Deer River.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-026",
+      "difficulty": "medium",
+      "prompt": "Dinosaur National Monument lies on the border between Utah and which other U.S. state?",
+      "answer": "Colorado",
+      "aliases": [],
+      "distractors": [
+        "Wyoming",
+        "Idaho",
+        "Arizona"
+      ],
+      "fillIn": true,
+      "explanation": "Visitors can see dinosaur bones left in place in a sloping wall of rock.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-027",
+      "difficulty": "medium",
+      "prompt": "What name is given to the bitter rivalry between the fossil hunters Cope and Marsh in the late 1800s?",
+      "answer": "The Bone Wars",
+      "aliases": [
+        "Bone Wars",
+        "Bone War",
+        "Great Dinosaur Rush"
+      ],
+      "distractors": [
+        "The Range Wars",
+        "The War of the Currents",
+        "The Toledo War"
+      ],
+      "fillIn": true,
+      "explanation": "Between them, the two men named well over 100 species of dinosaurs, though many of the names did not last.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-m-028",
+      "difficulty": "medium",
+      "prompt": "A famous fossil shows a Velociraptor locked in a fight with which plant-eating dinosaur?",
+      "answer": "Protoceratops",
+      "aliases": [],
+      "distractors": [
+        "Triceratops",
+        "Psittacosaurus",
+        "Stegosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Found in Mongolia in 1971, the pair are known as the Fighting Dinosaurs.",
+      "tags": [
+        "fossils",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-029",
+      "difficulty": "medium",
+      "prompt": "In which U.S. city can visitors see the La Brea Tar Pits, where Ice Age animals became trapped?",
+      "answer": "Los Angeles",
+      "aliases": [
+        "LA",
+        "L.A."
+      ],
+      "distractors": [
+        "Houston",
+        "Phoenix",
+        "Las Vegas"
+      ],
+      "fillIn": true,
+      "explanation": "The sticky pools are natural asphalt that seeps up from below ground.",
+      "tags": [
+        "places",
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-030",
+      "difficulty": "medium",
+      "prompt": "The Deccan Traps, lava fields that erupted around the end of the Cretaceous, are in which country?",
+      "answer": "India",
+      "aliases": [],
+      "distractors": [
+        "Iceland",
+        "Indonesia",
+        "Japan"
+      ],
+      "fillIn": true,
+      "explanation": "Scientists debate how much these eruptions added to the harm done by the asteroid.",
+      "tags": [
+        "extinction",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-031",
+      "difficulty": "medium",
+      "prompt": "In which country were the feathered dinosaurs Microraptor, Caudipteryx and Anchiornis found?",
+      "answer": "China",
+      "aliases": [],
+      "distractors": [
+        "Mongolia",
+        "Germany",
+        "Argentina"
+      ],
+      "fillIn": true,
+      "explanation": "Fine-grained rocks there preserved the outlines of feathers around the bones.",
+      "tags": [
+        "birds",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-032",
+      "difficulty": "medium",
+      "prompt": "Which dinosaur's name means \"good mother lizard\"?",
+      "answer": "Maiasaura",
+      "aliases": [],
+      "distractors": [
+        "Protoceratops",
+        "Hadrosaurus",
+        "Psittacosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It was named in 1979, after nests with young dinosaurs had been found.",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-033",
+      "difficulty": "medium",
+      "prompt": "Gallimimus got its name because its neck bones reminded scientists of which farm bird?",
+      "answer": "Chicken",
+      "aliases": [
+        "Chickens",
+        "Rooster",
+        "Hen"
+      ],
+      "distractors": [
+        "Goose",
+        "Duck",
+        "Swan"
+      ],
+      "fillIn": true,
+      "explanation": "It lived in what is now Mongolia near the end of the Cretaceous.",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-m-034",
+      "difficulty": "medium",
+      "prompt": "Which large relative of Velociraptor is named after the western U.S. state where it was found?",
+      "answer": "Utahraptor",
+      "aliases": [],
+      "distractors": [
+        "Deinonychus",
+        "Dromaeosaurus",
+        "Achillobator"
+      ],
+      "fillIn": true,
+      "explanation": "It was named in 1993, the year the film Jurassic Park came out.",
+      "tags": [
+        "theropods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-m-035",
+      "difficulty": "medium",
+      "prompt": "Which London park has life-size models of dinosaurs that were made in the 1850s?",
+      "answer": "Crystal Palace Park",
+      "aliases": [
+        "Crystal Palace"
+      ],
+      "distractors": [
+        "Hyde Park",
+        "Regent's Park",
+        "Battersea Park"
+      ],
+      "fillIn": true,
+      "explanation": "Later finds showed that many details of the models were wrong.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-m-036",
+      "difficulty": "medium",
+      "prompt": "Victorian models of one plant-eating dinosaur put its thumb spike in the wrong place. Where was it put?",
+      "answer": "On its nose",
+      "aliases": [
+        "Nose",
+        "The nose",
+        "Snout",
+        "On its snout"
+      ],
+      "distractors": [
+        "On its tail",
+        "On its knee",
+        "On its chest"
+      ],
+      "fillIn": true,
+      "explanation": "Fuller skeletons found later showed where the spike really belonged.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-037",
+      "difficulty": "medium",
+      "prompt": "How did dinosaurs hold their legs, unlike most living lizards?",
+      "answer": "Straight down under the body",
+      "aliases": [],
+      "distractors": [
+        "Spread out to the sides",
+        "Folded up over the back",
+        "Trailing behind the body"
+      ],
+      "fillIn": false,
+      "explanation": "Birds and many mammals stand in the same way.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-038",
+      "difficulty": "medium",
+      "prompt": "The name ichthyosaur comes from Greek words for a lizard and which other animal?",
+      "answer": "Fish",
+      "aliases": [
+        "A fish"
+      ],
+      "distractors": [
+        "Whale",
+        "Eel",
+        "Crab"
+      ],
+      "fillIn": true,
+      "explanation": "Its tail fin stood upright, while a whale's lies flat.",
+      "tags": [
+        "names",
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-039",
+      "difficulty": "medium",
+      "prompt": "The name pterosaur is made from the Greek words for lizard and which body part?",
+      "answer": "Wing",
+      "aliases": [
+        "Wings"
+      ],
+      "distractors": [
+        "Claw",
+        "Beak",
+        "Tail"
+      ],
+      "fillIn": true,
+      "explanation": "The same Greek root is hidden in the word \"helicopter\".",
+      "tags": [
+        "names",
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-040",
+      "difficulty": "medium",
+      "prompt": "Apart from birds, which living animals are the closest relatives of the dinosaurs?",
+      "answer": "Crocodiles and alligators",
+      "aliases": [
+        "Crocodilians",
+        "Crocodiles",
+        "Alligators",
+        "Crocodile",
+        "Alligators and crocodiles"
+      ],
+      "distractors": [
+        "Turtles and tortoises",
+        "Snakes and lizards",
+        "Frogs and toads"
+      ],
+      "fillIn": true,
+      "explanation": "Together with birds, they are the only living members of a group called the archosaurs.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-m-041",
+      "difficulty": "medium",
+      "prompt": "During which period of the age of dinosaurs did flowering plants spread around the world?",
+      "answer": "Cretaceous",
+      "aliases": [
+        "Cretaceous period"
+      ],
+      "distractors": [
+        "Triassic",
+        "Jurassic",
+        "Permian"
+      ],
+      "fillIn": true,
+      "explanation": "Before they spread, the land's plants were mainly kinds such as conifers, cycads and ferns.",
+      "tags": [
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-m-042",
+      "difficulty": "medium",
+      "prompt": "Which horned dinosaur had a long nose horn and a fan of long spikes around its frill?",
+      "answer": "Styracosaurus",
+      "aliases": [],
+      "distractors": [
+        "Protoceratops",
+        "Torosaurus",
+        "Psittacosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"spiked lizard\".",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-043",
+      "difficulty": "medium",
+      "prompt": "Which Early Jurassic meat-eater was named for the pair of thin crests on its head?",
+      "answer": "Dilophosaurus",
+      "aliases": [],
+      "distractors": [
+        "Allosaurus",
+        "Tarbosaurus",
+        "Coelophysis"
+      ],
+      "fillIn": false,
+      "explanation": "Some films show it spitting venom, but no fossil evidence supports that.",
+      "tags": [
+        "theropods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-m-044",
+      "difficulty": "medium",
+      "prompt": "Which of these animals were living in the sea long before the first dinosaurs?",
+      "answer": "Sharks",
+      "aliases": [],
+      "distractors": [
+        "Whales",
+        "Seals",
+        "Penguins"
+      ],
+      "fillIn": false,
+      "explanation": "Their early relatives were swimming in the Devonian period, over 350 million years ago.",
+      "tags": [
+        "not-dinosaurs",
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-m-045",
+      "difficulty": "medium",
+      "prompt": "How many flippers did a plesiosaur have?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Six",
+        "Eight"
+      ],
+      "fillIn": true,
+      "explanation": "Strong muscles fixed to wide, flat shoulder and hip bones powered them.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-046",
+      "difficulty": "medium",
+      "prompt": "Megatherium, a South American animal as heavy as an elephant, was a giant kind of what?",
+      "answer": "Ground sloth",
+      "aliases": [
+        "Sloth",
+        "Giant ground sloth",
+        "Giant sloth"
+      ],
+      "distractors": [
+        "Anteater",
+        "Armadillo",
+        "Tapir"
+      ],
+      "fillIn": true,
+      "explanation": "It could rear up on its back legs to reach food.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-047",
+      "difficulty": "medium",
+      "prompt": "What kind of animal was the huge Titanoboa, found in a coal mine in Colombia?",
+      "answer": "A snake",
+      "aliases": [
+        "Snake"
+      ],
+      "distractors": [
+        "A crocodile",
+        "A turtle",
+        "A lizard"
+      ],
+      "fillIn": true,
+      "explanation": "It lived in hot, wet forests a few million years after the big dinosaurs died out.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-m-048",
+      "difficulty": "medium",
+      "prompt": "What are fossils such as burrows and bite marks, which record an animal's activity, called?",
+      "answer": "Trace fossils",
+      "aliases": [
+        "Trace fossil",
+        "Ichnofossils",
+        "Traces"
+      ],
+      "distractors": [
+        "Body fossils",
+        "Index fossils",
+        "Living fossils"
+      ],
+      "fillIn": true,
+      "explanation": "The study of them is called ichnology.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-m-049",
+      "difficulty": "medium",
+      "prompt": "Which dinosaur's name means \"roof lizard\", because its plates were first thought to lie flat like tiles?",
+      "answer": "Stegosaurus",
+      "aliases": [],
+      "distractors": [
+        "Hylaeosaurus",
+        "Edmontosaurus",
+        "Euoplocephalus"
+      ],
+      "fillIn": true,
+      "explanation": "A better-preserved skeleton later showed that the plates stood upright.",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-m-050",
+      "difficulty": "medium",
+      "prompt": "Which Chicago museum is home to the famous dinosaur skeleton known as Sue?",
+      "answer": "Field Museum",
+      "aliases": [
+        "The Field Museum of Natural History",
+        "Field Museum of Natural History"
+      ],
+      "distractors": [
+        "Adler Planetarium",
+        "Shedd Aquarium",
+        "Art Institute of Chicago"
+      ],
+      "fillIn": true,
+      "explanation": "Sue was found in South Dakota in 1990 and went on show in 2000.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-001",
+      "difficulty": "hard",
+      "prompt": "Which sickle-clawed hunter, dug up in Montana in 1964, helped to convince scientists that some dinosaurs were athletic and active?",
+      "answer": "Deinonychus",
+      "aliases": [],
+      "distractors": [
+        "Utahraptor",
+        "Velociraptor",
+        "Microraptor"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"terrible claw\".",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-h-002",
+      "difficulty": "hard",
+      "prompt": "Which American Museum of Natural History fossil hunter dug up the first skeletons recognized as T. rex, in the early 1900s?",
+      "answer": "Barnum Brown",
+      "aliases": [
+        "Brown"
+      ],
+      "distractors": [
+        "Charles H. Sternberg",
+        "Roy Chapman Andrews",
+        "Earl Douglass"
+      ],
+      "fillIn": true,
+      "explanation": "The name Tyrannosaurus rex was given in 1905 by the museum's Henry Fairfield Osborn.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-003",
+      "difficulty": "hard",
+      "prompt": "Who led the American Museum of Natural History's expeditions to the Gobi Desert in the 1920s?",
+      "answer": "Roy Chapman Andrews",
+      "aliases": [
+        "Andrews",
+        "Roy Andrews"
+      ],
+      "distractors": [
+        "Barnum Brown",
+        "Edwin Colbert",
+        "Elmer Riggs"
+      ],
+      "fillIn": true,
+      "explanation": "He later became the museum's director.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-004",
+      "difficulty": "hard",
+      "prompt": "Which Yale professor gave Stegosaurus, Allosaurus and Triceratops their names?",
+      "answer": "Othniel Charles Marsh",
+      "aliases": [
+        "O. C. Marsh",
+        "Marsh",
+        "Othniel Marsh"
+      ],
+      "distractors": [
+        "Joseph Leidy",
+        "Edward Drinker Cope",
+        "John Ostrom"
+      ],
+      "fillIn": true,
+      "explanation": "Yale's Peabody Museum was founded with a gift from his uncle, George Peabody.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-005",
+      "difficulty": "hard",
+      "prompt": "Which fossil hunter published a skeleton of the sea reptile Elasmosaurus with its head on the end of its tail?",
+      "answer": "Edward Drinker Cope",
+      "aliases": [
+        "Cope",
+        "Edward Cope",
+        "E. D. Cope"
+      ],
+      "distractors": [
+        "Othniel Charles Marsh",
+        "Joseph Leidy",
+        "Richard Owen"
+      ],
+      "fillIn": true,
+      "explanation": "He tried to get back every copy of the paper that showed the mistake.",
+      "tags": [
+        "people",
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-h-006",
+      "difficulty": "hard",
+      "prompt": "Which doctor and fossil collector from Sussex, England, named Iguanodon in 1825?",
+      "answer": "Gideon Mantell",
+      "aliases": [
+        "Mantell"
+      ],
+      "distractors": [
+        "William Buckland",
+        "Richard Owen",
+        "William Conybeare"
+      ],
+      "fillIn": true,
+      "explanation": "He chose the name because the teeth looked like those of an iguana.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-007",
+      "difficulty": "hard",
+      "prompt": "Who wrote the 1986 book The Dinosaur Heresies, which argued that dinosaurs were warm-blooded?",
+      "answer": "Robert Bakker",
+      "aliases": [
+        "Robert T. Bakker",
+        "Bob Bakker",
+        "Bakker"
+      ],
+      "distractors": [
+        "Jack Horner",
+        "Stephen Jay Gould",
+        "Philip Currie"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote the 1975 article \"Dinosaur Renaissance\" in Scientific American.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-008",
+      "difficulty": "hard",
+      "prompt": "Which paleontologist worked with Bob Makela on dinosaur nests at a site that became known as Egg Mountain?",
+      "answer": "Jack Horner",
+      "aliases": [
+        "John R. Horner",
+        "Horner",
+        "John Horner"
+      ],
+      "distractors": [
+        "Robert Bakker",
+        "Paul Sereno",
+        "Philip Currie"
+      ],
+      "fillIn": true,
+      "explanation": "The nests were strong evidence that some dinosaurs cared for their young.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-009",
+      "difficulty": "hard",
+      "prompt": "Which father and son, a physicist and a geologist, proposed in 1980 that an object from space ended the age of dinosaurs?",
+      "answer": "Luis and Walter Alvarez",
+      "aliases": [
+        "Alvarez",
+        "The Alvarezes",
+        "Walter and Luis Alvarez",
+        "Luis Alvarez and Walter Alvarez"
+      ],
+      "distractors": [
+        "William and Lawrence Bragg",
+        "Niels and Aage Bohr",
+        "J. J. and G. P. Thomson"
+      ],
+      "fillIn": true,
+      "explanation": "They worked with the chemists Frank Asaro and Helen Michel.",
+      "tags": [
+        "people",
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-h-010",
+      "difficulty": "hard",
+      "prompt": "Birds descend from which of the two traditional groups of dinosaurs, in spite of the groups' names?",
+      "answer": "The lizard-hipped dinosaurs",
+      "aliases": [
+        "Lizard-hipped",
+        "Saurischians",
+        "Saurischia"
+      ],
+      "distractors": [
+        "The bird-hipped dinosaurs",
+        "The horned dinosaurs",
+        "The armored dinosaurs"
+      ],
+      "fillIn": false,
+      "explanation": "The other group's hips look like a bird's, but the likeness evolved separately.",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-h-011",
+      "difficulty": "hard",
+      "prompt": "What are stones that an animal swallows and keeps in its gut called?",
+      "answer": "Gastroliths",
+      "aliases": [
+        "Gastrolith",
+        "Stomach stones",
+        "Gizzard stones"
+      ],
+      "distractors": [
+        "Coprolites",
+        "Otoliths",
+        "Concretions"
+      ],
+      "fillIn": true,
+      "explanation": "Some living birds, such as ostriches, swallow stones that help to grind up their food.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-h-012",
+      "difficulty": "hard",
+      "prompt": "What is it called when minerals carried by water fill the tiny spaces inside buried bone or wood?",
+      "answer": "Permineralization",
+      "aliases": [],
+      "distractors": [
+        "Carbonization",
+        "Sublimation",
+        "Vitrification"
+      ],
+      "fillIn": false,
+      "explanation": "The process can keep fine details, such as the shapes of cells.",
+      "tags": [
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-h-013",
+      "difficulty": "hard",
+      "prompt": "Archaeopteryx fossils come from a famous fine-grained limestone that is named after which town in Bavaria?",
+      "answer": "Solnhofen",
+      "aliases": [
+        "Solenhofen"
+      ],
+      "distractors": [
+        "Nuremberg",
+        "Regensburg",
+        "Augsburg"
+      ],
+      "fillIn": true,
+      "explanation": "The smooth stone was used for a kind of printing called lithography.",
+      "tags": [
+        "places",
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-h-014",
+      "difficulty": "hard",
+      "prompt": "Which northeastern Chinese province is famous for its Early Cretaceous fossils of feathered dinosaurs?",
+      "answer": "Liaoning",
+      "aliases": [
+        "Liaoning Province"
+      ],
+      "distractors": [
+        "Sichuan",
+        "Yunnan",
+        "Guangdong"
+      ],
+      "fillIn": true,
+      "explanation": "Many of the fossils come from layers known as the Yixian Formation.",
+      "tags": [
+        "places",
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-h-015",
+      "difficulty": "hard",
+      "prompt": "The dinosaur-rich Hell Creek Formation takes its name from a creek in which U.S. state?",
+      "answer": "Montana",
+      "aliases": [],
+      "distractors": [
+        "Texas",
+        "Kansas",
+        "Nevada"
+      ],
+      "fillIn": true,
+      "explanation": "Its rocks date from the very end of the Cretaceous and the start of the next period.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-016",
+      "difficulty": "hard",
+      "prompt": "Which Late Jurassic rock formation of the western United States has yielded Allosaurus, Stegosaurus and Diplodocus?",
+      "answer": "Morrison Formation",
+      "aliases": [
+        "Morrison"
+      ],
+      "distractors": [
+        "Hell Creek Formation",
+        "Chinle Formation",
+        "Kayenta Formation"
+      ],
+      "fillIn": true,
+      "explanation": "It is named after a small town near Denver.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-017",
+      "difficulty": "hard",
+      "prompt": "Hundreds of skeletons of which slender Triassic dinosaur were found at Ghost Ranch in New Mexico?",
+      "answer": "Coelophysis",
+      "aliases": [],
+      "distractors": [
+        "Dilophosaurus",
+        "Herrerasaurus",
+        "Plateosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"hollow form\", after its hollow bones.",
+      "tags": [
+        "theropods",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-018",
+      "difficulty": "hard",
+      "prompt": "The giant sauropod Giraffatitan was dug up at Tendaguru, in what is now which country?",
+      "answer": "Tanzania",
+      "aliases": [],
+      "distractors": [
+        "Namibia",
+        "Kenya",
+        "Morocco"
+      ],
+      "fillIn": true,
+      "explanation": "A German expedition worked there from 1909 to 1913.",
+      "tags": [
+        "places",
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-h-019",
+      "difficulty": "hard",
+      "prompt": "Near which town in the Canadian badlands is the Royal Tyrrell Museum of Palaeontology?",
+      "answer": "Drumheller",
+      "aliases": [],
+      "distractors": [
+        "Banff",
+        "Lethbridge",
+        "Medicine Hat"
+      ],
+      "fillIn": true,
+      "explanation": "Joseph Tyrrell, after whom the museum is named, found dinosaur bones in the area in 1884.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-020",
+      "difficulty": "hard",
+      "prompt": "What joking name, taken from a Far Side cartoon, do scientists use for the spiked tail of Stegosaurus?",
+      "answer": "Thagomizer",
+      "aliases": [],
+      "distractors": [
+        "Pygostyle",
+        "Furcula",
+        "Tarsometatarsus"
+      ],
+      "fillIn": false,
+      "explanation": "In Gary Larson's 1982 cartoon, it is named after \"the late Thag Simmons\".",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-h-021",
+      "difficulty": "hard",
+      "prompt": "Which geological period came straight after the Cretaceous?",
+      "answer": "Paleogene",
+      "aliases": [
+        "Palaeogene"
+      ],
+      "distractors": [
+        "Neogene",
+        "Quaternary",
+        "Permian"
+      ],
+      "fillIn": false,
+      "explanation": "It was the first period of the Cenozoic Era, when mammals spread widely.",
+      "tags": [
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-h-022",
+      "difficulty": "hard",
+      "prompt": "Which finger grew enormously long to hold up a pterosaur's wing?",
+      "answer": "The fourth finger",
+      "aliases": [
+        "Fourth",
+        "Fourth finger",
+        "4th finger",
+        "Ring finger"
+      ],
+      "distractors": [
+        "The first finger",
+        "The second finger",
+        "The third finger"
+      ],
+      "fillIn": true,
+      "explanation": "The other three fingers were short and had claws.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-h-023",
+      "difficulty": "hard",
+      "prompt": "What do fossils show about how ichthyosaurs had their young?",
+      "answer": "They gave birth to live young",
+      "aliases": [],
+      "distractors": [
+        "They laid eggs on beaches",
+        "They laid eggs in deep water",
+        "They carried eggs in a pouch"
+      ],
+      "fillIn": false,
+      "explanation": "Many skeletons have been found with unborn young inside.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-h-024",
+      "difficulty": "hard",
+      "prompt": "What kind of animal was the giant Archelon, which swam in a sea that once covered the middle of North America?",
+      "answer": "A turtle",
+      "aliases": [
+        "Turtle",
+        "Sea turtle"
+      ],
+      "distractors": [
+        "A squid",
+        "A crocodile",
+        "A shark"
+      ],
+      "fillIn": true,
+      "explanation": "It could grow to more than 4 meters long.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-h-025",
+      "difficulty": "hard",
+      "prompt": "Which South American meat-eater's name means \"giant southern lizard\"?",
+      "answer": "Giganotosaurus",
+      "aliases": [],
+      "distractors": [
+        "Carnotaurus",
+        "Herrerasaurus",
+        "Megaraptor"
+      ],
+      "fillIn": false,
+      "explanation": "It lived many millions of years before T. rex.",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-h-026",
+      "difficulty": "hard",
+      "prompt": "Which dinosaur's name means \"scythe lizard\"?",
+      "answer": "Therizinosaurus",
+      "aliases": [],
+      "distractors": [
+        "Deinocheirus",
+        "Styracosaurus",
+        "Baryonyx"
+      ],
+      "fillIn": false,
+      "explanation": "Although it belonged to the theropods, it is thought to have eaten plants.",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-h-027",
+      "difficulty": "hard",
+      "prompt": "Which giant plant-eating dinosaur's name means \"deceptive lizard\"?",
+      "answer": "Apatosaurus",
+      "aliases": [],
+      "distractors": [
+        "Camarasaurus",
+        "Brachiosaurus",
+        "Diplodocus"
+      ],
+      "fillIn": false,
+      "explanation": "Some of its tail bones looked misleadingly like those of a sea reptile.",
+      "tags": [
+        "names",
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-h-028",
+      "difficulty": "hard",
+      "prompt": "Which British broadcaster has a Jurassic plesiosaur, once known as Plesiosaurus conybeari, named after him?",
+      "answer": "David Attenborough",
+      "aliases": [
+        "Sir David Attenborough",
+        "Attenborough"
+      ],
+      "distractors": [
+        "Chris Packham",
+        "Bill Oddie",
+        "Patrick Moore"
+      ],
+      "fillIn": true,
+      "explanation": "The original skeleton was destroyed when Bristol's museum was bombed in 1940.",
+      "tags": [
+        "not-dinosaurs",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-h-029",
+      "difficulty": "hard",
+      "prompt": "Which long-necked Triassic dinosaur is well known from bone beds in Germany and Switzerland?",
+      "answer": "Plateosaurus",
+      "aliases": [],
+      "distractors": [
+        "Diplodocus",
+        "Coelophysis",
+        "Eoraptor"
+      ],
+      "fillIn": false,
+      "explanation": "It was an early relative of the giant sauropods.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-h-030",
+      "difficulty": "hard",
+      "prompt": "Which early relative of the horned dinosaurs has a name meaning \"parrot lizard\"?",
+      "answer": "Psittacosaurus",
+      "aliases": [],
+      "distractors": [
+        "Protoceratops",
+        "Oviraptor",
+        "Corythosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Unlike its later relatives, it had no large neck frill.",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-h-031",
+      "difficulty": "hard",
+      "prompt": "Which close relative of T. rex, named \"alarming lizard\", hunted in what is now Mongolia?",
+      "answer": "Tarbosaurus",
+      "aliases": [],
+      "distractors": [
+        "Albertosaurus",
+        "Gorgosaurus",
+        "Daspletosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It lived about 70 million years ago and grew to around 10 meters long.",
+      "tags": [
+        "theropods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-h-032",
+      "difficulty": "hard",
+      "prompt": "Which small dinosaur, announced in 1996, was found in China with a fuzzy coat of simple feathers?",
+      "answer": "Sinosauropteryx",
+      "aliases": [],
+      "distractors": [
+        "Microraptor",
+        "Caudipteryx",
+        "Psittacosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"Chinese lizard wing\", though it had no wings.",
+      "tags": [
+        "birds",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-h-033",
+      "difficulty": "hard",
+      "prompt": "What are the tiny pigment packets, found in some fossil feathers, that give clues to a dinosaur's color?",
+      "answer": "Melanosomes",
+      "aliases": [
+        "Melanosome"
+      ],
+      "distractors": [
+        "Ribosomes",
+        "Chloroplasts",
+        "Vacuoles"
+      ],
+      "fillIn": true,
+      "explanation": "Their shape is linked to color, so scientists compare them with those in living birds.",
+      "tags": [
+        "birds",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-h-034",
+      "difficulty": "hard",
+      "prompt": "Which crested meat-eating dinosaur was found in Antarctica in the early 1990s?",
+      "answer": "Cryolophosaurus",
+      "aliases": [],
+      "distractors": [
+        "Dilophosaurus",
+        "Ceratosaurus",
+        "Monolophosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"frozen crested lizard\".",
+      "tags": [
+        "theropods",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-035",
+      "difficulty": "hard",
+      "prompt": "Which island off the south coast of England is nicknamed \"Dinosaur Island\" for its many fossils?",
+      "answer": "Isle of Wight",
+      "aliases": [],
+      "distractors": [
+        "Isle of Man",
+        "Anglesey",
+        "Lundy"
+      ],
+      "fillIn": true,
+      "explanation": "The predators Neovenator and Eotyrannus were both found there.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-h-036",
+      "difficulty": "hard",
+      "prompt": "In 1878, miners found dozens of Iguanodon skeletons deep in a coal mine in which country?",
+      "answer": "Belgium",
+      "aliases": [],
+      "distractors": [
+        "Poland",
+        "Wales",
+        "France"
+      ],
+      "fillIn": true,
+      "explanation": "The mine was at Bernissart, and several of the skeletons went on show in Brussels.",
+      "tags": [
+        "places",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-h-037",
+      "difficulty": "hard",
+      "prompt": "Which steel magnate paid for copies of a Diplodocus skeleton to be sent to museums in Europe?",
+      "answer": "Andrew Carnegie",
+      "aliases": [
+        "Carnegie"
+      ],
+      "distractors": [
+        "John D. Rockefeller",
+        "J. P. Morgan",
+        "Cornelius Vanderbilt"
+      ],
+      "fillIn": true,
+      "explanation": "The species Diplodocus carnegii is named after him.",
+      "tags": [
+        "people",
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-h-038",
+      "difficulty": "hard",
+      "prompt": "The dinosaur skeleton known as Sue is named after the fossil hunter who found it. What is her surname?",
+      "answer": "Hendrickson",
+      "aliases": [
+        "Sue Hendrickson",
+        "Susan Hendrickson"
+      ],
+      "distractors": [
+        "Peterson",
+        "Morrison",
+        "Gustafson"
+      ],
+      "fillIn": true,
+      "explanation": "She was working on a dig in South Dakota in 1990 when she spotted bones in a cliff.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-h-039",
+      "difficulty": "hard",
+      "prompt": "On New Year's Eve in 1853, guests sat down to dinner inside the mold for a model of which dinosaur?",
+      "answer": "Iguanodon",
+      "aliases": [],
+      "distractors": [
+        "Megalosaurus",
+        "Hylaeosaurus",
+        "Stegosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "The dinner was held to draw attention to a new set of life-size models in London.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-h-040",
+      "difficulty": "hard",
+      "prompt": "Which family of ankylosaurs had no club at the end of the tail?",
+      "answer": "Nodosaurids",
+      "aliases": [
+        "Nodosaurid",
+        "Nodosauridae",
+        "Nodosaurs"
+      ],
+      "distractors": [
+        "Ankylosaurids",
+        "Hadrosaurids",
+        "Diplodocids"
+      ],
+      "fillIn": false,
+      "explanation": "Many of them had long spikes sticking out from the shoulders.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-h-041",
+      "difficulty": "hard",
+      "prompt": "What word, from the Greek for bone and skin, describes the bony plates in the skin of ankylosaurs and crocodiles?",
+      "answer": "Osteoderms",
+      "aliases": [
+        "Osteoderm"
+      ],
+      "distractors": [
+        "Ossicones",
+        "Osteoclasts",
+        "Otoliths"
+      ],
+      "fillIn": true,
+      "explanation": "Armadillos have them too, joined together to make a shell.",
+      "tags": [
+        "fossils",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-h-042",
+      "difficulty": "hard",
+      "prompt": "What is the everyday name of the furcula, a forked bone shared by birds and many meat-eating dinosaurs?",
+      "answer": "Wishbone",
+      "aliases": [
+        "The wishbone"
+      ],
+      "distractors": [
+        "Breastbone",
+        "Shoulder blade",
+        "Shin bone"
+      ],
+      "fillIn": true,
+      "explanation": "Furcula is Latin for \"little fork\".",
+      "tags": [
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-h-043",
+      "difficulty": "hard",
+      "prompt": "Grains of which mineral, marked by the shock of a huge impact, are found in the layer that ends the Cretaceous?",
+      "answer": "Quartz",
+      "aliases": [
+        "Shocked quartz"
+      ],
+      "distractors": [
+        "Calcite",
+        "Gypsum",
+        "Mica"
+      ],
+      "fillIn": true,
+      "explanation": "Grains with the same kind of damage have been found at nuclear test sites.",
+      "tags": [
+        "extinction"
+      ]
+    },
+    {
+      "id": "dino-h-044",
+      "difficulty": "hard",
+      "prompt": "The sea reptile Mosasaurus is named after which European river?",
+      "answer": "Meuse",
+      "aliases": [
+        "The Maas",
+        "Maas",
+        "River Meuse",
+        "Meuse River"
+      ],
+      "distractors": [
+        "Rhine",
+        "Loire",
+        "Danube"
+      ],
+      "fillIn": true,
+      "explanation": "Early skulls were found in a chalk quarry near Maastricht in the 1700s.",
+      "tags": [
+        "not-dinosaurs",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-h-045",
+      "difficulty": "hard",
+      "prompt": "Which armored fish of the Devonian period had sharp plates of bone in its jaws in place of teeth?",
+      "answer": "Dunkleosteus",
+      "aliases": [],
+      "distractors": [
+        "Tiktaalik",
+        "Cladoselache",
+        "Leedsichthys"
+      ],
+      "fillIn": false,
+      "explanation": "It lived more than 100 million years before the first dinosaurs.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-h-046",
+      "difficulty": "hard",
+      "prompt": "Spinosaurus was first described in 1915, from bones found in which country?",
+      "answer": "Egypt",
+      "aliases": [],
+      "distractors": [
+        "Morocco",
+        "Libya",
+        "Algeria"
+      ],
+      "fillIn": true,
+      "explanation": "Those first bones were destroyed when Munich was bombed in the Second World War.",
+      "tags": [
+        "places",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-h-047",
+      "difficulty": "hard",
+      "prompt": "Which Mongolian dinosaur was known for decades from little more than a pair of giant arms?",
+      "answer": "Deinocheirus",
+      "aliases": [],
+      "distractors": [
+        "Saurolophus",
+        "Gallimimus",
+        "Tarbosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Skeletons described in 2014 showed that it also had a humped back and a broad beak.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-h-048",
+      "difficulty": "hard",
+      "prompt": "The Jurassic is named after a mountain range on the border between France and which other country?",
+      "answer": "Switzerland",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "Spain",
+        "Belgium"
+      ],
+      "fillIn": true,
+      "explanation": "The Jura Mountains have thick beds of limestone from that time.",
+      "tags": [
+        "time-periods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-h-049",
+      "difficulty": "hard",
+      "prompt": "The name Cretaceous comes from the Latin word for which soft white rock?",
+      "answer": "Chalk",
+      "aliases": [],
+      "distractors": [
+        "Gypsum",
+        "Pumice",
+        "Marble"
+      ],
+      "fillIn": true,
+      "explanation": "Thick beds of it formed on the sea floor during the period.",
+      "tags": [
+        "time-periods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-h-050",
+      "difficulty": "hard",
+      "prompt": "Which British dinosaur with a huge thumb claw was found in a Surrey clay pit in 1983?",
+      "answer": "Baryonyx",
+      "aliases": [],
+      "distractors": [
+        "Megalosaurus",
+        "Neovenator",
+        "Scelidosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Fish scales were found where its stomach had been.",
+      "tags": [
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-x-001",
+      "difficulty": "expert",
+      "prompt": "Which Yale paleontologist revived the idea, in the 1970s, that birds are descended from dinosaurs?",
+      "answer": "John Ostrom",
+      "aliases": [
+        "Ostrom",
+        "John H. Ostrom"
+      ],
+      "distractors": [
+        "Alan Feduccia",
+        "Edwin Colbert",
+        "Gerhard Heilmann"
+      ],
+      "fillIn": true,
+      "explanation": "He saw many likenesses between the skeletons of Archaeopteryx and Deinonychus, a hunting dinosaur that he had named.",
+      "tags": [
+        "people",
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-x-002",
+      "difficulty": "expert",
+      "prompt": "Near which Italian town did Walter Alvarez sample the thin clay layer that led to the impact theory?",
+      "answer": "Gubbio",
+      "aliases": [],
+      "distractors": [
+        "Assisi",
+        "Orvieto",
+        "Siena"
+      ],
+      "fillIn": true,
+      "explanation": "The layer can be seen in the walls of the Bottaccione Gorge.",
+      "tags": [
+        "extinction",
+        "places"
+      ]
+    },
+    {
+      "id": "dino-x-003",
+      "difficulty": "expert",
+      "prompt": "In which city's natural history museum does the towering mounted skeleton of Giraffatitan stand?",
+      "answer": "Berlin",
+      "aliases": [],
+      "distractors": [
+        "Munich",
+        "Vienna",
+        "Stuttgart"
+      ],
+      "fillIn": true,
+      "explanation": "It is more than 13 meters tall.",
+      "tags": [
+        "places",
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-x-004",
+      "difficulty": "expert",
+      "prompt": "Which early meat-eating dinosaur is named after the local Argentine who first noticed its bones?",
+      "answer": "Herrerasaurus",
+      "aliases": [],
+      "distractors": [
+        "Eoraptor",
+        "Carnotaurus",
+        "Abelisaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It lived in the Late Triassic, about 230 million years ago.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-005",
+      "difficulty": "expert",
+      "prompt": "Which crested dinosaur got its name because its crest looked like a Corinthian soldier's helmet?",
+      "answer": "Corythosaurus",
+      "aliases": [],
+      "distractors": [
+        "Lambeosaurus",
+        "Saurolophus",
+        "Tsintaosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "The second part of its full name, casuarius, compares it to the cassowary, a crested bird.",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-006",
+      "difficulty": "expert",
+      "prompt": "Which crested dinosaur was named in 1923 to honor a paleontologist of the Geological Survey of Canada?",
+      "answer": "Lambeosaurus",
+      "aliases": [],
+      "distractors": [
+        "Corythosaurus",
+        "Parasaurolophus",
+        "Saurolophus"
+      ],
+      "fillIn": false,
+      "explanation": "William Parks chose the name in memory of Lawrence Lambe.",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-007",
+      "difficulty": "expert",
+      "prompt": "Which large relative of T. rex, described in 2012, was found with long, hair-like feathers?",
+      "answer": "Yutyrannus",
+      "aliases": [],
+      "distractors": [
+        "Tarbosaurus",
+        "Guanlong",
+        "Albertosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its full name, Yutyrannus huali, means \"beautiful feathered tyrant\".",
+      "tags": [
+        "theropods",
+        "birds"
+      ]
+    },
+    {
+      "id": "dino-x-008",
+      "difficulty": "expert",
+      "prompt": "Which small Australian dinosaur was named after the daughter of the two paleontologists who described it?",
+      "answer": "Leaellynasaura",
+      "aliases": [],
+      "distractors": [
+        "Muttaburrasaurus",
+        "Minmi",
+        "Australovenator"
+      ],
+      "fillIn": false,
+      "explanation": "The couple, Tom Rich and Patricia Vickers-Rich, also named Timimus, for their son Tim and the paleontologist Tim Flannery.",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-009",
+      "difficulty": "expert",
+      "prompt": "In which Australian state is the fossil site called Dinosaur Cove?",
+      "answer": "Victoria",
+      "aliases": [],
+      "distractors": [
+        "Queensland",
+        "Tasmania",
+        "New South Wales"
+      ],
+      "fillIn": true,
+      "explanation": "When its dinosaurs were alive, the area lay inside the Antarctic Circle.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-x-010",
+      "difficulty": "expert",
+      "prompt": "In which U.S. state was Hadrosaurus dug out of a marl pit in 1858?",
+      "answer": "New Jersey",
+      "aliases": [
+        "NJ"
+      ],
+      "distractors": [
+        "Pennsylvania",
+        "Delaware",
+        "Maryland"
+      ],
+      "fillIn": true,
+      "explanation": "The pit was in the town of Haddonfield.",
+      "tags": [
+        "places",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Philadelphia scientist named Hadrosaurus in 1858?",
+      "answer": "Joseph Leidy",
+      "aliases": [
+        "Leidy"
+      ],
+      "distractors": [
+        "Edward Drinker Cope",
+        "William Parker Foulke",
+        "Samuel George Morton"
+      ],
+      "fillIn": true,
+      "explanation": "From the bones, he judged that the animal could stand on its back legs.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-012",
+      "difficulty": "expert",
+      "prompt": "Which sculptor made the life-size Victorian dinosaur models that stand in south London?",
+      "answer": "Benjamin Waterhouse Hawkins",
+      "aliases": [
+        "Waterhouse Hawkins",
+        "Benjamin Hawkins",
+        "Hawkins"
+      ],
+      "distractors": [
+        "Joseph Paxton",
+        "Edwin Landseer",
+        "Francis Chantrey"
+      ],
+      "fillIn": true,
+      "explanation": "He later helped to mount a dinosaur skeleton at a museum in Philadelphia.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-013",
+      "difficulty": "expert",
+      "prompt": "When Richard Owen first defined the dinosaurs, he used Megalosaurus, Iguanodon and which armored animal?",
+      "answer": "Hylaeosaurus",
+      "aliases": [],
+      "distractors": [
+        "Scelidosaurus",
+        "Polacanthus",
+        "Ankylosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"woodland lizard\".",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-014",
+      "difficulty": "expert",
+      "prompt": "Which British paleontologist split the dinosaurs into Saurischia and Ornithischia in the 1880s?",
+      "answer": "Harry Seeley",
+      "aliases": [
+        "Harry Govier Seeley",
+        "H. G. Seeley",
+        "Seeley"
+      ],
+      "distractors": [
+        "Thomas Henry Huxley",
+        "Richard Lydekker",
+        "William Boyd Dawkins"
+      ],
+      "fillIn": true,
+      "explanation": "He set out the idea in a paper to the Royal Society in London in 1887.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-015",
+      "difficulty": "expert",
+      "prompt": "Which armored dinosaur, found in an Alberta oil-sands mine in 2011, kept much of its armor and skin in place?",
+      "answer": "Borealopelta",
+      "aliases": [],
+      "distractors": [
+        "Edmontonia",
+        "Euoplocephalus",
+        "Ankylosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"northern shield\".",
+      "tags": [
+        "ornithischians",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-x-016",
+      "difficulty": "expert",
+      "prompt": "Which ancient sea creature, a distant relative of ratfish, had a spiral of teeth in its lower jaw?",
+      "answer": "Helicoprion",
+      "aliases": [],
+      "distractors": [
+        "Cladoselache",
+        "Stethacanthus",
+        "Xenacanthus"
+      ],
+      "fillIn": false,
+      "explanation": "Many of its tooth spirals have been found in Idaho.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-x-017",
+      "difficulty": "expert",
+      "prompt": "Which prehistoric whale was given a name meaning \"king lizard\", because it was first taken for a reptile?",
+      "answer": "Basilosaurus",
+      "aliases": [],
+      "distractors": [
+        "Ambulocetus",
+        "Pakicetus",
+        "Dorudon"
+      ],
+      "fillIn": true,
+      "explanation": "Richard Owen worked out in 1839 that it was really a mammal.",
+      "tags": [
+        "not-dinosaurs",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-018",
+      "difficulty": "expert",
+      "prompt": "Which pterosaur, whose name refers to its two kinds of teeth, did Mary Anning find in 1828?",
+      "answer": "Dimorphodon",
+      "aliases": [],
+      "distractors": [
+        "Pterodactylus",
+        "Rhamphorhynchus",
+        "Pteranodon"
+      ],
+      "fillIn": false,
+      "explanation": "William Buckland first described it, and Richard Owen gave it this name in 1859.",
+      "tags": [
+        "not-dinosaurs",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-019",
+      "difficulty": "expert",
+      "prompt": "Which Lyme Regis collector, a friend of Mary Anning, drew an ichthyosaur skull in 1833 using fossil ink?",
+      "answer": "Elizabeth Philpot",
+      "aliases": [
+        "Philpot"
+      ],
+      "distractors": [
+        "Charlotte Murchison",
+        "Etheldred Benett",
+        "Mary Buckland"
+      ],
+      "fillIn": true,
+      "explanation": "The ink came from the dried ink sacs of fossil relatives of squid.",
+      "tags": [
+        "people",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Oxford geologist coined the word \"coprolite\"?",
+      "answer": "William Buckland",
+      "aliases": [
+        "Buckland"
+      ],
+      "distractors": [
+        "Adam Sedgwick",
+        "Charles Lyell",
+        "Roderick Murchison"
+      ],
+      "fillIn": true,
+      "explanation": "He later became Dean of Westminster.",
+      "tags": [
+        "people",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Mongolian dinosaur is known from skeletons found on nests with their arms spread around the eggs?",
+      "answer": "Citipati",
+      "aliases": [],
+      "distractors": [
+        "Gallimimus",
+        "Protoceratops",
+        "Velociraptor"
+      ],
+      "fillIn": false,
+      "explanation": "Its name comes from Sanskrit words meaning \"lord of the funeral pyre\".",
+      "tags": [
+        "theropods",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Chinese paleontologist named dozens of dinosaurs and studied the Dashanpu bone beds in Sichuan?",
+      "answer": "Dong Zhiming",
+      "aliases": [
+        "Zhiming Dong"
+      ],
+      "distractors": [
+        "Zhou Zhonghe",
+        "Hou Lianhai",
+        "Ji Qiang"
+      ],
+      "fillIn": false,
+      "explanation": "He also took part in the China-Canada Dinosaur Project of the 1980s.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-023",
+      "difficulty": "expert",
+      "prompt": "Which Polish paleontologist led the Polish-Mongolian fossil expeditions to the Gobi Desert that began in 1963?",
+      "answer": "Zofia Kielan-Jaworowska",
+      "aliases": [],
+      "distractors": [
+        "Halszka Osmólska",
+        "Teresa Maryańska",
+        "Magdalena Borsuk-Białynicka"
+      ],
+      "fillIn": false,
+      "explanation": "She was also a leading expert on mammals from the time of the dinosaurs.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Argentine paleontologist named Carnotaurus in 1985?",
+      "answer": "José Bonaparte",
+      "aliases": [
+        "Bonaparte",
+        "José Fernando Bonaparte"
+      ],
+      "distractors": [
+        "Rodolfo Coria",
+        "Osvaldo Reig",
+        "Fernando Novas"
+      ],
+      "fillIn": true,
+      "explanation": "He led the expedition that dug up its skeleton in Patagonia in 1984.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-025",
+      "difficulty": "expert",
+      "prompt": "Which German paleontologist named Spinosaurus?",
+      "answer": "Ernst Stromer",
+      "aliases": [
+        "Stromer",
+        "Ernst Stromer von Reichenbach"
+      ],
+      "distractors": [
+        "Werner Janensch",
+        "Friedrich von Huene",
+        "Edwin Hennig"
+      ],
+      "fillIn": true,
+      "explanation": "He asked for his fossils to be moved out of Munich during the war, but was refused.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-026",
+      "difficulty": "expert",
+      "prompt": "Which small Jurassic dinosaur, described in 2015, had batlike wings made of skin?",
+      "answer": "Yi qi",
+      "aliases": [
+        "Yi"
+      ],
+      "distractors": [
+        "Mei long",
+        "Anchiornis",
+        "Caudipteryx"
+      ],
+      "fillIn": false,
+      "explanation": "Its name means \"strange wing\" in Mandarin.",
+      "tags": [
+        "birds",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-027",
+      "difficulty": "expert",
+      "prompt": "Which African sauropod had a wide, straight-edged mouth with more than 500 teeth?",
+      "answer": "Nigersaurus",
+      "aliases": [],
+      "distractors": [
+        "Giraffatitan",
+        "Jobaria",
+        "Paralititan"
+      ],
+      "fillIn": true,
+      "explanation": "New teeth grew in to replace the old ones about every two weeks.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-x-028",
+      "difficulty": "expert",
+      "prompt": "The armored dinosaur Zuul is named after a monster from which 1984 film?",
+      "answer": "Ghostbusters",
+      "aliases": [
+        "Ghost Busters"
+      ],
+      "distractors": [
+        "Gremlins",
+        "The NeverEnding Story",
+        "Dune"
+      ],
+      "fillIn": true,
+      "explanation": "Its full name, Zuul crurivastator, means \"Zuul, destroyer of shins\".",
+      "tags": [
+        "names",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-029",
+      "difficulty": "expert",
+      "prompt": "The dinosaur Masiakasaurus knopfleri is named after the guitarist of which British band?",
+      "answer": "Dire Straits",
+      "aliases": [],
+      "distractors": [
+        "Pink Floyd",
+        "The Police",
+        "Genesis"
+      ],
+      "fillIn": true,
+      "explanation": "The diggers in Madagascar seemed to find more bones when they played Mark Knopfler's music.",
+      "tags": [
+        "names",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-x-030",
+      "difficulty": "expert",
+      "prompt": "Which spiky relative of Stegosaurus was found in the Tendaguru rocks of East Africa?",
+      "answer": "Kentrosaurus",
+      "aliases": [],
+      "distractors": [
+        "Tuojiangosaurus",
+        "Huayangosaurus",
+        "Miragaia"
+      ],
+      "fillIn": false,
+      "explanation": "Small plates on its neck and back gave way to long spikes over its hips and tail.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-031",
+      "difficulty": "expert",
+      "prompt": "What kind of dinosaur is \"Leonardo\", a fossil found in Montana in 2000 with much of its skin preserved?",
+      "answer": "Brachylophosaurus",
+      "aliases": [],
+      "distractors": [
+        "Maiasaura",
+        "Gryposaurus",
+        "Lambeosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "Bits of leaves were found in the area of its stomach.",
+      "tags": [
+        "fossils",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-032",
+      "difficulty": "expert",
+      "prompt": "Como Bluff, a ridge full of Jurassic dinosaur bones, is in which U.S. state?",
+      "answer": "Wyoming",
+      "aliases": [],
+      "distractors": [
+        "Montana",
+        "Nebraska",
+        "South Dakota"
+      ],
+      "fillIn": true,
+      "explanation": "Two railroad workers wrote to O. C. Marsh about the bones in 1877.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-x-033",
+      "difficulty": "expert",
+      "prompt": "The Cleveland-Lloyd Quarry, known for its huge number of Allosaurus bones, is in which U.S. state?",
+      "answer": "Utah",
+      "aliases": [],
+      "distractors": [
+        "Colorado",
+        "Oklahoma",
+        "New Mexico"
+      ],
+      "fillIn": true,
+      "explanation": "About two-thirds of the bones there come from that one meat-eater.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-x-034",
+      "difficulty": "expert",
+      "prompt": "Who found the bones in 1909 that led to the creation of Dinosaur National Monument?",
+      "answer": "Earl Douglass",
+      "aliases": [
+        "Douglass"
+      ],
+      "distractors": [
+        "Elmer Riggs",
+        "Walter Granger",
+        "John Bell Hatcher"
+      ],
+      "fillIn": true,
+      "explanation": "He was searching for fossils for the Carnegie Museum in Pittsburgh.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-035",
+      "difficulty": "expert",
+      "prompt": "The Paluxy River, famous for dinosaur trackways in its bed, is in which U.S. state?",
+      "answer": "Texas",
+      "aliases": [],
+      "distractors": [
+        "Oklahoma",
+        "Kansas",
+        "Arkansas"
+      ],
+      "fillIn": true,
+      "explanation": "Both three-toed meat-eaters and huge sauropods left prints there.",
+      "tags": [
+        "places",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-x-036",
+      "difficulty": "expert",
+      "prompt": "Lark Quarry, where thousands of dinosaur footprints were uncovered, is in which Australian state?",
+      "answer": "Queensland",
+      "aliases": [],
+      "distractors": [
+        "Victoria",
+        "South Australia",
+        "Western Australia"
+      ],
+      "fillIn": true,
+      "explanation": "The tracks were long explained as a stampede, but some scientists disagree.",
+      "tags": [
+        "places",
+        "fossils"
+      ]
+    },
+    {
+      "id": "dino-x-037",
+      "difficulty": "expert",
+      "prompt": "What English name was given in the 1920s to Bayanzag, the glowing red fossil site in Mongolia?",
+      "answer": "Flaming Cliffs",
+      "aliases": [
+        "The Flaming Cliffs"
+      ],
+      "distractors": [
+        "Valley of the Moon",
+        "Painted Desert",
+        "Vermilion Cliffs"
+      ],
+      "fillIn": true,
+      "explanation": "Nests of dinosaur eggs were found there in 1923.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "dino-x-038",
+      "difficulty": "expert",
+      "prompt": "What is the last stage of the Cretaceous called, after a city in the Netherlands?",
+      "answer": "Maastrichtian",
+      "aliases": [
+        "The Maastrichtian"
+      ],
+      "distractors": [
+        "Campanian",
+        "Kimmeridgian",
+        "Danian"
+      ],
+      "fillIn": false,
+      "explanation": "T. rex and Triceratops both lived during this stage.",
+      "tags": [
+        "time-periods"
+      ]
+    },
+    {
+      "id": "dino-x-039",
+      "difficulty": "expert",
+      "prompt": "The Triassic was named after three layers of rock seen one above another in which country?",
+      "answer": "Germany",
+      "aliases": [],
+      "distractors": [
+        "England",
+        "Russia",
+        "Canada"
+      ],
+      "fillIn": true,
+      "explanation": "Friedrich von Alberti introduced the name \"Trias\" in 1834.",
+      "tags": [
+        "time-periods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-040",
+      "difficulty": "expert",
+      "prompt": "Fossils of which tusked plant-eater helped to show that Africa, India and Antarctica were once joined?",
+      "answer": "Lystrosaurus",
+      "aliases": [],
+      "distractors": [
+        "Placerias",
+        "Moschops",
+        "Scutosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It was more closely related to mammals than to dinosaurs.",
+      "tags": [
+        "not-dinosaurs"
+      ]
+    },
+    {
+      "id": "dino-x-041",
+      "difficulty": "expert",
+      "prompt": "Which armored dinosaur from the Early Jurassic cliffs of Dorset, England, was named by Richard Owen?",
+      "answer": "Scelidosaurus",
+      "aliases": [],
+      "distractors": [
+        "Polacanthus",
+        "Hylaeosaurus",
+        "Dacentrurus"
+      ],
+      "fillIn": false,
+      "explanation": "James Harrison of Charmouth sent him the first bones in 1858.",
+      "tags": [
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-042",
+      "difficulty": "expert",
+      "prompt": "A German fossil of the small dinosaur Compsognathus holds the remains of its last meal. What had it eaten?",
+      "answer": "A lizard",
+      "aliases": [
+        "Lizard"
+      ],
+      "distractors": [
+        "A fish",
+        "A frog",
+        "A bird"
+      ],
+      "fillIn": true,
+      "explanation": "In 1881 O. C. Marsh had mistaken the little skeleton inside for an unborn baby.",
+      "tags": [
+        "fossils",
+        "theropods"
+      ]
+    },
+    {
+      "id": "dino-x-043",
+      "difficulty": "expert",
+      "prompt": "Which giant sauropod from Argentina, named in 2014, has a name that recalls a type of battleship?",
+      "answer": "Dreadnoughtus",
+      "aliases": [],
+      "distractors": [
+        "Argentinosaurus",
+        "Futalognkosaurus",
+        "Puertasaurus"
+      ],
+      "fillIn": false,
+      "explanation": "The name also means \"fears nothing\".",
+      "tags": [
+        "sauropods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-044",
+      "difficulty": "expert",
+      "prompt": "Which giant sauropod, found on an Argentine ranch and named in 2017, has casts in New York and Chicago?",
+      "answer": "Patagotitan",
+      "aliases": [],
+      "distractors": [
+        "Argentinosaurus",
+        "Saltasaurus",
+        "Notocolossus"
+      ],
+      "fillIn": true,
+      "explanation": "The second part of its full name, mayorum, honors the Mayo family, who owned the ranch.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-x-045",
+      "difficulty": "expert",
+      "prompt": "Which Argentine sauropod had two rows of very long spines along its neck?",
+      "answer": "Amargasaurus",
+      "aliases": [],
+      "distractors": [
+        "Patagotitan",
+        "Argentinosaurus",
+        "Saltasaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It is named after the La Amarga rocks in which it was found.",
+      "tags": [
+        "sauropods"
+      ]
+    },
+    {
+      "id": "dino-x-046",
+      "difficulty": "expert",
+      "prompt": "Which relative of Spinosaurus, found in Niger, has a name meaning \"crocodile mimic\"?",
+      "answer": "Suchomimus",
+      "aliases": [],
+      "distractors": [
+        "Baryonyx",
+        "Irritator",
+        "Carcharodontosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Paul Sereno and his team named it in 1998.",
+      "tags": [
+        "theropods",
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-047",
+      "difficulty": "expert",
+      "prompt": "Which small early dinosaur from Argentina has a name meaning \"dawn plunderer\"?",
+      "answer": "Eoraptor",
+      "aliases": [],
+      "distractors": [
+        "Herrerasaurus",
+        "Coelophysis",
+        "Velociraptor"
+      ],
+      "fillIn": true,
+      "explanation": "The rest of its name, lunensis, refers to a place called the Valley of the Moon.",
+      "tags": [
+        "names"
+      ]
+    },
+    {
+      "id": "dino-x-048",
+      "difficulty": "expert",
+      "prompt": "What was the name of the dog that went fossil hunting with Mary Anning?",
+      "answer": "Tray",
+      "aliases": [],
+      "distractors": [
+        "Rover",
+        "Nipper",
+        "Toby"
+      ],
+      "fillIn": true,
+      "explanation": "The dog is shown beside her in a well-known portrait at London's Natural History Museum.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "dino-x-049",
+      "difficulty": "expert",
+      "prompt": "What kind of dinosaur is the \"mummy\" with skin impressions that the Sternberg family found in 1908?",
+      "answer": "Edmontosaurus",
+      "aliases": [],
+      "distractors": [
+        "Triceratops",
+        "Corythosaurus",
+        "Pachycephalosaurus"
+      ],
+      "fillIn": false,
+      "explanation": "It was found near Lusk, Wyoming, and is in the American Museum of Natural History.",
+      "tags": [
+        "fossils",
+        "ornithischians"
+      ]
+    },
+    {
+      "id": "dino-x-050",
+      "difficulty": "expert",
+      "prompt": "Which paleontologist of Chicago's Field Museum named Brachiosaurus in 1903?",
+      "answer": "Elmer Riggs",
+      "aliases": [
+        "Elmer S. Riggs",
+        "Riggs"
+      ],
+      "distractors": [
+        "Barnum Brown",
+        "John Bell Hatcher",
+        "William Holland"
+      ],
+      "fillIn": true,
+      "explanation": "He also argued that Brontosaurus was the same animal as Apatosaurus.",
+      "tags": [
+        "people",
+        "sauropods"
+      ]
+    }
+  ]
+}

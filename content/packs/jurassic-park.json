@@ -1,0 +1,4018 @@
+{
+  "id": "jurassic-park",
+  "name": "Jurassic Park",
+  "category": "movies",
+  "description": "Dinosaurs, islands and heroes from the films of 1993 to 2022 and Crichton's two novels.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "jur-e-001",
+      "difficulty": "easy",
+      "prompt": "Off the coast of which country does the island in Jurassic Park (1993) lie?",
+      "answer": "Costa Rica",
+      "aliases": [],
+      "distractors": [
+        "Panama",
+        "Ecuador",
+        "Mexico"
+      ],
+      "fillIn": true,
+      "explanation": "John Hammond leases the island from the Costa Rican government.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-002",
+      "difficulty": "easy",
+      "prompt": "What is the name of the island where the park is built in Jurassic Park (1993)?",
+      "answer": "Isla Nublar",
+      "aliases": [
+        "Nublar"
+      ],
+      "distractors": [
+        "Isla Sorna",
+        "Skull Island",
+        "Treasure Island"
+      ],
+      "fillIn": true,
+      "explanation": "Much of the island's scenery was filmed on the Hawaiian island of Kauai.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-003",
+      "difficulty": "easy",
+      "prompt": "What colour is the hybrid dinosaur that escapes in Jurassic World (2015)?",
+      "answer": "White",
+      "aliases": [],
+      "distractors": [
+        "Black",
+        "Green",
+        "Red"
+      ],
+      "fillIn": true,
+      "explanation": "The park's owner is surprised by its colour when he first sees it.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-e-004",
+      "difficulty": "easy",
+      "prompt": "What does the park's computer programmer lose after slipping down a hill in Jurassic Park (1993)?",
+      "answer": "His glasses",
+      "aliases": [
+        "glasses",
+        "spectacles",
+        "eyeglasses",
+        "specs"
+      ],
+      "distractors": [
+        "His watch",
+        "His wallet",
+        "His shoes"
+      ],
+      "fillIn": true,
+      "explanation": "He says that he can afford more glasses.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-005",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), what does scientist Ellie Sattler study?",
+      "answer": "Prehistoric plants",
+      "aliases": [],
+      "distractors": [
+        "Dinosaur eggs",
+        "Volcanoes",
+        "Ancient insects"
+      ],
+      "fillIn": false,
+      "explanation": "Ellie is a palaeobotanist, a scientist who studies fossil plants.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-006",
+      "difficulty": "easy",
+      "prompt": "Which mathematical theory does Ian Malcolm specialise in, in Jurassic Park (1993)?",
+      "answer": "Chaos theory",
+      "aliases": [
+        "chaos"
+      ],
+      "distractors": [
+        "String theory",
+        "Game theory",
+        "Set theory"
+      ],
+      "fillIn": true,
+      "explanation": "He uses drops of water on Ellie's hand to explain it during the tour.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-007",
+      "difficulty": "easy",
+      "prompt": "What golden material decorates the top of John Hammond's walking cane in Jurassic Park (1993)?",
+      "answer": "Amber",
+      "aliases": [],
+      "distractors": [
+        "Topaz",
+        "Brass",
+        "Honeycomb"
+      ],
+      "fillIn": true,
+      "explanation": "The amber on the cane has a prehistoric insect trapped inside it.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-008",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), DNA from which kind of animal fills the gaps in the dinosaurs' genetic code?",
+      "answer": "Frog",
+      "aliases": [
+        "frogs"
+      ],
+      "distractors": [
+        "Chicken",
+        "Crocodile",
+        "Lizard"
+      ],
+      "fillIn": true,
+      "explanation": "Grant realises that the frog DNA explains how the dinosaurs are able to breed.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-009",
+      "difficulty": "easy",
+      "prompt": "When someone mentions lamb chops in Jurassic Park (1993), Lex says she happens to be what?",
+      "answer": "A vegetarian",
+      "aliases": [
+        "vegetarian",
+        "veggie"
+      ],
+      "distractors": [
+        "A vet",
+        "A twin",
+        "An actress"
+      ],
+      "fillIn": true,
+      "explanation": "She says it while the tour cars wait beside the tyrannosaur paddock.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-010",
+      "difficulty": "easy",
+      "prompt": "The secret container Nedry carries in Jurassic Park (1993) is disguised as a can of what?",
+      "answer": "Shaving cream",
+      "aliases": [
+        "shaving foam"
+      ],
+      "distractors": [
+        "Hairspray",
+        "Deodorant",
+        "Whipped cream"
+      ],
+      "fillIn": true,
+      "explanation": "The can has a hidden cooled compartment in its base.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-011",
+      "difficulty": "easy",
+      "prompt": "In the film Jurassic Park (1993), which frilled dinosaur spits venom?",
+      "answer": "Dilophosaurus",
+      "aliases": [],
+      "distractors": [
+        "Compsognathus",
+        "Gallimimus",
+        "Parasaurolophus"
+      ],
+      "fillIn": true,
+      "explanation": "The film's animal can also spread its frill wide just before it strikes.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-012",
+      "difficulty": "easy",
+      "prompt": "Which farm animal is offered as food to the T. rex during the tour in Jurassic Park (1993)?",
+      "answer": "Goat",
+      "aliases": [],
+      "distractors": [
+        "Cow",
+        "Pig",
+        "Sheep"
+      ],
+      "fillIn": true,
+      "explanation": "The tyrannosaur does not appear while the tour cars are first waiting beside its paddock.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-013",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), what trembles on the dashboard as the T. rex approaches the stopped car?",
+      "answer": "Cups of water",
+      "aliases": [],
+      "distractors": [
+        "A compass",
+        "A road map",
+        "A toy dinosaur"
+      ],
+      "fillIn": false,
+      "explanation": "Ripples spread across the water with each of the heavy footsteps.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-014",
+      "difficulty": "easy",
+      "prompt": "According to Grant in the film Jurassic Park (1993), the T. rex cannot see you if you avoid doing what?",
+      "answer": "Moving",
+      "aliases": [
+        "move",
+        "movement"
+      ],
+      "distractors": [
+        "Shouting",
+        "Blinking",
+        "Breathing"
+      ],
+      "fillIn": false,
+      "explanation": "This is an idea from the story; real tyrannosaurs are thought to have had very good eyesight.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-015",
+      "difficulty": "easy",
+      "prompt": "Which three-horned dinosaur is found lying ill during the tour in Jurassic Park (1993)?",
+      "answer": "Triceratops",
+      "aliases": [],
+      "distractors": [
+        "Stegosaurus",
+        "Styracosaurus",
+        "Ankylosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Ellie stays behind with the park's vet to work out what is wrong.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-016",
+      "difficulty": "easy",
+      "prompt": "Which long-necked giant is the first dinosaur the visitors see in Jurassic Park (1993)?",
+      "answer": "Brachiosaurus",
+      "aliases": [],
+      "distractors": [
+        "Diplodocus",
+        "Stegosaurus",
+        "Triceratops"
+      ],
+      "fillIn": true,
+      "explanation": "Grant and Ellie watch it stretch up to feed on high leaves.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-017",
+      "difficulty": "easy",
+      "prompt": "In which room do two raptors hunt for Lex and Tim near the end of Jurassic Park (1993)?",
+      "answer": "Kitchen",
+      "aliases": [],
+      "distractors": [
+        "Laboratory",
+        "Gift shop",
+        "Garage"
+      ],
+      "fillIn": true,
+      "explanation": "The children hide behind the steel counters of the visitor centre's kitchen.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-018",
+      "difficulty": "easy",
+      "prompt": "Which dinosaur's sudden arrival saves the heroes from the raptors at the end of Jurassic Park (1993)?",
+      "answer": "Tyrannosaurus rex",
+      "aliases": [
+        "T. rex",
+        "Tyrannosaurus",
+        "Tyrannosaur"
+      ],
+      "distractors": [
+        "Triceratops",
+        "Brachiosaurus",
+        "Dilophosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "It bursts into the visitor centre as a banner falls around it.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-019",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), what sex are all the park's dinosaurs supposed to be?",
+      "answer": "Female",
+      "aliases": [],
+      "distractors": [
+        "Male",
+        "Half male and half female",
+        "They have no sex"
+      ],
+      "fillIn": false,
+      "explanation": "The scientists planned it that way to stop the animals from breeding.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-020",
+      "difficulty": "easy",
+      "prompt": "How are Lex and Tim related to John Hammond in Jurassic Park (1993)?",
+      "answer": "They are his grandchildren",
+      "aliases": [],
+      "distractors": [
+        "They are his children",
+        "They are his niece and nephew",
+        "They are his godchildren"
+      ],
+      "fillIn": false,
+      "explanation": "He calls the children his target audience when they join the tour.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the name of Tim's older sister in Jurassic Park (1993)?",
+      "answer": "Lex",
+      "aliases": [
+        "Alexis",
+        "Lex Murphy",
+        "Alexis Murphy"
+      ],
+      "distractors": [
+        "Kelly",
+        "Maisie",
+        "Zara"
+      ],
+      "fillIn": true,
+      "explanation": "Her full first name is Alexis.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-022",
+      "difficulty": "easy",
+      "prompt": "Which dinosaur-loving boy goes on the tour in Jurassic Park (1993)?",
+      "answer": "Tim",
+      "aliases": [
+        "Timmy",
+        "Tim Murphy",
+        "Timothy"
+      ],
+      "distractors": [
+        "Eric",
+        "Gray",
+        "Zach"
+      ],
+      "fillIn": true,
+      "explanation": "He has read Grant's book and is eager to talk to him about it.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-023",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), Lex objects to \"nerd\" and says she prefers which word for her computer skills?",
+      "answer": "Hacker",
+      "aliases": [],
+      "distractors": [
+        "Gamer",
+        "Inventor",
+        "Genius"
+      ],
+      "fillIn": true,
+      "explanation": "Her skills later help to get the park's systems running again.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-024",
+      "difficulty": "easy",
+      "prompt": "Which cartoon character explains the park's science to visitors in Jurassic Park (1993)?",
+      "answer": "Mr. DNA",
+      "aliases": [
+        "Mister DNA",
+        "DNA"
+      ],
+      "distractors": [
+        "Dino",
+        "Littlefoot",
+        "Barney"
+      ],
+      "fillIn": true,
+      "explanation": "He appears in the short film shown at the start of the tour.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-025",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), Nedry's computer joke tells Ray Arnold that he did not say what?",
+      "answer": "The magic word",
+      "aliases": [
+        "magic word"
+      ],
+      "distractors": [
+        "The secret number",
+        "The right name",
+        "The date"
+      ],
+      "fillIn": true,
+      "explanation": "A cartoon of Nedry wags its finger on the control room screens.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-026",
+      "difficulty": "easy",
+      "prompt": "What colour clothes does Ian Malcolm wear in Jurassic Park (1993)?",
+      "answer": "Black",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Red",
+        "Green"
+      ],
+      "fillIn": true,
+      "explanation": "His dark clothes make a contrast with John Hammond's outfit.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-027",
+      "difficulty": "easy",
+      "prompt": "What does Grant hold up while warning a rude boy about raptors at the dig in Jurassic Park (1993)?",
+      "answer": "A fossil claw",
+      "aliases": [
+        "claw",
+        "raptor claw"
+      ],
+      "distractors": [
+        "A tooth",
+        "A leg bone",
+        "An egg"
+      ],
+      "fillIn": true,
+      "explanation": "The boy had compared the animal to a big turkey.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-028",
+      "difficulty": "easy",
+      "prompt": "How do Grant, Ellie and Malcolm travel to the island in Jurassic Park (1993)?",
+      "answer": "By helicopter",
+      "aliases": [
+        "helicopter",
+        "chopper"
+      ],
+      "distractors": [
+        "By ferry",
+        "By submarine",
+        "By hot-air balloon"
+      ],
+      "fillIn": true,
+      "explanation": "The helicopter has to drop quickly because of bad wind shears.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-029",
+      "difficulty": "easy",
+      "prompt": "Who drives the electric tour cars in Jurassic Park (1993)?",
+      "answer": "Nobody",
+      "aliases": [],
+      "distractors": [
+        "Robert Muldoon",
+        "Ray Arnold",
+        "John Hammond"
+      ],
+      "fillIn": false,
+      "explanation": "The cars follow a track set into the road.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-030",
+      "difficulty": "easy",
+      "prompt": "What kind of weather cuts the first tour short in Jurassic Park (1993)?",
+      "answer": "A storm",
+      "aliases": [
+        "tropical storm",
+        "thunderstorm",
+        "rain",
+        "rainstorm"
+      ],
+      "distractors": [
+        "Heavy snow",
+        "A heatwave",
+        "Thick fog"
+      ],
+      "fillIn": false,
+      "explanation": "Many of the park's workers leave on the last boat before it arrives.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-031",
+      "difficulty": "easy",
+      "prompt": "What tall barrier do Grant, Lex and Tim climb over on their way back in Jurassic Park (1993)?",
+      "answer": "An electric fence",
+      "aliases": [
+        "fence",
+        "electrified fence"
+      ],
+      "distractors": [
+        "A stone wall",
+        "A hedge maze",
+        "A log dam"
+      ],
+      "fillIn": true,
+      "explanation": "Its power had gone off along with the rest of the park.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-032",
+      "difficulty": "easy",
+      "prompt": "Who directed Jurassic Park (1993)?",
+      "answer": "Steven Spielberg",
+      "aliases": [
+        "Spielberg"
+      ],
+      "distractors": [
+        "James Cameron",
+        "Ridley Scott",
+        "George Lucas"
+      ],
+      "fillIn": true,
+      "explanation": "His film Schindler's List was released in the same year.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-033",
+      "difficulty": "easy",
+      "prompt": "Who composed the music for Jurassic Park (1993)?",
+      "answer": "John Williams",
+      "aliases": [
+        "Williams"
+      ],
+      "distractors": [
+        "Hans Zimmer",
+        "James Horner",
+        "Danny Elfman"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote the scores for Jaws and E.T. the Extra-Terrestrial.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-034",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Ian Malcolm in Jurassic Park (1993)?",
+      "answer": "Jeff Goldblum",
+      "aliases": [
+        "Goldblum"
+      ],
+      "distractors": [
+        "Bill Pullman",
+        "Kevin Kline",
+        "William Hurt"
+      ],
+      "fillIn": true,
+      "explanation": "He returned to the role in The Lost World: Jurassic Park in 1997.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-035",
+      "difficulty": "easy",
+      "prompt": "Which actor plays Alan Grant in Jurassic Park (1993)?",
+      "answer": "Sam Neill",
+      "aliases": [
+        "Neill"
+      ],
+      "distractors": [
+        "Harrison Ford",
+        "Kevin Costner",
+        "Dennis Quaid"
+      ],
+      "fillIn": true,
+      "explanation": "He played the role again in Jurassic Park III in 2001.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-036",
+      "difficulty": "easy",
+      "prompt": "What does Lex switch on in the stopped car, drawing the T. rex's attention, in Jurassic Park (1993)?",
+      "answer": "A flashlight",
+      "aliases": [
+        "torch",
+        "flash light",
+        "light"
+      ],
+      "distractors": [
+        "A radio",
+        "A camera",
+        "A hairdryer"
+      ],
+      "fillIn": true,
+      "explanation": "Tim urges her to turn the light off.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-037",
+      "difficulty": "easy",
+      "prompt": "What kind of dinosaur do the visitors see hatching in the laboratory in Jurassic Park (1993)?",
+      "answer": "Velociraptor",
+      "aliases": [
+        "raptor"
+      ],
+      "distractors": [
+        "Triceratops",
+        "Brachiosaurus",
+        "Gallimimus"
+      ],
+      "fillIn": true,
+      "explanation": "Grant is alarmed when he learns that the park has bred this animal.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-038",
+      "difficulty": "easy",
+      "prompt": "Where do Grant, Lex and Tim spend the night in Jurassic Park (1993)?",
+      "answer": "Up a tree",
+      "aliases": [
+        "tree",
+        "in a tree",
+        "treetop"
+      ],
+      "distractors": [
+        "In a cave",
+        "On a boat",
+        "In a tent"
+      ],
+      "fillIn": true,
+      "explanation": "They wake to find a long-necked dinosaur feeding beside them.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-039",
+      "difficulty": "easy",
+      "prompt": "In Jurassic Park (1993), what does the huge, gentle dinosaur do when Lex tries to stroke it?",
+      "answer": "It sneezes on her",
+      "aliases": [],
+      "distractors": [
+        "It licks her hat",
+        "It falls asleep",
+        "It steals her shoe"
+      ],
+      "fillIn": false,
+      "explanation": "Tim finds it very funny.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-040",
+      "difficulty": "easy",
+      "prompt": "Complete John Hammond's favourite boast in Jurassic Park (1993): \"Spared no...\" what?",
+      "answer": "Expense",
+      "aliases": [
+        "expenses"
+      ],
+      "distractors": [
+        "Effort",
+        "Detail",
+        "Time"
+      ],
+      "fillIn": true,
+      "explanation": "He uses the phrase about everything from the food to the recorded guide.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-041",
+      "difficulty": "easy",
+      "prompt": "In what vehicle do Muldoon, Ellie and Malcolm escape a chasing T. rex in Jurassic Park (1993)?",
+      "answer": "A Jeep",
+      "aliases": [
+        "Jeep Wrangler"
+      ],
+      "distractors": [
+        "A motorcycle",
+        "A helicopter",
+        "A bus"
+      ],
+      "fillIn": true,
+      "explanation": "The tyrannosaur is seen in a mirror that says objects are closer than they appear.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-042",
+      "difficulty": "easy",
+      "prompt": "What does Nedry steal from the park's cold storage in Jurassic Park (1993)?",
+      "answer": "Dinosaur embryos",
+      "aliases": [
+        "embryos",
+        "embryo"
+      ],
+      "distractors": [
+        "Gold bars",
+        "Fossil bones",
+        "Blueprints"
+      ],
+      "fillIn": true,
+      "explanation": "A rival company has paid him to smuggle them off the island.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-043",
+      "difficulty": "easy",
+      "prompt": "Which character says that \"life finds a way\" in Jurassic Park (1993)?",
+      "answer": "Ian Malcolm",
+      "aliases": [
+        "Dr. Ian Malcolm",
+        "Malcolm",
+        "Dr. Malcolm"
+      ],
+      "distractors": [
+        "Alan Grant",
+        "Ellie Sattler",
+        "Henry Wu"
+      ],
+      "fillIn": true,
+      "explanation": "He doubts that the park can really control how its animals breed.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-044",
+      "difficulty": "easy",
+      "prompt": "What is Donald Gennaro's profession in Jurassic Park (1993)?",
+      "answer": "Lawyer",
+      "aliases": [
+        "attorney",
+        "solicitor"
+      ],
+      "distractors": [
+        "Doctor",
+        "Journalist",
+        "Chef"
+      ],
+      "fillIn": true,
+      "explanation": "He is there on behalf of the park's worried investors.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-045",
+      "difficulty": "easy",
+      "prompt": "What everyday skill do the raptors show when chasing people indoors in Jurassic Park (1993)?",
+      "answer": "Opening doors",
+      "aliases": [
+        "open doors",
+        "opening a door",
+        "using door handles"
+      ],
+      "distractors": [
+        "Climbing ladders",
+        "Switching on lights",
+        "Calling a lift"
+      ],
+      "fillIn": false,
+      "explanation": "Ellie had hoped that a closed door would hold them back.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-046",
+      "difficulty": "easy",
+      "prompt": "What does Grant find in the wild that proves the dinosaurs are breeding in Jurassic Park (1993)?",
+      "answer": "Hatched eggs",
+      "aliases": [
+        "eggs",
+        "eggshells",
+        "egg shells",
+        "broken eggs",
+        "a nest"
+      ],
+      "distractors": [
+        "A cave painting",
+        "A shed skin",
+        "A feather"
+      ],
+      "fillIn": true,
+      "explanation": "Small footprints lead away from the empty shells.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-047",
+      "difficulty": "easy",
+      "prompt": "What gadget does Tim find under a seat and use to look into the dark in Jurassic Park (1993)?",
+      "answer": "Night-vision goggles",
+      "aliases": [
+        "night vision",
+        "goggles",
+        "night vision glasses"
+      ],
+      "distractors": [
+        "A telescope",
+        "A periscope",
+        "A film projector"
+      ],
+      "fillIn": true,
+      "explanation": "Gennaro says that if the goggles are heavy they must be expensive, and tells him to put them back.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-048",
+      "difficulty": "easy",
+      "prompt": "What does Grant wave and throw to draw the T. rex away from the car in Jurassic Park (1993)?",
+      "answer": "A flare",
+      "aliases": [
+        "road flare"
+      ],
+      "distractors": [
+        "A steak",
+        "A whistle",
+        "An umbrella"
+      ],
+      "fillIn": true,
+      "explanation": "Malcolm then tries the same trick with a second one.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-049",
+      "difficulty": "easy",
+      "prompt": "Which modern animals does Grant believe dinosaurs are related to in Jurassic Park (1993)?",
+      "answer": "Birds",
+      "aliases": [
+        "bird"
+      ],
+      "distractors": [
+        "Bats",
+        "Kangaroos",
+        "Elephants"
+      ],
+      "fillIn": true,
+      "explanation": "He points out the likeness at the dig, and pelicans are seen in the film's closing moments.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-e-050",
+      "difficulty": "easy",
+      "prompt": "What dessert do Hammond and Ellie eat during the power cut in Jurassic Park (1993)?",
+      "answer": "Ice cream",
+      "aliases": [
+        "icecream"
+      ],
+      "distractors": [
+        "Apple pie",
+        "Cheesecake",
+        "Pancakes"
+      ],
+      "fillIn": true,
+      "explanation": "It was melting because the freezers had lost power.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-001",
+      "difficulty": "medium",
+      "prompt": "In which US state are Grant and Ellie digging when they first meet Hammond in Jurassic Park (1993)?",
+      "answer": "Montana",
+      "aliases": [],
+      "distractors": [
+        "Utah",
+        "Wyoming",
+        "Arizona"
+      ],
+      "fillIn": true,
+      "explanation": "Hammond drops in unannounced and opens their champagne.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-002",
+      "difficulty": "medium",
+      "prompt": "What model of car is used for the guided tour in the film Jurassic Park (1993)?",
+      "answer": "Ford Explorer",
+      "aliases": [
+        "Explorer"
+      ],
+      "distractors": [
+        "Jeep Wrangler",
+        "Land Rover Defender",
+        "Toyota Land Cruiser"
+      ],
+      "fillIn": true,
+      "explanation": "The cars were given a colourful paint scheme and a clear roof for the film.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-003",
+      "difficulty": "medium",
+      "prompt": "Which dinosaurs stampede past Grant, Lex and Tim across an open field in Jurassic Park (1993)?",
+      "answer": "Gallimimus",
+      "aliases": [],
+      "distractors": [
+        "Parasaurolophus",
+        "Compsognathus",
+        "Pachycephalosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Grant is fascinated by the way the whole group changes direction together.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-004",
+      "difficulty": "medium",
+      "prompt": "Which operating system does Lex recognise on the control room computer in Jurassic Park (1993)?",
+      "answer": "Unix",
+      "aliases": [],
+      "distractors": [
+        "MS-DOS",
+        "OS/2",
+        "Windows"
+      ],
+      "fillIn": true,
+      "explanation": "The three-dimensional file browser on the screen was a real program made by Silicon Graphics.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-005",
+      "difficulty": "medium",
+      "prompt": "What is Robert Muldoon's job in Jurassic Park (1993)?",
+      "answer": "Game warden",
+      "aliases": [
+        "gamekeeper",
+        "warden",
+        "park warden"
+      ],
+      "distractors": [
+        "Head chef",
+        "Helicopter pilot",
+        "Chief geneticist"
+      ],
+      "fillIn": true,
+      "explanation": "He believes that the raptors are too dangerous to keep.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-006",
+      "difficulty": "medium",
+      "prompt": "What fish does Hammond's chef serve to the visiting experts in Jurassic Park (1993)?",
+      "answer": "Chilean sea bass",
+      "aliases": [
+        "sea bass",
+        "seabass"
+      ],
+      "distractors": [
+        "Smoked salmon",
+        "Rainbow trout",
+        "Grilled tuna"
+      ],
+      "fillIn": true,
+      "explanation": "The guests argue about the ethics of the park over lunch.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-007",
+      "difficulty": "medium",
+      "prompt": "What small attraction does Hammond say was the first he ever built, in Jurassic Park (1993)?",
+      "answer": "A flea circus",
+      "aliases": [],
+      "distractors": [
+        "A puppet theatre",
+        "A ghost train",
+        "A waxworks"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Ellie that it had a tiny trapeze, a carousel and a seesaw.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-008",
+      "difficulty": "medium",
+      "prompt": "Which actor plays chief engineer Ray Arnold in Jurassic Park (1993)?",
+      "answer": "Samuel L. Jackson",
+      "aliases": [
+        "Samuel Jackson",
+        "Sam Jackson"
+      ],
+      "distractors": [
+        "Laurence Fishburne",
+        "Denzel Washington",
+        "Morgan Freeman"
+      ],
+      "fillIn": true,
+      "explanation": "He appeared in Pulp Fiction the following year.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-009",
+      "difficulty": "medium",
+      "prompt": "How many Academy Awards did Jurassic Park (1993) win?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "One",
+        "Two",
+        "Five"
+      ],
+      "fillIn": false,
+      "explanation": "They were for sound, sound effects editing and visual effects.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-010",
+      "difficulty": "medium",
+      "prompt": "Which actor, also an Oscar-winning director, plays John Hammond in Jurassic Park (1993)?",
+      "answer": "Richard Attenborough",
+      "aliases": [
+        "Attenborough",
+        "Lord Attenborough",
+        "Sir Richard Attenborough"
+      ],
+      "distractors": [
+        "Ian Holm",
+        "Christopher Lee",
+        "Anthony Hopkins"
+      ],
+      "fillIn": true,
+      "explanation": "He won his directing Oscar for Gandhi (1982).",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-011",
+      "difficulty": "medium",
+      "prompt": "What does Ellie search through for clues to the sick dinosaur's illness in Jurassic Park (1993)?",
+      "answer": "Its droppings",
+      "aliases": [
+        "droppings",
+        "dung",
+        "poop",
+        "poo",
+        "manure",
+        "faeces",
+        "feces"
+      ],
+      "distractors": [
+        "Its footprints",
+        "Its nest",
+        "Its feeding trough"
+      ],
+      "fillIn": true,
+      "explanation": "She wants to know whether the animal has been eating poisonous plants.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-012",
+      "difficulty": "medium",
+      "prompt": "What wobbles on Lex's spoon when she sees a raptor's shadow in Jurassic Park (1993)?",
+      "answer": "Jell-O",
+      "aliases": [
+        "jelly",
+        "gelatin",
+        "gelatine",
+        "green jelly"
+      ],
+      "distractors": [
+        "Soup",
+        "Custard",
+        "Yoghurt"
+      ],
+      "fillIn": true,
+      "explanation": "She and Tim had just begun a feast in the visitor centre's restaurant.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-m-013",
+      "difficulty": "medium",
+      "prompt": "In The Lost World: Jurassic Park (1997), which island is known as Site B?",
+      "answer": "Isla Sorna",
+      "aliases": [
+        "Sorna"
+      ],
+      "distractors": [
+        "Isla Nublar",
+        "Skull Island",
+        "Isla Muerta"
+      ],
+      "fillIn": true,
+      "explanation": "The dinosaurs were bred there before being moved to the park.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-014",
+      "difficulty": "medium",
+      "prompt": "In which American city does the T. rex run loose in The Lost World: Jurassic Park (1997)?",
+      "answer": "San Diego",
+      "aliases": [],
+      "distractors": [
+        "Los Angeles",
+        "Seattle",
+        "Miami"
+      ],
+      "fillIn": true,
+      "explanation": "InGen had planned to open a dinosaur attraction there.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the name of Ian Malcolm's daughter in The Lost World: Jurassic Park (1997)?",
+      "answer": "Kelly",
+      "aliases": [
+        "Kelly Curtis",
+        "Kelly Malcolm"
+      ],
+      "distractors": [
+        "Lex",
+        "Maisie",
+        "Amanda"
+      ],
+      "fillIn": true,
+      "explanation": "She stows away on the expedition to be near her father.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-016",
+      "difficulty": "medium",
+      "prompt": "Which actress plays Ian Malcolm's girlfriend, a palaeontologist, in The Lost World: Jurassic Park (1997)?",
+      "answer": "Julianne Moore",
+      "aliases": [
+        "Moore"
+      ],
+      "distractors": [
+        "Jodie Foster",
+        "Rene Russo",
+        "Helen Hunt"
+      ],
+      "fillIn": true,
+      "explanation": "Her character has a special interest in how animals behave.",
+      "tags": [
+        "behind-the-scenes",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-017",
+      "difficulty": "medium",
+      "prompt": "Which tiny pack-hunting dinosaur gathers around a girl on the beach in The Lost World: Jurassic Park (1997)?",
+      "answer": "Compsognathus",
+      "aliases": [
+        "compy",
+        "compies"
+      ],
+      "distractors": [
+        "Dilophosaurus",
+        "Gallimimus",
+        "Dimorphodon"
+      ],
+      "fillIn": true,
+      "explanation": "The girl had offered one of them some of her food.",
+      "tags": [
+        "dinosaurs",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-018",
+      "difficulty": "medium",
+      "prompt": "In Jurassic World: Fallen Kingdom (2018), whose special committee debates whether the island's dinosaurs should be saved?",
+      "answer": "The US Senate",
+      "aliases": [
+        "Senate",
+        "United States Senate",
+        "US Congress",
+        "Congress"
+      ],
+      "distractors": [
+        "The United Nations",
+        "The US Supreme Court",
+        "The World Court"
+      ],
+      "fillIn": true,
+      "explanation": "The committee decides not to recommend any action to protect the animals.",
+      "tags": [
+        "story",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-019",
+      "difficulty": "medium",
+      "prompt": "How is Peter Ludlow related to John Hammond in The Lost World: Jurassic Park (1997)?",
+      "answer": "He is his nephew",
+      "aliases": [
+        "nephew"
+      ],
+      "distractors": [
+        "He is his brother",
+        "He is his son",
+        "He is his grandson"
+      ],
+      "fillIn": true,
+      "explanation": "Ludlow takes control of the company from Hammond.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-020",
+      "difficulty": "medium",
+      "prompt": "What is left hanging over a cliff by two T. rexes in The Lost World: Jurassic Park (1997)?",
+      "answer": "A trailer",
+      "aliases": [
+        "mobile lab",
+        "caravan",
+        "RV",
+        "motorhome",
+        "laboratory",
+        "trailers"
+      ],
+      "distractors": [
+        "A helicopter",
+        "A school bus",
+        "A cable car"
+      ],
+      "fillIn": false,
+      "explanation": "The team had been using the vehicle as a mobile laboratory.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-021",
+      "difficulty": "medium",
+      "prompt": "What do the hunters run into, despite a shouted warning, in The Lost World: Jurassic Park (1997)?",
+      "answer": "Long grass",
+      "aliases": [
+        "tall grass",
+        "grass",
+        "high grass"
+      ],
+      "distractors": [
+        "A swamp",
+        "A minefield",
+        "A dark cave"
+      ],
+      "fillIn": true,
+      "explanation": "Raptors are moving unseen through the field.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-022",
+      "difficulty": "medium",
+      "prompt": "Which sport's skills does Ian Malcolm's daughter use against a raptor in The Lost World: Jurassic Park (1997)?",
+      "answer": "Gymnastics",
+      "aliases": [],
+      "distractors": [
+        "Karate",
+        "Fencing",
+        "Archery"
+      ],
+      "fillIn": true,
+      "explanation": "She swings on a bar inside a building in the abandoned worker village.",
+      "tags": [
+        "story",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-023",
+      "difficulty": "medium",
+      "prompt": "Which sail-backed dinosaur fights a T. rex in Jurassic Park III (2001)?",
+      "answer": "Spinosaurus",
+      "aliases": [],
+      "distractors": [
+        "Baryonyx",
+        "Carnotaurus",
+        "Allosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "It keeps following Alan Grant's group across the island.",
+      "tags": [
+        "dinosaurs",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-024",
+      "difficulty": "medium",
+      "prompt": "What ringing object warns the group that the huge predator is near in Jurassic Park III (2001)?",
+      "answer": "A satellite phone",
+      "aliases": [
+        "phone",
+        "telephone",
+        "sat phone",
+        "mobile phone",
+        "cell phone"
+      ],
+      "distractors": [
+        "An alarm clock",
+        "A bicycle bell",
+        "A doorbell"
+      ],
+      "fillIn": true,
+      "explanation": "The dinosaur had swallowed it earlier in the film.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-025",
+      "difficulty": "medium",
+      "prompt": "What does Billy Brennan secretly take from the island in Jurassic Park III (2001)?",
+      "answer": "Raptor eggs",
+      "aliases": [
+        "eggs",
+        "velociraptor eggs",
+        "two raptor eggs"
+      ],
+      "distractors": [
+        "A fossil skull",
+        "Rare orchids",
+        "A treasure map"
+      ],
+      "fillIn": false,
+      "explanation": "He hoped that selling them would fund the dig site.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-026",
+      "difficulty": "medium",
+      "prompt": "Which flying reptiles live in the huge, foggy cage in Jurassic Park III (2001)?",
+      "answer": "Pteranodons",
+      "aliases": [
+        "Pteranodon"
+      ],
+      "distractors": [
+        "Dimorphodons",
+        "Archaeopteryx",
+        "Quetzalcoatlus"
+      ],
+      "fillIn": true,
+      "explanation": "The group has to cross a high walkway before realising that they are inside an aviary.",
+      "tags": [
+        "dinosaurs",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-027",
+      "difficulty": "medium",
+      "prompt": "What is the name of the missing boy in Jurassic Park III (2001)?",
+      "answer": "Eric",
+      "aliases": [
+        "Eric Kirby"
+      ],
+      "distractors": [
+        "Tim",
+        "Gray",
+        "Charlie"
+      ],
+      "fillIn": true,
+      "explanation": "He has survived alone on the island for eight weeks when Grant meets him.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-028",
+      "difficulty": "medium",
+      "prompt": "What activity brings the missing boy to the island at the start of Jurassic Park III (2001)?",
+      "answer": "Parasailing",
+      "aliases": [
+        "parascending",
+        "para-sailing"
+      ],
+      "distractors": [
+        "Scuba diving",
+        "Water skiing",
+        "Snorkelling"
+      ],
+      "fillIn": true,
+      "explanation": "He was gliding behind a boat with Ben, his mother's boyfriend.",
+      "tags": [
+        "story",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-029",
+      "difficulty": "medium",
+      "prompt": "What does Grant discover about Paul and Amanda Kirby in Jurassic Park III (2001)?",
+      "answer": "They are divorced",
+      "aliases": [],
+      "distractors": [
+        "They are spies",
+        "They are twins",
+        "They are scientists"
+      ],
+      "fillIn": false,
+      "explanation": "They had pretended to be a rich couple celebrating a wedding anniversary.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-m-030",
+      "difficulty": "medium",
+      "prompt": "Which dinosaurs is Owen Grady training in Jurassic World (2015)?",
+      "answer": "Velociraptors",
+      "aliases": [
+        "Velociraptor",
+        "raptors",
+        "raptor"
+      ],
+      "distractors": [
+        "Dilophosaurs",
+        "Gallimimus",
+        "Triceratops"
+      ],
+      "fillIn": true,
+      "explanation": "He uses a clicker and hand signals to hold their attention.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-031",
+      "difficulty": "medium",
+      "prompt": "What is the name of the man-made hybrid dinosaur that escapes in Jurassic World (2015)?",
+      "answer": "Indominus rex",
+      "aliases": [
+        "Indominus"
+      ],
+      "distractors": [
+        "Indoraptor",
+        "Spinosaurus",
+        "Giganotosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "It was created because the park wanted a new attraction.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-032",
+      "difficulty": "medium",
+      "prompt": "Which giant sea reptile leaps from the water to feed in front of crowds in Jurassic World (2015)?",
+      "answer": "Mosasaurus",
+      "aliases": [
+        "mosasaur"
+      ],
+      "distractors": [
+        "Plesiosaurus",
+        "Ichthyosaurus",
+        "Liopleurodon"
+      ],
+      "fillIn": true,
+      "explanation": "After the feeding, the audience is promised an even closer look at the animal.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-033",
+      "difficulty": "medium",
+      "prompt": "In Jurassic World (2015), which member of Owen Grady's trained pack is second in command?",
+      "answer": "Blue",
+      "aliases": [],
+      "distractors": [
+        "Charlie",
+        "Delta",
+        "Echo"
+      ],
+      "fillIn": true,
+      "explanation": "Owen describes himself as the leader of the pack.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-034",
+      "difficulty": "medium",
+      "prompt": "Which ball-shaped vehicle do visitors ride among the dinosaurs in Jurassic World (2015)?",
+      "answer": "Gyrosphere",
+      "aliases": [],
+      "distractors": [
+        "Monorail",
+        "Hovercraft",
+        "Cable car"
+      ],
+      "fillIn": true,
+      "explanation": "The clear sphere lets two people roll through the valley.",
+      "tags": [
+        "objects",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-035",
+      "difficulty": "medium",
+      "prompt": "How are Zach and Gray related to Claire Dearing in Jurassic World (2015)?",
+      "answer": "They are her nephews",
+      "aliases": [
+        "nephews",
+        "nephew"
+      ],
+      "distractors": [
+        "They are her sons",
+        "They are her brothers",
+        "They are her cousins"
+      ],
+      "fillIn": true,
+      "explanation": "Their mother, Karen, is Claire's sister.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-036",
+      "difficulty": "medium",
+      "prompt": "Which actor plays Owen Grady in Jurassic World (2015)?",
+      "answer": "Chris Pratt",
+      "aliases": [
+        "Pratt"
+      ],
+      "distractors": [
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Chris Pine"
+      ],
+      "fillIn": true,
+      "explanation": "He had played Star-Lord in Guardians of the Galaxy a year earlier.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-037",
+      "difficulty": "medium",
+      "prompt": "What footwear does Claire keep on while running through the jungle in Jurassic World (2015)?",
+      "answer": "High heels",
+      "aliases": [
+        "heels",
+        "high-heeled shoes",
+        "stilettos"
+      ],
+      "distractors": [
+        "Flip-flops",
+        "Roller skates",
+        "Ballet shoes"
+      ],
+      "fillIn": true,
+      "explanation": "Owen tells her that her shoes are not suited to the jungle.",
+      "tags": [
+        "objects",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-038",
+      "difficulty": "medium",
+      "prompt": "Which billionaire owns the park in Jurassic World (2015)?",
+      "answer": "Simon Masrani",
+      "aliases": [
+        "Masrani"
+      ],
+      "distractors": [
+        "Henry Wu",
+        "Vic Hoskins",
+        "Eli Mills"
+      ],
+      "fillIn": true,
+      "explanation": "He is learning to fly a helicopter during the film.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-039",
+      "difficulty": "medium",
+      "prompt": "What sea animal is used as bait in the feeding show in Jurassic World (2015)?",
+      "answer": "Great white shark",
+      "aliases": [
+        "shark",
+        "great white"
+      ],
+      "distractors": [
+        "Bottlenose dolphin",
+        "Giant squid",
+        "Sea turtle"
+      ],
+      "fillIn": true,
+      "explanation": "It hangs over the lagoon on a cable.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-m-040",
+      "difficulty": "medium",
+      "prompt": "Which natural disaster threatens the dinosaurs in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Volcanic eruption",
+      "aliases": [
+        "volcano",
+        "eruption",
+        "erupting volcano"
+      ],
+      "distractors": [
+        "Earthquake",
+        "Tsunami",
+        "Hurricane"
+      ],
+      "fillIn": true,
+      "explanation": "Claire joins a mission to move the animals off the island.",
+      "tags": [
+        "story",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-041",
+      "difficulty": "medium",
+      "prompt": "What secret is revealed about young Maisie in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "She is a clone",
+      "aliases": [],
+      "distractors": [
+        "She is a robot",
+        "She is a princess",
+        "She is Owen's sister"
+      ],
+      "fillIn": false,
+      "explanation": "She lives in a grand house in California with the man she calls her grandfather.",
+      "tags": [
+        "characters",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-042",
+      "difficulty": "medium",
+      "prompt": "Which new hybrid dinosaur stalks the mansion in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Indoraptor",
+      "aliases": [],
+      "distractors": [
+        "Indominus rex",
+        "Carnotaurus",
+        "Baryonyx"
+      ],
+      "fillIn": true,
+      "explanation": "It was made using DNA recovered from an earlier hybrid.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-043",
+      "difficulty": "medium",
+      "prompt": "What kind of event is held in the mansion to sell dinosaurs in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "An auction",
+      "aliases": [],
+      "distractors": [
+        "A raffle",
+        "A car boot sale",
+        "A charity ball"
+      ],
+      "fillIn": true,
+      "explanation": "Wealthy buyers from around the world place bids on the captured animals.",
+      "tags": [
+        "story",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-044",
+      "difficulty": "medium",
+      "prompt": "Swarms of which giant insects destroy crops in Jurassic World Dominion (2022)?",
+      "answer": "Locusts",
+      "aliases": [
+        "locust",
+        "giant locusts"
+      ],
+      "distractors": [
+        "Wasps",
+        "Beetles",
+        "Mosquitoes"
+      ],
+      "fillIn": true,
+      "explanation": "Ellie Sattler notices that some crops are left untouched.",
+      "tags": [
+        "story",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-045",
+      "difficulty": "medium",
+      "prompt": "Which company runs the dinosaur sanctuary in Jurassic World Dominion (2022)?",
+      "answer": "Biosyn",
+      "aliases": [
+        "Biosyn Genetics"
+      ],
+      "distractors": [
+        "InGen",
+        "Masrani Global",
+        "Umbrella Corporation"
+      ],
+      "fillIn": true,
+      "explanation": "The company was awarded the sole right to collect the loose animals.",
+      "tags": [
+        "story",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-046",
+      "difficulty": "medium",
+      "prompt": "What name does Maisie give to the hatchling in Jurassic World Dominion (2022)?",
+      "answer": "Beta",
+      "aliases": [],
+      "distractors": [
+        "Alpha",
+        "Charlie",
+        "Echo"
+      ],
+      "fillIn": false,
+      "explanation": "Owen promises the mother that he will bring her young one home.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-047",
+      "difficulty": "medium",
+      "prompt": "Which giant meat-eater does the T. rex face in the climax of Jurassic World Dominion (2022)?",
+      "answer": "Giganotosaurus",
+      "aliases": [
+        "Giga"
+      ],
+      "distractors": [
+        "Spinosaurus",
+        "Carcharodontosaurus",
+        "Indominus rex"
+      ],
+      "fillIn": true,
+      "explanation": "The two animals also meet in a prehistoric prologue released in 2021.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-m-048",
+      "difficulty": "medium",
+      "prompt": "In what year was Michael Crichton's novel Jurassic Park first published?",
+      "answer": "1990",
+      "aliases": [],
+      "distractors": [
+        "1984",
+        "1987",
+        "1993"
+      ],
+      "fillIn": false,
+      "explanation": "The film version followed three years later.",
+      "tags": [
+        "behind-the-scenes",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-m-049",
+      "difficulty": "medium",
+      "prompt": "In Crichton's novel Jurassic Park, which of Hammond's two grandchildren is the older?",
+      "answer": "Tim",
+      "aliases": [],
+      "distractors": [
+        "Lex",
+        "They are twins",
+        "Their ages are not given"
+      ],
+      "fillIn": false,
+      "explanation": "The film swapped the ages, making Lex the older of the two.",
+      "tags": [
+        "characters",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-m-050",
+      "difficulty": "medium",
+      "prompt": "How do Grant and the children travel down the river in Crichton's novel Jurassic Park?",
+      "answer": "On a raft",
+      "aliases": [
+        "raft",
+        "rafting",
+        "inflatable raft",
+        "rubber raft"
+      ],
+      "distractors": [
+        "In a canoe",
+        "On a barge",
+        "On a jet ski"
+      ],
+      "fillIn": true,
+      "explanation": "The river journey does not appear in the 1993 film.",
+      "tags": [
+        "objects",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-h-001",
+      "difficulty": "hard",
+      "prompt": "What brand is the can that hides Nedry's stolen goods in Jurassic Park (1993)?",
+      "answer": "Barbasol",
+      "aliases": [],
+      "distractors": [
+        "Gillette",
+        "Old Spice",
+        "Noxzema"
+      ],
+      "fillIn": true,
+      "explanation": "The prop designer picked that brand because of the can's distinctive design.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-002",
+      "difficulty": "hard",
+      "prompt": "Which toxic plant does Ellie notice growing near the sick dinosaur in Jurassic Park (1993)?",
+      "answer": "West Indian lilac",
+      "aliases": [
+        "lilac"
+      ],
+      "distractors": [
+        "Oleander",
+        "Foxglove",
+        "Deadly nightshade"
+      ],
+      "fillIn": true,
+      "explanation": "The vet tells her that the animals do not eat it.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-003",
+      "difficulty": "hard",
+      "prompt": "Which man pays Nedry to steal from the park in Jurassic Park (1993)?",
+      "answer": "Lewis Dodgson",
+      "aliases": [
+        "Dodgson"
+      ],
+      "distractors": [
+        "Peter Ludlow",
+        "Donald Gennaro",
+        "Ray Arnold"
+      ],
+      "fillIn": true,
+      "explanation": "Nedry loudly announces his name at the cafe where they meet.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-004",
+      "difficulty": "hard",
+      "prompt": "Without which amino acid were the park's animals meant to be unable to live, in Jurassic Park (1993)?",
+      "answer": "Lysine",
+      "aliases": [],
+      "distractors": [
+        "Arginine",
+        "Tryptophan",
+        "Histidine"
+      ],
+      "fillIn": true,
+      "explanation": "Ray Arnold explains it as a way to stop the dinosaurs surviving away from the park.",
+      "tags": [
+        "story",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-005",
+      "difficulty": "hard",
+      "prompt": "In which country does Gennaro visit a mine early in Jurassic Park (1993)?",
+      "answer": "Dominican Republic",
+      "aliases": [],
+      "distractors": [
+        "Colombia",
+        "Mexico",
+        "Jamaica"
+      ],
+      "fillIn": true,
+      "explanation": "Gennaro hears there that Hammond had to leave early because his daughter is getting divorced.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-006",
+      "difficulty": "hard",
+      "prompt": "Which geneticist shows the visitors around the hatchery in Jurassic Park (1993)?",
+      "answer": "Henry Wu",
+      "aliases": [
+        "Dr. Henry Wu",
+        "Dr. Wu",
+        "Wu"
+      ],
+      "distractors": [
+        "Ray Arnold",
+        "Robert Muldoon",
+        "Lewis Dodgson"
+      ],
+      "fillIn": true,
+      "explanation": "The character returned in Jurassic World in 2015.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-007",
+      "difficulty": "hard",
+      "prompt": "Whose voice does Hammond proudly say is on the tour recording in Jurassic Park (1993)?",
+      "answer": "Richard Kiley",
+      "aliases": [
+        "Kiley"
+      ],
+      "distractors": [
+        "James Earl Jones",
+        "Orson Welles",
+        "Vincent Price"
+      ],
+      "fillIn": true,
+      "explanation": "He is named as the tour's voice in Crichton's novel too.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-008",
+      "difficulty": "hard",
+      "prompt": "What is the surname of the park vet who tends the sick dinosaur in Jurassic Park (1993)?",
+      "answer": "Harding",
+      "aliases": [
+        "Dr. Harding",
+        "Gerry Harding"
+      ],
+      "distractors": [
+        "Burke",
+        "Cole",
+        "Brennan"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by one of the film's producers, Gerald R. Molen.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-009",
+      "difficulty": "hard",
+      "prompt": "Which real theme park's troubled opening does Hammond mention in Jurassic Park (1993)?",
+      "answer": "Disneyland",
+      "aliases": [],
+      "distractors": [
+        "SeaWorld",
+        "Busch Gardens",
+        "Legoland"
+      ],
+      "fillIn": true,
+      "explanation": "Hammond gives the year as 1956, but the real park opened in 1955.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-010",
+      "difficulty": "hard",
+      "prompt": "Which effects artist's studio built the full-size dinosaurs for Jurassic Park (1993)?",
+      "answer": "Stan Winston",
+      "aliases": [
+        "Winston",
+        "Stan Winston Studio"
+      ],
+      "distractors": [
+        "Rick Baker",
+        "Jim Henson",
+        "Carlo Rambaldi"
+      ],
+      "fillIn": true,
+      "explanation": "He was among the winners of the film's Academy Award for visual effects.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-h-011",
+      "difficulty": "hard",
+      "prompt": "What is the name of the ship that carries the T. rex in The Lost World: Jurassic Park (1997)?",
+      "answer": "Venture",
+      "aliases": [
+        "SS Venture",
+        "S.S. Venture",
+        "The Venture"
+      ],
+      "distractors": [
+        "Arcadia",
+        "Orca",
+        "Poseidon"
+      ],
+      "fillIn": true,
+      "explanation": "It ploughs into the docks at full speed.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-012",
+      "difficulty": "hard",
+      "prompt": "Which big-game hunter leads the capture team in The Lost World: Jurassic Park (1997)?",
+      "answer": "Roland Tembo",
+      "aliases": [
+        "Roland",
+        "Tembo"
+      ],
+      "distractors": [
+        "Nick Van Owen",
+        "Eddie Carr",
+        "Robert Burke"
+      ],
+      "fillIn": true,
+      "explanation": "He takes the job for the chance to track a male tyrannosaur.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-013",
+      "difficulty": "hard",
+      "prompt": "Which garment of Sarah's carries the scent that the T. rexes follow in The Lost World: Jurassic Park (1997)?",
+      "answer": "Her jacket",
+      "aliases": [
+        "jacket",
+        "coat"
+      ],
+      "distractors": [
+        "Her hat",
+        "Her boots",
+        "Her scarf"
+      ],
+      "fillIn": true,
+      "explanation": "She had been wearing it while treating their infant.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-014",
+      "difficulty": "hard",
+      "prompt": "In The Lost World: Jurassic Park (1997), from what does the T. rex drink in a family's garden during its city rampage?",
+      "answer": "A swimming pool",
+      "aliases": [
+        "pool"
+      ],
+      "distractors": [
+        "A bird bath",
+        "A fountain",
+        "A paddling pool"
+      ],
+      "fillIn": true,
+      "explanation": "A boy wakes up and sees it outside his bedroom window.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-015",
+      "difficulty": "hard",
+      "prompt": "A bus crashes into a branch of which video rental chain in The Lost World: Jurassic Park (1997)?",
+      "answer": "Blockbuster Video",
+      "aliases": [
+        "Blockbuster"
+      ],
+      "distractors": [
+        "Hollywood Video",
+        "Movie Gallery",
+        "West Coast Video"
+      ],
+      "fillIn": true,
+      "explanation": "The shop was a set built in Burbank, California.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-016",
+      "difficulty": "hard",
+      "prompt": "What is the raised observation platform called in The Lost World: Jurassic Park (1997)?",
+      "answer": "The high hide",
+      "aliases": [
+        "high hide"
+      ],
+      "distractors": [
+        "The crow's nest",
+        "The sky box",
+        "The watchtower"
+      ],
+      "fillIn": true,
+      "explanation": "The idea came from Crichton's novel.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-017",
+      "difficulty": "hard",
+      "prompt": "What does Nick Van Owen secretly take from the lead hunter in The Lost World: Jurassic Park (1997)?",
+      "answer": "His bullets",
+      "aliases": [
+        "bullets",
+        "ammunition",
+        "ammo",
+        "cartridges",
+        "rounds",
+        "shells"
+      ],
+      "distractors": [
+        "His compass",
+        "His map",
+        "His radio"
+      ],
+      "fillIn": true,
+      "explanation": "The hunter uses a tranquilliser gun on the tyrannosaur instead.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-018",
+      "difficulty": "hard",
+      "prompt": "Which dome-headed dinosaur butts a hunter's vehicle in The Lost World: Jurassic Park (1997)?",
+      "answer": "Pachycephalosaurus",
+      "aliases": [
+        "pachy"
+      ],
+      "distractors": [
+        "Parasaurolophus",
+        "Triceratops",
+        "Edmontosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "It is one of the animals rounded up by the InGen team.",
+      "tags": [
+        "dinosaurs",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-019",
+      "difficulty": "hard",
+      "prompt": "Which plated dinosaurs surround Sarah after she photographs their baby in The Lost World: Jurassic Park (1997)?",
+      "answer": "Stegosaurus",
+      "aliases": [
+        "stegosaurs",
+        "stegosaurus herd"
+      ],
+      "distractors": [
+        "Ankylosaurus",
+        "Triceratops",
+        "Kentrosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "The adults think that she means to harm the young one.",
+      "tags": [
+        "dinosaurs",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-020",
+      "difficulty": "hard",
+      "prompt": "Behind what do members of the group hide from a T. rex in The Lost World: Jurassic Park (1997)?",
+      "answer": "A waterfall",
+      "aliases": [],
+      "distractors": [
+        "A haystack",
+        "A rope bridge",
+        "A lighthouse"
+      ],
+      "fillIn": true,
+      "explanation": "The tyrannosaur puts its head through the falling water to search for them.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-021",
+      "difficulty": "hard",
+      "prompt": "Which part of a raptor does Billy copy with a 3D printer in Jurassic Park III (2001)?",
+      "answer": "Its resonating chamber",
+      "aliases": [
+        "resonating chamber",
+        "larynx",
+        "voice box",
+        "vocal chamber"
+      ],
+      "distractors": [
+        "Its brain",
+        "Its wishbone",
+        "Its inner ear"
+      ],
+      "fillIn": false,
+      "explanation": "Grant later blows through the copy to imitate a raptor call.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-022",
+      "difficulty": "hard",
+      "prompt": "What does Paul Kirby's shop really sell in Jurassic Park III (2001)?",
+      "answer": "Paint and tiles",
+      "aliases": [],
+      "distractors": [
+        "Cars and boats",
+        "Toys and games",
+        "Boots and tents"
+      ],
+      "fillIn": false,
+      "explanation": "He had led Grant to believe that he was a rich businessman.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-023",
+      "difficulty": "hard",
+      "prompt": "Which children's TV show is Ellie's young son watching when Grant calls for help in Jurassic Park III (2001)?",
+      "answer": "Barney & Friends",
+      "aliases": [
+        "Barney and Friends",
+        "Barney",
+        "Barney Friends"
+      ],
+      "distractors": [
+        "Sesame Street",
+        "Teletubbies",
+        "Blue's Clues"
+      ],
+      "fillIn": true,
+      "explanation": "The boy is distracted by it before he finally fetches his mother.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-024",
+      "difficulty": "hard",
+      "prompt": "What does the stranded boy keep in a jar that scares small dinosaurs in Jurassic Park III (2001)?",
+      "answer": "T. rex urine",
+      "aliases": [
+        "T. rex pee",
+        "urine",
+        "pee",
+        "tyrannosaurus urine",
+        "tyrannosaur urine",
+        "wee"
+      ],
+      "distractors": [
+        "Chilli powder",
+        "Crocodile oil",
+        "Vinegar"
+      ],
+      "fillIn": false,
+      "explanation": "He warns Grant that it also attracts a much bigger animal.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-025",
+      "difficulty": "hard",
+      "prompt": "Who directed Jurassic Park III (2001)?",
+      "answer": "Joe Johnston",
+      "aliases": [
+        "Johnston"
+      ],
+      "distractors": [
+        "Joe Dante",
+        "Robert Zemeckis",
+        "Chris Columbus"
+      ],
+      "fillIn": true,
+      "explanation": "His earlier films include Jumanji and Honey, I Shrunk the Kids.",
+      "tags": [
+        "behind-the-scenes",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-026",
+      "difficulty": "hard",
+      "prompt": "For which US government department does Ellie's husband work in Jurassic Park III (2001)?",
+      "answer": "State Department",
+      "aliases": [
+        "Department of State",
+        "US State Department"
+      ],
+      "distractors": [
+        "Department of Justice",
+        "Treasury Department",
+        "Department of the Interior"
+      ],
+      "fillIn": true,
+      "explanation": "Mark says the work is mostly international relations and treaty law.",
+      "tags": [
+        "story",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-027",
+      "difficulty": "hard",
+      "prompt": "Which lost belonging of Grant's does Billy return at the end of Jurassic Park III (2001)?",
+      "answer": "His hat",
+      "aliases": [
+        "hat",
+        "fedora"
+      ],
+      "distractors": [
+        "His compass",
+        "His watch",
+        "His notebook"
+      ],
+      "fillIn": true,
+      "explanation": "The two are reunited aboard a rescue helicopter.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-h-028",
+      "difficulty": "hard",
+      "prompt": "Which sea creature's DNA lets the hybrid dinosaur in Jurassic World (2015) change colour?",
+      "answer": "Cuttlefish",
+      "aliases": [],
+      "distractors": [
+        "Octopus",
+        "Seahorse",
+        "Flounder"
+      ],
+      "fillIn": true,
+      "explanation": "The genes were added to help the animal cope with rapid growth.",
+      "tags": [
+        "story",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-029",
+      "difficulty": "hard",
+      "prompt": "On which website did Lowery buy his vintage park T-shirt in Jurassic World (2015)?",
+      "answer": "eBay",
+      "aliases": [],
+      "distractors": [
+        "Craigslist",
+        "Etsy",
+        "Amazon"
+      ],
+      "fillIn": true,
+      "explanation": "Claire thinks that wearing it at work is in poor taste.",
+      "tags": [
+        "objects",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-030",
+      "difficulty": "hard",
+      "prompt": "What make of old vehicle do Zach and Gray repair in Jurassic World (2015)?",
+      "answer": "Jeep Wrangler",
+      "aliases": [
+        "Jeep",
+        "Wrangler"
+      ],
+      "distractors": [
+        "Ford Explorer",
+        "Land Rover Defender",
+        "Volkswagen Beetle"
+      ],
+      "fillIn": true,
+      "explanation": "They find it in the abandoned visitor centre of the original park.",
+      "tags": [
+        "objects",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-031",
+      "difficulty": "hard",
+      "prompt": "The names Charlie, Delta and Echo in Jurassic World (2015) are all code words in which alphabet?",
+      "answer": "NATO phonetic alphabet",
+      "aliases": [
+        "NATO",
+        "NATO alphabet",
+        "phonetic alphabet",
+        "radio alphabet",
+        "military alphabet"
+      ],
+      "distractors": [
+        "Morse alphabet",
+        "Greek alphabet",
+        "Cyrillic alphabet"
+      ],
+      "fillIn": false,
+      "explanation": "Owen Grady's pack uses all three names.",
+      "tags": [
+        "story",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-032",
+      "difficulty": "hard",
+      "prompt": "Which security chief in Jurassic World (2015) wants to use Owen Grady's animals for the military?",
+      "answer": "Vic Hoskins",
+      "aliases": [
+        "Hoskins"
+      ],
+      "distractors": [
+        "Ken Wheatley",
+        "Simon Masrani",
+        "Lowery Cruthers"
+      ],
+      "fillIn": true,
+      "explanation": "He works for InGen and was played by Vincent D'Onofrio.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-033",
+      "difficulty": "hard",
+      "prompt": "Which talk-show host appears in the ride's safety video in Jurassic World (2015)?",
+      "answer": "Jimmy Fallon",
+      "aliases": [
+        "Fallon"
+      ],
+      "distractors": [
+        "Jimmy Kimmel",
+        "Conan O'Brien",
+        "David Letterman"
+      ],
+      "fillIn": true,
+      "explanation": "He plays himself on the screen inside the rolling glass vehicle.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-034",
+      "difficulty": "hard",
+      "prompt": "Which real restaurant chain, named after a hit song, has a branch in the park in Jurassic World (2015)?",
+      "answer": "Margaritaville",
+      "aliases": [
+        "Jimmy Buffett's Margaritaville"
+      ],
+      "distractors": [
+        "Hard Rock Cafe",
+        "Planet Hollywood",
+        "Rainforest Cafe"
+      ],
+      "fillIn": true,
+      "explanation": "Singer Jimmy Buffett, whose song gave the chain its name, has a cameo in the film.",
+      "tags": [
+        "places",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-035",
+      "difficulty": "hard",
+      "prompt": "Who is Owen Grady's fellow animal handler in Jurassic World (2015)?",
+      "answer": "Barry",
+      "aliases": [
+        "Barry Sembène"
+      ],
+      "distractors": [
+        "Lowery",
+        "Hamada",
+        "Zach"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by the French actor Omar Sy.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-036",
+      "difficulty": "hard",
+      "prompt": "Who directed Jurassic World (2015)?",
+      "answer": "Colin Trevorrow",
+      "aliases": [
+        "Trevorrow"
+      ],
+      "distractors": [
+        "J. A. Bayona",
+        "Gareth Edwards",
+        "J. J. Abrams"
+      ],
+      "fillIn": true,
+      "explanation": "He had previously directed Safety Not Guaranteed (2012).",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-037",
+      "difficulty": "hard",
+      "prompt": "Which big-headed pterosaurs are among those that escape the aviary in Jurassic World (2015)?",
+      "answer": "Dimorphodons",
+      "aliases": [
+        "Dimorphodon"
+      ],
+      "distractors": [
+        "Quetzalcoatlus",
+        "Rhamphorhynchus",
+        "Pterodactylus"
+      ],
+      "fillIn": true,
+      "explanation": "One of them pins Owen to the ground before Claire comes to his aid.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-h-038",
+      "difficulty": "hard",
+      "prompt": "What is the name of the ship that takes the dinosaurs away in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Arcadia",
+      "aliases": [],
+      "distractors": [
+        "Venture",
+        "Orca",
+        "Nautilus"
+      ],
+      "fillIn": true,
+      "explanation": "Claire and her companions drive on board at the last moment as it leaves the island.",
+      "tags": [
+        "objects",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-039",
+      "difficulty": "hard",
+      "prompt": "Which animal provides the blood for a transfusion aboard the ship in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Tyrannosaurus rex",
+      "aliases": [
+        "T. rex",
+        "Tyrannosaurus",
+        "Tyrannosaur"
+      ],
+      "distractors": [
+        "Allosaurus",
+        "Carnotaurus",
+        "Triceratops"
+      ],
+      "fillIn": true,
+      "explanation": "Owen and Claire collect it from the sleeping animal inside its container.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-040",
+      "difficulty": "hard",
+      "prompt": "Which paleo-veterinarian joins Claire's rescue mission in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Zia Rodriguez",
+      "aliases": [
+        "Zia",
+        "Dr. Zia Rodriguez",
+        "Rodriguez"
+      ],
+      "distractors": [
+        "Kayla Watts",
+        "Karen Mitchell",
+        "Amanda Kirby"
+      ],
+      "fillIn": true,
+      "explanation": "She was played by Daniella Pineda.",
+      "tags": [
+        "characters",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-041",
+      "difficulty": "hard",
+      "prompt": "Who is John Hammond's former partner in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Benjamin Lockwood",
+      "aliases": [
+        "Lockwood",
+        "Sir Benjamin Lockwood",
+        "Ben Lockwood"
+      ],
+      "distractors": [
+        "Simon Masrani",
+        "Eli Mills",
+        "Vic Hoskins"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by James Cromwell.",
+      "tags": [
+        "characters",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-042",
+      "difficulty": "hard",
+      "prompt": "Which thick-skulled dinosaur breaks Owen and Claire out of a cell in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Stygimoloch",
+      "aliases": [
+        "Stiggy"
+      ],
+      "distractors": [
+        "Sinoceratops",
+        "Ankylosaurus",
+        "Protoceratops"
+      ],
+      "fillIn": true,
+      "explanation": "Owen provokes it into charging at the wall.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-043",
+      "difficulty": "hard",
+      "prompt": "In which country's mountains is the dinosaur sanctuary in Jurassic World Dominion (2022)?",
+      "answer": "Italy",
+      "aliases": [],
+      "distractors": [
+        "Switzerland",
+        "Austria",
+        "Norway"
+      ],
+      "fillIn": true,
+      "explanation": "It lies in the Dolomites.",
+      "tags": [
+        "places",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-044",
+      "difficulty": "hard",
+      "prompt": "On which Mediterranean island is the dinosaur black market in Jurassic World Dominion (2022)?",
+      "answer": "Malta",
+      "aliases": [],
+      "distractors": [
+        "Sicily",
+        "Cyprus",
+        "Crete"
+      ],
+      "fillIn": true,
+      "explanation": "Owen and Claire go there in search of Maisie.",
+      "tags": [
+        "places",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-045",
+      "difficulty": "hard",
+      "prompt": "Which cargo pilot helps Owen and Claire in Jurassic World Dominion (2022)?",
+      "answer": "Kayla Watts",
+      "aliases": [
+        "Kayla",
+        "Watts"
+      ],
+      "distractors": [
+        "Zia Rodriguez",
+        "Soyona Santos",
+        "Sarah Harding"
+      ],
+      "fillIn": true,
+      "explanation": "She was played by DeWanda Wise.",
+      "tags": [
+        "characters",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-046",
+      "difficulty": "hard",
+      "prompt": "Which feathered dinosaur does Claire hide from by sinking under water in Jurassic World Dominion (2022)?",
+      "answer": "Therizinosaurus",
+      "aliases": [],
+      "distractors": [
+        "Pyroraptor",
+        "Oviraptor",
+        "Microceratus"
+      ],
+      "fillIn": true,
+      "explanation": "It later has a part in the film's final battle.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-h-047",
+      "difficulty": "hard",
+      "prompt": "What model of vehicle is used for the park tour in Crichton's novel Jurassic Park?",
+      "answer": "Toyota Land Cruiser",
+      "aliases": [
+        "Land Cruiser",
+        "Toyota"
+      ],
+      "distractors": [
+        "Ford Explorer",
+        "Jeep Wrangler",
+        "Range Rover"
+      ],
+      "fillIn": true,
+      "explanation": "As in the film, the tour cars in the novel are electric.",
+      "tags": [
+        "objects",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-h-048",
+      "difficulty": "hard",
+      "prompt": "Which public relations man is in Crichton's novel Jurassic Park but was left out of the film?",
+      "answer": "Ed Regis",
+      "aliases": [
+        "Regis"
+      ],
+      "distractors": [
+        "Ray Arnold",
+        "Vic Hoskins",
+        "Peter Ludlow"
+      ],
+      "fillIn": true,
+      "explanation": "Some of his traits were given to Donald Gennaro in the film.",
+      "tags": [
+        "characters",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-h-049",
+      "difficulty": "hard",
+      "prompt": "Which dinosaur can change colour to hide in Crichton's novel The Lost World?",
+      "answer": "Carnotaurus",
+      "aliases": [],
+      "distractors": [
+        "Spinosaurus",
+        "Dilophosaurus",
+        "Allosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "The characters drive a pair of them off by shining lights at them.",
+      "tags": [
+        "dinosaurs",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-h-050",
+      "difficulty": "hard",
+      "prompt": "Which small dinosaur is linked to strange animal incidents on the mainland early in the novel Jurassic Park?",
+      "answer": "Procompsognathus",
+      "aliases": [
+        "procompsognathid",
+        "compy",
+        "compies",
+        "compys"
+      ],
+      "distractors": [
+        "Oviraptor",
+        "Microceratus",
+        "Hypsilophodon"
+      ],
+      "fillIn": true,
+      "explanation": "The incidents happen before the main characters visit the island.",
+      "tags": [
+        "dinosaurs",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-x-001",
+      "difficulty": "expert",
+      "prompt": "What was the name of Hammond's first attraction, as he tells Ellie in Jurassic Park (1993)?",
+      "answer": "Petticoat Lane",
+      "aliases": [],
+      "distractors": [
+        "Drury Lane",
+        "Carnaby Street",
+        "Covent Garden"
+      ],
+      "fillIn": true,
+      "explanation": "One track on the film's soundtrack album is titled \"Remembering Petticoat Lane\".",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-002",
+      "difficulty": "expert",
+      "prompt": "Which animal is named in the title of Nedry's hidden computer program in Jurassic Park (1993)?",
+      "answer": "White rabbit",
+      "aliases": [
+        "rabbit"
+      ],
+      "distractors": [
+        "Black swan",
+        "Red fox",
+        "Grey wolf"
+      ],
+      "fillIn": true,
+      "explanation": "Ray Arnold finds it while searching through the code to undo the sabotage.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-003",
+      "difficulty": "expert",
+      "prompt": "How much money does Nedry's paymaster bring to their cafe meeting in Jurassic Park (1993)?",
+      "answer": "$750,000",
+      "aliases": [],
+      "distractors": [
+        "$100,000",
+        "$250,000",
+        "$2 million"
+      ],
+      "fillIn": false,
+      "explanation": "More money is promised on delivery.",
+      "tags": [
+        "objects",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-004",
+      "difficulty": "expert",
+      "prompt": "What is the first name of Hammond's gourmet chef in Jurassic Park (1993)?",
+      "answer": "Alejandro",
+      "aliases": [],
+      "distractors": [
+        "Fernando",
+        "Ricardo",
+        "Eduardo"
+      ],
+      "fillIn": true,
+      "explanation": "Hammond mentions him while the raptors are being fed.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-005",
+      "difficulty": "expert",
+      "prompt": "In which city does Nedry meet his paymaster at a cafe in Jurassic Park (1993)?",
+      "answer": "San José",
+      "aliases": [
+        "San Jose, Costa Rica"
+      ],
+      "distractors": [
+        "Panama City",
+        "Managua",
+        "Guatemala City"
+      ],
+      "fillIn": true,
+      "explanation": "The scene was filmed at Kapaa on the Hawaiian island of Kauai.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-006",
+      "difficulty": "expert",
+      "prompt": "In which country does Hammond tell Grant he already has a nature preserve, in Jurassic Park (1993)?",
+      "answer": "Kenya",
+      "aliases": [],
+      "distractors": [
+        "Tanzania",
+        "Botswana",
+        "India"
+      ],
+      "fillIn": true,
+      "explanation": "He says that the new preserve makes it look like a petting zoo.",
+      "tags": [
+        "places",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-007",
+      "difficulty": "expert",
+      "prompt": "Which stop-motion expert shared the visual effects Oscar for Jurassic Park (1993)?",
+      "answer": "Phil Tippett",
+      "aliases": [
+        "Tippett"
+      ],
+      "distractors": [
+        "Ray Harryhausen",
+        "Rob Bottin",
+        "Rick Baker"
+      ],
+      "fillIn": true,
+      "explanation": "He had also shared a special achievement Oscar for Return of the Jedi.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-008",
+      "difficulty": "expert",
+      "prompt": "A replica skeleton of which sauropod stands with the T. rex in the visitor centre in Jurassic Park (1993)?",
+      "answer": "Alamosaurus",
+      "aliases": [],
+      "distractors": [
+        "Diplodocus",
+        "Camarasaurus",
+        "Mamenchisaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Grant's group climbs onto the skeletons to get away from the raptors.",
+      "tags": [
+        "dinosaurs",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-009",
+      "difficulty": "expert",
+      "prompt": "Tim tells Grant about a book by which real palaeontologist in Jurassic Park (1993)?",
+      "answer": "Robert Bakker",
+      "aliases": [
+        "Bakker",
+        "Bob Bakker",
+        "Robert T. Bakker"
+      ],
+      "distractors": [
+        "Jack Horner",
+        "John Ostrom",
+        "Philip Currie"
+      ],
+      "fillIn": true,
+      "explanation": "Tim says that this author's book blames the dinosaurs' extinction on diseases.",
+      "tags": [
+        "characters",
+        "jurassic-park-1993"
+      ]
+    },
+    {
+      "id": "jur-x-010",
+      "difficulty": "expert",
+      "prompt": "Which hurricane is said to have hit the breeding facility in The Lost World: Jurassic Park (1997)?",
+      "answer": "Clarissa",
+      "aliases": [
+        "Hurricane Clarissa"
+      ],
+      "distractors": [
+        "Andrew",
+        "Camille",
+        "Hugo"
+      ],
+      "fillIn": true,
+      "explanation": "The animals were released to live freely on the island afterwards.",
+      "tags": [
+        "story",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-011",
+      "difficulty": "expert",
+      "prompt": "In what do Ian and Sarah carry the baby T. rex to the docks in The Lost World: Jurassic Park (1997)?",
+      "answer": "A red convertible",
+      "aliases": [],
+      "distractors": [
+        "A yellow taxi",
+        "A police van",
+        "An ice-cream truck"
+      ],
+      "fillIn": false,
+      "explanation": "They use the infant to lead its parent back to the ship.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-012",
+      "difficulty": "expert",
+      "prompt": "Which long-necked dinosaur is among those chased by InGen's vehicles in The Lost World: Jurassic Park (1997)?",
+      "answer": "Mamenchisaurus",
+      "aliases": [],
+      "distractors": [
+        "Diplodocus",
+        "Apatosaurus",
+        "Brachiosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "Its computer model was adapted from that of another long-necked dinosaur in the first film.",
+      "tags": [
+        "dinosaurs",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-013",
+      "difficulty": "expert",
+      "prompt": "Whose song about a mercenary inspired character names in The Lost World: Jurassic Park (1997)?",
+      "answer": "Warren Zevon",
+      "aliases": [
+        "Zevon"
+      ],
+      "distractors": [
+        "Tom Petty",
+        "Randy Newman",
+        "Bruce Springsteen"
+      ],
+      "fillIn": true,
+      "explanation": "David Koepp borrowed from one of his favourite songs when he created the hunter and the photographer.",
+      "tags": [
+        "behind-the-scenes",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-014",
+      "difficulty": "expert",
+      "prompt": "For which environmental group has Nick Van Owen volunteered in The Lost World: Jurassic Park (1997)?",
+      "answer": "Greenpeace",
+      "aliases": [
+        "Green Peace"
+      ],
+      "distractors": [
+        "Sierra Club",
+        "Friends of the Earth",
+        "World Wildlife Fund"
+      ],
+      "fillIn": true,
+      "explanation": "He is the expedition's photographer and was played by Vince Vaughn.",
+      "tags": [
+        "story",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-015",
+      "difficulty": "expert",
+      "prompt": "What is the first name of the girl on the beach in The Lost World: Jurassic Park (1997)?",
+      "answer": "Cathy",
+      "aliases": [
+        "Cathy Bowman",
+        "Kathy",
+        "Catherine"
+      ],
+      "distractors": [
+        "Tina",
+        "Zara",
+        "Karen"
+      ],
+      "fillIn": true,
+      "explanation": "Her family had stopped at the island during a yacht trip.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-016",
+      "difficulty": "expert",
+      "prompt": "Who is the lead hunter's partner and close friend in The Lost World: Jurassic Park (1997)?",
+      "answer": "Ajay Sidhu",
+      "aliases": [
+        "Ajay",
+        "Sidhu"
+      ],
+      "distractors": [
+        "Eddie Carr",
+        "Robert Burke",
+        "Carter"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by Harvey Jason.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-017",
+      "difficulty": "expert",
+      "prompt": "What unfinished InGen venue on the mainland was meant to house dinosaurs in The Lost World: Jurassic Park (1997)?",
+      "answer": "An amphitheater",
+      "aliases": [
+        "amphitheatre"
+      ],
+      "distractors": [
+        "An aquarium",
+        "A planetarium",
+        "A railway station"
+      ],
+      "fillIn": true,
+      "explanation": "Hammond had given up the site in favour of building his park on an island.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-018",
+      "difficulty": "expert",
+      "prompt": "To which fictional island chain does Site B belong in The Lost World: Jurassic Park (1997)?",
+      "answer": "Las Cinco Muertes",
+      "aliases": [
+        "Five Deaths",
+        "Cinco Muertes",
+        "The Five Deaths",
+        "Five Deaths Islands"
+      ],
+      "distractors": [
+        "Islas Revillagigedo",
+        "Los Roques",
+        "Islas de la Bahía"
+      ],
+      "fillIn": false,
+      "explanation": "The Spanish name means \"the five deaths\".",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-019",
+      "difficulty": "expert",
+      "prompt": "Which palaeontologist travels with InGen's hunters in The Lost World: Jurassic Park (1997)?",
+      "answer": "Robert Burke",
+      "aliases": [
+        "Burke",
+        "Dr. Robert Burke",
+        "Dr. Burke"
+      ],
+      "distractors": [
+        "Dieter Stark",
+        "Eddie Carr",
+        "Peter Ludlow"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by Thomas F. Duffy.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-020",
+      "difficulty": "expert",
+      "prompt": "In which country does Billy say his lucky bag saved him in Jurassic Park III (2001)?",
+      "answer": "New Zealand",
+      "aliases": [],
+      "distractors": [
+        "Switzerland",
+        "South Africa",
+        "Chile"
+      ],
+      "fillIn": true,
+      "explanation": "Its strap caught on a rock during a hang-gliding accident.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-021",
+      "difficulty": "expert",
+      "prompt": "In which US state is Paul Kirby's shop in Jurassic Park III (2001)?",
+      "answer": "Oklahoma",
+      "aliases": [],
+      "distractors": [
+        "Kansas",
+        "Nebraska",
+        "Arkansas"
+      ],
+      "fillIn": true,
+      "explanation": "He says that it is in the Westgate Shopping Centre in Enid.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-022",
+      "difficulty": "expert",
+      "prompt": "In what abandoned vehicle has the stranded boy been sheltering in Jurassic Park III (2001)?",
+      "answer": "A water truck",
+      "aliases": [
+        "water tanker",
+        "tanker",
+        "water tanker truck"
+      ],
+      "distractors": [
+        "A school bus",
+        "A fire engine",
+        "A submarine"
+      ],
+      "fillIn": true,
+      "explanation": "Grant wakes up inside it after the boy drives off a pack of raptors.",
+      "tags": [
+        "objects",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-023",
+      "difficulty": "expert",
+      "prompt": "A recorded sales call in Jurassic Park III (2001) offers a timeshare in which Mexican city?",
+      "answer": "Guadalajara",
+      "aliases": [],
+      "distractors": [
+        "Acapulco",
+        "Cancún",
+        "Puerto Vallarta"
+      ],
+      "fillIn": true,
+      "explanation": "The group is hoping to call for help when the recorded message comes in.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-024",
+      "difficulty": "expert",
+      "prompt": "What does Udesky admit is closer to his real job in Jurassic Park III (2001)?",
+      "answer": "Booking agent",
+      "aliases": [],
+      "distractors": [
+        "Tax inspector",
+        "Dance teacher",
+        "Dog groomer"
+      ],
+      "fillIn": false,
+      "explanation": "He was filling in for one of the hired team who had fallen ill.",
+      "tags": [
+        "characters",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-025",
+      "difficulty": "expert",
+      "prompt": "Which mountain is on Paul Kirby's list of adventure trips in Jurassic Park III (2001)?",
+      "answer": "K2",
+      "aliases": [
+        "Mount K2"
+      ],
+      "distractors": [
+        "Everest",
+        "Denali",
+        "Kilimanjaro"
+      ],
+      "fillIn": true,
+      "explanation": "He names it along with the Nile and the Galapagos while trying to impress Grant.",
+      "tags": [
+        "places",
+        "isla-sorna-films"
+      ]
+    },
+    {
+      "id": "jur-x-026",
+      "difficulty": "expert",
+      "prompt": "Which amphibian's DNA helps the hybrid in Jurassic World (2015) hide its heat signature?",
+      "answer": "Tree frog",
+      "aliases": [
+        "tree frogs",
+        "frog"
+      ],
+      "distractors": [
+        "Axolotl",
+        "Fire salamander",
+        "Great crested newt"
+      ],
+      "fillIn": true,
+      "explanation": "The park's chief geneticist says that these animals can adjust their infrared output.",
+      "tags": [
+        "story",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-027",
+      "difficulty": "expert",
+      "prompt": "Which numbered paddock does Claire ask Lowery to open near the end of Jurassic World (2015)?",
+      "answer": "Paddock 9",
+      "aliases": [],
+      "distractors": [
+        "Paddock 3",
+        "Paddock 6",
+        "Paddock 12"
+      ],
+      "fillIn": false,
+      "explanation": "It is the home of the park's T. rex.",
+      "tags": [
+        "places",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-028",
+      "difficulty": "expert",
+      "prompt": "Which company agrees to sponsor the new hybrid attraction in Jurassic World (2015)?",
+      "answer": "Verizon Wireless",
+      "aliases": [
+        "Verizon"
+      ],
+      "distractors": [
+        "Pepsi",
+        "Coca-Cola",
+        "Starbucks"
+      ],
+      "fillIn": true,
+      "explanation": "Lowery jokes that the park should let companies name the dinosaurs.",
+      "tags": [
+        "story",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-029",
+      "difficulty": "expert",
+      "prompt": "Who leads the park's containment team in Jurassic World (2015)?",
+      "answer": "Hamada",
+      "aliases": [
+        "Commander Hamada"
+      ],
+      "distractors": [
+        "Hoskins",
+        "Barry",
+        "Lowery"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by Brian Tee.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-030",
+      "difficulty": "expert",
+      "prompt": "From which US state do Zach and Gray set off for the park in Jurassic World (2015)?",
+      "answer": "Wisconsin",
+      "aliases": [],
+      "distractors": [
+        "Minnesota",
+        "Michigan",
+        "Ohio"
+      ],
+      "fillIn": true,
+      "explanation": "Their flight leaves from Dane County Airport, which serves the city of Madison.",
+      "tags": [
+        "places",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-031",
+      "difficulty": "expert",
+      "prompt": "How much did Lowery pay for his vintage park T-shirt in Jurassic World (2015)?",
+      "answer": "$150",
+      "aliases": [],
+      "distractors": [
+        "$25",
+        "$50",
+        "$500"
+      ],
+      "fillIn": false,
+      "explanation": "He adds that one in mint condition would cost twice as much.",
+      "tags": [
+        "objects",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-032",
+      "difficulty": "expert",
+      "prompt": "In Jurassic World (2015), what do the letters ACU stand for?",
+      "answer": "Asset Containment Unit",
+      "aliases": [],
+      "distractors": [
+        "Animal Care Unit",
+        "Armed Control Unit",
+        "Aviary Command Unit"
+      ],
+      "fillIn": false,
+      "explanation": "The team is sent out when an animal leaves its enclosure.",
+      "tags": [
+        "story",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-033",
+      "difficulty": "expert",
+      "prompt": "Which director of The Incredibles voices the monorail announcer in Jurassic World (2015)?",
+      "answer": "Brad Bird",
+      "aliases": [
+        "Bird"
+      ],
+      "distractors": [
+        "Pete Docter",
+        "Andrew Stanton",
+        "John Lasseter"
+      ],
+      "fillIn": true,
+      "explanation": "The film's composer, Michael Giacchino, also wrote the music for The Incredibles.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-034",
+      "difficulty": "expert",
+      "prompt": "Which effects company built the animatronic Apatosaurus for Jurassic World (2015)?",
+      "answer": "Legacy Effects",
+      "aliases": [],
+      "distractors": [
+        "Wētā Workshop",
+        "Amalgamated Dynamics",
+        "Jim Henson's Creature Shop"
+      ],
+      "fillIn": true,
+      "explanation": "It was founded by four veterans of the studio that built the first film's full-size dinosaurs.",
+      "tags": [
+        "behind-the-scenes",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-035",
+      "difficulty": "expert",
+      "prompt": "Who turns down Lowery's attempt at a goodbye kiss in Jurassic World (2015)?",
+      "answer": "Vivian",
+      "aliases": [],
+      "distractors": [
+        "Zara",
+        "Karen",
+        "Zia"
+      ],
+      "fillIn": true,
+      "explanation": "She works beside him in the control room and tells him that she has a boyfriend.",
+      "tags": [
+        "characters",
+        "jurassic-world"
+      ]
+    },
+    {
+      "id": "jur-x-036",
+      "difficulty": "expert",
+      "prompt": "Which armoured dinosaur is the first to be sold in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Ankylosaurus",
+      "aliases": [],
+      "distractors": [
+        "Stegosaurus",
+        "Triceratops",
+        "Sinoceratops"
+      ],
+      "fillIn": true,
+      "explanation": "The bidding for it reaches ten million dollars.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-037",
+      "difficulty": "expert",
+      "prompt": "Which nervous computer expert travels with Claire in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Franklin Webb",
+      "aliases": [
+        "Franklin",
+        "Webb"
+      ],
+      "distractors": [
+        "Lowery Cruthers",
+        "Ramsay Cole",
+        "Eli Mills"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by Justice Smith.",
+      "tags": [
+        "characters",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-038",
+      "difficulty": "expert",
+      "prompt": "Which English country house was used for the mansion's exterior in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Cragside",
+      "aliases": [
+        "Cragside House"
+      ],
+      "distractors": [
+        "Chatsworth House",
+        "Highclere Castle",
+        "Hatfield House"
+      ],
+      "fillIn": true,
+      "explanation": "The house is in Northumberland.",
+      "tags": [
+        "behind-the-scenes",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-039",
+      "difficulty": "expert",
+      "prompt": "Which frilled dinosaur licks the sedated Owen in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Sinoceratops",
+      "aliases": [],
+      "distractors": [
+        "Triceratops",
+        "Styracosaurus",
+        "Pachyrhinosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "It happens while Owen is struggling to shake off a tranquilliser.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-040",
+      "difficulty": "expert",
+      "prompt": "What does Ken Wheatley collect from captured dinosaurs in Jurassic World: Fallen Kingdom (2018)?",
+      "answer": "Teeth",
+      "aliases": [
+        "tooth",
+        "a tooth"
+      ],
+      "distractors": [
+        "Claws",
+        "Scales",
+        "Horns"
+      ],
+      "fillIn": true,
+      "explanation": "He plans to make them into a necklace.",
+      "tags": [
+        "objects",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-041",
+      "difficulty": "expert",
+      "prompt": "Which laser-guided dinosaurs chase Owen on his motorbike in Jurassic World Dominion (2022)?",
+      "answer": "Atrociraptors",
+      "aliases": [
+        "Atrociraptor"
+      ],
+      "distractors": [
+        "Pyroraptors",
+        "Dilophosaurs",
+        "Oviraptors"
+      ],
+      "fillIn": true,
+      "explanation": "They have been trained to follow whatever target the laser marks.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-042",
+      "difficulty": "expert",
+      "prompt": "Which huge pterosaur attacks a cargo plane in Jurassic World Dominion (2022)?",
+      "answer": "Quetzalcoatlus",
+      "aliases": [],
+      "distractors": [
+        "Pteranodon",
+        "Dimorphodon",
+        "Pterodactylus"
+      ],
+      "fillIn": true,
+      "explanation": "Claire leaves the plane by ejector seat.",
+      "tags": [
+        "dinosaurs",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-043",
+      "difficulty": "expert",
+      "prompt": "Which company communications chief helps Ian Malcolm in Jurassic World Dominion (2022)?",
+      "answer": "Ramsay Cole",
+      "aliases": [
+        "Ramsay",
+        "Cole"
+      ],
+      "distractors": [
+        "Barry Sembène",
+        "Rainn Delacourt",
+        "Franklin Webb"
+      ],
+      "fillIn": true,
+      "explanation": "He was played by Mamoudou Athie.",
+      "tags": [
+        "characters",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-044",
+      "difficulty": "expert",
+      "prompt": "Which reptile's DNA explains a birth without a mate in Jurassic World Dominion (2022)?",
+      "answer": "Monitor lizard",
+      "aliases": [
+        "monitor",
+        "monitor lizards"
+      ],
+      "distractors": [
+        "Gecko",
+        "Rattlesnake",
+        "Chameleon"
+      ],
+      "fillIn": true,
+      "explanation": "Maisie is told that this is why the mother and her young one are genetically identical.",
+      "tags": [
+        "story",
+        "world-sequels"
+      ]
+    },
+    {
+      "id": "jur-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the nickname of the boy who stows away in Crichton's novel The Lost World?",
+      "answer": "Arby",
+      "aliases": [
+        "Arby Benton",
+        "R. B.",
+        "R. B. Benton",
+        "RB"
+      ],
+      "distractors": [
+        "Doc",
+        "Scout",
+        "Skip"
+      ],
+      "fillIn": true,
+      "explanation": "The name comes from his initials, R. B.",
+      "tags": [
+        "characters",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-x-046",
+      "difficulty": "expert",
+      "prompt": "Which retired professor equips the expedition in Crichton's novel The Lost World?",
+      "answer": "Doc Thorne",
+      "aliases": [
+        "Jack Thorne",
+        "Thorne",
+        "Jack \"Doc\" Thorne"
+      ],
+      "distractors": [
+        "Richard Levine",
+        "George Baselton",
+        "Howard King"
+      ],
+      "fillIn": true,
+      "explanation": "He is an engineer whose specially built vehicles go to the island.",
+      "tags": [
+        "characters",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-x-047",
+      "difficulty": "expert",
+      "prompt": "Which palaeontologist's disappearance starts the rescue trip in Crichton's novel The Lost World?",
+      "answer": "Richard Levine",
+      "aliases": [
+        "Levine",
+        "Dr. Richard Levine"
+      ],
+      "distractors": [
+        "Alan Grant",
+        "George Baselton",
+        "Jack Thorne"
+      ],
+      "fillIn": true,
+      "explanation": "He had travelled ahead to the island without telling the rest of the team.",
+      "tags": [
+        "characters",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-x-048",
+      "difficulty": "expert",
+      "prompt": "Which plant-eater's nest is the first that the egg thieves raid in Crichton's novel The Lost World?",
+      "answer": "Maiasaura",
+      "aliases": [],
+      "distractors": [
+        "Parasaurolophus",
+        "Triceratops",
+        "Stegosaurus"
+      ],
+      "fillIn": true,
+      "explanation": "They move on to a second nest afterwards.",
+      "tags": [
+        "dinosaurs",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-x-049",
+      "difficulty": "expert",
+      "prompt": "Which sport does Lex love in Crichton's novel Jurassic Park?",
+      "answer": "Baseball",
+      "aliases": [],
+      "distractors": [
+        "Tennis",
+        "Soccer",
+        "Swimming"
+      ],
+      "fillIn": true,
+      "explanation": "She carries a glove and wears a cap for it almost everywhere.",
+      "tags": [
+        "characters",
+        "novels"
+      ]
+    },
+    {
+      "id": "jur-x-050",
+      "difficulty": "expert",
+      "prompt": "Which designer created the skeleton cover for Crichton's novel Jurassic Park?",
+      "answer": "Chip Kidd",
+      "aliases": [
+        "Kidd"
+      ],
+      "distractors": [
+        "Saul Bass",
+        "Drew Struzan",
+        "Milton Glaser"
+      ],
+      "fillIn": true,
+      "explanation": "His T. rex design was later adapted for the film's logo.",
+      "tags": [
+        "behind-the-scenes",
+        "novels"
+      ]
+    }
+  ]
+}

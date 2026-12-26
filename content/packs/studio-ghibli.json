@@ -1,0 +1,3934 @@
+{
+  "id": "studio-ghibli",
+  "name": "Studio Ghibli",
+  "category": "animation",
+  "description": "Forest spirits, flying castles and brave young heroes from Studio Ghibli's feature films.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ghib-e-001",
+      "difficulty": "easy",
+      "prompt": "In My Neighbor Totoro, the many-legged bus that visits the forest is also what kind of animal?",
+      "answer": "A cat",
+      "aliases": [
+        "Catbus",
+        "Cat bus",
+        "Nekobasu"
+      ],
+      "distractors": [
+        "A fox",
+        "A bear",
+        "A caterpillar"
+      ],
+      "fillIn": true,
+      "explanation": "Its body has windows and furry seats inside, so passengers can ride along.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-002",
+      "difficulty": "easy",
+      "prompt": "In My Neighbor Totoro, which little sister follows a small forest spirit and finds Totoro first?",
+      "answer": "Mei",
+      "aliases": [
+        "Mei Kusakabe",
+        "May"
+      ],
+      "distractors": [
+        "Satsuki",
+        "Chihiro",
+        "Kiki"
+      ],
+      "fillIn": true,
+      "explanation": "She tumbles into the hollow of a huge tree and lands beside him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-003",
+      "difficulty": "easy",
+      "prompt": "Which older sister looks after Mei in My Neighbor Totoro?",
+      "answer": "Satsuki",
+      "aliases": [
+        "Satsuki Kusakabe"
+      ],
+      "distractors": [
+        "Chihiro",
+        "Sheeta",
+        "Sophie"
+      ],
+      "fillIn": false,
+      "explanation": "She is about ten years old when the family moves to the countryside.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-004",
+      "difficulty": "easy",
+      "prompt": "What does Satsuki lend Totoro while they wait at the rainy bus stop?",
+      "answer": "An umbrella",
+      "aliases": [
+        "Umbrella",
+        "Her father's umbrella",
+        "Dad's umbrella"
+      ],
+      "distractors": [
+        "A raincoat",
+        "A lantern",
+        "A blanket"
+      ],
+      "fillIn": true,
+      "explanation": "Totoro is delighted by the sound of raindrops hitting it.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-005",
+      "difficulty": "easy",
+      "prompt": "What does Totoro wear on his head when he first turns up at the rainy bus stop?",
+      "answer": "A leaf",
+      "aliases": [
+        "Leaf",
+        "Big leaf"
+      ],
+      "distractors": [
+        "A straw hat",
+        "A flower pot",
+        "A bird's nest"
+      ],
+      "fillIn": true,
+      "explanation": "The leaf gives him very little shelter, so Satsuki steps in to help.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-006",
+      "difficulty": "easy",
+      "prompt": "Which food does Mei try to carry to her mother in My Neighbor Totoro?",
+      "answer": "Corn",
+      "aliases": [
+        "Ear of corn",
+        "Corn on the cob",
+        "Sweetcorn",
+        "Maize"
+      ],
+      "distractors": [
+        "A watermelon",
+        "Rice balls",
+        "A cucumber"
+      ],
+      "fillIn": true,
+      "explanation": "She gets lost on the way, which sets off a search by the whole village.",
+      "tags": [
+        "objects",
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-007",
+      "difficulty": "easy",
+      "prompt": "What is in the little bundle Totoro gives the girls as a thank-you?",
+      "answer": "Acorns",
+      "aliases": [
+        "Nuts",
+        "Seeds",
+        "Nuts and seeds",
+        "Acorns and seeds"
+      ],
+      "distractors": [
+        "Fireflies",
+        "Marbles",
+        "Sugar cubes"
+      ],
+      "fillIn": true,
+      "explanation": "The girls plant them in the garden and wait for them to sprout.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-008",
+      "difficulty": "easy",
+      "prompt": "What spinning toy does Totoro ride through the night sky with the girls hanging on?",
+      "answer": "A top",
+      "aliases": [
+        "Spinning top",
+        "Flying top"
+      ],
+      "distractors": [
+        "A yo-yo",
+        "A pinwheel",
+        "A kite"
+      ],
+      "fillIn": true,
+      "explanation": "The girls cling to his furry front as he soars over the countryside.",
+      "tags": [
+        "flight",
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-009",
+      "difficulty": "easy",
+      "prompt": "Where is the girls' mother staying for most of My Neighbor Totoro?",
+      "answer": "In a hospital",
+      "aliases": [
+        "Hospital",
+        "The hospital"
+      ],
+      "distractors": [
+        "In Tokyo with an aunt",
+        "On a ship",
+        "At a boarding school"
+      ],
+      "fillIn": true,
+      "explanation": "The family moves to the old house so they can live closer to her.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-e-010",
+      "difficulty": "easy",
+      "prompt": "What color is the biggest of the three Totoros in My Neighbor Totoro?",
+      "answer": "Gray",
+      "aliases": [
+        "Grey"
+      ],
+      "distractors": [
+        "Blue",
+        "White",
+        "Brown"
+      ],
+      "fillIn": true,
+      "explanation": "The middle-sized one is blue and the smallest is white.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-011",
+      "difficulty": "easy",
+      "prompt": "What part of Totoro does Mei climb onto and fall asleep on when they first meet?",
+      "answer": "His belly",
+      "aliases": [
+        "Belly",
+        "Tummy",
+        "Stomach",
+        "Chest"
+      ],
+      "distractors": [
+        "His back",
+        "His tail",
+        "His head"
+      ],
+      "fillIn": true,
+      "explanation": "When Satsuki finds her later, she is asleep on the ground outside.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-012",
+      "difficulty": "easy",
+      "prompt": "Who are Satsuki and Mei waiting for at the bus stop on the rainy night in My Neighbor Totoro?",
+      "answer": "Their father",
+      "aliases": [
+        "Father",
+        "Dad",
+        "Their dad"
+      ],
+      "distractors": [
+        "Their mother",
+        "Their teacher",
+        "Their grandfather"
+      ],
+      "fillIn": false,
+      "explanation": "His bus is late, and a very different bus turns up first.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-013",
+      "difficulty": "easy",
+      "prompt": "In My Neighbor Totoro, what do the big glowing eyes of the forest's living bus work as?",
+      "answer": "Headlights",
+      "aliases": [
+        "Headlamps",
+        "Lights"
+      ],
+      "distractors": [
+        "Mirrors",
+        "Clocks",
+        "Windows"
+      ],
+      "fillIn": true,
+      "explanation": "Glowing mice on its body serve as its other lights.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-014",
+      "difficulty": "easy",
+      "prompt": "How many Totoros of different sizes do the sisters meet in My Neighbor Totoro?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Five",
+        "Seven"
+      ],
+      "fillIn": false,
+      "explanation": "All three join a midnight dance in the family garden.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-015",
+      "difficulty": "easy",
+      "prompt": "What do the Totoros make shoot up overnight when they dance in the garden in My Neighbor Totoro?",
+      "answer": "A giant tree",
+      "aliases": [
+        "Tree",
+        "Huge tree",
+        "Enormous tree"
+      ],
+      "distractors": [
+        "A sunflower",
+        "A pumpkin",
+        "A rose bush"
+      ],
+      "fillIn": true,
+      "explanation": "In the morning the giant tree is gone, but real sprouts have come up.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-016",
+      "difficulty": "easy",
+      "prompt": "Where do the sisters and their father move at the start of My Neighbor Totoro?",
+      "answer": "To the countryside",
+      "aliases": [
+        "Countryside",
+        "The country",
+        "An old house in the countryside"
+      ],
+      "distractors": [
+        "To a big city",
+        "To a tiny island",
+        "To a snowy mountaintop"
+      ],
+      "fillIn": true,
+      "explanation": "Their new home is an old house beside a wooded hill.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-e-017",
+      "difficulty": "easy",
+      "prompt": "Which witch runs the bathhouse in Spirited Away?",
+      "answer": "Yubaba",
+      "aliases": [
+        "Yu-baaba"
+      ],
+      "distractors": [
+        "Kiki",
+        "Ursula",
+        "Bella Yaga"
+      ],
+      "fillIn": true,
+      "explanation": "She controls her workers through the contracts they sign with her.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-018",
+      "difficulty": "easy",
+      "prompt": "Which animal does Yubaba look like when she flies away from the bathhouse in Spirited Away?",
+      "answer": "A bird",
+      "aliases": [
+        "Bird",
+        "Giant bird"
+      ],
+      "distractors": [
+        "A bat",
+        "A butterfly",
+        "A flying fish"
+      ],
+      "fillIn": true,
+      "explanation": "She flies off at night in this shape, joined by her bird with a human face.",
+      "tags": [
+        "creatures",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-019",
+      "difficulty": "easy",
+      "prompt": "What new name does Yubaba give Chihiro when she signs her contract in Spirited Away?",
+      "answer": "Sen",
+      "aliases": [],
+      "distractors": [
+        "Lin",
+        "San",
+        "Mei"
+      ],
+      "fillIn": false,
+      "explanation": "It comes from a different reading of the first character in her real name.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-020",
+      "difficulty": "easy",
+      "prompt": "In Spirited Away, Chihiro goes to work in what kind of business for spirits?",
+      "answer": "A bathhouse",
+      "aliases": [
+        "Bath house",
+        "Public bath"
+      ],
+      "distractors": [
+        "A restaurant",
+        "A theater",
+        "A toy shop"
+      ],
+      "fillIn": true,
+      "explanation": "Tired spirits come there from all over to soak in its tubs.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-e-021",
+      "difficulty": "easy",
+      "prompt": "What is the silent spirit in the white mask called in the English version of Spirited Away?",
+      "answer": "No-Face",
+      "aliases": [
+        "Kaonashi",
+        "Noface"
+      ],
+      "distractors": [
+        "Boh",
+        "Turnip Head",
+        "Calcifer"
+      ],
+      "fillIn": true,
+      "explanation": "His Japanese name, Kaonashi, also means faceless.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-022",
+      "difficulty": "easy",
+      "prompt": "What does No-Face hand out to the greedy bathhouse workers in Spirited Away?",
+      "answer": "Gold",
+      "aliases": [
+        "Gold nuggets",
+        "Gold coins"
+      ],
+      "distractors": [
+        "Flowers",
+        "Jewels",
+        "Candy"
+      ],
+      "fillIn": true,
+      "explanation": "Chihiro turns it down because she has more important things to worry about.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-023",
+      "difficulty": "easy",
+      "prompt": "What magical creature can Haku turn into in Spirited Away?",
+      "answer": "A dragon",
+      "aliases": [
+        "White dragon"
+      ],
+      "distractors": [
+        "A phoenix",
+        "A unicorn",
+        "A giant spider"
+      ],
+      "fillIn": true,
+      "explanation": "Chihiro recognizes him even in this form when he is chased by paper birds.",
+      "tags": [
+        "creatures",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-024",
+      "difficulty": "easy",
+      "prompt": "What are the fuzzy black balls of dust that appear in both My Neighbor Totoro and Spirited Away called?",
+      "answer": "Soot sprites",
+      "aliases": [
+        "Susuwatari",
+        "Soot gremlins",
+        "Dust bunnies",
+        "Soot balls",
+        "Soot spirits"
+      ],
+      "distractors": [
+        "Kodama",
+        "Warawara",
+        "Borrowers"
+      ],
+      "fillIn": true,
+      "explanation": "In Totoro they live in an empty house, and in Spirited Away they work.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-025",
+      "difficulty": "easy",
+      "prompt": "What do the soot sprites carry to the furnace in Spirited Away?",
+      "answer": "Coal",
+      "aliases": [
+        "Lumps of coal"
+      ],
+      "distractors": [
+        "Firewood",
+        "Straw",
+        "Paper"
+      ],
+      "fillIn": true,
+      "explanation": "Chihiro impresses them by carrying a lump that is too heavy for one of them.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-026",
+      "difficulty": "easy",
+      "prompt": "How do Chihiro and No-Face travel across the water to visit Zeniba in Spirited Away?",
+      "answer": "By train",
+      "aliases": [
+        "Train",
+        "Railway"
+      ],
+      "distractors": [
+        "By rowing boat",
+        "By flying carpet",
+        "By bicycle"
+      ],
+      "fillIn": true,
+      "explanation": "The tracks run just under the surface of the shallow sea.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-027",
+      "difficulty": "easy",
+      "prompt": "In Spirited Away, Haku turns out to be the spirit of what kind of natural feature?",
+      "answer": "A river",
+      "aliases": [
+        "River",
+        "The Kohaku River"
+      ],
+      "distractors": [
+        "A mountain",
+        "A volcano",
+        "A forest"
+      ],
+      "fillIn": true,
+      "explanation": "Chihiro once fell into its water as a small child and was carried safely ashore.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-028",
+      "difficulty": "easy",
+      "prompt": "What do Chihiro and her parents walk through to reach the strange empty town in Spirited Away?",
+      "answer": "A tunnel",
+      "aliases": [
+        "Tunnel"
+      ],
+      "distractors": [
+        "A waterfall",
+        "A wardrobe",
+        "A cornfield"
+      ],
+      "fillIn": true,
+      "explanation": "Chihiro looks back at it at the end of the film before the family drives away.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-e-029",
+      "difficulty": "easy",
+      "prompt": "What is Chihiro's family in the middle of doing at the very start of Spirited Away?",
+      "answer": "Moving to a new home",
+      "aliases": [
+        "Moving house",
+        "Moving home"
+      ],
+      "distractors": [
+        "Going to a wedding",
+        "Visiting a zoo",
+        "Flying on holiday"
+      ],
+      "fillIn": true,
+      "explanation": "They take a wrong turn on the way and end up at a mysterious building.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-030",
+      "difficulty": "easy",
+      "prompt": "In Spirited Away, what does the boiler man have more of than a human does?",
+      "answer": "Arms",
+      "aliases": [
+        "Hands",
+        "Limbs"
+      ],
+      "distractors": [
+        "Eyes",
+        "Noses",
+        "Tails"
+      ],
+      "fillIn": true,
+      "explanation": "The extra limbs help him reach his drawers of herbs while he works.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-031",
+      "difficulty": "easy",
+      "prompt": "What is Yubaba's enormous, spoiled child Boh in Spirited Away?",
+      "answer": "A baby",
+      "aliases": [
+        "Giant baby",
+        "Baby boy"
+      ],
+      "distractors": [
+        "A teenager",
+        "A toad",
+        "A kitten"
+      ],
+      "fillIn": true,
+      "explanation": "His name is written with a Japanese character that means a young boy.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-032",
+      "difficulty": "easy",
+      "prompt": "In Spirited Away, what must Chihiro get from Yubaba so that she can stay safely in the spirit world?",
+      "answer": "A job",
+      "aliases": [
+        "Employment",
+        "A work contract"
+      ],
+      "distractors": [
+        "A crown",
+        "A passport",
+        "A wand"
+      ],
+      "fillIn": true,
+      "explanation": "Haku and the boiler man both send her to ask for one.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-033",
+      "difficulty": "easy",
+      "prompt": "What does No-Face do to several bathhouse workers in Spirited Away?",
+      "answer": "Swallows them",
+      "aliases": [
+        "Eats them"
+      ],
+      "distractors": [
+        "Turns them to stone",
+        "Teaches them to fly",
+        "Paints their portraits"
+      ],
+      "fillIn": false,
+      "explanation": "They all come back out unharmed after Chihiro feeds him a magic dumpling.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-034",
+      "difficulty": "easy",
+      "prompt": "What does Yubaba take from people in Spirited Away so that she can control them?",
+      "answer": "Their names",
+      "aliases": [
+        "Names"
+      ],
+      "distractors": [
+        "Their shadows",
+        "Their shoes",
+        "Their voices"
+      ],
+      "fillIn": true,
+      "explanation": "Haku warns Chihiro that forgetting hers would trap her there.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-035",
+      "difficulty": "easy",
+      "prompt": "What are Chihiro and Lin sent to scrub clean in Spirited Away?",
+      "answer": "A bathtub",
+      "aliases": [
+        "Bath",
+        "Big tub",
+        "The big tub",
+        "Tub"
+      ],
+      "distractors": [
+        "A chimney",
+        "A ship's deck",
+        "A stable"
+      ],
+      "fillIn": true,
+      "explanation": "It is caked in grime and saved for the dirtiest customers.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-036",
+      "difficulty": "easy",
+      "prompt": "What food does Haku bring Chihiro to cheer her up after she sees her parents in Spirited Away?",
+      "answer": "Rice balls",
+      "aliases": [
+        "Onigiri",
+        "Rice ball",
+        "Rice"
+      ],
+      "distractors": [
+        "Ice cream",
+        "Noodles",
+        "A slice of cake"
+      ],
+      "fillIn": true,
+      "explanation": "She bursts into tears as she eats them.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-037",
+      "difficulty": "easy",
+      "prompt": "Which boy befriends Chihiro and helps her survive in the spirit world of Spirited Away?",
+      "answer": "Haku",
+      "aliases": [
+        "Kohaku",
+        "Spirit of the Kohaku River"
+      ],
+      "distractors": [
+        "Kanta",
+        "Tombo",
+        "Pazu"
+      ],
+      "fillIn": false,
+      "explanation": "He works for Yubaba and has forgotten his own real name.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-038",
+      "difficulty": "easy",
+      "prompt": "What does the young witch in Kiki's Delivery Service ride when she makes her deliveries?",
+      "answer": "A broomstick",
+      "aliases": [
+        "Broom"
+      ],
+      "distractors": [
+        "A bicycle",
+        "A flying carpet",
+        "A scooter"
+      ],
+      "fillIn": true,
+      "explanation": "She sets out on one that belonged to her mother.",
+      "tags": [
+        "flight",
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-e-039",
+      "difficulty": "easy",
+      "prompt": "What color is Jiji, the talking cat in Kiki's Delivery Service?",
+      "answer": "Black",
+      "aliases": [],
+      "distractors": [
+        "White",
+        "Orange",
+        "Gray"
+      ],
+      "fillIn": true,
+      "explanation": "He travels with Kiki when she leaves home to train as a witch.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-040",
+      "difficulty": "easy",
+      "prompt": "In Howl's Moving Castle, what is Howl's magical profession?",
+      "answer": "Wizard",
+      "aliases": [
+        "Sorcerer",
+        "Magician"
+      ],
+      "distractors": [
+        "Ghost hunter",
+        "Vampire",
+        "Genie"
+      ],
+      "fillIn": true,
+      "explanation": "He uses several names, including Jenkins and Pendragon.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-e-041",
+      "difficulty": "easy",
+      "prompt": "In Princess Mononoke, San is a human girl who was raised by which wild animals?",
+      "answer": "Wolves",
+      "aliases": [
+        "Wolf"
+      ],
+      "distractors": [
+        "Bears",
+        "Monkeys",
+        "Deer"
+      ],
+      "fillIn": true,
+      "explanation": "She fights beside them to protect the forest from the people of Irontown.",
+      "tags": [
+        "characters",
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-042",
+      "difficulty": "easy",
+      "prompt": "In Porco Rosso, an Italian pilot has been changed so that he looks like which animal?",
+      "answer": "A pig",
+      "aliases": [
+        "Pig",
+        "Hog"
+      ],
+      "distractors": [
+        "A bear",
+        "A wolf",
+        "A goose"
+      ],
+      "fillIn": true,
+      "explanation": "The film's title is Italian for \"red pig\".",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-043",
+      "difficulty": "easy",
+      "prompt": "In The Wind Rises, what does the hero Jiro dream of designing?",
+      "answer": "Airplanes",
+      "aliases": [
+        "Planes",
+        "Aeroplanes",
+        "Aircraft"
+      ],
+      "distractors": [
+        "Bridges",
+        "Clocks",
+        "Castles"
+      ],
+      "fillIn": true,
+      "explanation": "The film is a fictionalized life of engineer Jiro Horikoshi.",
+      "tags": [
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-e-044",
+      "difficulty": "easy",
+      "prompt": "The boy who finds Ponyo thinks she is what kind of pet?",
+      "answer": "A goldfish",
+      "aliases": [
+        "Goldfish",
+        "Fish"
+      ],
+      "distractors": [
+        "A turtle",
+        "A crab",
+        "A kitten"
+      ],
+      "fillIn": true,
+      "explanation": "She is really the magical daughter of an undersea wizard.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-e-045",
+      "difficulty": "easy",
+      "prompt": "What is unusual about Arrietty and her family in The Secret World of Arrietty?",
+      "answer": "They are tiny",
+      "aliases": [],
+      "distractors": [
+        "They are invisible",
+        "They are robots",
+        "They are ghosts"
+      ],
+      "fillIn": false,
+      "explanation": "They live hidden under the floor of an ordinary house.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-e-046",
+      "difficulty": "easy",
+      "prompt": "Which director made both My Neighbor Totoro and Spirited Away?",
+      "answer": "Hayao Miyazaki",
+      "aliases": [
+        "Miyazaki"
+      ],
+      "distractors": [
+        "Isao Takahata",
+        "Satoshi Kon",
+        "Makoto Shinkai"
+      ],
+      "fillIn": true,
+      "explanation": "He also wrote both films.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-e-047",
+      "difficulty": "easy",
+      "prompt": "Which Academy Award did Spirited Away win at the 2003 ceremony?",
+      "answer": "Best Animated Feature",
+      "aliases": [
+        "Animated Feature",
+        "Best Animated Film",
+        "Best Animated Feature Film"
+      ],
+      "distractors": [
+        "Best Original Song",
+        "Best Costume Design",
+        "Best Visual Effects"
+      ],
+      "fillIn": true,
+      "explanation": "The film came out in Japan in 2001 and in the United States in 2002.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-e-048",
+      "difficulty": "easy",
+      "prompt": "Grave of the Fireflies follows a brother and sister in Japan during which war?",
+      "answer": "World War II",
+      "aliases": [
+        "Second World War",
+        "WWII",
+        "World War 2",
+        "WW2",
+        "The Pacific War"
+      ],
+      "distractors": [
+        "World War I",
+        "The Russo-Japanese War",
+        "The Korean War"
+      ],
+      "fillIn": false,
+      "explanation": "The story takes place in 1945, in the last months of the war.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-e-049",
+      "difficulty": "easy",
+      "prompt": "How are most Studio Ghibli feature films mainly made?",
+      "answer": "With hand-drawn animation",
+      "aliases": [
+        "Hand-drawn animation"
+      ],
+      "distractors": [
+        "With clay models",
+        "With puppets on strings",
+        "With live actors"
+      ],
+      "fillIn": false,
+      "explanation": "Computer tools have usually played a supporting part.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-e-050",
+      "difficulty": "easy",
+      "prompt": "The Ghibli Museum, opened in 2001, is on the western side of which big Japanese city?",
+      "answer": "Tokyo",
+      "aliases": [],
+      "distractors": [
+        "Osaka",
+        "Sapporo",
+        "Hiroshima"
+      ],
+      "fillIn": true,
+      "explanation": "It stands in a leafy spot in Inokashira Park.",
+      "tags": [
+        "studio-history",
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-m-001",
+      "difficulty": "medium",
+      "prompt": "What is the name of Yubaba's twin sister in Spirited Away?",
+      "answer": "Zeniba",
+      "aliases": [
+        "Zeniiba"
+      ],
+      "distractors": [
+        "Lin",
+        "Osono",
+        "Dola"
+      ],
+      "fillIn": true,
+      "explanation": "She lives in a quiet cottage and looks exactly like her sister.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-002",
+      "difficulty": "medium",
+      "prompt": "Which old man runs the boiler room in Spirited Away?",
+      "answer": "Kamaji",
+      "aliases": [
+        "Kamajii"
+      ],
+      "distractors": [
+        "Fujimoto",
+        "Jigo",
+        "Uncle Pom"
+      ],
+      "fillIn": true,
+      "explanation": "He tells Lin that Chihiro is his granddaughter to protect her.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-003",
+      "difficulty": "medium",
+      "prompt": "What does Zeniba turn the giant baby Boh into in Spirited Away?",
+      "answer": "A mouse",
+      "aliases": [
+        "Mouse"
+      ],
+      "distractors": [
+        "A frog",
+        "A rabbit",
+        "A slug"
+      ],
+      "fillIn": true,
+      "explanation": "In that shape he goes along on Chihiro's journey.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-m-004",
+      "difficulty": "medium",
+      "prompt": "What handmade gift does Zeniba give Chihiro to wear in Spirited Away?",
+      "answer": "A hairband",
+      "aliases": [
+        "Hair tie",
+        "Hair band",
+        "Hair ribbon"
+      ],
+      "distractors": [
+        "A scarf",
+        "A ring",
+        "A pair of gloves"
+      ],
+      "fillIn": true,
+      "explanation": "Her friends helped make the thread, and she still wears it as the film ends.",
+      "tags": [
+        "objects",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-m-005",
+      "difficulty": "medium",
+      "prompt": "In Spirited Away, which two-wheeled object is pulled out of the filthy \"stink spirit\"?",
+      "answer": "A bicycle",
+      "aliases": [
+        "Bike"
+      ],
+      "distractors": [
+        "A wheelbarrow",
+        "A motor scooter",
+        "A handcart"
+      ],
+      "fillIn": true,
+      "explanation": "The visitor is really the spirit of a river that people had polluted.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-m-006",
+      "difficulty": "medium",
+      "prompt": "What must Chihiro do while crossing the bridge with Haku so the spirits will not notice her?",
+      "answer": "Hold her breath",
+      "aliases": [
+        "Not breathe",
+        "Hold breath",
+        "Stop breathing"
+      ],
+      "distractors": [
+        "Close her eyes",
+        "Walk backward",
+        "Sing quietly"
+      ],
+      "fillIn": true,
+      "explanation": "A little frog startles her near the end and nearly ruins the plan.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-m-007",
+      "difficulty": "medium",
+      "prompt": "Which bathhouse worker takes Chihiro under her wing in Spirited Away?",
+      "answer": "Lin",
+      "aliases": [
+        "Rin"
+      ],
+      "distractors": [
+        "Zeniba",
+        "Osono",
+        "Toki"
+      ],
+      "fillIn": false,
+      "explanation": "She shares a room with Chihiro and dreams of one day getting away.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-008",
+      "difficulty": "medium",
+      "prompt": "Which wind instrument do the Totoros play at night in the treetop?",
+      "answer": "Ocarina",
+      "aliases": [
+        "Ocarinas",
+        "Okarina"
+      ],
+      "distractors": [
+        "Trumpet",
+        "Bagpipes",
+        "Saxophone"
+      ],
+      "fillIn": true,
+      "explanation": "They sit on a high branch and play it by moonlight.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-m-009",
+      "difficulty": "medium",
+      "prompt": "What kind of enormous tree does Totoro live in?",
+      "answer": "Camphor",
+      "aliases": [
+        "Camphor tree",
+        "Camphor laurel"
+      ],
+      "distractors": [
+        "Cherry",
+        "Ginkgo",
+        "Bamboo"
+      ],
+      "fillIn": true,
+      "explanation": "A Shinto rope around its trunk marks it as sacred.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-m-010",
+      "difficulty": "medium",
+      "prompt": "Which shy neighbor boy helps Satsuki and Mei when they are caught in the rain in My Neighbor Totoro?",
+      "answer": "Kanta",
+      "aliases": [
+        "Kanta Ogaki"
+      ],
+      "distractors": [
+        "Tombo",
+        "Sosuke",
+        "Seiji"
+      ],
+      "fillIn": true,
+      "explanation": "He is Granny's grandson and runs home through the rain himself.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-011",
+      "difficulty": "medium",
+      "prompt": "At what age do young witches leave home to train in Kiki's Delivery Service?",
+      "answer": "13",
+      "aliases": [
+        "Thirteen years old"
+      ],
+      "distractors": [
+        "10",
+        "16",
+        "18"
+      ],
+      "fillIn": false,
+      "explanation": "Kiki sets off on a night when the moon is full.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-m-012",
+      "difficulty": "medium",
+      "prompt": "Which boy who loves flying machines befriends Kiki in Kiki's Delivery Service?",
+      "answer": "Tombo",
+      "aliases": [
+        "Tonbo",
+        "Tombo Kopoli"
+      ],
+      "distractors": [
+        "Kanta",
+        "Pazu",
+        "Shun"
+      ],
+      "fillIn": true,
+      "explanation": "He builds a bicycle with a propeller and takes her for a ride.",
+      "tags": [
+        "characters",
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-m-013",
+      "difficulty": "medium",
+      "prompt": "What does Ursula, Kiki's friend in the forest cabin, do in Kiki's Delivery Service?",
+      "answer": "She is a painter",
+      "aliases": [
+        "Painter",
+        "Artist",
+        "Paints",
+        "Painting"
+      ],
+      "distractors": [
+        "She is a baker",
+        "She is a pilot",
+        "She is a doctor"
+      ],
+      "fillIn": true,
+      "explanation": "She compares Kiki's lost magic to an artist who cannot paint.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-014",
+      "difficulty": "medium",
+      "prompt": "In what kind of shop does Kiki find a room to stay in Kiki's Delivery Service?",
+      "answer": "A bakery",
+      "aliases": [
+        "Bakery",
+        "Baker's shop",
+        "Bread shop"
+      ],
+      "distractors": [
+        "A bookshop",
+        "A flower shop",
+        "A clock shop"
+      ],
+      "fillIn": true,
+      "explanation": "The owner lets her use the telephone for her business.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-m-015",
+      "difficulty": "medium",
+      "prompt": "What is the name of the five-year-old boy who rescues Ponyo?",
+      "answer": "Sosuke",
+      "aliases": [
+        "Sousuke"
+      ],
+      "distractors": [
+        "Kanta",
+        "Sho",
+        "Mahito"
+      ],
+      "fillIn": true,
+      "explanation": "He lives in a house on a cliff above the sea.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-016",
+      "difficulty": "medium",
+      "prompt": "Which food does Ponyo love above all others?",
+      "answer": "Ham",
+      "aliases": [],
+      "distractors": [
+        "Carrots",
+        "Cheese",
+        "Pickles"
+      ],
+      "fillIn": true,
+      "explanation": "She first tastes it when she snatches it from a sandwich.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-m-017",
+      "difficulty": "medium",
+      "prompt": "What does Sophie make for a living at the start of Howl's Moving Castle?",
+      "answer": "Hats",
+      "aliases": [
+        "Hat",
+        "She makes hats"
+      ],
+      "distractors": [
+        "Shoes",
+        "Clocks",
+        "Candles"
+      ],
+      "fillIn": true,
+      "explanation": "She works in her family's shop until a curse sends her away.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-018",
+      "difficulty": "medium",
+      "prompt": "What hot breakfast is cooked over Calcifer's flames in Howl's Moving Castle?",
+      "answer": "Bacon and eggs",
+      "aliases": [
+        "Eggs and bacon",
+        "Bacon",
+        "Bacon eggs"
+      ],
+      "distractors": [
+        "Pancakes",
+        "Porridge",
+        "Fish stew"
+      ],
+      "fillIn": true,
+      "explanation": "Calcifer grumbles about it, but gets the eggshells to eat.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-m-019",
+      "difficulty": "medium",
+      "prompt": "Which vegetable is the head of the hopping scarecrow in Howl's Moving Castle?",
+      "answer": "A turnip",
+      "aliases": [
+        "Turnip"
+      ],
+      "distractors": [
+        "A pumpkin",
+        "A cabbage",
+        "A potato"
+      ],
+      "fillIn": true,
+      "explanation": "Sophie frees him from a bush, and he follows her from then on.",
+      "tags": [
+        "objects",
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-020",
+      "difficulty": "medium",
+      "prompt": "What does the Witch of the Waste's curse turn Sophie into in Howl's Moving Castle?",
+      "answer": "An old woman",
+      "aliases": [
+        "Old lady",
+        "Elderly woman",
+        "A grandmother"
+      ],
+      "distractors": [
+        "A scarecrow",
+        "A cat",
+        "A stone statue"
+      ],
+      "fillIn": true,
+      "explanation": "Part of the curse is that she cannot tell anyone about it.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-m-021",
+      "difficulty": "medium",
+      "prompt": "Which orphan boy catches the girl who floats down from the sky in Castle in the Sky?",
+      "answer": "Pazu",
+      "aliases": [],
+      "distractors": [
+        "Tombo",
+        "Ashitaka",
+        "Asbel"
+      ],
+      "fillIn": true,
+      "explanation": "He works with the machines of a mining town.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-022",
+      "difficulty": "medium",
+      "prompt": "In Castle in the Sky, which girl wears the crystal that points the way to Laputa?",
+      "answer": "Sheeta",
+      "aliases": [
+        "Shiita",
+        "Lucita",
+        "Sheeta Toel Ul Laputa"
+      ],
+      "distractors": [
+        "San",
+        "Fio",
+        "Nausicaä"
+      ],
+      "fillIn": false,
+      "explanation": "She is descended from the royal family of the floating island.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-023",
+      "difficulty": "medium",
+      "prompt": "Which government agent hunts for Laputa's power in Castle in the Sky?",
+      "answer": "Muska",
+      "aliases": [
+        "Mooska",
+        "Colonel Muska"
+      ],
+      "distractors": [
+        "Yupa",
+        "Jigo",
+        "Curtis"
+      ],
+      "fillIn": false,
+      "explanation": "He secretly shares a royal ancestry with the heroine.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-024",
+      "difficulty": "medium",
+      "prompt": "Which tough old captain leads the sky pirates in Castle in the Sky?",
+      "answer": "Dola",
+      "aliases": [
+        "Dora",
+        "Captain Dola"
+      ],
+      "distractors": [
+        "Eboshi",
+        "Kushana",
+        "Gina"
+      ],
+      "fillIn": true,
+      "explanation": "Her crew includes her grown-up sons.",
+      "tags": [
+        "characters",
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-m-025",
+      "difficulty": "medium",
+      "prompt": "The name of the flying island Laputa in Castle in the Sky comes from which 18th-century novel?",
+      "answer": "Gulliver's Travels",
+      "aliases": [
+        "Gullivers Travels"
+      ],
+      "distractors": [
+        "Robinson Crusoe",
+        "Candide",
+        "Tristram Shandy"
+      ],
+      "fillIn": true,
+      "explanation": "Its author, Jonathan Swift, is mentioned in the film.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-m-026",
+      "difficulty": "medium",
+      "prompt": "What is the real name of the girl the townspeople call Princess Mononoke?",
+      "answer": "San",
+      "aliases": [],
+      "distractors": [
+        "Toki",
+        "Sen",
+        "Kaya"
+      ],
+      "fillIn": false,
+      "explanation": "The word mononoke means a kind of spirit, so it is not her name.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-027",
+      "difficulty": "medium",
+      "prompt": "Which young prince leaves his village to seek a cure for a curse in Princess Mononoke?",
+      "answer": "Ashitaka",
+      "aliases": [
+        "Prince Ashitaka"
+      ],
+      "distractors": [
+        "Arren",
+        "Asbel",
+        "Sutemaru"
+      ],
+      "fillIn": true,
+      "explanation": "The curse gives his arm frightening strength.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-028",
+      "difficulty": "medium",
+      "prompt": "Who is the leader of Irontown in Princess Mononoke?",
+      "answer": "Lady Eboshi",
+      "aliases": [
+        "Eboshi",
+        "Eboshi Gozen"
+      ],
+      "distractors": [
+        "Lady Sagami",
+        "Kushana",
+        "Dola"
+      ],
+      "fillIn": true,
+      "explanation": "She gives work and shelter to outcasts, but clears the forest to make iron.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-029",
+      "difficulty": "medium",
+      "prompt": "What are the small white tree spirits with rattling heads called in Princess Mononoke?",
+      "answer": "Kodama",
+      "aliases": [
+        "Kodamas",
+        "Tree spirits"
+      ],
+      "distractors": [
+        "Warawara",
+        "Totoros",
+        "Soot sprites"
+      ],
+      "fillIn": true,
+      "explanation": "Ashitaka says that seeing them is a sign of a healthy forest.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-m-030",
+      "difficulty": "medium",
+      "prompt": "What is the name of the red elk that Ashitaka rides in Princess Mononoke?",
+      "answer": "Yakul",
+      "aliases": [
+        "Yakkul",
+        "Yakkuru"
+      ],
+      "distractors": [
+        "Nago",
+        "Heen",
+        "Teto"
+      ],
+      "fillIn": true,
+      "explanation": "The species was invented for the film.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-m-031",
+      "difficulty": "medium",
+      "prompt": "What are the giant many-eyed armored insects in Nausicaä of the Valley of the Wind called?",
+      "answer": "Ohm",
+      "aliases": [
+        "Ohmu",
+        "Om"
+      ],
+      "distractors": [
+        "Kodama",
+        "Warawara",
+        "Flaptors"
+      ],
+      "fillIn": true,
+      "explanation": "Their eyes glow red when they are angry and blue when they are calm.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-m-032",
+      "difficulty": "medium",
+      "prompt": "In Porco Rosso, which young engineer redesigns Porco's damaged plane?",
+      "answer": "Fio",
+      "aliases": [
+        "Fio Piccolo"
+      ],
+      "distractors": [
+        "Gina",
+        "Taeko",
+        "Umi"
+      ],
+      "fillIn": true,
+      "explanation": "She is the granddaughter of the workshop's owner, Mr. Piccolo.",
+      "tags": [
+        "characters",
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-m-033",
+      "difficulty": "medium",
+      "prompt": "Over which sea do the air pirates and bounty hunters of Porco Rosso fly?",
+      "answer": "Adriatic Sea",
+      "aliases": [
+        "Adriatic"
+      ],
+      "distractors": [
+        "Black Sea",
+        "Baltic Sea",
+        "Red Sea"
+      ],
+      "fillIn": true,
+      "explanation": "It lies between Italy and the Balkan coast.",
+      "tags": [
+        "places",
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-m-034",
+      "difficulty": "medium",
+      "prompt": "What kind of sweet is kept in the little tin in Grave of the Fireflies?",
+      "answer": "Fruit drops",
+      "aliases": [
+        "Drops",
+        "Sakuma drops",
+        "Hard candy",
+        "Fruit candy",
+        "Boiled sweets"
+      ],
+      "distractors": [
+        "Chocolate bars",
+        "Rice cakes",
+        "Marshmallows"
+      ],
+      "fillIn": true,
+      "explanation": "They were modeled on Sakuma drops, a real Japanese brand.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-m-035",
+      "difficulty": "medium",
+      "prompt": "What is the name of the little girl in Grave of the Fireflies?",
+      "answer": "Setsuko",
+      "aliases": [
+        "Setsuko Yokokawa"
+      ],
+      "distractors": [
+        "Satsuki",
+        "Shizuku",
+        "Naoko"
+      ],
+      "fillIn": false,
+      "explanation": "She is four years old, and her teenage brother takes care of her.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-036",
+      "difficulty": "medium",
+      "prompt": "Which shape-shifting Japanese animals fight to save their hills in Pom Poko?",
+      "answer": "Tanuki",
+      "aliases": [
+        "Raccoon dogs",
+        "Raccoon dog",
+        "Raccoons"
+      ],
+      "distractors": [
+        "Foxes",
+        "Badgers",
+        "Monkeys"
+      ],
+      "fillIn": true,
+      "explanation": "The English dub calls them raccoons, but they are a different animal.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-m-037",
+      "difficulty": "medium",
+      "prompt": "Which John Denver hit does the heroine put into Japanese in Whisper of the Heart?",
+      "answer": "Take Me Home, Country Roads",
+      "aliases": [
+        "Country Roads",
+        "Country Road"
+      ],
+      "distractors": [
+        "Annie's Song",
+        "Rocky Mountain High",
+        "Sunshine on My Shoulders"
+      ],
+      "fillIn": true,
+      "explanation": "She also writes a joke version about the concrete roads near her home.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-m-038",
+      "difficulty": "medium",
+      "prompt": "Which musical instruments does Seiji want to learn to build in Whisper of the Heart?",
+      "answer": "Violins",
+      "aliases": [
+        "Violin",
+        "Violin making"
+      ],
+      "distractors": [
+        "Guitars",
+        "Pianos",
+        "Flutes"
+      ],
+      "fillIn": true,
+      "explanation": "He travels to Italy to try out as an apprentice.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-m-039",
+      "difficulty": "medium",
+      "prompt": "In The Cat Returns, what do the grateful cats plan for the girl who saved one of them?",
+      "answer": "Marriage to their prince",
+      "aliases": [
+        "To marry the prince",
+        "Marry the prince",
+        "Marry Prince Lune"
+      ],
+      "distractors": [
+        "A job as a palace cook",
+        "A voyage to the Moon",
+        "A part in a circus"
+      ],
+      "fillIn": false,
+      "explanation": "The cat she saved from a truck was Prince Lune of the Cat Kingdom.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-m-040",
+      "difficulty": "medium",
+      "prompt": "Which British author wrote the novel Howl's Moving Castle?",
+      "answer": "Diana Wynne Jones",
+      "aliases": [
+        "Wynne Jones"
+      ],
+      "distractors": [
+        "Mary Norton",
+        "Joan G. Robinson",
+        "Ursula K. Le Guin"
+      ],
+      "fillIn": true,
+      "explanation": "Her book was published in 1986, and the film followed in 2004.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-m-041",
+      "difficulty": "medium",
+      "prompt": "What does Arrietty drop when the boy sees her on her first borrowing trip?",
+      "answer": "A sugar cube",
+      "aliases": [
+        "Sugar",
+        "Lump of sugar",
+        "Sugar lump"
+      ],
+      "distractors": [
+        "A silver thimble",
+        "A gold ring",
+        "A safety pin"
+      ],
+      "fillIn": true,
+      "explanation": "The boy later leaves it out for her with a note.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-m-042",
+      "difficulty": "medium",
+      "prompt": "The Secret World of Arrietty is based on which 1952 children's novel?",
+      "answer": "The Borrowers",
+      "aliases": [
+        "Borrowers"
+      ],
+      "distractors": [
+        "The Littles",
+        "Stuart Little",
+        "Tom's Midnight Garden"
+      ],
+      "fillIn": true,
+      "explanation": "It won the Carnegie Medal for children's literature.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-m-043",
+      "difficulty": "medium",
+      "prompt": "Where did the heroine of The Tale of the Princess Kaguya live before she came to Earth?",
+      "answer": "The Moon",
+      "aliases": [
+        "Moon"
+      ],
+      "distractors": [
+        "The Sun",
+        "The North Star",
+        "The bottom of the sea"
+      ],
+      "fillIn": true,
+      "explanation": "A procession comes down to fetch her on a night of the full moon.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-m-044",
+      "difficulty": "medium",
+      "prompt": "In which kind of plant is the tiny heroine found in The Tale of the Princess Kaguya?",
+      "answer": "Bamboo",
+      "aliases": [
+        "Bamboo shoot",
+        "Bamboo stalk"
+      ],
+      "distractors": [
+        "Lotus",
+        "Chrysanthemum",
+        "Peach tree"
+      ],
+      "fillIn": true,
+      "explanation": "The man who finds her makes his living by cutting it.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-m-045",
+      "difficulty": "medium",
+      "prompt": "Which girl meets a mysterious friend at a marsh mansion in When Marnie Was There?",
+      "answer": "Anna",
+      "aliases": [
+        "Anna Sasaki"
+      ],
+      "distractors": [
+        "Sayaka",
+        "Shizuku",
+        "Emily"
+      ],
+      "fillIn": true,
+      "explanation": "She is spending the summer with relatives by the sea and loves to sketch.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-m-046",
+      "difficulty": "medium",
+      "prompt": "Which composer wrote the music for My Neighbor Totoro, Spirited Away and Howl's Moving Castle?",
+      "answer": "Joe Hisaishi",
+      "aliases": [
+        "Hisaishi",
+        "Jo Hisaishi",
+        "Mamoru Fujisawa"
+      ],
+      "distractors": [
+        "Ryuichi Sakamoto",
+        "Toru Takemitsu",
+        "Yoko Kanno"
+      ],
+      "fillIn": true,
+      "explanation": "His first film with director Hayao Miyazaki came out in 1984.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-m-047",
+      "difficulty": "medium",
+      "prompt": "Which co-founder of Studio Ghibli directed Grave of the Fireflies?",
+      "answer": "Isao Takahata",
+      "aliases": [
+        "Takahata"
+      ],
+      "distractors": [
+        "Hayao Miyazaki",
+        "Toshio Suzuki",
+        "Goro Miyazaki"
+      ],
+      "fillIn": true,
+      "explanation": "He went on to direct four more features for the studio.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-m-048",
+      "difficulty": "medium",
+      "prompt": "Which Studio Ghibli film won the Academy Award for Best Animated Feature at the March 2024 ceremony?",
+      "answer": "The Boy and the Heron",
+      "aliases": [
+        "Boy and the Heron",
+        "How Do You Live"
+      ],
+      "distractors": [
+        "The Wind Rises",
+        "When Marnie Was There",
+        "The Red Turtle"
+      ],
+      "fillIn": true,
+      "explanation": "It was released in Japan in July 2023.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-m-049",
+      "difficulty": "medium",
+      "prompt": "Which human-sized talking birds have built a kingdom in The Boy and the Heron?",
+      "answer": "Parakeets",
+      "aliases": [
+        "Parakeet",
+        "Budgies"
+      ],
+      "distractors": [
+        "Owls",
+        "Crows",
+        "Peacocks"
+      ],
+      "fillIn": true,
+      "explanation": "They shrink back to ordinary pet-sized birds when they leave the tower.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-m-050",
+      "difficulty": "medium",
+      "prompt": "The word \"ghibli\", which gave the studio its name, refers to what in the Sahara?",
+      "answer": "A hot desert wind",
+      "aliases": [],
+      "distractors": [
+        "A lost oasis",
+        "A tall sand dune",
+        "A nomad's tent"
+      ],
+      "fillIn": false,
+      "explanation": "It was also the nickname of an Italian aircraft.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-h-001",
+      "difficulty": "hard",
+      "prompt": "Which kind shopkeeper gives Kiki a room to live in when she reaches the city?",
+      "answer": "Osono",
+      "aliases": [],
+      "distractors": [
+        "Ursula",
+        "Dola",
+        "Lisa"
+      ],
+      "fillIn": true,
+      "explanation": "She is expecting a child when Kiki arrives in town.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-002",
+      "difficulty": "hard",
+      "prompt": "What is the name of Ponyo's father, a wizard who was once human?",
+      "answer": "Fujimoto",
+      "aliases": [],
+      "distractors": [
+        "Kamaji",
+        "Koichi",
+        "Tokumaru"
+      ],
+      "fillIn": true,
+      "explanation": "He lives under the sea and distrusts people for polluting it.",
+      "tags": [
+        "magic",
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-003",
+      "difficulty": "hard",
+      "prompt": "What heats the water that drives the toy boat in Ponyo?",
+      "answer": "A candle",
+      "aliases": [
+        "Candle",
+        "Candle flame"
+      ],
+      "distractors": [
+        "A battery",
+        "A match",
+        "A lump of coal"
+      ],
+      "fillIn": true,
+      "explanation": "Ponyo uses magic to make the boat big enough to ride in.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-h-004",
+      "difficulty": "hard",
+      "prompt": "Who is the king's head sorceress, and Howl's old teacher, in Howl's Moving Castle?",
+      "answer": "Suliman",
+      "aliases": [
+        "Madame Suliman",
+        "Madam Suliman"
+      ],
+      "distractors": [
+        "Zeniba",
+        "Lady Sagami",
+        "Bella Yaga"
+      ],
+      "fillIn": true,
+      "explanation": "She wants him to use his powers for the kingdom's war.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-h-005",
+      "difficulty": "hard",
+      "prompt": "What did the young Howl give the fire demon as part of their bargain in Howl's Moving Castle?",
+      "answer": "His heart",
+      "aliases": [
+        "Heart"
+      ],
+      "distractors": [
+        "His voice",
+        "His name",
+        "His shadow"
+      ],
+      "fillIn": true,
+      "explanation": "Sophie sees it happen when she steps into a scene from the past.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-h-006",
+      "difficulty": "hard",
+      "prompt": "Who is the hopping scarecrow really in Howl's Moving Castle?",
+      "answer": "A missing prince",
+      "aliases": [
+        "Prince",
+        "A prince",
+        "Prince Justin",
+        "Justin"
+      ],
+      "distractors": [
+        "Howl's younger brother",
+        "A runaway soldier",
+        "The king's gardener"
+      ],
+      "fillIn": true,
+      "explanation": "A kiss on the cheek from Sophie breaks the spell on him.",
+      "tags": [
+        "magic",
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-007",
+      "difficulty": "hard",
+      "prompt": "Why does Howl have a tantrum after Sophie cleans his bathroom in Howl's Moving Castle?",
+      "answer": "His hair turns the wrong color",
+      "aliases": [],
+      "distractors": [
+        "His bathtub is stolen",
+        "His mirror cracks",
+        "His books get soaked"
+      ],
+      "fillIn": false,
+      "explanation": "She had moved the potions on his shelves around.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-h-008",
+      "difficulty": "hard",
+      "prompt": "Which instrument does Pazu play on his roof in the morning in Castle in the Sky?",
+      "answer": "Trumpet",
+      "aliases": [
+        "A trumpet"
+      ],
+      "distractors": [
+        "Violin",
+        "Ocarina",
+        "Accordion"
+      ],
+      "fillIn": true,
+      "explanation": "The sound wakes Sheeta, who comes up to join him.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-h-009",
+      "difficulty": "hard",
+      "prompt": "What is the name of the giant animal god who raised San in Princess Mononoke?",
+      "answer": "Moro",
+      "aliases": [
+        "Moro no Kimi"
+      ],
+      "distractors": [
+        "Okkoto",
+        "Nago",
+        "Yakul"
+      ],
+      "fillIn": true,
+      "explanation": "She has two sons of her own and an adopted human daughter.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-h-010",
+      "difficulty": "hard",
+      "prompt": "Which blind old god leads the boar clan in Princess Mononoke?",
+      "answer": "Okkoto",
+      "aliases": [
+        "Okkotonushi",
+        "Lord Okkoto"
+      ],
+      "distractors": [
+        "Moro",
+        "Kamaji",
+        "Yupa"
+      ],
+      "fillIn": true,
+      "explanation": "He leads his clan against the people of Irontown.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-h-011",
+      "difficulty": "hard",
+      "prompt": "What does the deer-like Forest Spirit in Princess Mononoke become after sunset?",
+      "answer": "The Nightwalker",
+      "aliases": [
+        "Night Walker",
+        "Nightwalker",
+        "Didarabotchi",
+        "Daidarabotchi"
+      ],
+      "distractors": [
+        "The Kirin",
+        "The Tengu",
+        "The Kappa"
+      ],
+      "fillIn": true,
+      "explanation": "In this form it is a towering, see-through giant.",
+      "tags": [
+        "creatures",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-h-012",
+      "difficulty": "hard",
+      "prompt": "What is the name of Nausicaä's little fox-squirrel companion?",
+      "answer": "Teto",
+      "aliases": [],
+      "distractors": [
+        "Heen",
+        "Jiji",
+        "Toto"
+      ],
+      "fillIn": false,
+      "explanation": "It is defensive when she first meets it, but soon settles down with her.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-h-013",
+      "difficulty": "hard",
+      "prompt": "Which ancient weapon do the Tolmekians try to revive in Nausicaä of the Valley of the Wind?",
+      "answer": "Giant Warrior",
+      "aliases": [
+        "The Giant Warriors",
+        "God Warrior",
+        "God Soldier"
+      ],
+      "distractors": [
+        "Killer satellite",
+        "Flying fortress",
+        "Armored train"
+      ],
+      "fillIn": true,
+      "explanation": "Weapons like it had ruined the world a thousand years earlier.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-h-014",
+      "difficulty": "hard",
+      "prompt": "Who runs the Hotel Adriano in Porco Rosso?",
+      "answer": "Gina",
+      "aliases": [
+        "Madame Gina"
+      ],
+      "distractors": [
+        "Fio",
+        "Dola",
+        "Osono"
+      ],
+      "fillIn": true,
+      "explanation": "She has known Porco since they were young, and she sings for her guests.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-015",
+      "difficulty": "hard",
+      "prompt": "What was the first name of Porco Rosso before he became known by that nickname?",
+      "answer": "Marco",
+      "aliases": [],
+      "distractors": [
+        "Carlo",
+        "Bruno",
+        "Enzo"
+      ],
+      "fillIn": false,
+      "explanation": "His old friends still call him by it.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-016",
+      "difficulty": "hard",
+      "prompt": "What is the name of the older brother in Grave of the Fireflies?",
+      "answer": "Seita",
+      "aliases": [
+        "Seita Yokokawa"
+      ],
+      "distractors": [
+        "Sosuke",
+        "Shun",
+        "Toshio"
+      ],
+      "fillIn": false,
+      "explanation": "He is 14, and his father is an officer in the navy.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-017",
+      "difficulty": "hard",
+      "prompt": "In which Japanese port city does Grave of the Fireflies begin?",
+      "answer": "Kobe",
+      "aliases": [],
+      "distractors": [
+        "Yokohama",
+        "Nagasaki",
+        "Hakodate"
+      ],
+      "fillIn": true,
+      "explanation": "The film is adapted from a short story published in 1967.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-h-018",
+      "difficulty": "hard",
+      "prompt": "The title Pom Poko refers to what sound?",
+      "answer": "Animals drumming on their bellies",
+      "aliases": [],
+      "distractors": [
+        "Rain falling on a tin roof",
+        "Frogs calling at night",
+        "Children clapping"
+      ],
+      "fillIn": false,
+      "explanation": "The phrase appears in a well-known Japanese children's song.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-h-019",
+      "difficulty": "hard",
+      "prompt": "Which fruit does Taeko's family find disappointing the first time they try it in Only Yesterday?",
+      "answer": "Pineapple",
+      "aliases": [
+        "A pineapple"
+      ],
+      "distractors": [
+        "Mango",
+        "Papaya",
+        "Coconut"
+      ],
+      "fillIn": true,
+      "explanation": "It was hard because it was not yet ripe.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-h-020",
+      "difficulty": "hard",
+      "prompt": "How did Ocean Waves first reach audiences in Japan in 1993?",
+      "answer": "As a television film",
+      "aliases": [],
+      "distractors": [
+        "As a stage play",
+        "As an in-flight film",
+        "As a radio drama"
+      ],
+      "fillIn": false,
+      "explanation": "It was made mainly by younger members of the studio's staff.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-h-021",
+      "difficulty": "hard",
+      "prompt": "Which book-loving girl is the heroine of Whisper of the Heart?",
+      "answer": "Shizuku",
+      "aliases": [
+        "Shizuku Tsukishima"
+      ],
+      "distractors": [
+        "Umi",
+        "Taeko",
+        "Haru"
+      ],
+      "fillIn": true,
+      "explanation": "She notices the same name on the checkout cards of her library books.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-022",
+      "difficulty": "hard",
+      "prompt": "Which elegant cat statue appears in both Whisper of the Heart and The Cat Returns?",
+      "answer": "The Baron",
+      "aliases": [
+        "Baron",
+        "Baron Humbert von Gikkingen",
+        "Humbert von Gikkingen"
+      ],
+      "distractors": [
+        "The Duke",
+        "The Count",
+        "The Colonel"
+      ],
+      "fillIn": true,
+      "explanation": "In the later film he runs the Cat Bureau.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-023",
+      "difficulty": "hard",
+      "prompt": "What is the name of the schoolgirl heroine of The Cat Returns?",
+      "answer": "Haru",
+      "aliases": [
+        "Haru Yoshioka"
+      ],
+      "distractors": [
+        "Umi",
+        "Yuki",
+        "Hiromi"
+      ],
+      "fillIn": false,
+      "explanation": "She could talk with cats when she was small.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-024",
+      "difficulty": "hard",
+      "prompt": "Tales from Earthsea is based on fantasy books by which American author?",
+      "answer": "Ursula K. Le Guin",
+      "aliases": [
+        "Ursula Le Guin",
+        "Le Guin"
+      ],
+      "distractors": [
+        "Madeleine L'Engle",
+        "Anne McCaffrey",
+        "Lloyd Alexander"
+      ],
+      "fillIn": true,
+      "explanation": "The film draws on several of her Earthsea novels.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-h-025",
+      "difficulty": "hard",
+      "prompt": "What household object does Arrietty use as a hair clip in The Secret World of Arrietty?",
+      "answer": "A clothespin",
+      "aliases": [
+        "Clothes peg",
+        "Clothespeg",
+        "Clothes pin",
+        "Peg"
+      ],
+      "distractors": [
+        "A paper clip",
+        "A staple",
+        "A fishhook"
+      ],
+      "fillIn": true,
+      "explanation": "She gives it to the boy as a keepsake when they part.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-h-026",
+      "difficulty": "hard",
+      "prompt": "What does Umi raise every morning in From Up on Poppy Hill?",
+      "answer": "Signal flags",
+      "aliases": [
+        "Flags",
+        "Flag"
+      ],
+      "distractors": [
+        "A lantern",
+        "A kite",
+        "A fishing net"
+      ],
+      "fillIn": true,
+      "explanation": "They carry a wish for safe voyages to passing ships.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-h-027",
+      "difficulty": "hard",
+      "prompt": "In which Japanese port city is From Up on Poppy Hill set?",
+      "answer": "Yokohama",
+      "aliases": [],
+      "distractors": [
+        "Kobe",
+        "Nagasaki",
+        "Niigata"
+      ],
+      "fillIn": true,
+      "explanation": "The story takes place in 1963, the year before the Tokyo Olympics.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-h-028",
+      "difficulty": "hard",
+      "prompt": "Which Italian aircraft designer appears in Jiro's dreams in The Wind Rises?",
+      "answer": "Caproni",
+      "aliases": [
+        "Giovanni Caproni",
+        "Giovanni Battista Caproni",
+        "Gianni Caproni"
+      ],
+      "distractors": [
+        "Macchi",
+        "Piaggio",
+        "Savoia"
+      ],
+      "fillIn": true,
+      "explanation": "In a dream he tells Jiro that building planes is even better than flying them.",
+      "tags": [
+        "flight",
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-029",
+      "difficulty": "hard",
+      "prompt": "How does Marnie turn out to be related to the heroine of When Marnie Was There?",
+      "answer": "She is her grandmother",
+      "aliases": [
+        "Grandmother",
+        "Grandma"
+      ],
+      "distractors": [
+        "She is her older sister",
+        "She is her teacher",
+        "She is her cousin"
+      ],
+      "fillIn": true,
+      "explanation": "A photograph of the marsh mansion helps the girl work it out.",
+      "tags": [
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-h-030",
+      "difficulty": "hard",
+      "prompt": "On which of Japan's main islands is When Marnie Was There set?",
+      "answer": "Hokkaido",
+      "aliases": [],
+      "distractors": [
+        "Kyushu",
+        "Shikoku",
+        "Honshu"
+      ],
+      "fillIn": true,
+      "explanation": "The novel it is based on takes place in Norfolk, England.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-h-031",
+      "difficulty": "hard",
+      "prompt": "What is the name of the boy at the center of The Boy and the Heron?",
+      "answer": "Mahito",
+      "aliases": [
+        "Mahito Maki"
+      ],
+      "distractors": [
+        "Sosuke",
+        "Shoichi",
+        "Pazu"
+      ],
+      "fillIn": true,
+      "explanation": "He moves from Tokyo to a country estate during the war.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-h-032",
+      "difficulty": "hard",
+      "prompt": "What are the small white bubble-like spirits in The Boy and the Heron called?",
+      "answer": "Warawara",
+      "aliases": [
+        "Wara wara"
+      ],
+      "distractors": [
+        "Kodama",
+        "Susuwatari",
+        "Totoros"
+      ],
+      "fillIn": true,
+      "explanation": "They float up to the world above to be born as people.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-h-033",
+      "difficulty": "hard",
+      "prompt": "Mei thinks Totoro is a troll from which fairy tale in her picture book?",
+      "answer": "Three Billy Goats Gruff",
+      "aliases": [
+        "The Billy Goats Gruff",
+        "Billy Goats Gruff"
+      ],
+      "distractors": [
+        "Rumpelstiltskin",
+        "Jack and the Beanstalk",
+        "Hansel and Gretel"
+      ],
+      "fillIn": true,
+      "explanation": "The name Totoro comes from her way of saying the Japanese word for troll.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-h-034",
+      "difficulty": "hard",
+      "prompt": "What magical object has Haku stolen from Zeniba in Spirited Away?",
+      "answer": "Her golden seal",
+      "aliases": [
+        "Seal",
+        "Gold seal",
+        "Golden seal",
+        "Stamp"
+      ],
+      "distractors": [
+        "Her crystal ball",
+        "Her silver mirror",
+        "Her broomstick"
+      ],
+      "fillIn": true,
+      "explanation": "Yubaba sent him to take it, and it carried a protective curse.",
+      "tags": [
+        "objects",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-h-035",
+      "difficulty": "hard",
+      "prompt": "What do the soot sprites eat when Lin feeds them in Spirited Away?",
+      "answer": "Star-shaped sugar candy",
+      "aliases": [
+        "Konpeito",
+        "Kompeito",
+        "Candy",
+        "Sugar candy",
+        "Star candy"
+      ],
+      "distractors": [
+        "Red bean buns",
+        "Dried seaweed",
+        "Popped corn"
+      ],
+      "fillIn": false,
+      "explanation": "These knobbly Japanese sweets are called konpeito.",
+      "tags": [
+        "objects",
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-h-036",
+      "difficulty": "hard",
+      "prompt": "In Kiki's Delivery Service, an old lady bakes her granddaughter a pie of pumpkin and which fish?",
+      "answer": "Herring",
+      "aliases": [],
+      "distractors": [
+        "Salmon",
+        "Sardine",
+        "Mackerel"
+      ],
+      "fillIn": true,
+      "explanation": "Kiki carries it through a rainstorm, but the granddaughter is not grateful.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-h-037",
+      "difficulty": "hard",
+      "prompt": "What kind of aircraft carries Tombo away in the climax of Kiki's Delivery Service?",
+      "answer": "An airship",
+      "aliases": [
+        "Airship",
+        "Dirigible",
+        "Blimp",
+        "Zeppelin"
+      ],
+      "distractors": [
+        "A biplane",
+        "A helicopter",
+        "A glider"
+      ],
+      "fillIn": true,
+      "explanation": "It breaks loose in a strong wind while he is holding one of its ropes.",
+      "tags": [
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-h-038",
+      "difficulty": "hard",
+      "prompt": "Which Japanese author wrote the 1985 novel Kiki's Delivery Service?",
+      "answer": "Eiko Kadono",
+      "aliases": [
+        "Kadono"
+      ],
+      "distractors": [
+        "Banana Yoshimoto",
+        "Yoko Ogawa",
+        "Tove Jansson"
+      ],
+      "fillIn": true,
+      "explanation": "She went on to write sequels about Kiki after this first book.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-h-039",
+      "difficulty": "hard",
+      "prompt": "Which Berlin International Film Festival prize did Spirited Away share in 2002?",
+      "answer": "Golden Bear",
+      "aliases": [
+        "The Golden Bear"
+      ],
+      "distractors": [
+        "Golden Lion",
+        "Golden Palm",
+        "Golden Leopard"
+      ],
+      "fillIn": true,
+      "explanation": "It shared the festival's top award with the film Bloody Sunday.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-h-040",
+      "difficulty": "hard",
+      "prompt": "In which suburban city is the Ghibli Museum?",
+      "answer": "Mitaka",
+      "aliases": [],
+      "distractors": [
+        "Hachioji",
+        "Chofu",
+        "Machida"
+      ],
+      "fillIn": true,
+      "explanation": "The name of its reading room, Tri Hawks, is a play on the city's name.",
+      "tags": [
+        "places",
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-h-041",
+      "difficulty": "hard",
+      "prompt": "Which producer, once editor of the magazine Animage, helped found Studio Ghibli?",
+      "answer": "Toshio Suzuki",
+      "aliases": [
+        "Suzuki"
+      ],
+      "distractors": [
+        "Yoshifumi Kondo",
+        "Mamoru Hosoda",
+        "Joe Hisaishi"
+      ],
+      "fillIn": true,
+      "explanation": "He produced Princess Mononoke and Spirited Away, among many others.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-h-042",
+      "difficulty": "hard",
+      "prompt": "Who directed Tales from Earthsea and From Up on Poppy Hill?",
+      "answer": "Goro Miyazaki",
+      "aliases": [
+        "Goro"
+      ],
+      "distractors": [
+        "Hayao Miyazaki",
+        "Isao Takahata",
+        "Hiroyuki Morita"
+      ],
+      "fillIn": true,
+      "explanation": "He had worked in landscape design before he made films.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-h-043",
+      "difficulty": "hard",
+      "prompt": "Who directed Whisper of the Heart?",
+      "answer": "Yoshifumi Kondo",
+      "aliases": [
+        "Kondo"
+      ],
+      "distractors": [
+        "Isao Takahata",
+        "Tomomi Mochizuki",
+        "Hiromasa Yonebayashi"
+      ],
+      "fillIn": true,
+      "explanation": "It was released in Japan in 1995 and was the only feature he directed.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-h-044",
+      "difficulty": "hard",
+      "prompt": "Who directed both The Secret World of Arrietty and When Marnie Was There?",
+      "answer": "Hiromasa Yonebayashi",
+      "aliases": [
+        "Yonebayashi"
+      ],
+      "distractors": [
+        "Goro Miyazaki",
+        "Hiroyuki Morita",
+        "Yoshifumi Kondo"
+      ],
+      "fillIn": true,
+      "explanation": "He later directed Mary and the Witch's Flower at Studio Ponoc.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-h-045",
+      "difficulty": "hard",
+      "prompt": "Which 2020 film was Studio Ghibli's first feature made entirely with 3D computer animation?",
+      "answer": "Earwig and the Witch",
+      "aliases": [
+        "Aya and the Witch",
+        "Aya to Majo"
+      ],
+      "distractors": [
+        "The Red Turtle",
+        "The Boy and the Heron",
+        "Ponyo"
+      ],
+      "fillIn": true,
+      "explanation": "It was first shown in Japan on television, on the channel NHK.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-h-046",
+      "difficulty": "hard",
+      "prompt": "What does the giant sea creature change into in The Red Turtle?",
+      "answer": "A woman",
+      "aliases": [
+        "Woman",
+        "A red-haired woman"
+      ],
+      "distractors": [
+        "A whale",
+        "A mermaid",
+        "A palm tree"
+      ],
+      "fillIn": true,
+      "explanation": "She and the castaway build a life together on the island.",
+      "tags": [
+        "magic",
+        "plot"
+      ]
+    },
+    {
+      "id": "ghib-h-047",
+      "difficulty": "hard",
+      "prompt": "Who voices Kiki in Disney's 1998 English dub of Kiki's Delivery Service?",
+      "answer": "Kirsten Dunst",
+      "aliases": [
+        "Dunst"
+      ],
+      "distractors": [
+        "Anna Paquin",
+        "Claire Danes",
+        "Dakota Fanning"
+      ],
+      "fillIn": true,
+      "explanation": "Matthew Lawrence plays Tombo in the same dub.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-h-048",
+      "difficulty": "hard",
+      "prompt": "Who voices Howl in Disney's English dub of Howl's Moving Castle?",
+      "answer": "Christian Bale",
+      "aliases": [
+        "Bale"
+      ],
+      "distractors": [
+        "Cary Elwes",
+        "Billy Crudup",
+        "James Van Der Beek"
+      ],
+      "fillIn": true,
+      "explanation": "He later voiced the hero's father in the English dub of The Boy and the Heron.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-h-049",
+      "difficulty": "hard",
+      "prompt": "Which comedian voices Calcifer in Disney's English dub of Howl's Moving Castle?",
+      "answer": "Billy Crystal",
+      "aliases": [
+        "Crystal"
+      ],
+      "distractors": [
+        "Robin Williams",
+        "Steve Martin",
+        "Tim Allen"
+      ],
+      "fillIn": true,
+      "explanation": "Lauren Bacall plays the Witch of the Waste in the same dub.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-h-050",
+      "difficulty": "hard",
+      "prompt": "Who voices the title bird in the English dub of The Boy and the Heron?",
+      "answer": "Robert Pattinson",
+      "aliases": [
+        "Pattinson"
+      ],
+      "distractors": [
+        "Willem Dafoe",
+        "Mark Hamill",
+        "Dan Stevens"
+      ],
+      "fillIn": true,
+      "explanation": "Masaki Suda plays the part in the original Japanese version.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-001",
+      "difficulty": "expert",
+      "prompt": "What is the name of the army's huge airship in Castle in the Sky?",
+      "answer": "Goliath",
+      "aliases": [
+        "The Goliath"
+      ],
+      "distractors": [
+        "Leviathan",
+        "Hindenburg",
+        "Titan"
+      ],
+      "fillIn": true,
+      "explanation": "It attacks the pirates' ship on the way to Laputa.",
+      "tags": [
+        "flight",
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-x-002",
+      "difficulty": "expert",
+      "prompt": "Which American pilot is Porco's rival in Porco Rosso?",
+      "answer": "Curtis",
+      "aliases": [
+        "Donald Curtis"
+      ],
+      "distractors": [
+        "Ferrarin",
+        "Castorp",
+        "Piccolo"
+      ],
+      "fillIn": true,
+      "explanation": "Their duel in the air ends as a fistfight in shallow water.",
+      "tags": [
+        "characters",
+        "flight"
+      ]
+    },
+    {
+      "id": "ghib-x-003",
+      "difficulty": "expert",
+      "prompt": "Which prince travels with the wizard Sparrowhawk in Tales from Earthsea?",
+      "answer": "Arren",
+      "aliases": [
+        "Lebannen",
+        "Prince Arren",
+        "Prince Lebannen"
+      ],
+      "distractors": [
+        "Ashitaka",
+        "Asbel",
+        "Lune"
+      ],
+      "fillIn": true,
+      "explanation": "His true name, Lebannen, gives the villain power over him.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-x-004",
+      "difficulty": "expert",
+      "prompt": "Whom does Jiro marry in The Wind Rises?",
+      "answer": "Nahoko",
+      "aliases": [
+        "Nahoko Satomi"
+      ],
+      "distractors": [
+        "Kayo",
+        "Kinu",
+        "Ryoko"
+      ],
+      "fillIn": false,
+      "explanation": "They first meet on a train at the time of the 1923 Kanto earthquake.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-x-005",
+      "difficulty": "expert",
+      "prompt": "Which Tolmekian princess commands the invasion of the valley in Nausicaä of the Valley of the Wind?",
+      "answer": "Kushana",
+      "aliases": [
+        "Princess Kushana"
+      ],
+      "distractors": [
+        "Lastelle",
+        "Eboshi",
+        "Obaba"
+      ],
+      "fillIn": true,
+      "explanation": "She plans to burn away the Toxic Jungle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-x-006",
+      "difficulty": "expert",
+      "prompt": "Which wheezing old dog is sent to spy on Sophie in Howl's Moving Castle?",
+      "answer": "Heen",
+      "aliases": [
+        "Hin"
+      ],
+      "distractors": [
+        "Pochi",
+        "Jeff",
+        "Teto"
+      ],
+      "fillIn": true,
+      "explanation": "He belongs to the king's sorceress but ends up staying with Sophie.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-x-007",
+      "difficulty": "expert",
+      "prompt": "Which big white cat in The Cat Returns turns out to be the infamous Renaldo Moon?",
+      "answer": "Muta",
+      "aliases": [],
+      "distractors": [
+        "Toto",
+        "Lune",
+        "Natori"
+      ],
+      "fillIn": false,
+      "explanation": "He once ate a whole lake of fish in the Cat Kingdom.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-x-008",
+      "difficulty": "expert",
+      "prompt": "What is the name of the boar god who becomes a demon at the start of Princess Mononoke?",
+      "answer": "Nago",
+      "aliases": [
+        "Nago no Kami",
+        "Lord Nago"
+      ],
+      "distractors": [
+        "Okkoto",
+        "Moro",
+        "Yakul"
+      ],
+      "fillIn": true,
+      "explanation": "Ashitaka stops him from reaching the village.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-x-009",
+      "difficulty": "expert",
+      "prompt": "In which period of Japanese history is Princess Mononoke set?",
+      "answer": "Muromachi",
+      "aliases": [
+        "Muromachi period",
+        "Muromachi era"
+      ],
+      "distractors": [
+        "Heian",
+        "Edo",
+        "Meiji"
+      ],
+      "fillIn": true,
+      "explanation": "It ran from the 14th to the 16th century.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-010",
+      "difficulty": "expert",
+      "prompt": "To which northern people of old Japan does Ashitaka belong in Princess Mononoke?",
+      "answer": "Emishi",
+      "aliases": [
+        "The Emishi"
+      ],
+      "distractors": [
+        "Ryukyuans",
+        "Hayato",
+        "Kumaso"
+      ],
+      "fillIn": true,
+      "explanation": "His village is hidden far to the east of Irontown.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-x-011",
+      "difficulty": "expert",
+      "prompt": "Which Japanese island did Miyazaki's art team visit to sketch forests for Princess Mononoke?",
+      "answer": "Yakushima",
+      "aliases": [
+        "Yaku Island"
+      ],
+      "distractors": [
+        "Okinawa",
+        "Sado",
+        "Tsushima"
+      ],
+      "fillIn": true,
+      "explanation": "The island is known for its ancient cedar trees.",
+      "tags": [
+        "places",
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-x-012",
+      "difficulty": "expert",
+      "prompt": "Which flower does Taeko help to harvest on her country holiday in Only Yesterday?",
+      "answer": "Safflower",
+      "aliases": [
+        "Safflowers",
+        "Benibana"
+      ],
+      "distractors": [
+        "Lavender",
+        "Tulip",
+        "Jasmine"
+      ],
+      "fillIn": true,
+      "explanation": "She travels by night train to Yamagata to help with it.",
+      "tags": [
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-x-013",
+      "difficulty": "expert",
+      "prompt": "From which Japanese island do three elder shapeshifters come to help in Pom Poko?",
+      "answer": "Shikoku",
+      "aliases": [],
+      "distractors": [
+        "Hokkaido",
+        "Kyushu",
+        "Sado"
+      ],
+      "fillIn": true,
+      "explanation": "They help to stage a spectacular ghost parade.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-014",
+      "difficulty": "expert",
+      "prompt": "Which hills on the edge of Tokyo are being built over in Pom Poko?",
+      "answer": "Tama Hills",
+      "aliases": [
+        "Tama",
+        "Tama New Town",
+        "New Tama"
+      ],
+      "distractors": [
+        "Sayama Hills",
+        "Miura Hills",
+        "Roppongi Hills"
+      ],
+      "fillIn": true,
+      "explanation": "The housing project in the film, Tama New Town, is a real one.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-015",
+      "difficulty": "expert",
+      "prompt": "In which coastal city do Taku and Rikako go to school in Ocean Waves?",
+      "answer": "Kochi",
+      "aliases": [],
+      "distractors": [
+        "Matsuyama",
+        "Takamatsu",
+        "Tokushima"
+      ],
+      "fillIn": true,
+      "explanation": "Rikako has just moved there from Tokyo.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-016",
+      "difficulty": "expert",
+      "prompt": "Who directed Ocean Waves?",
+      "answer": "Tomomi Mochizuki",
+      "aliases": [
+        "Mochizuki"
+      ],
+      "distractors": [
+        "Hiroyuki Morita",
+        "Goro Miyazaki",
+        "Yoshifumi Kondo"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first feature-length Ghibli work not directed by either Miyazaki or Takahata.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-x-017",
+      "difficulty": "expert",
+      "prompt": "Who directed The Cat Returns?",
+      "answer": "Hiroyuki Morita",
+      "aliases": [
+        "Morita"
+      ],
+      "distractors": [
+        "Hiromasa Yonebayashi",
+        "Tomomi Mochizuki",
+        "Isao Takahata"
+      ],
+      "fillIn": true,
+      "explanation": "It was his first film as a director, after work as an animator.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-x-018",
+      "difficulty": "expert",
+      "prompt": "Which singer-songwriter composed the music for My Neighbors the Yamadas?",
+      "answer": "Akiko Yano",
+      "aliases": [
+        "Yano"
+      ],
+      "distractors": [
+        "Yumi Matsutoya",
+        "Aoi Teshima",
+        "Youmi Kimura"
+      ],
+      "fillIn": true,
+      "explanation": "She also provided the voices of Ponyo's little sisters.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-019",
+      "difficulty": "expert",
+      "prompt": "What is the name of the family dog in My Neighbors the Yamadas?",
+      "answer": "Pochi",
+      "aliases": [],
+      "distractors": [
+        "Jeff",
+        "Heen",
+        "Shiro"
+      ],
+      "fillIn": true,
+      "explanation": "It is a traditional name for a dog in Japan.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-x-020",
+      "difficulty": "expert",
+      "prompt": "Which warlock is the villain of Tales from Earthsea?",
+      "answer": "Cob",
+      "aliases": [
+        "Lord Cob"
+      ],
+      "distractors": [
+        "Hare",
+        "Root",
+        "Ged"
+      ],
+      "fillIn": true,
+      "explanation": "He upsets the balance of the world by trying to live forever.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-x-021",
+      "difficulty": "expert",
+      "prompt": "Which French harpist and singer composed the score for The Secret World of Arrietty?",
+      "answer": "Cécile Corbel",
+      "aliases": [
+        "Corbel"
+      ],
+      "distractors": [
+        "Loreena McKennitt",
+        "Nolwenn Leroy",
+        "Alan Stivell"
+      ],
+      "fillIn": true,
+      "explanation": "She had sent one of her albums to the studio as a fan.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-022",
+      "difficulty": "expert",
+      "prompt": "Which English author wrote the novel behind The Secret World of Arrietty?",
+      "answer": "Mary Norton",
+      "aliases": [
+        "Norton"
+      ],
+      "distractors": [
+        "Philippa Pearce",
+        "Joan G. Robinson",
+        "E. Nesbit"
+      ],
+      "fillIn": true,
+      "explanation": "She also wrote the stories behind the film Bedknobs and Broomsticks.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-023",
+      "difficulty": "expert",
+      "prompt": "Which British author wrote the 1967 novel When Marnie Was There?",
+      "answer": "Joan G. Robinson",
+      "aliases": [
+        "Joan Robinson",
+        "Joan Gale Robinson"
+      ],
+      "distractors": [
+        "Mary Norton",
+        "Diana Wynne Jones",
+        "Philippa Pearce"
+      ],
+      "fillIn": true,
+      "explanation": "Studio Ghibli's film version moves her story from England to Japan.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-024",
+      "difficulty": "expert",
+      "prompt": "What do the students call the old clubhouse they try to save in From Up on Poppy Hill?",
+      "answer": "The Latin Quarter",
+      "aliases": [
+        "Latin Quarter",
+        "Quartier Latin"
+      ],
+      "distractors": [
+        "The Left Bank",
+        "Montmartre",
+        "The Marais"
+      ],
+      "fillIn": true,
+      "explanation": "The students give the messy building a thorough cleaning.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-025",
+      "difficulty": "expert",
+      "prompt": "What is the surname of the German visitor Jiro meets at a mountain resort in The Wind Rises?",
+      "answer": "Castorp",
+      "aliases": [
+        "Hans Castorp"
+      ],
+      "distractors": [
+        "Junkers",
+        "Dornier",
+        "Heinkel"
+      ],
+      "fillIn": true,
+      "explanation": "He is named after the hero of Thomas Mann's novel The Magic Mountain.",
+      "tags": [
+        "characters",
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-026",
+      "difficulty": "expert",
+      "prompt": "Lines by which French poet gave The Wind Rises its title?",
+      "answer": "Paul Valéry",
+      "aliases": [
+        "Valery"
+      ],
+      "distractors": [
+        "Arthur Rimbaud",
+        "Charles Baudelaire",
+        "Paul Verlaine"
+      ],
+      "fillIn": true,
+      "explanation": "They come from his 1920 poem Le Cimetière marin.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-027",
+      "difficulty": "expert",
+      "prompt": "What is the name of the heroine's childhood friend from the hills in The Tale of the Princess Kaguya?",
+      "answer": "Sutemaru",
+      "aliases": [],
+      "distractors": [
+        "Toshio",
+        "Kanta",
+        "Asbel"
+      ],
+      "fillIn": true,
+      "explanation": "He is the oldest of the village children she plays with.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-x-028",
+      "difficulty": "expert",
+      "prompt": "Which Dutch animator directed the Studio Ghibli co-production The Red Turtle?",
+      "answer": "Michaël Dudok de Wit",
+      "aliases": [
+        "Dudok de Wit",
+        "Michael Dudok"
+      ],
+      "distractors": [
+        "Paul Driessen",
+        "Gerrit van Dijk",
+        "Börge Ring"
+      ],
+      "fillIn": true,
+      "explanation": "He had already won an Academy Award for his short film Father and Daughter.",
+      "tags": [
+        "directors"
+      ]
+    },
+    {
+      "id": "ghib-x-029",
+      "difficulty": "expert",
+      "prompt": "What is the name of the witch who adopts the heroine of Earwig and the Witch?",
+      "answer": "Bella Yaga",
+      "aliases": [],
+      "distractors": [
+        "Zeniba",
+        "Suliman",
+        "Madame Gina"
+      ],
+      "fillIn": true,
+      "explanation": "She wants an extra pair of hands to help with her spells.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-x-030",
+      "difficulty": "expert",
+      "prompt": "What is the name of the talking cat in Earwig and the Witch?",
+      "answer": "Thomas",
+      "aliases": [],
+      "distractors": [
+        "Custard",
+        "Mandrake",
+        "Baron"
+      ],
+      "fillIn": true,
+      "explanation": "He helps the heroine work a spell that guards them against magic.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-x-031",
+      "difficulty": "expert",
+      "prompt": "Which fire-wielding girl helps the young hero in the other world of The Boy and the Heron?",
+      "answer": "Himi",
+      "aliases": [
+        "Lady Himi"
+      ],
+      "distractors": [
+        "Natsuko",
+        "Nahoko",
+        "Kaya"
+      ],
+      "fillIn": false,
+      "explanation": "She uses her flames to drive pelicans away from the little spirits.",
+      "tags": [
+        "characters",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-x-032",
+      "difficulty": "expert",
+      "prompt": "The Japanese title of The Boy and the Heron is taken from which 1937 novel by Genzaburo Yoshino?",
+      "answer": "How Do You Live?",
+      "aliases": [
+        "Kimitachi wa Do Ikiru ka"
+      ],
+      "distractors": [
+        "Kokoro",
+        "The Setting Sun",
+        "Snow Country"
+      ],
+      "fillIn": true,
+      "explanation": "The film is not an adaptation of it, but the book does appear in the story.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-033",
+      "difficulty": "expert",
+      "prompt": "What does the granduncle stack to keep his world in balance in The Boy and the Heron?",
+      "answer": "Stone blocks",
+      "aliases": [
+        "Blocks",
+        "Toy blocks",
+        "Building blocks",
+        "Stones"
+      ],
+      "distractors": [
+        "Old books",
+        "Clay bowls",
+        "Gold coins"
+      ],
+      "fillIn": true,
+      "explanation": "He hopes that the boy will take over the task from him.",
+      "tags": [
+        "objects",
+        "magic"
+      ]
+    },
+    {
+      "id": "ghib-x-034",
+      "difficulty": "expert",
+      "prompt": "Which animation studio produced Nausicaä of the Valley of the Wind before Studio Ghibli existed?",
+      "answer": "Topcraft",
+      "aliases": [
+        "Top Craft"
+      ],
+      "distractors": [
+        "Gainax",
+        "Madhouse",
+        "Tatsunoko"
+      ],
+      "fillIn": true,
+      "explanation": "It had also animated the 1982 film The Last Unicorn.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-x-035",
+      "difficulty": "expert",
+      "prompt": "Under what title was a heavily cut English version of Nausicaä released in the 1980s?",
+      "answer": "Warriors of the Wind",
+      "aliases": [],
+      "distractors": [
+        "Fire and Ice",
+        "Warriors of the Wasteland",
+        "Wizards of the Lost Kingdom"
+      ],
+      "fillIn": true,
+      "explanation": "Its cuts led the studio to insist that its films be released abroad without edits.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-x-036",
+      "difficulty": "expert",
+      "prompt": "What is the small cinema inside the Ghibli Museum called?",
+      "answer": "Saturn Theater",
+      "aliases": [
+        "Saturn Theatre",
+        "The Saturn",
+        "Saturn"
+      ],
+      "distractors": [
+        "Jupiter Theater",
+        "Mercury Theater",
+        "Neptune Theater"
+      ],
+      "fillIn": true,
+      "explanation": "It shows short films made for the museum.",
+      "tags": [
+        "studio-history",
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-037",
+      "difficulty": "expert",
+      "prompt": "Who voices Jiji in Disney's 1998 English dub of Kiki's Delivery Service?",
+      "answer": "Phil Hartman",
+      "aliases": [
+        "Hartman"
+      ],
+      "distractors": [
+        "Billy Crystal",
+        "Frank Welker",
+        "Tim Curry"
+      ],
+      "fillIn": true,
+      "explanation": "In the Japanese version, Jiji is played by Rei Sakuma.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-038",
+      "difficulty": "expert",
+      "prompt": "Which Star Wars actor voices Muska in Disney's English dub of Castle in the Sky?",
+      "answer": "Mark Hamill",
+      "aliases": [
+        "Hamill"
+      ],
+      "distractors": [
+        "Liam Neeson",
+        "Harrison Ford",
+        "Ewan McGregor"
+      ],
+      "fillIn": true,
+      "explanation": "He also voices the granduncle in the English dub of The Boy and the Heron.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-039",
+      "difficulty": "expert",
+      "prompt": "Who voices Ponyo's father in Disney's English dub of Ponyo?",
+      "answer": "Liam Neeson",
+      "aliases": [
+        "Neeson"
+      ],
+      "distractors": [
+        "Matt Damon",
+        "Michael Keaton",
+        "Patrick Stewart"
+      ],
+      "fillIn": true,
+      "explanation": "Cate Blanchett plays Ponyo's mother in the same dub.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-040",
+      "difficulty": "expert",
+      "prompt": "Who voices the Baron in the English dubs of both Whisper of the Heart and The Cat Returns?",
+      "answer": "Cary Elwes",
+      "aliases": [
+        "Elwes"
+      ],
+      "distractors": [
+        "Tim Curry",
+        "Peter Boyle",
+        "Elliott Gould"
+      ],
+      "fillIn": true,
+      "explanation": "He also plays an American pilot in the 2005 English dub of Porco Rosso.",
+      "tags": [
+        "voices-and-music"
+      ]
+    },
+    {
+      "id": "ghib-x-041",
+      "difficulty": "expert",
+      "prompt": "Which artist was art director of My Neighbor Totoro and painted its country scenery?",
+      "answer": "Kazuo Oga",
+      "aliases": [
+        "Oga"
+      ],
+      "distractors": [
+        "Katsuya Kondo",
+        "Hiroyuki Morita",
+        "Hideaki Anno"
+      ],
+      "fillIn": true,
+      "explanation": "He later painted backgrounds for The Tale of the Princess Kaguya.",
+      "tags": [
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-x-042",
+      "difficulty": "expert",
+      "prompt": "Which walled town on the Swedish island of Gotland helped to inspire Kiki's seaside city?",
+      "answer": "Visby",
+      "aliases": [],
+      "distractors": [
+        "Malmö",
+        "Uppsala",
+        "Kalmar"
+      ],
+      "fillIn": true,
+      "explanation": "Miyazaki first went to Sweden in connection with a Pippi Longstocking project.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-043",
+      "difficulty": "expert",
+      "prompt": "What does Kiki borrow from a man in the street to fly to Tombo's rescue?",
+      "answer": "A push broom",
+      "aliases": [
+        "Push broom",
+        "Deck brush",
+        "Brush",
+        "Scrubbing brush",
+        "Broom"
+      ],
+      "distractors": [
+        "A ladder",
+        "A bicycle",
+        "An umbrella"
+      ],
+      "fillIn": true,
+      "explanation": "Her own broomstick had snapped earlier, when her magic was fading.",
+      "tags": [
+        "flight",
+        "objects"
+      ]
+    },
+    {
+      "id": "ghib-x-044",
+      "difficulty": "expert",
+      "prompt": "To which Italian city does Seiji travel to learn his craft in Whisper of the Heart?",
+      "answer": "Cremona",
+      "aliases": [],
+      "distractors": [
+        "Venice",
+        "Bologna",
+        "Parma"
+      ],
+      "fillIn": true,
+      "explanation": "The city is famous as the home of Antonio Stradivari.",
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "ghib-x-045",
+      "difficulty": "expert",
+      "prompt": "Which manga artist created the comic that Whisper of the Heart is based on?",
+      "answer": "Aoi Hiiragi",
+      "aliases": [
+        "Hiiragi"
+      ],
+      "distractors": [
+        "Rumiko Takahashi",
+        "Moto Hagio",
+        "Naoko Takeuchi"
+      ],
+      "fillIn": true,
+      "explanation": "She also drew the manga on which The Cat Returns is based.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-046",
+      "difficulty": "expert",
+      "prompt": "Which pilot from Pejite explores beneath the Toxic Jungle with Nausicaä?",
+      "answer": "Asbel",
+      "aliases": [
+        "Prince Asbel"
+      ],
+      "distractors": [
+        "Yupa",
+        "Mito",
+        "Kurotowa"
+      ],
+      "fillIn": true,
+      "explanation": "He is the twin brother of Princess Lastelle.",
+      "tags": [
+        "characters"
+      ]
+    },
+    {
+      "id": "ghib-x-047",
+      "difficulty": "expert",
+      "prompt": "Which country's mining valleys did Miyazaki visit in 1985 for Castle in the Sky?",
+      "answer": "Wales",
+      "aliases": [],
+      "distractors": [
+        "Belgium",
+        "Poland",
+        "Scotland"
+      ],
+      "fillIn": true,
+      "explanation": "The hero's home town in the film was modeled on a mining town there.",
+      "tags": [
+        "places",
+        "studio-history"
+      ]
+    },
+    {
+      "id": "ghib-x-048",
+      "difficulty": "expert",
+      "prompt": "Which Japanese author wrote the short story Grave of the Fireflies?",
+      "answer": "Akiyuki Nosaka",
+      "aliases": [
+        "Nosaka"
+      ],
+      "distractors": [
+        "Kenzaburo Oe",
+        "Yukio Mishima",
+        "Masuji Ibuse"
+      ],
+      "fillIn": true,
+      "explanation": "He based it partly on his own childhood during the war.",
+      "tags": [
+        "source-books"
+      ]
+    },
+    {
+      "id": "ghib-x-049",
+      "difficulty": "expert",
+      "prompt": "In My Neighbor Totoro, how many legs does the bus-shaped creature have?",
+      "answer": "12",
+      "aliases": [
+        "Twelve"
+      ],
+      "distractors": [
+        "8",
+        "10",
+        "16"
+      ],
+      "fillIn": false,
+      "explanation": "It uses all of them to run at great speed across the countryside.",
+      "tags": [
+        "creatures"
+      ]
+    },
+    {
+      "id": "ghib-x-050",
+      "difficulty": "expert",
+      "prompt": "In which Japanese prefecture did Ghibli Park open in November 2022?",
+      "answer": "Aichi",
+      "aliases": [
+        "Aichi Prefecture"
+      ],
+      "distractors": [
+        "Chiba",
+        "Osaka",
+        "Shizuoka"
+      ],
+      "fillIn": true,
+      "explanation": "It was built on the former site of the 2005 World Expo, in Nagakute.",
+      "tags": [
+        "places",
+        "studio-history"
+      ]
+    }
+  ]
+}

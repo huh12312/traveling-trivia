@@ -1,0 +1,3856 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft",
+  "category": "games",
+  "description": "Blocks, mobs, potions and portals from the Overworld to the End.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mine-e-001",
+      "difficulty": "easy",
+      "prompt": "What happens to an ordinary skeleton in Minecraft when it stands in direct sunlight?",
+      "answer": "It catches fire",
+      "aliases": [],
+      "distractors": [
+        "It turns to stone",
+        "It falls asleep",
+        "It grows larger"
+      ],
+      "fillIn": false,
+      "explanation": "Shade, water or a helmet can protect it.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-002",
+      "difficulty": "easy",
+      "prompt": "Which tall black Minecraft mob becomes angry if you look it in the eye?",
+      "answer": "Enderman",
+      "aliases": [
+        "Endermen"
+      ],
+      "distractors": [
+        "Creeper",
+        "Ghast",
+        "Blaze"
+      ],
+      "fillIn": true,
+      "explanation": "It can teleport, and it sometimes picks up blocks and carries them around.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-003",
+      "difficulty": "easy",
+      "prompt": "Of these pickaxes, which is the only one that can mine diamond ore in Minecraft?",
+      "answer": "Iron pickaxe",
+      "aliases": [],
+      "distractors": [
+        "Wooden pickaxe",
+        "Stone pickaxe",
+        "Golden pickaxe"
+      ],
+      "fillIn": false,
+      "explanation": "With the other three the ore breaks but drops nothing.",
+      "tags": [
+        "items",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-004",
+      "difficulty": "easy",
+      "prompt": "In which Minecraft dimension, with its forests, oceans and villages, do new players normally start?",
+      "answer": "The Overworld",
+      "aliases": [
+        "Over world"
+      ],
+      "distractors": [
+        "The Nether",
+        "The End",
+        "The Void"
+      ],
+      "fillIn": true,
+      "explanation": "The other two main dimensions are reached through portals.",
+      "tags": [
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-e-005",
+      "difficulty": "easy",
+      "prompt": "Which two-part item, made with an iron ingot, is normally used to light a Nether portal?",
+      "answer": "Flint and steel",
+      "aliases": [
+        "Flint & steel"
+      ],
+      "distractors": [
+        "Blaze rod",
+        "Redstone torch",
+        "Fire charge"
+      ],
+      "fillIn": false,
+      "explanation": "It sets fire to blocks, and it wears out a little with each use.",
+      "tags": [
+        "items",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-e-006",
+      "difficulty": "easy",
+      "prompt": "Which wild animal can you tame in Minecraft by giving it bones?",
+      "answer": "Wolf",
+      "aliases": [
+        "Wolves",
+        "Dog"
+      ],
+      "distractors": [
+        "Ocelot",
+        "Fox",
+        "Polar bear"
+      ],
+      "fillIn": true,
+      "explanation": "A tamed one wears a collar, which you can dye.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-007",
+      "difficulty": "easy",
+      "prompt": "What do you get when you use shears on a Minecraft sheep?",
+      "answer": "Wool",
+      "aliases": [],
+      "distractors": [
+        "Leather",
+        "String",
+        "Feathers"
+      ],
+      "fillIn": true,
+      "explanation": "The sheep grows its coat back after eating grass.",
+      "tags": [
+        "mobs",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-008",
+      "difficulty": "easy",
+      "prompt": "Which boss flies around the main island of the End in Minecraft?",
+      "answer": "Ender Dragon",
+      "aliases": [
+        "Dragon"
+      ],
+      "distractors": [
+        "Wither",
+        "Elder Guardian",
+        "Warden"
+      ],
+      "fillIn": true,
+      "explanation": "Crystals on top of the obsidian pillars heal it during the fight.",
+      "tags": [
+        "mobs",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-e-009",
+      "difficulty": "easy",
+      "prompt": "Which tool digs dirt and gravel fastest in Minecraft?",
+      "answer": "Shovel",
+      "aliases": [
+        "Spade"
+      ],
+      "distractors": [
+        "Pickaxe",
+        "Axe",
+        "Shears"
+      ],
+      "fillIn": true,
+      "explanation": "It is also the right tool for snow and clay.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-010",
+      "difficulty": "easy",
+      "prompt": "What do you make by filling a two-by-two crafting grid with wooden planks in Minecraft?",
+      "answer": "Crafting table",
+      "aliases": [
+        "Workbench",
+        "Craft table"
+      ],
+      "distractors": [
+        "Chest",
+        "Bookshelf",
+        "Barrel"
+      ],
+      "fillIn": true,
+      "explanation": "It opens up a bigger grid of three by three spaces.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-e-011",
+      "difficulty": "easy",
+      "prompt": "What do you make by putting a piece of coal above a stick in the Minecraft crafting grid?",
+      "answer": "Torches",
+      "aliases": [
+        "Torch"
+      ],
+      "distractors": [
+        "Arrows",
+        "Lanterns",
+        "Candles"
+      ],
+      "fillIn": true,
+      "explanation": "One piece of coal and one stick make four of them.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-e-012",
+      "difficulty": "easy",
+      "prompt": "Which red block with a white label explodes when you set light to it in Minecraft?",
+      "answer": "TNT",
+      "aliases": [],
+      "distractors": [
+        "Redstone Lamp",
+        "Magma Block",
+        "Nether Wart Block"
+      ],
+      "fillIn": true,
+      "explanation": "Players craft it from sand and gunpowder.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-013",
+      "difficulty": "easy",
+      "prompt": "What do eight blocks of cobblestone in a ring make on a Minecraft crafting table?",
+      "answer": "Furnace",
+      "aliases": [],
+      "distractors": [
+        "Dispenser",
+        "Hopper",
+        "Cauldron"
+      ],
+      "fillIn": true,
+      "explanation": "It cooks food and smelts ore, as long as it has fuel.",
+      "tags": [
+        "crafting",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-014",
+      "difficulty": "easy",
+      "prompt": "What do players sleep in to skip the night in Minecraft?",
+      "answer": "Bed",
+      "aliases": [
+        "Beds"
+      ],
+      "distractors": [
+        "Barrel",
+        "Boat",
+        "Minecart"
+      ],
+      "fillIn": true,
+      "explanation": "Sleeping in one also sets the place where you respawn.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-015",
+      "difficulty": "easy",
+      "prompt": "Which metal do you need to craft a bucket in Minecraft?",
+      "answer": "Iron",
+      "aliases": [
+        "Iron ingots",
+        "Iron ingot"
+      ],
+      "distractors": [
+        "Gold",
+        "Copper",
+        "Netherite"
+      ],
+      "fillIn": true,
+      "explanation": "Three ingots placed in a V shape make one bucket.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-e-016",
+      "difficulty": "easy",
+      "prompt": "What do you collect when you use an empty bucket on a cow in Minecraft?",
+      "answer": "Milk",
+      "aliases": [
+        "Milk bucket",
+        "Bucket of milk"
+      ],
+      "distractors": [
+        "Honey",
+        "Water",
+        "Lava"
+      ],
+      "fillIn": true,
+      "explanation": "Cakes need three buckets of it.",
+      "tags": [
+        "mobs",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-017",
+      "difficulty": "easy",
+      "prompt": "Which Minecraft farm animal lays eggs that you can pick up?",
+      "answer": "Chicken",
+      "aliases": [
+        "Chickens",
+        "Hen"
+      ],
+      "distractors": [
+        "Parrot",
+        "Rabbit",
+        "Pig"
+      ],
+      "fillIn": true,
+      "explanation": "Throwing one of the eggs sometimes hatches a chick.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-018",
+      "difficulty": "easy",
+      "prompt": "What must you put on a pig in Minecraft before you can ride it?",
+      "answer": "Saddle",
+      "aliases": [
+        "A saddle"
+      ],
+      "distractors": [
+        "Lead",
+        "Name tag",
+        "Carpet"
+      ],
+      "fillIn": true,
+      "explanation": "Horses need one too before a player can steer them.",
+      "tags": [
+        "items",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-019",
+      "difficulty": "easy",
+      "prompt": "Which large metal mob protects the people of a Minecraft village?",
+      "answer": "Iron Golem",
+      "aliases": [
+        "Golem",
+        "Village golem"
+      ],
+      "distractors": [
+        "Snow Golem",
+        "Ravager",
+        "Warden"
+      ],
+      "fillIn": true,
+      "explanation": "A player can build one too, using four iron blocks as its body.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-020",
+      "difficulty": "easy",
+      "prompt": "Which vegetable, with a face carved in it, goes on top of a snow golem in Minecraft?",
+      "answer": "Pumpkin",
+      "aliases": [
+        "Carved pumpkin",
+        "Jack o'lantern"
+      ],
+      "distractors": [
+        "Melon",
+        "Beetroot",
+        "Cactus"
+      ],
+      "fillIn": true,
+      "explanation": "The body is two snow blocks, stacked one above the other.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-021",
+      "difficulty": "easy",
+      "prompt": "Which green gem do Minecraft villagers use as money?",
+      "answer": "Emerald",
+      "aliases": [
+        "Emeralds"
+      ],
+      "distractors": [
+        "Diamond",
+        "Amethyst",
+        "Lapis Lazuli"
+      ],
+      "fillIn": true,
+      "explanation": "Villagers will buy goods such as crops for it, and sell you things in return.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-022",
+      "difficulty": "easy",
+      "prompt": "Which deep blue mineral do you put in an enchanting table along with your item in Minecraft?",
+      "answer": "Lapis lazuli",
+      "aliases": [
+        "Lapis"
+      ],
+      "distractors": [
+        "Redstone",
+        "Amethyst",
+        "Glowstone"
+      ],
+      "fillIn": true,
+      "explanation": "Enchanting also uses up some of the player's experience levels.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-e-023",
+      "difficulty": "easy",
+      "prompt": "What is the red dust that carries power through circuits in Minecraft called?",
+      "answer": "Redstone",
+      "aliases": [
+        "Redstone dust"
+      ],
+      "distractors": [
+        "Glowstone",
+        "Netherrack",
+        "Gunpowder"
+      ],
+      "fillIn": true,
+      "explanation": "You get it by mining redstone ore, which is found deep underground.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-e-024",
+      "difficulty": "easy",
+      "prompt": "Which block at the very bottom of the Minecraft Overworld cannot be mined in Survival mode?",
+      "answer": "Bedrock",
+      "aliases": [],
+      "distractors": [
+        "Obsidian",
+        "Deepslate",
+        "Netherrack"
+      ],
+      "fillIn": true,
+      "explanation": "Creative players can remove it, but below it there is only the Void.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-025",
+      "difficulty": "easy",
+      "prompt": "Which Minecraft game mode gives you unlimited blocks and lets you fly while you build?",
+      "answer": "Creative",
+      "aliases": [
+        "Creative mode"
+      ],
+      "distractors": [
+        "Survival",
+        "Hardcore",
+        "Adventure"
+      ],
+      "fillIn": true,
+      "explanation": "Hunger is switched off, and blocks break instantly.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-e-026",
+      "difficulty": "easy",
+      "prompt": "On which Minecraft difficulty setting do zombies and creepers stay away altogether?",
+      "answer": "Peaceful",
+      "aliases": [
+        "Peaceful mode"
+      ],
+      "distractors": [
+        "Easy",
+        "Normal",
+        "Hard"
+      ],
+      "fillIn": true,
+      "explanation": "Your hunger bar does not run down on this setting either.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-027",
+      "difficulty": "easy",
+      "prompt": "Which weapon do ordinary skeletons use in Minecraft?",
+      "answer": "Bow",
+      "aliases": [
+        "Bow and arrow",
+        "Bow and arrows"
+      ],
+      "distractors": [
+        "Trident",
+        "Crossbow",
+        "Sword"
+      ],
+      "fillIn": true,
+      "explanation": "They keep shooting from a distance, and may drop arrows and bones when defeated.",
+      "tags": [
+        "mobs",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-028",
+      "difficulty": "easy",
+      "prompt": "Which common Minecraft mob with eight legs can climb straight up walls?",
+      "answer": "Spider",
+      "aliases": [
+        "Spiders"
+      ],
+      "distractors": [
+        "Silverfish",
+        "Slime",
+        "Zombie"
+      ],
+      "fillIn": true,
+      "explanation": "In bright daylight it leaves players alone unless they attack it.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-029",
+      "difficulty": "easy",
+      "prompt": "Three sticks and three pieces of what make a bow in Minecraft?",
+      "answer": "String",
+      "aliases": [],
+      "distractors": [
+        "Leather",
+        "Paper",
+        "Wool"
+      ],
+      "fillIn": true,
+      "explanation": "Defeated spiders are a common source of this item.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-e-030",
+      "difficulty": "easy",
+      "prompt": "What food do three pieces of wheat in a row make in Minecraft?",
+      "answer": "Bread",
+      "aliases": [
+        "Loaf of bread"
+      ],
+      "distractors": [
+        "Cake",
+        "Cookies",
+        "Pumpkin pie"
+      ],
+      "fillIn": true,
+      "explanation": "It takes no cooking, just a crafting table.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-e-031",
+      "difficulty": "easy",
+      "prompt": "Which crop do you feed to cows and sheep to breed them in Minecraft?",
+      "answer": "Wheat",
+      "aliases": [],
+      "distractors": [
+        "Carrots",
+        "Beetroots",
+        "Potatoes"
+      ],
+      "fillIn": true,
+      "explanation": "Hearts float above the animals, and soon a calf or lamb appears.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-032",
+      "difficulty": "easy",
+      "prompt": "What is the name of the original Minecraft player character, with a light blue shirt and brown hair?",
+      "answer": "Steve",
+      "aliases": [],
+      "distractors": [
+        "Alex",
+        "Zuri",
+        "Efe"
+      ],
+      "fillIn": true,
+      "explanation": "For years this was the only look a new player could have.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-e-033",
+      "difficulty": "easy",
+      "prompt": "Which striped Minecraft insects make honey in nests and hives?",
+      "answer": "Bees",
+      "aliases": [
+        "Bee",
+        "Honeybees",
+        "Honey bees"
+      ],
+      "distractors": [
+        "Silverfish",
+        "Endermites",
+        "Spiders"
+      ],
+      "fillIn": true,
+      "explanation": "They visit flowers by day and go home at night or in the rain.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-034",
+      "difficulty": "easy",
+      "prompt": "Which huge, pale, floating mob spits exploding fireballs at players in the Nether?",
+      "answer": "Ghast",
+      "aliases": [
+        "Ghasts"
+      ],
+      "distractors": [
+        "Blaze",
+        "Phantom",
+        "Vex"
+      ],
+      "fillIn": true,
+      "explanation": "A well-timed hit can send the fireball straight back.",
+      "tags": [
+        "mobs",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-e-035",
+      "difficulty": "easy",
+      "prompt": "Which green desert plant hurts you if you touch it in Minecraft?",
+      "answer": "Cactus",
+      "aliases": [
+        "Cacti"
+      ],
+      "distractors": [
+        "Bamboo",
+        "Sugar cane",
+        "Dead bush"
+      ],
+      "fillIn": true,
+      "explanation": "It also destroys items that are dropped on it.",
+      "tags": [
+        "blocks",
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-e-036",
+      "difficulty": "easy",
+      "prompt": "Which orange vegetable do you hang from a fishing rod to steer a pig in Minecraft?",
+      "answer": "Carrot",
+      "aliases": [
+        "Carrots"
+      ],
+      "distractors": [
+        "Pumpkin",
+        "Potato",
+        "Beetroot"
+      ],
+      "fillIn": true,
+      "explanation": "Pigs will also follow a player who is holding one.",
+      "tags": [
+        "items",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-037",
+      "difficulty": "easy",
+      "prompt": "Which black and white bear lives in the jungles of Minecraft?",
+      "answer": "Panda",
+      "aliases": [
+        "Pandas",
+        "Giant panda"
+      ],
+      "distractors": [
+        "Polar bear",
+        "Wolf",
+        "Fox"
+      ],
+      "fillIn": true,
+      "explanation": "It eats bamboo, and some have personalities such as lazy or playful.",
+      "tags": [
+        "mobs",
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-e-038",
+      "difficulty": "easy",
+      "prompt": "In Minecraft, two of which storage block join up when placed side by side to make a bigger one?",
+      "answer": "Chest",
+      "aliases": [
+        "Chests"
+      ],
+      "distractors": [
+        "Barrel",
+        "Hopper",
+        "Furnace"
+      ],
+      "fillIn": true,
+      "explanation": "The large version holds twice as many items as a single one.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-039",
+      "difficulty": "easy",
+      "prompt": "Which tool turns dirt into farmland in Minecraft?",
+      "answer": "Hoe",
+      "aliases": [],
+      "distractors": [
+        "Axe",
+        "Shovel",
+        "Shears"
+      ],
+      "fillIn": true,
+      "explanation": "Water close by keeps the farmland moist, so crops grow faster.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-040",
+      "difficulty": "easy",
+      "prompt": "Which tool chops wood fastest in Minecraft?",
+      "answer": "Axe",
+      "aliases": [
+        "Axes"
+      ],
+      "distractors": [
+        "Hoe",
+        "Shovel",
+        "Pickaxe"
+      ],
+      "fillIn": true,
+      "explanation": "Used on a log, it can also strip the bark off.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-041",
+      "difficulty": "easy",
+      "prompt": "What happens to a block of sand in Minecraft if you dig away the block beneath it?",
+      "answer": "It falls",
+      "aliases": [],
+      "distractors": [
+        "It floats",
+        "It turns to glass",
+        "It disappears"
+      ],
+      "fillIn": false,
+      "explanation": "Gravel does the same, but most Minecraft blocks simply hang in the air.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-042",
+      "difficulty": "easy",
+      "prompt": "Which bouncy green cube splits into smaller ones when you defeat it in Minecraft?",
+      "answer": "Slime",
+      "aliases": [
+        "Slimes"
+      ],
+      "distractors": [
+        "Shulker",
+        "Creeper",
+        "Guardian"
+      ],
+      "fillIn": true,
+      "explanation": "The smallest ones can drop slimeballs.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-043",
+      "difficulty": "easy",
+      "prompt": "Which piece of Minecraft armor goes between the helmet and the leggings?",
+      "answer": "Chestplate",
+      "aliases": [
+        "Chest plate"
+      ],
+      "distractors": [
+        "Boots",
+        "Shield",
+        "Saddle"
+      ],
+      "fillIn": true,
+      "explanation": "It takes eight ingots or gems, more than any other piece of armor.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-044",
+      "difficulty": "easy",
+      "prompt": "Which slow, groaning, green-skinned mob chases Minecraft villagers at night?",
+      "answer": "Zombie",
+      "aliases": [
+        "Zombies"
+      ],
+      "distractors": [
+        "Witch",
+        "Skeleton",
+        "Enderman"
+      ],
+      "fillIn": true,
+      "explanation": "On harder settings it can turn a villager into one of its own kind.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-e-045",
+      "difficulty": "easy",
+      "prompt": "Which technology company agreed to buy Mojang, the maker of Minecraft, in 2014?",
+      "answer": "Microsoft",
+      "aliases": [],
+      "distractors": [
+        "Sony",
+        "Nintendo",
+        "Google"
+      ],
+      "fillIn": true,
+      "explanation": "The deal was announced in September 2014 and completed that November.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-e-046",
+      "difficulty": "easy",
+      "prompt": "What do you smelt in a furnace to make glass in Minecraft?",
+      "answer": "Sand",
+      "aliases": [
+        "Red sand"
+      ],
+      "distractors": [
+        "Gravel",
+        "Clay",
+        "Ice"
+      ],
+      "fillIn": true,
+      "explanation": "Ordinary sand and red sand both work.",
+      "tags": [
+        "crafting",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-e-047",
+      "difficulty": "easy",
+      "prompt": "Which pale blue gem makes better Minecraft tools and armor than iron does?",
+      "answer": "Diamond",
+      "aliases": [
+        "Diamonds"
+      ],
+      "distractors": [
+        "Emerald",
+        "Amethyst",
+        "Quartz"
+      ],
+      "fillIn": true,
+      "explanation": "Its ore is found deep underground.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-048",
+      "difficulty": "easy",
+      "prompt": "Which round shapes show how much air you have left underwater in Minecraft?",
+      "answer": "Bubbles",
+      "aliases": [
+        "Bubble",
+        "Air bubbles"
+      ],
+      "distractors": [
+        "Hearts",
+        "Stars",
+        "Droplets"
+      ],
+      "fillIn": true,
+      "explanation": "When they run out, the player starts to take damage.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-049",
+      "difficulty": "easy",
+      "prompt": "Which black lump, dug out of ore near the surface, is a common furnace fuel in Minecraft?",
+      "answer": "Coal",
+      "aliases": [],
+      "distractors": [
+        "Flint",
+        "Gunpowder",
+        "Obsidian"
+      ],
+      "fillIn": true,
+      "explanation": "One piece smelts eight items.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-e-050",
+      "difficulty": "easy",
+      "prompt": "Which Minecraft pet will creepers run away from?",
+      "answer": "Cat",
+      "aliases": [
+        "Cats"
+      ],
+      "distractors": [
+        "Wolf",
+        "Parrot",
+        "Horse"
+      ],
+      "fillIn": true,
+      "explanation": "Phantoms keep away from it too.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-001",
+      "difficulty": "medium",
+      "prompt": "What happens if a player tries to sleep in a bed in the Nether in Minecraft?",
+      "answer": "The bed explodes",
+      "aliases": [
+        "It explodes"
+      ],
+      "distractors": [
+        "The player skips the night",
+        "The bed turns to gold",
+        "Piglins steal the bed"
+      ],
+      "fillIn": false,
+      "explanation": "Beds do the same in the End, so neither place is good for a nap.",
+      "tags": [
+        "dimensions",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-m-002",
+      "difficulty": "medium",
+      "prompt": "Which pair of wings lets a Minecraft player glide through the air?",
+      "answer": "Elytra",
+      "aliases": [
+        "Elytras"
+      ],
+      "distractors": [
+        "Phantom Membrane",
+        "Feather Falling",
+        "Chorus Fruit"
+      ],
+      "fillIn": true,
+      "explanation": "They are worn in the armor slot that normally holds a chestplate.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-003",
+      "difficulty": "medium",
+      "prompt": "What is Herobrine, the white-eyed figure talked about by Minecraft players?",
+      "answer": "A legend made up by fans",
+      "aliases": [],
+      "distractors": [
+        "A boss in the Nether",
+        "A hidden village trader",
+        "A default player skin"
+      ],
+      "fillIn": false,
+      "explanation": "He has never been in the game, though patch notes have jokingly claimed to remove him.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-m-004",
+      "difficulty": "medium",
+      "prompt": "What fuel does a brewing stand need in Minecraft?",
+      "answer": "Blaze powder",
+      "aliases": [],
+      "distractors": [
+        "Gunpowder",
+        "Glowstone dust",
+        "Coal"
+      ],
+      "fillIn": true,
+      "explanation": "A blaze rod breaks down into two piles of it.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-005",
+      "difficulty": "medium",
+      "prompt": "Which Nether plant is the base ingredient of most Minecraft potions?",
+      "answer": "Nether wart",
+      "aliases": [
+        "Netherwart",
+        "Nether warts"
+      ],
+      "distractors": [
+        "Warped fungus",
+        "Crimson fungus",
+        "Wither rose"
+      ],
+      "fillIn": true,
+      "explanation": "Brewing it into water bottles makes an Awkward Potion.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-006",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft potion do you brew by adding a golden carrot to an Awkward Potion?",
+      "answer": "Night Vision",
+      "aliases": [
+        "Potion of Night Vision"
+      ],
+      "distractors": [
+        "Invisibility",
+        "Healing",
+        "Swiftness"
+      ],
+      "fillIn": true,
+      "explanation": "It lets you see clearly in the dark and underwater.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-007",
+      "difficulty": "medium",
+      "prompt": "Which underwater Minecraft structure, built of prismarine, is guarded by one-eyed fish-like mobs?",
+      "answer": "Ocean Monument",
+      "aliases": [
+        "Underwater temple",
+        "Ocean temple"
+      ],
+      "distractors": [
+        "Shipwreck",
+        "Ocean Ruins",
+        "Buried Treasure"
+      ],
+      "fillIn": true,
+      "explanation": "Eight blocks of gold are hidden in its treasure room.",
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-m-008",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft block, used to hold a book for reading, gives a villager the librarian job?",
+      "answer": "Lectern",
+      "aliases": [],
+      "distractors": [
+        "Loom",
+        "Bookshelf",
+        "Cartography Table"
+      ],
+      "fillIn": true,
+      "explanation": "An unemployed villager can claim a free one nearby and take up the job.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-009",
+      "difficulty": "medium",
+      "prompt": "Which underground structure do you find by throwing Eyes of Ender in the Minecraft Overworld?",
+      "answer": "Stronghold",
+      "aliases": [
+        "Strongholds"
+      ],
+      "distractors": [
+        "Mineshaft",
+        "Ancient City",
+        "Trial Chambers"
+      ],
+      "fillIn": true,
+      "explanation": "Somewhere inside is a portal room with a frame waiting to be filled.",
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-m-010",
+      "difficulty": "medium",
+      "prompt": "What is the red cow with mushrooms growing on its back called in Minecraft?",
+      "answer": "Mooshroom",
+      "aliases": [
+        "Mushroom cow",
+        "Mooshrooms"
+      ],
+      "distractors": [
+        "Hoglin",
+        "Strider",
+        "Ravager"
+      ],
+      "fillIn": true,
+      "explanation": "Use an empty bowl on it and you get mushroom stew.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-011",
+      "difficulty": "medium",
+      "prompt": "Which three-headed Minecraft boss drops a Nether Star when defeated?",
+      "answer": "Wither",
+      "aliases": [
+        "The Wither"
+      ],
+      "distractors": [
+        "Ender Dragon",
+        "Elder Guardian",
+        "Warden"
+      ],
+      "fillIn": true,
+      "explanation": "Players summon it themselves using soul sand or soul soil and three skulls.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-012",
+      "difficulty": "medium",
+      "prompt": "Which light-beaming block is crafted from glass, obsidian and a Nether Star in Minecraft?",
+      "answer": "Beacon",
+      "aliases": [],
+      "distractors": [
+        "Conduit",
+        "Sea Lantern",
+        "Lodestone"
+      ],
+      "fillIn": true,
+      "explanation": "Set on a pyramid of metal or gem blocks, it gives nearby players helpful effects.",
+      "tags": [
+        "crafting",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-m-013",
+      "difficulty": "medium",
+      "prompt": "Which powerful blind Minecraft mob digs its way out of the ground in the Deep Dark?",
+      "answer": "Warden",
+      "aliases": [
+        "The Warden"
+      ],
+      "distractors": [
+        "Ravager",
+        "Enderman",
+        "Phantom"
+      ],
+      "fillIn": true,
+      "explanation": "It finds players by vibrations and smell.",
+      "tags": [
+        "mobs",
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-m-014",
+      "difficulty": "medium",
+      "prompt": "In which Minecraft biome do axolotls live?",
+      "answer": "Lush Caves",
+      "aliases": [
+        "Lush Cave"
+      ],
+      "distractors": [
+        "Dripstone Caves",
+        "Mangrove Swamp",
+        "Warm Ocean"
+      ],
+      "fillIn": true,
+      "explanation": "Azalea trees on the surface often mark a spot above this biome.",
+      "tags": [
+        "biomes",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-015",
+      "difficulty": "medium",
+      "prompt": "Which default Minecraft character, with orange hair and a green shirt, joined Steve in 2014?",
+      "answer": "Alex",
+      "aliases": [],
+      "distractors": [
+        "Sunny",
+        "Noor",
+        "Ari"
+      ],
+      "fillIn": true,
+      "explanation": "This skin has slimmer arms than the original one.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-m-016",
+      "difficulty": "medium",
+      "prompt": "A splash of Weakness and which food will cure a zombie villager in Minecraft?",
+      "answer": "Golden apple",
+      "aliases": [
+        "Golden apples"
+      ],
+      "distractors": [
+        "Golden carrot",
+        "Pumpkin pie",
+        "Honey bottle"
+      ],
+      "fillIn": true,
+      "explanation": "The patient shakes for a few minutes before turning back into a villager.",
+      "tags": [
+        "mobs",
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-017",
+      "difficulty": "medium",
+      "prompt": "Which waterlogged Minecraft zombie may carry a trident?",
+      "answer": "Drowned",
+      "aliases": [
+        "The Drowned",
+        "Drowned zombie"
+      ],
+      "distractors": [
+        "Husk",
+        "Pillager",
+        "Zoglin"
+      ],
+      "fillIn": true,
+      "explanation": "An ordinary zombie turns into one if it stays underwater too long.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-018",
+      "difficulty": "medium",
+      "prompt": "Which flying Minecraft mobs swoop down on players who have not slept for three days?",
+      "answer": "Phantoms",
+      "aliases": [
+        "Phantom"
+      ],
+      "distractors": [
+        "Vexes",
+        "Ghasts",
+        "Parrots"
+      ],
+      "fillIn": true,
+      "explanation": "They are undead, so sunlight sets them on fire.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-019",
+      "difficulty": "medium",
+      "prompt": "Which desert version of the Minecraft zombie is not harmed by sunlight?",
+      "answer": "Husk",
+      "aliases": [
+        "Husks"
+      ],
+      "distractors": [
+        "Stray",
+        "Drowned",
+        "Zombified Piglin"
+      ],
+      "fillIn": false,
+      "explanation": "Being hit by its empty hand gives you the Hunger effect.",
+      "tags": [
+        "mobs",
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-m-020",
+      "difficulty": "medium",
+      "prompt": "Armor made of which metal stops Minecraft piglins from attacking you on sight?",
+      "answer": "Gold",
+      "aliases": [
+        "Golden"
+      ],
+      "distractors": [
+        "Iron",
+        "Netherite",
+        "Copper"
+      ],
+      "fillIn": true,
+      "explanation": "One piece is enough, but opening a chest near them still makes them angry.",
+      "tags": [
+        "mobs",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-021",
+      "difficulty": "medium",
+      "prompt": "Which dark Nether metal upgrades diamond tools and armor in Minecraft?",
+      "answer": "Netherite",
+      "aliases": [
+        "Netherite ingot"
+      ],
+      "distractors": [
+        "Obsidian",
+        "Blackstone",
+        "Copper"
+      ],
+      "fillIn": true,
+      "explanation": "Items made with it do not burn up in lava.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-022",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft enchantment lets you pick up a glass block without breaking it?",
+      "answer": "Silk Touch",
+      "aliases": [],
+      "distractors": [
+        "Fortune",
+        "Efficiency",
+        "Mending"
+      ],
+      "fillIn": true,
+      "explanation": "With it, ore blocks drop themselves rather than their gems.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-023",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft enchantment can make diamond ore drop more than one diamond?",
+      "answer": "Fortune",
+      "aliases": [],
+      "distractors": [
+        "Looting",
+        "Unbreaking",
+        "Efficiency"
+      ],
+      "fillIn": true,
+      "explanation": "It cannot be put on the same tool as Silk Touch.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-024",
+      "difficulty": "medium",
+      "prompt": "Which block should you put around an enchanting table to get stronger enchantments in Minecraft?",
+      "answer": "Bookshelves",
+      "aliases": [
+        "Bookshelf",
+        "Bookcase",
+        "Bookcases"
+      ],
+      "distractors": [
+        "Lecterns",
+        "Beacons",
+        "Candles"
+      ],
+      "fillIn": true,
+      "explanation": "Fifteen of them unlock the highest level the table can offer.",
+      "tags": [
+        "magic",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-m-025",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft block pushes other blocks but cannot pull them back?",
+      "answer": "Piston",
+      "aliases": [
+        "Pistons",
+        "Regular piston"
+      ],
+      "distractors": [
+        "Dispenser",
+        "Observer",
+        "Hopper"
+      ],
+      "fillIn": true,
+      "explanation": "It can move a row of up to twelve blocks.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-m-026",
+      "difficulty": "medium",
+      "prompt": "What do you add to an ordinary piston to make it sticky in Minecraft?",
+      "answer": "Slimeball",
+      "aliases": [
+        "Slime ball",
+        "Slime",
+        "Slimeballs"
+      ],
+      "distractors": [
+        "Honeycomb",
+        "Magma cream",
+        "Clay ball"
+      ],
+      "fillIn": true,
+      "explanation": "The sticky version pulls a block back as well as pushing it.",
+      "tags": [
+        "redstone",
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-m-027",
+      "difficulty": "medium",
+      "prompt": "Which funnel-shaped Minecraft block collects items and passes them into a chest?",
+      "answer": "Hopper",
+      "aliases": [
+        "Hoppers"
+      ],
+      "distractors": [
+        "Dropper",
+        "Barrel",
+        "Cauldron"
+      ],
+      "fillIn": true,
+      "explanation": "Powering it makes it stop.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-m-028",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft block plays music discs?",
+      "answer": "Jukebox",
+      "aliases": [
+        "Juke box",
+        "Record player"
+      ],
+      "distractors": [
+        "Note Block",
+        "Bell",
+        "Sculk Sensor"
+      ],
+      "fillIn": true,
+      "explanation": "It is crafted from eight planks and a diamond.",
+      "tags": [
+        "music",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-m-029",
+      "difficulty": "medium",
+      "prompt": "What useful item does a full Minecraft composter give you?",
+      "answer": "Bone meal",
+      "aliases": [
+        "Bonemeal"
+      ],
+      "distractors": [
+        "Clay",
+        "Podzol",
+        "Mud"
+      ],
+      "fillIn": true,
+      "explanation": "Used on crops and saplings, it speeds up their growth.",
+      "tags": [
+        "blocks",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-030",
+      "difficulty": "medium",
+      "prompt": "In which year did Minecraft leave testing and get its full 1.0 release on computers?",
+      "answer": "2011",
+      "aliases": [],
+      "distractors": [
+        "2009",
+        "2013",
+        "2014"
+      ],
+      "fillIn": false,
+      "explanation": "It was launched on 18 November, during the MineCon event.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-m-031",
+      "difficulty": "medium",
+      "prompt": "By what nickname is Markus Persson, the creator of Minecraft, known?",
+      "answer": "Notch",
+      "aliases": [],
+      "distractors": [
+        "Jeb",
+        "Dinnerbone",
+        "Grumm"
+      ],
+      "fillIn": true,
+      "explanation": "He released the first public version in May 2009.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-m-032",
+      "difficulty": "medium",
+      "prompt": "Which 2018 Minecraft update brought dolphins, coral reefs and shipwrecks?",
+      "answer": "Update Aquatic",
+      "aliases": [
+        "Aquatic Update",
+        "The Update Aquatic"
+      ],
+      "distractors": [
+        "Buzzy Bees",
+        "Frostburn Update",
+        "The Wild Update"
+      ],
+      "fillIn": true,
+      "explanation": "It was version 1.13 of Java Edition.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-m-033",
+      "difficulty": "medium",
+      "prompt": "What do you throw to teleport yourself a short distance in Minecraft?",
+      "answer": "Ender pearl",
+      "aliases": [
+        "Ender pearls",
+        "Enderpearl"
+      ],
+      "distractors": [
+        "Eye of Ender",
+        "Snowball",
+        "Wind charge"
+      ],
+      "fillIn": true,
+      "explanation": "You take some damage when you land.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-034",
+      "difficulty": "medium",
+      "prompt": "Which End City mob hides in a box-like shell on Minecraft's walls and floors?",
+      "answer": "Shulker",
+      "aliases": [
+        "Shulkers"
+      ],
+      "distractors": [
+        "Guardian",
+        "Endermite",
+        "Silverfish"
+      ],
+      "fillIn": true,
+      "explanation": "Its shells can be made into a box that keeps its contents when you break it.",
+      "tags": [
+        "structures",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-035",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft item saves you from defeat if you are holding it when your health runs out?",
+      "answer": "Totem of Undying",
+      "aliases": [
+        "Totem"
+      ],
+      "distractors": [
+        "Nether Star",
+        "Heart of the Sea",
+        "Enchanted Book"
+      ],
+      "fillIn": true,
+      "explanation": "It vanishes after one use, leaving you with a few helpful effects.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-036",
+      "difficulty": "medium",
+      "prompt": "Which huge Minecraft house in the dark forest is home to evokers and vindicators?",
+      "answer": "Woodland Mansion",
+      "aliases": [
+        "Mansion",
+        "Woodland mansions"
+      ],
+      "distractors": [
+        "Igloo",
+        "Pillager Outpost",
+        "Jungle Pyramid"
+      ],
+      "fillIn": true,
+      "explanation": "The arrangement of its rooms varies from one mansion to the next.",
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-m-037",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft biome is known for layers of colored terracotta and extra gold ore?",
+      "answer": "Badlands",
+      "aliases": [
+        "Mesa",
+        "The Badlands"
+      ],
+      "distractors": [
+        "Savanna",
+        "Desert",
+        "Stony Peaks"
+      ],
+      "fillIn": true,
+      "explanation": "It was called Mesa in older versions of the game.",
+      "tags": [
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-m-038",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft biome is full of trees that drop pink petals?",
+      "answer": "Cherry Grove",
+      "aliases": [
+        "Cherry Groves",
+        "Cherry blossom grove"
+      ],
+      "distractors": [
+        "Flower Forest",
+        "Birch Forest",
+        "Mangrove Swamp"
+      ],
+      "fillIn": true,
+      "explanation": "Bee nests can often be found on the sides of its trees.",
+      "tags": [
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-m-039",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft rail speeds up a minecart when it is powered?",
+      "answer": "Powered rail",
+      "aliases": [
+        "Powered rails",
+        "Booster rail"
+      ],
+      "distractors": [
+        "Detector rail",
+        "Activator rail",
+        "Rail"
+      ],
+      "fillIn": true,
+      "explanation": "Without power it does the opposite and brings the cart to a stop.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-m-040",
+      "difficulty": "medium",
+      "prompt": "What do you make from three sugar canes in a row in Minecraft?",
+      "answer": "Paper",
+      "aliases": [],
+      "distractors": [
+        "Sugar",
+        "Bamboo planks",
+        "String"
+      ],
+      "fillIn": true,
+      "explanation": "Paper is needed to craft books and maps.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-m-041",
+      "difficulty": "medium",
+      "prompt": "Which Nether block with faces in it slows you down when you walk on it in Minecraft?",
+      "answer": "Soul sand",
+      "aliases": [
+        "Soulsand"
+      ],
+      "distractors": [
+        "Netherrack",
+        "Glowstone",
+        "Blackstone"
+      ],
+      "fillIn": true,
+      "explanation": "Placed underwater, it makes a column of rising bubbles.",
+      "tags": [
+        "blocks",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-m-042",
+      "difficulty": "medium",
+      "prompt": "What does an ordinary compass point to in the Minecraft Overworld?",
+      "answer": "The world spawn point",
+      "aliases": [
+        "World spawn",
+        "Spawn",
+        "Spawn point"
+      ],
+      "distractors": [
+        "The nearest village",
+        "The North Pole",
+        "The player's bed"
+      ],
+      "fillIn": false,
+      "explanation": "In the Nether and the End the needle just spins around.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-043",
+      "difficulty": "medium",
+      "prompt": "Which mountain animal charges at Minecraft players and can knock them off cliffs?",
+      "answer": "Goat",
+      "aliases": [
+        "Goats"
+      ],
+      "distractors": [
+        "Llama",
+        "Fox",
+        "Wolf"
+      ],
+      "fillIn": true,
+      "explanation": "It can jump unusually high, and it can be milked like a cow.",
+      "tags": [
+        "mobs",
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-m-044",
+      "difficulty": "medium",
+      "prompt": "Which Nether mob can a Minecraft player ride across lava?",
+      "answer": "Strider",
+      "aliases": [
+        "Striders"
+      ],
+      "distractors": [
+        "Hoglin",
+        "Magma Cube",
+        "Blaze"
+      ],
+      "fillIn": true,
+      "explanation": "It shivers and slows down when it steps off the lava.",
+      "tags": [
+        "mobs",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-m-045",
+      "difficulty": "medium",
+      "prompt": "Which ancient Minecraft animal digs up old seeds with its big nose?",
+      "answer": "Sniffer",
+      "aliases": [
+        "The Sniffer",
+        "Sniffers"
+      ],
+      "distractors": [
+        "Armadillo",
+        "Camel",
+        "Hoglin"
+      ],
+      "fillIn": true,
+      "explanation": "Players first have to find and hatch one of its eggs.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-m-046",
+      "difficulty": "medium",
+      "prompt": "What does drinking a bucket of milk do in Minecraft?",
+      "answer": "Removes status effects",
+      "aliases": [],
+      "distractors": [
+        "Fills the hunger bar",
+        "Makes you run faster",
+        "Lets you breathe underwater"
+      ],
+      "fillIn": false,
+      "explanation": "It clears good effects as well as bad ones, so timing matters.",
+      "tags": [
+        "items",
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-m-047",
+      "difficulty": "medium",
+      "prompt": "What do you get when you use shears on a full beehive in Minecraft?",
+      "answer": "Honeycomb",
+      "aliases": [
+        "Honeycombs"
+      ],
+      "distractors": [
+        "Honey Bottle",
+        "Honey Block",
+        "Slimeball"
+      ],
+      "fillIn": true,
+      "explanation": "It is used to craft candles and to stop copper from changing color.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-m-048",
+      "difficulty": "medium",
+      "prompt": "Which End food teleports you a short way when you eat it in Minecraft?",
+      "answer": "Chorus fruit",
+      "aliases": [],
+      "distractors": [
+        "Glow berries",
+        "Golden carrot",
+        "Sweet berries"
+      ],
+      "fillIn": true,
+      "explanation": "It grows on tall branching plants on the outer islands.",
+      "tags": [
+        "items",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-m-049",
+      "difficulty": "medium",
+      "prompt": "What does a lava source block turn into when water flows over it in Minecraft?",
+      "answer": "Obsidian",
+      "aliases": [],
+      "distractors": [
+        "Cobblestone",
+        "Basalt",
+        "Netherrack"
+      ],
+      "fillIn": true,
+      "explanation": "Only a diamond or netherite pickaxe can collect it.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-m-050",
+      "difficulty": "medium",
+      "prompt": "Which Minecraft item gives a gliding player a burst of speed in mid-air?",
+      "answer": "Firework rocket",
+      "aliases": [
+        "Firework",
+        "Fireworks",
+        "Rocket",
+        "Firework rockets"
+      ],
+      "distractors": [
+        "Feather",
+        "Phantom membrane",
+        "Slimeball"
+      ],
+      "fillIn": true,
+      "explanation": "The simplest kind is crafted from paper and gunpowder.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-h-001",
+      "difficulty": "hard",
+      "prompt": "Which boot enchantment turns water to ice under your feet in Minecraft?",
+      "answer": "Frost Walker",
+      "aliases": [
+        "Frostwalker"
+      ],
+      "distractors": [
+        "Depth Strider",
+        "Soul Speed",
+        "Feather Falling"
+      ],
+      "fillIn": true,
+      "explanation": "The ice it makes soon melts away again.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-002",
+      "difficulty": "hard",
+      "prompt": "Which trident enchantment calls down lightning on mobs during a Minecraft thunderstorm?",
+      "answer": "Channeling",
+      "aliases": [
+        "Channelling"
+      ],
+      "distractors": [
+        "Riptide",
+        "Impaling",
+        "Loyalty"
+      ],
+      "fillIn": true,
+      "explanation": "The mob has to be out in the open, under the sky.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-003",
+      "difficulty": "hard",
+      "prompt": "Besides Grumm, which name on a name tag turns a Minecraft mob upside down?",
+      "answer": "Dinnerbone",
+      "aliases": [],
+      "distractors": [
+        "Notch",
+        "Herobrine",
+        "Jeb"
+      ],
+      "fillIn": true,
+      "explanation": "Both are online nicknames used by people who worked on the game.",
+      "tags": [
+        "mobs",
+        "history"
+      ]
+    },
+    {
+      "id": "mine-h-004",
+      "difficulty": "hard",
+      "prompt": "Using a name tag, you name a Minecraft sheep Jeb, with an underscore after it. What happens?",
+      "answer": "Its wool cycles through colors",
+      "aliases": [],
+      "distractors": [
+        "It turns upside down",
+        "It gives milk like a cow",
+        "It grows to giant size"
+      ],
+      "fillIn": false,
+      "explanation": "Shearing it still gives wool of its real underlying color, not a rainbow.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-005",
+      "difficulty": "hard",
+      "prompt": "Which glowing block do you use to charge a respawn anchor in Minecraft?",
+      "answer": "Glowstone",
+      "aliases": [
+        "Glow stone"
+      ],
+      "distractors": [
+        "Shroomlight",
+        "Sea Lantern",
+        "Redstone Lamp"
+      ],
+      "fillIn": true,
+      "explanation": "An anchor holds up to four charges and lets you respawn in the Nether.",
+      "tags": [
+        "dimensions",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-h-006",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft block can you link a compass to, so that the needle points at it?",
+      "answer": "Lodestone",
+      "aliases": [
+        "Lode stone"
+      ],
+      "distractors": [
+        "Beacon",
+        "Respawn Anchor",
+        "Target"
+      ],
+      "fillIn": true,
+      "explanation": "A linked compass works in the Nether and the End too.",
+      "tags": [
+        "blocks",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-h-007",
+      "difficulty": "hard",
+      "prompt": "Which treasure goes in the middle of eight nautilus shells to craft a conduit in Minecraft?",
+      "answer": "Heart of the Sea",
+      "aliases": [
+        "The Heart of the Sea"
+      ],
+      "distractors": [
+        "Nether Star",
+        "Prismarine Crystals",
+        "Ender Pearl"
+      ],
+      "fillIn": true,
+      "explanation": "It is found in buried treasure chests.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-h-008",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft potion do you brew by adding a ghast tear to an Awkward Potion?",
+      "answer": "Regeneration",
+      "aliases": [
+        "Regen",
+        "Potion of Regeneration"
+      ],
+      "distractors": [
+        "Healing",
+        "Fire Resistance",
+        "Strength"
+      ],
+      "fillIn": true,
+      "explanation": "It restores health bit by bit instead of all at once.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-009",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft potion do you brew from the membranes that phantoms drop?",
+      "answer": "Slow Falling",
+      "aliases": [
+        "Potion of Slow Falling"
+      ],
+      "distractors": [
+        "Leaping",
+        "Swiftness",
+        "Invisibility"
+      ],
+      "fillIn": true,
+      "explanation": "While it lasts, you take no damage from a long drop.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-010",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft potion do you brew by adding a rabbit's foot to an Awkward Potion?",
+      "answer": "Leaping",
+      "aliases": [
+        "Jump Boost",
+        "Potion of Leaping"
+      ],
+      "distractors": [
+        "Swiftness",
+        "Slow Falling",
+        "Strength"
+      ],
+      "fillIn": true,
+      "explanation": "Rabbits drop the ingredient only once in a while.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-011",
+      "difficulty": "hard",
+      "prompt": "What does a fermented spider eye turn a Minecraft Potion of Night Vision into?",
+      "answer": "Invisibility",
+      "aliases": [
+        "Potion of Invisibility"
+      ],
+      "distractors": [
+        "Weakness",
+        "Slowness",
+        "Blindness"
+      ],
+      "fillIn": true,
+      "explanation": "Any armor you wear can still be seen.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-012",
+      "difficulty": "hard",
+      "prompt": "What type of potion do you get by adding dragon's breath to a Minecraft splash potion?",
+      "answer": "Lingering potion",
+      "aliases": [
+        "Lingering"
+      ],
+      "distractors": [
+        "Awkward potion",
+        "Mundane potion",
+        "Thick potion"
+      ],
+      "fillIn": true,
+      "explanation": "It leaves a cloud on the ground that affects anyone who walks in.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-013",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft potion do you brew by adding magma cream to an Awkward Potion?",
+      "answer": "Fire Resistance",
+      "aliases": [
+        "Potion of Fire Resistance"
+      ],
+      "distractors": [
+        "Strength",
+        "Healing",
+        "Regeneration"
+      ],
+      "fillIn": true,
+      "explanation": "While it works you can even swim in lava unharmed.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-014",
+      "difficulty": "hard",
+      "prompt": "Which job does a Minecraft villager take when it claims a blast furnace?",
+      "answer": "Armorer",
+      "aliases": [
+        "Armourer"
+      ],
+      "distractors": [
+        "Toolsmith",
+        "Butcher",
+        "Cleric"
+      ],
+      "fillIn": true,
+      "explanation": "This villager buys coal and sells armor for emeralds.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-015",
+      "difficulty": "hard",
+      "prompt": "Which job does a Minecraft villager take when it claims a stonecutter?",
+      "answer": "Mason",
+      "aliases": [
+        "Stone mason",
+        "Stonemason"
+      ],
+      "distractors": [
+        "Toolsmith",
+        "Fletcher",
+        "Cartographer"
+      ],
+      "fillIn": true,
+      "explanation": "This villager buys clay balls and sells bricks and terracotta.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-016",
+      "difficulty": "hard",
+      "prompt": "Which job does a Minecraft villager take when it claims a barrel?",
+      "answer": "Fisherman",
+      "aliases": [],
+      "distractors": [
+        "Farmer",
+        "Leatherworker",
+        "Butcher"
+      ],
+      "fillIn": true,
+      "explanation": "This villager buys string and raw fish.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-017",
+      "difficulty": "hard",
+      "prompt": "What does a Minecraft villager become if it is struck by lightning?",
+      "answer": "Witch",
+      "aliases": [
+        "A witch"
+      ],
+      "distractors": [
+        "Pillager",
+        "Evoker",
+        "Zombie Villager"
+      ],
+      "fillIn": true,
+      "explanation": "There is no way to change it back into a villager.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-018",
+      "difficulty": "hard",
+      "prompt": "Which rare Minecraft biome, covered in mycelium, has no monsters spawning naturally on its surface?",
+      "answer": "Mushroom Fields",
+      "aliases": [
+        "Mushroom Island",
+        "Mushroom Field",
+        "Mushroom Islands"
+      ],
+      "distractors": [
+        "Badlands",
+        "Old Growth Taiga",
+        "Lush Caves"
+      ],
+      "fillIn": true,
+      "explanation": "It is usually an island, far out in the ocean.",
+      "tags": [
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-h-019",
+      "difficulty": "hard",
+      "prompt": "What does an ordinary skeleton turn into if it is left inside powder snow in Minecraft?",
+      "answer": "Stray",
+      "aliases": [],
+      "distractors": [
+        "Husk",
+        "Bogged",
+        "Wither Skeleton"
+      ],
+      "fillIn": false,
+      "explanation": "The new mob shoots arrows that slow you down.",
+      "tags": [
+        "mobs",
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-h-020",
+      "difficulty": "hard",
+      "prompt": "What does a hoglin turn into if you bring it from the Nether to the Minecraft Overworld?",
+      "answer": "Zoglin",
+      "aliases": [],
+      "distractors": [
+        "Ravager",
+        "Pig",
+        "Zombified Piglin"
+      ],
+      "fillIn": false,
+      "explanation": "The changed animal attacks almost everything it meets.",
+      "tags": [
+        "mobs",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-h-021",
+      "difficulty": "hard",
+      "prompt": "What is the exchange of gold ingots for random items with piglins called in Minecraft?",
+      "answer": "Bartering",
+      "aliases": [
+        "Barter"
+      ],
+      "distractors": [
+        "Smithing",
+        "Enchanting",
+        "Raiding"
+      ],
+      "fillIn": true,
+      "explanation": "The piglin inspects the ingot for a few seconds, then tosses something back.",
+      "tags": [
+        "mobs",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-h-022",
+      "difficulty": "hard",
+      "prompt": "How can you get a creeper to drop a music disc in Minecraft?",
+      "answer": "Have a skeleton shoot it",
+      "aliases": [],
+      "distractors": [
+        "Trap it in a boat",
+        "Feed it gunpowder",
+        "Lead it to a jukebox"
+      ],
+      "fillIn": false,
+      "explanation": "The final hit has to come from the archer's arrow, not from you.",
+      "tags": [
+        "music",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-023",
+      "difficulty": "hard",
+      "prompt": "Which black flower appears where the Wither defeats another mob in Minecraft?",
+      "answer": "Wither Rose",
+      "aliases": [],
+      "distractors": [
+        "Torchflower",
+        "Allium",
+        "Wither Skeleton Skull"
+      ],
+      "fillIn": true,
+      "explanation": "Touching it hurts, and it can be crafted into black dye.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-024",
+      "difficulty": "hard",
+      "prompt": "Which block, lit beneath a Minecraft beehive, lets you take honey without angering the bees?",
+      "answer": "Campfire",
+      "aliases": [
+        "Camp fire"
+      ],
+      "distractors": [
+        "Jack o'Lantern",
+        "Glowstone",
+        "Redstone Lamp"
+      ],
+      "fillIn": true,
+      "explanation": "Its smoke keeps the bees calm.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-025",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft block has a face that watches for changes in the block in front of it?",
+      "answer": "Observer",
+      "aliases": [
+        "Observer block"
+      ],
+      "distractors": [
+        "Sculk Sensor",
+        "Daylight Detector",
+        "Target"
+      ],
+      "fillIn": true,
+      "explanation": "It sends out a very short power pulse whenever it spots one.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Nether mineral is needed to craft observers, comparators and daylight detectors in Minecraft?",
+      "answer": "Nether Quartz",
+      "aliases": [
+        "Quartz"
+      ],
+      "distractors": [
+        "Glowstone Dust",
+        "Netherite Scrap",
+        "Blaze Powder"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from white-flecked ore in the netherrack.",
+      "tags": [
+        "redstone",
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft block gives a stronger power signal the closer an arrow lands to its center?",
+      "answer": "Target",
+      "aliases": [
+        "Target block"
+      ],
+      "distractors": [
+        "Observer",
+        "Lightning Rod",
+        "Note Block"
+      ],
+      "fillIn": true,
+      "explanation": "It is made from a hay bale and four pieces of redstone dust.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-h-028",
+      "difficulty": "hard",
+      "prompt": "How many blocks can a full-strength signal travel along Minecraft circuit dust before it dies out?",
+      "answer": "15",
+      "aliases": [],
+      "distractors": [
+        "8",
+        "12",
+        "20"
+      ],
+      "fillIn": false,
+      "explanation": "The signal gets one step weaker with every block of dust.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-h-029",
+      "difficulty": "hard",
+      "prompt": "Which sticky-looking Minecraft block will not stick to a slime block when pistons move them?",
+      "answer": "Honey Block",
+      "aliases": [
+        "Honey"
+      ],
+      "distractors": [
+        "Hay Bale",
+        "Clay",
+        "Wet Sponge"
+      ],
+      "fillIn": true,
+      "explanation": "Players can slide slowly down its sides.",
+      "tags": [
+        "redstone",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-h-030",
+      "difficulty": "hard",
+      "prompt": "Which small Minecraft mob pops out when you break an infested stone block?",
+      "answer": "Silverfish",
+      "aliases": [
+        "Silver fish"
+      ],
+      "distractors": [
+        "Endermite",
+        "Cave Spider",
+        "Bat"
+      ],
+      "fillIn": true,
+      "explanation": "Strongholds have some of these blocks hidden in their walls.",
+      "tags": [
+        "structures",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-031",
+      "difficulty": "hard",
+      "prompt": "Which poisonous mob comes from the spawners inside abandoned mineshafts in Minecraft?",
+      "answer": "Cave Spider",
+      "aliases": [
+        "Cave spiders"
+      ],
+      "distractors": [
+        "Silverfish",
+        "Witch",
+        "Slime"
+      ],
+      "fillIn": true,
+      "explanation": "It is small enough to fit through a gap half a block high.",
+      "tags": [
+        "structures",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-032",
+      "difficulty": "hard",
+      "prompt": "Which snowy Minecraft structure sometimes hides a basement with a zombie villager in a cell?",
+      "answer": "Igloo",
+      "aliases": [
+        "Igloos"
+      ],
+      "distractors": [
+        "Swamp Hut",
+        "Pillager Outpost",
+        "Trail Ruins"
+      ],
+      "fillIn": true,
+      "explanation": "The way down is a trapdoor hidden under the carpet.",
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-h-033",
+      "difficulty": "hard",
+      "prompt": "Which villager sells maps that lead to woodland mansions in Minecraft?",
+      "answer": "Cartographer",
+      "aliases": [
+        "Cartographer villager",
+        "Map maker"
+      ],
+      "distractors": [
+        "Librarian",
+        "Cleric",
+        "Fletcher"
+      ],
+      "fillIn": true,
+      "explanation": "The same villager also sells maps to ocean monuments.",
+      "tags": [
+        "structures",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-034",
+      "difficulty": "hard",
+      "prompt": "Where in Minecraft can you find an elytra hanging in an item frame?",
+      "answer": "End Ship",
+      "aliases": [
+        "End City ship",
+        "End ships"
+      ],
+      "distractors": [
+        "Shipwreck",
+        "Ancient City",
+        "Bastion Remnant"
+      ],
+      "fillIn": true,
+      "explanation": "A dragon's head is mounted on the front of the same structure.",
+      "tags": [
+        "structures",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-h-035",
+      "difficulty": "hard",
+      "prompt": "In which Nether structure do piglin brutes guard the treasure in Minecraft?",
+      "answer": "Bastion Remnant",
+      "aliases": [
+        "Bastion",
+        "Bastion Remnants"
+      ],
+      "distractors": [
+        "Nether Fortress",
+        "Ruined Portal",
+        "Stronghold"
+      ],
+      "fillIn": true,
+      "explanation": "Wearing gold does not calm these guards.",
+      "tags": [
+        "structures",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-036",
+      "difficulty": "hard",
+      "prompt": "Which metal are lightning rods and spyglasses made with in Minecraft?",
+      "answer": "Copper",
+      "aliases": [
+        "Copper ingots",
+        "Copper ingot"
+      ],
+      "distractors": [
+        "Iron",
+        "Gold",
+        "Netherite"
+      ],
+      "fillIn": true,
+      "explanation": "Blocks of this metal slowly turn green in the open air.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-h-037",
+      "difficulty": "hard",
+      "prompt": "Which plant scares hoglins away in Minecraft?",
+      "answer": "Warped Fungus",
+      "aliases": [
+        "Warped fungi"
+      ],
+      "distractors": [
+        "Crimson Fungus",
+        "Nether Wart",
+        "Wither Rose"
+      ],
+      "fillIn": true,
+      "explanation": "It even works when it is planted in a flower pot.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-038",
+      "difficulty": "hard",
+      "prompt": "What nickname did players give the broken landscape at the distant edges of early Java Edition worlds in Minecraft?",
+      "answer": "The Far Lands",
+      "aliases": [],
+      "distractors": [
+        "The Void",
+        "The Overworld",
+        "The Outer Islands"
+      ],
+      "fillIn": false,
+      "explanation": "A change to world generation in Beta 1.8 removed it in 2011.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-h-039",
+      "difficulty": "hard",
+      "prompt": "Who took over from Markus Persson as Minecraft's lead designer in December 2011?",
+      "answer": "Jens Bergensten",
+      "aliases": [
+        "Jeb",
+        "Bergensten",
+        "Jens Jeb Bergensten"
+      ],
+      "distractors": [
+        "Jakob Porsér",
+        "Carl Manneh",
+        "Daniel Rosenfeld"
+      ],
+      "fillIn": true,
+      "explanation": "He had joined Mojang the year before.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-h-040",
+      "difficulty": "hard",
+      "prompt": "Which animals gave Minecraft's Java Edition 1.6 update of 2013 its name?",
+      "answer": "Horses",
+      "aliases": [
+        "Horse"
+      ],
+      "distractors": [
+        "Bees",
+        "Foxes",
+        "Wolves"
+      ],
+      "fillIn": true,
+      "explanation": "It also added donkeys, mules and leads.",
+      "tags": [
+        "history",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-h-041",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft update was so big that it was released in two halves during 2021?",
+      "answer": "Caves & Cliffs",
+      "aliases": [
+        "Caves and Cliffs",
+        "Caves Cliffs"
+      ],
+      "distractors": [
+        "Trails & Tales",
+        "Village & Pillage",
+        "The Wild Update"
+      ],
+      "fillIn": true,
+      "explanation": "The first half added axolotls and goats, and the second reshaped the mountains.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-h-042",
+      "difficulty": "hard",
+      "prompt": "Which effect does an elder guardian give to slow down your digging in Minecraft?",
+      "answer": "Mining Fatigue",
+      "aliases": [],
+      "distractors": [
+        "Slowness",
+        "Weakness",
+        "Haste"
+      ],
+      "fillIn": true,
+      "explanation": "The mob's ghostly image flashes up on the screen as the effect strikes.",
+      "tags": [
+        "mobs",
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-043",
+      "difficulty": "hard",
+      "prompt": "Which effect do shulker bullets give to a Minecraft player?",
+      "answer": "Levitation",
+      "aliases": [
+        "Levitate"
+      ],
+      "distractors": [
+        "Slowness",
+        "Blindness",
+        "Poison"
+      ],
+      "fillIn": true,
+      "explanation": "The danger is often the fall when the effect ends.",
+      "tags": [
+        "mobs",
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-044",
+      "difficulty": "hard",
+      "prompt": "Which rare snowy Minecraft biome is covered in tall towers of packed ice?",
+      "answer": "Ice Spikes",
+      "aliases": [
+        "Ice Plains Spikes",
+        "Ice Spike"
+      ],
+      "distractors": [
+        "Frozen Peaks",
+        "Snowy Taiga",
+        "Grove"
+      ],
+      "fillIn": true,
+      "explanation": "Packed ice, unlike ordinary ice, does not melt near lights.",
+      "tags": [
+        "biomes"
+      ]
+    },
+    {
+      "id": "mine-h-045",
+      "difficulty": "hard",
+      "prompt": "Which blue-green Nether forest is full of endermen in Minecraft?",
+      "answer": "Warped Forest",
+      "aliases": [],
+      "distractors": [
+        "Crimson Forest",
+        "Soul Sand Valley",
+        "Nether Wastes"
+      ],
+      "fillIn": true,
+      "explanation": "Its huge fungi glow with shroomlights.",
+      "tags": [
+        "biomes",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-h-046",
+      "difficulty": "hard",
+      "prompt": "What do you get by smelting ancient debris in Minecraft?",
+      "answer": "Netherite scrap",
+      "aliases": [
+        "Netherite scraps"
+      ],
+      "distractors": [
+        "Netherite ingot",
+        "Gold nugget",
+        "Copper ingot"
+      ],
+      "fillIn": true,
+      "explanation": "Four pieces are combined with four gold ingots to make an ingot.",
+      "tags": [
+        "crafting",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-h-047",
+      "difficulty": "hard",
+      "prompt": "Which item repairs worn-out elytra on a Minecraft anvil?",
+      "answer": "Phantom membrane",
+      "aliases": [
+        "Phantom membranes"
+      ],
+      "distractors": [
+        "Leather",
+        "Feather",
+        "Shulker shell"
+      ],
+      "fillIn": true,
+      "explanation": "Elytra never vanish from wear; they simply stop working until they are mended.",
+      "tags": [
+        "items"
+      ]
+    },
+    {
+      "id": "mine-h-048",
+      "difficulty": "hard",
+      "prompt": "Which block creates a whirlpool of bubbles that drags you down when placed underwater in Minecraft?",
+      "answer": "Magma block",
+      "aliases": [
+        "Magma"
+      ],
+      "distractors": [
+        "Soul Sand",
+        "Obsidian",
+        "Sea Lantern"
+      ],
+      "fillIn": true,
+      "explanation": "Swimmers can also refill their air in the bubbles.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-h-049",
+      "difficulty": "hard",
+      "prompt": "Which Minecraft curse stops you from taking off a piece of armor?",
+      "answer": "Curse of Binding",
+      "aliases": [
+        "Binding",
+        "Binding Curse"
+      ],
+      "distractors": [
+        "Curse of Vanishing",
+        "Thorns",
+        "Soul Speed"
+      ],
+      "fillIn": true,
+      "explanation": "You are stuck with it in Survival until it wears out or you are defeated.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-h-050",
+      "difficulty": "hard",
+      "prompt": "Which trident enchantment launches a Minecraft player forward in water or rain?",
+      "answer": "Riptide",
+      "aliases": [],
+      "distractors": [
+        "Loyalty",
+        "Channeling",
+        "Impaling"
+      ],
+      "fillIn": true,
+      "explanation": "The trident stays in your hand, because this enchantment prevents a normal throw.",
+      "tags": [
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-x-001",
+      "difficulty": "expert",
+      "prompt": "Which leg armor enchantment is found only in Ancient City chests in Minecraft?",
+      "answer": "Swift Sneak",
+      "aliases": [],
+      "distractors": [
+        "Soul Speed",
+        "Depth Strider",
+        "Feather Falling"
+      ],
+      "fillIn": true,
+      "explanation": "It lets you move faster while crouching.",
+      "tags": [
+        "magic",
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-x-002",
+      "difficulty": "expert",
+      "prompt": "Which name on a name tag makes a Minecraft vindicator attack almost every mob in sight?",
+      "answer": "Johnny",
+      "aliases": [
+        "Johnnie"
+      ],
+      "distractors": [
+        "Toast",
+        "Grumm",
+        "Dinnerbone"
+      ],
+      "fillIn": true,
+      "explanation": "The other illagers are left alone.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-003",
+      "difficulty": "expert",
+      "prompt": "Which name gives any Minecraft rabbit a special black and white coat?",
+      "answer": "Toast",
+      "aliases": [],
+      "distractors": [
+        "Johnny",
+        "Grumm",
+        "Dinnerbone"
+      ],
+      "fillIn": true,
+      "explanation": "It was added in memory of a real pet rabbit that had gone missing.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-004",
+      "difficulty": "expert",
+      "prompt": "How many different delay settings does a repeater have in Minecraft?",
+      "answer": "4",
+      "aliases": [],
+      "distractors": [
+        "2",
+        "3",
+        "5"
+      ],
+      "fillIn": false,
+      "explanation": "Each click on the repeater moves it to the next setting.",
+      "tags": [
+        "redstone"
+      ]
+    },
+    {
+      "id": "mine-x-005",
+      "difficulty": "expert",
+      "prompt": "Which Minecraft block blocks light completely even though you can see through it?",
+      "answer": "Tinted glass",
+      "aliases": [],
+      "distractors": [
+        "Black Stained Glass",
+        "Packed Ice",
+        "Honey Block"
+      ],
+      "fillIn": true,
+      "explanation": "It is made from amethyst shards and glass, and it drops itself when broken.",
+      "tags": [
+        "blocks",
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-x-006",
+      "difficulty": "expert",
+      "prompt": "What do nine blocks of packed ice make on a Minecraft crafting table?",
+      "answer": "Blue ice",
+      "aliases": [],
+      "distractors": [
+        "Frosted Ice",
+        "Powder Snow",
+        "Snow Block"
+      ],
+      "fillIn": true,
+      "explanation": "Boats slide even faster on it than on the ice it is made from.",
+      "tags": [
+        "blocks",
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-x-007",
+      "difficulty": "expert",
+      "prompt": "What is the nickname of Minecraft's Java Edition 1.8 update of 2014, which added ocean monuments and rabbits?",
+      "answer": "Bountiful Update",
+      "aliases": [
+        "The Bountiful Update"
+      ],
+      "distractors": [
+        "Combat Update",
+        "Horse Update",
+        "Pretty Scary Update"
+      ],
+      "fillIn": true,
+      "explanation": "Slime blocks and armor stands arrived in it too.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-008",
+      "difficulty": "expert",
+      "prompt": "On which Sony Ericsson phone did Minecraft: Pocket Edition make its debut in 2011?",
+      "answer": "Xperia Play",
+      "aliases": [
+        "Sony Ericsson Xperia Play",
+        "Sony Xperia Play"
+      ],
+      "distractors": [
+        "Xperia Arc",
+        "Xperia Mini",
+        "Xperia Neo"
+      ],
+      "fillIn": true,
+      "explanation": "Other Android devices got the game in October of that year.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-009",
+      "difficulty": "expert",
+      "prompt": "In which city was the full version of Minecraft launched at a fan convention in November 2011?",
+      "answer": "Las Vegas",
+      "aliases": [
+        "Vegas"
+      ],
+      "distractors": [
+        "Stockholm",
+        "Orlando",
+        "London"
+      ],
+      "fillIn": true,
+      "explanation": "The event was the first full MineCon.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-010",
+      "difficulty": "expert",
+      "prompt": "Which former colleague joined Markus Persson in 2010 to turn Mojang into a company?",
+      "answer": "Jakob Porsér",
+      "aliases": [
+        "Porsér",
+        "Jakob Porser",
+        "Porser"
+      ],
+      "distractors": [
+        "Jens Bergensten",
+        "Aaron Cherof",
+        "Daniel Rosenfeld"
+      ],
+      "fillIn": true,
+      "explanation": "He went on to develop Scrolls, the studio's digital card game.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-011",
+      "difficulty": "expert",
+      "prompt": "Which 2009 block-digging game by Zachtronics was a key inspiration for Minecraft?",
+      "answer": "Infiniminer",
+      "aliases": [],
+      "distractors": [
+        "Dwarf Fortress",
+        "Terraria",
+        "SpaceChem"
+      ],
+      "fillIn": true,
+      "explanation": "Markus Persson wanted his own game to have more role-playing elements.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-012",
+      "difficulty": "expert",
+      "prompt": "How many blocks of TNT are in the trap under a Minecraft desert pyramid?",
+      "answer": "9",
+      "aliases": [],
+      "distractors": [
+        "4",
+        "6",
+        "16"
+      ],
+      "fillIn": false,
+      "explanation": "They sit below a stone pressure plate in the room with the treasure chests.",
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-x-013",
+      "difficulty": "expert",
+      "prompt": "Which rare food is used with paper to craft the Minecraft banner pattern called Thing?",
+      "answer": "Enchanted golden apple",
+      "aliases": [
+        "Notch apple",
+        "God apple",
+        "Enchanted apple"
+      ],
+      "distractors": [
+        "Golden apple",
+        "Golden carrot",
+        "Chorus fruit"
+      ],
+      "fillIn": true,
+      "explanation": "The pattern is a picture of the old Mojang logo.",
+      "tags": [
+        "crafting",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-x-014",
+      "difficulty": "expert",
+      "prompt": "Which flower is used with paper to craft the Flower Charge banner pattern in Minecraft?",
+      "answer": "Oxeye daisy",
+      "aliases": [
+        "Ox-eye daisy",
+        "Oxeye",
+        "Daisy"
+      ],
+      "distractors": [
+        "Azure bluet",
+        "Cornflower",
+        "Lily of the valley"
+      ],
+      "fillIn": true,
+      "explanation": "Banner patterns are used in a loom, and they are not used up.",
+      "tags": [
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-x-015",
+      "difficulty": "expert",
+      "prompt": "Which Minecraft music disc is crafted from nine fragments found in Ancient Cities?",
+      "answer": "5",
+      "aliases": [
+        "Disc 5",
+        "Music Disc 5"
+      ],
+      "distractors": [
+        "11",
+        "13",
+        "Ward"
+      ],
+      "fillIn": false,
+      "explanation": "The others are found, traded or dropped whole rather than pieced together.",
+      "tags": [
+        "music",
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-x-016",
+      "difficulty": "expert",
+      "prompt": "Which Minecraft music disc turns up only in the chests of bastion remnants?",
+      "answer": "Pigstep",
+      "aliases": [
+        "Pig step"
+      ],
+      "distractors": [
+        "Otherside",
+        "Relic",
+        "Mellohi"
+      ],
+      "fillIn": true,
+      "explanation": "It was added in 2020 with the Nether Update.",
+      "tags": [
+        "music",
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-x-017",
+      "difficulty": "expert",
+      "prompt": "Which Minecraft music disc can be uncovered by brushing suspicious gravel in trail ruins?",
+      "answer": "Relic",
+      "aliases": [],
+      "distractors": [
+        "Otherside",
+        "Pigstep",
+        "Creator"
+      ],
+      "fillIn": true,
+      "explanation": "It was written by Aaron Cherof for the Trails & Tales update.",
+      "tags": [
+        "music",
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-x-018",
+      "difficulty": "expert",
+      "prompt": "Which instrument does a Minecraft note block play when it sits on a pumpkin?",
+      "answer": "Didgeridoo",
+      "aliases": [
+        "Didjeridu",
+        "Didgeridoos"
+      ],
+      "distractors": [
+        "Flute",
+        "Banjo",
+        "Cow bell"
+      ],
+      "fillIn": true,
+      "explanation": "The block underneath decides the sound, and clicking changes the pitch.",
+      "tags": [
+        "music",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-x-019",
+      "difficulty": "expert",
+      "prompt": "Which instrument does a Minecraft note block play when it sits on a hay bale?",
+      "answer": "Banjo",
+      "aliases": [],
+      "distractors": [
+        "Guitar",
+        "Flute",
+        "Xylophone"
+      ],
+      "fillIn": true,
+      "explanation": "Wool underneath gives a guitar sound instead.",
+      "tags": [
+        "music",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-x-020",
+      "difficulty": "expert",
+      "prompt": "Which of these is the name of one of the goat horn sounds in Minecraft?",
+      "answer": "Ponder",
+      "aliases": [],
+      "distractors": [
+        "Chirp",
+        "Stal",
+        "Wait"
+      ],
+      "fillIn": false,
+      "explanation": "Others include Sing, Seek and Feel.",
+      "tags": [
+        "music",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-x-021",
+      "difficulty": "expert",
+      "prompt": "Which composer wrote new music for the 2020 Nether Update of Minecraft?",
+      "answer": "Lena Raine",
+      "aliases": [
+        "Raine"
+      ],
+      "distractors": [
+        "Kumi Tanioka",
+        "Aaron Cherof",
+        "Gareth Coker"
+      ],
+      "fillIn": true,
+      "explanation": "She is also known for the soundtrack of the game Celeste.",
+      "tags": [
+        "music",
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-022",
+      "difficulty": "expert",
+      "prompt": "Which sculk block does the Warden always leave behind when it is defeated in Minecraft?",
+      "answer": "Sculk Catalyst",
+      "aliases": [
+        "Catalyst"
+      ],
+      "distractors": [
+        "Sculk Sensor",
+        "Sculk Shrieker",
+        "Sculk Vein"
+      ],
+      "fillIn": true,
+      "explanation": "When mobs are defeated near this block, sculk spreads over the ground.",
+      "tags": [
+        "mobs",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-x-023",
+      "difficulty": "expert",
+      "prompt": "Which large Minecraft raid beast drops a saddle when a player defeats it?",
+      "answer": "Ravager",
+      "aliases": [
+        "Ravagers",
+        "Illager Beast"
+      ],
+      "distractors": [
+        "Hoglin",
+        "Zoglin",
+        "Camel"
+      ],
+      "fillIn": true,
+      "explanation": "Its roar knocks back everyone standing close by.",
+      "tags": [
+        "mobs",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-x-024",
+      "difficulty": "expert",
+      "prompt": "What do you put under a Minecraft campfire to make its smoke rise much higher?",
+      "answer": "Hay bale",
+      "aliases": [
+        "Hay",
+        "Hay block",
+        "Hay bales"
+      ],
+      "distractors": [
+        "Soul Sand",
+        "Magma Block",
+        "Sponge"
+      ],
+      "fillIn": true,
+      "explanation": "This turns the campfire into a signal fire.",
+      "tags": [
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-x-025",
+      "difficulty": "expert",
+      "prompt": "Which flower grows naturally only in swamps in Minecraft?",
+      "answer": "Blue orchid",
+      "aliases": [
+        "Orchid"
+      ],
+      "distractors": [
+        "Cornflower",
+        "Allium",
+        "Azure bluet"
+      ],
+      "fillIn": true,
+      "explanation": "It can be made into light blue dye.",
+      "tags": [
+        "biomes",
+        "blocks"
+      ]
+    },
+    {
+      "id": "mine-x-026",
+      "difficulty": "expert",
+      "prompt": "Which gray, ash-filled Nether biome is the best place to find magma cubes in Minecraft?",
+      "answer": "Basalt Deltas",
+      "aliases": [
+        "Basalt Delta"
+      ],
+      "distractors": [
+        "Soul Sand Valley",
+        "Nether Wastes",
+        "Crimson Forest"
+      ],
+      "fillIn": true,
+      "explanation": "Its ground is a jumble of basalt, blackstone and small pools of lava.",
+      "tags": [
+        "biomes",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-x-027",
+      "difficulty": "expert",
+      "prompt": "Which white stone forms the middle layer of an amethyst geode in Minecraft?",
+      "answer": "Calcite",
+      "aliases": [],
+      "distractors": [
+        "Diorite",
+        "Dripstone",
+        "Quartz"
+      ],
+      "fillIn": true,
+      "explanation": "The layer outside it is smooth basalt.",
+      "tags": [
+        "blocks",
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-x-028",
+      "difficulty": "expert",
+      "prompt": "What in the sky affects how many slimes appear in Minecraft swamps?",
+      "answer": "The phase of the moon",
+      "aliases": [],
+      "distractors": [
+        "The number of stars",
+        "The height of the sun",
+        "The shape of the clouds"
+      ],
+      "fillIn": false,
+      "explanation": "They are most common at full moon and stay away at new moon.",
+      "tags": [
+        "biomes",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-029",
+      "difficulty": "expert",
+      "prompt": "Which tiny purple Minecraft mob sometimes appears after a player teleports by throwing something?",
+      "answer": "Endermite",
+      "aliases": [
+        "Endermites"
+      ],
+      "distractors": [
+        "Silverfish",
+        "Vex",
+        "Bat"
+      ],
+      "fillIn": false,
+      "explanation": "Endermen attack it on sight.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-030",
+      "difficulty": "expert",
+      "prompt": "Which animal, left by lightning, sets off a Minecraft trap of four mounted archers?",
+      "answer": "Skeleton Horse",
+      "aliases": [
+        "Skeletal horse",
+        "Skeleton horses"
+      ],
+      "distractors": [
+        "Mule",
+        "Donkey",
+        "Llama"
+      ],
+      "fillIn": true,
+      "explanation": "Once its rider is gone, a player can ride it.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-031",
+      "difficulty": "expert",
+      "prompt": "What color does an evoker turn a blue sheep in Minecraft?",
+      "answer": "Red",
+      "aliases": [],
+      "distractors": [
+        "Green",
+        "Black",
+        "Purple"
+      ],
+      "fillIn": true,
+      "explanation": "The spell and its strange sound are a joke about the priests in Age of Empires.",
+      "tags": [
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-032",
+      "difficulty": "expert",
+      "prompt": "What does a baby turtle leave behind when it grows up in Minecraft?",
+      "answer": "Turtle scute",
+      "aliases": [
+        "Scute",
+        "Scutes"
+      ],
+      "distractors": [
+        "Turtle egg",
+        "Nautilus shell",
+        "Seagrass"
+      ],
+      "fillIn": true,
+      "explanation": "Five of them make a turtle shell helmet.",
+      "tags": [
+        "mobs",
+        "items"
+      ]
+    },
+    {
+      "id": "mine-x-033",
+      "difficulty": "expert",
+      "prompt": "Which Minecraft animal provides the material used to make wolf armor?",
+      "answer": "Armadillo",
+      "aliases": [
+        "Armadillos"
+      ],
+      "distractors": [
+        "Turtle",
+        "Goat",
+        "Sniffer"
+      ],
+      "fillIn": true,
+      "explanation": "Use a brush on it to collect one straight away.",
+      "tags": [
+        "crafting",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-034",
+      "difficulty": "expert",
+      "prompt": "Which rare block is joined to a breeze rod to craft a mace in Minecraft?",
+      "answer": "Heavy Core",
+      "aliases": [],
+      "distractors": [
+        "Lodestone",
+        "Creaking Heart",
+        "Netherite Block"
+      ],
+      "fillIn": true,
+      "explanation": "It comes from ominous vaults in trial chambers.",
+      "tags": [
+        "crafting",
+        "structures"
+      ]
+    },
+    {
+      "id": "mine-x-035",
+      "difficulty": "expert",
+      "prompt": "Sniffers in Minecraft dig up pitcher pods and the seeds of which other ancient flower?",
+      "answer": "Torchflower",
+      "aliases": [
+        "Torch flower"
+      ],
+      "distractors": [
+        "Wither Rose",
+        "Sunflower",
+        "Spore Blossom"
+      ],
+      "fillIn": true,
+      "explanation": "It can be crafted into orange dye.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Minecraft item, made with eight echo shards, points to the place where you were last defeated?",
+      "answer": "Recovery compass",
+      "aliases": [],
+      "distractors": [
+        "Lodestone compass",
+        "Explorer map",
+        "Eye of Ender"
+      ],
+      "fillIn": true,
+      "explanation": "The shards come from chests in Ancient Cities.",
+      "tags": [
+        "items",
+        "crafting"
+      ]
+    },
+    {
+      "id": "mine-x-037",
+      "difficulty": "expert",
+      "prompt": "Which glowing block appears when a frog eats a small magma cube in Minecraft?",
+      "answer": "Froglight",
+      "aliases": [
+        "Frog light",
+        "Froglights"
+      ],
+      "distractors": [
+        "Shroomlight",
+        "Sea Lantern",
+        "Glowstone"
+      ],
+      "fillIn": true,
+      "explanation": "There are three colors, and the type of frog decides which one you get.",
+      "tags": [
+        "blocks",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-038",
+      "difficulty": "expert",
+      "prompt": "Which harmful effect does drinking a honey bottle remove in Minecraft?",
+      "answer": "Poison",
+      "aliases": [],
+      "distractors": [
+        "Wither",
+        "Hunger",
+        "Weakness"
+      ],
+      "fillIn": true,
+      "explanation": "Unlike milk, it leaves your other effects alone.",
+      "tags": [
+        "items",
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-x-039",
+      "difficulty": "expert",
+      "prompt": "What do you give a dancing allay in Minecraft to make it split into two?",
+      "answer": "Amethyst shard",
+      "aliases": [
+        "Amethyst",
+        "Amethyst shards"
+      ],
+      "distractors": [
+        "Echo shard",
+        "Glow berries",
+        "Emerald"
+      ],
+      "fillIn": true,
+      "explanation": "A jukebox has to be playing nearby to get it dancing.",
+      "tags": [
+        "mobs",
+        "music"
+      ]
+    },
+    {
+      "id": "mine-x-040",
+      "difficulty": "expert",
+      "prompt": "What does the dragon egg do when a Minecraft player tries to mine it by hand?",
+      "answer": "It teleports away",
+      "aliases": [
+        "Teleports"
+      ],
+      "distractors": [
+        "It hatches",
+        "It explodes",
+        "It turns to obsidian"
+      ],
+      "fillIn": false,
+      "explanation": "It does not go far, and dropping it onto a torch turns it into an item.",
+      "tags": [
+        "blocks",
+        "dimensions"
+      ]
+    },
+    {
+      "id": "mine-x-041",
+      "difficulty": "expert",
+      "prompt": "The strange letters on Minecraft's enchanting table come from which older video game series?",
+      "answer": "Commander Keen",
+      "aliases": [],
+      "distractors": [
+        "Doom",
+        "Ultima",
+        "Myst"
+      ],
+      "fillIn": true,
+      "explanation": "The script is called the Standard Galactic Alphabet.",
+      "tags": [
+        "magic",
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-042",
+      "difficulty": "expert",
+      "prompt": "On which online forum did Markus Persson release the first public version of Minecraft in May 2009?",
+      "answer": "TIGSource",
+      "aliases": [
+        "TIGSource forums",
+        "The Independent Gaming Source",
+        "TIG Source"
+      ],
+      "distractors": [
+        "Something Awful",
+        "NeoGAF",
+        "Newgrounds"
+      ],
+      "fillIn": true,
+      "explanation": "It is a community for independent game developers.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-043",
+      "difficulty": "expert",
+      "prompt": "What subtitle did Minecraft briefly have in May 2009, before the name was shortened?",
+      "answer": "Order of the Stone",
+      "aliases": [
+        "The Order of the Stone"
+      ],
+      "distractors": [
+        "Assembly Required",
+        "A Block and a Hard Place",
+        "The Last Place You Look"
+      ],
+      "fillIn": true,
+      "explanation": "It was a nod to a webcomic called The Order of the Stick.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-044",
+      "difficulty": "expert",
+      "prompt": "Which 2010 development phase of Minecraft introduced worlds without fixed borders?",
+      "answer": "Infdev",
+      "aliases": [
+        "Infinite development"
+      ],
+      "distractors": [
+        "Indev",
+        "Classic",
+        "Survival Test"
+      ],
+      "fillIn": false,
+      "explanation": "The name is short for infinite development.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-045",
+      "difficulty": "expert",
+      "prompt": "What is the nickname of Minecraft's Java Edition 1.12 update of 2017, which added concrete and parrots?",
+      "answer": "World of Color Update",
+      "aliases": [
+        "World of Color",
+        "World of Colour Update",
+        "World of Colour"
+      ],
+      "distractors": [
+        "Bountiful Update",
+        "Exploration Update",
+        "Buzzy Bees"
+      ],
+      "fillIn": true,
+      "explanation": "It also gave the older wool and terracotta blocks brighter shades.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-046",
+      "difficulty": "expert",
+      "prompt": "What is the nickname of Minecraft's Java Edition 1.11 update of 2016, which added llamas and shulker boxes?",
+      "answer": "Exploration Update",
+      "aliases": [
+        "The Exploration Update"
+      ],
+      "distractors": [
+        "Adventure Update",
+        "Combat Update",
+        "Update Aquatic"
+      ],
+      "fillIn": true,
+      "explanation": "Woodland mansions made their first appearance in it.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-047",
+      "difficulty": "expert",
+      "prompt": "What does the Swedish word behind the name Mojang, Minecraft's studio, mean in English?",
+      "answer": "Gadget",
+      "aliases": [
+        "Gizmo",
+        "Thingamajig"
+      ],
+      "distractors": [
+        "Brick",
+        "Workshop",
+        "Adventure"
+      ],
+      "fillIn": false,
+      "explanation": "The word is spelled mojäng in Swedish.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "mine-x-048",
+      "difficulty": "expert",
+      "prompt": "The Creeper came from a mix-up while making the model of which Minecraft animal?",
+      "answer": "Pig",
+      "aliases": [
+        "Pigs"
+      ],
+      "distractors": [
+        "Cow",
+        "Sheep",
+        "Chicken"
+      ],
+      "fillIn": true,
+      "explanation": "The creator mixed up the length and the height, and kept the odd result.",
+      "tags": [
+        "history",
+        "mobs"
+      ]
+    },
+    {
+      "id": "mine-x-049",
+      "difficulty": "expert",
+      "prompt": "Which status effect do players earn by winning a raid in Minecraft?",
+      "answer": "Hero of the Village",
+      "aliases": [
+        "Village Hero"
+      ],
+      "distractors": [
+        "Bad Omen",
+        "Luck",
+        "Resistance"
+      ],
+      "fillIn": true,
+      "explanation": "Villagers give discounts to anyone who has it.",
+      "tags": [
+        "mobs",
+        "magic"
+      ]
+    },
+    {
+      "id": "mine-x-050",
+      "difficulty": "expert",
+      "prompt": "What is the title of the second official album of Minecraft music, released in 2013?",
+      "answer": "Volume Beta",
+      "aliases": [
+        "Minecraft Volume Beta",
+        "Beta"
+      ],
+      "distractors": [
+        "Volume Alpha",
+        "Excursions",
+        "Caves & Cliffs"
+      ],
+      "fillIn": true,
+      "explanation": "It includes music heard in the Nether, the End and Creative mode.",
+      "tags": [
+        "music",
+        "history"
+      ]
+    }
+  ]
+}

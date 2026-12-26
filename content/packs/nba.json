@@ -1,0 +1,3818 @@
+{
+  "id": "nba",
+  "name": "NBA Basketball",
+  "category": "sports",
+  "description": "Rules, teams, legends, Finals and drafts from the NBA's founding through the 2024–25 season.",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nba-e-001",
+      "difficulty": "easy",
+      "prompt": "How many players does each NBA team have on the court during play?",
+      "answer": "Five",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "fillIn": false,
+      "explanation": "Coaches may swap players in and out as often as they like when play has stopped.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-002",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, how long was each quarter of an NBA game on the game clock?",
+      "answer": "12 minutes",
+      "aliases": [],
+      "distractors": [
+        "10 minutes",
+        "15 minutes",
+        "20 minutes"
+      ],
+      "fillIn": false,
+      "explanation": "Four quarters add up to 48 minutes, not counting any overtime.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-003",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 NBA season, how many points was a basket made from behind the arc worth?",
+      "answer": "Three",
+      "aliases": [],
+      "distractors": [
+        "One",
+        "Two",
+        "Four"
+      ],
+      "fillIn": true,
+      "explanation": "A shooter must take off from behind the line but may land on or over it.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-004",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 NBA season, how many points was each successful free throw worth?",
+      "answer": "One",
+      "aliases": [],
+      "distractors": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "fillIn": false,
+      "explanation": "Free throws are shot unguarded from a line 15 feet from the backboard.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-005",
+      "difficulty": "easy",
+      "prompt": "How high above the floor is the rim of an NBA basket?",
+      "answer": "10 feet",
+      "aliases": [],
+      "distractors": [
+        "8 feet",
+        "9 feet",
+        "12 feet"
+      ],
+      "fillIn": false,
+      "explanation": "The ring itself is 18 inches across on the inside.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-006",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, how many personal fouls put a player out of an NBA game?",
+      "answer": "Six",
+      "aliases": [],
+      "distractors": [
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "fillIn": false,
+      "explanation": "The limit is five in US college and international basketball.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-007",
+      "difficulty": "easy",
+      "prompt": "Which violation is called on a player who takes too many steps without dribbling the ball?",
+      "answer": "Traveling",
+      "aliases": [
+        "Travel",
+        "Travelling",
+        "Walking"
+      ],
+      "distractors": [
+        "Double dribble",
+        "Backcourt violation",
+        "Offside"
+      ],
+      "fillIn": true,
+      "explanation": "The other team is given the ball.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-008",
+      "difficulty": "easy",
+      "prompt": "What is a pass that leads directly to a teammate's basket called?",
+      "answer": "Assist",
+      "aliases": [],
+      "distractors": [
+        "Steal",
+        "Block",
+        "Turnover"
+      ],
+      "fillIn": true,
+      "explanation": "The player who makes the pass gets credit for it in the statistics.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-009",
+      "difficulty": "easy",
+      "prompt": "What is it called when a player gains the ball after a missed shot?",
+      "answer": "Rebound",
+      "aliases": [],
+      "distractors": [
+        "Turnover",
+        "Steal",
+        "Outlet pass"
+      ],
+      "fillIn": true,
+      "explanation": "Statistics count offensive and defensive ones separately.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-010",
+      "difficulty": "easy",
+      "prompt": "What starts an NBA game, with the referee throwing the ball up between two opponents?",
+      "answer": "Jump ball",
+      "aliases": [
+        "Tip-off",
+        "Tipoff",
+        "Opening tip"
+      ],
+      "distractors": [
+        "Kickoff",
+        "Face-off",
+        "Throw-in"
+      ],
+      "fillIn": true,
+      "explanation": "Each of the two players tries to tap the ball to a teammate.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-011",
+      "difficulty": "easy",
+      "prompt": "Which position usually brings the ball up the court and organizes the team's attack?",
+      "answer": "Point guard",
+      "aliases": [
+        "PG"
+      ],
+      "distractors": [
+        "Center",
+        "Power forward",
+        "Small forward"
+      ],
+      "fillIn": true,
+      "explanation": "Coaches who number the positions call this one the 1.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-012",
+      "difficulty": "easy",
+      "prompt": "What is a shot that misses the rim, the net and the backboard called?",
+      "answer": "Air ball",
+      "aliases": [
+        "Airball"
+      ],
+      "distractors": [
+        "Brick",
+        "Layup",
+        "Tip-in"
+      ],
+      "fillIn": true,
+      "explanation": "Crowds often chant the words at a visiting player who shoots one.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-013",
+      "difficulty": "easy",
+      "prompt": "What is a shot that scores just as time runs out called?",
+      "answer": "Buzzer-beater",
+      "aliases": [
+        "Buzzerbeater",
+        "Buzzer beating shot"
+      ],
+      "distractors": [
+        "Alley-oop",
+        "Fadeaway",
+        "Fast break"
+      ],
+      "fillIn": true,
+      "explanation": "It counts only if the ball leaves the shooter's hand before time expires.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-e-014",
+      "difficulty": "easy",
+      "prompt": "What does the abbreviation NBA stand for?",
+      "answer": "National Basketball Association",
+      "aliases": [],
+      "distractors": [
+        "National Basketball Alliance",
+        "North American Basketball Association",
+        "National Ball Association"
+      ],
+      "fillIn": true,
+      "explanation": "The league took this name in 1949, after three seasons under another one.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-e-015",
+      "difficulty": "easy",
+      "prompt": "Which city was home to the NBA's Celtics in the 2024–25 season?",
+      "answer": "Boston",
+      "aliases": [],
+      "distractors": [
+        "Chicago",
+        "Philadelphia",
+        "Detroit"
+      ],
+      "fillIn": true,
+      "explanation": "The team was one of the founding members of the league in 1946.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-016",
+      "difficulty": "easy",
+      "prompt": "What was the name of Miami's NBA team in the 2024–25 season?",
+      "answer": "Heat",
+      "aliases": [
+        "Miami Heat",
+        "The Miami Heat"
+      ],
+      "distractors": [
+        "Magic",
+        "Hawks",
+        "Marlins"
+      ],
+      "fillIn": true,
+      "explanation": "The team began play in the 1988–89 season.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-017",
+      "difficulty": "easy",
+      "prompt": "Which two colors are most closely linked with the uniforms of the Los Angeles Lakers?",
+      "answer": "Purple and gold",
+      "aliases": [
+        "Gold and purple",
+        "Purple and yellow",
+        "Yellow and purple"
+      ],
+      "distractors": [
+        "Red and black",
+        "Green and white",
+        "Blue and orange"
+      ],
+      "fillIn": true,
+      "explanation": "The team changed to this pair from blue and white in the 1960s.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-018",
+      "difficulty": "easy",
+      "prompt": "Which Canadian city had an NBA team in the 2024–25 season?",
+      "answer": "Toronto",
+      "aliases": [],
+      "distractors": [
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "fillIn": true,
+      "explanation": "Its team joined the league in 1995.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-019",
+      "difficulty": "easy",
+      "prompt": "Which Texas city was home to the NBA's Rockets in the 2024–25 season?",
+      "answer": "Houston",
+      "aliases": [],
+      "distractors": [
+        "Dallas",
+        "San Antonio",
+        "Austin"
+      ],
+      "fillIn": true,
+      "explanation": "The team already had its name when it moved there in 1971.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-020",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, which animal was on the logo of Milwaukee's NBA team?",
+      "answer": "Deer",
+      "aliases": [
+        "Buck",
+        "Stag"
+      ],
+      "distractors": [
+        "Moose",
+        "Horse",
+        "Ram"
+      ],
+      "fillIn": true,
+      "explanation": "The team is called the Bucks, a name chosen in a contest.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-021",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, what kind of animal was the emblem of Memphis's NBA team?",
+      "answer": "Bear",
+      "aliases": [
+        "Grizzly",
+        "Grizzly bear"
+      ],
+      "distractors": [
+        "Tiger",
+        "Lion",
+        "Panther"
+      ],
+      "fillIn": true,
+      "explanation": "The team kept its name when it moved to Memphis from Canada.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-022",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, which animal was on the logo of Minnesota's NBA team?",
+      "answer": "Wolf",
+      "aliases": [
+        "Timberwolf",
+        "Timber wolf"
+      ],
+      "distractors": [
+        "Fox",
+        "Eagle",
+        "Moose"
+      ],
+      "fillIn": true,
+      "explanation": "The name came out of a public contest held in 1986, before the team first played.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-023",
+      "difficulty": "easy",
+      "prompt": "Which insect gave Charlotte's NBA team its name in the 2024–25 season?",
+      "answer": "Hornet",
+      "aliases": [],
+      "distractors": [
+        "Bee",
+        "Mosquito",
+        "Dragonfly"
+      ],
+      "fillIn": true,
+      "explanation": "A British general is said to have compared the city to a nest of them in 1780.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-024",
+      "difficulty": "easy",
+      "prompt": "Which item worn on a cowboy's boots gave San Antonio's NBA team its name when it moved there in 1973?",
+      "answer": "Spurs",
+      "aliases": [
+        "Spur"
+      ],
+      "distractors": [
+        "Buckles",
+        "Chaps",
+        "Fringe"
+      ],
+      "fillIn": true,
+      "explanation": "The team had played in Dallas and elsewhere in Texas under another name before the move.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-025",
+      "difficulty": "easy",
+      "prompt": "In which US state did the Portland Trail Blazers play their home games in the 2024–25 season?",
+      "answer": "Oregon",
+      "aliases": [],
+      "distractors": [
+        "Washington",
+        "Idaho",
+        "Colorado"
+      ],
+      "fillIn": true,
+      "explanation": "The team joined the league in 1970.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-026",
+      "difficulty": "easy",
+      "prompt": "Which year does the number in the name of the Philadelphia 76ers refer to?",
+      "answer": "1776",
+      "aliases": [],
+      "distractors": [
+        "1676",
+        "1876",
+        "1976"
+      ],
+      "fillIn": false,
+      "explanation": "The Declaration of Independence was signed in Philadelphia in that year.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-027",
+      "difficulty": "easy",
+      "prompt": "Which Florida city was home to the NBA's Magic in the 2024–25 season?",
+      "answer": "Orlando",
+      "aliases": [],
+      "distractors": [
+        "Tampa",
+        "Jacksonville",
+        "Tallahassee"
+      ],
+      "fillIn": true,
+      "explanation": "The team began play in 1989.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-028",
+      "difficulty": "easy",
+      "prompt": "In which New York borough did the Nets play their home games in the 2024–25 season?",
+      "answer": "Brooklyn",
+      "aliases": [],
+      "distractors": [
+        "Queens",
+        "Staten Island",
+        "The Bronx"
+      ],
+      "fillIn": true,
+      "explanation": "The team moved there in 2012.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-029",
+      "difficulty": "easy",
+      "prompt": "In which arena did the New York Knicks play their home games in the 2024–25 season?",
+      "answer": "Madison Square Garden",
+      "aliases": [
+        "MSG",
+        "The Garden"
+      ],
+      "distractors": [
+        "Yankee Stadium",
+        "Boston Garden",
+        "Nassau Coliseum"
+      ],
+      "fillIn": true,
+      "explanation": "The building opened in 1968 and is the fourth in New York to carry the name.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-030",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, which royal object topped the logo of Sacramento's NBA team?",
+      "answer": "Crown",
+      "aliases": [],
+      "distractors": [
+        "Throne",
+        "Scepter",
+        "Sword"
+      ],
+      "fillIn": true,
+      "explanation": "The team is called the Kings.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-031",
+      "difficulty": "easy",
+      "prompt": "How many teams played in the NBA in the 2024–25 season?",
+      "answer": "30",
+      "aliases": [],
+      "distractors": [
+        "28",
+        "29",
+        "32"
+      ],
+      "fillIn": false,
+      "explanation": "There were fifteen in each conference.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-032",
+      "difficulty": "easy",
+      "prompt": "In which US state did the Golden State Warriors play their home games in the 2024–25 season?",
+      "answer": "California",
+      "aliases": [],
+      "distractors": [
+        "Nevada",
+        "Colorado",
+        "Arizona"
+      ],
+      "fillIn": true,
+      "explanation": "The team first used the name Golden State in the 1971–72 season.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-e-033",
+      "difficulty": "easy",
+      "prompt": "Which country did center Yao Ming, a star in Houston, come from?",
+      "answer": "China",
+      "aliases": [],
+      "distractors": [
+        "Japan",
+        "South Korea",
+        "Mongolia"
+      ],
+      "fillIn": true,
+      "explanation": "Houston chose him with the first pick of the 2002 draft.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-e-034",
+      "difficulty": "easy",
+      "prompt": "With which team did Kobe Bryant spend his whole NBA career, from 1996 to 2016?",
+      "answer": "Los Angeles Lakers",
+      "aliases": [
+        "Lakers",
+        "LA Lakers"
+      ],
+      "distractors": [
+        "San Antonio Spurs",
+        "Chicago Bulls",
+        "Golden State Warriors"
+      ],
+      "fillIn": true,
+      "explanation": "The team retired both of his jersey numbers, 8 and 24, in December 2017.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-035",
+      "difficulty": "easy",
+      "prompt": "By which nickname is the Hall of Fame guard Earvin Johnson better known?",
+      "answer": "Magic",
+      "aliases": [
+        "Magic Johnson"
+      ],
+      "distractors": [
+        "Tiny",
+        "Spud",
+        "Pistol"
+      ],
+      "fillIn": true,
+      "explanation": "A Michigan sportswriter gave it to him when he was in high school.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-036",
+      "difficulty": "easy",
+      "prompt": "For which team did Larry Bird play his whole NBA career, from 1979 to 1992?",
+      "answer": "Boston Celtics",
+      "aliases": [
+        "Celtics"
+      ],
+      "distractors": [
+        "Indiana Pacers",
+        "New York Knicks",
+        "Philadelphia 76ers"
+      ],
+      "fillIn": true,
+      "explanation": "He won championships there in 1981, 1984 and 1986.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-037",
+      "difficulty": "easy",
+      "prompt": "Which Golden State guard, famous for long-range shooting, was the NBA's MVP in 2015 and 2016?",
+      "answer": "Stephen Curry",
+      "aliases": [
+        "Steph Curry",
+        "Curry"
+      ],
+      "distractors": [
+        "Damian Lillard",
+        "Chris Paul",
+        "Kyle Lowry"
+      ],
+      "fillIn": true,
+      "explanation": "He was a unanimous choice for the award in 2016.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-038",
+      "difficulty": "easy",
+      "prompt": "Which jersey number did Chicago retire in 1994 in honor of Michael Jordan?",
+      "answer": "23",
+      "aliases": [],
+      "distractors": [
+        "32",
+        "33",
+        "34"
+      ],
+      "fillIn": false,
+      "explanation": "He came back in 1995 and wore it again after a spell in number 45.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-039",
+      "difficulty": "easy",
+      "prompt": "Which high school player did Cleveland choose with the first pick of the 2003 draft?",
+      "answer": "LeBron James",
+      "aliases": [
+        "LeBron",
+        "James"
+      ],
+      "distractors": [
+        "Carmelo Anthony",
+        "Dwyane Wade",
+        "Chris Bosh"
+      ],
+      "fillIn": true,
+      "explanation": "He had played at St. Vincent–St. Mary High School in Akron, Ohio.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-e-040",
+      "difficulty": "easy",
+      "prompt": "Which bearded Houston guard was the NBA's MVP for the 2017–18 season?",
+      "answer": "James Harden",
+      "aliases": [
+        "Harden"
+      ],
+      "distractors": [
+        "Russell Westbrook",
+        "Eric Gordon",
+        "Bradley Beal"
+      ],
+      "fillIn": true,
+      "explanation": "He also led the league in scoring that season, with 30.4 points a game.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-041",
+      "difficulty": "easy",
+      "prompt": "Which forward won six championships alongside Michael Jordan in Chicago in the 1990s?",
+      "answer": "Scottie Pippen",
+      "aliases": [
+        "Pippen",
+        "Scotty Pippen"
+      ],
+      "distractors": [
+        "Horace Grant",
+        "Charles Oakley",
+        "A. C. Green"
+      ],
+      "fillIn": true,
+      "explanation": "He joined Chicago in a trade on the day of the 1987 draft.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-042",
+      "difficulty": "easy",
+      "prompt": "Which Milwaukee forward, nicknamed the \"Greek Freak\", was the MVP of the 2021 Finals?",
+      "answer": "Giannis Antetokounmpo",
+      "aliases": [
+        "Giannis",
+        "Antetokounmpo"
+      ],
+      "distractors": [
+        "Khris Middleton",
+        "Kristaps Porziņģis",
+        "Nikola Vučević"
+      ],
+      "fillIn": true,
+      "explanation": "He scored 50 points in the last game of the series against Phoenix.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-e-043",
+      "difficulty": "easy",
+      "prompt": "What is it called when a team wins a playoff series without losing a single game?",
+      "answer": "Sweep",
+      "aliases": [
+        "Series sweep",
+        "Clean sweep"
+      ],
+      "distractors": [
+        "Upset",
+        "Blowout",
+        "Rout"
+      ],
+      "fillIn": true,
+      "explanation": "In a best-of-seven series it means winning four games to none.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-e-044",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, how many games did a team need to win to take the NBA Finals?",
+      "answer": "Four",
+      "aliases": [],
+      "distractors": [
+        "Three",
+        "Five",
+        "Six"
+      ],
+      "fillIn": true,
+      "explanation": "The series is the best of seven games.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-e-045",
+      "difficulty": "easy",
+      "prompt": "In the 2024–25 season, one NBA conference was the Western. What was the other called?",
+      "answer": "Eastern",
+      "aliases": [
+        "East",
+        "Eastern Conference"
+      ],
+      "distractors": [
+        "Northern",
+        "Central",
+        "Atlantic"
+      ],
+      "fillIn": false,
+      "explanation": "The league first divided its teams into two conferences for the 1970–71 season.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-e-046",
+      "difficulty": "easy",
+      "prompt": "Which Ohio city's team won the 2016 NBA Finals?",
+      "answer": "Cleveland",
+      "aliases": [],
+      "distractors": [
+        "Columbus",
+        "Cincinnati",
+        "Toledo"
+      ],
+      "fillIn": true,
+      "explanation": "The Cavaliers beat Golden State after losing three of the first four games.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-e-047",
+      "difficulty": "easy",
+      "prompt": "Which team won the 2025 NBA Finals?",
+      "answer": "Oklahoma City Thunder",
+      "aliases": [
+        "Thunder",
+        "OKC Thunder",
+        "Oklahoma City",
+        "OKC"
+      ],
+      "distractors": [
+        "Indiana Pacers",
+        "Denver Nuggets",
+        "Minnesota Timberwolves"
+      ],
+      "fillIn": true,
+      "explanation": "The series went to a seventh game, played on June 22, 2025.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-e-048",
+      "difficulty": "easy",
+      "prompt": "Which center did Orlando take with the first pick of the 1992 NBA draft?",
+      "answer": "Shaquille O'Neal",
+      "aliases": [
+        "Shaq",
+        "Shaquille ONeal"
+      ],
+      "distractors": [
+        "Alonzo Mourning",
+        "Christian Laettner",
+        "Tim Duncan"
+      ],
+      "fillIn": true,
+      "explanation": "He had played his college basketball at Louisiana State.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-e-049",
+      "difficulty": "easy",
+      "prompt": "In NBA awards, what does the abbreviation MVP stand for?",
+      "answer": "Most Valuable Player",
+      "aliases": [],
+      "distractors": [
+        "Most Versatile Player",
+        "Most Victorious Player",
+        "Most Valued Performer"
+      ],
+      "fillIn": true,
+      "explanation": "The award for the whole season was first given for 1955–56.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-e-050",
+      "difficulty": "easy",
+      "prompt": "In the name of the league called the WNBA, what does the W stand for?",
+      "answer": "Women's",
+      "aliases": [
+        "Women",
+        "Womens"
+      ],
+      "distractors": [
+        "World",
+        "Western",
+        "Winter"
+      ],
+      "fillIn": true,
+      "explanation": "The league played its first games in June 1997.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-001",
+      "difficulty": "medium",
+      "prompt": "What is it called when a defender touches a shot on its way down to the basket?",
+      "answer": "Goaltending",
+      "aliases": [
+        "Goal tending"
+      ],
+      "distractors": [
+        "Charging",
+        "Carrying",
+        "Boxing out"
+      ],
+      "fillIn": true,
+      "explanation": "The basket counts as if the shot had gone in.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-002",
+      "difficulty": "medium",
+      "prompt": "What is it called when a player reaches at least ten in three statistics, such as points, rebounds and assists, in one game?",
+      "answer": "Triple-double",
+      "aliases": [],
+      "distractors": [
+        "Hat trick",
+        "Trifecta",
+        "Grand slam"
+      ],
+      "fillIn": true,
+      "explanation": "Steals and blocked shots can count toward one too.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-003",
+      "difficulty": "medium",
+      "prompt": "Which two-man play has a player block the ball handler's defender, then move toward the basket for a pass?",
+      "answer": "Pick-and-roll",
+      "aliases": [
+        "Screen and roll",
+        "Pick n roll",
+        "Pick & roll"
+      ],
+      "distractors": [
+        "Give-and-go",
+        "Fast break",
+        "Backdoor cut"
+      ],
+      "fillIn": true,
+      "explanation": "It is also known as the ball screen or screen and roll.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-004",
+      "difficulty": "medium",
+      "prompt": "In the 2024–25 season, what did the NBA call a foul for unnecessary contact, graded as 1 or 2?",
+      "answer": "Flagrant foul",
+      "aliases": [
+        "Flagrant"
+      ],
+      "distractors": [
+        "Technical foul",
+        "Loose-ball foul",
+        "Clear-path foul"
+      ],
+      "fillIn": true,
+      "explanation": "A player given the higher grade was ejected from the game.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-005",
+      "difficulty": "medium",
+      "prompt": "In which play does a player jump, catch a pass in the air and score before landing?",
+      "answer": "Alley-oop",
+      "aliases": [
+        "Alley hoop"
+      ],
+      "distractors": [
+        "Give-and-go",
+        "Finger roll",
+        "Fadeaway"
+      ],
+      "fillIn": true,
+      "explanation": "The passer aims the ball close to the rim.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-006",
+      "difficulty": "medium",
+      "prompt": "What is a team's leading substitute, often the first player off the bench, traditionally called?",
+      "answer": "Sixth man",
+      "aliases": [
+        "6th man"
+      ],
+      "distractors": [
+        "Twelfth man",
+        "Utility player",
+        "Pinch hitter"
+      ],
+      "fillIn": true,
+      "explanation": "The NBA has given an award with this name since the 1982–83 season.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-007",
+      "difficulty": "medium",
+      "prompt": "Which driving move, a long step one way and another step the other way, did Manu Ginóbili help make popular in the NBA?",
+      "answer": "Euro step",
+      "aliases": [
+        "Eurostep"
+      ],
+      "distractors": [
+        "Crossover",
+        "Jab step",
+        "Drop step"
+      ],
+      "fillIn": true,
+      "explanation": "Ginóbili, who is from Argentina, played professionally in Italy before joining San Antonio in 2002.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-008",
+      "difficulty": "medium",
+      "prompt": "In the 2024–25 season, which short event settled the last two playoff places in each NBA conference?",
+      "answer": "Play-In Tournament",
+      "aliases": [
+        "Play-in",
+        "Play-in games"
+      ],
+      "distractors": [
+        "Summer League",
+        "All-Star Weekend",
+        "In-Season Tournament"
+      ],
+      "fillIn": true,
+      "explanation": "Teams that finished seventh to tenth in their conference took part.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-m-009",
+      "difficulty": "medium",
+      "prompt": "In which city did the Lakers play before they moved to Los Angeles in 1960?",
+      "answer": "Minneapolis",
+      "aliases": [],
+      "distractors": [
+        "St. Louis",
+        "Milwaukee",
+        "Detroit"
+      ],
+      "fillIn": true,
+      "explanation": "Minnesota's many lakes gave the team its name.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-m-010",
+      "difficulty": "medium",
+      "prompt": "In which city did the Jazz play their first five seasons, from 1974 to 1979?",
+      "answer": "New Orleans",
+      "aliases": [],
+      "distractors": [
+        "Memphis",
+        "Kansas City",
+        "Nashville"
+      ],
+      "fillIn": true,
+      "explanation": "The team kept its musical name when it moved to Utah.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-m-011",
+      "difficulty": "medium",
+      "prompt": "What was the Oklahoma City Thunder franchise called before it moved in 2008?",
+      "answer": "Seattle SuperSonics",
+      "aliases": [
+        "SuperSonics",
+        "Sonics",
+        "Seattle Sonics",
+        "Seattle Supersonics"
+      ],
+      "distractors": [
+        "Vancouver Grizzlies",
+        "Kansas City Kings",
+        "San Diego Rockets"
+      ],
+      "fillIn": true,
+      "explanation": "Under its old name the team won the 1979 championship.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-m-012",
+      "difficulty": "medium",
+      "prompt": "Which Canadian city did the Grizzlies leave when they moved to Memphis in 2001?",
+      "answer": "Vancouver",
+      "aliases": [],
+      "distractors": [
+        "Montreal",
+        "Calgary",
+        "Edmonton"
+      ],
+      "fillIn": true,
+      "explanation": "The team had played there for six seasons, starting in 1995.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-m-013",
+      "difficulty": "medium",
+      "prompt": "From which US state did the Nets move to New York City in 2012?",
+      "answer": "New Jersey",
+      "aliases": [],
+      "distractors": [
+        "Connecticut",
+        "Delaware",
+        "Pennsylvania"
+      ],
+      "fillIn": true,
+      "explanation": "They had played there since 1977.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-m-014",
+      "difficulty": "medium",
+      "prompt": "What was Washington's NBA team called before it became the Wizards in 1997?",
+      "answer": "Bullets",
+      "aliases": [
+        "Washington Bullets"
+      ],
+      "distractors": [
+        "Generals",
+        "Nationals",
+        "Senators"
+      ],
+      "fillIn": true,
+      "explanation": "The old name went back to the team's years in Baltimore.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-m-015",
+      "difficulty": "medium",
+      "prompt": "What kind of wooden floor, made of small panels laid in alternating directions, was the Boston Garden famous for?",
+      "answer": "Parquet",
+      "aliases": [
+        "Parquet floor",
+        "Parquetry"
+      ],
+      "distractors": [
+        "Herringbone",
+        "Chevron",
+        "Terrazzo"
+      ],
+      "fillIn": true,
+      "explanation": "The floor was first laid at another arena in Boston, just after the Second World War.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-m-016",
+      "difficulty": "medium",
+      "prompt": "Which championship team of 1989 and 1990 was nicknamed the \"Bad Boys\"?",
+      "answer": "Detroit Pistons",
+      "aliases": [
+        "Pistons"
+      ],
+      "distractors": [
+        "Portland Trail Blazers",
+        "New York Knicks",
+        "Chicago Bulls"
+      ],
+      "fillIn": true,
+      "explanation": "Center Bill Laimbeer was one of its toughest defenders.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-m-017",
+      "difficulty": "medium",
+      "prompt": "Which of Golden State's \"Splash Brothers\" wore jersey number 11?",
+      "answer": "Klay Thompson",
+      "aliases": [
+        "Thompson"
+      ],
+      "distractors": [
+        "Shaun Livingston",
+        "Harrison Barnes",
+        "Monta Ellis"
+      ],
+      "fillIn": true,
+      "explanation": "The nickname spread from a December 2012 post by a writer on the team's website.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-018",
+      "difficulty": "medium",
+      "prompt": "Which shot, released high above the head with one arm, was Kareem Abdul-Jabbar's trademark?",
+      "answer": "Skyhook",
+      "aliases": [
+        "Sky hook",
+        "Hook shot",
+        "Hook"
+      ],
+      "distractors": [
+        "Finger roll",
+        "Bank shot",
+        "Set shot"
+      ],
+      "fillIn": true,
+      "explanation": "Dunking was banned in college games for part of his time at UCLA.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-019",
+      "difficulty": "medium",
+      "prompt": "Which Houston center's spins and fakes were known as the \"Dream Shake\"?",
+      "answer": "Hakeem Olajuwon",
+      "aliases": [
+        "Akeem Olajuwon",
+        "Olajuwon",
+        "Hakeem"
+      ],
+      "distractors": [
+        "Ralph Sampson",
+        "Dikembe Mutombo",
+        "Kevin Duckworth"
+      ],
+      "fillIn": true,
+      "explanation": "He was the MVP of the Finals in both 1994 and 1995.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-020",
+      "difficulty": "medium",
+      "prompt": "Which Utah power forward was nicknamed \"the Mailman\"?",
+      "answer": "Karl Malone",
+      "aliases": [
+        "Malone"
+      ],
+      "distractors": [
+        "Thurl Bailey",
+        "Jeff Hornacek",
+        "Antoine Carr"
+      ],
+      "fillIn": true,
+      "explanation": "He was the NBA's MVP in 1997 and 1999.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-021",
+      "difficulty": "medium",
+      "prompt": "Which nickname was used for 2001 MVP Allen Iverson?",
+      "answer": "The Answer",
+      "aliases": [],
+      "distractors": [
+        "The Truth",
+        "The Microwave",
+        "The Jet"
+      ],
+      "fillIn": true,
+      "explanation": "He played for Philadelphia when he won the award.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-022",
+      "difficulty": "medium",
+      "prompt": "Which German forward was the MVP of the 2011 Finals with Dallas?",
+      "answer": "Dirk Nowitzki",
+      "aliases": [
+        "Nowitzki",
+        "Dirk"
+      ],
+      "distractors": [
+        "Detlef Schrempf",
+        "Jason Terry",
+        "Peja Stojaković"
+      ],
+      "fillIn": true,
+      "explanation": "Dallas beat Miami in six games.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-023",
+      "difficulty": "medium",
+      "prompt": "Which team won the 2019 Finals, with Kawhi Leonard as Finals MVP?",
+      "answer": "Toronto Raptors",
+      "aliases": [
+        "Raptors",
+        "Toronto"
+      ],
+      "distractors": [
+        "San Antonio Spurs",
+        "Milwaukee Bucks",
+        "Golden State Warriors"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Golden State in six games.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-m-024",
+      "difficulty": "medium",
+      "prompt": "Who won the NBA's Slam Dunk Contest in 2000?",
+      "answer": "Vince Carter",
+      "aliases": [
+        "Carter"
+      ],
+      "distractors": [
+        "Tracy McGrady",
+        "Steve Francis",
+        "Jerry Stackhouse"
+      ],
+      "fillIn": true,
+      "explanation": "On one dunk he hung from the rim by his elbow.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-025",
+      "difficulty": "medium",
+      "prompt": "Which 5-foot-3 guard played for Charlotte from 1988 to 1997?",
+      "answer": "Muggsy Bogues",
+      "aliases": [
+        "Tyrone Bogues",
+        "Bogues",
+        "Mugsy Bogues"
+      ],
+      "distractors": [
+        "Spud Webb",
+        "Earl Boykins",
+        "Dell Curry"
+      ],
+      "fillIn": true,
+      "explanation": "He had begun his NBA career with Washington in 1987.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-026",
+      "difficulty": "medium",
+      "prompt": "Which rebounding forward, known for his dyed hair, was nicknamed \"the Worm\"?",
+      "answer": "Dennis Rodman",
+      "aliases": [
+        "Rodman"
+      ],
+      "distractors": [
+        "Charles Oakley",
+        "Buck Williams",
+        "Horace Grant"
+      ],
+      "fillIn": true,
+      "explanation": "He won championships with Detroit and Chicago.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-027",
+      "difficulty": "medium",
+      "prompt": "Which San Antonio center was nicknamed \"the Admiral\"?",
+      "answer": "David Robinson",
+      "aliases": [
+        "Robinson"
+      ],
+      "distractors": [
+        "Sean Elliott",
+        "Artis Gilmore",
+        "Terry Cummings"
+      ],
+      "fillIn": true,
+      "explanation": "He had studied at the US Naval Academy.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-028",
+      "difficulty": "medium",
+      "prompt": "By which nickname is Hall of Fame forward Julius Erving known?",
+      "answer": "Dr. J",
+      "aliases": [
+        "Doctor J",
+        "The Doctor"
+      ],
+      "distractors": [
+        "Pistol",
+        "The Iceman",
+        "The Glide"
+      ],
+      "fillIn": false,
+      "explanation": "He won an NBA championship with Philadelphia in 1983.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-029",
+      "difficulty": "medium",
+      "prompt": "Which country does Nikola Jokić, the MVP of the 2023 Finals, come from?",
+      "answer": "Serbia",
+      "aliases": [],
+      "distractors": [
+        "Croatia",
+        "Montenegro",
+        "Bulgaria"
+      ],
+      "fillIn": true,
+      "explanation": "He won an Olympic silver medal with its national team in 2016.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-030",
+      "difficulty": "medium",
+      "prompt": "Which team won the 2023 Finals by beating Miami in five games?",
+      "answer": "Denver Nuggets",
+      "aliases": [
+        "Nuggets",
+        "Denver"
+      ],
+      "distractors": [
+        "Phoenix Suns",
+        "Los Angeles Clippers",
+        "Boston Celtics"
+      ],
+      "fillIn": true,
+      "explanation": "It had joined the NBA from a rival league in 1976.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-m-031",
+      "difficulty": "medium",
+      "prompt": "Which country won the men's basketball gold medal at the 2004 Athens Olympics?",
+      "answer": "Argentina",
+      "aliases": [],
+      "distractors": [
+        "Italy",
+        "Lithuania",
+        "Spain"
+      ],
+      "fillIn": true,
+      "explanation": "Its team, with Manu Ginóbili, beat the United States in the semifinals.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-032",
+      "difficulty": "medium",
+      "prompt": "Which country did the United States beat in the men's basketball final at the 2024 Olympics?",
+      "answer": "France",
+      "aliases": [],
+      "distractors": [
+        "Germany",
+        "Canada",
+        "Australia"
+      ],
+      "fillIn": true,
+      "explanation": "The host nation lost the game 98-87.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-033",
+      "difficulty": "medium",
+      "prompt": "Which college player was picked alongside eleven NBA stars for the 1992 \"Dream Team\"?",
+      "answer": "Christian Laettner",
+      "aliases": [
+        "Laettner"
+      ],
+      "distractors": [
+        "Alonzo Mourning",
+        "Grant Hill",
+        "Shaquille O'Neal"
+      ],
+      "fillIn": true,
+      "explanation": "He had just finished his career at Duke.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-034",
+      "difficulty": "medium",
+      "prompt": "Who coached the US men's team called the \"Redeem Team\" to Olympic gold in 2008?",
+      "answer": "Mike Krzyzewski",
+      "aliases": [
+        "Coach K",
+        "Krzyzewski"
+      ],
+      "distractors": [
+        "Larry Brown",
+        "Lenny Wilkens",
+        "George Karl"
+      ],
+      "fillIn": true,
+      "explanation": "He was the long-time head coach at Duke University.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-035",
+      "difficulty": "medium",
+      "prompt": "Which guard did the Indiana Fever choose with the first pick of the 2024 WNBA draft?",
+      "answer": "Caitlin Clark",
+      "aliases": [
+        "Clark"
+      ],
+      "distractors": [
+        "Cameron Brink",
+        "Paige Bueckers",
+        "Kelsey Plum"
+      ],
+      "fillIn": true,
+      "explanation": "She had played her college basketball at Iowa.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-036",
+      "difficulty": "medium",
+      "prompt": "Which coach led Chicago to six championships in the 1990s?",
+      "answer": "Phil Jackson",
+      "aliases": [
+        "Jackson"
+      ],
+      "distractors": [
+        "Doug Collins",
+        "Jerry Sloan",
+        "Lenny Wilkens"
+      ],
+      "fillIn": true,
+      "explanation": "His teams used the triangle offense taught by assistant Tex Winter.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-m-037",
+      "difficulty": "medium",
+      "prompt": "Which coach led San Antonio to championships in 1999, 2003, 2005, 2007 and 2014?",
+      "answer": "Gregg Popovich",
+      "aliases": [
+        "Popovich",
+        "Coach Pop",
+        "Pop"
+      ],
+      "distractors": [
+        "Avery Johnson",
+        "Larry Brown",
+        "George Karl"
+      ],
+      "fillIn": true,
+      "explanation": "He became the team's head coach in December 1996.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-m-038",
+      "difficulty": "medium",
+      "prompt": "Which coach led the \"Showtime\" Lakers to four championships in the 1980s?",
+      "answer": "Pat Riley",
+      "aliases": [
+        "Riley"
+      ],
+      "distractors": [
+        "Paul Westhead",
+        "Bill Sharman",
+        "Del Harris"
+      ],
+      "fillIn": true,
+      "explanation": "He had been a substitute on the team that won the 1972 title.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-m-039",
+      "difficulty": "medium",
+      "prompt": "Who became the NBA's first Black head coach in 1966?",
+      "answer": "Bill Russell",
+      "aliases": [
+        "Russell"
+      ],
+      "distractors": [
+        "Lenny Wilkens",
+        "K. C. Jones",
+        "Al Attles"
+      ],
+      "fillIn": true,
+      "explanation": "He went on playing center for the team while he coached it.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-m-040",
+      "difficulty": "medium",
+      "prompt": "Which Boston coach was known for lighting a cigar when he thought a win was certain?",
+      "answer": "Red Auerbach",
+      "aliases": [
+        "Auerbach",
+        "Arnold Auerbach"
+      ],
+      "distractors": [
+        "Tom Heinsohn",
+        "Bill Fitch",
+        "Doc Rivers"
+      ],
+      "fillIn": true,
+      "explanation": "He coached the team from 1950 to 1966.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-m-041",
+      "difficulty": "medium",
+      "prompt": "Which center did Portland choose just before Chicago took Michael Jordan in the 1984 draft?",
+      "answer": "Sam Bowie",
+      "aliases": [
+        "Bowie"
+      ],
+      "distractors": [
+        "Mel Turpin",
+        "Mychal Thompson",
+        "Joe Barry Carroll"
+      ],
+      "fillIn": true,
+      "explanation": "He had played for the University of Kentucky.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-m-042",
+      "difficulty": "medium",
+      "prompt": "Which center did the Knicks take first overall in 1985, the first year of the draft lottery?",
+      "answer": "Patrick Ewing",
+      "aliases": [
+        "Ewing"
+      ],
+      "distractors": [
+        "Brad Daugherty",
+        "Joe Kleine",
+        "Bill Cartwright"
+      ],
+      "fillIn": true,
+      "explanation": "He had played for Georgetown University.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-m-043",
+      "difficulty": "medium",
+      "prompt": "Which team chose French center Victor Wembanyama with the first pick of the 2023 draft?",
+      "answer": "San Antonio Spurs",
+      "aliases": [
+        "Spurs",
+        "San Antonio"
+      ],
+      "distractors": [
+        "Charlotte Hornets",
+        "Houston Rockets",
+        "Orlando Magic"
+      ],
+      "fillIn": true,
+      "explanation": "He was named Rookie of the Year for his first season.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-m-044",
+      "difficulty": "medium",
+      "prompt": "In 1984, the NBA championship trophy was renamed in honor of which commissioner?",
+      "answer": "Larry O'Brien",
+      "aliases": [
+        "O'Brien",
+        "Lawrence O'Brien"
+      ],
+      "distractors": [
+        "David Stern",
+        "Walter Kennedy",
+        "Adam Silver"
+      ],
+      "fillIn": true,
+      "explanation": "He ran the league from 1975 to 1984.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-m-045",
+      "difficulty": "medium",
+      "prompt": "Which player's name was added to the All-Star Game MVP award in February 2020?",
+      "answer": "Kobe Bryant",
+      "aliases": [
+        "Kobe",
+        "Bryant"
+      ],
+      "distractors": [
+        "Magic Johnson",
+        "Tim Duncan",
+        "Dwyane Wade"
+      ],
+      "fillIn": true,
+      "explanation": "He had won the award four times himself, once as a joint winner.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-m-046",
+      "difficulty": "medium",
+      "prompt": "Which Lakers guard is widely believed to be the model for the silhouette on the NBA logo designed in 1969?",
+      "answer": "Jerry West",
+      "aliases": [
+        "West"
+      ],
+      "distractors": [
+        "Elgin Baylor",
+        "Bob Cousy",
+        "John Havlicek"
+      ],
+      "fillIn": true,
+      "explanation": "He played his whole NBA career in Los Angeles, from 1960 to 1974.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-m-047",
+      "difficulty": "medium",
+      "prompt": "What colors was the ball used by the American Basketball Association, the NBA's rival from 1967 to 1976?",
+      "answer": "Red, white and blue",
+      "aliases": [
+        "Red white blue"
+      ],
+      "distractors": [
+        "Orange and black",
+        "Yellow and blue",
+        "Green and white"
+      ],
+      "fillIn": false,
+      "explanation": "The same league also used the three-point shot, which the NBA took up later.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-m-048",
+      "difficulty": "medium",
+      "prompt": "Which Canadian guard was both season MVP and Finals MVP in 2025?",
+      "answer": "Shai Gilgeous-Alexander",
+      "aliases": [
+        "SGA",
+        "Shai",
+        "Gilgeous-Alexander"
+      ],
+      "distractors": [
+        "Jamal Murray",
+        "Andrew Wiggins",
+        "RJ Barrett"
+      ],
+      "fillIn": true,
+      "explanation": "He also led the league in scoring in the 2024–25 season.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-m-049",
+      "difficulty": "medium",
+      "prompt": "Which 2014 MVP joined Golden State in the summer of 2016?",
+      "answer": "Kevin Durant",
+      "aliases": [
+        "Durant",
+        "KD"
+      ],
+      "distractors": [
+        "Dwight Howard",
+        "Paul George",
+        "Blake Griffin"
+      ],
+      "fillIn": true,
+      "explanation": "He was the MVP of the Finals in 2017 and 2018.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-m-050",
+      "difficulty": "medium",
+      "prompt": "Which word is the Knicks' name short for?",
+      "answer": "Knickerbockers",
+      "aliases": [
+        "Knickerbocker",
+        "New York Knickerbockers"
+      ],
+      "distractors": [
+        "Knickknacks",
+        "Knickers",
+        "Knights"
+      ],
+      "fillIn": false,
+      "explanation": "It was a nickname for New Yorkers of Dutch descent.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-h-001",
+      "difficulty": "hard",
+      "prompt": "In the 2024–25 season, how far from the basket was the NBA's three-point line in the corners?",
+      "answer": "22 feet",
+      "aliases": [],
+      "distractors": [
+        "20 feet",
+        "21 feet",
+        "24 feet"
+      ],
+      "fillIn": false,
+      "explanation": "At the top of the arc the distance was 23 feet 9 inches.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-h-002",
+      "difficulty": "hard",
+      "prompt": "Under the rules of the 2024–25 season, how long did an NBA team have to bring the ball past midcourt?",
+      "answer": "Eight seconds",
+      "aliases": [],
+      "distractors": [
+        "Five seconds",
+        "10 seconds",
+        "12 seconds"
+      ],
+      "fillIn": false,
+      "explanation": "The NBA allowed two seconds more before the 2001–02 season.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-h-003",
+      "difficulty": "hard",
+      "prompt": "Which type of team defense did the NBA make legal from the 2001–02 season?",
+      "answer": "Zone",
+      "aliases": [
+        "Zone defense",
+        "Zone defence"
+      ],
+      "distractors": [
+        "Full-court press",
+        "Man-to-man",
+        "Double-team"
+      ],
+      "fillIn": true,
+      "explanation": "A new rule against defenders waiting in the lane came in at the same time.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "nba-h-004",
+      "difficulty": "hard",
+      "prompt": "In which season did the NBA introduce the three-point line?",
+      "answer": "1979–80",
+      "aliases": [],
+      "distractors": [
+        "1976–77",
+        "1983–84",
+        "1986–87"
+      ],
+      "fillIn": false,
+      "explanation": "The shot had already been used in the American Basketball Association.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-h-005",
+      "difficulty": "hard",
+      "prompt": "From which city did the Kings move to Sacramento in 1985?",
+      "answer": "Kansas City",
+      "aliases": [],
+      "distractors": [
+        "Cincinnati",
+        "St. Louis",
+        "Buffalo"
+      ],
+      "fillIn": true,
+      "explanation": "They had moved there from Cincinnati in 1972.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-006",
+      "difficulty": "hard",
+      "prompt": "In which Indiana city were the Pistons based before they moved to Detroit in 1957?",
+      "answer": "Fort Wayne",
+      "aliases": [
+        "Ft. Wayne"
+      ],
+      "distractors": [
+        "Evansville",
+        "South Bend",
+        "Terre Haute"
+      ],
+      "fillIn": true,
+      "explanation": "Owner Fred Zollner's factory there made pistons.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-007",
+      "difficulty": "hard",
+      "prompt": "In which city did the Rockets play before they moved to Houston in 1971?",
+      "answer": "San Diego",
+      "aliases": [],
+      "distractors": [
+        "Seattle",
+        "Buffalo",
+        "Phoenix"
+      ],
+      "fillIn": true,
+      "explanation": "They had joined the league in 1967.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-008",
+      "difficulty": "hard",
+      "prompt": "What were the Los Angeles Clippers called from 1970 to 1978, when they played in New York state?",
+      "answer": "Buffalo Braves",
+      "aliases": [
+        "Braves"
+      ],
+      "distractors": [
+        "Syracuse Nationals",
+        "Rochester Royals",
+        "New York Nets"
+      ],
+      "fillIn": true,
+      "explanation": "The team then moved to California and changed its name.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-009",
+      "difficulty": "hard",
+      "prompt": "In which city were the Hawks based when they won the 1958 championship?",
+      "answer": "St. Louis",
+      "aliases": [
+        "Saint Louis"
+      ],
+      "distractors": [
+        "Milwaukee",
+        "Atlanta",
+        "Cincinnati"
+      ],
+      "fillIn": true,
+      "explanation": "They moved to the South ten years later.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-010",
+      "difficulty": "hard",
+      "prompt": "Which team won the league's first championship, in 1947?",
+      "answer": "Philadelphia Warriors",
+      "aliases": [
+        "Warriors"
+      ],
+      "distractors": [
+        "Chicago Stags",
+        "New York Knicks",
+        "Washington Capitols"
+      ],
+      "fillIn": true,
+      "explanation": "They beat Chicago by four games to one.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-011",
+      "difficulty": "hard",
+      "prompt": "What was the San Antonio Spurs franchise called when it played in Dallas?",
+      "answer": "Chaparrals",
+      "aliases": [
+        "Dallas Chaparrals",
+        "Texas Chaparrals",
+        "Chaps"
+      ],
+      "distractors": [
+        "Buccaneers",
+        "Conquistadors",
+        "Cougars"
+      ],
+      "fillIn": true,
+      "explanation": "It was one of the original teams of the American Basketball Association.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-012",
+      "difficulty": "hard",
+      "prompt": "In which Inglewood arena did the Lakers play their home games from 1967 to 1999?",
+      "answer": "The Forum",
+      "aliases": [
+        "Great Western Forum",
+        "Fabulous Forum",
+        "Kia Forum",
+        "LA Forum"
+      ],
+      "distractors": [
+        "Memorial Sports Arena",
+        "Shrine Auditorium",
+        "The Cow Palace"
+      ],
+      "fillIn": true,
+      "explanation": "It was called the Great Western Forum from 1988.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-h-013",
+      "difficulty": "hard",
+      "prompt": "In which football stadium did the Detroit Pistons play from 1978 to 1988?",
+      "answer": "Pontiac Silverdome",
+      "aliases": [
+        "Silverdome"
+      ],
+      "distractors": [
+        "Tiger Stadium",
+        "Michigan Stadium",
+        "Hoosier Dome"
+      ],
+      "fillIn": true,
+      "explanation": "The NFL's Lions shared the building.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-h-014",
+      "difficulty": "hard",
+      "prompt": "Which animal costume, first worn by a singing-telegram messenger, became the mascot of the Phoenix Suns?",
+      "answer": "Gorilla",
+      "aliases": [
+        "Ape",
+        "The Gorilla",
+        "The Suns Gorilla"
+      ],
+      "distractors": [
+        "Bear",
+        "Lion",
+        "Coyote"
+      ],
+      "fillIn": true,
+      "explanation": "The messenger stayed to dance for the crowd at a home game and was invited back.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-h-015",
+      "difficulty": "hard",
+      "prompt": "Which San Antonio guard, known for his finger roll, was nicknamed \"the Iceman\"?",
+      "answer": "George Gervin",
+      "aliases": [
+        "Gervin",
+        "Iceman"
+      ],
+      "distractors": [
+        "James Silas",
+        "Alvin Robertson",
+        "David Thompson"
+      ],
+      "fillIn": true,
+      "explanation": "He led the NBA in scoring four times between 1978 and 1982.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-016",
+      "difficulty": "hard",
+      "prompt": "Which New Orleans Jazz guard, nicknamed \"Pistol\", led the NBA in scoring in 1976–77?",
+      "answer": "Pete Maravich",
+      "aliases": [
+        "Pistol Pete",
+        "Maravich"
+      ],
+      "distractors": [
+        "Gail Goodrich",
+        "Bob McAdoo",
+        "David Thompson"
+      ],
+      "fillIn": true,
+      "explanation": "He averaged 31.1 points a game that season.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-017",
+      "difficulty": "hard",
+      "prompt": "Which Seattle guard, nicknamed \"the Glove\", was Defensive Player of the Year for 1995–96?",
+      "answer": "Gary Payton",
+      "aliases": [
+        "Payton"
+      ],
+      "distractors": [
+        "Nate McMillan",
+        "Mookie Blaylock",
+        "Hersey Hawkins"
+      ],
+      "fillIn": true,
+      "explanation": "His team reached the Finals that season and lost to Chicago.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-018",
+      "difficulty": "hard",
+      "prompt": "Which Boston guard was called the \"Houdini of the Hardwood\" for his passing and dribbling?",
+      "answer": "Bob Cousy",
+      "aliases": [
+        "Cousy"
+      ],
+      "distractors": [
+        "Bill Sharman",
+        "Sam Jones",
+        "Dennis Johnson"
+      ],
+      "fillIn": true,
+      "explanation": "He was the league's MVP for the 1956–57 season.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-019",
+      "difficulty": "hard",
+      "prompt": "Who averaged a triple-double over the 1961–62 season for Cincinnati?",
+      "answer": "Oscar Robertson",
+      "aliases": [
+        "Robertson",
+        "The Big O"
+      ],
+      "distractors": [
+        "Jack Twyman",
+        "Jerry Lucas",
+        "Wayne Embry"
+      ],
+      "fillIn": true,
+      "explanation": "He averaged 30.8 points, 12.5 rebounds and 11.4 assists.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-020",
+      "difficulty": "hard",
+      "prompt": "Which Houston guard scored 13 points in the last 35 seconds to beat San Antonio in December 2004?",
+      "answer": "Tracy McGrady",
+      "aliases": [
+        "McGrady",
+        "T-Mac",
+        "TMac"
+      ],
+      "distractors": [
+        "Steve Francis",
+        "Bob Sura",
+        "Cuttino Mobley"
+      ],
+      "fillIn": true,
+      "explanation": "He made four three-pointers in that spell, one of them while being fouled.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-021",
+      "difficulty": "hard",
+      "prompt": "Which 7-foot-7 center from Sudan was drafted by Washington in 1985?",
+      "answer": "Manute Bol",
+      "aliases": [
+        "Bol"
+      ],
+      "distractors": [
+        "Luol Deng",
+        "Gheorghe Mureșan",
+        "Shawn Bradley"
+      ],
+      "fillIn": true,
+      "explanation": "He led the league in blocked shots in his first season.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-022",
+      "difficulty": "hard",
+      "prompt": "Which Indiana guard scored eight points in nine seconds to beat New York in a May 1995 playoff game?",
+      "answer": "Reggie Miller",
+      "aliases": [
+        "Miller"
+      ],
+      "distractors": [
+        "Mark Jackson",
+        "Byron Scott",
+        "Jalen Rose"
+      ],
+      "fillIn": true,
+      "explanation": "It happened in the first game of the series, played in New York.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-023",
+      "difficulty": "hard",
+      "prompt": "Which Lithuanian center, drafted by Portland in 1986, first played in the NBA in 1995?",
+      "answer": "Arvydas Sabonis",
+      "aliases": [
+        "Sabonis"
+      ],
+      "distractors": [
+        "Žydrūnas Ilgauskas",
+        "Rasho Nesterović",
+        "Vlade Divac"
+      ],
+      "fillIn": true,
+      "explanation": "He won Olympic gold with the Soviet Union in 1988.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-h-024",
+      "difficulty": "hard",
+      "prompt": "Which Lakers forward, nicknamed \"Big Game James\", was the MVP of the 1988 Finals?",
+      "answer": "James Worthy",
+      "aliases": [
+        "Worthy"
+      ],
+      "distractors": [
+        "Michael Cooper",
+        "Jamaal Wilkes",
+        "Mychal Thompson"
+      ],
+      "fillIn": true,
+      "explanation": "He had a triple-double in the seventh game against Detroit.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-025",
+      "difficulty": "hard",
+      "prompt": "Who was the MVP of the 2015 Finals after becoming a starter partway through the series?",
+      "answer": "Andre Iguodala",
+      "aliases": [
+        "Iguodala",
+        "Iggy"
+      ],
+      "distractors": [
+        "Draymond Green",
+        "Leandro Barbosa",
+        "Andrew Bogut"
+      ],
+      "fillIn": true,
+      "explanation": "Golden State's coach put him in the starting lineup for Game 4.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-026",
+      "difficulty": "hard",
+      "prompt": "Which Detroit guard was the MVP of the 1989 Finals?",
+      "answer": "Joe Dumars",
+      "aliases": [
+        "Dumars"
+      ],
+      "distractors": [
+        "Isiah Thomas",
+        "Vinnie Johnson",
+        "Mark Aguirre"
+      ],
+      "fillIn": true,
+      "explanation": "He averaged 27.3 points as his team beat the Lakers four games to none.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-027",
+      "difficulty": "hard",
+      "prompt": "Which Philadelphia center, who had predicted \"Fo', fo', fo'\", was the MVP of the 1983 Finals?",
+      "answer": "Moses Malone",
+      "aliases": [
+        "Malone"
+      ],
+      "distractors": [
+        "Darryl Dawkins",
+        "Caldwell Jones",
+        "Bob Lanier"
+      ],
+      "fillIn": true,
+      "explanation": "He meant winning each of three rounds in four games, and his team lost only one playoff game.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-028",
+      "difficulty": "hard",
+      "prompt": "Whose corner three-pointer sent Game 6 of the 2013 Finals to overtime for Miami?",
+      "answer": "Ray Allen",
+      "aliases": [
+        "Allen"
+      ],
+      "distractors": [
+        "Mike Miller",
+        "Shane Battier",
+        "Mario Chalmers"
+      ],
+      "fillIn": true,
+      "explanation": "Chris Bosh grabbed a teammate's miss and passed him the ball with seconds left.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-029",
+      "difficulty": "hard",
+      "prompt": "Which Chicago guard hit the three-pointer that decided Game 6 of the 1993 Finals against Phoenix?",
+      "answer": "John Paxson",
+      "aliases": [
+        "Paxson"
+      ],
+      "distractors": [
+        "B. J. Armstrong",
+        "Craig Hodges",
+        "Trent Tucker"
+      ],
+      "fillIn": true,
+      "explanation": "The shot gave the team its third title in a row.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-030",
+      "difficulty": "hard",
+      "prompt": "Which Boston player \"stole the ball\" at the end of the seventh game against Philadelphia in April 1965?",
+      "answer": "John Havlicek",
+      "aliases": [
+        "Havlicek",
+        "Hondo"
+      ],
+      "distractors": [
+        "Sam Jones",
+        "K. C. Jones",
+        "Tom Sanders"
+      ],
+      "fillIn": true,
+      "explanation": "Radio announcer Johnny Most's shout about it became famous.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-031",
+      "difficulty": "hard",
+      "prompt": "Which top-seeded team did the \"We Believe\" Golden State Warriors beat in the 2007 playoffs?",
+      "answer": "Dallas Mavericks",
+      "aliases": [
+        "Mavericks",
+        "Mavs",
+        "Dallas"
+      ],
+      "distractors": [
+        "Phoenix Suns",
+        "San Antonio Spurs",
+        "Utah Jazz"
+      ],
+      "fillIn": true,
+      "explanation": "It had won 67 games in the regular season.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-032",
+      "difficulty": "hard",
+      "prompt": "Which Cleveland guard was defending Michael Jordan when he made \"The Shot\" in the 1989 playoffs?",
+      "answer": "Craig Ehlo",
+      "aliases": [
+        "Ehlo"
+      ],
+      "distractors": [
+        "Mark Price",
+        "Ron Harper",
+        "Terrell Brandon"
+      ],
+      "fillIn": true,
+      "explanation": "The basket won the deciding fifth game for Chicago by one point.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-033",
+      "difficulty": "hard",
+      "prompt": "Which team won 33 games in a row in the 1971–72 season?",
+      "answer": "Los Angeles Lakers",
+      "aliases": [
+        "Lakers",
+        "LA Lakers"
+      ],
+      "distractors": [
+        "Milwaukee Bucks",
+        "New York Knicks",
+        "Boston Celtics"
+      ],
+      "fillIn": true,
+      "explanation": "The run lasted from November 1971 into January 1972.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-h-034",
+      "difficulty": "hard",
+      "prompt": "Which guard set off \"Linsanity\" with the New York Knicks in February 2012?",
+      "answer": "Jeremy Lin",
+      "aliases": [
+        "Lin"
+      ],
+      "distractors": [
+        "Iman Shumpert",
+        "Landry Fields",
+        "Toney Douglas"
+      ],
+      "fillIn": false,
+      "explanation": "He had studied economics at Harvard and gone undrafted in 2010.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-h-035",
+      "difficulty": "hard",
+      "prompt": "Which coach led Houston to championships in 1994 and 1995?",
+      "answer": "Rudy Tomjanovich",
+      "aliases": [
+        "Tomjanovich",
+        "Rudy T"
+      ],
+      "distractors": [
+        "Don Chaney",
+        "Bill Fitch",
+        "Del Harris"
+      ],
+      "fillIn": true,
+      "explanation": "He had been an All-Star forward for the same team.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-h-036",
+      "difficulty": "hard",
+      "prompt": "Which San Antonio assistant became the first woman to run an NBA team in a regular-season game, in December 2020?",
+      "answer": "Becky Hammon",
+      "aliases": [
+        "Hammon"
+      ],
+      "distractors": [
+        "Nancy Lieberman",
+        "Teresa Weatherspoon",
+        "Jenny Boucek"
+      ],
+      "fillIn": true,
+      "explanation": "She took over when the head coach was ejected against the Lakers.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-h-037",
+      "difficulty": "hard",
+      "prompt": "Which Chicago guard hit the winning shot in the last game of the 1997 Finals?",
+      "answer": "Steve Kerr",
+      "aliases": [
+        "Kerr"
+      ],
+      "distractors": [
+        "Ron Harper",
+        "Randy Brown",
+        "Jud Buechler"
+      ],
+      "fillIn": false,
+      "explanation": "Michael Jordan passed him the ball, and Chicago beat Utah 90-86.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-h-038",
+      "difficulty": "hard",
+      "prompt": "Which team picked Kobe Bryant 13th in the 1996 draft before sending him to the Lakers?",
+      "answer": "Charlotte Hornets",
+      "aliases": [
+        "Hornets",
+        "Charlotte"
+      ],
+      "distractors": [
+        "New Jersey Nets",
+        "Philadelphia 76ers",
+        "Sacramento Kings"
+      ],
+      "fillIn": true,
+      "explanation": "The Lakers gave up center Vlade Divac in the trade.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-h-039",
+      "difficulty": "hard",
+      "prompt": "Which guard went to Atlanta in the 2018 draft-night trade for Luka Dončić?",
+      "answer": "Trae Young",
+      "aliases": [
+        "Young"
+      ],
+      "distractors": [
+        "Collin Sexton",
+        "Kevin Huerter",
+        "Shai Gilgeous-Alexander"
+      ],
+      "fillIn": false,
+      "explanation": "Dallas also gave up a future first-round pick in the deal.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-h-040",
+      "difficulty": "hard",
+      "prompt": "Which center from a Georgia high school did Washington take first overall in 2001?",
+      "answer": "Kwame Brown",
+      "aliases": [
+        "Brown"
+      ],
+      "distractors": [
+        "Tyson Chandler",
+        "Eddy Curry",
+        "DeSagana Diop"
+      ],
+      "fillIn": true,
+      "explanation": "He was the first number one pick to come straight from high school.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-h-041",
+      "difficulty": "hard",
+      "prompt": "Who became the first Black player to appear in an NBA game, on October 31, 1950?",
+      "answer": "Earl Lloyd",
+      "aliases": [
+        "Lloyd"
+      ],
+      "distractors": [
+        "Chuck Cooper",
+        "Nat Clifton",
+        "Hank DeZonie"
+      ],
+      "fillIn": false,
+      "explanation": "He played that night for the Washington Capitols.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-h-042",
+      "difficulty": "hard",
+      "prompt": "Which team entered the NBA in 1976 along with Denver, Indiana and San Antonio?",
+      "answer": "New York Nets",
+      "aliases": [
+        "Nets"
+      ],
+      "distractors": [
+        "Kentucky Colonels",
+        "Virginia Squires",
+        "Utah Stars"
+      ],
+      "fillIn": true,
+      "explanation": "They had won the last championship of the American Basketball Association.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-h-043",
+      "difficulty": "hard",
+      "prompt": "With which league did the Basketball Association of America merge in 1949 to become the NBA?",
+      "answer": "National Basketball League",
+      "aliases": [
+        "NBL"
+      ],
+      "distractors": [
+        "American Basketball League",
+        "Eastern Basketball League",
+        "Continental Basketball Association"
+      ],
+      "fillIn": true,
+      "explanation": "Many of the older league's teams played in industrial cities of the Midwest.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-h-044",
+      "difficulty": "hard",
+      "prompt": "Which former Lakers center became the first commissioner of the American Basketball Association?",
+      "answer": "George Mikan",
+      "aliases": [
+        "Mikan"
+      ],
+      "distractors": [
+        "Clyde Lovellette",
+        "Vern Mikkelsen",
+        "Bob Kurland"
+      ],
+      "fillIn": true,
+      "explanation": "He took the job when the new league was formed in 1967.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-h-045",
+      "difficulty": "hard",
+      "prompt": "Which player's name was given to the trophy for the season's MVP in December 2022?",
+      "answer": "Michael Jordan",
+      "aliases": [
+        "Jordan"
+      ],
+      "distractors": [
+        "Wilt Chamberlain",
+        "Kareem Abdul-Jabbar",
+        "Bill Russell"
+      ],
+      "fillIn": true,
+      "explanation": "The earlier trophy had been named for the league's first president.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-h-046",
+      "difficulty": "hard",
+      "prompt": "Which country did the \"Dream Team\" beat in the 1992 Olympic final?",
+      "answer": "Croatia",
+      "aliases": [],
+      "distractors": [
+        "Lithuania",
+        "Spain",
+        "Italy"
+      ],
+      "fillIn": true,
+      "explanation": "The United States won the gold medal game 117-85.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-h-047",
+      "difficulty": "hard",
+      "prompt": "Which team won the first WNBA championship, in 1997?",
+      "answer": "Houston Comets",
+      "aliases": [
+        "Comets",
+        "Houston"
+      ],
+      "distractors": [
+        "New York Liberty",
+        "Phoenix Mercury",
+        "Los Angeles Sparks"
+      ],
+      "fillIn": true,
+      "explanation": "They also won the next three titles before the streak ended.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-h-048",
+      "difficulty": "hard",
+      "prompt": "In which city did the NBA play its first regular-season games outside North America, in November 1990?",
+      "answer": "Tokyo",
+      "aliases": [],
+      "distractors": [
+        "London",
+        "Paris",
+        "Beijing"
+      ],
+      "fillIn": true,
+      "explanation": "Phoenix and Utah met there twice.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-h-049",
+      "difficulty": "hard",
+      "prompt": "Which team lost the 1969 coin toss for the right to pick center Lew Alcindor first?",
+      "answer": "Phoenix Suns",
+      "aliases": [
+        "Suns",
+        "Phoenix"
+      ],
+      "distractors": [
+        "Seattle SuperSonics",
+        "San Diego Rockets",
+        "Detroit Pistons"
+      ],
+      "fillIn": true,
+      "explanation": "It then used the second pick on Neal Walk.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-h-050",
+      "difficulty": "hard",
+      "prompt": "Which Boston player was the MVP of the 2024 Finals?",
+      "answer": "Jaylen Brown",
+      "aliases": [],
+      "distractors": [
+        "Jayson Tatum",
+        "Derrick White",
+        "Jrue Holiday"
+      ],
+      "fillIn": true,
+      "explanation": "Boston beat Dallas in five games.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-001",
+      "difficulty": "expert",
+      "prompt": "Who was the first president of the league that became the NBA, from 1946 to 1963?",
+      "answer": "Maurice Podoloff",
+      "aliases": [
+        "Podoloff"
+      ],
+      "distractors": [
+        "Ned Irish",
+        "Walter Brown",
+        "Eddie Gottlieb"
+      ],
+      "fillIn": true,
+      "explanation": "He was also president of the American Hockey League when he took the job.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-002",
+      "difficulty": "expert",
+      "prompt": "Which player was the first pick of the league's first draft, in 1947?",
+      "answer": "Clifton McNeely",
+      "aliases": [
+        "Cliff McNeely",
+        "McNeely"
+      ],
+      "distractors": [
+        "Glen Selbo",
+        "Andy Phillip",
+        "Jim Pollard"
+      ],
+      "fillIn": true,
+      "explanation": "Pittsburgh chose him, but he became a high school coach in Texas instead.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-003",
+      "difficulty": "expert",
+      "prompt": "Which Philadelphia forward was the league's first scoring champion, in 1946–47?",
+      "answer": "Joe Fulks",
+      "aliases": [
+        "Fulks",
+        "Jumping Joe Fulks"
+      ],
+      "distractors": [
+        "Bob Feerick",
+        "Howie Dallmar",
+        "Stan Miasek"
+      ],
+      "fillIn": true,
+      "explanation": "He averaged 23.2 points a game, far ahead of anyone else.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-x-004",
+      "difficulty": "expert",
+      "prompt": "Which Utah guard of Japanese descent played three games for the Knicks in 1947?",
+      "answer": "Wataru Misaka",
+      "aliases": [
+        "Wat Misaka",
+        "Misaka",
+        "Kilo Misaka"
+      ],
+      "distractors": [
+        "Arnie Ferrin",
+        "Vern Gardner",
+        "Raymond Townsend"
+      ],
+      "fillIn": true,
+      "explanation": "He had helped Utah win college titles in 1944 and 1947.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-005",
+      "difficulty": "expert",
+      "prompt": "Who became the first Black player chosen in an NBA draft, when Boston took him in 1950?",
+      "answer": "Chuck Cooper",
+      "aliases": [
+        "Charles Cooper",
+        "Cooper"
+      ],
+      "distractors": [
+        "Earl Lloyd",
+        "Nat Clifton",
+        "Don Barksdale"
+      ],
+      "fillIn": true,
+      "explanation": "He came from Duquesne University and was picked in the second round.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-006",
+      "difficulty": "expert",
+      "prompt": "What was the Hawks franchise called when it entered the NBA in 1949?",
+      "answer": "Tri-Cities Blackhawks",
+      "aliases": [
+        "Blackhawks",
+        "Tri City Blackhawks"
+      ],
+      "distractors": [
+        "Waterloo Hawks",
+        "Indianapolis Olympians",
+        "Anderson Packers"
+      ],
+      "fillIn": true,
+      "explanation": "It played in Moline, Illinois, before moving to Milwaukee in 1951.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-x-007",
+      "difficulty": "expert",
+      "prompt": "Under what name did the Sacramento Kings franchise win the 1951 championship?",
+      "answer": "Rochester Royals",
+      "aliases": [
+        "Royals",
+        "Rochester"
+      ],
+      "distractors": [
+        "Cincinnati Royals",
+        "Syracuse Nationals",
+        "Baltimore Bullets"
+      ],
+      "fillIn": true,
+      "explanation": "The team beat New York in a seven-game series.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-x-008",
+      "difficulty": "expert",
+      "prompt": "Which Hawks forward was the winner of the NBA's first MVP award, for 1955–56?",
+      "answer": "Bob Pettit",
+      "aliases": [
+        "Pettit"
+      ],
+      "distractors": [
+        "Cliff Hagan",
+        "Paul Arizin",
+        "Dolph Schayes"
+      ],
+      "fillIn": true,
+      "explanation": "He scored 50 points when his team clinched the 1958 title.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-x-009",
+      "difficulty": "expert",
+      "prompt": "Who coached the Lakers to five championships between 1949 and 1954?",
+      "answer": "John Kundla",
+      "aliases": [
+        "Kundla"
+      ],
+      "distractors": [
+        "Buddy Jeannette",
+        "Les Harrison",
+        "Al Cervi"
+      ],
+      "fillIn": true,
+      "explanation": "He later coached at the University of Minnesota.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-x-010",
+      "difficulty": "expert",
+      "prompt": "Which coach won NBA titles with the Hawks in 1958 and Philadelphia in 1967?",
+      "answer": "Alex Hannum",
+      "aliases": [
+        "Hannum"
+      ],
+      "distractors": [
+        "Dolph Schayes",
+        "Harry Gallatin",
+        "Ed Macauley"
+      ],
+      "fillIn": true,
+      "explanation": "His Philadelphia team ended Boston's run of eight straight titles.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-x-011",
+      "difficulty": "expert",
+      "prompt": "Which former Harlem Globetrotter was the first MVP of the American Basketball Association, for 1967–68?",
+      "answer": "Connie Hawkins",
+      "aliases": [
+        "Hawkins"
+      ],
+      "distractors": [
+        "Mel Daniels",
+        "Roger Brown",
+        "Doug Moe"
+      ],
+      "fillIn": true,
+      "explanation": "He joined the NBA with Phoenix in 1969.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-012",
+      "difficulty": "expert",
+      "prompt": "Which team won the first American Basketball Association championship, in 1968?",
+      "answer": "Pittsburgh Pipers",
+      "aliases": [
+        "Pipers",
+        "Pittsburgh"
+      ],
+      "distractors": [
+        "New Orleans Buccaneers",
+        "Oakland Oaks",
+        "Indiana Pacers"
+      ],
+      "fillIn": true,
+      "explanation": "They won the last series in seven games.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-013",
+      "difficulty": "expert",
+      "prompt": "Which team's owners agreed to disband in 1976 in return for a share of other teams' television money?",
+      "answer": "Spirits of St. Louis",
+      "aliases": [
+        "St Louis Spirits",
+        "Spirits of Saint Louis",
+        "Spirits"
+      ],
+      "distractors": [
+        "Kentucky Colonels",
+        "Virginia Squires",
+        "San Diego Sails"
+      ],
+      "fillIn": false,
+      "explanation": "Brothers Ozzie and Daniel Silna owned it.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-014",
+      "difficulty": "expert",
+      "prompt": "Which Lakers forward scored 61 points against Boston in Game 5 of the 1962 Finals?",
+      "answer": "Elgin Baylor",
+      "aliases": [
+        "Baylor"
+      ],
+      "distractors": [
+        "Rudy LaRusso",
+        "Tom Hawkins",
+        "Jerry West"
+      ],
+      "fillIn": false,
+      "explanation": "He also took 22 rebounds, and his team won by five points.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-015",
+      "difficulty": "expert",
+      "prompt": "Which guard's move to New Orleans in 1976 brought the Lakers the pick they used on Magic Johnson?",
+      "answer": "Gail Goodrich",
+      "aliases": [
+        "Goodrich"
+      ],
+      "distractors": [
+        "Lucius Allen",
+        "Jim Price",
+        "Cazzie Russell"
+      ],
+      "fillIn": true,
+      "explanation": "He had scored the most points for the champion Lakers of 1971–72.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-016",
+      "difficulty": "expert",
+      "prompt": "Milwaukee traded the rights to Dirk Nowitzki on draft night in 1998 to get which Michigan forward?",
+      "answer": "Robert Traylor",
+      "aliases": [
+        "Tractor Traylor",
+        "Traylor"
+      ],
+      "distractors": [
+        "Pat Garrity",
+        "Raef LaFrentz",
+        "Maurice Taylor"
+      ],
+      "fillIn": true,
+      "explanation": "He was nicknamed \"Tractor\".",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-017",
+      "difficulty": "expert",
+      "prompt": "Seattle sent the rights to Scottie Pippen to Chicago in 1987 for the rights to which center?",
+      "answer": "Olden Polynice",
+      "aliases": [
+        "Polynice"
+      ],
+      "distractors": [
+        "Kevin Duckworth",
+        "Greg Dreiling",
+        "Chris Dudley"
+      ],
+      "fillIn": true,
+      "explanation": "He had been the eighth pick, from the University of Virginia.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-018",
+      "difficulty": "expert",
+      "prompt": "Which Loyola center did Portland take first overall in the 1972 draft, ahead of Bob McAdoo?",
+      "answer": "LaRue Martin",
+      "aliases": [
+        "Martin"
+      ],
+      "distractors": [
+        "Jim Chones",
+        "Luke Witte",
+        "Tom Riker"
+      ],
+      "fillIn": true,
+      "explanation": "He was with Portland for all four of his NBA seasons.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-019",
+      "difficulty": "expert",
+      "prompt": "Which Chicago center recorded the NBA's first official quadruple-double, in October 1974?",
+      "answer": "Nate Thurmond",
+      "aliases": [
+        "Thurmond"
+      ],
+      "distractors": [
+        "Tom Boerwinkle",
+        "Clifford Ray",
+        "Artis Gilmore"
+      ],
+      "fillIn": true,
+      "explanation": "He had 22 points, 14 rebounds, 13 assists and 12 blocked shots.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-x-020",
+      "difficulty": "expert",
+      "prompt": "Which Washington center was the MVP of the 1978 Finals?",
+      "answer": "Wes Unseld",
+      "aliases": [
+        "Unseld"
+      ],
+      "distractors": [
+        "Elvin Hayes",
+        "Mitch Kupchak",
+        "Bob Dandridge"
+      ],
+      "fillIn": true,
+      "explanation": "In 1968–69 he had been both Rookie of the Year and the league's MVP.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-021",
+      "difficulty": "expert",
+      "prompt": "Which Seattle guard was the MVP of the 1979 Finals?",
+      "answer": "Dennis Johnson",
+      "aliases": [
+        "DJ"
+      ],
+      "distractors": [
+        "Gus Williams",
+        "Fred Brown",
+        "Slick Watts"
+      ],
+      "fillIn": false,
+      "explanation": "He later won two championships with Boston.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-022",
+      "difficulty": "expert",
+      "prompt": "Which Boston forward, nicknamed \"Cornbread\", was the MVP of the 1981 Finals?",
+      "answer": "Cedric Maxwell",
+      "aliases": [
+        "Maxwell"
+      ],
+      "distractors": [
+        "Kevin McHale",
+        "Rick Robey",
+        "M. L. Carr"
+      ],
+      "fillIn": true,
+      "explanation": "Boston beat Houston in six games.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-023",
+      "difficulty": "expert",
+      "prompt": "Which Boston guard was the MVP of the 1976 Finals?",
+      "answer": "Jo Jo White",
+      "aliases": [
+        "JoJo White",
+        "Joseph White"
+      ],
+      "distractors": [
+        "Paul Westphal",
+        "Charlie Scott",
+        "Don Chaney"
+      ],
+      "fillIn": true,
+      "explanation": "He had 33 points in the triple-overtime fifth game against Phoenix.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-024",
+      "difficulty": "expert",
+      "prompt": "Which Milwaukee guard won the first Defensive Player of the Year award, for 1982–83?",
+      "answer": "Sidney Moncrief",
+      "aliases": [
+        "Moncrief"
+      ],
+      "distractors": [
+        "Quinn Buckner",
+        "Junior Bridgeman",
+        "Paul Pressey"
+      ],
+      "fillIn": true,
+      "explanation": "He won the award again the next season.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-x-025",
+      "difficulty": "expert",
+      "prompt": "Which Philadelphia forward was the first winner of the Sixth Man award, for 1982–83?",
+      "answer": "Bobby Jones",
+      "aliases": [],
+      "distractors": [
+        "Marc Iavaroni",
+        "Clint Richardson",
+        "Mark McNamara"
+      ],
+      "fillIn": false,
+      "explanation": "He began his professional career with Denver in 1974.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-x-026",
+      "difficulty": "expert",
+      "prompt": "Which Boston guard is credited with the NBA's first three-point basket, on October 12, 1979?",
+      "answer": "Chris Ford",
+      "aliases": [],
+      "distractors": [
+        "Gerald Henderson",
+        "Nate Archibald",
+        "Pete Maravich"
+      ],
+      "fillIn": false,
+      "explanation": "He made it against Houston on the opening night of the season.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-027",
+      "difficulty": "expert",
+      "prompt": "Which Phoenix forward won the NBA's 1984 Slam Dunk Contest?",
+      "answer": "Larry Nance",
+      "aliases": [
+        "Larry Nance Sr."
+      ],
+      "distractors": [
+        "Dominique Wilkins",
+        "Michael Cooper",
+        "Walter Davis"
+      ],
+      "fillIn": true,
+      "explanation": "He beat Julius Erving in the final round.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-x-028",
+      "difficulty": "expert",
+      "prompt": "Whose long shot forced a third overtime for Phoenix in Game 5 of the 1976 Finals?",
+      "answer": "Garfield Heard",
+      "aliases": [
+        "Gar Heard",
+        "Heard"
+      ],
+      "distractors": [
+        "Paul Westphal",
+        "Curtis Perry",
+        "Alvan Adams"
+      ],
+      "fillIn": true,
+      "explanation": "One second had been left on the clock.",
+      "tags": [
+        "playoffs"
+      ]
+    },
+    {
+      "id": "nba-x-029",
+      "difficulty": "expert",
+      "prompt": "Which guard led the NBA in both scoring and assists in 1972–73?",
+      "answer": "Nate Archibald",
+      "aliases": [
+        "Tiny Archibald",
+        "Archibald"
+      ],
+      "distractors": [
+        "Walt Frazier",
+        "Calvin Murphy",
+        "Norm Van Lier"
+      ],
+      "fillIn": true,
+      "explanation": "He averaged 34 points and 11.4 assists a game.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-x-030",
+      "difficulty": "expert",
+      "prompt": "Which Portland guard shared the Rookie of the Year award for 1970–71 with Dave Cowens?",
+      "answer": "Geoff Petrie",
+      "aliases": [
+        "Petrie"
+      ],
+      "distractors": [
+        "Calvin Murphy",
+        "Larry Steele",
+        "Charlie Davis"
+      ],
+      "fillIn": false,
+      "explanation": "He averaged 24.8 points in that first season.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-x-031",
+      "difficulty": "expert",
+      "prompt": "Which coach led Washington to the 1978 championship?",
+      "answer": "Dick Motta",
+      "aliases": [
+        "Motta"
+      ],
+      "distractors": [
+        "Gene Shue",
+        "K. C. Jones",
+        "Bernie Bickerstaff"
+      ],
+      "fillIn": true,
+      "explanation": "His team beat Seattle in seven games.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-x-032",
+      "difficulty": "expert",
+      "prompt": "Which coach led Golden State to a surprise championship in 1975?",
+      "answer": "Al Attles",
+      "aliases": [
+        "Alvin Attles",
+        "Attles"
+      ],
+      "distractors": [
+        "Alex Hannum",
+        "Don Nelson",
+        "Bill Sharman"
+      ],
+      "fillIn": true,
+      "explanation": "His team won all four games against Washington, with Rick Barry as series MVP.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-x-033",
+      "difficulty": "expert",
+      "prompt": "Who coached the Lakers to the championship in 1980, in Magic Johnson's rookie season?",
+      "answer": "Paul Westhead",
+      "aliases": [
+        "Westhead"
+      ],
+      "distractors": [
+        "Jerry West",
+        "Bill Sharman",
+        "Pat Riley"
+      ],
+      "fillIn": true,
+      "explanation": "He had taken over the team early in the season.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-x-034",
+      "difficulty": "expert",
+      "prompt": "Which coach led Portland to the 1977 championship?",
+      "answer": "Jack Ramsay",
+      "aliases": [
+        "Dr. Jack Ramsay",
+        "Ramsay",
+        "Ramsey"
+      ],
+      "distractors": [
+        "Lenny Wilkens",
+        "Rick Adelman",
+        "Stu Inman"
+      ],
+      "fillIn": true,
+      "explanation": "He was known as \"Dr. Jack\" and had a doctorate in education.",
+      "tags": [
+        "coaches"
+      ]
+    },
+    {
+      "id": "nba-x-035",
+      "difficulty": "expert",
+      "prompt": "Which Sacramento guard won the first Clutch Player of the Year award, for 2022–23?",
+      "answer": "De'Aaron Fox",
+      "aliases": [
+        "Fox",
+        "DeAaron Fox"
+      ],
+      "distractors": [
+        "Kevin Huerter",
+        "Tyrese Haliburton",
+        "Malik Monk"
+      ],
+      "fillIn": false,
+      "explanation": "The award is for the player who does most in the closing minutes of tight games.",
+      "tags": [
+        "players"
+      ]
+    },
+    {
+      "id": "nba-x-036",
+      "difficulty": "expert",
+      "prompt": "Which Delta State center did the New Orleans Jazz pick in the seventh round of the 1977 draft?",
+      "answer": "Lusia Harris",
+      "aliases": [
+        "Lusia Harris-Stewart",
+        "Lucy Harris",
+        "Harris"
+      ],
+      "distractors": [
+        "Ann Meyers",
+        "Nancy Lieberman",
+        "Carol Blazejowski"
+      ],
+      "fillIn": true,
+      "explanation": "She scored the first basket of the first Olympic basketball tournament for female players, in 1976.",
+      "tags": [
+        "draft"
+      ]
+    },
+    {
+      "id": "nba-x-037",
+      "difficulty": "expert",
+      "prompt": "Which Los Angeles guard scored the first basket in WNBA history, on June 21, 1997?",
+      "answer": "Penny Toler",
+      "aliases": [
+        "Toler"
+      ],
+      "distractors": [
+        "Lisa Leslie",
+        "Jamila Wideman",
+        "Teresa Weatherspoon"
+      ],
+      "fillIn": true,
+      "explanation": "It came in the league's opening game, against New York.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-038",
+      "difficulty": "expert",
+      "prompt": "Who was the first president of the WNBA, from its founding until 2005?",
+      "answer": "Val Ackerman",
+      "aliases": [
+        "Valerie Ackerman",
+        "Ackerman"
+      ],
+      "distractors": [
+        "Donna Orender",
+        "Laurel Richie",
+        "Lisa Borders"
+      ],
+      "fillIn": true,
+      "explanation": "She had played college basketball for Virginia.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-039",
+      "difficulty": "expert",
+      "prompt": "In which small European country did the \"Dream Team\" hold a training camp before the 1992 Olympics?",
+      "answer": "Monaco",
+      "aliases": [
+        "Monte Carlo"
+      ],
+      "distractors": [
+        "Andorra",
+        "Luxembourg",
+        "San Marino"
+      ],
+      "fillIn": true,
+      "explanation": "The team practiced there for six days.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-040",
+      "difficulty": "expert",
+      "prompt": "Which country did the \"Dream Team\" beat 116-48 in its first game of the 1992 Olympics?",
+      "answer": "Angola",
+      "aliases": [],
+      "distractors": [
+        "Brazil",
+        "Germany",
+        "Croatia"
+      ],
+      "fillIn": true,
+      "explanation": "It was the first of eight straight wins for the US team in Barcelona.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-041",
+      "difficulty": "expert",
+      "prompt": "Which rock band helped to fund the Lithuanian basketball team that won bronze at the 1992 Olympics?",
+      "answer": "Grateful Dead",
+      "aliases": [
+        "The Dead"
+      ],
+      "distractors": [
+        "Jefferson Airplane",
+        "Pearl Jam",
+        "Metallica"
+      ],
+      "fillIn": true,
+      "explanation": "The players wore tie-dyed shirts to receive their medals.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-042",
+      "difficulty": "expert",
+      "prompt": "Which Lithuanian guard joined the Golden State Warriors in 1989?",
+      "answer": "Šarūnas Marčiulionis",
+      "aliases": [
+        "Marciulionis",
+        "Sarunas Marciulionis"
+      ],
+      "distractors": [
+        "Rimas Kurtinaitis",
+        "Valdemaras Chomičius",
+        "Šarūnas Jasikevičius"
+      ],
+      "fillIn": false,
+      "explanation": "He had won Olympic gold with the Soviet Union the year before.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-043",
+      "difficulty": "expert",
+      "prompt": "Which center became the first Chinese player in the NBA when he joined Dallas in 2001?",
+      "answer": "Wang Zhizhi",
+      "aliases": [
+        "Zhizhi Wang",
+        "Zhi-zhi Wang"
+      ],
+      "distractors": [
+        "Mengke Bateer",
+        "Yi Jianlian",
+        "Sun Yue"
+      ],
+      "fillIn": false,
+      "explanation": "Dallas had drafted him in the second round in 1999.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-044",
+      "difficulty": "expert",
+      "prompt": "Which guard became the first Japanese-born player in the NBA, with Phoenix in 2004?",
+      "answer": "Yuta Tabuse",
+      "aliases": [
+        "Tabuse"
+      ],
+      "distractors": [
+        "Yuta Watanabe",
+        "Rui Hachimura",
+        "Takuya Kawamura"
+      ],
+      "fillIn": true,
+      "explanation": "He played four games for the team.",
+      "tags": [
+        "global-game"
+      ]
+    },
+    {
+      "id": "nba-x-045",
+      "difficulty": "expert",
+      "prompt": "Which designer created the NBA logo that was designed in 1969?",
+      "answer": "Alan Siegel",
+      "aliases": [
+        "Siegel"
+      ],
+      "distractors": [
+        "Paul Rand",
+        "Saul Bass",
+        "Milton Glaser"
+      ],
+      "fillIn": true,
+      "explanation": "His design followed the style of the Major League Baseball logo.",
+      "tags": [
+        "honors"
+      ]
+    },
+    {
+      "id": "nba-x-046",
+      "difficulty": "expert",
+      "prompt": "Which team ended the Lakers' 33-game winning streak in January 1972?",
+      "answer": "Milwaukee Bucks",
+      "aliases": [
+        "Bucks",
+        "Milwaukee"
+      ],
+      "distractors": [
+        "Golden State Warriors",
+        "New York Knicks",
+        "Seattle SuperSonics"
+      ],
+      "fillIn": true,
+      "explanation": "Kareem Abdul-Jabbar scored 39 points for the winners.",
+      "tags": [
+        "teams"
+      ]
+    },
+    {
+      "id": "nba-x-047",
+      "difficulty": "expert",
+      "prompt": "What was Denver's team called before it became the Nuggets in 1974?",
+      "answer": "Rockets",
+      "aliases": [
+        "Denver Rockets"
+      ],
+      "distractors": [
+        "Bears",
+        "Chaparrals",
+        "Stars"
+      ],
+      "fillIn": true,
+      "explanation": "The old name was already in use in the NBA, which the team hoped to join.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-x-048",
+      "difficulty": "expert",
+      "prompt": "Under what name did the Washington Wizards franchise play its first season, in 1961–62?",
+      "answer": "Chicago Packers",
+      "aliases": [
+        "Packers"
+      ],
+      "distractors": [
+        "Chicago Stags",
+        "Baltimore Bullets",
+        "Indianapolis Olympians"
+      ],
+      "fillIn": true,
+      "explanation": "It was renamed the Zephyrs after one year and moved to Baltimore in 1963.",
+      "tags": [
+        "franchise-history"
+      ]
+    },
+    {
+      "id": "nba-x-049",
+      "difficulty": "expert",
+      "prompt": "Which referee joined Dee Kantner in 1997 as the first female officials in the NBA?",
+      "answer": "Violet Palmer",
+      "aliases": [
+        "Palmer"
+      ],
+      "distractors": [
+        "Lauren Holtkamp",
+        "Ashley Moyer-Gleich",
+        "Natalie Sago"
+      ],
+      "fillIn": true,
+      "explanation": "She worked in the league until 2016.",
+      "tags": [
+        "league-history"
+      ]
+    },
+    {
+      "id": "nba-x-050",
+      "difficulty": "expert",
+      "prompt": "Which Boston center was the MVP of the first NBA All-Star Game, in 1951?",
+      "answer": "Ed Macauley",
+      "aliases": [
+        "Easy Ed Macauley",
+        "Macauley"
+      ],
+      "distractors": [
+        "Bones McKinney",
+        "Alex Groza",
+        "Larry Foust"
+      ],
+      "fillIn": true,
+      "explanation": "His nickname was \"Easy Ed\".",
+      "tags": [
+        "honors"
+      ]
+    }
+  ]
+}

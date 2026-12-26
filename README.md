@@ -8,20 +8,20 @@ Themed trivia for Android phones and tablets. Play solo, or with up to eight fri
 the game and everyone else joins it over Wi-Fi, Bluetooth or the internet, with no account and no server
 you have to set up. Friends with an iPhone, or without the app, can play in a web browser.
 
-- **55 bundled themes**, 200 fact-checked questions each (11,000 in all):
+- **67 bundled themes**, 200 fact-checked questions each (13,400 in all):
   - *Animation:* Disney, Pixar, Frozen, Cars, Shrek, Sailor Moon, Futurama, Rick and Morty,
-    The Simpsons, Bluey
+    The Simpsons, Bluey, Studio Ghibli, SpongeBob SquarePants, Avatar: The Last Airbender
   - *Movies & pop culture:* Harry Potter, Lord of the Rings, Star Wars, The Matrix, The Mummy,
     Marvel Movies, DC Movies, 2000s Movies, Entertainment, Pop Culture, 80s Pop Culture,
-    90s Pop Culture
+    90s Pop Culture, 90s Movies, Jurassic Park, Indiana Jones
   - *TV shows:* The Big Bang Theory, Breaking Bad, Battlestar Galactica, Friends, The Office,
-    Game of Thrones
-  - *Video games:* Pokémon, Super Mario, The Legend of Zelda, Video Games
-  - *Music:* Classic Rock, Pop Hits, Hip-Hop & R&B, 2010s EDM
-  - *Sports:* Sports & Leisure, NFL Football, World Soccer
+    Game of Thrones, Star Trek, Stranger Things
+  - *Video games:* Pokémon, Super Mario, The Legend of Zelda, Minecraft, Video Games
+  - *Music:* Classic Rock, The Beatles, Pop Hits, Hip-Hop & R&B, 2010s EDM
+  - *Sports:* Sports & Leisure, NFL Football, NBA Basketball, World Soccer
   - *Knowledge:* General Knowledge, American History, World History, Geography, Science & Nature,
     Animals, The Human Body, Space & Astronomy, Technology & the Internet, Artificial Intelligence,
-    Arts & Literature, Mythology, International Cuisines
+    Arts & Literature, Mythology, Dinosaurs, International Cuisines
   - *Business & money:* Financial Services, Corporate America, Corporate Jargon
 - **Easy to find**: themes are a compact list, grouped into categories such as Animation, TV shows and
   Knowledge that fold away with a tap. Jump to one category or search by name; themes you made are
