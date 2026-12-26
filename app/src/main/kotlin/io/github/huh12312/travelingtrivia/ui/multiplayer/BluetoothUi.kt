@@ -23,7 +23,6 @@ import androidx.compose.material.icons.rounded.BluetoothDisabled
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -48,7 +47,9 @@ import io.github.huh12312.travelingtrivia.net.nearby.NearbyHost
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyPermissions
 import io.github.huh12312.travelingtrivia.net.nearby.NearbyReadiness
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.flushStart
 
 private enum class Answer { NOT_ASKED, DENIED, BLOCKED }
 
@@ -131,6 +132,9 @@ fun bluetoothHint(bluetooth: BluetoothPlay): BluetoothHint? {
     }
 }
 
+/** Where the words of a [StatusLine] begin: what belongs to them lines up below. */
+private val StatusIndent = 30.dp
+
 @Composable
 private fun StatusLine(text: String, working: Boolean) {
     Row(
@@ -165,7 +169,7 @@ private fun Problem(readiness: NearbyReadiness, asker: PermissionAsker, @StringR
                 stringResource(R.string.bt_location_why),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(top = 4.dp),
+                modifier = Modifier.padding(start = StatusIndent, top = 4.dp),
             )
         }
         val (label, action) = when {
@@ -176,7 +180,7 @@ private fun Problem(readiness: NearbyReadiness, asker: PermissionAsker, @StringR
             }
             else -> R.string.bt_allow to asker.ask
         }
-        TextButton(onClick = action, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(label)) }
+        TextButton(onClick = action, modifier = Modifier.padding(start = StatusIndent).flushStart().heightIn(min = 48.dp)) { Text(stringResource(label)) }
     }
 }
 

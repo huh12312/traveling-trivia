@@ -12,7 +12,7 @@ No franchise artwork, logos or trade dress anywhere: each theme gets an original
 
 Night drive: light on a dark road. The look is drawn from the owner's logo (`docs/brand/traveling-trivia-logo.png`): a deep navy
 ground, cyan light for what is there, orange for what matters now, thin luminous lines and cut corners like the logo's banner.
-Beyond the logo, only the general vocabulary of neon science fiction is used (outlines, a horizon, a grid, light trails). No film's
+Beyond the logo, only the general vocabulary of neon science fiction is used (a horizon, a grid, light that falls off). No film's
 lettering, vehicles, characters or suits, and no other quiz product's look.
 
 1. **One task per screen.** A phone screen asks the player to pick, or to type, never both.
@@ -20,6 +20,7 @@ lettering, vehicles, characters or suits, and no other quiz product's look.
 3. **Never colour alone.** Every state also has a letter, icon or word.
 4. **Pace over spectacle.** Interstitials are short and skippable by the host.
 5. **Legibility beats atmosphere.** Text sits on a flat surface. Glow and grid stay behind it or outside its edges.
+6. **Steps before lines.** What matters is told by how light a surface is, then by one glow. An outline means chosen or pressed, never "here is a card".
 
 **The logo** is on Home, in Settings under About, on the TV page's waiting screens, on the web page and in the README. The launcher icon is
 the same artwork: its neon frame is 52 of the adaptive icon's 108 dp, inside the 66 dp circle every mask leaves alone, on the artwork's own
@@ -34,14 +35,14 @@ is for bright sunlight and for eyes that prefer dark on light. It has the same s
 | Role | Neon | Light | Used for |
 |---|---|---|---|
 | background | #050A14 | #EFF6FB | every screen |
-| surface | #0A1424 | #FFFFFF | cards, sheets |
-| surfaceContainer / High / Highest | #0E1B2E / #12233A / #182C46 | #E6F0F7 / #DCE9F2 / #D0E0EB | dialogs, menus, neutral tiles, tracks |
+| surface | #0A1424 | #FFFFFF | sheets (Neon), cards (Light) |
+| surfaceContainer / High / Highest | #0E1B2E / #12233A / #182C46 | #E6F0F7 / #DCE9F2 / #D0E0EB | cards / Home's second rank / buttons, chips and fields (Neon); Light uses the first for all three of those |
 | primary / on | #35E0FF / #002530 | #006880 / #FFFFFF | the main button, the clock, selection, links |
-| primaryContainer / on | #073B4F / #C4F4FF | #C2EEFA / #002C38 | second-rank buttons, own row, selected rows, room code |
-| secondary / on | #FFA62B / #261300 | #9A4A00 / #FFFFFF | what matters now: Quick play, current segment, last seconds, winner, tie-break |
+| primaryContainer / on | #073B4F / #C4F4FF | #C2EEFA / #002C38 | selected chips and rows, own row, room code |
+| secondary / on | #FFA62B / #261300 | #9A4A00 / #FFFFFF | what matters now: an update waiting, current segment, last seconds, winner, tie-break |
 | secondaryContainer / on | #4A2800 / #FFDDB3 | #FFDDB8 / #341700 | hints, update banner, chosen tab |
 | tertiary / on | #7DB2FF / #00214D | #1D55B8 / #FFFFFF | the logo's blue, third place |
-| tertiaryContainer / on | #123A73 / #D6E5FF | #D8E4FF / #001A47 | the glow on the horizon |
+| tertiaryContainer / on | #123A73 / #D6E5FF | #D8E4FF / #001A47 | the light in the background, a breath of it in hints |
 | success / on | #5CE68A / #00301A | #0B6B3A / #FFFFFF | right |
 | successContainer / on | #083722 / #C6F9D6 | #C3F0D2 / #00391C | the banner for right |
 | error / on | #FF8A94 / #48000D | #B3142D / #FFFFFF | wrong, errors |
@@ -49,12 +50,12 @@ is for bright sunlight and for eyes that prefer dark on light. It has the same s
 | onBackground, onSurface | #E6F6FF | #071523 | text |
 | onSurfaceVariant | #A8C3D8 | #3A5266 | quiet text |
 | outline | #5A87A8 | #54738B | edges of things to press, 3:1 |
-| outlineVariant | #21405C | #B5CBDA | edges of cards, decorative |
+| outlineVariant | #21405C | #B5CBDA | slider tracks and, with more contrast, the edge of everything at rest |
 
 `Color.kt` fills every Material role. `ColorSchemeTest` holds each text role to 4.5:1 on every surface it can land on, and `outline` to 3:1.
 
 **More contrast:** with the system's contrast at medium or above (Android 14 and later), Neon gets a black ground, white text and brighter
-lines, Light gets black text and darker lines, and nothing glows.
+lines, Light gets black text and darker lines. Nothing glows, the background is one flat colour, and every card and control gets a plain edge all round.
 
 **Answer tiles.** An open tile is outlined in its colour over a breath of it, with the answer in ordinary text colour. The picked tile fills with the
 colour. The badge is always filled.
@@ -71,8 +72,10 @@ colour. The badge is always filled.
   apart under simulated colour-vision deficiencies (`PaletteMathTest`).
 - No tile is green, so none reads as "correct" before the reveal. None is orange, which means "now".
 
-**Bundled themes [J].** On dark surfaces a theme is its neon colour: icon and thin outline over a breath of the same. On light ones the badge is
-filled with the palette's first colour and the icon takes its lightest.
+**Bundled themes [J].** On dark surfaces a theme's badge is one step of the surface with a breath of its colour, and the icon takes that colour
+*calmed*: same hue, saturation at most 0.55, lightness 0.75 (`PaletteMath.calm`). Fifty at full strength side by side are a rainbow; calmed, they are a set
+and still tell themes apart. The table's neon colour at full strength is for where one theme stands alone. On light surfaces the icon takes the
+palette's first colour, over a breath of it. Every badge has the banner's two cuts in proportion to its size, and the same faint edge of its own colour.
 
 | Theme | Neon | Light palette (primary, dark, accent) | Icon |
 |---|---|---|---|
@@ -165,21 +168,37 @@ within 30° (once the bundled themes fill the wheel, only past other generated o
 - **Sizes [J]:** question 22/28sp, 28/36sp from 600dp width, 18sp beyond 140 characters; answers 18sp
   SemiBold; timer numeral 20sp; score rows 16sp; points delta 28sp; winner 45sp. Use tabular
   (fixed-width) digits wherever a number counts up or down.
-- **Shape [J]:** corners are cut, not rounded. Things to press are cut at all four corners (buttons 14dp, chips and list rows 8dp, text fields 6dp).
-  Things that hold content take the logo's banner: deep cuts at the top start and bottom end, small ones at the others (cards 16/3dp, tiles
-  18/4dp, dialogs and sheets 22/6dp). Podium blocks are cut at the top. Avatars, switches, radio buttons and the four answer badges keep their own shapes.
-- **Lines:** 1dp `outlineVariant` around a card, 1.5dp `outline` around what can be pressed, 1.5dp primary around what is selected or most important, 2dp around tiles.
+- **Labels:** the heading over a group is 13sp Oxanium capitals, tracked 0.08em, in quiet text (`SectionTitle`). A heading inside a card is a title in
+  ordinary case. Two sizes of the same thing never sit next to each other.
+- **Rhythm [J]:** everything sits on 4dp, most of it on 8: 20dp screen margins and card padding, 12dp between cards, 28dp before a new group, 8dp
+  between chips.
+- **Shape [J]:** corners are cut, not rounded, at three sizes: 8, 14 and 20dp. Things to press or type in are cut at all four corners (buttons 14, chips,
+  fields and text buttons 8). Things that hold content take the logo's banner: cut at the top start and bottom end, square at the others (rows and
+  badges 14, cards, dialogs and sheets 20). Podium blocks are cut at the top. Avatars, switches, radio buttons and the four answer badges keep their own shapes.
+- **Surfaces:** ground, sheet, card, control: each a step lighter than what it lies on in Neon. In Light cards are white on a tinted ground and controls
+  are tinted on the card. Ask `cardColor()`, `sheetColor()` and `controlColor()`; do not name a scheme role. A sheet is a
+  `TriviaSheet`, which stops below the status bar, and a dialog a `TriviaDialog`.
+- **Edges:** at rest a single pixel that catches a little light along the top and fades down the sides (`quietEdge`). 1dp of primary (`litEdge`) means
+  chosen, focused, or the one card that matters. A pixel of orange (`attentionEdge`) means news. Selected list rows are filled, without an edge. Answer tiles keep their 2dp.
+- **Buttons, three ranks:** *primary*, solid cyan with a glow, one per screen; *secondary* (`TONAL`), the control step with a cyan label; *tertiary*, a text
+  button, or `OUTLINED` with a quiet edge where it stands beside another button. A button that is off keeps its shape and size and loses its colour and glow.
+- **Chips** are 40dp high in a 48dp target. The tick takes the place of padding, so choosing one never moves the others. They wrap (`ChipRow`), or
+  scroll in one row that fades out at the cut-off end (`fadingEdges`).
 - **Glow:** light spills only from what the player should look at first: the main button, the locked-in answer, the correct answer, the room code, the
-  winner. At most two or three on a screen, never on body text. It is a few translucent strokes outside the shape (`Modifier.neonGlow`) or a text shadow
-  (`neonShadow`), never a blur, so it costs the same on Android 8 as on 16.
-- **Horizon:** Home, the lobby, the final scores and the TV's waiting screens have a grid running to a horizon with two light trails (`Modifier.neonHorizon`).
-  It is drawn once, stands still, and is faint enough that a heading over it loses nothing. No question screen has it.
+  winner. At most two or three on a screen, never on body text. `Modifier.neonGlow` is a crisp shape, a tight bright halo and a wide faint one. The halos are
+  blurred once, in software, into small cached masks and then only stretched, so they cost the same on Android 8 as on 16. A glow draws outside its bounds: never put
+  one in something that clips (`Surface`, `clip`), and fade it with `CompositingStrategy.ModulateAlpha`, or it is cut off square.
+- **Ground:** every screen lies on `Modifier.nightGround`: a slow gradient, one soft light at the top right, and still grain so that neither shows bands. Home, the
+  lobby and the final scores have `Modifier.neonHorizon` instead: a light behind a hairline horizon and a faint floor of squares running to it. On Home the
+  horizon is where the logo stands. It runs right across, brightest under the light and gone at the sides. Both are drawn once, into a layer, and nothing in them moves. The app has no light trails: next to the logo's own they
+  looked like clip art. The TV's waiting screens still have the older horizon with trails (`tv.css`). No question screen has a horizon.
+- **The logo on Home** is the artwork as it is, 216dp, with the rest of its frame's glow drawn around it so that the light ends in the screen and not at the picture's edge.
 
 | Do | Don't |
 |---|---|
 | Put text on a flat surface | Put body text on the grid, a gradient or a glow |
 | Keep orange for what matters now | Use orange to decorate |
-| Let one thing on a screen glow the most | Outline everything in full cyan |
+| Let one thing on a screen glow the most | Outline what is merely there |
 | Pair every colour with a letter, icon or word | Tell right from wrong by colour |
 | Take colours from the scheme | Write a hex value in a screen |
 | Pressed state scales to 0.97 | Animate a glow |
@@ -188,13 +207,15 @@ within 30° (once the bundled themes fill the wheel, only past other generated o
 
 Width classes: compact < 600dp, medium 600–839, expanded 840+. Reading columns cap at 640dp.
 
-**Home** — "Quick play" (orange, with a one-line summary of what it starts) once a solo game has been set
-up before; hidden until then. Hosted games keep their own settings and never change it. Phone: the logo, then three stacked actions (Play solo filled, Host a game, Join a game), plus Themes and
-Settings. Tablet: actions left, nearby games right so joining is one tap.
+**Home** — One primary, Play solo, 68dp. Under it a quiet "Quick play" row with a summary of what it starts, once a solo game has been set
+up before; hidden until then, and its place is kept while the themes load. Hosted games keep their own settings and never change it. Then Host a game and
+Join a game as a pair, then Themes and Settings as text buttons; an update waiting is an orange badge inside Settings. On a phone the logo is up and the actions
+are down by the thumb. On its side: logo left, actions right. Wide tablet: the logo on the middle of the screen, under it the actions left and nearby
+games right, both starting at the top of Play solo, so joining is one tap; the right side says it is looking when there is nothing to join. Above 1.3× text the pairs stack.
 
 **Theme picker** — One theme per row, 60dp or taller: a 40dp badge, the name (up to two lines) and a quiet line with the
 question count and where an own, saved or extended theme came from. One column on phones, two on their side or on an upright
-tablet, three on a wide one (`GridCells.Adaptive(320.dp)`, 440dp when the font is large); pulsing outlines while themes load.
+tablet, three on a wide one (`GridCells.Adaptive(320.dp)`, 440dp when the font is large); pulsing shapes while themes load.
 When choosing, the whole row is a checkbox: a tick and a tinted row show it is on, and the overflow button or a long-press
 opens the theme's details. From Home a tap opens them. TalkBack stops once per row, with the details as an action. Sticky
 "3 themes · Next" bar; "Create theme" as the last row of the full list and of "My themes", and as a + in the top bar. A search
@@ -213,7 +234,7 @@ field and one row of chips stay put above the list (side by side on tablets and 
 - On phones the bottom bar makes way for the keyboard; tapping a theme or dragging the list puts the keyboard away.
 - Wherever several themes are named (setup, lobby, Quick play), they are in the same name order.
 
-**Game setup** — Phone: one scroll with a question-count slider (5–30), difficulty chips, answer mode,
+**Game setup** — Phone: one scroll with a question-count slider (5–30, marked every five), difficulty chips, answer mode,
 timer. Multiplayer adds how the game moves on and "Tie-break if scores are level" (on by default).
 Expanded: 70/30 supporting pane, controls left, live summary and Start right.
 
@@ -319,6 +340,9 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   tick on lock-in, a double pulse for out of time; never long buzzes. Silent whenever the app is not in front. Sound is on by default at the media
   volume, with the toggle in the top bar and in Settings. Eleven short original effects; one per moment, so
   a streak of three or more replaces the "correct" sound rather than adding to it.
+- **Press:** 0.97 and a lighter tone within 80 ms, on everything that has a surface.
+- **Home's entrance [J]:** once per launch: the logo, its line, then the actions from the top down, each fading in and settling 14dp, 760 ms in all. Everything can be
+  tapped from the first frame. Coming back to Home shows it as it was left.
 - **Reduced motion [J]:** when the system animator scale is 0, use 150 ms cross-fades only.
 
 ## 6. Multiplayer

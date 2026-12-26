@@ -6,6 +6,7 @@ import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontVariation
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import io.github.huh12312.travelingtrivia.R
 
@@ -35,6 +36,9 @@ val Atkinson = FontFamily(
 )
 
 private const val TABULAR = "tnum"
+
+/** Digits of one width, for a number that changes while it is on screen. */
+fun TextStyle.tabular(): TextStyle = copy(fontFeatureSettings = TABULAR)
 
 private fun display(size: Int, line: Int) = TextStyle(
     fontFamily = Oxanium, fontWeight = FontWeight.SemiBold, fontSize = size.sp, lineHeight = line.sp,
@@ -80,4 +84,7 @@ object TriviaType {
     val roomCode = display(57, 64).copy(letterSpacing = 6.sp)
     val bigNumber = display(36, 44).copy(fontFeatureSettings = TABULAR)
     val badgeLetter = display(18, 20)
+
+    /** The label over a group of things, set in capitals. */
+    val sectionLabel = display(13, 18).copy(letterSpacing = 0.08.em, fontFeatureSettings = TABULAR)
 }

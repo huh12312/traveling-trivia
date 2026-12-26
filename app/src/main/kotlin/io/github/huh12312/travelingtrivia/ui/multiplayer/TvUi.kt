@@ -31,11 +31,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -66,9 +62,11 @@ import io.github.huh12312.travelingtrivia.tv.TvAddress
 import io.github.huh12312.travelingtrivia.tv.tvAddresses
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
-import io.github.huh12312.travelingtrivia.ui.components.SheetHandle
+import io.github.huh12312.travelingtrivia.ui.components.TriviaSheet
+import io.github.huh12312.travelingtrivia.ui.components.flushStart
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 import kotlinx.coroutines.delay
 
@@ -145,7 +143,7 @@ fun ShowOnTvSheet(
     onDismiss: () -> Unit,
 ) {
     LaunchedEffect(Unit) { onRefreshAddresses() }
-    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberBottomSheetState(SheetValue.Hidden, setOf(SheetValue.Hidden, SheetValue.Expanded)), containerColor = MaterialTheme.colorScheme.surface, dragHandle = { SheetHandle() }) {
+    TriviaSheet(onDismiss) {
         Column(
             Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(horizontal = 20.dp).padding(bottom = 20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -199,7 +197,7 @@ private fun CastSection(radio: CastRadio) {
 
             is CastConnection.Connecting -> {
                 Working(stringResource(R.string.tv_status_connecting, now.name))
-                TextButton(onClick = radio::disconnect, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
+                TextButton(onClick = radio::disconnect, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
             }
 
             is CastConnection.Connected -> {
@@ -253,7 +251,7 @@ private fun Address(label: String, address: TvAddress) {
     Column(Modifier.fillMaxWidth().padding(top = 8.dp)) {
         Text(label, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Text(address.typed, style = MaterialTheme.typography.titleLarge)
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        FlowRow(Modifier.flushStart()) {
             TextButton(
                 onClick = { copyLink(context, title, address.link) },
                 modifier = Modifier.heightIn(min = 48.dp),

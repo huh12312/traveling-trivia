@@ -5,7 +5,7 @@ import android.content.Intent
 import android.text.format.Formatter
 import android.widget.Toast
 import androidx.annotation.StringRes
-import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -25,7 +25,6 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -42,8 +41,13 @@ import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
+import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.attentionEdge
+import io.github.huh12312.travelingtrivia.ui.components.cardColor
+import io.github.huh12312.travelingtrivia.ui.components.flushStart
+import io.github.huh12312.travelingtrivia.ui.theme.TileShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.update.Release
 import io.github.huh12312.travelingtrivia.update.UpdateProblem
@@ -59,7 +63,7 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
     val context = LocalContext.current
     TriviaCard(Modifier.fillMaxWidth()) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(stringResource(R.string.update_installed, container.installedVersion), style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(R.string.update_installed, container.installedVersion), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             when (val s = state) {
                 UpdateState.Idle -> CheckButton(updater::check)
                 is UpdateState.Checking -> Busy(stringResource(R.string.update_checking))
@@ -87,7 +91,7 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
                 is UpdateState.Preparing -> {
                     ReleaseSummary(s.release)
                     Busy(stringResource(R.string.update_preparing))
-                    TextButton(onClick = updater::cancel, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
+                    TextButton(onClick = updater::cancel, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
                 }
                 is UpdateState.Ready -> {
                     ReleaseSummary(s.release)
@@ -100,7 +104,7 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
                 is UpdateState.Installing -> {
                     ReleaseSummary(s.release)
                     Busy(stringResource(R.string.update_installing))
-                    TextButton(onClick = updater::cancel, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.update_stop_waiting)) }
+                    TextButton(onClick = updater::cancel, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(R.string.update_stop_waiting)) }
                 }
             }
             TriviaButton(
@@ -123,16 +127,16 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
 internal fun UpdateBanner(version: String, onClick: () -> Unit) {
     Surface(
         onClick = onClick,
-        shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.secondaryContainer,
-        contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary),
+        shape = TileShape,
+        color = cardColor(),
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        border = attentionEdge(),
         modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
     ) {
         Row(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            Icon(Icons.Rounded.SystemUpdate, contentDescription = null)
+            Icon(Icons.Rounded.SystemUpdate, contentDescription = null, tint = MaterialTheme.colorScheme.secondary)
             Text(stringResource(R.string.update_banner, version), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-            Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null)
+            Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }
@@ -151,12 +155,12 @@ internal fun DownloadProgress(state: UpdateState.Downloading, onCancel: () -> Un
         style = MaterialTheme.typography.bodyMedium,
     )
     LinearProgressIndicator(progress = { (state.received.toFloat() / state.release.apkSize).coerceIn(0f, 1f) }, modifier = Modifier.fillMaxWidth())
-    TextButton(onClick = onCancel, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
+    TextButton(onClick = onCancel, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(R.string.cancel)) }
 }
 
 @Composable
 private fun CheckAgain(onClick: () -> Unit) {
-    TextButton(onClick = onClick, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.update_check)) }
+    TextButton(onClick = onClick, modifier = Modifier.flushStart().heightIn(min = 48.dp)) { Text(stringResource(R.string.update_check)) }
 }
 
 @Composable

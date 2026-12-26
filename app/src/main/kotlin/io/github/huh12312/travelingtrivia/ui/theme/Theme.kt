@@ -26,26 +26,32 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import io.github.huh12312.travelingtrivia.data.Appearance
 
-/** Corners are cut, like the banner in the logo: two opposite ones deeply, the other two just enough not to be sharp. */
-private fun banner(deep: Dp, slight: Dp = 3.dp) = CutCornerShape(topStart = deep, topEnd = slight, bottomEnd = deep, bottomStart = slight)
+/**
+ * Corners are cut at 45 degrees, in three sizes: 8dp for what sits inside things, 14dp for what is pressed, 20dp for what holds
+ * the rest. Things that hold content are cut like the banner in the logo: two opposite corners, the other two left square.
+ */
+private val SmallCut = 8.dp
+private val MediumCut = 14.dp
+private val LargeCut = 20.dp
 
-/** Fields 6dp, chips and rows 8dp, cards 16dp, sheets and dialogs 22dp. */
+private fun banner(cut: Dp) = CutCornerShape(topStart = cut, topEnd = 0.dp, bottomEnd = cut, bottomStart = 0.dp)
+
 internal val TriviaShapes = Shapes(
-    extraSmall = CutCornerShape(6.dp),
-    small = CutCornerShape(8.dp),
-    medium = banner(16.dp),
-    large = banner(16.dp),
-    extraLarge = banner(22.dp, 6.dp),
+    extraSmall = CutCornerShape(SmallCut),
+    small = CutCornerShape(SmallCut),
+    medium = banner(LargeCut),
+    large = banner(LargeCut),
+    extraLarge = banner(LargeCut),
 )
 
-/** Answer tiles. */
-val TileShape = banner(18.dp, 4.dp)
+/** Answer tiles, and the tiles on Home. */
+val TileShape = banner(MediumCut)
 
 /** Buttons: all four corners alike, so the ends come to a blunt point. */
-val ButtonShape = CutCornerShape(14.dp)
+val ButtonShape = CutCornerShape(MediumCut)
 
-/** Small labels and players: a button in miniature. */
-val TagShape = CutCornerShape(10.dp)
+/** Chips, small labels and players: a button in miniature. */
+val TagShape = CutCornerShape(SmallCut)
 
 /** Where the window falls in the compact / medium / expanded breakpoints (docs/DESIGN.md section 4). */
 @Immutable

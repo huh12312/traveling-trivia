@@ -96,6 +96,9 @@ data class ThemePalette(
 ) {
     /** What [neon] encloses. */
     val unlit: Color = opaque(PaletteMath.unlit(neon.toArgb() and 0xFFFFFF))
+
+    /** [neon] toned down for a badge among many others ([PaletteMath.calm]). */
+    val calm: Color = opaque(PaletteMath.calm(neon.toArgb() and 0xFFFFFF))
 }
 
 /**

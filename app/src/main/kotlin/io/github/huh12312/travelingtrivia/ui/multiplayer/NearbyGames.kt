@@ -1,6 +1,6 @@
 package io.github.huh12312.travelingtrivia.ui.multiplayer
 
-import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -26,7 +26,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
@@ -40,8 +39,12 @@ import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.mergeGames
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
+import io.github.huh12312.travelingtrivia.ui.components.SectionTitle
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
+import io.github.huh12312.travelingtrivia.ui.components.cardColor
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
+import io.github.huh12312.travelingtrivia.ui.components.quietEdge
+import io.github.huh12312.travelingtrivia.ui.theme.tabular
 
 /**
  * Games being hosted on this Wi-Fi and, given [bluetooth], within Bluetooth range; one tap to join. Searching runs only while this is on screen and
@@ -60,19 +63,14 @@ fun NearbyGamesPanel(discovery: LanDiscovery, onJoin: (NearbyGame) -> Unit, modi
     val games = mergeGames(wifiGames, bluetoothGames)
     val browsing = wifiBrowsing || bluetoothSearching
 
-    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text(
-                stringResource(if (bluetoothSearching) R.string.nearby_title_bluetooth else R.string.nearby_title),
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.weight(1f).semantics { heading() },
-            )
+            SectionTitle(stringResource(if (bluetoothSearching) R.string.nearby_title_bluetooth else R.string.nearby_title), Modifier.weight(1f))
             if (browsing) CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
         }
         if (games.isEmpty()) {
             TriviaCard(Modifier.fillMaxWidth()) {
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                     Icon(Icons.Rounded.WifiFind, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(28.dp))
                     Column {
                         Text(
@@ -108,8 +106,9 @@ private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
         onClick = onJoin,
         enabled = !full,
         shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surface,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        color = cardColor(),
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        border = quietEdge(raised = true),
         modifier = Modifier.fillMaxWidth().heightIn(min = 72.dp).semantics(mergeDescendants = true) {
             contentDescription = spoken
             role = Role.Button
@@ -118,7 +117,7 @@ private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
         Row(
             Modifier.padding(horizontal = 16.dp, vertical = 12.dp).clearAndSetSemantics { },
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(14.dp),
+            horizontalArrangement = Arrangement.spacedBy(16.dp),
         ) {
             Avatar(game.hostName, game.hostName, size = 44.dp)
             Column(Modifier.weight(1f)) {
@@ -132,7 +131,7 @@ private fun NearbyGameRow(game: NearbyGame, onJoin: () -> Unit) {
                 Icon(Icons.Rounded.Bluetooth, contentDescription = null, modifier = Modifier.size(20.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
             } else Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 Icon(Icons.Rounded.Groups, contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
-                Text("${game.players}/${GameConfig.MAX_PLAYERS}", style = MaterialTheme.typography.labelLarge)
+                Text("${game.players}/${GameConfig.MAX_PLAYERS}", style = MaterialTheme.typography.labelLarge.tabular())
             }
             if (!full) Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
         }
