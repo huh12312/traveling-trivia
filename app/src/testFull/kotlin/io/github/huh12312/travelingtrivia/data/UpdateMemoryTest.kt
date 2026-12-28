@@ -49,7 +49,7 @@ class UpdateMemoryTest {
     fun `settings from before the split are still read, next to the common ones`() = runBlocking {
         val file = PreferenceDataStoreFactory.create(scope = scope) { File(tmp.root, "old.preferences_pb") }
         file.edit {
-            it[stringPreferencesKey("name")] = "Ann"
+            it[stringPreferencesKey("player_name")] = "Ann"
             it[stringPreferencesKey("ai_provider")] = "OPENAI"
             it[stringPreferencesKey("ai_model_openai")] = "some-model"
             it[booleanPreferencesKey("update_auto_check")] = false
@@ -59,7 +59,7 @@ class UpdateMemoryTest {
         assertEquals("some-model", full.modelFor(LlmProvider.OPENAI))
         assertEquals(false, full.automaticUpdateCheck)
         val common = SettingsStore(file, scope)
-        assertEquals("Ann", common.current().name)
+        assertEquals("Ann", common.current().playerName)
     }
 
     @Test
