@@ -1,9 +1,7 @@
 package io.github.huh12312.travelingtrivia.ui.help
 
-import android.content.Context
 import android.content.Intent
 import android.content.res.Resources
-import android.widget.Toast
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -48,6 +46,7 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.components.flushStart
+import io.github.huh12312.travelingtrivia.ui.components.openOutside
 import io.github.huh12312.travelingtrivia.ui.game.flagReasonLabel
 
 private fun labels(res: Resources) = FlagReport.Labels(
@@ -101,14 +100,14 @@ fun FlaggedScreen(container: AppContainer, onBack: () -> Unit) {
                                 val send = Intent(Intent.ACTION_SEND).setType("text/plain")
                                     .putExtra(Intent.EXTRA_SUBJECT, resources.getString(R.string.report_title))
                                     .putExtra(Intent.EXTRA_TEXT, report.text(flagged, progress.stats))
-                                open(context, Intent.createChooser(send, null))
+                                openOutside(context, Intent.createChooser(send, null))
                             },
                             modifier = Modifier.fillMaxWidth(),
                             icon = Icons.Rounded.Share,
                         )
                         TriviaButton(
                             stringResource(R.string.flagged_issue),
-                            onClick = { open(context, Intent(Intent.ACTION_VIEW, report.issueUrl(flagged).toUri())) },
+                            onClick = { openOutside(context, Intent(Intent.ACTION_VIEW, report.issueUrl(flagged).toUri())) },
                             modifier = Modifier.fillMaxWidth(),
                             kind = ButtonKind.OUTLINED,
                             icon = Icons.AutoMirrored.Rounded.OpenInNew,
@@ -126,11 +125,6 @@ fun FlaggedScreen(container: AppContainer, onBack: () -> Unit) {
             }
         }
     }
-}
-
-private fun open(context: Context, intent: Intent) {
-    runCatching { context.startActivity(intent) }
-        .onFailure { Toast.makeText(context, R.string.flagged_no_app, Toast.LENGTH_LONG).show() }
 }
 
 @Composable
