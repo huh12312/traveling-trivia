@@ -1,0 +1,35 @@
+Write trivia questions for a quiz game about: [YOUR SUBJECT]
+
+Write [10] easy, [10] medium, [10] hard and [10] expert questions.
+- Easy: most people with a passing interest would know.
+- Medium: someone who follows the subject would know.
+- Hard: someone who knows the subject well would know.
+- Expert: only an enthusiast would know. Still fair and checkable, never a trick.
+
+Rules for every question:
+- One clear question with exactly one right answer that will still be right in ten years.
+- Only facts you are confident are true. If you are unsure, leave the question out.
+- The right answer is at most 40 characters. Each question is at most 160 characters.
+- Three wrong answers that are plausible, clearly wrong, of the same kind and about the same length as the
+  right one. Never "all of the above" or "none of the above".
+- The question must not give the answer away, and no question may give away the answer to another.
+- "Why" is one true sentence of at most 180 characters that adds something the question did not say.
+- Add an "Also" line only when people might correctly type the answer in different words.
+- Write your own sentences. Do not quote song lyrics, lines of dialogue or passages from books.
+
+Reply with only the questions in exactly this format, inside one code block, with nothing before or after:
+
+Theme: [name of the theme]
+About: [one sentence about it]
+
+Easy
+
+Q: [question]
+A: [right answer]
+Also: [another accepted answer] | [another]
+X: [wrong answer] | [wrong answer] | [wrong answer]
+Why: [one sentence]
+
+Medium
+
+(and so on for Hard and Expert)

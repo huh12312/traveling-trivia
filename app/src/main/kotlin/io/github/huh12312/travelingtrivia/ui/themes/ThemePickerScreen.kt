@@ -1,5 +1,9 @@
 package io.github.huh12312.travelingtrivia.ui.themes
 
+import android.content.Intent
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -7,7 +11,6 @@ import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -44,8 +47,11 @@ import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.OutlinedFlag
+import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.SaveAlt
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.SearchOff
+import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -68,6 +74,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.pluralStringResource
@@ -92,12 +99,20 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.appContainer
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
+import io.github.huh12312.travelingtrivia.core.model.Pack
+import io.github.huh12312.travelingtrivia.core.model.Question
+import io.github.huh12312.travelingtrivia.core.pack.PackLink
+import io.github.huh12312.travelingtrivia.core.pack.PackLinks
+import io.github.huh12312.travelingtrivia.core.pack.PackText
 import io.github.huh12312.travelingtrivia.data.LoadedPack
 import io.github.huh12312.travelingtrivia.data.PackOrigin
 import io.github.huh12312.travelingtrivia.data.ThemeCatalog
+import io.github.huh12312.travelingtrivia.data.ThemeFiles
 import io.github.huh12312.travelingtrivia.data.ThemeGroup
 import io.github.huh12312.travelingtrivia.data.ThemeSection
+import io.github.huh12312.travelingtrivia.game.VersionCheck
 import io.github.huh12312.travelingtrivia.ui.components.BottomActionBar
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.ChoiceChip
@@ -112,10 +127,12 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.components.TriviaSheet
 import io.github.huh12312.travelingtrivia.ui.components.cardColor
-import io.github.huh12312.travelingtrivia.ui.components.controlColor
 import io.github.huh12312.travelingtrivia.ui.components.fadingEdges
+import io.github.huh12312.travelingtrivia.ui.components.openOutside
 import io.github.huh12312.travelingtrivia.ui.components.quietEdge
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
+import io.github.huh12312.travelingtrivia.ui.settings.Busy
+import io.github.huh12312.travelingtrivia.ui.settings.Outcome
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
 import io.github.huh12312.travelingtrivia.ui.theme.ThemePalette
@@ -142,7 +159,7 @@ enum class PickerPurpose {
  * Themes as compact rows (one column on phones, two or three on tablets), under a search field and category chips that
  * stay put. All themes show under category headings that stick while their themes scroll and fold away when tapped; a
  * chip or a search narrows that to one alphabetical list. Multi-select with checkboxes, a sticky "3 themes · Next"
- * bar, and "Create theme" as the last row.
+ * bar, and "Add a theme" as the last row.
  */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
@@ -153,12 +170,15 @@ fun ThemePickerScreen(
     onNext: () -> Unit,
     /** Null = a brand-new theme; otherwise add questions to that pack. */
     onCreate: (packId: String?) -> Unit,
+    onImport: (ImportFrom) -> Unit,
 ) {
     val packs by container.packs.packs.collectAsStateWithLifecycle()
     val draft by container.setupDraft.collectAsStateWithLifecycle()
     val progress by container.progress.state.collectAsStateWithLifecycle()
+    val check by container.imports.check.collectAsStateWithLifecycle()
     val palettes = LocalThemePalettes.current
     var manageId by rememberSaveable { mutableStateOf<String?>(null) }
+    var adding by rememberSaveable { mutableStateOf(false) }
     var confirmDelete by rememberSaveable { mutableStateOf<String?>(null) }
     var query by rememberSaveable { mutableStateOf("") }
     var pickedGroup by rememberSaveable { mutableStateOf<ThemeGroup?>(null) }
@@ -210,7 +230,7 @@ fun ThemePickerScreen(
         title = stringResource(if (selecting) R.string.themes_pick_title else R.string.themes_title),
         onBack = onBack,
         actions = {
-            IconButton(onClick = { onCreate(null) }) { Icon(Icons.Rounded.Add, contentDescription = stringResource(R.string.theme_create)) }
+            IconButton(onClick = { adding = true }) { Icon(Icons.Rounded.Add, contentDescription = stringResource(R.string.theme_add)) }
         },
         bottomBar = {
             // A phone has room for the keyboard and a row of results, or for this bar.
@@ -346,22 +366,42 @@ fun ThemePickerScreen(
                         if (!folded) items(section.packs, key = { it.id }, contentType = { "theme" }) { row(it) }
                     }
                     if (group == null || group == ThemeGroup.MINE) {
-                        item(key = "row:create", span = { GridItemSpan(maxLineSpan) }) { CreateThemeRow { onCreate(null) } }
+                        item(key = "row:add", span = { GridItemSpan(maxLineSpan) }) { AddThemeRow { adding = true } }
                     }
                 }
             }
         }
     }
 
+    if (adding) {
+        AddThemeSheet(
+            onDismiss = { adding = false },
+            onCreate = {
+                adding = false
+                onCreate(null)
+            },
+            onImport = { from ->
+                adding = false
+                onImport(from)
+            },
+        )
+    }
+
     val managed = installed?.firstOrNull { it.id == manageId }
     if (managed != null) {
-        TriviaSheet({ manageId = null }, halfway = true) {
+        fun close() {
+            manageId = null
+            container.imports.forgetCheck()
+        }
+        TriviaSheet(::close, halfway = true) {
             ThemeDetails(
                 pack = managed,
                 palette = palettes[managed.id, managed.name],
                 flaggedCount = progress.flagged.count { it.startsWith("${managed.id}/") },
+                checkedVersion = check?.takeIf { it.packId == managed.id }?.state,
+                onCheckVersion = { container.imports.checkForNewVersion(managed) },
                 onAddQuestions = {
-                    manageId = null
+                    close()
                     onCreate(managed.id)
                 },
                 onDelete = { confirmDelete = managed.id },
@@ -389,6 +429,7 @@ fun ThemePickerScreen(
                 TextButton(onClick = {
                     confirmDelete = null
                     manageId = null
+                    container.imports.forgetCheck()
                     container.scope.launch {
                         if (user) {
                             container.packs.deleteUserPack(deleting.id)
@@ -406,7 +447,7 @@ fun ThemePickerScreen(
 }
 
 @Composable
-private fun groupLabel(group: ThemeGroup): String = stringResource(
+internal fun groupLabel(group: ThemeGroup): String = stringResource(
     when (group) {
         ThemeGroup.MINE -> R.string.theme_group_mine
         ThemeGroup.ANIMATION -> R.string.theme_group_animation
@@ -603,6 +644,7 @@ private fun ThemeRow(
         friend != null && pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_shared, friend)
         friend != null -> stringResource(R.string.theme_tag_added_shared, pack.addedIds.size, friend)
         pack.sharedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added_mixed, pack.addedIds.size)
+        pack.source != null -> stringResource(R.string.theme_tag_link)
         pack.origin == PackOrigin.USER -> stringResource(R.string.theme_tag_yours)
         pack.addedIds.isNotEmpty() -> stringResource(R.string.theme_tag_added, pack.addedIds.size)
         else -> null
@@ -640,28 +682,21 @@ private fun ThemeRow(
 }
 
 @Composable
-private fun CreateThemeRow(onClick: () -> Unit) {
-    val title = stringResource(R.string.theme_create)
-    val hint = stringResource(R.string.theme_create_hint)
+private fun AddThemeRow(onClick: () -> Unit) {
+    val title = stringResource(R.string.theme_add)
+    val hint = stringResource(R.string.theme_add_hint)
     ThemeRowLayout(
         title = title,
         detail = hint,
         spoken = stringResource(R.string.theme_spoken, title, hint),
-        badge = {
-            Box(
-                Modifier.size(40.dp).clip(MaterialTheme.shapes.small).background(controlColor()).border(quietEdge(raised = true), MaterialTheme.shapes.small),
-                contentAlignment = Alignment.Center,
-            ) {
-                Icon(Icons.Rounded.Add, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
-            }
-        },
+        badge = { IconBadge(Icons.Rounded.Add) },
         modifier = Modifier.clickable(role = Role.Button, onClick = onClick),
     )
 }
 
 /** Badge, name and a quiet line below it. 60dp tall, more when the text needs it. TalkBack reads it all as [spoken]. */
 @Composable
-private fun ThemeRowLayout(
+internal fun ThemeRowLayout(
     title: String,
     detail: String,
     spoken: String,
@@ -705,6 +740,9 @@ private fun ThemeDetails(
     pack: LoadedPack,
     palette: ThemePalette,
     flaggedCount: Int,
+    /** How looking for a new version went, once it has been asked for. */
+    checkedVersion: VersionCheck.State?,
+    onCheckVersion: () -> Unit,
     onAddQuestions: () -> Unit,
     onDelete: () -> Unit,
     onRestoreFlagged: () -> Unit,
@@ -721,6 +759,7 @@ private fun ThemeDetails(
                     when {
                         pack.origin == PackOrigin.BUNDLED -> stringResource(R.string.theme_origin_bundled)
                         pack.sharedFrom != null -> stringResource(R.string.theme_origin_shared, pack.sharedFrom)
+                        pack.source != null -> stringResource(R.string.import_from, PackLinks.label(PackLink.File(pack.source)))
                         else -> stringResource(R.string.theme_origin_user)
                     },
                     style = MaterialTheme.typography.bodySmall,
@@ -730,17 +769,7 @@ private fun ThemeDetails(
         }
         if (pack.pack.description.isNotBlank()) Text(pack.pack.description, style = MaterialTheme.typography.bodyLarge)
 
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Difficulty.entries.forEach { level ->
-                val n = pack.pack.questions.count { it.difficulty == level }
-                Surface(shape = MaterialTheme.shapes.small, color = cardColor(), border = quietEdge(), modifier = Modifier.weight(1f)) {
-                    Column(Modifier.padding(vertical = 10.dp, horizontal = 4.dp).semantics(mergeDescendants = true) { }, horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(n.toString(), style = TriviaType.scoreNumber.copy(fontSize = MaterialTheme.typography.titleLarge.fontSize))
-                        Text(difficultyLabel(level), style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    }
-                }
-            }
-        }
+        LevelCounts(pack.pack.questions)
         if (pack.origin == PackOrigin.BUNDLED && pack.addedIds.isNotEmpty()) {
             Text(
                 when {
@@ -754,6 +783,8 @@ private fun ThemeDetails(
         }
 
         TriviaButton(stringResource(R.string.theme_add_questions), onAddQuestions, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL, icon = Icons.Rounded.AutoAwesome)
+        if (pack.source != null) NewVersion(checkedVersion, onCheckVersion)
+        if (pack.origin == PackOrigin.USER) PassOn(pack.pack)
         if (flaggedCount > 0) {
             TriviaButton(
                 pluralStringResource(R.plurals.theme_restore_flagged, flaggedCount, flaggedCount),
@@ -767,5 +798,71 @@ private fun ThemeDetails(
                 TriviaButton(stringResource(R.string.theme_remove_added), onDelete, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.DeleteOutline)
         }
         Spacer(Modifier.height(4.dp))
+    }
+}
+
+/** For a theme from a link: whether its author has changed it since, and if so what. */
+@Composable
+private fun NewVersion(state: VersionCheck.State?, onCheck: () -> Unit) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        TriviaButton(
+            stringResource(R.string.theme_check), onCheck, Modifier.fillMaxWidth(),
+            kind = ButtonKind.OUTLINED, icon = Icons.Rounded.Refresh, enabled = state != VersionCheck.State.Checking,
+        )
+        when (state) {
+            null -> Unit
+            VersionCheck.State.Checking -> Busy(stringResource(R.string.theme_checking))
+            is VersionCheck.State.Done -> Outcome(changeText(state.change), good = true)
+            is VersionCheck.State.Failed -> Outcome(importProblemText(state.problem), good = false)
+        }
+    }
+}
+
+/** An Android intent has room for about this much text; a theme of 200 questions is a fifth of it. */
+private const val MAX_SHARED_TEXT = 200_000
+
+/** Two ways to give a theme to somebody: the same text that can be added again. */
+@Composable
+private fun PassOn(pack: Pack) {
+    val context = LocalContext.current
+    val scope = context.appContainer.scope
+    val save = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/plain")) { uri ->
+        if (uri != null) {
+            scope.launch {
+                val saved = ThemeFiles.write(context.contentResolver, uri, PackText.write(pack))
+                Toast.makeText(context, if (saved) R.string.theme_file_saved else R.string.theme_file_failed, Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+    val share = {
+        val text = PackText.write(pack)
+        if (text.length > MAX_SHARED_TEXT) {
+            Toast.makeText(context, R.string.theme_share_too_long, Toast.LENGTH_LONG).show()
+        } else {
+            val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_SUBJECT, pack.name).putExtra(Intent.EXTRA_TEXT, text)
+            openOutside(context, Intent.createChooser(send, null))
+        }
+    }
+    val saveAs = {
+        runCatching { save.launch("${pack.id}.txt") }.onFailure { Toast.makeText(context, R.string.flagged_no_app, Toast.LENGTH_LONG).show() }
+        Unit
+    }
+    TriviaButton(stringResource(R.string.theme_share_text), share, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.Share)
+    TriviaButton(stringResource(R.string.theme_save_file), saveAs, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED, icon = Icons.Rounded.SaveAlt)
+}
+
+/** How many questions there are at each level. */
+@Composable
+internal fun LevelCounts(questions: List<Question>) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Difficulty.entries.forEach { level ->
+            val n = questions.count { it.difficulty == level }
+            Surface(shape = MaterialTheme.shapes.small, color = cardColor(), border = quietEdge(), modifier = Modifier.weight(1f)) {
+                Column(Modifier.padding(vertical = 10.dp, horizontal = 4.dp).semantics(mergeDescendants = true) { }, horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(n.toString(), style = TriviaType.scoreNumber.copy(fontSize = MaterialTheme.typography.titleLarge.fontSize))
+                    Text(difficultyLabel(level), style = MaterialTheme.typography.bodySmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+            }
+        }
     }
 }

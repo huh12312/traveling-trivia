@@ -35,6 +35,8 @@ import io.github.huh12312.travelingtrivia.ui.settings.SettingsScreen
 import io.github.huh12312.travelingtrivia.ui.settings.SettingsSection
 import io.github.huh12312.travelingtrivia.ui.setup.GameSetupScreen
 import io.github.huh12312.travelingtrivia.ui.setup.SetupPurpose
+import io.github.huh12312.travelingtrivia.ui.themes.ImportFrom
+import io.github.huh12312.travelingtrivia.ui.themes.ImportScreen
 import io.github.huh12312.travelingtrivia.ui.themes.PickerPurpose
 import io.github.huh12312.travelingtrivia.ui.themes.ThemePickerScreen
 import kotlinx.coroutines.launch
@@ -50,6 +52,7 @@ private object Routes {
     const val SETUP = "setup/{purpose}"
     const val SETTINGS = "settings?section={section}"
     const val CREATE = "create?packId={packId}"
+    const val IMPORT = "import/{from}"
 
     /** [purpose] is solo, host, edit or browse. */
     fun themes(purpose: String) = "themes/$purpose"
@@ -57,6 +60,7 @@ private object Routes {
     fun settings(section: SettingsSection? = null) = if (section == null) "settings" else "settings?section=${section.name}"
     fun review(index: Int?) = if (index == null) "review" else "review?index=$index"
     fun create(packId: String?) = if (packId == null) "create" else "create?packId=$packId"
+    fun import(from: ImportFrom) = "import/${from.name}"
 }
 
 private const val SOLO = "solo"
@@ -141,6 +145,10 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
                     if (purpose == EDIT) navController.popBackStack() else navController.navigate(Routes.setup(purpose))
                 },
                 onCreate = { packId -> navController.navigate(Routes.create(packId)) },
+                onImport = { from ->
+                    container.imports.reset()
+                    navController.navigate(Routes.import(from))
+                },
             )
         }
 
@@ -251,6 +259,11 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
                 onBack = { navController.popBackStack() },
                 onOpenAiSettings = { navController.navigate(Routes.settings(SettingsSection.AI)) },
             )
+        }
+
+        composable(Routes.IMPORT) { entry ->
+            val from = ImportFrom.entries.firstOrNull { it.name == entry.arguments?.getString("from") } ?: ImportFrom.LINK
+            ImportScreen(container, from, onBack = { navController.popBackStack() })
         }
     }
 }

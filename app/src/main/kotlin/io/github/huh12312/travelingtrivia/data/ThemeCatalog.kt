@@ -6,7 +6,7 @@ import java.util.Locale
 
 /** The headings themes are listed under, in the order they are shown. */
 enum class ThemeGroup(val category: PackCategory? = null) {
-    /** Everything made or saved on this device, whatever its file says. */
+    /** Everything made or saved on this device, except a theme whose author named one of the headings below. */
     MINE,
     ANIMATION(PackCategory.ANIMATION),
     MOVIES(PackCategory.MOVIES),
@@ -32,10 +32,13 @@ object ThemeCatalog {
     /** By name, ignoring case, accents and a leading "The". */
     val byName: Comparator<LoadedPack> = compareBy<LoadedPack>({ sortKey(it.name) }, { it.name }, { it.id })
 
-    fun groupOf(pack: LoadedPack): ThemeGroup = when (pack.origin) {
+    fun groupOf(pack: LoadedPack): ThemeGroup = groupOf(pack.pack.category) ?: when (pack.origin) {
         PackOrigin.USER -> ThemeGroup.MINE
-        PackOrigin.BUNDLED -> PackCategory.of(pack.pack.category)?.let { c -> ThemeGroup.entries.first { it.category == c } } ?: ThemeGroup.OTHER
+        PackOrigin.BUNDLED -> ThemeGroup.OTHER
     }
+
+    /** The heading of a [PackCategory] key; null for none, or one this build does not know. */
+    fun groupOf(category: String?): ThemeGroup? = PackCategory.of(category)?.let { c -> ThemeGroup.entries.first { it.category == c } }
 
     /** Every group that has a theme, in display order, each sorted by name. */
     fun sections(packs: List<LoadedPack>): List<ThemeSection> =

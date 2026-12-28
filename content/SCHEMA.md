@@ -1,7 +1,8 @@
 # Question pack format
 
 Each theme is one JSON file in `content/packs/<pack-id>.json`. Bundled packs ship inside the
-app; packs generated on a device use exactly the same format.
+app; packs generated on a device use exactly the same format. To write a theme of your own, use the simpler text
+format in [docs/MAKE_A_THEME.md](../docs/MAKE_A_THEME.md).
 
 ```json
 {
@@ -31,7 +32,7 @@ app; packs generated on a device use exactly the same format.
 | Field | Rules |
 |---|---|
 | `id` (pack) | lowercase kebab-case, matches the file name |
-| `category` | The heading the theme is listed under, one of the keys below. Required for bundled packs; themes made on a device have none and are listed under "My themes" |
+| `category` | The heading the theme is listed under, one of the keys below. Required for bundled packs; themes made on a device are listed under "My themes" unless their author named one |
 | `id` (question) | `<prefix>-<e\|m\|h\|x>-<NNN>`, unique in the pack. `e/m/h/x` = easy/medium/hard/expert |
 | `difficulty` | `easy`, `medium`, `hard` or `expert` |
 | `prompt` | One question, at most 160 characters, ends with `?` (or is a clear "Name the..." instruction) |

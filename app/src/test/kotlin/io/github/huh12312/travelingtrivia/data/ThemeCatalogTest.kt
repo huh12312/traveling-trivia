@@ -76,8 +76,10 @@ class ThemeCatalogTest {
     }
 
     @Test
-    fun `an own theme is always under My themes and an unknown category still shows`() {
-        assertEquals(ThemeGroup.MINE, ThemeCatalog.groupOf(own("Saved from a friend", "movies")))
+    fun `an own theme is under My themes unless it names a heading, and an unknown category still shows`() {
+        assertEquals(ThemeGroup.MINE, ThemeCatalog.groupOf(own("Birds")))
+        assertEquals(ThemeGroup.MINE, ThemeCatalog.groupOf(own("From the future", "podcasts")))
+        assertEquals(ThemeGroup.KNOWLEDGE, ThemeCatalog.groupOf(own("Rivers of the world", "knowledge")))
         assertEquals(ThemeGroup.OTHER, ThemeCatalog.groupOf(bundled("From the future", "podcasts")))
         assertEquals(ThemeGroup.OTHER, ThemeCatalog.groupOf(bundled("No category", null)))
     }
