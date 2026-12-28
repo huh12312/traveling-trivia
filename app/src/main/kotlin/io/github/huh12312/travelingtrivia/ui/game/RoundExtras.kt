@@ -1,11 +1,9 @@
 package io.github.huh12312.travelingtrivia.ui.game
 
-import androidx.compose.foundation.BorderStroke
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -37,7 +35,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.score.Scoring
@@ -47,11 +45,10 @@ import io.github.huh12312.travelingtrivia.core.session.RoundResult
 import io.github.huh12312.travelingtrivia.core.session.RoundState
 import io.github.huh12312.travelingtrivia.data.Hint
 import io.github.huh12312.travelingtrivia.ui.components.Avatar
-import io.github.huh12312.travelingtrivia.ui.components.skeletonPulse
-import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
-import io.github.huh12312.travelingtrivia.ui.theme.TileShape
+import io.github.huh12312.travelingtrivia.ui.motion.Motion
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
+import kotlin.math.roundToInt
 
 /** "Sam", "Sam and Alex", "Sam, Alex and Kim". */
 @Composable
@@ -80,6 +77,17 @@ fun QuestionProgressBar(round: RoundState, game: GameSummary?, outcomes: Map<Int
     val spoken = if (outcomes.isNullOrEmpty()) label else pluralStringResource(R.plurals.progress_right_so_far, right, label, right)
     val scheme = MaterialTheme.colorScheme
     val success = Trivia.colors.success
+    val looks = segments.map { segment ->
+        val (color, share) = when (segment) {
+            ProgressSegment.RIGHT -> success to 1f
+            ProgressSegment.WRONG -> scheme.error to 0.5f
+            ProgressSegment.MISSED -> scheme.outline to 0.25f
+            ProgressSegment.DONE -> scheme.primary to 0.5f
+            ProgressSegment.CURRENT -> scheme.secondary to 1f
+            ProgressSegment.UPCOMING -> scheme.outlineVariant to 0.5f
+        }
+        animateColorAsState(color, Motion.move(), label = "segment") to animateFloatAsState(share, Motion.move(), label = "segment")
+    }
     Row(
         modifier.fillMaxWidth().clearAndSetSemantics {
             contentDescription = spoken
@@ -88,25 +96,17 @@ fun QuestionProgressBar(round: RoundState, game: GameSummary?, outcomes: Map<Int
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        Canvas(Modifier.weight(1f).height(12.dp)) {
-            val slot = size.width / segments.size
+        Canvas(Modifier.weight(1f).height(8.dp)) {
+            val slot = size.width / looks.size
             // Thirty segments on a narrow phone still need a visible gap, but never one wider than they are.
             val gap = minOf(4.dp.toPx(), slot * 0.28f)
-            segments.forEachIndexed { i, segment ->
-                val (color, share) = when (segment) {
-                    ProgressSegment.RIGHT -> success to 1f
-                    ProgressSegment.WRONG -> scheme.error to 0.5f
-                    ProgressSegment.MISSED -> scheme.outline to 0.2f
-                    ProgressSegment.DONE -> scheme.primary to 0.6f
-                    ProgressSegment.CURRENT -> scheme.secondary to 1f
-                    ProgressSegment.UPCOMING -> scheme.outlineVariant to 0.6f
-                }
-                val height = size.height * share
-                drawRect(
-                    color,
-                    topLeft = Offset(i * slot + gap / 2, (size.height - height) / 2),
-                    size = Size(slot - gap, height),
-                )
+            looks.forEachIndexed { i, (color, share) ->
+                // On whole pixels: at this size a blurred edge shows. The first and last meet the ends of the line.
+                val from = (i * (size.width + gap) / looks.size).roundToInt().toFloat()
+                val to = ((i + 1) * (size.width + gap) / looks.size - gap).roundToInt().toFloat()
+                val height = size.height * share.value
+                val at = if (layoutDirection == LayoutDirection.Rtl) size.width - to else from
+                drawRect(color.value, topLeft = Offset(at, (size.height - height) / 2), size = Size(to - from, height))
             }
         }
         Text(
@@ -130,7 +130,6 @@ fun TieBreakBanner(room: RoomSnapshot, round: RoundState, modifier: Modifier = M
         shape = MaterialTheme.shapes.medium,
         color = MaterialTheme.colorScheme.secondaryContainer,
         contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary),
         modifier = modifier.fillMaxWidth().semantics(mergeDescendants = true) { liveRegion = LiveRegionMode.Polite },
     ) {
         Row(
@@ -150,26 +149,6 @@ fun TieBreakBanner(room: RoomSnapshot, round: RoundState, modifier: Modifier = M
                     style = MaterialTheme.typography.bodyMedium,
                 )
             }
-        }
-    }
-}
-
-/** Where an answer tile will be. Shows its letter so the layout reads as four answers, but nothing to tap. */
-@Composable
-fun SkeletonTile(style: AnswerTileStyle, modifier: Modifier = Modifier, minHeight: Dp = 64.dp) {
-    Row(
-        modifier
-            .heightIn(min = minHeight)
-            .skeletonPulse()
-            .background(Trivia.colors.neutralTile, TileShape)
-            .border(1.dp, MaterialTheme.colorScheme.outlineVariant, TileShape)
-            .padding(horizontal = 14.dp, vertical = 12.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(14.dp),
-    ) {
-        LetterBadge(style, onTile = Trivia.colors.onNeutralTile, tile = Trivia.colors.neutralTile, outlined = true)
-        Box(Modifier.weight(1f)) {
-            Box(Modifier.fillMaxWidth(if (style.ordinal % 2 == 0) 0.6f else 0.45f).height(14.dp).background(MaterialTheme.colorScheme.outlineVariant, MaterialTheme.shapes.extraSmall))
         }
     }
 }
