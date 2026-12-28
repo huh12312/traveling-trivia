@@ -129,5 +129,5 @@ other people's lyrics, scripts, artwork and logos.
 
 ## The other format
 
-The app's bundled themes are JSON files (`content/SCHEMA.md`). Those can be added the same way, and so can JSON with
-only `name` and `questions`, each question having `q`, `a` and `wrong`. Text is easier to write and to correct.
+The themes that come with the app are JSON files. Those can be added the same way, and so can JSON with only `name` and
+`questions`, each question having `q`, `a` and `wrong`. Text is easier to write and to correct.

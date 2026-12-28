@@ -1,11 +1,11 @@
 name: Publish TV view
 
 # Publishes web/ to GitHub Pages. web/cast/ is the page a Chromecast loads when the host casts a game. It is drawn by the
-# same files as the page that a phone serves to a browser, so web/assemble.sh adds those from core/.
+# same files as the page that a phone serves to a browser, so web/assemble.sh adds those from core/. The guide to writing a theme is made from docs/MAKE_A_THEME.md.
 on:
   push:
     branches: [main]
-    paths: ['web/**', 'core/src/main/resources/tvpage/**', '.github/workflows/pages.yml']
+    paths: ['web/**', 'docs/MAKE_A_THEME.md', 'core/src/main/resources/tvpage/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
