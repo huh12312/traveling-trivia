@@ -50,9 +50,9 @@ When an answer is typed the app already forgives capitals, punctuation, accents,
 
 ## Have an AI write it
 
-Paste this into any AI chat, with your subject and numbers filled in. Ask for about 40 questions at a time; longer
-answers tend to be cut off, and you can ask for "40 more, none repeated" as often as you like and put the pieces
-in one file.
+Paste this into any AI chat, with your subject and numbers filled in. The app has the same text: **Themes → + → Copy the
+prompt for an AI chat**. Ask for about 40 questions at a time; longer answers tend to be cut off, and you can ask for
+"40 more, none repeated" as often as you like and put the pieces in one file.
 
 ```
 Write trivia questions for a quiz game about: [YOUR SUBJECT]

@@ -1,7 +1,10 @@
 package io.github.huh12312.travelingtrivia.ui.themes
 
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
+import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -16,6 +19,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.HelpOutline
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.ContentPaste
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.Link
@@ -44,6 +48,17 @@ private const val GUIDE = "https://github.com/huh12312/traveling-trivia/blob/mai
 
 internal fun openGuide(context: Context) = openOutside(context, Intent(Intent.ACTION_VIEW, GUIDE.toUri()))
 
+/**
+ * Puts the guide's instructions for an AI chat on the clipboard. ThemePromptTest keeps the copy in the app the same as the
+ * guide's.
+ */
+private fun copyPrompt(context: Context) {
+    val prompt = context.resources.openRawResource(R.raw.theme_prompt).use { it.readBytes().decodeToString() }
+    context.getSystemService(ClipboardManager::class.java)
+        ?.setPrimaryClip(ClipData.newPlainText(context.getString(R.string.add_prompt_label), prompt))
+    Toast.makeText(context, R.string.add_prompt_copied, Toast.LENGTH_LONG).show()
+}
+
 /** Behind the "+": every way to get another theme. */
 @Composable
 internal fun AddThemeSheet(onDismiss: () -> Unit, onCreate: () -> Unit, onImport: (ImportFrom) -> Unit) {
@@ -58,6 +73,8 @@ internal fun AddThemeSheet(onDismiss: () -> Unit, onCreate: () -> Unit, onImport
             Choice(stringResource(R.string.theme_create), stringResource(R.string.theme_create_hint), Icons.Rounded.AutoAwesome, onClick = onCreate)
             Choice(stringResource(R.string.add_link), stringResource(R.string.add_link_hint), Icons.Rounded.Link) { onImport(ImportFrom.LINK) }
             Choice(stringResource(R.string.add_file), stringResource(R.string.add_file_hint), Icons.Rounded.Description) { onImport(ImportFrom.FILE) }
+            // The sheet stays open: the reply goes in with the row below.
+            Choice(stringResource(R.string.add_prompt), stringResource(R.string.add_prompt_hint), Icons.Rounded.ContentCopy) { copyPrompt(context) }
             Choice(stringResource(R.string.add_text), stringResource(R.string.add_text_hint), Icons.Rounded.ContentPaste) { onImport(ImportFrom.TEXT) }
             Choice(stringResource(R.string.add_guide), stringResource(R.string.add_guide_hint), Icons.AutoMirrored.Rounded.HelpOutline, outside = true) { openGuide(context) }
         }

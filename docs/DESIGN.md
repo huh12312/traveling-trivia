@@ -241,7 +241,8 @@ field and one row of chips stay put above the list (side by side on tablets and 
 - Wherever several themes are named (setup, lobby, Quick play), they are in the same name order.
 
 **Add a theme** — The + opens a sheet with one row per way in: Make one with AI, From a link, From a file, Paste text; and How to write
-a theme, which leaves the app and says so with its icon. The last three ways in share one screen that takes one step at a time, and Back
+a theme, which leaves the app and says so with its icon. "Copy the prompt for an AI chat" stands above Paste text and leaves the sheet
+open, so the reply can go in with the next row. The link, the file and the text share one screen that takes one step at a time, and Back
 undoes one step:
 
 - **Form:** one field and "Next", or Android's own file screen. The app names no places to get themes from. What went wrong stands in a
