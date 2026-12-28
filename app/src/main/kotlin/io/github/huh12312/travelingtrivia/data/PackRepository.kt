@@ -74,14 +74,15 @@ class PackRepository(
     /** Null until the first load finishes. */
     val packs: StateFlow<List<LoadedPack>?> = _packs.asStateFlow()
 
+    /** Checked once: it is most of the work of loading, and they cannot change while the app runs. */
     private var bundledCache: List<Pack>? = null
 
     suspend fun reload(): List<LoadedPack> = mutex.withLock { reloadLocked() }
 
     private suspend fun reloadLocked(): List<LoadedPack> = withContext(io) {
-        val bundled = bundledCache ?: bundledSource().also { bundledCache = it }
+        val bundled = bundledCache ?: PackMerge.playable(bundledSource()).also { bundledCache = it }
         rehomeClashingThemes(bundled.map { it.id }.toSet())
-        val loaded = PackMerge.combine(
+        val loaded = PackMerge.merge(
             bundled = bundled,
             additions = readDir(additionsDir),
             user = readDir(userDir),
@@ -136,7 +137,7 @@ class PackRepository(
             }
             ImportedTheme.Updated(id, pack.name, change)
         }
-        reloadLocked()
+        if (result !is ImportedTheme.Updated || result.change.any) reloadLocked()
         result
     }
 
@@ -333,12 +334,23 @@ object PackMerge {
         origins: SharedOrigins = SharedOrigins(),
         /** Links that themes came from, by theme id. */
         sources: Map<String, String> = emptyMap(),
+    ): List<LoadedPack> = merge(playable(bundled), additions, user, origins, sources)
+
+    /** Bundled packs without anything in them that cannot be played. */
+    fun playable(bundled: List<Pack>): List<Pack> = bundled.distinctBy { it.id }.map { PackValidator.sanitize(it).first }
+
+    /** [combine] for packs that have been through [playable]. */
+    fun merge(
+        bundled: List<Pack>,
+        additions: List<Pack>,
+        user: List<Pack>,
+        origins: SharedOrigins,
+        sources: Map<String, String>,
     ): List<LoadedPack> {
         val additionsById = additions.associateBy { it.id }
         val bundledIds = bundled.map { it.id }.toSet()
-        val merged = bundled.distinctBy { it.id }.map { base ->
-            val clean = PackValidator.sanitize(base).first
-            mergeAdditions(clean, additionsById[base.id], origins.questions[base.id].orEmpty())
+        val merged = bundled.map { base ->
+            mergeAdditions(base, additionsById[base.id], origins.questions[base.id].orEmpty())
         }
         val own = user
             .filter { it.id !in bundledIds && PackValidator.isValidPackId(it.id) }

@@ -7,13 +7,16 @@ import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.pack.PackJson
 import io.github.huh12312.travelingtrivia.data.ApiKeyStore
+import io.github.huh12312.travelingtrivia.data.OkHttpThemes
 import io.github.huh12312.travelingtrivia.data.PackRepository
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
 import io.github.huh12312.travelingtrivia.data.SettingsStore
+import io.github.huh12312.travelingtrivia.data.ThemeFetcher
 import io.github.huh12312.travelingtrivia.game.GameHolder
 import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.GenerationHolder
 import io.github.huh12312.travelingtrivia.game.GenerationUi
+import io.github.huh12312.travelingtrivia.game.ImportHolder
 import io.github.huh12312.travelingtrivia.game.ThemeExchange
 import io.github.huh12312.travelingtrivia.llm.LlmClient
 import io.github.huh12312.travelingtrivia.llm.QuestionGenerators
@@ -95,6 +98,9 @@ class AppContainer(private val app: Application) {
     val llmClient: LlmClient by lazy { QuestionGenerators.client() }
     private val generator by lazy { QuestionGenerators.create() }
     val generation = GenerationHolder(scope, { generator }, settings, { apiKeys }, packs)
+
+    /** Themes from a link, a file or pasted text. */
+    val imports = ImportHolder(scope, packs, ThemeFetcher(OkHttpThemes()))
 
     val installedVersion: String = app.packageManager.getPackageInfo(app.packageName, 0).versionName.orEmpty()
     val updater = AppUpdater(
