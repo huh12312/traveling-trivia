@@ -99,8 +99,8 @@ class Kokoro private constructor(private val app: Context) {
 
     private fun load(): OfflineTts {
         model?.let { return it }
-        val memory = ActivityManager.MemoryInfo().also(app.getSystemService(ActivityManager::class.java)::getMemoryInfo)
-        if (memory.lowMemory || memory.totalMem < LEAST_MEMORY) {
+        val memory = memory(app)
+        if (memory.lowMemory || !isEnough(memory.totalMem)) {
             throw SpeechException("Not enough memory: ${memory.availMem shr 20} of ${memory.totalMem shr 20} MB free")
         }
         val started = SystemClock.elapsedRealtime()
@@ -171,6 +171,14 @@ class Kokoro private constructor(private val app: Context) {
 
         /** Phones sold with 3 GB report a little less. Below that, loading the model would push everything else out. */
         private const val LEAST_MEMORY = 2_600L shl 20
+
+        /** Whether a device with [totalMemory] bytes can run this at all. */
+        fun isEnough(totalMemory: Long) = totalMemory >= LEAST_MEMORY
+
+        fun runsHere(context: Context) = isEnough(memory(context).totalMem)
+
+        private fun memory(context: Context) =
+            ActivityManager.MemoryInfo().also(context.getSystemService(ActivityManager::class.java)::getMemoryInfo)
 
         @Volatile
         @SuppressLint("StaticFieldLeak") // The application, which is there for as long as the process.

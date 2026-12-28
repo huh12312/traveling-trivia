@@ -21,6 +21,14 @@
     <string name="licence">Licence</string>
     <string name="notices">Third-party notices</string>
     <string name="source">Source code</string>
-    <string name="source_url" translatable="false">https://github.com/huh12312/traveling-trivia/tree/main/voicepack</string>
     <string name="close">Close</string>
+
+    <!-- Only in the version for Google Play. -->
+    <string name="system_settings">Text-to-speech settings</string>
+    <string name="no_system_settings">This device doesn\'t offer its text-to-speech settings to other apps. Look for them in Android\'s settings, under Accessibility or Language.</string>
+    <string name="loading">Loading the voice. This takes a few seconds.</string>
+    <string name="making">Making the speech…</string>
+    <string name="playing">Playing…</string>
+    <string name="too_little_memory">These voices can\'t run on this device. They need at least 3 GB of memory, and it has less.</string>
+    <string name="source_offer">You can download the source code of this version, %1$s, free of charge from\n%2$s\n\nThat page has this app\'s own code under the tag voice-v%1$s. The code of espeak-ng, piper-phonemize and sherpa-onnx is attached as TravelingTriviaVoice-%1$s-sources.tar. Third-party notices says where the other parts come from.</string>
 </resources>

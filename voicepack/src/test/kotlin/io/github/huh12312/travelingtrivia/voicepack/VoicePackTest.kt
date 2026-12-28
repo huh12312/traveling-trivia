@@ -50,6 +50,14 @@ class VoicePackTest {
         assertEquals(emptyList(), Phonemes.pieces(listOf("", " ")))
     }
 
+    // ---- memory ----
+
+    @Test
+    fun `runs on phones sold with 3 GB, which report less, and not on those with 2`() {
+        assertTrue(Kokoro.isEnough(2_800L shl 20))
+        assertFalse(Kokoro.isEnough(1_900L shl 20))
+    }
+
     // ---- sound ----
 
     @Test
