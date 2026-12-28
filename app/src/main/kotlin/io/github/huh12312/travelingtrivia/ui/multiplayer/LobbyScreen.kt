@@ -4,6 +4,14 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.ExperimentalSharedTransitionApi
+import androidx.compose.animation.animateBounds
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -44,8 +52,12 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.LookaheadScope
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -70,9 +82,13 @@ import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
-import io.github.huh12312.travelingtrivia.ui.components.litEdge
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
+import io.github.huh12312.travelingtrivia.ui.game.raisedColor
 import io.github.huh12312.travelingtrivia.ui.game.removablePlayers
+import io.github.huh12312.travelingtrivia.ui.motion.Motion
+import io.github.huh12312.travelingtrivia.ui.motion.comeAndGo
+import io.github.huh12312.travelingtrivia.ui.motion.easedHeight
+import io.github.huh12312.travelingtrivia.ui.motion.rememberLingering
 import io.github.huh12312.travelingtrivia.ui.setup.ConfigSummary
 import io.github.huh12312.travelingtrivia.ui.theme.TagShape
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
@@ -135,15 +151,16 @@ fun LobbyScreen(
                             icon = Icons.Rounded.PlayArrow,
                             enabled = room.players.isNotEmpty() && config != null && config.packIds.isNotEmpty(),
                         )
-                        if (room.players.size == 1) {
-                            Text(
-                                stringResource(R.string.lobby_start_alone),
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                textAlign = TextAlign.Center,
-                                modifier = Modifier.padding(top = 6.dp),
-                            )
-                        }
+                        // Keeps its line once someone is here, so the button does not move just as it is about to be pressed.
+                        val alone = room.players.size == 1
+                        val shown by animateFloatAsState(if (alone) 1f else 0f, Motion.leave(Motion.SMALL), label = "alone")
+                        Text(
+                            stringResource(R.string.lobby_start_alone),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.padding(top = 6.dp).graphicsLayer { alpha = shown }.then(if (alone) Modifier else Modifier.clearAndSetSemantics { }),
+                        )
                     } else {
                         Text(
                             stringResource(R.string.lobby_waiting_for_host, hostName),
@@ -159,11 +176,15 @@ fun LobbyScreen(
             if (room.isHost) {
                 val canUseBluetooth = bluetooth != null && hostInfo != null && hostInfo.serverAddress == null
                 HostCodeCard(room.roomCode, hostInfo, if (canUseBluetooth) bluetoothHint(bluetooth) else null)
-                if (canUseBluetooth) BluetoothHostCard(bluetooth)
-                invite()
-                tv()
             } else {
                 JoinerCodeCard(room.roomCode, hostName)
+            }
+        }
+        val waysIn: @Composable () -> Unit = {
+            if (room.isHost) {
+                if (bluetooth != null && hostInfo != null && hostInfo.serverAddress == null) BluetoothHostCard(bluetooth)
+                invite()
+                tv()
             }
         }
         val players: @Composable (Boolean) -> Unit = { grid -> PlayersSection(room, grid, onRemovePlayer) }
@@ -208,6 +229,7 @@ fun LobbyScreen(
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
                     codeCard()
+                    waysIn()
                     voice()
                     sharing()
                     settings()
@@ -223,7 +245,9 @@ fun LobbyScreen(
                     verticalArrangement = Arrangement.spacedBy(16.dp),
                 ) {
                     codeCard()
+                    // Next to the code, so that whoever comes in is seen to come in.
                     players(false)
+                    waysIn()
                     voice()
                     sharing()
                     settings()
@@ -239,6 +263,7 @@ private fun RoomCode(code: String, modifier: Modifier = Modifier) {
     Text(
         code,
         style = TriviaType.roomCode.copy(shadow = neonShadow(MaterialTheme.colorScheme.primary)),
+        color = MaterialTheme.colorScheme.primary,
         // Shrinks to fit at very large font sizes rather than clipping a letter.
         autoSize = TextAutoSize.StepBased(minFontSize = 28.sp, maxFontSize = TriviaType.roomCode.fontSize, stepSize = 1.sp),
         textAlign = TextAlign.Center,
@@ -264,9 +289,9 @@ private fun HostCodeCard(code: String, info: HostInfo?, bluetooth: BluetoothHint
 
     TriviaCard(
         Modifier.fillMaxWidth(),
-        color = MaterialTheme.colorScheme.primaryContainer,
-        contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-        border = litEdge(),
+        color = raisedColor(),
+        // A step up from the ground: the light is the code's own.
+        border = null,
     ) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(R.string.room_code), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
@@ -347,9 +372,9 @@ private fun AddressRow(label: String, text: String, clipLabel: String) {
 private fun JoinerCodeCard(code: String, hostName: String) {
     TriviaCard(
         Modifier.fillMaxWidth(),
-        color = MaterialTheme.colorScheme.primaryContainer,
-        contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-        border = litEdge(),
+        color = raisedColor(),
+        // A step up from the ground: the light is the code's own.
+        border = null,
     ) {
         Text(stringResource(R.string.lobby_joined, hostName), style = MaterialTheme.typography.headlineSmall, modifier = Modifier.semantics { heading() })
         Spacer(Modifier.height(4.dp))
@@ -358,7 +383,7 @@ private fun JoinerCodeCard(code: String, hostName: String) {
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
+@OptIn(ExperimentalLayoutApi::class, ExperimentalSharedTransitionApi::class)
 @Composable
 private fun PlayersSection(room: RoomSnapshot, grid: Boolean, onRemovePlayer: (String) -> Unit) {
     val removable = removablePlayers(room).map { it.id }
@@ -374,13 +399,35 @@ private fun PlayersSection(room: RoomSnapshot, grid: Boolean, onRemovePlayer: (S
             val seats: List<PlayerState?> = room.players + List((GameConfig.MAX_PLAYERS - room.players.size).coerceAtLeast(0)) { null }
             seats.chunked(4).forEach { rowSeats ->
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    rowSeats.forEach { p -> Seat(p, room, removal(p), Modifier.weight(1f)) }
+                    rowSeats.forEach { p ->
+                        AnimatedContent(
+                            p,
+                            Modifier.weight(1f),
+                            contentKey = { it?.id },
+                            transitionSpec = {
+                                (fadeIn(Motion.appear(Motion.SMALL)) + scaleIn(Motion.pop(), initialScale = if (targetState == null) 1f else 0.8f)) togetherWith fadeOut(Motion.leave()) using null
+                            },
+                            label = "seat",
+                        ) { Seat(it, room, removal(it), Modifier.fillMaxWidth()) }
+                    }
                     repeat(4 - rowSeats.size) { Spacer(Modifier.weight(1f)) }
                 }
             }
         } else {
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                room.players.forEach { p -> PlayerChip(p, room, removal(p)) }
+            // Those who leave fade where they are, and then the others close up.
+            val present = rememberLingering(room.players) { it.id }
+            Box(Modifier.fillMaxWidth().easedHeight()) {
+                LookaheadScope {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        present.forEach { guest ->
+                            key(guest.id) {
+                                Box(Modifier.animateBounds(this@LookaheadScope, boundsTransform = { _, _ -> Motion.move() }).comeAndGo(guest)) {
+                                    PlayerChip(guest.value, room, removal(guest.value).takeIf { guest.visible.targetState }, leaving = room.isHost && !guest.visible.targetState)
+                                }
+                            }
+                        }
+                    }
+                }
             }
         }
     }
@@ -408,18 +455,17 @@ private fun RemoveButton(p: PlayerState, onRemove: () -> Unit) {
 }
 
 @Composable
-private fun PlayerChip(p: PlayerState, room: RoomSnapshot, onRemove: (() -> Unit)?) {
+private fun PlayerChip(p: PlayerState, room: RoomSnapshot, onRemove: (() -> Unit)?, /** Keeps the room its button had. */ leaving: Boolean = false) {
     val label = playerLabel(p, room)
     Surface(
         shape = TagShape,
-        color = if (p.id == room.youId) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
-        border = BorderStroke(1.dp, if (p.id == room.youId) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant),
+        color = if (p.id == room.youId) MaterialTheme.colorScheme.primaryContainer else raisedColor(),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Row(
                 Modifier
                     .weight(1f, fill = false)
-                    .padding(start = 6.dp, end = if (onRemove == null) 14.dp else 0.dp, top = 6.dp, bottom = 6.dp)
+                    .padding(start = 6.dp, end = if (onRemove == null && !leaving) 14.dp else 0.dp, top = 6.dp, bottom = 6.dp)
                     .heightIn(min = 36.dp)
                     .clearAndSetSemantics { contentDescription = label },
                 verticalAlignment = Alignment.CenterVertically,
@@ -430,7 +476,7 @@ private fun PlayerChip(p: PlayerState, room: RoomSnapshot, onRemove: (() -> Unit
                 if (p.id == room.hostId) Icon(Icons.Rounded.Star, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
                 if (p.web) Icon(Icons.Rounded.Language, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(18.dp))
             }
-            if (onRemove != null) RemoveButton(p, onRemove)
+            if (onRemove != null) RemoveButton(p, onRemove) else if (leaving) Spacer(Modifier.size(48.dp))
         }
     }
 }
@@ -457,8 +503,7 @@ private fun Seat(p: PlayerState?, room: RoomSnapshot, onRemove: (() -> Unit)?, m
         Surface(
             modifier = modifier.heightIn(min = minHeight),
             shape = shape,
-            color = if (p.id == room.youId) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface,
-            border = BorderStroke(1.dp, if (p.id == room.youId) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant),
+            color = if (p.id == room.youId) MaterialTheme.colorScheme.primaryContainer else raisedColor(),
         ) {
             Column(Modifier.padding(10.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
                 Column(Modifier.clearAndSetSemantics { contentDescription = label }, horizontalAlignment = Alignment.CenterHorizontally) {
