@@ -23,7 +23,8 @@
   <p class="date">Last updated 28 December 2026</p>
 
   <p>Traveling Trivia is a quiz game for people in the same room. It has no accounts, no advertising and no analytics,
-    and its developer runs no server: nothing you do in the app is sent to the developer.</p>
+    and its developer runs no server: nothing you do in the app is sent to the developer, unless you choose to email a
+    report about a question.</p>
 
   <h2>What stays on your device</h2>
   <ul>
@@ -39,7 +40,9 @@
   <p>A game runs on the host's device. Devices that join it, over the same Wi-Fi or over Bluetooth, exchange what the
     game needs: each player's name, their answers and scores, the questions, and any themes the host chooses to hand to
     the guests. On Wi-Fi this travels unencrypted inside your local network, and a host's device announces its game to
-    that network so that others can find it. None of it leaves the network you are on.</p>
+    that network so that others can find it. It stays on that network unless the host chooses otherwise: a host can
+    let friends elsewhere join through a private network they share (such as Tailscale) or through a room server that
+    the host runs or picks. The game's data then travels through that network or server, which is not the developer's.</p>
 
   <h2>Connections the app makes to the internet</h2>
   <table>
@@ -47,8 +50,10 @@
     <tr><td>You add a theme from a link</td><td>The address you entered. For a GitHub or GitLab project the app also asks
       that service for the list of files. As with any website, the site sees your IP address.</td></tr>
     <tr><td>You show a game on a TV</td><td>Google Cast. The TV loads the game's page from GitHub Pages.</td></tr>
-    <tr><td>You share a report about a flagged question</td><td>Whichever app or site you choose to share it with. A report
-      holds the question, the reason you gave, the answer you typed and how often you have seen it; it is only made when you ask for it.</td></tr>
+    <tr><td>You send a report about a flagged question</td><td>Whoever you send it to. The version on Google Play writes an
+      email to the developer in your own email app, for you to check and send; the version on GitHub opens a form on
+      GitHub. A report holds the question, the reason you gave, the answer you typed and how often you have seen it,
+      and an email also shows the developer your email address. It is only made when you ask for it.</td></tr>
   </table>
   <p>The version of the app distributed on GitHub can also do the following, each only if you use the feature. The version
     on Google Play has none of them.</p>
@@ -69,6 +74,11 @@
     <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app asks for the Bluetooth, nearby-devices
     and (on older Android versions) location permissions only because Android requires them for finding nearby devices;
     it does not read your location.</p>
+
+  <h2>Traveling Trivia Voice</h2>
+  <p>Traveling Trivia Voice is a separate app with extra voices for reading text aloud. It has no permission to use the
+    internet and no other permissions: the text it is given to read is turned into speech on your device and is not
+    stored or sent anywhere. It collects nothing. Its link to its own source code opens in your browser.</p>
 
   <h2>Children</h2>
   <p>The app is intended for players aged 13 and over and is not directed at children under 13.</p>
