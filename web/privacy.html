@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Traveling Trivia: privacy policy</title>
+  <style>
+    body { margin: 0; background: #050A14; color: #E6EEF8; font: 17px/1.55 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1 { font-size: 1.7rem; margin: 0 0 .25rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; color: #35E0FF; }
+    p, li { margin: .5rem 0; }
+    a { color: #35E0FF; }
+    .date { color: #9FB2C8; margin: 0 0 1.5rem; }
+    table { border-collapse: collapse; width: 100%; margin: .75rem 0; }
+    th, td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid #1B2C44; }
+    th { color: #9FB2C8; font-weight: 600; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Traveling Trivia: privacy policy</h1>
+  <p class="date">Last updated 28 December 2026</p>
+
+  <p>Traveling Trivia is a quiz game for people in the same room. It has no accounts, no advertising and no analytics,
+    and its developer runs no server: nothing you do in the app is sent to the developer.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li>The name you play under, your settings, and a random identifier that lets a game recognise your device if you
+      drop out and rejoin.</li>
+    <li>Themes you add or make, which questions you have seen and how you answered them, and questions you have flagged.</li>
+  </ul>
+  <p>Clearing the app's storage or uninstalling the app deletes all of it. If Android's own backup is switched on for
+    your Google account, Android may include the app's settings and themes in that backup; the identifier above is
+    left out of it.</p>
+
+  <h2>What the other devices in your game receive</h2>
+  <p>A game runs on the host's device. Devices that join it, over the same Wi-Fi or over Bluetooth, exchange what the
+    game needs: each player's name, their answers and scores, the questions, and any themes the host chooses to hand to
+    the guests. On Wi-Fi this travels unencrypted inside your local network, and a host's device announces its game to
+    that network so that others can find it. None of it leaves the network you are on.</p>
+
+  <h2>Connections the app makes to the internet</h2>
+  <table>
+    <tr><th>When</th><th>Who is contacted, and with what</th></tr>
+    <tr><td>You add a theme from a link</td><td>The address you entered. For a GitHub or GitLab project the app also asks
+      that service for the list of files. As with any website, the site sees your IP address.</td></tr>
+    <tr><td>You show a game on a TV</td><td>Google Cast. The TV loads the game's page from GitHub Pages.</td></tr>
+    <tr><td>You share a report about a flagged question</td><td>Whichever app or site you choose to share it with. A report
+      holds the question, the reason you gave, the answer you typed and how often you have seen it; it is only made when you ask for it.</td></tr>
+  </table>
+  <p>The version of the app distributed on GitHub can also do the following, each only if you use the feature. The version
+    on Google Play has none of them.</p>
+  <table>
+    <tr><th>When</th><th>Who is contacted, and with what</th></tr>
+    <tr><td>Checking for an update, or downloading one or the voice pack</td><td>GitHub, which sees your IP address.</td></tr>
+    <tr><td>Making questions with an AI service</td><td>The service you chose (Anthropic, OpenAI or OpenRouter), with your
+      own API key for it and the subject you typed. The key is stored encrypted on your device, is never included in
+      backups and is sent nowhere else. That service's own privacy policy applies to what it receives.</td></tr>
+  </table>
+
+  <h2>Google services inside the app</h2>
+  <p>Playing over Bluetooth uses Google's Nearby Connections, and showing a game on a TV uses Google Cast. Both are part
+    of Google Play services on your device, and Google collects some usage and device information through them as
+    described in its own documentation for
+    <a href="https://developers.google.com/nearby/connections/overview">Nearby Connections</a> and
+    <a href="https://developers.google.com/cast/docs/android_sender/data_disclosure">Google Cast</a>, under
+    <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app asks for the Bluetooth, nearby-devices
+    and (on older Android versions) location permissions only because Android requires them for finding nearby devices;
+    it does not read your location.</p>
+
+  <h2>Children</h2>
+  <p>The app is intended for players aged 13 and over and is not directed at children under 13.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If the app changes in a way that affects this policy, this page will be updated and the date above will change.
+    Questions: <a href="mailto:trivia@thebrutus.org">trivia@thebrutus.org</a>.</p>
+</main>
+</body>
+</html>
