@@ -40,7 +40,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.Add
-import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.ExpandLess
@@ -131,8 +130,8 @@ import io.github.huh12312.travelingtrivia.ui.components.fadingEdges
 import io.github.huh12312.travelingtrivia.ui.components.openOutside
 import io.github.huh12312.travelingtrivia.ui.components.quietEdge
 import io.github.huh12312.travelingtrivia.ui.game.difficultyLabel
-import io.github.huh12312.travelingtrivia.ui.settings.Busy
-import io.github.huh12312.travelingtrivia.ui.settings.Outcome
+import io.github.huh12312.travelingtrivia.ui.components.Busy
+import io.github.huh12312.travelingtrivia.ui.components.Outcome
 import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.LocalWindowLayout
 import io.github.huh12312.travelingtrivia.ui.theme.ThemePalette
@@ -168,8 +167,8 @@ fun ThemePickerScreen(
     purpose: PickerPurpose,
     onBack: () -> Unit,
     onNext: () -> Unit,
-    /** Null = a brand-new theme; otherwise add questions to that pack. */
-    onCreate: (packId: String?) -> Unit,
+    /** Opens a screen of the edition's own, by route. */
+    onOpen: (route: String) -> Unit,
     onImport: (ImportFrom) -> Unit,
 ) {
     val packs by container.packs.packs.collectAsStateWithLifecycle()
@@ -376,9 +375,11 @@ fun ThemePickerScreen(
     if (adding) {
         AddThemeSheet(
             onDismiss = { adding = false },
-            onCreate = {
-                adding = false
-                onCreate(null)
+            more = {
+                container.edition.AddThemeChoices { route ->
+                    adding = false
+                    onOpen(route)
+                }
             },
             onImport = { from ->
                 adding = false
@@ -400,9 +401,11 @@ fun ThemePickerScreen(
                 flaggedCount = progress.flagged.count { it.startsWith("${managed.id}/") },
                 checkedVersion = check?.takeIf { it.packId == managed.id }?.state,
                 onCheckVersion = { container.imports.checkForNewVersion(managed) },
-                onAddQuestions = {
-                    close()
-                    onCreate(managed.id)
+                actions = {
+                    container.edition.ThemeActions(managed) { route ->
+                        close()
+                        onOpen(route)
+                    }
                 },
                 onDelete = { confirmDelete = managed.id },
                 onRestoreFlagged = { container.progress.clearFlags(managed.id) },
@@ -743,7 +746,8 @@ private fun ThemeDetails(
     /** How looking for a new version went, once it has been asked for. */
     checkedVersion: VersionCheck.State?,
     onCheckVersion: () -> Unit,
-    onAddQuestions: () -> Unit,
+    /** What only this edition can do with it. */
+    actions: @Composable () -> Unit,
     onDelete: () -> Unit,
     onRestoreFlagged: () -> Unit,
 ) {
@@ -782,7 +786,7 @@ private fun ThemeDetails(
             )
         }
 
-        TriviaButton(stringResource(R.string.theme_add_questions), onAddQuestions, Modifier.fillMaxWidth(), kind = ButtonKind.TONAL, icon = Icons.Rounded.AutoAwesome)
+        actions()
         if (pack.source != null) NewVersion(checkedVersion, onCheckVersion)
         if (pack.origin == PackOrigin.USER) PassOn(pack.pack)
         if (flaggedCount > 0) {

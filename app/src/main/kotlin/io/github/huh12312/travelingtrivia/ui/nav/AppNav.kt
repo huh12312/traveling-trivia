@@ -23,7 +23,6 @@ import androidx.navigation.navArgument
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.core.session.RoomPhase
 import io.github.huh12312.travelingtrivia.game.GameUi
-import io.github.huh12312.travelingtrivia.ui.create.CreateThemeScreen
 import io.github.huh12312.travelingtrivia.ui.game.GameRoute
 import io.github.huh12312.travelingtrivia.ui.game.ReviewScreen
 import io.github.huh12312.travelingtrivia.ui.help.FlaggedScreen
@@ -32,7 +31,6 @@ import io.github.huh12312.travelingtrivia.ui.home.HomeScreen
 import io.github.huh12312.travelingtrivia.ui.motion.Motion
 import io.github.huh12312.travelingtrivia.ui.multiplayer.JoinScreen
 import io.github.huh12312.travelingtrivia.ui.settings.SettingsScreen
-import io.github.huh12312.travelingtrivia.ui.settings.SettingsSection
 import io.github.huh12312.travelingtrivia.ui.setup.GameSetupScreen
 import io.github.huh12312.travelingtrivia.ui.setup.SetupPurpose
 import io.github.huh12312.travelingtrivia.ui.themes.ImportFrom
@@ -41,7 +39,7 @@ import io.github.huh12312.travelingtrivia.ui.themes.PickerPurpose
 import io.github.huh12312.travelingtrivia.ui.themes.ThemePickerScreen
 import kotlinx.coroutines.launch
 
-private object Routes {
+internal object Routes {
     const val HOME = "home"
     const val GAME = "game"
     const val JOIN = "join"
@@ -51,15 +49,13 @@ private object Routes {
     const val THEMES = "themes/{purpose}"
     const val SETUP = "setup/{purpose}"
     const val SETTINGS = "settings?section={section}"
-    const val CREATE = "create?packId={packId}"
     const val IMPORT = "import/{from}"
 
     /** [purpose] is solo, host, edit or browse. */
     fun themes(purpose: String) = "themes/$purpose"
     fun setup(purpose: String) = "setup/$purpose"
-    fun settings(section: SettingsSection? = null) = if (section == null) "settings" else "settings?section=${section.name}"
+    fun settings(section: String? = null) = if (section == null) "settings" else "settings?section=$section"
     fun review(index: Int?) = if (index == null) "review" else "review?index=$index"
-    fun create(packId: String?) = if (packId == null) "create" else "create?packId=$packId"
     fun import(from: ImportFrom) = "import/${from.name}"
 }
 
@@ -127,7 +123,7 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
                 },
                 onThemes = { navController.navigate(Routes.themes(BROWSE)) },
                 onSettings = { navController.navigate(Routes.settings()) },
-                onOpenGeneration = { navController.navigate(Routes.create(null)) },
+                onOpen = { route -> navController.navigate(route) },
             )
         }
 
@@ -144,7 +140,7 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
                 onNext = {
                     if (purpose == EDIT) navController.popBackStack() else navController.navigate(Routes.setup(purpose))
                 },
-                onCreate = { packId -> navController.navigate(Routes.create(packId)) },
+                onOpen = { route -> navController.navigate(route) },
                 onImport = { from ->
                     container.imports.reset()
                     navController.navigate(Routes.import(from))
@@ -235,10 +231,9 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
             Routes.SETTINGS,
             arguments = listOf(navArgument("section") { type = NavType.StringType; nullable = true; defaultValue = null }),
         ) { entry ->
-            val section = entry.arguments?.getString("section")?.let { name -> SettingsSection.entries.firstOrNull { it.name == name } }
             SettingsScreen(
                 container,
-                initialSection = section,
+                initialSection = entry.arguments?.getString("section"),
                 onBack = { navController.popBackStack() },
                 onHowToPlay = { navController.navigate(Routes.HOW_TO_PLAY) },
                 onFlagged = { navController.navigate(Routes.FLAGGED) },
@@ -249,21 +244,11 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
 
         composable(Routes.FLAGGED) { FlaggedScreen(container, onBack = { navController.popBackStack() }) }
 
-        composable(
-            Routes.CREATE,
-            arguments = listOf(navArgument("packId") { type = NavType.StringType; nullable = true; defaultValue = null }),
-        ) { entry ->
-            CreateThemeScreen(
-                container = container,
-                packId = entry.arguments?.getString("packId"),
-                onBack = { navController.popBackStack() },
-                onOpenAiSettings = { navController.navigate(Routes.settings(SettingsSection.AI)) },
-            )
-        }
-
         composable(Routes.IMPORT) { entry ->
             val from = ImportFrom.entries.firstOrNull { it.name == entry.arguments?.getString("from") } ?: ImportFrom.LINK
             ImportScreen(container, from, onBack = { navController.popBackStack() })
         }
+
+        with(container.edition) { screens(navController) }
     }
 }

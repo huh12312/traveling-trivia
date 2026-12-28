@@ -100,10 +100,10 @@ class SpeechTextTest {
     @Test
     fun `everything in the bundled themes comes out speakable`() {
         val odd = Regex("""[^\p{L}\p{M}\p{N}\p{Sc} ,.?!:;'%/-]| [,.?!:;]|[,:;][,.?!:;]|\.\.|  """)
-        val texts = File("../content/packs").listFiles().orEmpty().filter { it.extension == "json" }.flatMap { file ->
+        val texts = listOf("packs", "more/packs").flatMap { File("../content/$it").listFiles().orEmpty().toList() }.filter { it.extension == "json" }.flatMap { file ->
             PackJson.decode(file.readText()).questions.flatMap { q -> listOf(q.prompt, q.explanation, q.answer) + q.distractors }
         }
-        assertTrue(texts.size > 30_000)
+        assertTrue(texts.size > 80_000)
         for (text in texts.filter { it.isNotBlank() }) {
             val spoken = SpeechText.sentence(text)
             assertTrue(spoken.isNotEmpty() && spoken.last() in ".?!", "<$text> became <$spoken>")

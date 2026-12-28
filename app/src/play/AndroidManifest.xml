@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only in the edition from Google Play. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <!-- The voice app, a separate one: whether it is installed, and in which version. -->
+        <package android:name="org.thebrutus.travelingtrivia.voice" />
+    </queries>
+</manifest>

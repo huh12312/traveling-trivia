@@ -6,7 +6,6 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.speech.tts.Voice
 import android.util.Log
-import io.github.huh12312.travelingtrivia.update.installed
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -27,18 +26,20 @@ import java.util.concurrent.ConcurrentHashMap
  * works offline: voices that need a network are left out. The engine is an app of its own, connected to when first needed. It
  * writes WAV files, at a sample rate of its choosing (Google's uses 24 kHz, mono, 16 bit).
  *
- * @param enginePackage this engine and no other, such as the [VoicePack]
+ * @param enginePackage this engine and no other, such as the [VoiceApp]
+ * @param isThere whether that engine is on this device
  * @param nameOf what that engine's voices are called, by id; null for one that is not its own
  */
 class AndroidVoiceEngine(
     context: Context,
     override val id: String = "android",
     private val enginePackage: String? = null,
+    private val isThere: () -> Boolean = { true },
     private val nameOf: (String) -> String? = { null },
 ) : VoiceEngine {
     private val app = context.applicationContext
 
-    /** The voice pack has a large model to load, and finishes the sentence it is on. */
+    /** The voice app has a large model to load, and finishes the sentence it is on. */
     override val clipTimeoutMs: Long = if (enginePackage == null) VoiceEngine.CLIP_TIMEOUT_MS else 30_000L
     private val lock = Mutex()
     private var connection: TextToSpeech? = null
@@ -92,7 +93,7 @@ class AndroidVoiceEngine(
     private suspend fun connect(): TextToSpeech {
         connection?.let { return it }
         if (enginePackage == null) return start()
-        if (app.packageManager.installed(enginePackage) == null) throw VoiceException(VoiceProblem.NO_ENGINE, "$enginePackage is not installed")
+        if (!isThere()) throw VoiceException(VoiceProblem.NO_ENGINE, "$enginePackage is not installed")
         // Android can take a moment to find an engine that has only just been installed or updated.
         repeat(ATTEMPTS - 1) {
             try {

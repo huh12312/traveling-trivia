@@ -1,0 +1,16 @@
+<resources>
+    <!-- Only in the edition from Google Play. The strings for adding a theme replace those of src/main: this edition names no places to get themes from. -->
+    <string name="add_link_hint">A theme file on the web</string>
+    <string name="import_link_placeholder">https://…</string>
+    <string name="import_link_about">Paste the link to a theme file, or to a project or folder with themes in it to choose from. A theme is at most %1$s.</string>
+    <string name="import_problem_not_a_link">That isn\'t a link. Copy the whole address, starting with https://.</string>
+    <string name="import_problem_rate_limited">That site has had too many requests from your connection. Try again later, or use the link to one file.</string>
+
+    <!-- Reporting flagged questions -->
+    <string name="flagged_send">Send by email</string>
+    <string name="flagged_privacy">Nothing is sent by itself. “Send by email” writes the message in your email app, for you to check and send.</string>
+
+    <!-- The better voice -->
+    <string name="better_voice_store">Get it on Google Play</string>
+    <string name="better_voice_details">App details</string>
+</resources>

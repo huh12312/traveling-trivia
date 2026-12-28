@@ -1,16 +1,15 @@
 package io.github.huh12312.travelingtrivia.core.match
 
+import io.github.huh12312.travelingtrivia.core.BundledPacks
 import io.github.huh12312.travelingtrivia.core.model.Question
 import io.github.huh12312.travelingtrivia.core.pack.PackJson
-import java.io.File
 import kotlin.test.Test
 import kotlin.test.assertTrue
 import kotlin.test.fail
 
 /** The matcher against every question that ships with the app. */
 class BundledAnswersTest {
-    private val questions: List<Question> = File(System.getProperty("packs.dir") ?: error("system property packs.dir is not set"))
-        .listFiles { f -> f.name.endsWith(".json") }.orEmpty()
+    private val questions: List<Question> = BundledPacks.files
         .flatMap { PackJson.decode(it.readText()).questions }
 
     private val Question.accepted get() = listOf(answer) + aliases

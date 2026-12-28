@@ -240,7 +240,7 @@ field and one row of chips stay put above the list (side by side on tablets and 
 - On phones the bottom bar makes way for the keyboard; tapping a theme or dragging the list puts the keyboard away.
 - Wherever several themes are named (setup, lobby, Quick play), they are in the same name order.
 
-**Add a theme** — The + opens a sheet with one row per way in: Make one with AI, From a link, From a file, Paste text; and How to write
+**Add a theme** — The + opens a sheet with one row per way in: Make one with AI (not in the edition for Google Play), From a link, From a file, Paste text; and How to write
 a theme, which leaves the app and says so with its icon. "Copy the prompt for an AI chat" stands above Paste text and leaves the sheet
 open, so the reply can go in with the next row; its own second line says that it is copied. The link, the file and the text share one screen that takes one step at a time, and Back
 undoes one step:
@@ -315,7 +315,7 @@ neutral tiles and "You're watching".
 answers only) "My answer should have counted", which keeps what was typed. A flagged question is not asked
 on this device again. Settings lists them, with "Bring it back", "Share report" (share sheet, plain text with
 times seen and times right) and "Open an issue" (a prefilled public GitHub form, under 6,000 characters).
-Nothing is sent by itself.
+In the edition for Google Play the last one is "Send by email", and the shared report keeps to the flagged questions. Nothing is sent by itself.
 
 **Scoreboard (multiplayer, part of the reveal)** — all eight rows (rank, avatar, name, score, delta),
 own row tinted; 52dp rows, 64dp and 560dp wide on tablets. Host can skip ahead.
@@ -343,7 +343,7 @@ the cost confirmation includes it; survives leaving the screen. Then a review li
 
 **Settings** — List on phones; list-detail on expanded. Groups: Player; Appearance (Neon, Light, Follow system); Play (timer, sound, haptics); Voice;
 AI provider (Claude, OpenAI, OpenRouter; masked key; "Test key"; model); Help and feedback (How to play,
-Flagged questions); App updates; About. Removing a key asks first.
+Flagged questions); App updates; About, with the privacy policy. Removing a key asks first. The edition for Google Play has no AI provider and no App updates.
 
 **Voice** — In Settings: "Read questions aloud" (off until first turned on, then remembered), "Wait for the voice before
 starting the clock" (on), "Read explanations too" (off), the voice with "Test voice", and three speeds. Picking a voice plays it. The host's lobby has the
@@ -474,3 +474,23 @@ Everything that moves takes its times and curves from `ui/motion/` (`Motion`), n
 - Avoid (from user reviews of trivia apps): clocks that start before the question is readable; short
   timers on long questions; rejected correct spellings; wrong or repeated questions with no way to
   report them; light text on yellow; slow interstitials; top-N-only leaderboards; hidden lobby settings.
+
+## 8. Two editions
+
+`app` is built twice, as the flavors `full` (GitHub releases) and `play` (Google Play). Google Play allows neither an app that updates
+itself or leads to installs from elsewhere, nor themes named after other people's franchises.
+
+- **What only one edition has is in its source set**, `src/full` or `src/play`, and so is not in the other app at all. `src/main` never
+  names it. The two meet in `Edition`: what every edition does in its own way (where the better voice comes from, where a report goes, which
+  guide opens), and slots for what one has on top (sections of Settings, rows of "Add a theme", screens, looks). A small difference in
+  wording is a string of the same name in the edition's own `strings.xml`.
+- **Packs:** `content/packs` is in both, `content/more/packs` in `full` only. A task (`bundle…Packs`) puts them in the app, and fails if `play`
+  would get anything but the packs in `content/play-packs.txt`. Colours and icons for the others are in `MoreLooks` in `src/full`; in `play` a theme
+  with such an id gets a generated look, like any other imported one.
+- **What makes games work together is the same constant in both,** never the package name: the Nearby service id (`Net.NEARBY_SERVICE_ID`), the
+  network service type, the ports, the Cast app id and namespace. They have to stay what they are, or older versions no longer find newer ones.
+- **What Android wants only once per device** (provider authorities, the receiver permission) comes from the application id, which differs.
+- **`play` opens only the project's own pages** (`Site`): the privacy policy and the guide to writing a theme, both without a link to a
+  download. The one other place it leads to is the voice app's page on Google Play.
+- **The better voice** is another app in both editions, under another package name in each. `full` installs it and checks that it is signed like
+  itself; `play` sends the player to Google Play, and knows it by its name only (`StoreVoiceApp.isTrusted` is the place to compare a certificate).

@@ -11,6 +11,8 @@ import kotlin.test.assertTrue
 class PaletteMathTest {
     private val white = 0xFFFFFF
 
+    private fun bundledPalettes() = ThemePalettes.of(bundled.map { it to it }, EditionThemes.looks)
+
     @Test
     fun `base hue is stable and lands on a 30 degree slot`() {
         for (id in listOf("studio-ghibli", "star-wars", "doctor-who", "a", "")) {
@@ -44,7 +46,7 @@ class PaletteMathTest {
 
     @Test
     fun `every bundled neon reads on every dark surface`() {
-        val palettes = ThemePalettes.of(bundled.map { it to it })
+        val palettes = bundledPalettes()
         for (id in bundled) assertReadsInTheDark(id, rgb(palettes[id].neon))
     }
 
@@ -61,23 +63,24 @@ class PaletteMathTest {
 
     @Test
     fun `every curated palette takes white text and shows its icon`() {
-        val palettes = ThemePalettes.of(ThemePalettes.curatedIds.map { it to it })
+        val palettes = bundledPalettes()
+        val curated = ThemePalettes.curatedIds + EditionThemes.looks.keys
         for (id in bundled) {
-            assertTrue(id in ThemePalettes.curatedIds, "$id has no curated look")
+            assertTrue(id in curated, "$id has no curated look")
             val look = palettes[id]
             assertTrue(PaletteMath.contrast(rgb(look.primary), white) >= 4.5, "$id: white text")
-            // Large graphics need 3:1. The Lord of the Rings bronze is older than this rule.
-            if (id != "lord-of-the-rings") assertTrue(PaletteMath.contrast(rgb(look.primary), rgb(look.highlight)) >= 3.0, "$id: icon")
+            // Large graphics need 3:1.
+            if (id !in EditionThemes.dimIcons) assertTrue(PaletteMath.contrast(rgb(look.primary), rgb(look.highlight)) >= 3.0, "$id: icon")
         }
-        assertEquals(bundled.toSet(), ThemePalettes.curatedIds)
+        assertEquals(bundled.toSet(), curated)
     }
 
     @Test
     fun `a look without its pack and a pack without a look both work`() {
-        val alone = ThemePalettes.of(listOf("zelda" to "The Legend of Zelda"))
-        val all = ThemePalettes.of(bundled.map { it to it })
-        assertEquals(all["zelda"].neon, alone["zelda"].neon)
-        val mixed = ThemePalettes.of((bundled + "unheard-of").map { it to "Unheard of" })
+        val alone = ThemePalettes.of(listOf("space" to "Space"))
+        val all = bundledPalettes()
+        assertEquals(all["space"].neon, alone["space"].neon)
+        val mixed = ThemePalettes.of((bundled + "unheard-of").map { it to "Unheard of" }, EditionThemes.looks)
         assertEquals(null, mixed["unheard-of"].icon)
         assertEquals("U", mixed["unheard-of"].initial)
         assertReadsInTheDark("unheard-of", rgb(mixed["unheard-of"].neon))
@@ -85,7 +88,7 @@ class PaletteMathTest {
 
     @Test
     fun `no two bundled themes share a colour or an icon`() {
-        val palettes = ThemePalettes.of(bundled.map { it to it })
+        val palettes = bundledPalettes()
         assertEquals(bundled.size, bundled.map { palettes[it].primary }.toSet().size)
         assertEquals(bundled.size, bundled.map { palettes[it].neon }.toSet().size)
         assertEquals(bundled.size, bundled.map { palettes[it].icon?.name }.toSet().size)
@@ -93,7 +96,7 @@ class PaletteMathTest {
 
     @Test
     fun `themes listed next to each other are easy to tell apart in the dark`() {
-        val palettes = ThemePalettes.of(bundled.map { it to it })
+        val palettes = bundledPalettes()
         val closest = shelves.flatMap { shelf -> shelf.flatMapIndexed { i, a -> shelf.drop(i + 1).map { b -> Triple(a, b, difference(rgb(palettes[a].neon), rgb(palettes[b].neon))) } } }
             .minBy { it.third }
         assertTrue(closest.third >= 0.12, "$closest")
@@ -103,7 +106,7 @@ class PaletteMathTest {
 
     @Test
     fun `calmed for a badge, neighbouring themes still differ and their icons still read`() {
-        val palettes = ThemePalettes.of(bundled.map { it to it })
+        val palettes = bundledPalettes()
         val closest = shelves.flatMap { shelf -> shelf.flatMapIndexed { i, a -> shelf.drop(i + 1).map { b -> Triple(a, b, difference(rgb(palettes[a].calm), rgb(palettes[b].calm))) } } }
             .minBy { it.third }
         assertTrue(closest.third >= 0.055, "$closest")
@@ -185,26 +188,20 @@ class PaletteMathTest {
 
     private fun rgb(color: Color): Int = color.toArgb() and 0xFFFFFF
 
-    /** The themes with a look of their own by the section of the theme list they appear in. Their packs may still be on the way. */
+    /** The themes with a look of their own by the section of the theme list they appear in, with those that only this edition has. */
     private val shelves = listOf(
-        listOf(
-            "avatar-the-last-airbender", "bluey", "cars", "disney", "frozen", "futurama", "pixar", "rick-and-morty", "sailor-moon", "shrek", "spongebob",
-            "studio-ghibli", "the-simpsons",
-        ),
-        listOf(
-            "dc", "entertainment", "harry-potter", "indiana-jones", "jurassic-park", "lord-of-the-rings", "marvel", "movies-2000s", "movies-90s",
-            "pop-culture", "pop-culture-80s", "pop-culture-90s", "star-wars", "the-matrix", "the-mummy",
-        ),
-        listOf("battlestar-galactica", "big-bang-theory", "breaking-bad", "friends", "game-of-thrones", "star-trek", "stranger-things", "the-office"),
-        listOf("mario", "minecraft", "pokemon", "video-games", "zelda"),
-        listOf("classic-rock", "edm-2010s", "hip-hop", "pop-hits", "the-beatles"),
-        listOf("nba", "nfl", "soccer", "sports-and-leisure"),
-        listOf(
+        "animation" to emptyList(),
+        "movies" to listOf("entertainment", "movies-2000s", "movies-90s", "pop-culture", "pop-culture-80s", "pop-culture-90s"),
+        "tv" to emptyList(),
+        "games" to listOf("video-games"),
+        "music" to listOf("classic-rock", "edm-2010s", "hip-hop", "pop-hits"),
+        "sports" to listOf("nba", "nfl", "soccer", "sports-and-leisure"),
+        "knowledge" to listOf(
             "american-history", "animals", "artificial-intelligence", "arts-and-literature", "dinosaurs", "general-knowledge", "geography", "human-body",
             "international-cuisines", "mythology", "science", "space", "technology", "us-presidents", "words-and-language", "world-history",
         ),
-        listOf("corporate-america", "corporate-jargon", "financial-services"),
-    )
+        "business" to listOf("corporate-america", "corporate-jargon", "financial-services"),
+    ).map { (name, themes) -> themes + EditionThemes.shelves[name].orEmpty() }
     private val bundled = shelves.flatten()
 
     @Test

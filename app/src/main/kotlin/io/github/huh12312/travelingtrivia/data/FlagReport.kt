@@ -19,10 +19,12 @@ data class FlaggedQuestion(
 )
 
 /**
- * The plain-text report behind "Share report" and "Open an issue". It is only ever built when the player asks for
+ * The plain-text report behind "Share report" and the button below it. It is only ever built when the player asks for
  * it and holds nothing about them: no names, no device details.
  */
 class FlagReport(private val labels: Labels) {
+    val title: String get() = labels.title
+
     /** The report's wording, from the app's string resources. */
     data class Labels(
         val title: String,
@@ -60,11 +62,11 @@ class FlagReport(private val labels: Labels) {
     }.trimEnd()
 
     /**
-     * A link that opens a new GitHub issue with the flagged questions filled in. Whole questions are left out
-     * (and counted) once the link would pass [MAX_URL] characters; a single oversized one is cut short.
+     * [address] with the report's title and the flagged questions filled in, as the parameters [titleKey] and `body`. Whole
+     * questions are left out (and counted) once the link would pass [MAX_URL] characters; a single oversized one is cut short.
      */
-    fun issueUrl(flagged: List<FlaggedQuestion>): String {
-        val head = "$ISSUE_URL?title=${encode(labels.title)}&body="
+    fun link(address: String, titleKey: String, flagged: List<FlaggedQuestion>): String {
+        val head = "$address?$titleKey=${encode(labels.title)}&body="
         val room = MAX_URL - head.length
         var body = ""
         var used = 0
@@ -102,9 +104,7 @@ class FlagReport(private val labels: Labels) {
     }
 
     companion object {
-        const val ISSUE_URL = "https://github.com/huh12312/traveling-trivia/issues/new"
-
-        /** Browsers and GitHub both take links this long. */
+        /** Browsers, GitHub and email apps all take links this long. */
         const val MAX_URL = 5_900
 
         /** Percent-encoded, spaces included. */

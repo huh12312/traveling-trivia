@@ -33,9 +33,7 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.ArrowDownward
-import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Casino
 import androidx.compose.material.icons.rounded.Category
@@ -87,15 +85,12 @@ import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.data.NameGenerator
-import io.github.huh12312.travelingtrivia.game.GenerationUi
 import io.github.huh12312.travelingtrivia.game.QuickPlay
 import io.github.huh12312.travelingtrivia.net.NearbyGame
 import io.github.huh12312.travelingtrivia.ui.components.TextButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.TriviaField
-import io.github.huh12312.travelingtrivia.ui.components.attentionEdge
-import io.github.huh12312.travelingtrivia.ui.components.cardColor
 import io.github.huh12312.travelingtrivia.ui.components.nameLines
 import io.github.huh12312.travelingtrivia.ui.components.pressScale
 import io.github.huh12312.travelingtrivia.ui.components.quietEdge
@@ -130,15 +125,14 @@ fun HomeScreen(
     onJoinNearby: (NearbyGame) -> Unit,
     onThemes: () -> Unit,
     onSettings: () -> Unit,
-    onOpenGeneration: () -> Unit,
+    /** Opens a screen of the edition's own, by route. */
+    onOpen: (route: String) -> Unit,
 ) {
     val layout = Trivia.layout
     val settings by container.settings.settings.collectAsStateWithLifecycle()
-    val generation by container.generation.ui.collectAsStateWithLifecycle()
     val packs by container.packs.packs.collectAsStateWithLifecycle()
     val progress by container.progress.state.collectAsStateWithLifecycle()
-    val update by container.updater.state.collectAsStateWithLifecycle()
-    val updateKnown = update.release != null
+    val settingsNote = container.edition.settingsNote()
     val lastSetup = settings?.lastSetup
     val quick = remember(lastSetup, packs, progress.flagged) { QuickPlay.from(lastSetup, packs, progress.flagged) }
     var editName by rememberSaveable { mutableStateOf(false) }
@@ -175,7 +169,7 @@ fun HomeScreen(
                 HomeTile(stringResource(R.string.home_host), Icons.Rounded.Groups, onHost, Modifier.fillMaxWidth().arrive(entrance, 4))
                 HomeTile(stringResource(R.string.home_join), Icons.Rounded.Wifi, onJoin, Modifier.fillMaxWidth().arrive(entrance, 4))
                 AsideButton(stringResource(R.string.home_themes), Icons.Rounded.Category, onThemes, Modifier.fillMaxWidth().arrive(entrance, 5))
-                AsideButton(stringResource(R.string.home_settings), Icons.Rounded.Settings, onSettings, Modifier.fillMaxWidth().arrive(entrance, 5), update = updateKnown)
+                AsideButton(stringResource(R.string.home_settings), Icons.Rounded.Settings, onSettings, Modifier.fillMaxWidth().arrive(entrance, 5), note = settingsNote)
             } else {
                 Row(Modifier.fillMaxWidth().arrive(entrance, 4), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     HomeTile(stringResource(R.string.home_host), Icons.Rounded.Groups, onHost, Modifier.weight(1f))
@@ -183,7 +177,7 @@ fun HomeScreen(
                 }
                 Row(Modifier.fillMaxWidth().padding(top = 4.dp).arrive(entrance, 5), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     AsideButton(stringResource(R.string.home_themes), Icons.Rounded.Category, onThemes, Modifier.weight(1f))
-                    AsideButton(stringResource(R.string.home_settings), Icons.Rounded.Settings, onSettings, Modifier.weight(1f), update = updateKnown)
+                    AsideButton(stringResource(R.string.home_settings), Icons.Rounded.Settings, onSettings, Modifier.weight(1f), note = settingsNote)
                 }
             }
         }
@@ -202,7 +196,7 @@ fun HomeScreen(
             PlayerChip(settings?.playerName.orEmpty(), Modifier.arrive(entrance, 1)) { editName = true }
         }
     }
-    val generationBanner: @Composable () -> Unit = { GenerationBanner(generation, onOpenGeneration) }
+    val banner: @Composable () -> Unit = { container.edition.HomeBanner(onOpen) }
 
     Box(Modifier.fillMaxSize()) {
         // The light comes up with the logo.
@@ -220,7 +214,7 @@ fun HomeScreen(
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(48.dp)) {
                         Box(Modifier.weight(1f)) { actions() }
                         Column(Modifier.weight(1f).arrive(entrance, 3), verticalArrangement = Arrangement.spacedBy(20.dp)) {
-                            generationBanner()
+                            banner()
                             NearbyGamesPanel(container.discovery, onJoinNearby)
                         }
                     }
@@ -230,7 +224,7 @@ fun HomeScreen(
                     Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(vertical = 12.dp), verticalArrangement = Arrangement.Center) {
                         header(132.dp)
                         Spacer(Modifier.height(12.dp))
-                        generationBanner()
+                        banner()
                         if (layout.expanded) {
                             Spacer(Modifier.height(12.dp))
                             NearbyGamesPanel(container.discovery, onJoinNearby)
@@ -248,7 +242,7 @@ fun HomeScreen(
                 ) {
                     header(216.dp)
                     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                        generationBanner()
+                        banner()
                         actions()
                     }
                 }
@@ -369,16 +363,15 @@ private fun PressTile(onClick: () -> Unit, modifier: Modifier = Modifier, conten
     )
 }
 
-/** Themes and Settings: words and an icon, nothing round them. [update] adds a mark while a newer version of the app is waiting. */
+/** Themes and Settings: words and an icon, nothing round them. [note] says what is waiting there, and adds a mark. */
 @Composable
-private fun AsideButton(text: String, icon: ImageVector, onClick: () -> Unit, modifier: Modifier = Modifier, update: Boolean = false) {
+private fun AsideButton(text: String, icon: ImageVector, onClick: () -> Unit, modifier: Modifier = Modifier, note: String? = null) {
     val scheme = MaterialTheme.colorScheme
-    val note = stringResource(R.string.update_badge)
-    TextButton(onClick, modifier.heightIn(min = 48.dp).then(if (update) Modifier.semantics { stateDescription = note } else Modifier)) {
+    TextButton(onClick, modifier.heightIn(min = 48.dp).then(if (note != null) Modifier.semantics { stateDescription = note } else Modifier)) {
         Icon(icon, contentDescription = null, tint = scheme.onSurfaceVariant, modifier = Modifier.size(20.dp))
         Spacer(Modifier.width(10.dp))
         Text(text, style = MaterialTheme.typography.titleSmall, color = scheme.onSurface)
-        if (update) {
+        if (note != null) {
             Spacer(Modifier.width(10.dp))
             Box(Modifier.size(20.dp).background(scheme.secondary, CutCornerShape(5.dp)), contentAlignment = Alignment.Center) {
                 Icon(Icons.Rounded.ArrowDownward, contentDescription = null, tint = scheme.onSecondary, modifier = Modifier.size(14.dp))
@@ -400,31 +393,6 @@ private fun PlayerChip(name: String, modifier: Modifier = Modifier, onEdit: () -
         Text(stringResource(R.string.home_playing_as, name), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurface, maxLines = nameLines(), overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
         Spacer(Modifier.width(8.dp))
         Icon(Icons.Rounded.Edit, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(16.dp))
-    }
-}
-
-/** A running or finished AI request stays reachable from Home, since it carries on when its screen is left. */
-@Composable
-private fun GenerationBanner(state: GenerationUi, onOpen: () -> Unit) {
-    val text = when (state) {
-        GenerationUi.Idle -> return
-        is GenerationUi.Running -> stringResource(R.string.home_generation_running, state.request.themeName)
-        is GenerationUi.Review -> pluralStringResource(R.plurals.home_generation_ready, state.questions.size, state.questions.size)
-        is GenerationUi.Failed -> stringResource(R.string.home_generation_failed)
-    }
-    Surface(
-        onClick = onOpen,
-        shape = TileShape,
-        color = cardColor(),
-        contentColor = MaterialTheme.colorScheme.onSurface,
-        border = attentionEdge(),
-        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
-    ) {
-        Row(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            Icon(Icons.Rounded.AutoAwesome, contentDescription = null, tint = MaterialTheme.colorScheme.secondary)
-            Text(text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-            Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null)
-        }
     }
 }
 

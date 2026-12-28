@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.ui.help
 
+import android.content.Context
 import android.content.Intent
 import android.content.res.Resources
 import androidx.compose.foundation.layout.Arrangement
@@ -32,7 +33,6 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
@@ -60,6 +60,13 @@ private fun labels(res: Resources) = FlagReport.Labels(
     more = { count -> res.getQuantityString(R.plurals.report_more, count, count) },
     reasonName = { res.getString(flagReasonLabel(it)) },
 )
+
+/** Hands the report to whichever app the player picks. [to]: an address for the case that it is an email app. */
+internal fun shareReport(context: Context, title: String, text: String, to: String? = null) {
+    val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_SUBJECT, title).putExtra(Intent.EXTRA_TEXT, text)
+    if (to != null) send.putExtra(Intent.EXTRA_EMAIL, arrayOf(to))
+    openOutside(context, Intent.createChooser(send, null))
+}
 
 /** Every question flagged on this device, with two ways to pass them on. Both only open something for the player to send. */
 @Composable
@@ -97,17 +104,15 @@ fun FlaggedScreen(container: AppContainer, onBack: () -> Unit) {
                         TriviaButton(
                             stringResource(R.string.flagged_share),
                             onClick = {
-                                val send = Intent(Intent.ACTION_SEND).setType("text/plain")
-                                    .putExtra(Intent.EXTRA_SUBJECT, resources.getString(R.string.report_title))
-                                    .putExtra(Intent.EXTRA_TEXT, report.text(flagged, progress.stats))
-                                openOutside(context, Intent.createChooser(send, null))
+                                val stats = if (container.edition.reportsEveryQuestion) progress.stats else emptyMap()
+                                shareReport(context, report.title, report.text(flagged, stats))
                             },
                             modifier = Modifier.fillMaxWidth(),
                             icon = Icons.Rounded.Share,
                         )
                         TriviaButton(
-                            stringResource(R.string.flagged_issue),
-                            onClick = { openOutside(context, Intent(Intent.ACTION_VIEW, report.issueUrl(flagged).toUri())) },
+                            stringResource(R.string.flagged_send),
+                            onClick = { container.edition.sendReport(context, report, flagged) },
                             modifier = Modifier.fillMaxWidth(),
                             kind = ButtonKind.OUTLINED,
                             icon = Icons.AutoMirrored.Rounded.OpenInNew,

@@ -17,7 +17,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.HelpOutline
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
-import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.ContentPaste
@@ -45,14 +44,13 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import io.github.huh12312.travelingtrivia.R
+import io.github.huh12312.travelingtrivia.appContainer
 import io.github.huh12312.travelingtrivia.ui.components.TriviaSheet
 import io.github.huh12312.travelingtrivia.ui.components.controlColor
 import io.github.huh12312.travelingtrivia.ui.components.openOutside
 import io.github.huh12312.travelingtrivia.ui.components.quietEdge
 
-private const val GUIDE = "https://github.com/huh12312/traveling-trivia/blob/main/docs/MAKE_A_THEME.md"
-
-internal fun openGuide(context: Context) = openOutside(context, Intent(Intent.ACTION_VIEW, GUIDE.toUri()))
+internal fun openGuide(context: Context) = openOutside(context, Intent(Intent.ACTION_VIEW, context.appContainer.edition.guide.toUri()))
 
 /**
  * Puts the guide's instructions for an AI chat on the clipboard. ThemePromptTest keeps the copy in the app the same as the
@@ -72,7 +70,7 @@ private fun copyPrompt(context: Context) {
 private fun PromptChoice() {
     val context = LocalContext.current
     var copied by rememberSaveable { mutableStateOf(false) }
-    Choice(
+    AddThemeChoice(
         stringResource(R.string.add_prompt),
         stringResource(if (copied) R.string.add_prompt_copied else R.string.add_prompt_hint),
         if (copied) Icons.Rounded.Check else Icons.Rounded.ContentCopy,
@@ -85,7 +83,7 @@ private fun PromptChoice() {
 
 /** Behind the "+": every way to get another theme. */
 @Composable
-internal fun AddThemeSheet(onDismiss: () -> Unit, onCreate: () -> Unit, onImport: (ImportFrom) -> Unit) {
+internal fun AddThemeSheet(onDismiss: () -> Unit, /** Ways that only this edition has. */ more: @Composable () -> Unit, onImport: (ImportFrom) -> Unit) {
     val context = LocalContext.current
     TriviaSheet(onDismiss) {
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 8.dp).padding(bottom = 24.dp)) {
@@ -94,18 +92,18 @@ internal fun AddThemeSheet(onDismiss: () -> Unit, onCreate: () -> Unit, onImport
                 style = MaterialTheme.typography.headlineSmall,
                 modifier = Modifier.padding(horizontal = 16.dp).padding(bottom = 8.dp).semantics { heading() },
             )
-            Choice(stringResource(R.string.theme_create), stringResource(R.string.theme_create_hint), Icons.Rounded.AutoAwesome, onClick = onCreate)
-            Choice(stringResource(R.string.add_link), stringResource(R.string.add_link_hint), Icons.Rounded.Link) { onImport(ImportFrom.LINK) }
-            Choice(stringResource(R.string.add_file), stringResource(R.string.add_file_hint), Icons.Rounded.Description) { onImport(ImportFrom.FILE) }
+            more()
+            AddThemeChoice(stringResource(R.string.add_link), stringResource(R.string.add_link_hint), Icons.Rounded.Link) { onImport(ImportFrom.LINK) }
+            AddThemeChoice(stringResource(R.string.add_file), stringResource(R.string.add_file_hint), Icons.Rounded.Description) { onImport(ImportFrom.FILE) }
             PromptChoice()
-            Choice(stringResource(R.string.add_text), stringResource(R.string.add_text_hint), Icons.Rounded.ContentPaste) { onImport(ImportFrom.TEXT) }
-            Choice(stringResource(R.string.add_guide), stringResource(R.string.add_guide_hint), Icons.AutoMirrored.Rounded.HelpOutline, outside = true) { openGuide(context) }
+            AddThemeChoice(stringResource(R.string.add_text), stringResource(R.string.add_text_hint), Icons.Rounded.ContentPaste) { onImport(ImportFrom.TEXT) }
+            AddThemeChoice(stringResource(R.string.add_guide), stringResource(R.string.add_guide_hint), Icons.AutoMirrored.Rounded.HelpOutline, outside = true) { openGuide(context) }
         }
     }
 }
 
 @Composable
-private fun Choice(
+internal fun AddThemeChoice(
     title: String,
     hint: String,
     icon: ImageVector,

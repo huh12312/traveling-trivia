@@ -1,7 +1,13 @@
 # Question pack format
 
-Each theme is one JSON file in `content/packs/<pack-id>.json`. Bundled packs ship inside the
-app; packs generated on a device use exactly the same format. To write a theme of your own, use the simpler text
+Each theme is one JSON file, `<pack-id>.json`, in one of two folders:
+
+- `content/packs/`: in every edition of the app. `content/play-packs.txt` lists them, and the build of the edition for Google
+  Play fails when the folder and the list differ, so that nothing gets in there by accident. A new pack here has to be added
+  to the list, and may not be about a franchise, a band or anything else that belongs to somebody.
+- `content/more/packs/`: only in the edition from GitHub. A new pack here needs a look in `MoreLooks.kt`.
+
+In the app both end up in `packs/`. Packs generated on a device use exactly the same format. To write a theme of your own, use the simpler text
 format in [docs/MAKE_A_THEME.md](../docs/MAKE_A_THEME.md).
 
 ```json

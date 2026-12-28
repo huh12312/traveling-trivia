@@ -96,8 +96,8 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaField
 import io.github.huh12312.travelingtrivia.ui.components.TriviaScaffold
 import io.github.huh12312.travelingtrivia.ui.components.controlColor
 import io.github.huh12312.travelingtrivia.ui.components.flushStart
-import io.github.huh12312.travelingtrivia.ui.settings.Outcome
-import io.github.huh12312.travelingtrivia.ui.settings.size
+import io.github.huh12312.travelingtrivia.ui.components.Outcome
+import io.github.huh12312.travelingtrivia.ui.components.size
 import io.github.huh12312.travelingtrivia.ui.theme.Trivia
 import io.github.huh12312.travelingtrivia.ui.theme.tabular
 

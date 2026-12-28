@@ -15,6 +15,7 @@ import com.google.android.gms.nearby.connection.PayloadCallback
 import com.google.android.gms.nearby.connection.PayloadTransferUpdate
 import com.google.android.gms.nearby.connection.Strategy
 import com.google.android.gms.tasks.Task
+import io.github.huh12312.travelingtrivia.core.net.Net
 import kotlinx.coroutines.suspendCancellableCoroutine
 import java.io.IOException
 import java.util.concurrent.ConcurrentHashMap
@@ -29,8 +30,8 @@ class GmsNearbyRadio(context: Context) : NearbyRadio {
     private val appContext = context.applicationContext
     private val client by lazy { Nearby.getConnectionsClient(appContext) }
 
-    /** The app's package name, as Google recommends. */
-    private val serviceId = appContext.packageName
+    /** The same in every edition of the app, whatever its package name. */
+    private val serviceId = Net.NEARBY_SERVICE_ID
 
     /** What to call when an outgoing payload is through, by endpoint and payload id. */
     private val transfers = ConcurrentHashMap<String, ConcurrentHashMap<Long, (Boolean) -> Unit>>()

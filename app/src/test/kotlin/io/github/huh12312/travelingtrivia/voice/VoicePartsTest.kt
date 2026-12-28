@@ -195,11 +195,11 @@ class VoicePartsTest {
 
     @Test
     fun `voices of the pack go by their own names`() {
-        assertEquals("Heart", VoicePack.nameOf("af_heart"))
-        assertEquals("George", VoicePack.nameOf("bm_george"))
-        for (other in listOf("en-us-x-tpf-local", "af_heart2", "xx_heart", "")) assertNull(VoicePack.nameOf(other))
-        assertEquals("Heart", VoicePack.nameOf(VoiceRef.parse(VoicePack.FIRST_VOICE)!!.voiceId))
-        assertEquals(VoicePack.ENGINE_ID, VoiceRef.parse(VoicePack.FIRST_VOICE)!!.engineId)
+        assertEquals("Heart", VoiceApp.nameOf("af_heart"))
+        assertEquals("George", VoiceApp.nameOf("bm_george"))
+        for (other in listOf("en-us-x-tpf-local", "af_heart2", "xx_heart", "")) assertNull(VoiceApp.nameOf(other))
+        assertEquals("Heart", VoiceApp.nameOf(VoiceRef.parse(VoiceApp.FIRST_VOICE)!!.voiceId))
+        assertEquals(VoiceApp.ENGINE_ID, VoiceRef.parse(VoiceApp.FIRST_VOICE)!!.engineId)
     }
 
     @Test

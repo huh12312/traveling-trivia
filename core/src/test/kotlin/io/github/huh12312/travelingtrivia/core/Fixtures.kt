@@ -5,6 +5,7 @@ import io.github.huh12312.travelingtrivia.core.model.GameQuestion
 import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.model.Question
 import io.github.huh12312.travelingtrivia.core.model.QuestionKind
+import java.io.File
 
 fun question(
     id: String,
@@ -40,3 +41,18 @@ fun multipleChoice(q: Question, packId: String = "p") =
     GameQuestion(q, packId, "Pack $packId", QuestionKind.MULTIPLE_CHOICE, (q.distractors + q.answer).sorted())
 
 fun typed(q: Question, packId: String = "p") = GameQuestion(q, packId, "Pack $packId", QuestionKind.FILL_IN)
+
+/** The packs that ship with the app, from both folders: content/packs and content/more/packs. */
+object BundledPacks {
+    val folders: List<File> = property("packs.dirs").split(File.pathSeparator).map(::File)
+
+    /** By name. */
+    val files: List<File> = folders.flatMap(::packsIn).sortedBy { it.name }
+
+    /** The ids allowed in the Google Play edition. */
+    val playList: List<String> = File(property("packs.play")).readLines().filter { it.isNotBlank() }
+
+    fun packsIn(folder: File): List<File> = folder.listFiles { f -> f.isFile && f.name.endsWith(".json") }.orEmpty().toList()
+
+    private fun property(name: String) = System.getProperty(name) ?: error("system property $name is not set")
+}

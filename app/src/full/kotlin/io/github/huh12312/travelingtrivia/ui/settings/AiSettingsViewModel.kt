@@ -5,6 +5,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import io.github.huh12312.travelingtrivia.appContainer
 import io.github.huh12312.travelingtrivia.data.ApiKeyStore
+import io.github.huh12312.travelingtrivia.full
 import io.github.huh12312.travelingtrivia.llm.LlmProvider
 import io.github.huh12312.travelingtrivia.llm.LlmSettings
 import kotlinx.coroutines.Dispatchers
@@ -42,7 +43,7 @@ data class AiSettingsState(
  * The raw key leaves this class only on its way to the provider being tested.
  */
 class AiSettingsViewModel(app: Application) : AndroidViewModel(app) {
-    private val container = app.appContainer
+    private val edition = app.appContainer.full
     private val _state = MutableStateFlow(AiSettingsState())
     val state: StateFlow<AiSettingsState> = _state.asStateFlow()
 
@@ -53,7 +54,7 @@ class AiSettingsViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch { refreshKeys() }
     }
 
-    private suspend fun store(): ApiKeyStore = withContext(Dispatchers.IO) { container.apiKeys }
+    private suspend fun store(): ApiKeyStore = withContext(Dispatchers.IO) { edition.apiKeys }
 
     private suspend fun refreshKeys() {
         val store = store()
@@ -92,7 +93,7 @@ class AiSettingsViewModel(app: Application) : AndroidViewModel(app) {
     private suspend fun llmSettings(provider: LlmProvider): LlmSettings? {
         val store = store()
         val key = withContext(Dispatchers.IO) { store.get(provider) } ?: return null
-        val model = container.settings.settings.value?.modelFor(provider).orEmpty()
+        val model = edition.settings.settings.value?.modelFor(provider).orEmpty()
         return LlmSettings(provider, key, model)
     }
 
@@ -104,7 +105,7 @@ class AiSettingsViewModel(app: Application) : AndroidViewModel(app) {
             val result = if (settings == null) {
                 KeyTest.Failed(NO_KEY)
             } else {
-                container.llmClient.testKey(settings).fold(
+                edition.llmClient.testKey(settings).fold(
                     onSuccess = { KeyTest.Ok },
                     onFailure = { KeyTest.Failed(it.message ?: GENERIC_FAILURE) },
                 )
@@ -121,7 +122,7 @@ class AiSettingsViewModel(app: Application) : AndroidViewModel(app) {
             val result = if (settings == null) {
                 ModelList.Failed(NO_KEY)
             } else {
-                container.llmClient.listModels(settings).fold(
+                edition.llmClient.listModels(settings).fold(
                     onSuccess = { ModelList.Loaded(it) },
                     onFailure = { ModelList.Failed(it.message ?: GENERIC_FAILURE) },
                 )
@@ -137,11 +138,11 @@ class AiSettingsViewModel(app: Application) : AndroidViewModel(app) {
 
     fun setProvider(provider: LlmProvider) {
         resetChecks()
-        viewModelScope.launch { container.settings.setProvider(provider) }
+        viewModelScope.launch { edition.settings.setProvider(provider) }
     }
 
     fun setModel(provider: LlmProvider, model: String) {
-        viewModelScope.launch { container.settings.setModel(provider, model) }
+        viewModelScope.launch { edition.settings.setModel(provider, model) }
     }
 
     private companion object {

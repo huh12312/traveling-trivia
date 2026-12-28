@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- datastore/identity holds the secret that rooms recognise this install by, which must not end up on a second device. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore/identity.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore/identity.preferences_pb" />
+    </device-transfer>
+</data-extraction-rules>

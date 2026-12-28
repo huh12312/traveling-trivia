@@ -7,15 +7,11 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.floatPreferencesKey
-import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.net.PlayerIds
-import io.github.huh12312.travelingtrivia.llm.LlmProvider
-import io.github.huh12312.travelingtrivia.update.Release
-import io.github.huh12312.travelingtrivia.update.UpdateMemory
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -42,9 +38,6 @@ data class AppSettings(
     val lastHostSetup: GameConfig? = null,
     val haptics: Boolean = true,
     val sound: Boolean = true,
-    val provider: LlmProvider = LlmProvider.ANTHROPIC,
-    /** Model id per provider; a missing entry means the provider's default. */
-    val models: Map<LlmProvider, String> = emptyMap(),
     /** The last address typed on the Join screen, to save retyping it. */
     val lastJoinAddress: String = "",
     /** The last external room server used for hosting. */
@@ -55,12 +48,6 @@ data class AppSettings(
     val bluetoothHosting: Boolean = false,
     /** Hosting: let friends keep the themes made on this device. */
     val shareThemes: Boolean = true,
-    /** Look for a new version of the app once a day. */
-    val automaticUpdateCheck: Boolean = true,
-    /** Wall-clock time of the last update check; 0 before the first. */
-    val lastUpdateCheck: Long = 0,
-    /** The newer version found by the last check, if there was one. */
-    val knownUpdate: Release? = null,
     /** Hosting: read the questions aloud on this device. */
     val readAloud: Boolean = false,
     /** The chosen voice, as `VoiceRef` writes it; empty for the best there is. */
@@ -71,9 +58,7 @@ data class AppSettings(
     /** At the reveal, read the explanation. */
     val readExplanations: Boolean = false,
     val appearance: Appearance = Appearance.NEON,
-) {
-    fun modelFor(provider: LlmProvider): String = models[provider].orEmpty()
-}
+)
 
 /** Dark neon unless the player says otherwise, whatever the system is set to. */
 enum class Appearance { NEON, LIGHT, SYSTEM }
@@ -85,10 +70,11 @@ enum class Hint { SPEED_BONUS, STREAK_BONUS, TYPED_ANSWERS, JOINING }
 data class HostedSeat(val server: String, val roomCode: String, val key: String)
 
 class SettingsStore internal constructor(
-    private val store: DataStore<Preferences>,
+    /** Editions keep settings of their own in it as well: a file can only be open once. */
+    internal val store: DataStore<Preferences>,
     scope: CoroutineScope,
     private val identity: DataStore<Preferences> = store,
-) : UpdateMemory {
+) {
     constructor(context: Context, scope: CoroutineScope) :
         this(context.applicationContext.settingsDataStore, scope, context.applicationContext.identityDataStore)
 
@@ -106,23 +92,17 @@ class SettingsStore internal constructor(
         val hostSetup = stringPreferencesKey("last_host_setup")
         val haptics = booleanPreferencesKey("haptics")
         val sound = booleanPreferencesKey("sound")
-        val provider = stringPreferencesKey("ai_provider")
         val joinAddress = stringPreferencesKey("join_address")
         val serverAddress = stringPreferencesKey("server_address")
         val hints = stringSetPreferencesKey("hints_seen")
         val bluetoothHosting = booleanPreferencesKey("bluetooth_hosting")
         val shareThemes = booleanPreferencesKey("share_themes")
-        val updateAuto = booleanPreferencesKey("update_auto_check")
-        val updateLastCheck = longPreferencesKey("update_last_check")
-        val updateKnown = stringPreferencesKey("update_known")
-        val voicePackKnown = stringPreferencesKey("voice_pack_known")
         val readAloud = booleanPreferencesKey("voice_on")
         val voice = stringPreferencesKey("voice")
         val voiceSpeed = floatPreferencesKey("voice_speed")
         val readExplanations = booleanPreferencesKey("voice_explanations")
         val sayAnswers = booleanPreferencesKey("voice_answers")
         val appearance = stringPreferencesKey("appearance")
-        fun model(p: LlmProvider) = stringPreferencesKey("ai_model_${p.name.lowercase()}")
     }
 
     /** Null until the first read finishes (a few milliseconds after launch). */
@@ -183,16 +163,11 @@ class SettingsStore internal constructor(
         lastHostSetup = p[Keys.hostSetup]?.let { runCatching { json.decodeFromString(GameConfig.serializer(), it) }.getOrNull() },
         haptics = p[Keys.haptics] ?: true,
         sound = p[Keys.sound] ?: true,
-        provider = p[Keys.provider]?.let { runCatching { LlmProvider.valueOf(it) }.getOrNull() } ?: LlmProvider.ANTHROPIC,
-        models = LlmProvider.entries.mapNotNull { prov -> p[Keys.model(prov)]?.takeIf { it.isNotBlank() }?.let { prov to it } }.toMap(),
         lastJoinAddress = p[Keys.joinAddress].orEmpty(),
         lastServerAddress = p[Keys.serverAddress].orEmpty(),
         hintsSeen = p[Keys.hints].orEmpty(),
         bluetoothHosting = p[Keys.bluetoothHosting] ?: false,
         shareThemes = p[Keys.shareThemes] ?: true,
-        automaticUpdateCheck = p[Keys.updateAuto] ?: true,
-        lastUpdateCheck = p[Keys.updateLastCheck] ?: 0,
-        knownUpdate = p[Keys.updateKnown]?.let { runCatching { json.decodeFromString(Release.serializer(), it) }.getOrNull() },
         readAloud = p[Keys.readAloud] ?: false,
         voice = p[Keys.voice].orEmpty(),
         voiceSpeed = p[Keys.voiceSpeed] ?: 1f,
@@ -223,49 +198,17 @@ class SettingsStore internal constructor(
     suspend fun setSound(on: Boolean) = store.edit { it[Keys.sound] = on }.let { }
     suspend fun markHintSeen(hint: Hint) = store.edit { it[Keys.hints] = it[Keys.hints].orEmpty() + hint.name }.let { }
     suspend fun setAppearance(appearance: Appearance) = store.edit { it[Keys.appearance] = appearance.name }.let { }
-    suspend fun setProvider(provider: LlmProvider) = store.edit { it[Keys.provider] = provider.name }.let { }
     suspend fun setLastJoinAddress(address: String) = store.edit { it[Keys.joinAddress] = address.trim() }.let { }
     suspend fun setLastServerAddress(address: String) = store.edit { it[Keys.serverAddress] = address.trim() }.let { }
 
     suspend fun setBluetoothHosting(on: Boolean) = store.edit { it[Keys.bluetoothHosting] = on }.let { }
     suspend fun setShareThemes(on: Boolean) = store.edit { it[Keys.shareThemes] = on }.let { }
-    suspend fun setAutomaticUpdateCheck(on: Boolean) = store.edit { it[Keys.updateAuto] = on }.let { }
 
     suspend fun setReadAloud(on: Boolean) = store.edit { it[Keys.readAloud] = on }.let { }
     suspend fun setVoice(voice: String) = store.edit { it[Keys.voice] = voice }.let { }
     suspend fun setVoiceSpeed(speed: Float) = store.edit { it[Keys.voiceSpeed] = speed }.let { }
     suspend fun setReadExplanations(on: Boolean) = store.edit { it[Keys.readExplanations] = on }.let { }
     suspend fun setSayAnswers(on: Boolean) = store.edit { it[Keys.sayAnswers] = on }.let { }
-
-    override suspend fun load(): UpdateMemory.Saved =
-        settings.filterNotNull().first().let { UpdateMemory.Saved(it.automaticUpdateCheck, it.lastUpdateCheck, it.knownUpdate) }
-
-    override suspend fun saveCheck(at: Long, release: Release?) {
-        store.edit { p ->
-            p[Keys.updateLastCheck] = at
-            if (release == null) p.remove(Keys.updateKnown) else p[Keys.updateKnown] = json.encodeToString(Release.serializer(), release)
-        }
-    }
-
-    /** The same for the voice pack, which is only looked for when the player asks. */
-    val voicePackMemory = object : UpdateMemory {
-        override suspend fun load(): UpdateMemory.Saved {
-            val known = store.data.catch { if (it is IOException) emit(emptyPreferences()) else throw it }.first()[Keys.voicePackKnown]
-            return UpdateMemory.Saved(automatic = false, lastCheck = 0, known?.let { runCatching { json.decodeFromString(Release.serializer(), it) }.getOrNull() })
-        }
-
-        override suspend fun saveCheck(at: Long, release: Release?) {
-            store.edit { p ->
-                if (release == null) p.remove(Keys.voicePackKnown) else p[Keys.voicePackKnown] = json.encodeToString(Release.serializer(), release)
-            }
-        }
-    }
-
-    suspend fun setModel(provider: LlmProvider, model: String) {
-        store.edit { p ->
-            if (model.isBlank()) p.remove(Keys.model(provider)) else p[Keys.model(provider)] = model.trim()
-        }
-    }
 }
 
 /** Friendly default nicknames: adjective + animal. */

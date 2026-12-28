@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Validate question packs in content/packs against content/SCHEMA.md.
+"""Validate question packs in content/packs and content/more/packs against content/SCHEMA.md.
 
 Usage: python3 tools/validate_packs.py [pack.json ...] [--expect-per-difficulty N] [--spoilers]
-With no files, validates every pack in content/packs. Exits non-zero on any error.
+With no files, validates every pack in both folders. Exits non-zero on any error.
 
 Warnings never fail the run. Among them is how many pairs of questions give each other's answers
 away; --spoilers lists the pairs. The game keeps such pairs in a safe order, or apart, by itself
@@ -19,7 +19,8 @@ DIFFS = {"easy": "e", "medium": "m", "hard": "h", "expert": "x"}
 QID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*-[emhx]-\d{3}$")
 PACK_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 CATEGORIES = ("animation", "movies", "tv", "games", "music", "sports", "knowledge", "business")
-BUNDLED_DIR = Path(__file__).resolve().parent.parent / "content" / "packs"
+CONTENT = Path(__file__).resolve().parent.parent / "content"
+BUNDLED_DIRS = (CONTENT / "packs", CONTENT / "more" / "packs")
 Q_KEYS = {"id", "difficulty", "prompt", "answer", "aliases", "distractors", "fillIn", "explanation", "tags"}
 
 
@@ -91,7 +92,7 @@ def validate(path: Path, expect: int | None, list_spoilers: bool = False) -> tup
     if "category" in pack:
         if pack["category"] not in CATEGORIES:
             errs.append(f"unknown category {pack['category']!r}; use one of {', '.join(CATEGORIES)}")
-    elif path.resolve().parent == BUNDLED_DIR:
+    elif path.resolve().parent in BUNDLED_DIRS:
         errs.append(f"bundled packs need a 'category', one of {', '.join(CATEGORIES)}")
     if len(pack["questions"]) > MAX_QUESTIONS:
         errs.append(f"{len(pack['questions'])} questions (over {MAX_QUESTIONS})")
@@ -188,7 +189,7 @@ def main() -> int:
         del args[i : i + 2]
     list_spoilers = "--spoilers" in args
     args = [a for a in args if a != "--spoilers"]
-    files = [Path(a) for a in args] or sorted(BUNDLED_DIR.glob("*.json"))
+    files = [Path(a) for a in args] or sorted((f for d in BUNDLED_DIRS for f in d.glob("*.json")), key=lambda f: f.name)
     if not files:
         print("no packs found")
         return 1
