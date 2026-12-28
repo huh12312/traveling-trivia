@@ -2,6 +2,7 @@ name: Voice pack
 
 # The optional voice pack (voicepack/) is an app of its own with releases of its own, tagged voice-v1.0.0. They must never
 # become the repository's "latest" release: that is where the trivia app looks for its own updates.
+# The bundle for Google Play is built along with it, from the same tag, and is only an artifact of the run.
 on:
   push:
     branches: [main]
@@ -62,7 +63,7 @@ jobs:
             echo "::error::A release needs the signing secrets."
             exit 1
           else
-            echo "No signing secret available (fork or pull request); building an unsigned APK."
+            echo "No signing secret available (fork or pull request); building an unsigned APK and bundle."
           fi
 
       - name: Test and build
@@ -71,9 +72,14 @@ jobs:
           TT_KEY_ALIAS: ${{ secrets.TT_KEY_ALIAS }}
           TT_KEY_PASSWORD: ${{ secrets.TT_KEY_PASSWORD }}
         run: |
-          ./gradlew :voicepack:testDebugUnitTest :voicepack:lintDebug :voicepack:assembleRelease --stacktrace
+          ./gradlew :voicepack:testFullDebugUnitTest :voicepack:testPlayDebugUnitTest \
+            :voicepack:lintFullDebug :voicepack:lintPlayDebug \
+            :voicepack:assembleFullRelease :voicepack:bundlePlayRelease --stacktrace
           mkdir -p dist
-          cp voicepack/build/outputs/apk/release/*.apk "dist/TravelingTriviaVoice-${VOICE_VERSION_NAME}.apk"
+          cp voicepack/build/outputs/apk/full/release/*.apk "dist/TravelingTriviaVoice-${VOICE_VERSION_NAME}.apk"
+          # Not in dist/: everything there goes into the GitHub release.
+          mkdir -p dist-play
+          cp voicepack/build/outputs/bundle/playRelease/*.aab "dist-play/TravelingTriviaVoice-${VOICE_VERSION_NAME}-play.aab"
 
       - name: Pack the source of the GPL parts
         run: voicepack/sources.sh "dist/TravelingTriviaVoice-${VOICE_VERSION_NAME}-sources.tar"
@@ -82,6 +88,13 @@ jobs:
         with:
           name: TravelingTriviaVoice
           path: dist/*
+          if-no-files-found: error
+
+      # For the Play Console, by hand.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: TravelingTriviaVoice-play
+          path: dist-play/*.aab
           if-no-files-found: error
 
       - name: Publish GitHub release
