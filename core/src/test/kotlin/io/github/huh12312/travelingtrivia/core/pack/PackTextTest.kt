@@ -148,6 +148,36 @@ class PackTextTest {
     }
 
     @Test
+    fun `a category is a line of the heading and is written back`() {
+        val named = rivers.replace("\n\nEasy", "\n**Category:** Knowledge\n\nEasy")
+        val draft = PackText.read(named)
+        assertEquals("knowledge", draft.category)
+        assertEquals("Long, short, famous and odd.", draft.description)
+        assertEquals(3, draft.questions.size)
+        assertNull(PackText.read(rivers).category)
+        assertNull(PackText.read(rivers.replace("\n\nEasy", "\nCategory:\n\nEasy")).category)
+
+        val pack = draft.toPack("rivers")
+        assertFalse("Category" in PackText.write(pack))
+        assertTrue("\nCategory: knowledge\n" in PackText.write(pack.copy(category = "knowledge")))
+        assertEquals("knowledge", PackText.read(PackText.write(pack.copy(category = "knowledge"))).category)
+        // It is not this reader's to judge which ones there are.
+        assertEquals("podcasts", PackText.read("Category: podcasts\n$rivers").category)
+    }
+
+    @Test
+    fun `several replies in one file are one theme`() {
+        val more = "Theme: Rivers, part two\nAbout: More.\nCategory: sports\n\nQ: Which river runs through Vienna?\nA: Danube\nX: Elbe | Oder | Rhine"
+        val draft = PackText.read("$rivers\n\n$more\n\n$more")
+        assertEquals("Rivers of the world", draft.name)
+        assertNull(draft.category)
+        assertEquals(4, draft.questions.size)
+        assertEquals(listOf("The Tigris and the Euphrates", "The Niger and the Benue", "The Congo and the Kasai"), draft.questions[2].distractors)
+        assertEquals(listOf("Elbe", "Oder", "Rhine"), draft.questions[3].distractors)
+        assertEquals(listOf(Kind.REPEATED), draft.problems.map { it.kind })
+    }
+
+    @Test
     fun `an explanation that runs on is cut at a word`() {
         val long = "word ".repeat(60).trim()
         val q = PackText.read("Theme: T\nQ: Which river runs through Paris?\nA: Seine\nX: Loire | Rhône | Thames\nWhy: $long").questions.single()
@@ -176,6 +206,8 @@ class PackTextTest {
             ]}""",
         )
         assertNull(draft.id)
+        assertTrue(draft.json, "its problems count questions")
+        assertFalse(PackText.read(rivers).json)
         assertEquals(emptyList(), draft.problems)
         assertEquals(listOf("Seine", "2"), draft.questions.map { it.answer })
         assertEquals(Difficulty.HARD, draft.questions[1].difficulty)
@@ -193,6 +225,7 @@ class PackTextTest {
             assertEquals(emptyList(), draft.problems, file.name)
             assertEquals(pack.name, draft.name, file.name)
             assertEquals(pack.description, draft.description, file.name)
+            assertEquals(pack.category, draft.category, file.name)
             fun content(p: List<io.github.huh12312.travelingtrivia.core.model.Question>) =
                 p.sortedBy { it.prompt }.map { listOf(it.difficulty, it.prompt, it.answer, it.aliases, it.distractors, it.fillIn, it.explanation) }
             content(pack.questions).zip(content(draft.questions)).forEach { (was, now) -> assertEquals(was, now, file.name) }

@@ -16,6 +16,7 @@ import java.security.MessageDigest
  * ```
  * Theme: Rivers of the world
  * About: Long, short, famous and odd.
+ * Category: knowledge
  *
  * Easy
  *
@@ -31,7 +32,10 @@ import java.security.MessageDigest
  * the fields a person would not bother with.
  */
 object PackText {
-    /** What was wrong with one question, or with the text as a whole when [line] is 0. */
+    /**
+     * What was wrong with one question, or with the text as a whole when [line] is 0. In a [Draft.json] theme [line] counts
+     * questions.
+     */
     data class Problem(val line: Int, val prompt: String, val kind: Kind, val detail: String = "") {
         enum class Kind {
             NO_QUESTION, NO_ANSWER, WRONG_ANSWERS, PROMPT_LENGTH, ANSWER_LENGTH, WRONG_ANSWER_LENGTH, WRONG_EQUALS_RIGHT,
@@ -40,8 +44,8 @@ object PackText {
     }
 
     /**
-     * A theme as read. [id] and [category] are only there when the text was the app's own JSON and said so; a caller that
-     * saves it picks the id.
+     * A theme as read. [id] is only there when the text was the app's own JSON and said so; a caller that saves it picks the
+     * id. [category] is whatever the text said, known to the app or not.
      */
     data class Draft(
         val name: String,
@@ -50,6 +54,8 @@ object PackText {
         val problems: List<Problem>,
         val id: String? = null,
         val category: String? = null,
+        /** The text was JSON and not lines. */
+        val json: Boolean = false,
     ) {
         fun toPack(id: String, name: String = this.name): Pack = Pack(id = id, name = name, description = description, questions = questions)
     }
@@ -68,6 +74,7 @@ object PackText {
     fun write(pack: Pack): String = buildString {
         append("Theme: ").append(oneLine(pack.name)).append('\n')
         if (pack.description.isNotBlank()) append("About: ").append(oneLine(pack.description)).append('\n')
+        pack.category?.let(::oneLine)?.takeIf { it.isNotEmpty() }?.let { append("Category: ").append(it).append('\n') }
         for (level in Difficulty.entries) {
             val questions = pack.questions.filter { it.difficulty == level }
             if (questions.isEmpty()) continue
@@ -122,7 +129,13 @@ object PackText {
         val tags: List<String>,
     )
 
-    private class Loose(val name: String, val description: String, val raws: List<Raw>, val problems: MutableList<Problem>, val id: String? = null, val category: String? = null)
+    private class Loose(val name: String, val description: String, val raws: List<Raw>, val problems: MutableList<Problem>, val id: String? = null, val category: String? = null, val json: Boolean = false)
+
+    private enum class Header(vararg val labels: String) {
+        NAME("theme", "name", "title", "topic"),
+        ABOUT("about", "description", "summary"),
+        CATEGORY("category"),
+    }
 
     private val labelled = Regex("^([A-Za-z][A-Za-z ]{0,15}?)\\s*\\d{0,4}\\s*:\\s*(.*)$")
     private val numbered = Regex("^\\d{1,4}\\s*[.):]\\s+")
@@ -130,10 +143,8 @@ object PackText {
     /** "**Q:** ...", "**Q**: ..." and "__Q:__ ...": Markdown around a label. What a question says is left alone ("___ (Da Ba Dee)"). */
     private val boldLabel = Regex("^(?:\\*\\*|__)\\s*([A-Za-z][A-Za-z ]{0,15}?\\s*\\d{0,4})\\s*(:?)\\s*(?:\\*\\*|__)\\s*:?\\s*")
     private val boldLine = Regex("^(?:\\*\\*|__)(.*?)(?:\\*\\*|__)$")
-    private val headerLabels = mapOf(
-        "theme" to true, "name" to true, "title" to true, "topic" to true,
-        "about" to false, "description" to false, "summary" to false,
-    )
+    /** The header as the guide writes it. Found again further down, it starts another piece of the same theme. */
+    private val repeatedHeader = setOf("theme", "about", "category")
     private val levels = mapOf(
         "easy" to Difficulty.EASY, "medium" to Difficulty.MEDIUM, "normal" to Difficulty.MEDIUM, "hard" to Difficulty.HARD,
         "difficult" to Difficulty.HARD, "expert" to Difficulty.EXPERT,
@@ -142,6 +153,7 @@ object PackText {
     private fun readLines(text: String): Loose {
         var name = ""
         var about = ""
+        var category: String? = null
         // Said with a label, as opposed to guessed from the first lines.
         var named = false
         var described = false
@@ -172,15 +184,25 @@ object PackText {
             val label = match?.groupValues?.get(1)?.trim()?.lowercase()
             val value = match?.groupValues?.get(2)?.trim().orEmpty()
             val field = label?.let { l -> Field.entries.firstOrNull { l in it.labels } }
+            val header = if (field == null) label?.let { l -> Header.entries.firstOrNull { l in it.labels } } else null
 
-            if (field == null && label != null && label in headerLabels && blocks.isEmpty()) {
-                if (headerLabels.getValue(label)) {
-                    if (!named) name = value
-                    named = true
-                } else {
-                    if (!described) about = value
-                    described = true
+            if (header != null && blocks.isEmpty()) {
+                when (header) {
+                    Header.NAME -> {
+                        if (!named) name = value
+                        named = true
+                    }
+                    Header.ABOUT -> {
+                        if (!described) about = value
+                        described = true
+                    }
+                    Header.CATEGORY -> if (category == null) category = value.lowercase().takeIf { it.isNotEmpty() }
                 }
+                return@forEachIndexed
+            }
+            // Several replies of an AI in one file, each with its own heading, which is not the end of the question above it.
+            if (label in repeatedHeader && block?.fields?.keys?.containsAll(listOf(Field.A, Field.X)) != false) {
+                block = null
                 return@forEachIndexed
             }
             if (field == null && block == null) {
@@ -237,7 +259,7 @@ object PackText {
                 tags = many(Field.TAGS),
             )
         }
-        return Loose(name, about, raws, problems)
+        return Loose(name, about, raws, problems, category = category)
     }
 
     /**
@@ -287,6 +309,7 @@ object PackText {
             problems = mutableListOf(),
             id = obj?.let { string(it, "id") }?.takeIf(PackValidator::isValidPackId),
             category = obj?.let { string(it, "category") }?.takeIf { it.isNotBlank() },
+            json = true,
         )
     }
 
@@ -345,7 +368,7 @@ object PackText {
             }
         }
         if (loose.raws.isEmpty()) problems += Problem(0, "", Problem.Kind.NOT_A_THEME)
-        return Draft(oneLine(loose.name).take(60), oneLine(loose.description).take(200), questions, problems.sortedBy { it.line }, loose.id, loose.category)
+        return Draft(oneLine(loose.name).take(60), oneLine(loose.description).take(200), questions, problems.sortedBy { it.line }, loose.id, loose.category, loose.json)
     }
 
     private fun shorten(text: String): String {
