@@ -2,8 +2,10 @@ package io.github.huh12312.travelingtrivia.data
 
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.Pack
+import io.github.huh12312.travelingtrivia.core.model.PackCategory
 import io.github.huh12312.travelingtrivia.core.model.Question
 import io.github.huh12312.travelingtrivia.core.pack.PackJson
+import io.github.huh12312.travelingtrivia.core.pack.PackText
 import io.github.huh12312.travelingtrivia.core.pack.PackValidator
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -41,6 +43,8 @@ data class LoadedPack(
     val sharedFrom: String? = null,
     /** Those of [addedIds] that came from friends. */
     val sharedIds: Set<String> = emptySet(),
+    /** The link a user theme was fetched from; null for one that was made here or came from a file or a friend. */
+    val source: String? = null,
 ) {
     val id: String get() = pack.id
     val name: String get() = pack.name
@@ -54,7 +58,7 @@ data class LoadedPack(
  * - User themes live in `userDir/<id>.json`.
  * - Questions the player adds to a bundled theme live in `additionsDir/<id>.json` and are merged at load,
  *   because the bundled files themselves can never be rewritten.
- * - Which of all that came from friends is noted in [sharedFile].
+ * - Which of all that came from friends is noted in [sharedFile], and which link a theme came from in [sourcesFile].
  */
 class PackRepository(
     private val bundledSource: () -> List<Pack>,
@@ -62,6 +66,7 @@ class PackRepository(
     private val additionsDir: File,
     private val io: CoroutineDispatcher = Dispatchers.IO,
     private val sharedFile: File = File(additionsDir.parentFile, "shared-themes.json"),
+    private val sourcesFile: File = File(additionsDir.parentFile, "imported-themes.json"),
 ) {
     private val mutex = Mutex()
     private val _packs = MutableStateFlow<List<LoadedPack>?>(null)
@@ -81,6 +86,7 @@ class PackRepository(
             additions = readDir(additionsDir),
             user = readDir(userDir),
             origins = readOrigins(),
+            sources = readSources().themes.mapValues { it.value.link },
         )
         _packs.value = loaded
         loaded
@@ -98,18 +104,59 @@ class PackRepository(
         id
     }
 
+    /**
+     * Keeps a theme somebody wrote as [name], which the caller has made sure is not blank. What it becomes is up to
+     * [PackMerge.importTarget]: a theme of its own, a newer version of the one [link] gave before, or questions for a theme
+     * that comes with the app.
+     *
+     * @param link the address the text was fetched from; null for a file or pasted text
+     */
+    suspend fun saveImported(draft: PackText.Draft, name: String = draft.name, link: String? = null): ImportedTheme = mutex.withLock {
+        require(name.isNotBlank() && draft.questions.isNotEmpty())
+        val current = _packs.value ?: reloadLocked()
+        val target = PackMerge.importTarget(current, draft.id, name, link)
+        if (target?.origin == PackOrigin.BUNDLED) return@withLock ImportedTheme.Joined(target.id, target.name, addLocked(target, draft.questions))
+        val result = withContext(io) {
+            val taken = takenIds(current)
+            val id = target?.id ?: draft.id?.takeIf { it !in taken } ?: PackMerge.uniquePackId(name, taken)
+            val theirs = PackValidator.sanitize(draft.toPack(id, name.trim()).copy(category = PackCategory.of(draft.category)?.key)).first
+            if (target == null) {
+                write(File(userDir, "$id.json"), theirs)
+                changeSources { all -> all.copy(themes = if (link == null) all.themes - id else all.themes + (id to ThemeSource(link))) }
+                return@withContext ImportedTheme.New(id, theirs.name, theirs.questions.size)
+            }
+            val added = readSources().themes[id]?.added.orEmpty()
+            val mine = PackMerge.newQuestions(theirs, target.pack.copy(questions = target.pack.questions.filter { it.id in added }))
+            val pack = theirs.copy(questions = theirs.questions + mine)
+            val change = ThemeChange.between(target.pack, pack)
+            if (change.any) {
+                write(File(userDir, "$id.json"), pack)
+                // One of the added questions may have had to take another id.
+                changeSources { all -> all.copy(themes = all.themes + (id to ThemeSource(checkNotNull(link), mine.map { it.id }.toSet()))) }
+            }
+            ImportedTheme.Updated(id, pack.name, change)
+        }
+        reloadLocked()
+        result
+    }
+
     /** Adds questions to an existing theme; returns how many were actually new. */
     suspend fun addQuestions(packId: String, questions: List<Question>): Int = mutex.withLock {
         val current = _packs.value ?: reloadLocked()
         val target = current.firstOrNull { it.id == packId } ?: return@withLock 0
+        addLocked(target, questions)
+    }
+
+    private suspend fun addLocked(target: LoadedPack, questions: List<Question>): Int {
+        val packId = target.id
         val (fresh, _) = PackValidator.sanitize(target.pack.copy(questions = questions), alreadyHave = target.pack)
-        if (fresh.questions.isEmpty()) return@withLock 0
+        if (fresh.questions.isEmpty()) return 0
         withContext(io) {
             when (target.origin) {
-                PackOrigin.USER -> write(
-                    File(userDir, "$packId.json"),
-                    target.pack.copy(questions = target.pack.questions + fresh.questions),
-                )
+                PackOrigin.USER -> {
+                    write(File(userDir, "$packId.json"), target.pack.copy(questions = target.pack.questions + fresh.questions))
+                    noteAdded(packId, fresh.questions)
+                }
                 PackOrigin.BUNDLED -> {
                     val file = File(additionsDir, "$packId.json")
                     val existing = (read(file) ?: setAside(file))?.questions.orEmpty()
@@ -126,7 +173,7 @@ class PackRepository(
             }
         }
         reloadLocked()
-        fresh.questions.size
+        return fresh.questions.size
     }
 
     /**
@@ -149,7 +196,10 @@ class PackRepository(
                     write(File(userDir, "$id.json"), shared.copy(id = id, category = null, questions = fresh))
                     changeOrigins { it.copy(themes = it.themes + (id to from)) }
                 }
-                PackOrigin.USER -> write(File(userDir, "${target.id}.json"), target.pack.copy(questions = target.pack.questions + fresh))
+                PackOrigin.USER -> {
+                    write(File(userDir, "${target.id}.json"), target.pack.copy(questions = target.pack.questions + fresh))
+                    noteAdded(target.id, fresh)
+                }
                 PackOrigin.BUNDLED -> {
                     val file = File(additionsDir, "${target.id}.json")
                     val existing = (read(file) ?: setAside(file))?.questions.orEmpty()
@@ -167,6 +217,7 @@ class PackRepository(
         withContext(io) {
             File(userDir, "$packId.json").delete()
             changeOrigins { it.copy(themes = it.themes - packId) }
+            changeSources { it.copy(themes = it.themes - packId) }
         }
         reloadLocked()
         Unit
@@ -201,6 +252,10 @@ class PackRepository(
                 val from = all.themes[pack.id] ?: return@changeOrigins all
                 all.copy(themes = all.themes - pack.id + (id to from))
             }
+            changeSources { all ->
+                val source = all.themes[pack.id] ?: return@changeSources all
+                all.copy(themes = all.themes - pack.id + (id to source))
+            }
         }
     }
 
@@ -220,6 +275,9 @@ class PackRepository(
     private fun readOrigins(): SharedOrigins =
         decode(sharedFile) { PackJson.json.decodeFromString(SharedOrigins.serializer(), it) } ?: SharedOrigins()
 
+    private fun readSources(): ThemeSources =
+        decode(sourcesFile) { PackJson.json.decodeFromString(ThemeSources.serializer(), it) } ?: ThemeSources()
+
     private fun <T> decode(file: File, transform: (String) -> T): T? =
         // The size first: a file is read into memory as a whole.
         if (!file.isFile || file.length() > PackValidator.MAX_PACK_BYTES) null else runCatching { transform(file.readText()) }.getOrNull()
@@ -234,6 +292,18 @@ class PackRepository(
         val before = readOrigins()
         val after = transform(before)
         if (after != before) write(sharedFile, PackJson.json.encodeToString(SharedOrigins.serializer(), after))
+    }
+
+    private fun changeSources(transform: (ThemeSources) -> ThemeSources) {
+        val before = readSources()
+        val after = transform(before)
+        if (after != before) write(sourcesFile, PackJson.json.encodeToString(ThemeSources.serializer(), after))
+    }
+
+    /** Sets questions that joined a theme here apart from those its link gave. Nothing to note for a theme without a link. */
+    private fun noteAdded(packId: String, questions: List<Question>) = changeSources { all ->
+        val source = all.themes[packId] ?: return@changeSources all
+        all.copy(themes = all.themes + (packId to source.copy(added = source.added + questions.map { it.id })))
     }
 
     private fun write(file: File, pack: Pack) = write(file, PackJson.encode(pack))
@@ -261,6 +331,8 @@ object PackMerge {
         additions: List<Pack>,
         user: List<Pack>,
         origins: SharedOrigins = SharedOrigins(),
+        /** Links that themes came from, by theme id. */
+        sources: Map<String, String> = emptyMap(),
     ): List<LoadedPack> {
         val additionsById = additions.associateBy { it.id }
         val bundledIds = bundled.map { it.id }.toSet()
@@ -271,7 +343,7 @@ object PackMerge {
         val own = user
             .filter { it.id !in bundledIds && PackValidator.isValidPackId(it.id) }
             .distinctBy { it.id }
-            .map { LoadedPack(PackValidator.sanitize(it).first, PackOrigin.USER, sharedFrom = origins.themes[it.id]) }
+            .map { LoadedPack(PackValidator.sanitize(it).first, PackOrigin.USER, sharedFrom = origins.themes[it.id], source = sources[it.id]) }
             .filter { it.pack.questions.isNotEmpty() }
             .sortedBy { it.name.lowercase() }
         return merged + own
@@ -309,6 +381,14 @@ object PackMerge {
         val named = installed.filter { it.origin == PackOrigin.USER && it.name.trim().equals(name.trim(), ignoreCase = true) }
         return named.firstOrNull { it.id == id } ?: named.firstOrNull()
     }
+
+    /**
+     * The theme here that one read from text belongs to, or null if it will be a theme of its own: the one the same [link]
+     * gave before, or else one that comes with the app and has the same id or name.
+     */
+    fun importTarget(installed: List<LoadedPack>, id: String?, name: String, link: String?): LoadedPack? =
+        installed.firstOrNull { link != null && it.source == link }
+            ?: installed.firstOrNull { it.origin == PackOrigin.BUNDLED && (it.id == id || it.name.trim().equals(name.trim(), ignoreCase = true)) }
 
     /**
      * The questions of [incoming] that [local] does not have. The app numbers questions, so two people who each add some
