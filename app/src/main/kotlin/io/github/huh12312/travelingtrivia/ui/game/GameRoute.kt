@@ -1,7 +1,6 @@
 package io.github.huh12312.travelingtrivia.ui.game
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -39,7 +38,6 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import kotlinx.coroutines.launch
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
@@ -50,29 +48,36 @@ import io.github.huh12312.travelingtrivia.game.GameUi
 import io.github.huh12312.travelingtrivia.game.PlayMode
 import io.github.huh12312.travelingtrivia.game.ThemeExchange
 import io.github.huh12312.travelingtrivia.game.availableQuestions
-import io.github.huh12312.travelingtrivia.ui.components.LocalPlayerLooks
-import io.github.huh12312.travelingtrivia.ui.components.PlayerLooks
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
-import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
+import io.github.huh12312.travelingtrivia.ui.components.LocalPlayerLooks
 import io.github.huh12312.travelingtrivia.ui.components.MessageBox
+import io.github.huh12312.travelingtrivia.ui.components.PlayerLook
+import io.github.huh12312.travelingtrivia.ui.components.PlayerLooks
+import io.github.huh12312.travelingtrivia.ui.components.SkeletonBlock
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
+import io.github.huh12312.travelingtrivia.ui.motion.Handoff
+import io.github.huh12312.travelingtrivia.ui.motion.Handover
+import io.github.huh12312.travelingtrivia.ui.motion.Motion
+import io.github.huh12312.travelingtrivia.ui.motion.untouchable
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostSharingCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.HostVoiceCard
-import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
 import io.github.huh12312.travelingtrivia.ui.multiplayer.InviteCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.InviteSheet
+import io.github.huh12312.travelingtrivia.ui.multiplayer.LobbyScreen
 import io.github.huh12312.travelingtrivia.ui.multiplayer.ShowOnTvSheet
 import io.github.huh12312.travelingtrivia.ui.multiplayer.ThemeOffersCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.TvButton
 import io.github.huh12312.travelingtrivia.ui.multiplayer.TvCard
 import io.github.huh12312.travelingtrivia.ui.multiplayer.sharingNote
-import io.github.huh12312.travelingtrivia.ui.theme.AnswerTileStyle
+import io.github.huh12312.travelingtrivia.ui.theme.LocalThemePalettes
 import io.github.huh12312.travelingtrivia.ui.theme.TagShape
+import kotlinx.coroutines.launch
 
 /**
  * The whole game, from "connecting" to the podium, as one destination. What it draws is decided only by
- * the latest [GameUi]; solo and multiplayer share every screen.
+ * the latest [GameUi]; solo and multiplayer share every screen. The ground under them all is drawn once and stays, so nothing
+ * flashes between one and the next.
  */
 @Composable
 fun GameRoute(
@@ -118,34 +123,56 @@ fun GameRoute(
     // Its game is over and another has begun: do not come back at that game's question of the same number.
     LaunchedEffect(review) { if (review.none { it.index == flagging }) flagging = null }
 
-    when (val state = ui) {
+    // Once the game is over there is nothing left to draw, but this screen takes a moment to leave: it goes with what it last showed.
+    val lasting = remember { arrayOf<GameUi>(GameUi.Idle) }
+    if (ui !is GameUi.Idle) lasting[0] = ui
+    when (ui) {
         GameUi.Idle -> LaunchedEffect(Unit) { onExit() }
+        is GameUi.Connecting -> BackHandler { holder.leave() }
+        is GameUi.Closed -> BackHandler { holder.dismissClosed() }
+        is GameUi.Active -> BackHandler { confirmLeave = true }
+    }
 
-        is GameUi.Connecting -> {
-            BackHandler { holder.leave() }
-            ConnectingScreen(state.mode, onCancel = holder::leave, anotherRoute = state.anotherRoute)
-        }
+    val show = lasting[0]
+    val screen = screenFor(show)
+    val before = remember { arrayOf(screen, screen) }
+    if (before[1] != screen) {
+        before[0] = before[1]
+        before[1] = screen
+    }
+    val round = (show as? GameUi.Active)?.room?.round
+    val palettes = LocalThemePalettes.current
+    val light = if (round != null) palettes[round.packId, round.packName].neon else MaterialTheme.colorScheme.primary
 
-        is GameUi.Closed -> {
-            BackHandler { holder.dismissClosed() }
-            ClosedScreen(state, onDone = holder::dismissClosed)
-        }
-
-        is GameUi.Active -> {
-            val room = state.room
-            BackHandler { confirmLeave = true }
-            val seats = room.players.map { it.id to it.name }
-            val looks = remember(seats) { PlayerLooks.assign(seats) }
-            val hostName = room.players.firstOrNull { it.id == room.hostId }?.name.orEmpty()
-            val offersCard: @Composable () -> Unit = {
-                if (offers.isNotEmpty()) ThemeOffersCard(hostName, offers, onSave = container.themeExchange::save)
-            }
-            val tvButton: @Composable () -> Unit = { if (room.isHost && !room.solo) TvButton(container.tv.radio, room) { choosingTv = true } }
-            CompositionLocalProvider(LocalPlayerLooks provides looks) {
-                when (room.phase) {
-                    RoomPhase.LOBBY -> if (room.solo) {
-                        ConnectingScreen(PlayMode.SOLO, onCancel = holder::leave)
-                    } else {
+    val seats = (show as? GameUi.Active)?.room?.players.orEmpty().map { it.id to it.name }
+    // Those who have left keep theirs, for as long as they are still on their way off the screen.
+    val everyone = remember { mutableMapOf<String, PlayerLook>() }
+    val looks = remember(seats) {
+        everyone += PlayerLooks.assign(seats)
+        everyone.toMap()
+    }
+    CompositionLocalProvider(LocalPlayerLooks provides looks) {
+        // Beside what moves on it, not around it: it is a picture of its own and is not drawn again with every frame.
+        Box(Modifier.fillMaxSize().playGround(light))
+        Handover(
+            show, screen,
+            Modifier.fillMaxSize().then(if (ui is GameUi.Idle) Modifier.untouchable() else Modifier),
+            handoff = ::between,
+        ) { state, _ ->
+            when (state) {
+                GameUi.Idle -> Unit
+                is GameUi.Connecting -> if (state.mode == PlayMode.SOLO) PlayLoading(onCancel = holder::leave) else ConnectingScreen(state.mode, onCancel = holder::leave, anotherRoute = state.anotherRoute)
+                is GameUi.Closed -> ClosedScreen(state, onDone = holder::dismissClosed)
+                is GameUi.Active -> {
+                    val room = state.room
+                    val hostName = room.players.firstOrNull { it.id == room.hostId }?.name.orEmpty()
+                    val offersCard: @Composable () -> Unit = {
+                        if (offers.isNotEmpty()) ThemeOffersCard(hostName, offers, onSave = container.themeExchange::save)
+                    }
+                    val tvButton: @Composable () -> Unit = { if (room.isHost && !room.solo) TvButton(container.tv.radio, room) { choosingTv = true } }
+                    if (screenOf(room) == Screens.LOADING) {
+                        PlayLoading(onCancel = holder::leave)
+                    } else if (room.phase == RoomPhase.LOBBY) {
                         val chosen = config?.packIds.orEmpty().mapNotNull { id -> packs?.firstOrNull { it.id == id } }
                         val available = config?.let { availableQuestions(chosen, it.difficulties, progress.flagged) }
                         JoinSound(room, feedback)
@@ -183,12 +210,13 @@ fun GameRoute(
                                 }
                             },
                         )
-                    }
-
-                    RoomPhase.QUESTION, RoomPhase.REVEAL -> {
+                    } else if (room.phase != RoomPhase.FINISHED) {
+                        // The first question takes the place of the outline that stood in for it.
+                        val resolving = remember { before[0] == Screens.LOADING }
                         val entry = review.firstOrNull { it.index == room.round?.index }
                         PlayScreen(
                             active = state,
+                            resolving = resolving,
                             review = review,
                             flagged = entry != null && holder.isFlagged(entry, progress.flagged),
                             onFlag = {
@@ -217,46 +245,49 @@ fun GameRoute(
                             sharingNote = sharingNote(hostName, offers),
                             tv = tvButton,
                         )
+                    } else {
+                        ResultsScreen(
+                            room = room,
+                            log = review,
+                            onFinale = feedback::gameOver,
+                            onPlayAgain = holder::playAgain,
+                            onNewGame = {
+                                if (room.solo) {
+                                    holder.leave()
+                                    onNewSoloGame()
+                                } else {
+                                    holder.backToLobby()
+                                }
+                            },
+                            onReview = onReview,
+                            onRemovePlayer = { choosingRemoval = true },
+                            onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
+                            sharing = offersCard.takeIf { offers.isNotEmpty() },
+                            tv = tvButton,
+                        )
                     }
-
-                    RoomPhase.FINISHED -> ResultsScreen(
-                        room = room,
-                        log = review,
-                        onFinale = feedback::gameOver,
-                        onPlayAgain = holder::playAgain,
-                        onNewGame = {
-                            if (room.solo) {
-                                holder.leave()
-                                onNewSoloGame()
-                            } else {
-                                holder.backToLobby()
-                            }
-                        },
-                        onReview = onReview,
-                        onRemovePlayer = { choosingRemoval = true },
-                        onLeave = { if (room.solo) holder.leave() else confirmLeave = true },
-                        sharing = offersCard,
-                        tv = tvButton,
-                    )
                 }
+            }
+        }
 
-                // Held by id: if that player goes by themselves, or the host drops offline, there is nothing left to ask.
-                val removable = removablePlayers(room)
-                val target = removable.firstOrNull { it.id == removing }
-                LaunchedEffect(target == null, removable.isEmpty()) {
-                    if (target == null) removing = null
-                    if (removable.isEmpty()) choosingRemoval = false
+        (ui as? GameUi.Active)?.let { state ->
+            val room = state.room
+            // Held by id: if that player goes by themselves, or the host drops offline, there is nothing left to ask.
+            val removable = removablePlayers(room)
+            val target = removable.firstOrNull { it.id == removing }
+            LaunchedEffect(target == null, removable.isEmpty()) {
+                if (target == null) removing = null
+                if (removable.isEmpty()) choosingRemoval = false
+            }
+            if (target != null) {
+                ConfirmRemovePlayerDialog(target, onDismiss = { removing = null }) {
+                    removing = null
+                    holder.removePlayer(target.id)
                 }
-                if (target != null) {
-                    ConfirmRemovePlayerDialog(target, onDismiss = { removing = null }) {
-                        removing = null
-                        holder.removePlayer(target.id)
-                    }
-                } else if (choosingRemoval && removable.isNotEmpty()) {
-                    ChoosePlayerToRemoveDialog(removable, onDismiss = { choosingRemoval = false }) {
-                        choosingRemoval = false
-                        removing = it.id
-                    }
+            } else if (choosingRemoval && removable.isNotEmpty()) {
+                ChoosePlayerToRemoveDialog(removable, onDismiss = { choosingRemoval = false }) {
+                    choosingRemoval = false
+                    removing = it.id
                 }
             }
 
@@ -356,11 +387,43 @@ private fun JoinSound(room: RoomSnapshot, feedback: Feedback) {
     }
 }
 
-/** What is on its way, in outline: a question for solo games, a lobby for the rest. */
+private object Screens {
+    const val CONNECTING = "connecting"
+    const val LOADING = "loading"
+    const val LOBBY = "lobby"
+    const val PLAY = "play"
+    const val RESULTS = "results"
+    const val CLOSED = "closed"
+}
+
+private fun screenFor(ui: GameUi): String = when (ui) {
+    GameUi.Idle -> Screens.LOADING
+    is GameUi.Connecting -> if (ui.mode == PlayMode.SOLO) Screens.LOADING else Screens.CONNECTING
+    is GameUi.Closed -> Screens.CLOSED
+    is GameUi.Active -> screenOf(ui.room)
+}
+
+private fun screenOf(room: RoomSnapshot): String = when (room.phase) {
+    // A solo game has nobody to wait for: its lobby is only the moment before the first question.
+    RoomPhase.LOBBY -> if (room.solo) Screens.LOADING else Screens.LOBBY
+    RoomPhase.QUESTION, RoomPhase.REVEAL -> Screens.PLAY
+    RoomPhase.FINISHED -> Screens.RESULTS
+}
+
+/** How one screen of the game becomes the next. The bigger the moment, the bigger the movement. */
+private fun between(from: String, to: String): Handoff = when {
+    // In outline or filled in, the tiles are in the same place, so nothing has to come or go but what is written on them.
+    from == Screens.LOADING && to == Screens.PLAY -> Handoff(leaveMs = Motion.SMALL, enterMs = 0)
+    to == Screens.PLAY -> Handoff(leaveMs = Motion.SMALL, leaveScale = 1.06f, enterMs = Motion.LARGE, enterDelayMs = Motion.LEAVE)
+    to == Screens.RESULTS -> Handoff(leaveMs = Motion.SMALL, leaveScale = 1.06f, enterMs = Motion.LARGE + Motion.LEAVE, enterDelayMs = Motion.LEAVE, enterScale = 0.94f)
+    else -> Handoff(enterShift = 16.dp)
+}
+
+/** What is on its way, in outline: a lobby. */
 @Composable
 private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit, anotherRoute: Boolean = false) {
     Box(
-        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing),
+        Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing),
         contentAlignment = Alignment.TopCenter,
     ) {
         Column(
@@ -372,9 +435,8 @@ private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit, anotherRoute:
                 Text(
                     stringResource(
                         when (mode) {
-                            PlayMode.SOLO -> R.string.starting_game
-                            PlayMode.HOST -> R.string.connecting_host
                             PlayMode.JOIN -> R.string.connecting_join
+                            else -> R.string.connecting_host
                         },
                     ),
                     style = MaterialTheme.typography.titleLarge,
@@ -389,26 +451,19 @@ private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit, anotherRoute:
                     modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
                 )
             }
-            if (mode == PlayMode.SOLO) {
-                SkeletonBlock(Modifier.fillMaxWidth(0.55f).height(36.dp), TagShape)
-                SkeletonBlock(Modifier.fillMaxWidth().height(24.dp), TagShape)
-                SkeletonBlock(Modifier.fillMaxWidth(0.7f).height(24.dp), TagShape)
-                AnswerTileStyle.entries.forEach { SkeletonTile(it, Modifier.fillMaxWidth()) }
-            } else {
-                SkeletonBlock(Modifier.fillMaxWidth().height(150.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    repeat(3) { SkeletonBlock(Modifier.weight(1f).height(48.dp), TagShape) }
-                }
-                SkeletonBlock(Modifier.fillMaxWidth().height(180.dp))
-                if (mode == PlayMode.JOIN) {
-                    Text(
-                        stringResource(R.string.connecting_join_hint),
-                        style = MaterialTheme.typography.bodyLarge,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-                TriviaButton(stringResource(R.string.cancel), onCancel, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED)
+            SkeletonBlock(Modifier.fillMaxWidth().height(150.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                repeat(3) { SkeletonBlock(Modifier.weight(1f).height(48.dp), TagShape) }
             }
+            SkeletonBlock(Modifier.fillMaxWidth().height(180.dp))
+            if (mode == PlayMode.JOIN) {
+                Text(
+                    stringResource(R.string.connecting_join_hint),
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            TriviaButton(stringResource(R.string.cancel), onCancel, Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED)
         }
     }
 }
@@ -417,7 +472,7 @@ private fun ConnectingScreen(mode: PlayMode, onCancel: () -> Unit, anotherRoute:
 @Composable
 private fun ClosedScreen(state: GameUi.Closed, onDone: () -> Unit) {
     Box(
-        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).windowInsetsPadding(WindowInsets.safeDrawing),
+        Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing),
         contentAlignment = Alignment.Center,
     ) {
         MessageBox(

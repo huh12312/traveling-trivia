@@ -192,7 +192,13 @@ within 30° (once the bundled themes fill the wheel, only past other generated o
   lobby and the final scores have `Modifier.neonHorizon` instead: a light behind a hairline horizon and a faint floor of squares running to it. On Home the
   horizon is where the logo stands. It runs right across, brightest under the light and gone at the sides. Both are drawn once, into a layer, and nothing in them moves. The app has no light trails: next to the logo's own they
   looked like clip art. The TV's waiting screens still have the older horizon with trails (`tv.css`). No question screen has a horizon.
+  Put a horizon beside what moves on a screen, not around it, or every step of the movement draws it again.
 - **The logo on Home** is the artwork as it is, 216dp, with the rest of its frame's glow drawn around it so that the light ends in the screen and not at the picture's edge.
+- **The ground of a game** (`Modifier.playGround`): question screens have a darkening ground, one wide, very soft light in the theme's own colour above
+  the question, and a fine grain that keeps the gradient from banding. One ground lies under the whole game, so nothing flashes between two screens.
+  It is flat with more contrast.
+- **Surfaces in a game:** the reveal panel, score rows, awards and the room-code card are told from the ground by a step in tone, not by an outline. Answer
+  tiles keep their edge, because they are what can be pressed.
 
 | Do | Don't |
 |---|---|
@@ -238,10 +244,13 @@ field and one row of chips stay put above the list (side by side on tablets and 
 timer. Multiplayer adds how the game moves on and "Tie-break if scores are level" (on by default).
 Expanded: 70/30 supporting pane, controls left, live summary and Start right.
 
-**Reading lead-in** — The prompt shows first and the clock has not started. The timer bar stands full and
-still; tiles are outlines with their letter badges but no text; the text field is disabled and says so.
-Answers open, with a soft sound, only when the game says the clock is running. Typed answers get half as
-long again, so the timer always uses the round's own length.
+**Loading** — The play screen in outline: the same four tiles with their letters, bars where the question will be. The first question fills them
+in where they stand; nothing is swapped.
+
+**Reading lead-in** — The prompt shows first and the clock has not started. The timer bar draws itself in and then stands full and
+still; tiles are outlines with their letter badges and a bar where the text will be; the text field is disabled and says so.
+Answers open, with a soft sound, only when the game says the clock is running: each tile then takes its colour and its text, one shortly after
+another. Typed answers get half as long again, so the timer always uses the round's own length.
 
 **Progress** — One segment per question, up to 30 in one row (its own row on an upright phone, inside the
 top bar elsewhere), with "4 / 10" beside it and "Question 4 of 10" for TalkBack. The current segment is
@@ -249,22 +258,26 @@ orange and taller. Solo colours the past ones: right is tall green, wrong is a t
 hairline, so height says it too. Multiplayer only fills them. Tie-breaks add no segment; the label becomes
 "Tie-break 1". The top bar also has a one-tap sound toggle.
 
-**Question, multiple choice** — Phone: progress and timer bar on top, question in the top third, four
-stacked tiles (64dp minimum, 12dp gaps). Tablet and landscape: 2×2 grid, 88dp tiles. One tap locks
-in; unchosen tiles fade to 55%.
+**Question, multiple choice** — Phone: progress and timer bar on top, four stacked tiles (64dp minimum, 12dp gaps) at the bottom, within reach of a
+thumb, and the question in between, a little above the middle of what is left. Short questions are set larger. Tablet: 2×2 grid, 88dp tiles, and in
+multiplayer the scoreboard beside the question from the start. One tap locks
+in: the tile fills with its own colour and gets a lock, the others dim. In multiplayer "Locked in" has its line under the tiles from the start, so that
+answering moves nothing.
 
 **Question, typed** — Question pinned on top; one 56dp auto-focused field (480dp wide on tablets),
 `imePadding`, keyboard action submits, autocorrect off. Near-miss spellings are accepted and the
 reveal says "Accepted as …".
 
-**Answer reveal** — Same layout restyled so it looks clearly different from the question: the correct
-tile turns success with a tick, a wrong pick gets an error outline and a cross, the rest go neutral. Where the
-tiles scroll, the correct one is brought into view, along with the player's own pick if both fit; the question then slides up and fades out under the tabs.
-Bottom banner: verdict word, points (with the speed/streak split), canonical answer, explanation, and
+**Answer reveal** — The same tiles, in the same order. Success sweeps across the right one, its edge leaning like the cut corners, and its text turns
+dark exactly where the green has got to; then a tick. A wrong pick gets an error outline and a cross, the rest go neutral. The panel comes up from below and pushes the
+tiles and the question up ahead of it: one movement, no jump. Where the
+tiles scroll, the correct one is brought into view, along with the player's own pick if both fit.
+The panel is a neutral raised surface; only its rail, icon, title and points carry the verdict's colour.
+It has the verdict word, points (with the speed/streak split), canonical answer, explanation, and
 "Flag question". The
 button to move on is pinned; at large font sizes the text above it scrolls. Verdicts come from small pools
 of original phrases, chosen from the question id so everyone in a room sees the same one and it never
-reshuffles. Running out of time is its own outcome: a stopped-clock icon and a neutral card, never red.
+reshuffles. Running out of time is its own outcome: a stopped-clock icon and a neutral rail, never red.
 
 **Who picked what (multiplayer reveal only)** — Small avatars on the tile each player chose, your own first
 and ringed, five at most and then "+3". Typed rounds list what each player wrote with a tick, a cross or
@@ -273,7 +286,7 @@ two letters.
 
 **Answer, then scores (phones)** — The answer stays 3.5 to 7 seconds depending on how much there is to
 read, longer if the system's accessibility timeout asks for it, and shorter only when the game itself moves
-on sooner. Touching or scrolling holds it; a tap skips ahead; the tabs switch back and forth. Tablets show
+on sooner. Touching or scrolling holds it; a tap skips ahead; the tabs, which take the place of the clock, switch back and forth. Tablets show
 both at once.
 
 **Tie-break** — When first place is shared, the reveal says a tie-break is next. The round opens under an
@@ -297,7 +310,8 @@ joined late leaves out the two that need every round. Solo shows a strip of numb
 out-of-time chips instead; tapping one opens the review at that question. Actions:
 Play again (same settings), New game, Review answers.
 
-**Lobby, host** — Room code at 57sp with the address beneath; players pop in as chips; tablets put a
+**Lobby, host** — Room code at 57sp with the address beneath, and the players right under it, so that whoever comes in is seen to come in; the other
+ways to join follow. Someone who leaves fades where they stood, and then the others close up. Tablets put a
 4×2 player grid on the right. The game-settings summary stays visible.
 
 **Lobby, joiner** — Nearby games list (host name, themes, 3/8); fallback form with an address field
@@ -330,12 +344,35 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 
 ## 5. Motion and feedback
 
-- **Timer [J]:** a 6dp trail of light with a bright tip drains in primary, turning orange with a numeral for the last 5 s; no red,
-  no flashing. Those seconds also tick (light haptic and sound, once a second) and the numeral pulses, only
-  for a player who has not answered yet. Reduced motion stops the pulse, not the ticks. Solo offers "no timer".
-- **Reveal [J]:** 400 ms hold; the correct tile pops to 1.05 and back over 300 ms; a wrong pick shakes
-  ±6dp for 240 ms; the banner slides up in 250 ms.
-- **Score:** counts up over 600 ms, starting with the reveal so it never gives the answer away. Streak badge from three in a row.
+Everything that moves takes its times and curves from `ui/motion/` (`Motion`), never from a number in a screen.
+
+| | Time | Curve |
+|---|---|---|
+| Press | 90 ms | |
+| Leaving | 120 ms | speeds up |
+| Small changes | 180 ms | moves: eased at both ends |
+| Panels, a question coming in | 280–360 ms | arrives fast, settles slowly |
+| Between parts of one arrival | 50 ms | |
+| Counting | 600 ms | |
+| Celebration | 1.5 s, once | |
+
+- **Fades have their own curve.** On the arriving curve a fade is over in two or three frames and looks like a cut, so opacity uses a gentler one
+  (`Motion.Appear`) while position keeps the other.
+- **Motion never holds the game up.** What is shown follows the latest snapshot; the new screen is there and takes touches from its first frame, and
+  what is leaving takes none and is not read out (`Handover`). No clock, rule or tap waits for an animation.
+- **One arrival, one clock.** The parts of a question or of the results ask one `Choreography` how far along they are, so dropped frames cannot
+  pull them apart. It plays once: not after a rotation or on coming back.
+- **Nothing jumps.** What changes size pushes its neighbours gradually, and room for something that will appear is kept from the start.
+- **Between screens:** a fade-through with a slide of a fourteenth of the width, the other way round on the way back. Entering a game and reaching the results
+  come a little towards the player instead.
+- **Timer [J]:** a trail of light with a bright tip drains in primary. For a player who has not answered yet, the last 5 s turn it orange and then red,
+  with a numeral and one soft swell a second; no flashing. Those seconds also tick (light haptic and sound). Reduced motion stops the swell, not the ticks
+  or the colour. Solo offers "no timer".
+- **Reveal [J]:** the right tile is filled in 360 ms and its tick pops in as the sweep gets there; a wrong pick shakes ±6dp, once to each side in
+  460 ms; 200 ms in, the panel starts up and is there after another 360 ms.
+- **Score:** counts up over 600 ms, starting with the reveal so it never gives the answer away, with one small pulse of the total. Streak badge from three in a row.
+- **Results [J]:** the only overshoot meant to be noticed is the winner's podium block, once, with one burst of short streaks of light in the scheme's own colours
+  (`Modifier.burst`). Solo gets the burst for half right or better.
 - **Haptics and sound:** `HapticFeedbackConstants.CONFIRM` / `REJECT` for right and wrong, a key-press
   tick on lock-in, a double pulse for out of time; never long buzzes. Silent whenever the app is not in front. Sound is on by default at the media
   volume, with the toggle in the top bar and in Settings. Eleven short original effects; one per moment, so
@@ -343,7 +380,7 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
 - **Press:** 0.97 and a lighter tone within 80 ms, on everything that has a surface.
 - **Home's entrance [J]:** once per launch: the logo, its line, then the actions from the top down, each fading in and settling 14dp, 760 ms in all. Everything can be
   tapped from the first frame. Coming back to Home shows it as it was left.
-- **Reduced motion [J]:** when the system animator scale is 0, use 150 ms cross-fades only.
+- **Reduced motion [J]:** when the system animator scale is 0, every state is simply there in its final form: nothing slides, counts, shakes or bursts.
 
 ## 6. Multiplayer
 
@@ -354,9 +391,10 @@ covers the same ground. Its numbers are read from the scoring rules, never writt
   the connection is sent again on return if its question is still open, and otherwise did not count.
 - **Speed bonus:** show the split ("Correct 200 + Speed 64 + Streak 20"); the timer bar doubles as the
   bonus meter.
-- **Scoreboard [J]:** show all eight players. Staging: old order, deltas count up over 600 ms, rows
-  move to their new places over 500 ms, rank arrows; your own device adds "40 behind Sam".
-- **Podium [J]:** third at 0 ms, second at 800 ms, first at 1,600 ms.
+- **Scoreboard [J]:** show all eight players. Staging, from when the scores come into view: old order; the points of the round appear and scores count up over 600 ms;
+  rows slide to their new places, the ones moving up passing over the others; rank arrows; your own device adds "40 behind Sam".
+- **Podium [J]:** third at 200 ms, second at 520 ms, first at 960 ms, each block rising out of the floor with its player on top; then the headline, the
+  awards and the list.
 - **Removing a player:** host only, because anyone nearby can walk in. In the lobby each other player has an ×;
   during a game one quiet button beside the scoreboard and final-scores headings opens a list to pick from, so the
   rows and the question itself stay uncluttered. Both ask first. The player vanishes for everyone, from the

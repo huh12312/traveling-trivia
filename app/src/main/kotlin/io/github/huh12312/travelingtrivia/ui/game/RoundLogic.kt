@@ -164,3 +164,25 @@ data class Overflow<T>(val shown: List<T>, val more: Int) {
 fun acceptedAsOther(kind: QuestionKind, result: RoundResult?, correctAnswer: String): Boolean =
     kind == QuestionKind.FILL_IN && result?.correct == true &&
         result.answer?.trim()?.equals(correctAnswer.trim(), ignoreCase = true) == false
+
+/** Where the answers have to scroll to once the reveal panel has taken its room, all in the scrolled content's own pixels. */
+object RevealScroll {
+    /**
+     * As little as possible, so that nothing moves that can stay: the right answer has to be in view, and the player's own pick
+     * with it if both fit.
+     *
+     * @param current where it is scrolled to now
+     * @param viewport how much will be visible once the panel is up
+     * @param correct top and bottom of the right answer
+     * @param pick top and bottom of the player's own, if that is another one
+     */
+    fun target(current: Int, viewport: Int, correct: IntRange, pick: IntRange?): Int {
+        val both = pick?.let { minOf(it.first, correct.first)..maxOf(it.last, correct.last) }
+        val wanted = if (both != null && both.last - both.first <= viewport) both else correct
+        return when {
+            wanted.first < current -> wanted.first
+            wanted.last > current + viewport -> wanted.last - viewport
+            else -> current
+        }.coerceAtLeast(0)
+    }
+}

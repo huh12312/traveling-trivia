@@ -1,6 +1,5 @@
 package io.github.huh12312.travelingtrivia.ui.game
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -41,11 +40,11 @@ import io.github.huh12312.travelingtrivia.ui.theme.TriviaType
 
 /** One row per award: what it is for, who won it (shared when level) and the winning number. */
 @Composable
-fun AwardsList(awards: List<Award>, youId: String, modifier: Modifier = Modifier) {
+fun AwardsList(awards: List<Award>, youId: String, modifier: Modifier = Modifier, /** How the heading (0) and each row after it arrive. */ arrival: (index: Int) -> Modifier = { Modifier }) {
     if (awards.isEmpty()) return
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(stringResource(R.string.awards_title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() })
-        awards.forEach { award ->
+        Text(stringResource(R.string.awards_title), style = MaterialTheme.typography.titleLarge, modifier = arrival(0).semantics { heading() })
+        awards.forEachIndexed { index, award ->
             val (icon, title) = when (award.kind) {
                 AwardKind.MOST_CORRECT -> Icons.Rounded.TaskAlt to stringResource(R.string.award_most_correct)
                 AwardKind.FASTEST -> Icons.Rounded.Bolt to stringResource(R.string.award_fastest)
@@ -60,9 +59,8 @@ fun AwardsList(awards: List<Award>, youId: String, modifier: Modifier = Modifier
             val spoken = stringResource(R.string.award_spoken, title, names, value)
             Surface(
                 shape = MaterialTheme.shapes.small,
-                color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-                modifier = Modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = spoken },
+                color = rowColor(),
+                modifier = arrival(index + 1).fillMaxWidth().clearAndSetSemantics { contentDescription = spoken },
             ) {
                 Row(
                     Modifier.heightIn(min = 56.dp).padding(horizontal = 14.dp, vertical = 8.dp),
@@ -95,8 +93,7 @@ fun QuestionStrip(log: List<ReviewEntry>, onOpen: (index: Int) -> Unit, modifier
                 Surface(
                     onClick = { onOpen(entry.index) },
                     shape = MaterialTheme.shapes.small,
-                    color = MaterialTheme.colorScheme.surface,
-                    border = BorderStroke(1.5.dp, verdictColor(verdict)),
+                    color = rowColor(),
                     modifier = Modifier.semantics(mergeDescendants = true) {
                         contentDescription = spoken
                         role = Role.Button
