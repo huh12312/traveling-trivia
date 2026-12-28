@@ -340,6 +340,21 @@ A theme can be a plain text file: questions, answers and three wrong answers eac
 write it, then add it with **Themes → +**, from a link (one file, or a GitHub or GitLab project to choose from), from a
 file or as pasted text. [How to write a theme](docs/MAKE_A_THEME.md) has the format and a prompt to copy.
 
+## Two editions
+
+The app is built in two editions from the same code. They can be installed side by side, and play in each other's games.
+
+| | From this repository's releases | From Google Play (being prepared) |
+|---|---|---|
+| Package | `io.github.huh12312.travelingtrivia` | `org.thebrutus.travelingtrivia` |
+| Themes in the app | all 69 | the 34 that are not about a franchise or a band |
+| Updates | by the app itself, from the Releases page | by Google Play |
+| Writing questions with AI | in the app, with your own API key | with any AI chat, by copying the prompt and pasting the reply |
+| Better voice | fetched by the app | a separate app on Google Play |
+| Reporting flagged questions | an issue here | an email |
+
+Everything in this README is about the first one. How the two are kept apart is in [docs/DESIGN.md](docs/DESIGN.md#8-two-editions).
+
 ## Creating themes with AI
 
 In **Settings → AI question writer**, choose Claude, OpenAI or OpenRouter and paste an API key. Then use
@@ -360,14 +375,16 @@ In **Settings → AI question writer**, choose Claude, OpenAI or OpenRouter and 
 Requirements: JDK 21 and the Android SDK (API 37.2 platform).
 
 ```sh
-./gradlew :app:assembleDebug          # debug APK in app/build/outputs/apk/debug
-./gradlew :core:test :llm:test :app:testDebugUnitTest   # engine, networking, AI and app tests
+./gradlew :app:assembleFullDebug      # debug APK in app/build/outputs/apk/full/debug
+./gradlew :app:assemblePlayDebug      # the edition for Google Play, in app/build/outputs/apk/play/debug
+./gradlew :core:test :llm:test :app:testFullDebugUnitTest :app:testPlayDebugUnitTest   # engine, networking, AI and app tests
 python3 tools/validate_packs.py       # check the question packs
 ```
 
 Pushing a tag such as `v0.2.0` makes GitHub Actions build a signed APK and attach it to a release.
 Signing needs the `TT_KEYSTORE_BASE64`, `TT_KEYSTORE_PASSWORD`, `TT_KEY_ALIAS` and `TT_KEY_PASSWORD`
-repository secrets; without them CI still builds an unsigned APK.
+repository secrets; without them CI still builds an unsigned APK. Every build also makes the bundle for Google Play
+(`:app:bundlePlayRelease`), as the workflow artifact `TravelingTrivia-play-bundle`; it is never attached to a release.
 
 The [voice pack](docs/VOICE.md#the-better-voice) is built by `./gradlew :voicepack:assembleDebug`, which first downloads some 400 MB. It has
 releases of its own, from tags such as `voice-v1.0.0`.
@@ -376,13 +393,14 @@ releases of its own, from tags such as `voice-v1.0.0`.
 
 | Path | What it is |
 |---|---|
-| `app/` | The Android app (Kotlin, Jetpack Compose, Material 3). |
+| `app/` | The Android app (Kotlin, Jetpack Compose, Material 3). `src/full` and `src/play` hold what only one of the [editions](#two-editions) has. |
 | `core/` | Pure-Kotlin game rules, the room engine, the embedded WebSocket room server and client. |
-| `llm/` | Question generation through Claude, OpenAI and OpenRouter. |
+| `llm/` | Question generation through Claude, OpenAI and OpenRouter. Not in the edition for Google Play. |
 | `server/` | A small launcher and Dockerfile that run the room server on its own. |
 | `voicepack/` | The optional better voice: a separate Android app, under the GPL-3.0. |
-| `content/packs/` | The bundled question packs. Format: [`content/SCHEMA.md`](content/SCHEMA.md). |
-| `web/` | The project's web pages, with the Chromecast receiver. `web/assemble.sh` puts the site together. |
+| `content/packs/` | The question packs that both editions come with, listed in `content/play-packs.txt`. Format: [`content/SCHEMA.md`](content/SCHEMA.md). |
+| `content/more/packs/` | The question packs that are not in the edition for Google Play. |
+| `web/` | The project's web pages, with the Chromecast receiver. `web/assemble.sh` puts the site together, and makes the guide to writing a theme from `docs/MAKE_A_THEME.md`. |
 | `docs/TV.md` | How the TV view and Chromecast work. |
 | `docs/WEB.md` | How playing in a browser works, and who may connect. |
 | `docs/DESIGN.md` | The visual and interaction design reference. |
@@ -393,7 +411,7 @@ releases of its own, from tags such as `voice-v1.0.0`.
 
 ## Adding or fixing questions
 
-Packs are plain JSON; `category` says which heading a theme is listed under. Edit a file in `content/packs/`, run `python3 tools/validate_packs.py`, and open
+Packs are plain JSON; `category` says which heading a theme is listed under. Edit a file in `content/packs/` or `content/more/packs/`, run `python3 tools/validate_packs.py`, and open
 a pull request. Corrections to wrong or ambiguous questions are especially welcome; please cite a
 source.
 

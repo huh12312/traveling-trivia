@@ -18,7 +18,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
 
@@ -32,8 +32,11 @@ jobs:
       - name: Validate question packs
         run: python3 tools/validate_packs.py
 
+      - name: Assemble the site
+        run: web/assemble.sh "$RUNNER_TEMP/site"
+
       - name: Unit tests
-        run: ./gradlew :core:test :llm:test :app:testDebugUnitTest --stacktrace
+        run: ./gradlew :core:test :llm:test :app:testFullDebugUnitTest :app:testPlayDebugUnitTest --stacktrace
 
       - name: Prepare signing key
         id: signing
@@ -45,7 +48,7 @@ jobs:
             echo "TT_KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
             echo "signed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "No signing secret available (fork or pull request); building an unsigned APK."
+            echo "No signing secret available (fork or pull request); building unsigned."
             echo "signed=false" >> "$GITHUB_OUTPUT"
           fi
 
@@ -58,20 +61,28 @@ jobs:
             echo "VERSION_NAME=0.0.${{ github.run_number }}-dev" >> "$GITHUB_ENV"
           fi
 
-      - name: Build release APK
+      - name: Build the APK for GitHub and the bundle for Google Play
         env:
           TT_KEYSTORE_PASSWORD: ${{ secrets.TT_KEYSTORE_PASSWORD }}
           TT_KEY_ALIAS: ${{ secrets.TT_KEY_ALIAS }}
           TT_KEY_PASSWORD: ${{ secrets.TT_KEY_PASSWORD }}
         run: |
-          ./gradlew :app:assembleRelease --stacktrace
-          mkdir -p dist
-          cp app/build/outputs/apk/release/*.apk "dist/TravelingTrivia-${VERSION_NAME}.apk"
+          ./gradlew :app:assembleFullRelease :app:bundlePlayRelease --stacktrace
+          mkdir -p dist play
+          cp app/build/outputs/apk/full/release/*.apk "dist/TravelingTrivia-${VERSION_NAME}.apk"
+          cp app/build/outputs/bundle/playRelease/*.aab "play/TravelingTrivia-${VERSION_NAME}-play.aab"
 
       - uses: actions/upload-artifact@v7
         with:
           name: TravelingTrivia-apk
           path: dist/*.apk
+          if-no-files-found: error
+
+      # Uploaded to the Play Console by hand. Not part of the GitHub release.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: TravelingTrivia-play-bundle
+          path: play/*.aab
           if-no-files-found: error
 
       - name: Publish GitHub release
