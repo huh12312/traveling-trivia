@@ -101,6 +101,7 @@ class AboutActivity : Activity() {
         val sample = getString(R.string.sample)
         button.setText(R.string.stop)
         outcome.setText(R.string.preparing)
+        if (BuildConfig.STANDALONE) busy.visibility = View.VISIBLE
         val mine = ++turn
         test = worker.submit {
             val said = try {
