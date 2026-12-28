@@ -1,12 +1,19 @@
 package io.github.huh12312.travelingtrivia.ui.nav
 
-import androidx.compose.animation.core.tween
+import androidx.compose.animation.AnimatedContentTransitionScope
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.NavBackStackEntry
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -22,6 +29,7 @@ import io.github.huh12312.travelingtrivia.ui.game.ReviewScreen
 import io.github.huh12312.travelingtrivia.ui.help.FlaggedScreen
 import io.github.huh12312.travelingtrivia.ui.help.HowToPlayScreen
 import io.github.huh12312.travelingtrivia.ui.home.HomeScreen
+import io.github.huh12312.travelingtrivia.ui.motion.Motion
 import io.github.huh12312.travelingtrivia.ui.multiplayer.JoinScreen
 import io.github.huh12312.travelingtrivia.ui.settings.SettingsScreen
 import io.github.huh12312.travelingtrivia.ui.settings.SettingsSection
@@ -56,6 +64,25 @@ private const val HOST = "host"
 private const val EDIT = "edit"
 private const val BROWSE = "browse"
 
+private typealias Change = AnimatedContentTransitionScope<NavBackStackEntry>
+
+/** Only a hint of a slide: far enough to say which way, too short for the edge of a screen to be seen. */
+private const val SLIDE = 14
+
+private fun arrive(side: Int): EnterTransition =
+    fadeIn(Motion.appear(Motion.MEDIUM, delay = Motion.LEAVE / 2)) + slideInHorizontally(Motion.enter(Motion.LARGE, delay = Motion.LEAVE / 2)) { side * it / SLIDE }
+
+private fun depart(side: Int): ExitTransition =
+    fadeOut(Motion.leave()) + slideOutHorizontally(Motion.leave(Motion.LEAVE * 2)) { side * it / SLIDE }
+
+/** Into a game: the setup passes by and the road opens up ahead. */
+private val intoGame: EnterTransition =
+    fadeIn(Motion.appear(Motion.LARGE, delay = Motion.LEAVE / 2)) + scaleIn(Motion.enter(Motion.LARGE + Motion.LEAVE, delay = Motion.LEAVE / 2), initialScale = 0.92f)
+private val awayToGame: ExitTransition =
+    fadeOut(Motion.leave(Motion.SMALL)) + scaleOut(Motion.leave(Motion.SMALL * 2), targetScale = 1.12f)
+
+private val Change.towardsGame: Boolean get() = targetState.destination.route == Routes.GAME
+
 /** One activity, one graph. The game itself is a single destination that redraws from the session state. */
 @Composable
 fun AppNav(container: AppContainer, navController: NavHostController = rememberNavController()) {
@@ -68,11 +95,11 @@ fun AppNav(container: AppContainer, navController: NavHostController = rememberN
     NavHost(
         navController = navController,
         startDestination = Routes.HOME,
-        // Short cross-fades only: nothing slides between the player and a running clock.
-        enterTransition = { fadeIn(tween(150)) },
-        exitTransition = { fadeOut(tween(150)) },
-        popEnterTransition = { fadeIn(tween(150)) },
-        popExitTransition = { fadeOut(tween(150)) },
+        // The old screen is all but gone before the new one shows, and both move the same way: on, or back.
+        enterTransition = { if (towardsGame) intoGame else arrive(+1) },
+        exitTransition = { if (towardsGame) awayToGame else depart(-1) },
+        popEnterTransition = { arrive(-1) },
+        popExitTransition = { depart(+1) },
     ) {
         composable(Routes.HOME) {
             HomeScreen(
