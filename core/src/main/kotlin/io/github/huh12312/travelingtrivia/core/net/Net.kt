@@ -39,6 +39,13 @@ object Net {
     /** Service type the host advertises over mDNS / Android NSD for same-Wi-Fi discovery. */
     const val NSD_SERVICE_TYPE = "_travtrivia._tcp."
 
+    /**
+     * What games are advertised and looked for as over Bluetooth (Nearby Connections). It is the package name of the first
+     * edition of the app, and part of the protocol: editions with another package name use it too, or they would not find
+     * each other. Never derive it from the running app.
+     */
+    const val NEARBY_SERVICE_ID = "io.github.huh12312.travelingtrivia"
+
     /** Path of the WebSocket endpoint on a room server. */
     const val WS_PATH = "/ws"
 

@@ -143,6 +143,8 @@ class NetTest {
     fun `constants the app relies on`() {
         assertEquals(47600, Net.DEFAULT_PORT)
         assertEquals("_travtrivia._tcp.", Net.NSD_SERVICE_TYPE)
+        // What every version so far has used: another one would split players into two groups that cannot see each other.
+        assertEquals("io.github.huh12312.travelingtrivia", Net.NEARBY_SERVICE_ID)
     }
 
     @Test
