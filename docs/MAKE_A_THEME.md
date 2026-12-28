@@ -32,6 +32,7 @@ X: The Tigris and the Euphrates | The Niger and the Benue | The Congo and the Ka
 |---|---|---|
 | `Theme:` | The name of the theme, once, at the top | Yes |
 | `About:` | One sentence shown under the name | No |
+| `Category:` | The heading the theme is listed under, at the top: `animation`, `movies`, `tv`, `games`, `music`, `sports`, `knowledge` or `business` | No ("My themes" if left out) |
 | `Easy`, `Medium`, `Hard`, `Expert` | A line of its own: the level of the questions that follow | No (Medium if left out) |
 | `Q:` | The question, 10 to 160 characters | Yes |
 | `A:` | The right answer, at most 40 characters | Yes |
@@ -98,6 +99,9 @@ Then:
 2. Copy the reply.
 3. In the app: **Themes → + → Paste text**, or save it as a `.txt` file and use **From a file** or **From a link**.
 
+The app shows what it read before anything is added: the name, which you can change, how many questions there are at each
+level, and what was wrong with those it left out.
+
 ## Share a theme
 
 Put the file anywhere that gives it a link: a GitHub or GitLab project, a gist, your own website, Dropbox or Google
@@ -107,8 +111,18 @@ Drive (shared so that anyone with the link can read it). In the app, **Themes �
 - the link to a GitHub or GitLab project, or to a folder in one, to choose from every theme in it,
 - `owner/project` as short for a GitHub project.
 
-The app remembers where a theme came from and can fetch it again when you have changed it. A project of themes needs
-no list or index: every `.txt` (or `.json`) file in the folder is offered.
+The link has to start with `https://`, and one file can be at most 1 MB. For a folder the app says how much there is to
+download before it does.
+
+The app remembers where a theme came from: open the theme in **Themes** and tap **Check for a new version** to fetch it
+again when you have changed it. Questions players added to it themselves stay. A project of themes needs no list or index:
+every `.txt` (or `.trivia` or `.json`) file in the folder is offered.
+
+To pass on a theme you have in the app, open it and tap **Share as text** or **Save to a file**. What you get is this same
+format.
+
+A theme with the name of one that comes with the app does not become a second one: the app adds the questions it does not
+have yet to its own.
 
 Themes you publish are your own responsibility. Write your own questions about things that are true, and leave out
 other people's lyrics, scripts, artwork and logos.

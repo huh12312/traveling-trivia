@@ -220,16 +220,16 @@ are down by the thumb. On its side: logo left, actions right. Wide tablet: the l
 games right, both starting at the top of Play solo, so joining is one tap; the right side says it is looking when there is nothing to join. Above 1.3× text the pairs stack.
 
 **Theme picker** — One theme per row, 60dp or taller: a 40dp badge, the name (up to two lines) and a quiet line with the
-question count and where an own, saved or extended theme came from. One column on phones, two on their side or on an upright
+question count and where an own, saved, fetched or extended theme came from. One column on phones, two on their side or on an upright
 tablet, three on a wide one (`GridCells.Adaptive(320.dp)`, 440dp when the font is large); pulsing shapes while themes load.
 When choosing, the whole row is a checkbox: a tick and a tinted row show it is on, and the overflow button or a long-press
 opens the theme's details. From Home a tap opens them. TalkBack stops once per row, with the details as an action. Sticky
-"3 themes · Next" bar; "Create theme" as the last row of the full list and of "My themes", and as a + in the top bar. A search
+"3 themes · Next" bar; "Add a theme" as the last row of the full list and of "My themes", and as a + in the top bar. A search
 field and one row of chips stay put above the list (side by side on tablets and in landscape):
 
 - **Chips:** All, "Selected (3)" once anything is, then the categories that have themes: My themes, Animation, Movies & pop culture,
-  TV shows, Video games, Music, Sports, Knowledge, Business & money. One at a time; the row scrolls sideways. A theme made or saved here is always
-  under My themes. TalkBack reads "Animation, 8 themes".
+  TV shows, Video games, Music, Sports, Knowledge, Business & money. One at a time; the row scrolls sideways. A theme made or saved here is
+  under My themes, unless its author named one of the other categories. TalkBack reads "Animation, 8 themes".
 - **All, no search:** the same categories as headings, each list by name, ignoring a leading "The". A heading shows
   how many themes it has ("2 of 8" once some are selected), stays at the top while they scroll, and folds them away when
   tapped. All start unfolded; a chip or a search shows its themes either way. When choosing, a heading has "Select all" / "Clear".
@@ -239,6 +239,23 @@ field and one row of chips stay put above the list (side by side on tablets and 
 - **Selected** shows only the selection, with "Clear".
 - On phones the bottom bar makes way for the keyboard; tapping a theme or dragging the list puts the keyboard away.
 - Wherever several themes are named (setup, lobby, Quick play), they are in the same name order.
+
+**Add a theme** — The + opens a sheet with one row per way in: Make one with AI, From a link, From a file, Paste text; and How to write
+a theme, which leaves the app and says so with its icon. The last three ways in share one screen that takes one step at a time, and Back
+undoes one step:
+
+- **Form:** one field and "Next", or Android's own file screen. The app names no places to get themes from. What went wrong stands in a
+  card under the field, as a sentence that says what to do next; what was typed stays.
+- **One theme:** its name in a field (required), its sentence, the four level counts of the theme's details, and a line on what adding it does if it is here already.
+  Problems come last, each with its line in the text; more than three fold away behind their number. The button says which it is:
+  "Add theme", "Update theme" or "Add new questions".
+- **A folder:** the picker's rows with checkboxes, then its sub-folders. The selection carries across folders. The bar says how much there is to
+  download before anything is ("3 themes, 310 kB to download"), or the most it can be when the site does not say.
+- **Adding:** a bar, the theme's name and Stop; what has been added stays. Then one row per theme with what became of it, those that failed with a reason and
+  "Try again" for them.
+
+An own theme's details add "Share as text" and "Save to a file", and for one from a link its address and "Check for a new version", with the
+outcome in a sentence under the button.
 
 **Game setup** — Phone: one scroll with a question-count slider (5–30, marked every five), difficulty chips, answer mode,
 timer. Multiplayer adds how the game moves on and "Tie-break if scores are level" (on by default).

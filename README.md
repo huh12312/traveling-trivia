@@ -334,10 +334,16 @@ saved while a game is on, since it holds the answers.
   <img src="docs/screenshots/tablet-lobby.png" width="70%" alt="A guest's lobby offering to save the host's theme">
 </p>
 
+## Make your own themes
+
+A theme can be a plain text file: questions, answers and three wrong answers each. Write one by hand or let any AI chat
+write it, then add it with **Themes → +**, from a link (one file, or a GitHub or GitLab project to choose from), from a
+file or as pasted text. [How to write a theme](docs/MAKE_A_THEME.md) has the format and a prompt to copy.
+
 ## Creating themes with AI
 
 In **Settings → AI question writer**, choose Claude, OpenAI or OpenRouter and paste an API key. Then use
-**Create theme** on the theme picker, or **Add questions with AI** on an existing theme.
+**+ → Make one with AI** on the theme picker, or **Add questions with AI** on an existing theme.
 
 - The key is stored encrypted on your device and is only ever sent to the provider you chose.
 - Each generation makes several requests to your provider and is billed to your account by them.
