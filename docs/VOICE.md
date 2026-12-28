@@ -107,7 +107,16 @@ To follow what it does: `adb logcat -s Voice`. It logs lengths and times, never 
 
 `voicepack/` is a second Android app, **Traveling Trivia Voice**: eight English voices of
 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a neural network that runs on the device. It is a text-to-speech engine like
-any other, so other apps can use it too. It has no launcher icon and no permissions, not even for the network.
+any other, so other apps can use it too. It has no permissions, not even for the network.
+
+It comes in two flavors, the same program for two stores:
+
+| Flavor | Package | Where it is from | Launcher icon |
+|---|---|---|---|
+| `full` | `io.github.huh12312.travelingtrivia.voice` | GitHub releases, installed by the trivia app | No |
+| `play` | `org.thebrutus.travelingtrivia.voice` | [Google Play](#the-app-on-google-play), as an app of its own | Yes |
+
+What follows is about both, but the first two points of "How it plugs in" and "Releasing it" are about `full`.
 
 **It is a separate program under the GPL-3.0**, because it includes espeak-ng. The trivia app is Apache-2.0 and links Google's
 closed Play services, which GPL code may not be combined with. So keep them apart: no shared code, no library from one in the
@@ -189,7 +198,8 @@ you accept it. The model's release is one that its project does add to and corre
 2. For piper-phonemize, look up in its `CMakeLists.txt` which espeak-ng commit it builds.
 3. Put the same commits in `voicepack/sources.sh`, and versions and licences in `voicepack/THIRD_PARTY.txt` and `voicepack/licenses/`.
 4. A new model may number its voices or phonemes differently: check `KokoroVoices` and `Phonemes`.
-5. `./gradlew :voicepack:testDebugUnitTest :voicepack:lintDebug :voicepack:assembleDebug`, install it, and listen to every voice.
+5. `./gradlew :voicepack:testFullDebugUnitTest :voicepack:lintFullDebug :voicepack:assembleFullDebug`, and the same with `Play` for
+   `Full`. Install one and listen to every voice.
 
 ### Releasing it
 
@@ -199,3 +209,42 @@ Push a tag such as `voice-v1.0.0`, each number below 100. `.github/workflows/voi
 It is published as a **pre-release, so that it never becomes the repository's latest release**: that is where the trivia app looks for
 its own updates. Leave it a pre-release. The workflow checks, and turns it into a draft if it did become the latest. App releases
 (`v0.5.0`, `build.yml`) must not carry the voice pack's APK.
+
+### The app on Google Play
+
+The `play` flavor has to make sense to somebody who has only seen its page in the store. `AboutActivity` is its launcher screen as well as
+the engine's settings: what it is, a sample of each voice, a button for Android's text-to-speech settings, and the licences. On a device
+with less than 3 GB of memory it says so and offers no sample. All this is behind `BuildConfig.STANDALONE` or in `voicepack/src/play/`; the
+rest is shared.
+
+**The source.** The GPL wants the source of every version to be on offer. The Play app names the tag of its own version,
+`voice-v1.2.3`, and links to the GitHub release of that name, which has the code and `TravelingTriviaVoice-1.2.3-sources.tar`. So:
+
+- Upload only bundles that a `voice-v…` tag has built, and leave that release and its tag there for as long as anybody can have the version.
+- Every upload needs a new tag, which also gives it the higher version code that Play demands. The code comes from the tag, as for `full`.
+- Put the address of the source on the store page too.
+
+**Uploading.** The run of `voice.yml` for a tag has the bundle as an artifact, `TravelingTriviaVoice-play`; it is not part of the GitHub
+release. GitHub deletes artifacts after a while (90 days by default). It is signed with the same key as the APKs, which for Play is only the upload key.
+
+**The bundle**, measured in December 2026 with bundletool 1.18.3: 166.3 MB to download on an arm64-v8a device. Play allows
+[500 MB for the base module](https://support.google.com/googleplay/android-developer/answer/9859372), so the model is simply in there, without an asset pack.
+
+- The native libraries are not compressed in the APKs that Play makes: Android runs them from there without unpacking a second copy, and
+  Play compresses the download anyway. In the APK from GitHub they are compressed, because nobody else does it.
+- The model is not compressed either, so that it can be mapped into memory instead of unpacked into it.
+- The libraries are aligned to 16 KB, in the ELF files and in the APKs.
+- Release builds are arm64-v8a only. Play does not offer the app to devices with only 32-bit ARM or only x86.
+
+To test the bundle, with [bundletool](https://github.com/google/bundletool/releases) and a device attached:
+
+```
+./gradlew :voicepack:bundlePlayRelease        # or bundlePlayDebug, which has x86_64 for the emulator
+java -jar bundletool.jar build-apks --connected-device --bundle=voicepack/build/outputs/bundle/playRelease/voicepack-play-release.aab --output=/tmp/voice.apks
+java -jar bundletool.jar install-apks --apks=/tmp/voice.apks
+java -jar bundletool.jar get-size total --apks=/tmp/voice.apks
+```
+
+Without `keystore.properties` or the signing variables the bundle is unsigned. bundletool then signs what it makes of it with the debug
+key, but Play takes no unsigned bundle. For the 16 KB check, unpack the APKs with bundletool's `extract-apks` and run
+`zipalign -c -P 16 -v 4` on each.

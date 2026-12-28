@@ -41,6 +41,9 @@ val modelPart = Part(
     "60703707bc05ccd48d60e1eb723f38b07d6e474795a0b6a588d7220400e0f7a4",
 )
 
+/** Where the source is. Each release has a tag and a page of its own there, voice-v1.2.3. */
+val repository = "https://github.com/huh12312/traveling-trivia"
+
 /** Which of the model's 54 voices to ship, by number. KokoroVoices.kt has their names. The rest is blanked out, to save 22 MB. */
 val shippedSpeakers = listOf(2, 3, 14, 16, 21, 22, 25, 26)
 
@@ -64,6 +67,24 @@ android {
         versionName = System.getenv("VOICE_VERSION_NAME") ?: "0.1.0"
         buildConfigField("String", "RUNTIME", "\"${runtimePart.coordinates.version()}\"")
         buildConfigField("String", "PHONEMIZER", "\"${phonemizerPart.coordinates.version()}\"")
+    }
+
+    // The same program for two stores. Everything they do not share is here, in src/play and behind BuildConfig.STANDALONE.
+    flavorDimensions += "store"
+    productFlavors {
+        // On GitHub, installed by the trivia app: an engine without a launcher icon.
+        create("full") {
+            dimension = "store"
+            buildConfigField("boolean", "STANDALONE", "false")
+            buildConfigField("String", "SOURCE_URL", "\"$repository/tree/main/voicepack\"")
+        }
+        // On Google Play, where it has to make sense on its own: with a launcher icon and a screen that explains itself.
+        create("play") {
+            dimension = "store"
+            applicationId = "org.thebrutus.travelingtrivia.voice"
+            buildConfigField("boolean", "STANDALONE", "true")
+            buildConfigField("String", "SOURCE_URL", "\"$repository/releases/tag/voice-v${defaultConfig.versionName}\"")
+        }
     }
 
     signingConfigs {
@@ -97,12 +118,10 @@ android {
 
     buildFeatures { buildConfig = true }
 
-    // Compressed in the APK: a third of the runtime's size to download.
-    packaging { jniLibs.useLegacyPackaging = true }
-
     lint { disable += "ChromeOsAbiSupport" } // Release builds are for phones and tablets.
 
-    // The weights hardly compress, and uncompressed they load faster.
+    // The weights hardly compress, and uncompressed they are mapped into memory instead of unpacked into it. This goes
+    // for the bundle too: it makes Play leave them alone.
     androidResources { noCompress += "onnx" }
 }
 
@@ -431,6 +450,9 @@ val legalAssets = tasks.register<LegalAssets>("legalAssets") {
 
 androidComponents {
     onVariants { variant ->
+        // Compressed in the APK from GitHub: a third of the runtime's size to download. Play compresses every download itself,
+        // so there they stay as they are, and Android runs them from the APK without a second copy on the device.
+        variant.packaging.jniLibs.useLegacyPackaging.set(variant.flavorName == "full")
         variant.sources.jniLibs?.addGeneratedSourceDirectory(unpackRuntime, UnpackAar::libraries)
         variant.sources.jniLibs?.addGeneratedSourceDirectory(unpackPhonemizer, UnpackAar::libraries)
         variant.sources.assets?.addGeneratedSourceDirectory(prepareModel, PrepareModel::assets)
