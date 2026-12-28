@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.core.select
 
+import io.github.huh12312.travelingtrivia.core.BundledPacks
 import io.github.huh12312.travelingtrivia.core.model.AnswerMode
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
@@ -10,7 +11,6 @@ import io.github.huh12312.travelingtrivia.core.model.QuestionKind
 import io.github.huh12312.travelingtrivia.core.pack.PackJson
 import io.github.huh12312.travelingtrivia.core.pack.PackValidator
 import io.github.huh12312.travelingtrivia.core.question
-import java.io.File
 import kotlin.random.Random
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -18,8 +18,7 @@ import kotlin.test.assertTrue
 
 /** Questions that give each other away, repeated answers, subtopic balance and tie-break reserves. */
 class SelectionQualityTest {
-    private val bundled: List<Pack> = File(System.getProperty("packs.dir") ?: error("system property packs.dir is not set"))
-        .listFiles { f -> f.name.endsWith(".json") }.orEmpty().sortedBy { it.name }.map { PackJson.decode(it.readText()) }
+    private val bundled: List<Pack> = BundledPacks.files.map { PackJson.decode(it.readText()) }
 
     private fun config(count: Int, vararg packs: String, levels: Set<Difficulty> = setOf(Difficulty.MEDIUM), mode: AnswerMode = AnswerMode.MULTIPLE_CHOICE) =
         GameConfig(packs.toList(), questionCount = count, difficulties = levels, answerMode = mode)

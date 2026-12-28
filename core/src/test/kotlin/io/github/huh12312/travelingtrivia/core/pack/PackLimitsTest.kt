@@ -1,10 +1,10 @@
 package io.github.huh12312.travelingtrivia.core.pack
 
+import io.github.huh12312.travelingtrivia.core.BundledPacks
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.model.Question
 import io.github.huh12312.travelingtrivia.core.share.ThemeSharing
-import java.io.File
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -20,8 +20,7 @@ class PackLimitsTest {
 
     private fun pack(questions: List<Question>) = Pack("p", "P", questions = questions)
 
-    private val bundled = File(System.getProperty("packs.dir")).listFiles { f -> f.name.endsWith(".json") }.orEmpty()
-        .map { PackJson.decode(it.readText()) }
+    private val bundled = BundledPacks.files.map { PackJson.decode(it.readText()) }
 
     @Test
     fun `aliases and tags are limited in length and number`() {

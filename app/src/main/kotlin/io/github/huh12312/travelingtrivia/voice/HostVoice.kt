@@ -17,7 +17,7 @@ import kotlinx.coroutines.launch
 import java.io.File
 import java.util.Locale
 
-/** A voice for the picker in Settings. [better]: from the [VoicePack], not the phone's own. */
+/** A voice for the picker in Settings. [better]: from the [VoiceApp], not the phone's own. */
 data class VoiceOption(val ref: VoiceRef, val name: String, val better: Boolean = false)
 
 /** What Settings knows about the voices here. */
@@ -35,11 +35,11 @@ enum class VoiceTest { IDLE, PREPARING, SPEAKING, FAILED }
  * Everything about reading questions aloud, put together. A new kind of voice goes into [engines], a new place to speak
  * into `outputs`, ahead of the phone; see docs/VOICE.md. Main-thread only.
  */
-class HostVoice(private val app: Context, private val scope: CoroutineScope, settings: SettingsStore) {
+class HostVoice(private val app: Context, private val scope: CoroutineScope, settings: SettingsStore, better: VoiceApp) {
     private val engines: List<VoiceEngine> = listOf(
-        // Named too, for when the player has made the voice pack the engine of the whole phone.
-        AndroidVoiceEngine(app, nameOf = VoicePack::nameOf),
-        AndroidVoiceEngine(app, VoicePack.ENGINE_ID, VoicePack.PACKAGE, VoicePack::nameOf),
+        // Named too, for when the player has made the voice app the engine of the whole phone.
+        AndroidVoiceEngine(app, nameOf = VoiceApp::nameOf),
+        better.engine(app),
     )
     val phone = PhoneClipOutput(app)
 
@@ -94,7 +94,7 @@ class HostVoice(private val app: Context, private val scope: CoroutineScope, set
                     VoiceChoice.names(engine.voices(), home).map { (voice, name) ->
                         val place = Locale.forLanguageTag(voice.language).getDisplayCountry(home)
                         val full = if (voice.name != null && place.isNotEmpty()) app.getString(R.string.voice_named, voice.name, place) else name
-                        VoiceOption(VoiceRef(engine.id, voice.id), full, better = engine.id == VoicePack.ENGINE_ID)
+                        VoiceOption(VoiceRef(engine.id, voice.id), full, better = engine.id == VoiceApp.ENGINE_ID)
                     }
                 } catch (e: VoiceException) {
                     if (problem == null) problem = e.problem

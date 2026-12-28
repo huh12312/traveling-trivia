@@ -13,6 +13,8 @@ import android.os.Build
 import androidx.core.content.IntentCompat
 import androidx.core.content.pm.PackageInfoCompat
 import io.github.huh12312.travelingtrivia.appContainer
+import io.github.huh12312.travelingtrivia.full
+import io.github.huh12312.travelingtrivia.installed
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
@@ -95,7 +97,7 @@ class SessionInstaller(private val context: Context, private val packageName: St
 class InstallResultReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         val sessionId = intent.getIntExtra(PackageInstaller.EXTRA_SESSION_ID, -1)
-        val updater = context.appContainer.run { listOf(updater, voicePack.updater) }.firstOrNull { it.isInstalling(sessionId) } ?: return
+        val updater = context.appContainer.full.run { listOf(updater, voicePack.updater) }.firstOrNull { it.isInstalling(sessionId) } ?: return
         when (val status = intent.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)) {
             PackageInstaller.STATUS_SUCCESS -> updater.onInstalled(sessionId)
             PackageInstaller.STATUS_PENDING_USER_ACTION -> {
@@ -112,13 +114,6 @@ class InstallResultReceiver : BroadcastReceiver() {
         /** `PackageInstaller.EXTRA_DEVELOPER_VERIFICATION_FAILURE_REASON`, from Android 16's second release. */
         const val EXTRA_DEVELOPER_CHECK = "android.content.pm.extra.DEVELOPER_VERIFICATION_FAILURE_REASON"
     }
-}
-
-/** Null when there is no such app, or it is hidden from this one. */
-fun PackageManager.installed(packageName: String): PackageInfo? = try {
-    getPackageInfo(packageName, 0)
-} catch (_: PackageManager.NameNotFoundException) {
-    null
 }
 
 /** What a `PackageInstaller.STATUS_FAILURE…` code means to the player. */

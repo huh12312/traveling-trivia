@@ -18,6 +18,8 @@ class FlagReportTest {
     private fun flag(id: String, prompt: String = "Who is $id?", typed: String? = null) =
         FlaggedQuestion("alpha/$id", "alpha", id, "Alpha", prompt, FlagReason.MINE_COUNTS, typed, QuestionStats(3, 1))
 
+    private fun link(flagged: List<FlaggedQuestion>) = report.link("mailto:someone@example.com", "subject", flagged)
+
     private fun body(url: String) = URLDecoder.decode(url.substringAfter("&body="), "UTF-8")
 
     @Test
@@ -42,9 +44,9 @@ class FlagReportTest {
     }
 
     @Test
-    fun `the issue link carries the title and body, encoded`() {
-        val url = report.issueUrl(listOf(flag("a-1", prompt = "50% & more? Pokémon #1 + \"x\""), flag("a-2")))
-        assertTrue(url.startsWith("https://github.com/huh12312/traveling-trivia/issues/new?title=Question%20report&body="))
+    fun `the link carries the title and body, encoded`() {
+        val url = link(listOf(flag("a-1", prompt = "50% & more? Pokémon #1 + \"x\""), flag("a-2")))
+        assertTrue(url.startsWith("mailto:someone@example.com?subject=Question%20report&body="))
         val query = url.substringAfter('?')
         assertEquals(1, query.count { it == '&' })
         assertFalse(query.any { it in " #+\"\n" })
@@ -54,7 +56,7 @@ class FlagReportTest {
 
     @Test
     fun `a long list is cut at a whole question and says how many are missing`() {
-        val url = report.issueUrl((1..200).map { flag("a-%03d".format(it)) })
+        val url = link((1..200).map { flag("a-%03d".format(it)) })
         assertTrue(url.length <= FlagReport.MAX_URL, "was ${url.length}")
         val body = body(url)
         val listed = Regex("Question: alpha/").findAll(body).count()
@@ -66,7 +68,7 @@ class FlagReportTest {
     @Test
     fun `one enormous flag is cut without breaking a character`() {
         for (extra in 0..11) {
-            val url = report.issueUrl(listOf(flag("a-1", prompt = "x".repeat(extra) + "\uD83D\uDE00é".repeat(2_000)), flag("a-2")))
+            val url = link(listOf(flag("a-1", prompt = "x".repeat(extra) + "\uD83D\uDE00é".repeat(2_000)), flag("a-2")))
             assertTrue(url.length <= FlagReport.MAX_URL, "was ${url.length}")
             assertFalse(body(url).contains('\uFFFD'))
             assertFalse(body(url).contains('?'), "half an emoji encodes as a question mark")

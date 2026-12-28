@@ -236,7 +236,7 @@ class PackRepository(
 
     /**
      * A theme made on this device can have the id of a theme that a later version of the app comes with
-     * (someone's own "Mario" before Mario was bundled). Move it to a free id so it stays playable.
+     * (someone's own "Dinosaurs" before that was bundled). Move it to a free id so it stays playable.
      */
     private fun rehomeClashingThemes(bundledIds: Set<String>) {
         val files = userDir.listFiles { f -> f.isFile && f.name.endsWith(".json") }?.sortedBy { it.name } ?: return
@@ -421,7 +421,7 @@ object PackMerge {
         }
     }
 
-    /** "Studio Ghibli films!" -> "studio-ghibli-films"; never empty. */
+    /** "Rivers of the world!" -> "rivers-of-the-world"; never empty. */
     fun slug(name: String): String {
         val base = PackValidator.normalize(name).replace(' ', '-').trim('-').take(40).trim('-')
         return base.ifEmpty { "theme" }

@@ -1,5 +1,6 @@
 package io.github.huh12312.travelingtrivia.core.pack
 
+import io.github.huh12312.travelingtrivia.core.BundledPacks
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.pack.PackText.Problem.Kind
@@ -216,7 +217,7 @@ class PackTextTest {
 
     @Test
     fun `every bundled theme survives being written as text and read again`() {
-        val files = File("../content/packs").listFiles { f -> f.name.endsWith(".json") }!!.sortedBy { it.name }
+        val files = BundledPacks.files
         assertTrue(files.size > 30)
         for (file in files) {
             val pack: Pack = PackJson.decode(file.readText())

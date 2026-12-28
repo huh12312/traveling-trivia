@@ -60,6 +60,7 @@ import io.github.huh12312.travelingtrivia.AppContainer
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.core.model.Difficulty
 import io.github.huh12312.travelingtrivia.core.model.Question
+import io.github.huh12312.travelingtrivia.full
 import io.github.huh12312.travelingtrivia.game.GenerationUi
 import io.github.huh12312.travelingtrivia.llm.GenerationProgress
 import io.github.huh12312.travelingtrivia.llm.GenerationRequest
@@ -96,8 +97,8 @@ fun CreateThemeScreen(
     onBack: () -> Unit,
     onOpenAiSettings: () -> Unit,
 ) {
-    val ui by container.generation.ui.collectAsStateWithLifecycle()
-    val settings by container.settings.settings.collectAsStateWithLifecycle()
+    val ui by container.full.generation.ui.collectAsStateWithLifecycle()
+    val settings by container.full.settings.settings.collectAsStateWithLifecycle()
     val packs by container.packs.packs.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val resources = LocalResources.current
@@ -149,7 +150,7 @@ fun CreateThemeScreen(
                         TriviaButton(
                             pluralStringResource(R.plurals.create_save, state.questions.size, state.questions.size),
                             onClick = {
-                                container.generation.save { _, count ->
+                                container.full.generation.save { _, count ->
                                     Toast.makeText(context, resources.getQuantityString(R.plurals.create_saved, count, count), Toast.LENGTH_SHORT).show()
                                     onBack()
                                 }
@@ -193,7 +194,7 @@ fun CreateThemeScreen(
                     )
                 }
                 is GenerationUi.Running -> RunningView(state) { confirmCancel = true }
-                is GenerationUi.Review -> ReviewList(state, onRemove = container.generation::removeQuestion)
+                is GenerationUi.Review -> ReviewList(state, onRemove = container.full.generation::removeQuestion)
                 is GenerationUi.Failed -> MessageBox(
                     title = stringResource(R.string.create_failed_title),
                     body = state.message,
@@ -202,7 +203,7 @@ fun CreateThemeScreen(
                 ) {
                     TriviaButton(
                         stringResource(R.string.try_again),
-                        onClick = { if (!container.generation.start(state.request)) needKey = true },
+                        onClick = { if (!container.full.generation.start(state.request)) needKey = true },
                         modifier = Modifier.fillMaxWidth(),
                     )
                     TriviaButton(stringResource(R.string.create_change_request), onClick = {
@@ -212,7 +213,7 @@ fun CreateThemeScreen(
                         perDifficulty = state.request.perDifficulty
                         webResearch = state.request.webResearch
                         verify = state.request.verify
-                        container.generation.discard()
+                        container.full.generation.discard()
                     }, modifier = Modifier.fillMaxWidth(), kind = ButtonKind.TONAL)
                     TriviaButton(stringResource(R.string.create_open_ai_settings), onClick = onOpenAiSettings, modifier = Modifier.fillMaxWidth(), kind = ButtonKind.OUTLINED)
                 }
@@ -238,7 +239,7 @@ fun CreateThemeScreen(
             confirmButton = {
                 TextButton(onClick = {
                     confirm = false
-                    if (!container.generation.start(request())) needKey = true
+                    if (!container.full.generation.start(request())) needKey = true
                 }) { Text(stringResource(R.string.create_confirm_go)) }
             },
             dismissButton = { TextButton(onClick = { confirm = false }) { Text(stringResource(R.string.cancel)) } },
@@ -266,7 +267,7 @@ fun CreateThemeScreen(
             confirmButton = {
                 TextButton(onClick = {
                     confirmCancel = false
-                    container.generation.cancel()
+                    container.full.generation.cancel()
                 }) { Text(stringResource(R.string.create_cancel_go)) }
             },
             dismissButton = { TextButton(onClick = { confirmCancel = false }) { Text(stringResource(R.string.create_keep_going)) } },
@@ -280,7 +281,7 @@ fun CreateThemeScreen(
             confirmButton = {
                 TextButton(onClick = {
                     confirmDiscard = false
-                    container.generation.discard()
+                    container.full.generation.discard()
                 }) { Text(stringResource(R.string.discard)) }
             },
             dismissButton = { TextButton(onClick = { confirmDiscard = false }) { Text(stringResource(R.string.cancel)) } },

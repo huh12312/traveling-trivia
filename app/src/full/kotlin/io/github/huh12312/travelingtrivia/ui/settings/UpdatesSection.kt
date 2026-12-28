@@ -2,7 +2,6 @@ package io.github.huh12312.travelingtrivia.ui.settings
 
 import android.content.Context
 import android.content.Intent
-import android.text.format.Formatter
 import android.widget.Toast
 import androidx.annotation.StringRes
 import androidx.compose.foundation.border
@@ -37,12 +36,15 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import io.github.huh12312.travelingtrivia.AppContainer
+import io.github.huh12312.travelingtrivia.FullEdition
 import io.github.huh12312.travelingtrivia.R
 import io.github.huh12312.travelingtrivia.ui.components.ButtonKind
 import io.github.huh12312.travelingtrivia.ui.components.SwitchRow
 import io.github.huh12312.travelingtrivia.ui.components.TextButton
+import io.github.huh12312.travelingtrivia.ui.components.Busy
+import io.github.huh12312.travelingtrivia.ui.components.Outcome
 import io.github.huh12312.travelingtrivia.ui.components.TriviaButton
+import io.github.huh12312.travelingtrivia.ui.components.size
 import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.attentionEdge
 import io.github.huh12312.travelingtrivia.ui.components.cardColor
@@ -57,13 +59,14 @@ import kotlinx.coroutines.launch
 
 /** The installed version, the check, and whatever came of it. The work itself lives in the app-wide updater. */
 @Composable
-internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
-    val updater = container.updater
+internal fun UpdatesSection(edition: FullEdition) {
+    val updater = edition.updater
+    val settings by edition.settings.settings.collectAsStateWithLifecycle()
     val state by updater.state.collectAsStateWithLifecycle()
     val context = LocalContext.current
     TriviaCard(Modifier.fillMaxWidth()) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(stringResource(R.string.update_installed, container.installedVersion), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(stringResource(R.string.update_installed, edition.installedVersion), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             when (val s = state) {
                 UpdateState.Idle -> CheckButton(updater::check)
                 is UpdateState.Checking -> Busy(stringResource(R.string.update_checking))
@@ -115,8 +118,8 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
                 icon = Icons.AutoMirrored.Rounded.OpenInNew,
                 minHeight = 48.dp,
             )
-            SwitchRow(stringResource(R.string.update_auto), stringResource(R.string.update_auto_hint), automatic) { on ->
-                container.scope.launch { container.settings.setAutomaticUpdateCheck(on) }
+            SwitchRow(stringResource(R.string.update_auto), stringResource(R.string.update_auto_hint), settings?.automaticUpdateCheck != false) { on ->
+                edition.scope.launch { edition.settings.setAutomaticUpdateCheck(on) }
             }
         }
     }
@@ -124,14 +127,14 @@ internal fun UpdatesSection(container: AppContainer, automatic: Boolean) {
 
 /** At the top of Settings while a newer version is known. */
 @Composable
-internal fun UpdateBanner(version: String, onClick: () -> Unit) {
+internal fun UpdateBanner(version: String, modifier: Modifier, onClick: () -> Unit) {
     Surface(
         onClick = onClick,
         shape = TileShape,
         color = cardColor(),
         contentColor = MaterialTheme.colorScheme.onSurface,
         border = attentionEdge(),
-        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
+        modifier = modifier.fillMaxWidth().heightIn(min = 56.dp),
     ) {
         Row(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Icon(Icons.Rounded.SystemUpdate, contentDescription = null, tint = MaterialTheme.colorScheme.secondary)
@@ -188,39 +191,8 @@ private fun BeforeInstalling() {
     }
 }
 
-@Composable
-internal fun Busy(text: String) {
-    Row(
-        Modifier.semantics { liveRegion = LiveRegionMode.Polite },
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
-    ) {
-        CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp)
-        Text(text, style = MaterialTheme.typography.bodyMedium)
-    }
-}
-
-@Composable
-internal fun Outcome(text: String, good: Boolean) {
-    Row(
-        Modifier.semantics { liveRegion = LiveRegionMode.Polite },
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        Icon(
-            if (good) Icons.Rounded.CheckCircle else Icons.Rounded.Cancel,
-            contentDescription = null,
-            tint = if (good) Trivia.colors.success else MaterialTheme.colorScheme.error,
-            modifier = Modifier.size(20.dp),
-        )
-        Text(text, style = MaterialTheme.typography.bodyMedium)
-    }
-}
-
 /** Trying again cannot change who signed the installed app, or which release is the newest. */
 internal fun canRetry(problem: UpdateProblem) = problem != UpdateProblem.OTHER_SIGNER && problem != UpdateProblem.NOT_NEWER
-
-internal fun size(context: Context, bytes: Long): String = Formatter.formatShortFileSize(context, bytes)
 
 private fun openPage(context: Context, url: String) {
     runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) }

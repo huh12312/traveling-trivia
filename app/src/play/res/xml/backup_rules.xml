@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- datastore/identity holds the secret that rooms recognise this install by, which must not end up on a second device. -->
+<full-backup-content>
+    <exclude domain="file" path="datastore/identity.preferences_pb" />
+</full-backup-content>

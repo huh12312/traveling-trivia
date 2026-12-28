@@ -28,8 +28,12 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
-    // Tests validate the bundled packs in content/packs, so an edited pack must run them again.
-    val packs = rootProject.file("content/packs")
-    inputs.dir(packs).withPropertyName("bundledPacks")
-    systemProperty("packs.dir", packs.absolutePath)
+    // Tests validate every bundled pack, so an edited one must run them again. Those in content/more are not in every edition
+    // of the app; see content/SCHEMA.md.
+    val folders = listOf("content/packs", "content/more/packs").map { rootProject.file(it) }
+    val playList = rootProject.file("content/play-packs.txt")
+    inputs.files(folders).withPropertyName("bundledPacks").withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.file(playList).withPropertyName("playPacks").withPathSensitivity(PathSensitivity.RELATIVE)
+    systemProperty("packs.dirs", folders.joinToString(File.pathSeparator))
+    systemProperty("packs.play", playList.path)
 }

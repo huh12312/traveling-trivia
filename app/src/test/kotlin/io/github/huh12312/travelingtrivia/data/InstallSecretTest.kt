@@ -85,10 +85,10 @@ class InstallSecretTest {
 
     @Test
     fun `the secret is left out of backups`() {
-        for (rules in listOf("backup_rules", "data_extraction_rules")) {
-            val text = File("src/main/res/xml/$rules.xml").readText()
+        for (edition in listOf("full", "play")) for (rules in listOf("backup_rules", "data_extraction_rules")) {
+            val text = File("src/$edition/res/xml/$rules.xml").readText()
             val times = Regex("""<exclude domain="file" path="datastore/identity\.preferences_pb" />""").findAll(text).count()
-            assertEquals(if (rules == "backup_rules") 1 else 2, times, rules)
+            assertEquals(if (rules == "backup_rules") 1 else 2, times, "$edition, $rules")
         }
     }
 }

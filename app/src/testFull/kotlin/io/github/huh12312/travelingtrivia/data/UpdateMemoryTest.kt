@@ -1,6 +1,10 @@
 package io.github.huh12312.travelingtrivia.data
 
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import io.github.huh12312.travelingtrivia.llm.LlmProvider
 import io.github.huh12312.travelingtrivia.update.Release
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -25,19 +29,37 @@ class UpdateMemoryTest {
     val tmp = TemporaryFolder()
 
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
-    private val store by lazy { SettingsStore(PreferenceDataStoreFactory.create(scope = scope) { File(tmp.root, "s.preferences_pb") }, scope) }
+    private val store by lazy { FullSettings(PreferenceDataStoreFactory.create(scope = scope) { File(tmp.root, "s.preferences_pb") }, scope) }
     private val release = Release("0.4.0", "Faster.", "https://github.com/a", "https://github.com/a.apk", 5, null)
 
     @AfterTest
     fun tearDown() = scope.cancel()
 
-    private suspend fun await(predicate: (AppSettings) -> Boolean) = withTimeout(5_000) { store.settings.filterNotNull().first(predicate) }
+    private suspend fun await(predicate: (FullPreferences) -> Boolean) = withTimeout(5_000) { store.settings.filterNotNull().first(predicate) }
 
     @Test
     fun `automatic checks are on until turned off`() = runBlocking {
         assertTrue(store.load().automatic)
         store.setAutomaticUpdateCheck(false)
         assertTrue(!await { !it.automaticUpdateCheck }.automaticUpdateCheck)
+    }
+
+    /** Version 0.x kept everything in one class; whoever updates keeps their choices. */
+    @Test
+    fun `settings from before the split are still read, next to the common ones`() = runBlocking {
+        val file = PreferenceDataStoreFactory.create(scope = scope) { File(tmp.root, "old.preferences_pb") }
+        file.edit {
+            it[stringPreferencesKey("name")] = "Ann"
+            it[stringPreferencesKey("ai_provider")] = "OPENAI"
+            it[stringPreferencesKey("ai_model_openai")] = "some-model"
+            it[booleanPreferencesKey("update_auto_check")] = false
+        }
+        val full = FullSettings(file, scope).settings.filterNotNull().first()
+        assertEquals(LlmProvider.OPENAI, full.provider)
+        assertEquals("some-model", full.modelFor(LlmProvider.OPENAI))
+        assertEquals(false, full.automaticUpdateCheck)
+        val common = SettingsStore(file, scope)
+        assertEquals("Ann", common.current().name)
     }
 
     @Test

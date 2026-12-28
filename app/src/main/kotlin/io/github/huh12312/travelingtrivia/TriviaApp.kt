@@ -6,7 +6,6 @@ import android.os.SystemClock
 import io.github.huh12312.travelingtrivia.core.model.GameConfig
 import io.github.huh12312.travelingtrivia.core.model.Pack
 import io.github.huh12312.travelingtrivia.core.pack.PackJson
-import io.github.huh12312.travelingtrivia.data.ApiKeyStore
 import io.github.huh12312.travelingtrivia.data.OkHttpThemes
 import io.github.huh12312.travelingtrivia.data.PackRepository
 import io.github.huh12312.travelingtrivia.data.QuestionProgress
@@ -14,12 +13,8 @@ import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.data.ThemeFetcher
 import io.github.huh12312.travelingtrivia.game.GameHolder
 import io.github.huh12312.travelingtrivia.game.GameUi
-import io.github.huh12312.travelingtrivia.game.GenerationHolder
-import io.github.huh12312.travelingtrivia.game.GenerationUi
 import io.github.huh12312.travelingtrivia.game.ImportHolder
 import io.github.huh12312.travelingtrivia.game.ThemeExchange
-import io.github.huh12312.travelingtrivia.llm.LlmClient
-import io.github.huh12312.travelingtrivia.llm.QuestionGenerators
 import io.github.huh12312.travelingtrivia.net.LanDiscovery
 import io.github.huh12312.travelingtrivia.net.nearby.BluetoothPlay
 import io.github.huh12312.travelingtrivia.net.nearby.GmsNearbyRadio
@@ -27,13 +22,7 @@ import io.github.huh12312.travelingtrivia.net.nearby.NearbyAccess
 import io.github.huh12312.travelingtrivia.tv.GmsCast
 import io.github.huh12312.travelingtrivia.tv.TvShow
 import io.github.huh12312.travelingtrivia.ui.game.SoundEffects
-import io.github.huh12312.travelingtrivia.update.AppUpdater
-import io.github.huh12312.travelingtrivia.update.GitHubClient
-import io.github.huh12312.travelingtrivia.update.PackageReader
-import io.github.huh12312.travelingtrivia.update.SessionInstaller
-import io.github.huh12312.travelingtrivia.update.UpdateFiles
 import io.github.huh12312.travelingtrivia.voice.HostVoice
-import io.github.huh12312.travelingtrivia.voice.VoicePack
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -61,7 +50,7 @@ val Context.appContainer: AppContainer get() = (applicationContext as TriviaApp)
 
 data class HostServerDraft(val enabled: Boolean = false, val address: String = "")
 
-/** Everything that outlives a screen: storage, the active game, a running AI generation. */
+/** Everything that outlives a screen: storage, the active game, and what the edition adds. */
 class AppContainer(private val app: Application) {
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
@@ -73,8 +62,8 @@ class AppContainer(private val app: Application) {
     val progress = QuestionProgress(File(app.filesDir, "progress.json"), Executors.newSingleThreadExecutor())
     val settings = SettingsStore(app, scope)
 
-    /** Lazy: touching the Android Keystore is not free, and most launches never need it. */
-    val apiKeys: ApiKeyStore by lazy { ApiKeyStore.create(app) }
+    /** What only this edition of the app has. It may use what stands above it at once, and the rest of this class later on. */
+    val edition: Edition = createEdition(app, this)
 
     val sounds = SoundEffects(app)
     val discovery = LanDiscovery(app)
@@ -89,33 +78,14 @@ class AppContainer(private val app: Application) {
     )
     val themeExchange = ThemeExchange(scope, packs, sharing = settings.settings.mapNotNull { it?.shareThemes })
     /** Reading hosted games aloud. */
-    val voice = HostVoice(app, scope, settings)
+    val voice = HostVoice(app, scope, settings, edition.voiceApp)
     val game = GameHolder(scope, packs, settings, progress, discovery, SystemClock::elapsedRealtime, bluetooth, themeExchange, voice.narrator)
 
     /** The TVs showing the game this device hosts. `tv.audio` plays a clip on them. */
     val tv = TvShow(GmsCast(app), game.hosting, scope).also { voice.tv.attach(it.audio) }
 
-    val llmClient: LlmClient by lazy { QuestionGenerators.client() }
-    private val generator by lazy { QuestionGenerators.create() }
-    val generation = GenerationHolder(scope, { generator }, settings, { apiKeys }, packs)
-
     /** Themes from a link, a file or pasted text. */
     val imports = ImportHolder(scope, packs, ThemeFetcher(OkHttpThemes()))
-
-    val installedVersion: String = app.packageManager.getPackageInfo(app.packageName, 0).versionName.orEmpty()
-    val updater = AppUpdater(
-        scope = scope,
-        installedVersion = { installedVersion },
-        server = GitHubClient(),
-        files = UpdateFiles(File(app.cacheDir, "updates")),
-        reader = PackageReader(app),
-        installer = SessionInstaller(app),
-        memory = settings,
-        busy = { game.ui.value !is GameUi.Idle || generation.ui.value is GenerationUi.Running },
-    )
-
-    /** The better voice, an app of its own. */
-    val voicePack = VoicePack(app, scope, settings, voice, busy = { game.ui.value !is GameUi.Idle || generation.ui.value is GenerationUi.Running })
 
     /** The game being set up on the theme-picker and setup screens; shared so both edit the same draft. */
     val setupDraft = MutableStateFlow(GameConfig(packIds = emptyList()))

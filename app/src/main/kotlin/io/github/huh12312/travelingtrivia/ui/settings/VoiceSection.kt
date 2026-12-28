@@ -52,9 +52,9 @@ import io.github.huh12312.travelingtrivia.ui.components.TriviaCard
 import io.github.huh12312.travelingtrivia.ui.components.TriviaDialog
 import io.github.huh12312.travelingtrivia.ui.components.flushStart
 import io.github.huh12312.travelingtrivia.voice.SpeakingStyle
+import io.github.huh12312.travelingtrivia.voice.VoiceApp
 import io.github.huh12312.travelingtrivia.voice.VoiceList
 import io.github.huh12312.travelingtrivia.voice.VoiceOption
-import io.github.huh12312.travelingtrivia.voice.VoicePack
 import io.github.huh12312.travelingtrivia.voice.VoiceProblem
 import io.github.huh12312.travelingtrivia.voice.VoiceTest
 import kotlinx.coroutines.launch
@@ -77,7 +77,7 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
 
     // Also when coming back from installing a voice.
     LifecycleResumeEffect(Unit) {
-        container.voicePack.refresh()
+        container.edition.voiceApp.refresh()
         onPauseOrDispose { voice.stopTest() }
     }
 
@@ -149,9 +149,9 @@ fun VoiceSection(container: AppContainer, settings: AppSettings) {
             }
         }
 
-        BetterVoiceCard(container.voicePack, inUse = settings.voice.startsWith(VoicePack.ENGINE_ID + "/")) {
-            save { container.settings.setVoice(VoicePack.FIRST_VOICE) }
-            voice.test(SpeakingStyle(VoicePack.FIRST_VOICE, settings.voiceSpeed))
+        container.edition.voiceApp.Card(inUse = settings.voice.startsWith(VoiceApp.ENGINE_ID + "/")) {
+            save { container.settings.setVoice(VoiceApp.FIRST_VOICE) }
+            voice.test(SpeakingStyle(VoiceApp.FIRST_VOICE, settings.voiceSpeed))
         }
     }
 

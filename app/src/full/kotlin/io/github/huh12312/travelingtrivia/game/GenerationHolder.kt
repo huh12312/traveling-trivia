@@ -2,8 +2,8 @@ package io.github.huh12312.travelingtrivia.game
 
 import io.github.huh12312.travelingtrivia.core.model.Question
 import io.github.huh12312.travelingtrivia.data.ApiKeyStore
+import io.github.huh12312.travelingtrivia.data.FullSettings
 import io.github.huh12312.travelingtrivia.data.PackRepository
-import io.github.huh12312.travelingtrivia.data.SettingsStore
 import io.github.huh12312.travelingtrivia.llm.GenerationProgress
 import io.github.huh12312.travelingtrivia.llm.GenerationRequest
 import io.github.huh12312.travelingtrivia.llm.LlmSettings
@@ -49,7 +49,7 @@ sealed interface GenerationUi {
 class GenerationHolder(
     private val scope: CoroutineScope,
     private val generator: () -> QuestionGenerator,
-    private val settings: SettingsStore,
+    private val settings: FullSettings,
     private val keys: () -> ApiKeyStore,
     private val packs: PackRepository,
 ) {

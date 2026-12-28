@@ -39,7 +39,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             val layout = WindowLayout.of(calculateWindowSizeClass(this))
             val packs by container.packs.packs.collectAsStateWithLifecycle()
-            val palettes = remember(packs) { ThemePalettes.of(packs.orEmpty().map { it.id to it.name }) }
+            val palettes = remember(packs) { ThemePalettes.of(packs.orEmpty().map { it.id to it.name }, container.edition.looks) }
             val game by container.game.ui.collectAsStateWithLifecycle()
 
             // Keep the screen awake for the whole game, including while hosting a lobby.
@@ -72,15 +72,11 @@ class MainActivity : ComponentActivity() {
 
     override fun onStart() {
         super.onStart()
-        appContainer.updater.onForeground()
-        appContainer.voicePack.updater.onForeground()
+        appContainer.edition.onForeground()
     }
 
     override fun onStop() {
-        if (!isChangingConfigurations) {
-            appContainer.updater.onBackground()
-            appContainer.voicePack.updater.onBackground()
-        }
+        if (!isChangingConfigurations) appContainer.edition.onBackground()
         super.onStop()
     }
 

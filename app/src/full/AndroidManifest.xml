@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only in the edition from GitHub. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Updating itself from GitHub (Settings > App updates), always started by the player. Android asks them to
+        confirm the install. With the second permission, Android 12 and later may skip that question once the app
+        has updated itself before; Android decides, and still refuses anything not signed with the same key.
+    -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+    <!-- Settings > Voice > Remove: opens Android's own question whether to uninstall the voice pack. -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+
+    <queries>
+        <!-- The voice pack, a separate app: whether it is installed, and in which version. -->
+        <package android:name="io.github.huh12312.travelingtrivia.voice" />
+    </queries>
+
+    <application>
+        <receiver
+            android:name=".update.InstallResultReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

@@ -1,27 +1,37 @@
 package io.github.huh12312.travelingtrivia.core.pack
 
+import io.github.huh12312.travelingtrivia.core.BundledPacks
 import io.github.huh12312.travelingtrivia.core.model.PackCategory
-import java.io.File
 import kotlin.test.Test
 import kotlin.test.assertEquals
-import kotlin.test.assertTrue
 import kotlin.test.fail
 
-/** Every pack shipped in content/packs must load and pass the validator. */
+/** Every pack that ships with an edition of the app must load and pass the validator. */
 class BundledPacksTest {
-    private val dir = File(System.getProperty("packs.dir") ?: error("system property packs.dir is not set"))
+    private val packs = BundledPacks.files
 
     @Test
     fun `sports and leisure is a sports theme`() {
-        assertEquals(PackCategory.SPORTS, PackCategory.of(PackJson.decode(File(dir, "sports-and-leisure.json").readText()).category))
+        assertEquals(PackCategory.SPORTS, PackCategory.of(PackJson.decode(packs.single { it.name == "sports-and-leisure.json" }.readText()).category))
+    }
+
+    /** Raise the number along with a new pack. */
+    @Test
+    fun `the two folders hold all the packs, each once`() {
+        assertEquals(69, packs.size)
+        assertEquals(packs.size, packs.map { it.name }.toSet().size)
+    }
+
+    @Test
+    fun `the first folder holds what the Google Play edition may contain, and nothing else`() {
+        assertEquals(BundledPacks.playList, BundledPacks.packsIn(BundledPacks.folders.first()).map { it.nameWithoutExtension }.sorted())
+        assertEquals(34, BundledPacks.playList.size)
     }
 
     @Test
     fun `every bundled pack is valid`() {
-        val files = dir.listFiles { f -> f.isFile && f.name.endsWith(".json") }.orEmpty().sortedBy { it.name }
-        assertTrue(files.isNotEmpty(), "no packs found in $dir")
         val problems = mutableListOf<String>()
-        for (file in files) {
+        for (file in packs) {
             val pack = try {
                 PackJson.decode(file.readText())
             } catch (e: Exception) {
